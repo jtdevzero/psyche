@@ -22,6 +22,8 @@ function mergeStudio50(a,b){
  requireValid(res.focus.filter(x=>!x.done).length<=3)
  return res
 }
+// Pontozási verzió kérdőívenként: a kotodes 2-es verziója (10.71) javította a mentalizáció és a szerzett biztonság fordított pontozását.
+export const scoringRevision=id=>id==='kotodes'?2:1
 export function migrate7(data){
  for(const r of data.history)if(r.revision==null)r.revision=1
  return data
@@ -56,7 +58,7 @@ export function readProfile(file){
    d[k]=a
   }
   const row={time:x.time,id:x.id,h:x.h,d,safety:x.safety}
-  if(x.revision!=null){requireValid(x.revision===1);row.revision=1}
+  if(x.revision!=null){requireValid(x.revision===1||(x.revision===2&&x.id==='kotodes'));row.revision=x.revision}
   if(x.id==='kotodes'&&x.detail!=null){
    requireValid(Array.isArray(x.detail)&&x.detail.length===23&&x.detail.every((n,i)=>i<12?Number.isFinite(n)&&n>=0&&n<=100:typeof n==='boolean'))
    row.detail=x.detail.slice()
@@ -97,11 +99,13 @@ export function readProfile(file){
  if(file.log!=null){
   requireValid(record(file.log))
   for(const [key,x] of Object.entries(file.log)){
-   requireValid((/^(day|wheel|exercise|custom|checkin)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
+   requireValid((/^(day|wheel|exercise|custom|checkin|route)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
    requireValid(!key.startsWith('day-')||x.values.length===7)
    requireValid(!key.startsWith('wheel-')||x.values.length===8)
    requireValid(!key.startsWith('checkin-')||x.values.length===3)
-   if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')){
+   // 10.65 · 14 napos útvonal: `route-ÉÉÉÉ-HH-NN` (kezdőnap), values = 14 elem (0 = nincs kész, 1 = kész), text = útvonal-azonosító
+   requireValid(!key.startsWith('route-')||x.values.length===14&&x.values.every(v=>v<=1)&&/^[a-z0-9]{1,12}$/.test(x.text))
+   if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')||key.startsWith('route-')){
     const day=key.slice(key.indexOf('-')+1)
     requireValid(/^\d{4}-\d\d-\d\d$/.test(day)&&Number.isFinite(Date.parse(day))&&new Date(day).toISOString().slice(0,10)===day)
    }else if(key.startsWith('exercise-'))requireValid(/^exercise-(?:[0-9]|1\d)-\d+$/.test(key))
@@ -116,15 +120,78 @@ export function readProfile(file){
 function mergeLog(current={},incoming={}){
  const log={...incoming,...current}
  for(const k of Object.keys(log)){
-  if(!KEY_RE.test(k)||!incoming[k]||!current[k])continue
+  if(!incoming[k]||!current[k])continue
+  if(k.startsWith('route-')){
+   // a két oldal kész napjai egyesülnek
+   log[k]={time:Math.max(current[k].time,incoming[k].time),text:current[k].text,values:current[k].values.map((v,i)=>Math.max(v,incoming[k].values[i]||0))}
+   continue
+  }
+  if(!KEY_RE.test(k))continue
   const a=parseProgress(current[k].text),b=parseProgress(incoming[k].text)
   log[k]={time:Math.max(current[k].time,incoming[k].time),text:fmtProgress({s:new Set([...a.s,...b.s]),e:new Set([...a.e,...b.e])}),values:[]}
  }
  return log
 }
-export function mergeProfile(current,incoming){
- const add=(a,b)=>{const seen=new Set(a.map(x=>x.time));return [...a,...b.filter(x=>!seen.has(x.time))].sort((a,b)=>b.time-a.time)}
- return {...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
+const canon=x=>Array.isArray(x)?x.map(canon):record(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canon(x[k])])):x
+const same=(a,b)=>JSON.stringify(canon(a))===JSON.stringify(canon(b))
+const draftBody=d=>({a:d.a,pos:d.pos,flags:d.flags||[]})
+const answers=d=>Object.keys(d.a).length
+// Piszkozatok tartalom szerinti összevetése. Azonos válaszok (az `updated`, a pozíció és a jelölés nem számít): nincs teendő.
+// Ha nincs ellentmondó válasz (azonos tételre azonos érték), az egyesítés a két oldal válaszainak uniója, így semmi nem vész el.
+// Ha ugyanarra a tételre eltér a válasz: ütközés. Az automatikus nyertes a több válaszú, azonos számnál a (mindkét oldalon megadott, eltérő) frissebb `updated`;
+// egyébként nincs automatikus nyertes, és az import-előnézetben választani kell.
+export function draftConflicts(current,incoming){
+ const out=[]
+ for(const [id,inc] of Object.entries(incoming.drafts||{})){
+  const cur=current.drafts?.[id]
+  if(!cur||same(cur.a,inc.a))continue // azonos válaszok: a pozíció és a jelölés eltérése nem tartalmi ütközés, a helyi marad
+  const clash=Object.keys(inc.a).filter(k=>k in cur.a&&cur.a[k]!==inc.a[k]).map(Number).sort((a,b)=>a-b)
+  const info=d=>({n:answers(d),updated:d.updated||0,pos:d.pos})
+  let auto=null
+  if(clash.length){
+   if(answers(cur)!==answers(inc))auto=answers(inc)>answers(cur)?'file':'local'
+   else if(cur.updated>0&&inc.updated>0&&cur.updated!==inc.updated)auto=inc.updated>cur.updated?'file':'local'
+  }
+  out.push({id,kind:clash.length?'clash':'union',local:info(cur),file:info(inc),clash,auto,needsChoice:!!clash.length&&!auto})
+ }
+ return out
+}
+function mergeDrafts(current={},incoming={},choices={}){
+ const res={}
+ for(const [id,d] of Object.entries(incoming))res[id]=structuredClone(d)
+ for(const [id,cur] of Object.entries(current)){
+  const inc=incoming[id]
+  if(!inc){res[id]=structuredClone(cur);continue}
+  const [c]=draftConflicts({drafts:{[id]:cur}},{drafts:{[id]:inc}})
+  if(!c){res[id]=structuredClone(cur);continue}
+  if(c.kind==='union'){
+   const m={a:{...inc.a,...cur.a},pos:Math.max(cur.pos,inc.pos),updated:Math.max(cur.updated||0,inc.updated||0)}
+   if(cur.flags||inc.flags)m.flags=[...new Set([...(cur.flags||[]),...(inc.flags||[])])].sort((a,b)=>a-b)
+   res[id]=m;continue
+  }
+  const pick=choices[id]||c.auto||'local'
+  res[id]=structuredClone(pick==='file'?inc:cur)
+ }
+ return res
+}
+// Idő szerint azonosított elemek (mérés, jegyzet, cél). Azonos idő és azonos tartalom: ismétlés, kimarad.
+// Azonos idő, eltérő tartalom: a fájl eleme nem veszhet el, ezért a legközelebbi szabad ezredmásodpercre kerül (ismételt importnál nem duplázódik).
+function addByTime(a,b){
+ const byTime=new Map(a.map(x=>[x.time,x])),out=[...a]
+ for(const x of b){
+  let t=x.time
+  while(byTime.has(t)){
+   if(same({...byTime.get(t),time:0},{...x,time:0})){t=null;break}
+   t++
+  }
+  if(t===null)continue
+  const item=t===x.time?x:{...x,time:t}
+  byTime.set(t,item);out.push(item)
+ }
+ return out.sort((p,q)=>q.time-p.time)
+}
+export function mergeProfile(current,incoming,choices={}){
+ return {...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:addByTime(current.goals||[],incoming.goals||[]),drafts:mergeDrafts(current.drafts,incoming.drafts,choices),history:addByTime(current.history,incoming.history),notes:addByTime(current.notes,incoming.notes)}
 }
 const utf8=new TextEncoder()
 function encode(bytes){
@@ -133,11 +200,15 @@ function encode(bytes){
  return btoa(s)
 }
 function decode(s){return Uint8Array.from(atob(s),x=>x.charCodeAt(0))}
+// Jelszóalakok: új titkosítás mindig NFC-vel készül; a régi (normalizálatlan) mentések nyitásához sorban
+// NFC, nyers, NFD alakot próbálunk (ismétlődés nélkül). Hibás jelszónál mindhárom elbukik.
+export const passwordForms=password=>[...new Set([password.normalize('NFC'),password,password.normalize('NFD')])]
 async function derive(password,salt){
  const key=await crypto.subtle.importKey('raw',utf8.encode(password),'PBKDF2',false,['deriveKey'])
  return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
 }
 export async function seal(data,password){
+ password=password.normalize('NFC')
  requireValid(password.length>=12)
  const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12))
  const bytes=await crypto.subtle.encrypt({name:'AES-GCM',iv},await derive(password,salt),utf8.encode(JSON.stringify({version:1,...data})))
@@ -151,7 +222,12 @@ export async function unpack(file,password){
  if(file?.format!=='psyche-aes-v1')return ready(file)
  const salt=decode(file.salt),iv=decode(file.iv)
  requireValid(salt.length===16&&iv.length===12)
- const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await derive(password,salt),decode(file.payload))
+ const payload=decode(file.payload)
+ let bytes,last
+ for(const form of passwordForms(password)){
+  try{bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await derive(form,salt),payload);break}catch(e){last=e}
+ }
+ if(!bytes)throw last
  return ready(JSON.parse(new TextDecoder().decode(bytes)))
 }
 
@@ -160,25 +236,38 @@ export async function unpack(file,password){
 export function profileCounts(x){
  return {measurements:x.history.length,notes:x.notes.length,drafts:Object.keys(x.drafts).length,favorites:x.favorites.length,goals:x.goals.length,observations:Object.keys(x.log||{}).length}
 }
-const canon=x=>Array.isArray(x)?x.map(canon):record(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canon(x[k])])):x
 export function dryRestore(current,incoming){
  const stable=JSON.stringify(canon(readProfile(JSON.parse(JSON.stringify({version:1,...incoming})))))===JSON.stringify(canon(incoming))
  const file=profileCounts(incoming),have=profileCounts(current)
  let merged=null
  try{merged=mergeProfile(current,incoming)}catch{}
  const lost=(a,b,key)=>{const k=new Set(b.map(key));return a.filter(x=>!k.has(key(x))).length}
+ const byContent=x=>JSON.stringify(canon(x))
+ // piszkozatok tartalom szerint: nincs a fájlban · a fájlban kevesebb válasszal · egyébként eltér
+ const dr={missing:0,shorter:0,changed:0,same:0,answersLost:0}
+ for(const [id,c] of Object.entries(current.drafts)){
+  const f=incoming.drafts[id]
+  if(!f){dr.missing++;dr.answersLost+=answers(c);continue}
+  if(same(draftBody(c),draftBody(f))){dr.same++;continue}
+  dr.answersLost+=Object.keys(c.a).filter(k=>f.a[k]!==c.a[k]).length
+  if(answers(f)<answers(c))dr.shorter++;else dr.changed++
+ }
+ const conflicts=draftConflicts(current,incoming)
  return {
   stable,
   file,
   current:have,
   mergeable:!!merged,
   added:merged?Object.fromEntries(Object.entries(profileCounts(merged)).map(([k,n])=>[k,n-have[k]])):null,
+  // piszkozatok tartalom szerint (a próba nem ír a profilba)
+  draftsFull:dr,
+  draftConflicts:conflicts,
   // a teljes visszaállítás felülírja a profilt: ezek a jelenlegi elemek nincsenek a fájlban
   lostOnFullRestore:{
-   measurements:lost(current.history,incoming.history,x=>x.time),
-   notes:lost(current.notes,incoming.notes,x=>x.time),
-   drafts:Object.keys(current.drafts).filter(k=>!(k in incoming.drafts)).length,
-   goals:lost(current.goals,incoming.goals,x=>x.time),
+   measurements:lost(current.history,incoming.history,byContent),
+   notes:lost(current.notes,incoming.notes,byContent),
+   drafts:dr.missing,
+   goals:lost(current.goals,incoming.goals,byContent),
    favorites:current.favorites.filter(k=>!incoming.favorites.includes(k)).length,
    observations:Object.keys(current.log||{}).filter(k=>!(k in (incoming.log||{}))).length
   }

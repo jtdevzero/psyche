@@ -19,6 +19,8 @@ The VIA-72 on this site asks about twenty-four strengths, each with three statem
 
 The scale does not measure how grateful a person you really are toward others, only how much you describe yourself that way. It cannot tell whether your gratitude is sincere or a habit of politeness, nor how much difficulty you are carrying alongside it. Since the value is built from only three answers, the difference between 10 and 11 is noise. The score gives an order among your strengths at a given moment, not a moral judgment.
 
+In the VIA result, the place of gratitude in the ranking of the 24 strengths is just as important as the sum of the three answers. If gratitude is near the top of the list, it is one of your most characteristic strengths relative to the others; if it is at the end, that does not mean you are ungrateful, only that your other strengths show more strongly right now, or that gratitude is harder at the moment. The ranking is relative: a low place can occur even for a person with high scores and many strengths. If gratitude is in the bottom third, it is worth checking whether tiredness, a sense of indebtedness or simply lack of practice lies behind it.
+
 The bands here are drawn by the interface, not taken from a norm in the literature.
 
 ## How it works {d}
@@ -29,13 +31,15 @@ The bands here are drawn by the interface, not taken from a norm in the literatu
 
 [kutatás] Emmons and McCullough (2003) assigned participants in experiments to three groups: one noted hassles, another things they were grateful for, and the third neutral events (or comparisons). The people who listed gratitudes showed better well-being on several measures, though not on all, and the effect on positive emotions was the strongest. The third study also included people with neuromuscular disease.
 
-[magyarázat] Based on this, gratitude is not merely a consequence of good mood: it may also be a habit that can be taught, but the effects are moderate and depend on the outcome.
+[kutatás] According to the meta-analysis by Diniz and colleagues (2023), summarizing 64 randomized studies, those who received gratitude interventions reported more gratitude, better mental health, and less anxiety and fewer depressive symptoms.
+
+[magyarázat] Based on this, gratitude is not merely a consequence of good mood: it may also be a habit that can be taught. The results are not the same on every outcome, and the way interventions are delivered differs between studies, so it is not worth calculating the size of the effect for an individual.
 
 ## Where it may come from {d}
 
 Three items do not tell you why your gratitude turned out the way it did. I describe four possible paths, and they may be connected.
 
-[magyarázat] One path is the example: someone who saw adults say thank you as a child, and mention what went well, may take on the gesture more easily. Another is help received: if you know that someone paid attention to you and this mattered to you, gratitude comes up naturally. The third is training attention: someone who practices noticing the good will find it more often over time. The fourth is appreciation learned from hardship: after an illness or a loss, many people see again what it is that they have.
+[modell] One path is the example: someone who saw adults say thank you as a child, and mention what went well, may take on the gesture more easily. Another is help received: if you know that someone paid attention to you and this mattered to you, gratitude comes up naturally. The third is training attention: someone who practices noticing the good will find it more often over time. The fourth is appreciation learned from hardship: after an illness or a loss, many people see again what it is that they have.
 
 [magyarázat] The reverse may also be true: if your environment was critical or demanding, or if you experienced help as a duty or a debt, gratitude may have come with tension. This is not a flaw, it is an understandable result of learning. The origin is a matter of assumptions, not of certain facts.
 
@@ -63,6 +67,8 @@ The sentences are not wrong, but they contain a distortion. The first creates th
 The maintaining cycle can take two forms. In the building version, a thank you spoken aloud feels good to the other person, who is more willing to help next time, and you notice more as well. In the hollowing version, the thanks becomes formal (a routine "thx"), or is said out of duty or guilt, and nothing builds up from it.
 
 ## Areas of life
+
+**Thanks and social meaning.** Depending on the environment, "thank you" means different things: in some places it is a polite form, in others a serious gesture, and in others it creates a debt. If you experience thanks as an obligation to repay, gratitude can be uncomfortable. It is worth making a distinction: thanks is about noticing, not about owing. If the neighbor brought in your parcel, "thank you, it was really nice that you thought of me" is enough, and you do not have to return the favor immediately.
 
 **Relationship.** Gratitude means naming the small everyday things: who cooked, who took the child. If it is missing, the other person feels dissatisfied.
 

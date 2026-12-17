@@ -61,7 +61,13 @@ To tell apart feeling like an outsider from real difference, it helps to ask two
 
 ## What feeling like an outsider looks like in the body
 
-The bodily experiences of being an outsider are subtler than those of shame or fear. Many people describe numbness, exhaustion, a "glassiness" of the space when there are lots of people around them. Others feel themselves tensing up in the shoulders or chest and longing more and more to be alone, even as the loneliness hurts. According to neuroscience research, social pain and physical pain may partly involve the same brain areas, so it isn't surprising that exclusion can really show up as a physical experience. The bodily signal helps you notice early: right now I'd be withdrawing, and then ask yourself what I actually want.
+The bodily experiences of being an outsider are subtler than those of shame or fear.
+
+[magyarázat] Some people describe numbness, exhaustion, a "glassiness" of the space when there are lots of people around them. Others feel themselves tensing up in the shoulders or chest and longing more and more to be alone, even as the loneliness hurts. These are everyday accounts, not measured frequencies, and it may be different for you.
+
+[kutatás] According to Eisenberger's review, neuroscience research suggests that social pain and physical pain may partly involve shared brain representations, so it is understandable that exclusion can also show up as a bodily experience.
+
+[magyarázat] The bodily signal can help you notice early: right now I'd be withdrawing. Then you can ask yourself what you actually want.
 
 It's also worth noticing how you speak about groups. If you often use the "they" versus "I" distinction ("they all know each other, and I don't"), the schema is already built into the structure of the sentence. Try swapping in "we" where it's truly accurate: we're sitting in the same room, listening to the same topic. This isn't a lie, but a conscious noticing of common ground, which the schema filters out automatically.
 
@@ -107,6 +113,10 @@ All three defenses narrow the chance of the opposite experience in the same way.
 
 **Community and identity.** The life of someone who belongs to a minority, is an immigrant, LGBTQ+, chronically ill or living with a disability can be full of situations where being an outsider is real. In that case, the schema and reality are intertwined, and the goal isn't to "switch off" the schema but to find supportive communities.
 
+[kutatás] The meta-analysis by Schmitt and colleagues (328 effect sizes, N = 144,246) found a negative association between perceived discrimination and psychological well-being (r = −0.23), stronger in disadvantaged groups (r = −0.24) than in advantaged ones (r = −0.10), and still present in longitudinal studies (r = −0.15). Meyer (2003) used the concept of minority stress to describe the effect of stigma, prejudice and discrimination on the mental health of lesbian, gay and bisexual people; the framework is often discussed for other minorities too, but that paper does not cover them.
+
+[magyarázat] The real limits of a social situation are rarely only an inner matter. This is not your schema but a burden from your environment: the feeling of being "different" is then not necessarily an old misconception, and help is not only about the inner pattern but also about safer, supportive communities.
+
 If chances to connect are truly scarce, small, recurring situations work best: a weekly group, a workshop, a choir, volunteering, a sports club. Regularity matters because familiarity builds slowly, and after a single occasion we rarely feel that we belong somewhere. It's worth deciding in advance how many occasions you'll give it (for example, three) before you make a judgment. The first occasions are almost always more awkward than the real situation will turn out to be.
 
 ## Strengths and blind spots
@@ -119,7 +129,9 @@ If chances to connect are truly scarce, small, recurring situations work best: a
 
 **Introversion.** An introverted person finds social time tiring, but can still feel that they belong. The essence of the schema is the lack of belonging, not how much company you want.
 
-**Loneliness.** Loneliness is the pain of missing relationships. The schema is a more stable conviction that stays with you even in social situations.
+**Loneliness and isolation.** Isolation is the objective lack of relationships (few people, rare meetings), loneliness is the felt lack. They can combine in four ways: few relationships and no sense of lack (for example someone who gladly lives alone); few relationships and a strong sense of lack (for example after moving to a new city); many relationships and no sense of lack; many relationships yet a strong sense of lack (for example feeling like a stranger in a large family or workplace). The schema is a more stable conviction about "I'm different", which stays with you even in social situations.
+
+**Social isolation, abandonment and shame.** The abandonment schema (ysq.ab) says: "I may lose the one I love"; isolation says: "I don't belong to them". The former is fear of losing a relationship, the latter an estrangement that has been there from the start. The defectiveness / shame schema (ysq.ds) is about "I am flawed", isolation about "I am different". All three can be present in one person, so it is worth looking at the results of all schemas together.
 
 **Social anxiety.** There, the main thing is the dread of being judged; here, it's the feeling of being different and on the outside. They often occur together.
 
@@ -191,6 +203,8 @@ His daughter asks:
 > "I don't want to be a burden."
 > "You're not. I miss you."
 
+[magyarázat] The thought "I'm a burden" is common among lonely, grieving people, and if hopelessness joins it, it must be taken seriously. If Gyula were to say that there is no point any more, or that it would be better if he were not here, someone has to be told the same day: the family doctor, the family, or the 116-123 Lelki Elsősegély telephone service; in immediate danger, 112.
+
 In the end Gyula goes to a discussion circle organized for widowed people. At first he says it won't be right for him. By the third session he notices that there he doesn't have to explain himself.
 
 What's worth noticing? A community of "similar" people is sometimes an easier way in than old friends. Loss is not a schema, but withdrawal and the thought "I'm a burden" can steer toward the schema.
@@ -250,6 +264,12 @@ Write down three things in which you're different from your surroundings. Next t
 In easing social isolation, big gestures rarely help. A regular, small connection works better: a weekly appointment, a recurring shared activity, a message that doesn't need a long reply. These lower the threshold for getting started and rebuild the sense of closeness bit by bit.
 
 [kérdés] Who did you last exchange a few sentences with simply because it felt good, not because you had something to sort out, and what would it take for that to happen again this week?
+
+## When to ask for help
+
+Feeling like an outsider is not a problem in itself, and it often passes together with social situations, grief or moving. A professional (family doctor, psychologist, psychotherapist) is needed if weeks of low mood, loss of joy, or changes in sleep or appetite accompany it, if it gets in the way of everyday life (work, study), or if the withdrawal becomes more and more complete. It is especially important to tell someone if the feeling of being a burden to others, and that nobody would notice if you disappeared, comes with hopelessness, or with the thought that you don't want to live, or might hurt yourself. In that case, talk today to someone you trust.
+
+The Lelki Elsősegély telephone service is available on 116-123 around the clock and is free. In immediate danger, call 112. Don't stay alone even if asking for help feels awkward: the feeling of being an outsider can begin to ease precisely with saying it aloud.
 
 ## Literature and limitations {d}
 

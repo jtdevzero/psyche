@@ -25,11 +25,13 @@ Wichtig ist auch, dass die fünf Items zwei verschiedene Phänomene mischen. Das
 
 Die Skala zeigt nicht, ob du jemanden misshandelst oder zu Gewalt neigst. Sie weist nicht auf eine Störung der Impulskontrolle, eine Persönlichkeitsstörung oder irgendeine Diagnose hin, und sie ersetzt kein Instrument, das eigens für Wut entwickelt wurde. In der Selbstauskunft unterschätzen viele ihre Wut, andere überschätzen sie, denn die gesellschaftliche Bewertung von Wut ist stark kulturell geprägt.
 
+Eine wichtige Abgrenzung: Wut ist nicht dasselbe wie Gewalt oder Kontrolle. Wut ist ein Gefühl, das sich aussprechen lässt und aus dem eine Grenze, eine Bitte oder ein Eintreten für dich selbst werden kann; Gewalt und Kontrolle sind es, wenn du die körperliche Unversehrtheit, die Freiheit oder den Entscheidungsspielraum des anderen bedrohst oder einschränkst. Dieser Fragebogen fragt nach Wut, nicht nach Gewalt. Wenn Wut in körperliches Verletzen, Drohungen oder Einschüchterung des anderen umschlägt, braucht es sofort fachliche Hilfe (Hausarzt, Psychologe); bei unmittelbarer Gefahr 112, für seelischen Beistand 116-123.
+
 ## Wie es funktioniert {d}
 
 [modell] Die Logik des Modus ist die folgende. Eine Situation signalisiert, dass dein Bedürfnis nicht beachtet wird oder dass dir Unrecht geschieht. Das innere Kind erlebt das sofort und mit vollem Gewicht: „So kann man mit mir nicht umgehen.“ Die körperliche Reaktion ist schnell: Der Kiefer spannt sich an, der Puls beschleunigt sich, Hitze steigt auf, die Stimme wird lauter. Das Denken verengt sich („immer machen sie das so“), und das Verhalten wird zum Ausbruch oder auch zu verbissenem Schweigen.
 
-Nach dem Ausbruch kommt oft Erleichterung, dann Schuld oder Scham. Das verstärkt häufig der Modus des Strafenden Elternteils: „Siehst du, wie du bist.“ Scham macht verletzbarer, und Verletzbarkeit kann der Boden für neue Wut sein; so schließt sich der Kreis.
+[magyarázat] Nach dem Ausbruch kommt bei vielen Erleichterung, dann Schuldgefühl oder Scham. Der Modus Strafender Elternteil kann das verstärken: „Siehst du, wie du bist.“ Scham kann verletzlicher machen, und Verletzlichkeit kann Grundlage neuer Wut werden; so kann sich der Kreis schließen.
 
 [kutatás] Lobbestael und Kollegen verglichen 2005 sechzehn Personen mit Borderline-Persönlichkeitsstörung, sechzehn mit antisozialer Persönlichkeitsstörung und sechzehn gesunde Teilnehmende mithilfe eines Schemamodus-Fragebogens. In beiden Patientengruppen wurden vier dysfunktionale Modi charakteristisch, darunter das Wütende Kind. Die Stichprobe war klein und klinisch.
 
@@ -97,6 +99,8 @@ Typische Auslöser: als ungerecht empfundene Kritik, Unterbrechung, ein nicht ei
 
 **Freundschaft.** Sie zeigt sich selten offen, eher als Rückzug. Wer lange schluckt, bricht irgendwann plötzlich die Beziehung ab.
 
+**Geschlechter- und Kulturnormen.** Familien und Kulturen vermitteln unterschiedliche Erwartungen daran, wie Wut ausgedrückt wird: Mancherorts gilt ein wütender Mann als „stark“ und eine wütende Frau als „schlecht“, anderswo umgekehrt oder keiner von beiden. Diese Erwartungen können beeinflussen, was du aussprichst und was du hinunterschluckst. Wir nennen hier keine Daten dazu (wir haben keine geprüfte Quelle dafür), deshalb lohnt es sich nur als Frage: Wem war in deinem Umfeld Wut erlaubt und wem nicht?
+
 **Arbeit.** Wegen der Hierarchie und der unausgesprochenen Regeln muss Wut hier oft zurückgehalten werden. Die Folge ist sich anhäufende Anspannung, die sich auf dem Heimweg oder zu Hause entlädt.
 
 **Elternschaft.** Wut auf das eigene Kind kann besonders belastend sein. Die Schuld ist groß, und viele wagen kaum, darüber zu sprechen. Wenn du befürchtest, dass du wegen deiner Wut deinem Kind wehtun könntest, hole dir rechtzeitig Hilfe.
@@ -125,9 +129,11 @@ Typische Auslöser: als ungerecht empfundene Kritik, Unterbrechung, ein nicht ei
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Den Mittelwert teilen wir nach der eigenen Festlegung dieser Seite in fünf Bereiche ein. Diese Grenzen stammen nicht aus der Forschung, spiegeln keine klinische Schwelle wider und sind auch nicht an die Ergebnisse anderer Menschen gebunden.
+Wir teilen den Durchschnitt nach der eigenen Vereinbarung dieser Seite in fünf Bereiche ein (dasselbe siehst du auch auf der Karte). Diese Grenzen stammen nicht aus der Forschung, spiegeln keine klinische Schwelle wider und sind nicht an die Ergebnisse anderer Menschen gebunden.
 
-**Niedrig (unter 3).** In den letzten sechs Monaten hat dich die Wut selten oder nur manchmal überflutet. Es kann sein, dass du wirklich ein ruhiger Mensch bist, aber es ist auch möglich, dass du die Wut unterdrückst, nicht spürst oder eher als Traurigkeit erlebst. Wenn in diesem Fall dein Modus des Unterwürfigen oder des Distanzierten Beschützers hoch ist, lohnt es sich, auch das anzusehen.
+**Sehr niedrig (unter 2).** In den letzten sechs Monaten kam Wut kaum vor. Das kann eine ruhige Natur sein, aber auch, dass du Wut wenig wahrnimmst. Wenn das auch auf dich zutrifft, lohnt es sich zu prüfen, ob du sie als Traurigkeit oder Müdigkeit erlebst.
+
+**Niedrig (zwischen 2 und 3).** Wut hat dich selten oder nur manchmal überkommen. Du kannst wirklich ein ruhiger Mensch sein, aber es ist auch möglich, dass du die Wut unterdrückst oder eher als Traurigkeit erlebst; wenn dir das bekannt vorkommt, schau dir auch den Wert deines Modus Gefügiger Unterwerfer oder Distanzierter Beschützer an.
 
 **Mittel (zwischen 3 und 4).** Sie taucht ab und zu auf, typischerweise in einer als ungerecht empfundenen Situation oder in Zeiten der Erschöpfung. Das ist meist eine alltägliche Erfahrung. Du kannst beobachten, was sie zuverlässig auslöst und was dir hilft, dich zu beruhigen.
 

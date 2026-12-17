@@ -43,6 +43,8 @@ It is worth speaking carefully about the origins of emotional deprivation, becau
 
 [magyarázat] Several processes may stand behind the association at the same time. It is possible that the child consistently experienced that there was no response to their difficult feelings, and so learned to expect less. It is possible that talking about feelings was not customary in the family, while practical care worked. The child’s temperament may also matter: a sensitive child may miss more in the same environment. Later, a prolonged loss, illness, or burnout can also bring back a pattern that was faint before. It is also possible that you do not remember any special background, and your present life provides the explanation.
 
+[magyarázat] Cultural and family norms matter too. Where the message is "we don't talk about feelings in our family", or where different emotional openness is expected of men and women, an unspoken need may be normative, that is, not necessarily a schema. The feeling of lack is real in that case too, it just may have another explanation.
+
 ## Unmet needs and inner conflict
 
 Three basic needs stand behind the schema, and the three are not the same.
@@ -115,6 +117,8 @@ The coping patterns around the schema are not flaws. At one time they were reaso
 
 **Introversion or independence.** If you like being alone and do not miss closeness, the schema is probably not at work. The difference lies in the feeling: an introverted person spends time alone pleasantly, while with emotional deprivation there is a sense of lack alongside the solitude.
 
+**Alexithymia.** If you cannot name what you need because you also find it hard to recognize your feelings, that is not the same as emotional deprivation. Alexithymia is a difficulty in recognizing and naming emotions; with deprivation you know what you miss, but do not expect to get it. The two can occur together, and Fanni's case in the SMI Healthy Adult chapter resembles the former. If you are unsure, a professional can help tell them apart.
+
 **Depression or exhaustion.** During prolonged low mood, sleep problems, or loss of energy, any need for support can seem stronger. In such a case it is worth involving a professional too, because the schema and the mood state cannot be separated by a single questionnaire.
 
 ## Low, medium and high scores {d}
@@ -126,6 +130,8 @@ The scale ranges from 1 to 6. We distinguish three bands: low (below about 2.7),
 **Medium.** Some items apply, others do not. It is common for the pattern to be stronger in one area (for example in the relationship with your parents or in a romantic relationship). It is worth looking at which items you gave high values to, and which relationship you were thinking of while answering.
 
 **High.** Many items describe you. This does not yet mean a flaw in your relationships or a mental illness. It shows that this topic deserves your attention, and that it may be worth talking about with a trusted person or a professional. The questionnaire captures a momentary state: tiredness, a hard period, or the length of the questionnaire can also distort it.
+
+[modell] In the YSQ, in addition to the average, a supplementary indicator is the number and share of 5–6 answers: on the results page you see how many of the nine items you marked as "mostly" or "perfectly" true of you (for example 4 / 9). This is not a cutoff and not a diagnosis, and the local translation is not validated. Two people with the same average can show different profiles: for one a few items are very true, for the other all are moderately true.
 
 ## Cases
 
@@ -160,6 +166,8 @@ Bence picks a single task and writes to his friend:
 > “I can’t on Saturday, but Sunday works.”
 
 Bence notices that he heard the first half-sentence much more strongly than the other time that was offered. After the work together, he writes two things in his journal. He could have managed the shelf on his own. But he enjoyed being able to share, while working, what it feels like to start in a new place. It turned out that behind the practical request he also longed for company.
+
+What is worth noticing? A concrete request with a time attached made it easier to say yes or no, and to accept the alternative that was offered. This is one experience in one relationship, not a rule.
 
 [kérdés] For which task would it be worth asking someone, if efficiency were not the point?
 
@@ -227,6 +235,10 @@ Every evening, note one small thing when someone was attentive to you: a questio
 Write yourself a short letter as if you were writing to a friend who is going through the same sense of lack. What would you say to them? What would you ask of the person standing by them?
 
 *Safety note:* if the letter brings up strong sadness, keep it short, and continue later with a supportive conversation.
+
+## When is it worth seeking help?
+
+See a family doctor or psychologist if loneliness, exhaustion or a feeling of lack has weighed on you for weeks, if recalling a memory of emotional neglect shook you strongly, or if your relationships keep turning out so that nobody really sees you. Schema therapy and other talking therapies can help with this, but you do not have to decide from a single questionnaire whether you need them. If hopelessness or thoughts of self-harm appear, do not stay alone: the Lelki Elsősegély helpline (116-123) can be called free, around the clock; in immediate danger, call 112.
 
 ## Literature and limitations {d}
 

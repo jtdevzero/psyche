@@ -19,7 +19,9 @@ You answer the ten statements on a five-point scale (0 = strongly disagree, 4 = 
 
 The original scale, the Life Orientation Test, was developed by Scheier and Carver in 1985. The revised version was described by Scheier, Carver and Bridges in 1994: based on data from 4,309 people, they found that the link between optimism and depression, and with some forms of coping, remains even when the effects of neuroticism, trait anxiety, the sense of self-mastery and self-esteem are statistically removed. This does not mean that the construct is independent of these, only that it is not identical to them.
 
-[kutatás] In that paper the authors also presented a small modification of the scale, which is today's LOT-R.
+In the paper the authors also presented a small modification of the scale, which is today's LOT-R.
+
+[magyarázat] Dispositional optimism is not the same as denial or naive cheerfulness: it does not mean you do not see risk, but that you generally expect good outcomes. A realistic, cautious attitude and a low score are not the same either; the questionnaire does not separate the two.
 
 The Hungarian statements used here are our own translations; I found no Hungarian validation study for them. The number you get therefore points in a direction, but it is not a measurement.
 
@@ -29,7 +31,7 @@ The Hungarian statements used here are our own translations; I found no Hungaria
 
 [kutatás] An important insight from research with the scale is that optimism and pessimism may not be two ends of the same line. In 2021, Scheier and colleagues reanalyzed data from 61 samples (221,133 people in total): the absence of pessimism was more strongly related to indicators of physical health than the presence of optimism. The size of the associations was small (r about 0.01–0.03).
 
-[magyarázat] That is why it is worth looking separately at whether your score comes from good expectations or from the absence of bad ones. Two low scores can be the same number, but they are not the same experience.
+[magyarázat] That is why it is worth looking separately at whether your score comes from good expectations or from the absence of bad ones. The platform gives only the total, not subscores, so you can do it by hand: the sum of the three statements expressing good expectations (items 1, 4 and 10) is 0–12, and the sum of the reversed points of the three reversed items (3, 7, 9) is also 0–12. The two add up to your total score. The same number can hide different experiences.
 
 ## Where it may come from {d}
 
@@ -38,6 +40,8 @@ Your score does not allow conclusions about its origin, and it is not certain th
 [modell] Your temperament may have tilted toward good outcomes from the start. You may have grown up in an environment where trying was mostly followed by success, or where the adults spoke about the future with enthusiasm rather than anxiety. It is also possible that a difficult period, an illness, a change at work or a loss temporarily lowered your expectations.
 
 [magyarázat] A questionnaire records a single moment. If the result is lower today than it would have been a year ago, that may be an echo of your current situation, not "this is who I am".
+
+[magyarázat] We do not cite twin studies on the heritable tendency toward optimism here, because we have not verified them from a source. What is visible is that the score can change across life stages and situations.
 
 ## Unmet needs and inner conflict
 
@@ -78,6 +82,8 @@ Your expectations come to the foreground most when the outcome is uncertain: a n
 
 *Blind spots.* Self-report does not show how much you actually live according to your expectation. Even with a high score there can be avoidant behavior, and with a low one there can be hard work. The scale also does not distinguish well-founded confidence from unfounded confidence.
 
+[magyarázat] The expression of optimism can differ across cultures and families: in some places loud cheerfulness, elsewhere reserved, modest wording is natural. The same inner expectation can therefore be phrased differently, and the answers to the statements can differ too.
+
 ## Telling it apart
 
 **Mood.** The LOT-R measures a general expectation, not today's mood. You can be fundamentally hopeful even on a bad day.
@@ -92,15 +98,15 @@ Your expectations come to the foreground most when the outcome is uncertain: a n
 
 ## Low, medium and high score {d}
 
-The interface uses three bands, and these are only cut points at 14 and 19; there is no question of a threshold taken from research.
+The interface uses three bands (14 and 19 are the cut points). We treat them as a local convention: we found no published, verified source for the 14 and 19 cut-offs, and the Hungarian translation has no norm table.
 
 **Pessimistic disposition (below 14).** Expecting a bad outcome is more frequent for you. It is worth looking at in which areas you feel this most strongly, and whether it is a defense or experience.
 
-**Moderate optimism (14–18).** You count on both the good and the bad, depending on what is at stake. Most people fall here.
+**Moderate optimism (14–18).** You count on both the good and the bad, depending on what is at stake. The band is the middle part of the scale; we make no claim about its distribution.
 
 **Optimistic disposition (19 or above).** You generally expect a good outcome. It is worth checking whether, alongside the confidence, there is also room left for caution.
 
-The result is a single number. From the six scored items you can see whether good expectations or the absence of bad expectations carries the score.
+The result is a single number. You can split the six scored items by hand (see above) to see whether good expectations or the absence of bad expectations carries the score.
 
 ## Cases
 
@@ -173,7 +179,7 @@ What do we see here? One concrete, near goal brought the expectation back.
 
 ## Exercises
 
-Four small experiments follow; they are not a substitute for therapy. If you find yourself sinking lower during any of them, or the future seems completely hopeless, put it down and tell someone you trust.
+Five small experiments follow; they are for trying out and are not a substitute for therapy. If you find yourself sinking lower during any of them, or the future seems completely hopeless, put it down and tell someone you trust.
 
 ### 1. Three expectations in a week
 
@@ -206,6 +212,14 @@ In the evenings, write down in a single sentence something that worked that day.
 Take on, in a small way, one thing you put off because of the bad expectation.
 
 *Careful:* if the fear is strong, ask for support.
+
+### 5. My best possible future
+
+*Goal:* formulating a picture of the future. *Time:* ten minutes, once a week, for three weeks.
+
+Write down what your life would be like in a year or two if it turned out as well as it possibly could, after you have worked hard for it. [kutatás] This is the "Best Possible Self" exercise; according to a meta-analysis (29 studies, 2,909 participants), compared with control groups it improved well-being and optimism on average, with a small to moderate effect (Carrillo et al., 2019).
+
+*Careful:* let the picture be realistic and attainable, not compulsory enthusiasm. If writing brings despair instead, stop, start with a smaller goal, or talk to someone.
 
 ## When is it worth asking for help?
 

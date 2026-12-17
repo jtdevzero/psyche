@@ -19,6 +19,8 @@ The score shows how familiar the inner "you should do more" voice is to you. It 
 
 The questions ask how strongly you feel that you should always deliver more, how hard it is for you to stop and rest, and how unforgiving you are about your own mistakes. The average gives the result.
 
+Alongside the average, the supplementary indicator is the number of 5–6 answers ("mostly" and "perfectly characteristic") out of the 16 items and their proportion. It is not a threshold and not a new score; it only shows whether the average stands on a few very strong answers or on many moderately strong ones.
+
 The score is not the same as the clinical concept of perfectionism, and it does not measure the quality of your performance. It does not mean obsessive-compulsive disorder or an eating disorder, and it is not a diagnosis. The questionnaire records the inner pressure you feel at the moment, which a period of work or study can change considerably.
 
 ## How it works {d}
@@ -31,7 +33,7 @@ The most important feature of the schema is that the standard can never be met f
 
 [magyarázat] This matters because the schema is not only about performance, but also about what others might see in you and what you must not show.
 
-The standard can also persist in two ways: either the drive is followed by a result, or skipping the drive is followed by an unpleasant feeling, so it is reinforced from both directions.
+[magyarázat] The standard can also persist in two ways: either the drive is followed by a result, or skipping the drive is followed by an unpleasant feeling, so it is reinforced from both directions.
 
 ## Where it may come from {d}
 
@@ -46,6 +48,8 @@ The questionnaire cannot say anything about origin. The following paths are only
 The schema often grows into the personality unnoticed. If you have worked this way since childhood, you experience the high standard not as a rule but as the "normal" state, and you see rest or leniency as weakness. That is why many people notice not the strictness but its consequences first: exhaustion, tension, or the fact that the people around them treat them carefully.
 
 [magyarázat] An important distinction is that the schema does not criticize performance, but the worth tied to the standard. Someone can be perfectly purposeful, precise and effective without being driven by inner compulsion.
+
+[kutatás] According to the meta-analysis of Pilkington and colleagues (2021), covering 33 studies, adult schema scores were associated with the memory of childhood neglect and abuse, but only one of the studies had a longitudinal design. The associations therefore do not prove that an unfavorable childhood causes the schema, and the abstract does not mention the Unrelenting Standards schema separately. The result gives at most a general framework and says nothing about the origin of your own standards.
 
 The paths of standards can mix as well. If you experienced that recognition was tied to achievement, you may later internalize the strictness. If you grew up in a competitive or critical environment, you may feel a mistake to be dangerous. It is also possible that a responsible role model showed a standard that looked like perfection. These are possible explanations, not evidence that this happened to you, and the drive has often brought real results too.
 
@@ -71,11 +75,11 @@ If a physical complaint is lasting or strong, it is always worth showing it to a
 
 Unrelenting standards are almost always tied to an inner voice, which usually watches three things. The first is the mistake: what did not work out, what is still missing. The second is comparison: who did it better, who is moving faster. The third is prediction: what will happen if I let this go now.
 
-This voice is often familiar: it echoes the sentences of a parent, a teacher or a coach. It is not certain that they said it that way, you may have interpreted it that way, but the tone of the voice and the "not enough again" gesture are often a borrowed pattern.
+[modell] This voice is often familiar: it echoes the sentences of a parent, a teacher or a coach. It is not certain that they said it that way, you may have interpreted it that way, but the tone of the voice and the "not enough again" gesture are often a borrowed pattern.
 
 **It is worth observing the structure of the voice.** The critical voice generally generalizes ("always," "never"), commands ("must," "have to") and gets personal ("it is your fault"). If you rephrase the sentence in concrete, factual terms ("the last paragraph was left out, I will add it"), the tension often drops, while the task remains.
 
-**It is worth asking what the voice wants.** Behind the driving voice there is usually protection: it does not want criticism, rejection or failure to reach you. The intention is understandable, but the method demands a high price.
+[magyarázat] **It is worth asking what the voice wants.** Behind the driving voice there is usually protection: it does not want criticism, rejection or failure to reach you. The intention is understandable, but the method demands a high price.
 
 ## Rest and usefulness
 
@@ -179,6 +183,8 @@ The average ranges between 1 and 6; 2.7 and 4.3 are this site's own cutoffs, fol
 
 **High.** The standard often takes control of your days, and it is hard to stop. It is neither a virtue nor a flaw, more a signal: it is worth rethinking the demands.
 
+[magyarázat] Behind the standard there is often a real fear that does not go away by itself.
+
 [kérdés] If you could delete the word "must" from your own sentences for a week, in which situation would the most change? It is also worth thinking about what the change would give you and what you would have to let go of for it, because the standard often hides a real fear, which does not go away by itself.
 
 ## Cases
@@ -236,6 +242,23 @@ The following week Ilona says "that was good" three times, and it is extremely h
 What is worth observing? The recognition (how many times I correct) and the direct question (what should I do?) were the first step. Naming the old habit is easier than replacing it.
 
 [kérdés] Whose performance do you correct most often, and what could you say instead?
+
+### Gergő, 44, father of two
+
+Gergő is the organizer of the circle of friends: for years he has hosted the New Year's Eve dinner, and with him the menu, the music and the table setting are always perfect. By the end of the evening he is exhausted, and the next day he ruminates all day that the soup was a little salty. For years he has not told anyone that he barely sleeps in the days before the dinners.
+
+[példa] With Gergő the standard shows up not at work but in being together with friends and family: hosting has become a duty, and even an evening with friends is a performance.
+
+An old friend takes him aside:
+
+> "I liked the soup. When did you last eat with us in peace?"
+> "I don't know. Maybe never, I always have what is missing on my mind."
+
+This year Gergő tries having everyone bring a dish while he cooks just a simple soup. Halfway through the evening he catches himself sitting down and laughing.
+
+What is worth noticing? The standard here was the form of love and togetherness, so loosening it can work as connection too. The experiment was for one evening; it did not mean giving up hosting.
+
+[kérdés] At which gathering would it be good if you were a guest too?
 
 **What do the three stories show together?** Dóra drives herself, Bence procrastinates, Ilona corrects. For them the standard was once a virtue, which the schema turned into compulsion. It was not abolishing the demands that changed the situation, but a controlled experiment: a free morning, a deadline, one sentence of praise.
 

@@ -19,7 +19,9 @@ In PSYCHE, Abandonment / Instability is the second scale of the 244-item YSQ-L q
 
 [modell] The scale builds on the schema therapy model and brings together two things: the fear of loss and the experience of instability. It follows that it is not the same as attachment anxiety, although the two may overlap a lot. Questionnaires from attachment research (for example the ECR-R) ask about closeness and insecurity in romantic relationships, while the schema questionnaire is broader: it also covers friendships, family and relationships at work.
 
-[kutatás] In the Italian trial of the long version, the clinical and non-clinical groups together numbered more than a thousand people; the scales measured reliably one by one, but the structure of the whole model was confirmed only approximately. We know of no Hungarian validation.
+[kutatás] In the Italian trial of the long version (Saggino et al., 2018), the clinical (148 people) and non-clinical (918 people) groups together numbered more than a thousand; internal reliability was adequate for every schema, but no model confirmed the factor structure convincingly (the hierarchical one was best), and the authors themselves called the results preliminary. We know of no Hungarian validation.
+
+Besides the average you also see on how many items you answered 5 or 6 (on the result page: x / the number of items on the scale). This is a supplementary overview used in schema therapy practice, not a cut-off and not a validated threshold: it shows how many statements ring strongly true, not whether there is a “schema”.
 
 There are three reasons to be careful. It does not diagnose anything, and a high score does not mean a relationship disorder. It does not prove a past event, because your answer reflects how you interpret things today. And it does not predict how your next relationship will turn out. If the people close to you really are unpredictable or hurtful, that is not a question of schema but a characteristic of the relationship, and it deserves separate attention.
 
@@ -114,6 +116,8 @@ All three styles lead into the same trap: in the short run they ease the tension
 **Attachment anxiety (ECR-R).** The attachment anxiety scale asks about closeness in romantic relationships, and its research tradition is much richer. The schema scale is wider and covers more types of relationships. It is not worth comparing the results directly, because they measure different constructs.
 
 **Real unreliability.** It happens that your worry is justified: the other person really does often disappear, promises and does not keep promises, or behaves unpredictably. In that case schema and reality get mixed up, and whether you should pay attention does not depend on the scale score. A good question: if a friend of yours told you the same thing, what would you think about the relationship? The answer may help separate what comes from the present situation and what comes from the old expectation.
+
+**Break-up, grief and other fears.** The pain of a break-up or of grief is a natural reaction, not a schema: with the Abandonment schema the expectation of loss has been present for a long time and comes up in a new relationship too. The schema is not a personality-disorder screen, and the scale does not name any disorder. Some of the items also ask about fear of death and of losing someone to death; that is a separate topic, and if the fear connected to death takes over, it is worth talking to a professional.
 
 **Anxiety disorders, mood state.** If the fear is general, not only showing up in relationships, or if it is accompanied by sleep problems or low mood, professional help is warranted, because a questionnaire cannot separate the schema from your current state.
 
@@ -231,6 +235,18 @@ Write down the occasions when someone returned after a pause: wrote back, called
 Think of a concrete, achievable request for someone close to you ("let me know if you'll be home later", "tell me when I can call you"). If it feels safe, say it, then write down what they answered and what you felt.
 
 *Be careful:* if the other person answers in a hurtful or mocking way, that says a lot about the relationship. You do not have to try again, and you can ask for help.
+
+### 5. Being alone in small steps
+
+*Goal:* to experience that being alone is bearable. *Time needed:* ten minutes, twice a week, for four weeks.
+
+Choose a usual time when you are alone, and spend ten minutes without writing to anyone. Afterwards note the tension on a 0–10 scale. If it goes well, you can gradually lengthen it.
+
+*Be careful:* if being alone brings hopelessness, panic or a self-harm thought, stop at once and call someone; this exercise is not meant for such a state.
+
+## When is it worth asking for help?
+
+Ask for help if the fear of abandonment has dominated your days for months, if watching, checking or demanding explanations is poisoning your relationships, if after a break-up you cannot sleep, eat or work for a long time, or if in your relationship you experience humiliation, threats or control. A first step can be the family doctor, a psychologist, a psychotherapist or a relationship counsellor. If a self-harm thought or hopelessness appears, the Emotional First Aid Telephone Service (Hungary) can be called around the clock on 116-123; in immediate danger call 112. In an abusive relationship, victim-support and anti-abuse services can also help; look up their contact details on the official national service's website.
 
 ## Literature and limits {d}
 

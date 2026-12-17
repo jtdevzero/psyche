@@ -82,10 +82,10 @@ function attachmentStyle(anx,avd){
   return'fearful';
 }
 const STYLES={
-  secure:{name:'Biztonságos (Secure)',color:'#065f46',short:'Alacsony szorongás + alacsony elkerülés',long:`<p><strong>A stabilitás profilja.</strong> Képes vagy megnyílni, függeni, és megtartani az önállóságodat is. A partner távolléte, konfliktus, csend nem sodor ki — a belső "biztonsági bázis" működik. Külföldi felnőtt mintákban nagyjából 55-60%.</p>`},
-  preoccupied:{name:'Belefeledkező / szorongó (Preoccupied)',color:'#1e3a8a',short:'Magas szorongás + alacsony elkerülés',long:`<p><strong>A megközelítési profil.</strong> Mélyen érzelmi, könnyen megnyíló — de folyamatosan monitoros: "miért nem ír vissza", "már nem szeret". A kapcsolat hőmérője folyamatosan mérésre van kapcsolva. Fárasztó. Külföldi felnőtt mintákban nagyjából 15-20%.</p>`},
-  dismissive:{name:'Elkerülő / elutasító (Dismissive-Avoidant)',color:'#b8912e',short:'Alacsony szorongás + magas elkerülés',long:`<p><strong>A távolítási profil.</strong> Önállóság magasra értékelve. A közeli megnyílás nehezen viselhető — a rendszer a közelség növekedésére deaktivációval reagál. "Egyedül boldogulok". A kapcsolat mélyülésével nő a menekülési vágy. Külföldi felnőtt mintákban nagyjából 20-25%.</p>`},
-  fearful:{name:'Rettegő / dezorganizált (Fearful-Avoidant)',color:'#7c2d3c',short:'Magas szorongás + magas elkerülés',long:`<p><strong>A legkomplexebb profil.</strong> Két ellentétes vágy: erős szükséglet a közelségre ÉS erős menekülési késztetés attól. Közelítés-menekülés (approach-avoidance) feszültség. Sok esetben korai, nehéz kötődési tapasztalatokkal hozzák összefüggésbe, de a pontszám önmagában ezt nem mutatja meg. Külföldi felnőtt mintákban nagyjából 7-10%.</p>`}
+  secure:{name:'Biztonságos (Secure)',color:'#065f46',short:'Alacsony szorongás + alacsony elkerülés',long:`<p><strong>A stabilitás profilja.</strong> Képes vagy megnyílni, függeni, és megtartani az önállóságodat is. A partner távolléte, konfliktus, csend nem sodor ki — a belső "biztonsági bázis" működik.</p>`},
+  preoccupied:{name:'Belefeledkező / szorongó (Preoccupied)',color:'#1e3a8a',short:'Magas szorongás + alacsony elkerülés',long:`<p><strong>A megközelítési profil.</strong> Mélyen érzelmi, könnyen megnyíló — de folyamatosan monitoros: "miért nem ír vissza", "már nem szeret". A kapcsolat hőmérője folyamatosan mérésre van kapcsolva. Fárasztó.</p>`},
+  dismissive:{name:'Elkerülő / elutasító (Dismissive-Avoidant)',color:'#b8912e',short:'Alacsony szorongás + magas elkerülés',long:`<p><strong>A távolítási profil.</strong> Önállóság magasra értékelve. A közeli megnyílás nehezen viselhető — a rendszer a közelség növekedésére deaktivációval reagál. "Egyedül boldogulok". A kapcsolat mélyülésével nő a menekülési vágy.</p>`},
+  fearful:{name:'Rettegő / dezorganizált (Fearful-Avoidant)',color:'#7c2d3c',short:'Magas szorongás + magas elkerülés',long:`<p><strong>A legkomplexebb profil.</strong> Két ellentétes vágy: erős szükséglet a közelségre ÉS erős menekülési késztetés attól. Közelítés-menekülés (approach-avoidance) feszültség. Sok esetben korai, nehéz kötődési tapasztalatokkal hozzák összefüggésbe, de a pontszám önmagában ezt nem mutatja meg.</p>`}
 };
 function __run(){
   const scores = {anx:scoreScale('anx'), avd:scoreScale('avd')};
@@ -215,9 +215,9 @@ function scoreItem(item){const raw=responses[item.n];if(raw==null)return null;re
 function scoreTotal(){return ITEMS.reduce((sum,it)=>sum+scoreItem(it),0);}
 function scoreSub(id){return ITEMS.filter(it=>it.sub===id).reduce((sum,it)=>sum+scoreItem(it),0);}
 function totalBand(score){
-  if(score<=51)return{key:'none',label:'Nincs alexitímia',color:'#065f46',desc:'A tipikus tartomány — érzelmi hozzáférés általában elérhető'};
-  if(score<=60)return{key:'possible',label:'Lehetséges alexitímia',color:'#b8912e',desc:'Határ menti tartomány — vannak érzelmi hozzáférési nehézségek'};
-  return{key:'yes',label:'Alexitímia',color:'#7c2d3c',desc:'Klinikai küszöb felett — jelentős érzelmi szótár-nehézség'};
+  if(score<=51)return{key:'none',label:'Alacsonyabb tartomány',color:'#065f46',desc:'Az érzelmek felismerése és megnevezése általában könnyen megy — helyi olvasási sáv, nem diagnózis'};
+  if(score<=60)return{key:'possible',label:'Átmeneti tartomány',color:'#b8912e',desc:'Helyzettől függően nehezebb lehet az érzelmek felismerése és megnevezése — helyi olvasási sáv, nem diagnózis'};
+  return{key:'yes',label:'Magasabb tartomány',color:'#7c2d3c',desc:'Gyakoribb nehézség az érzelmek felismerésében és megnevezésében — a 61-es határ a szakirodalomban használt érték, a helyi fordítás nem validált; nem diagnózis'};
 }
 function subBand(id, score){
   const cutoffs={DIF:{high:18,max:35},DDF:{high:13,max:25},EOT:{high:23,max:40}};

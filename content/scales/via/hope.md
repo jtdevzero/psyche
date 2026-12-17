@@ -5,7 +5,7 @@ instrument: via
 tier: B
 status: mintafejezet
 review: nincs
-sources: [rasmussen2009, katsimigos2021, soria2023]
+sources: [rasmussen2009, katsimigos2021, soria2023, snyder1991]
 related: [via.gratitude, via.zest, via.perseverance, via.spirituality, swls.total]
 updated: 2026-12-15
 ---
@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] November közepe, a negyedik hete tart a köd, a számlák egy kupacban a polcon, a főnököd pedig még mindig nem válaszolt. Mégis van valami, ami miatt reggel fölkelsz, és nem csak azért, mert muszáj: egy halvány elképzelés arról, hogy a tavasz másmilyen lesz. A remény ennek a nehezen megfogható, de működő bizonyosságnak a neve.
 
-[modell] A VIA szerint a remény a transzcendencia erénycsoport tagja, a jövő felé fordulás erőssége. Az itteni három tétel azt firtatja, hiszel-e abban, hogy jó dolgok történnek majd, optimista vagy-e a jövődet illetően, és nehéz helyzetben is látsz-e fényt. Ezek a tételek inkább optimizmust fognak meg, mint tervszerű célkövetést. Az összeg 3 és 15 között mozog.
+[modell] A VIA-rendszer (Peterson és Seligman, 2004; ez a könyv nem szerepel a forrásjegyzékben, tartalmát nem ellenőriztük) szerint a remény a transzcendencia erénycsoport tagja, a jövő felé fordulás erőssége. Az itteni három tétel azt firtatja, hiszel-e abban, hogy jó dolgok történnek majd, optimista vagy-e a jövődet illetően, és nehéz helyzetben is látsz-e fényt. Ezek a tételek inkább optimizmust fognak meg, mint tervszerű célkövetést. Az összeg 3 és 15 között mozog.
 
 [magyarázat] A magas érték nem naivitás, az alacsony nem reménytelenség. Lehet, hogy most egyszerűen nehéz szakaszban vagy.
 
@@ -22,27 +22,27 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A reményt három kijelentés méri egy ötfokú skálán, ahol az 1 a „egyáltalán nem rám jellemző”, az 5 a „nagyon rám jellemző”. Fordított kérdés nincs. Mivel a készlet saját, rövidített összeállítás, nem tekinthető a hivatalos VIA-IS megfelelőjének; magyar validációját nem találtam.
+A reményt három kijelentés méri egy ötfokú skálán, ahol az 1 az „egyáltalán nem jellemző”, az 5 a „nagyon jellemző” (a közbülső feliratok: inkább nem, néha, gyakran). Fordított kérdés nincs. Mivel a készlet saját, rövidített összeállítás, nem tekinthető a hivatalos VIA-IS megfelelőjének; magyar validációját nem találtam.
 
-Amit a tételek tényleg kérdeznek, az jó eseményekbe vetett hit, optimizmus és a „fény” meglátása. Amit nem: konkrét célokat, azok eléréséhez vezető útvonalakat, és azt sem, hogy a bizakodásod reális-e. A reménynek van olyan elméleti változata is, amely a célokat, az utakat és az akaraterőt külön vizsgálja; ezt a három tétel nem fedi le [modell].
+Amit a tételek tényleg kérdeznek, az jó eseményekbe vetett hit, optimizmus és a „fény” meglátása. Amit nem: konkrét célokat, azok eléréséhez vezető útvonalakat, és azt sem, hogy a bizakodásod reális-e. [modell] A reménynek van olyan ismert elméleti változata is, amely a célokat, az utakat (hogyan érhetők el) és az akaraterőt (a kitartó szándékot) külön vizsgálja: Snyder és munkatársai (1991) ilyen skálát fejlesztettek ki és validáltak. A három itteni tétel ezt nem fedi le, inkább az általános optimizmust fogja meg.
 
 Az érték nem előrejelzés, és a hangulati állapotodról sem árul el sokat. A 9 és a 10 között nincs érdemi különbség, hiszen egyetlen válasz is elmozdítja az összeget. A felosztás itt kitalált kényelmi rend, nem publikált norma.
 
 ## Hogyan működik {d}
 
-[modell] A remény működésének egyszerű képe: a jövőről alkotott várakozás meghatározza, mennyi energiát fektetsz be egy nehéz helyzetbe. Aki hisz a jó végkimenetben, tovább próbálkozik, korábban kér segítséget, és kevésbé adja fel; aki nem hisz, hamarabb visszahúzódik, ami valóban ront a kilátásokon. Így a várakozás önbeteljesítővé válhat mindkét irányban.
+[modell] A remény működésének egyszerű képe: a jövőről alkotott várakozás meghatározza, mennyi energiát fektetsz be egy nehéz helyzetbe. Az elmélet szerint aki hisz a jó végkimenetben, tovább próbálkozik, korábban kér segítséget, és kevésbé adja fel; aki nem hisz, hamarabb visszahúzódhat, ami valóban ronthat a kilátásokon. Így a várakozás önbeteljesítővé válhat mindkét irányban. Ez magyarázó modell, nem mért tény rólad.
 
 [kutatás] Rasmussen és munkatársai (2009) 83 vizsgálat, 108 hatásméret metaanalízisében az optimizmus és a fizikai egészség kapcsolatának átlagos hatásmérete 0,17 volt; a hatás a szubjektív egészségmutatóknál nagyobbnak adódott, mint az objektíveknél, és az optimizmus az egészségkimenetek (köztük a mortalitás, szív- és érrendszeri, daganatos kimenetelek) szignifikáns előrejelzője volt.
 
 [kutatás] Katsimigos és munkatársai (2021) krónikus fájdalomról szóló szisztematikus áttekintése mindössze három cikket talált, amely a reményt kifejezetten mérte; arra jutottak, hogy a remény pozitív hatással lehet a krónikus fájdalmat átélőkre, de az irodalomban hiány van.
 
-[magyarázat] A kapcsolat kis-közepes, és nem ok-okozati bizonyíték: az optimizmus és az egészség együtt járhat egyéb tényezők miatt is. A remény nem pótolja a kezelést.
+[magyarázat] A kapcsolat kicsi (az átlagos hatásméret 0,17), és nem ok-okozati bizonyíték: az optimizmus és az egészség együtt járhat egyéb tényezők miatt is. A remény nem pótolja a kezelést.
 
 ## Honnan alakulhat ki {d}
 
-Nem tudható, honnan jön a te bizakodásod vagy annak hiánya. Négy ösvényt vázolok, ezek keveredhetnek, és lehet, hogy egyik sem a tiéd.
+Nem tudható, honnan jön a te bizakodásod vagy annak hiánya. Négy lehetséges útvonalat írok le, ezek keveredhetnek, és lehet, hogy egyik sem a tiéd.
 
-[magyarázat] Egyik út a megbízható tapasztalat: ha a nehéz időszakokra jó kimenet következett, a jövőbe vetett hit megalapozottabb. Másik a környezet mintája: a bizakodó szülők, tanárok, közösségek beszéde. Harmadik a temperamentum: van, aki alkatilag derűlátóbb. Negyedik a megküzdési élmény: ha egyszer sikerült kijutnod egy nehéz helyzetből, a következőnél ez hivatkozási pont.
+[modell] Egyik út a megbízható tapasztalat: ha a nehéz időszakokra jó kimenet következett, a jövőbe vetett hit megalapozottabb. Másik a környezet mintája: a bizakodó szülők, tanárok, közösségek beszéde. Harmadik a temperamentum: van, aki alkatilag derűlátóbb. Negyedik a megküzdési élmény: ha egyszer sikerült kijutnod egy nehéz helyzetből, a következőnél ez hivatkozási pont.
 
 [magyarázat] Alacsony reménynél is több út lehetséges: ismétlődő csalódások, kiszámíthatatlan környezet, tartós terhelés, lehangoltság. Ezek nem kudarcok, érthető következmények, és változhatnak.
 
@@ -79,13 +79,13 @@ A fenntartó kör építő változata: remény – kis lépés – kis siker –
 
 **Barátság.** A barát reménye néha kölcsönadható: nehéz napokon a másik hite is segít.
 
-**Egészség.** Betegségben a remény a kezelés mellé társulhat. Nem hitelesíti az eredményt, és hiánya nem személyes kudarc.
+**Egészség.** Betegségben a remény a kezelés mellé társulhat. A remény nem garantálja a gyógyulást, és hiánya nem személyes kudarc.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki reménykedik, kitartóbb, nyugodtabban viseli a bizonytalanságot, és mások számára is támaszt adhat.
+*Erősségek.* A remény kitartásra ösztönözhet, segíthet a bizonytalanság elviselésében, és mások számára is támaszt adhat; ez általános feltevés, nem a te mért tulajdonságod.
 
-*Vakfoltok.* A túl optimista beállítódás elfedheti a valós kockázatokat, és szükségtelen halogatáshoz vezethet („majd magától megoldódik”). Ez [modell]: óvatosan értelmezd. A remény nem helyettesíti a tervet.
+*Vakfoltok.* A túl optimista beállítódás elfedheti a valós kockázatokat, és szükségtelen halogatáshoz vezethet („majd magától megoldódik”). Ez feltevés, óvatosan értelmezd. A remény nem helyettesíti a tervet.
 
 ## Megkülönböztetés
 
@@ -103,9 +103,9 @@ A fenntartó kör építő változata: remény – kis lépés – kis siker –
 
 A pontszám 3 és 15 között alakul; a sávokat a felület kényelmi okból választotta.
 
-**3–6.** A jövőbe vetett bizalom most halvány. Ez lehet átmeneti állapot, nehéz időszak vagy mélyebb lehangoltság nyoma. Ha az életed hosszabb ideje reménytelennek tűnik, érdemes szakemberrel beszélni.
+**3–6.** A jövőbe vetett bizalom most halvány. Ez lehet átmeneti állapot, nehéz időszak vagy mélyebb lehangoltság nyoma. Ha az életed hosszabb ideje reménytelennek tűnik, érdemes szakemberrel beszélni. Ha a reménytelenséghez az a gondolat is társul, hogy nem érdemes élni, ne várj: olvasd el a „Mikor érdemes segítséget kérni?” részt, és hívd a 116-123-at (Lelki Elsősegély), közvetlen veszélyben a 112-t.
 
-**7–10.** A bizakodás van, de ingadozik. Sok embernél ez a reális, óvatos tartomány.
+**7–10.** A bizakodás van, de ingadozik. Erre a skálára nincs hazai viszonyítási adat, ezért nem tudjuk megmondani, mennyire gyakori ez a tartomány; a felosztás csak helyi.
 
 **11–15.** A remény erős. Érdemes ellenőrizni, hogy mellette konkrét lépések is vannak-e.
 
@@ -128,7 +128,7 @@ Lilla tíz állásra jelentkezett, mindegyikre elutasítást kapott. A skálán 
 
 Lilla ezt gyakorolja egy barátjával. A következő interjú nem hoz állást, de kevésbé rázza meg.
 
-Mit érdemes megfigyelni? A remény itt egy konkrét, javítható pontba kapaszkodott.
+A remény itt egy konkrét, javítható pontba kapaszkodott.
 
 [kérdés] Mi az a kis dolog, amit most meg tudsz változtatni?
 
@@ -143,9 +143,9 @@ Béla derűs ember: „minden rendben lesz”. A skálán 14 pontot kapott, a fe
 > „Béla, ez már fél éve ott van.”
 > „Jó, felhívom.”
 
-Béla felhív, és kiderül, hogy van részletfizetési lehetőség. A remény és a lépés együtt működött.
+Béla felhív, és kiderül, hogy van részletfizetési lehetőség. A remény és a lépés együtt működött. Ha az adósság nagyobb, és nem derül ki a kiút, a családsegítő szolgálat vagy a bank ügyfélszolgálata tájékoztathat a rendezési lehetőségekről, ezek elérhetőségét hivatalos forrásból érdemes ellenőrizni.
 
-Mit érdemes megfigyelni? A magas pontszám akkor segít, ha a cselekvés követi.
+A magas pontszám akkor segít, ha a cselekvés követi.
 
 [kérdés] Melyik dologra mondod, hogy „majd lesz valahogy”?
 
@@ -161,11 +161,11 @@ Erika tavaly súlyos műtéten esett át. A pontszáma 8, és úgy érzi, a rem�
 
 Erika számára a kapcsolat tartja a jövőképet.
 
-Mit érdemes megfigyelni? A remény társas is lehet.
+A remény társas is lehet.
 
 [kérdés] Kinek a hite segít neked, amikor a tiéd fogy?
 
-**Összekötő gondolat.** A remény megtanulható (Lilla), mellé cselekvés kell (Béla), és olykor másoktól kölcsönözhető (Erika).
+**Összekötő gondolat.** A remény egy-egy konkrét, javítható pontba kapaszkodhat (Lilla), mellé cselekvés kell (Béla), és olykor másoktól kölcsönözhető (Erika).
 
 ## Kommunikációs példák
 
@@ -212,11 +212,11 @@ Kérdezd meg valakitől, mit gondol, mi fog jól alakulni nálad.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha hetek óta semmi sem látszik jobbnak, eltűnt az öröm, megváltozott az alvásod vagy az étvágyad, vagy elszigetelődtél, beszélj háziorvossal vagy pszichológussal. Ha felmerül benned, hogy véget vess az életednek, ne maradj magadra: a 116-123 a Lelki Elsősegély száma, életveszélyben pedig a 112 hívható.
+Ha hetek óta semmi sem látszik jobbnak, eltűnt az öröm, megváltozott az alvásod vagy az étvágyad, vagy elszigetelődtél, beszélj háziorvossal vagy pszichológussal. A reménytelenség (nem látom, hogy valaha jobb lesz) és az öngyilkossági gondolat nem ugyanaz, de a kettő összefügghet. Ha az a gondolat jelenik meg, hogy nem érdemes élni, vagy bántani akarod magad, azonnal kérj segítséget, és ne maradj egyedül ezzel: a 116-123 a Lelki Elsősegély Telefonszolgálat száma, életveszélyben pedig a 112 hívható. Ha hetek óta tart a reménytelenség, vagy a mindennapi életedet is akadályozza, ne várd meg a krízist: háziorvoshoz vagy pszichológushoz fordulhatsz.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: az optimizmus és a fizikai egészség metaanalízise (Rasmussen és mtsai, 2009), a remény és krónikus fájdalom áttekintése (Katsimigos és mtsai, 2021, három cikk), valamint a karaktererősségek és életelégedettség kapcsolata mellrákos nőknél (Soria-Reyes és mtsai, 2023, 117 fő).
+[kutatás] Források: a remény mérésének elméleti háttere (Snyder és mtsai, 1991), az optimizmus és a fizikai egészség metaanalízise (Rasmussen és mtsai, 2009), a remény és krónikus fájdalom áttekintése (Katsimigos és mtsai, 2021, három cikk), valamint a karaktererősségek és életelégedettség kapcsolata mellrákos nőknél (Soria-Reyes és mtsai, 2023, 117 fő).
 
 [magyarázat] Ezek a vizsgálatok az optimizmusra, kórházi és betegmintákra vonatkoznak, és nem a helyi háromtételes skálára; az eredmények csoportszintűek, korrelációsak.
 

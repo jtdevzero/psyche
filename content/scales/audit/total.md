@@ -24,17 +24,21 @@ updated: 2026-12-15
 
 A tíz tétel három témát jár körül: a fogyasztás gyakoriságát és mennyiségét, a kontroll elvesztésének jeleit, és az ivás következményeit, például bűntudatot, emlékezetkiesést, sérülést vagy mások aggodalmát. A legtöbb válasz 0–4 pontot ér, az utolsó két kérdésnél 0, 2 vagy 4.
 
-Az AUDIT-ot a WHO többországos együttműködésében fejlesztették ki. Saunders és munkatársai szerint 1888, háziorvosi rendelőkben megjelent ember adatai alapján választották ki a kérdéseket; azoknak, akiknél ártalmas vagy kockázatos alkoholhasználatot állapítottak meg, 92%-ának volt 8 vagy több pontja, a kockázatmentes fogyasztóknak pedig 94%-ának 8-nál kevesebb. Reinert és Allen áttekintése szerint a kérdőív jól működik szűrésre, de a kockázatos ivás és nőknél az ártalmas használat felismeréséhez az eredetileg javasolt 8 pontos határt alacsonyabbra kellene venni.
+Az AUDIT-ot a WHO többországos együttműködésében fejlesztették ki. Saunders és munkatársai szerint 1888, háziorvosi rendelőkben megjelent ember adatai alapján választották ki a kérdéseket; azoknak, akiknél ártalmas vagy kockázatos alkoholhasználatot állapítottak meg, 92%-ának volt 8 vagy több pontja, a kockázatmentes fogyasztóknak pedig 94%-ának 8-nál kevesebb. Reinert és Allen áttekintése szerint a kérdőív jól működik szűrésre, de a kockázatos ivás felismeréséhez, valamint a függőség vagy (nőknél) az ártalmas használat azonosításához az eredetileg javasolt 8 pontos határt alacsonyabbra kellene venni.
+
+A „standard ital” ebben a kérdőívben körülbelül 10 gramm tiszta alkoholt jelent: nagyjából 2,5 dl sört, 1 dl bort vagy 3 cl töményet. Egy korsó (5 dl) sör ezért kb. két ital. Ha sokféle méretű pohárból iszol, érdemes ezzel az átváltással számolni, különben könnyen alulbecsülöd a mennyiséget.
+
+A tíz tétel három alskálát ad. A Fogyasztás (0–12) az ivás gyakoriságát, a szokásos mennyiséget és a hat vagy több italos alkalmak gyakoriságát, a Kontroll elvesztése (0–12) az abbahagyás nehézségét, az ivás miatt elmaradt teendőket és a reggeli „felébresztő” italt, a Következmények (0–16) a bűntudatot, az emlékezetkiesést, a sérülést és mások aggodalmát tükrözi. Az összeggel együtt olvasd őket: ugyanaz a 9 pont jelenthet sok fogyasztást következmények nélkül, vagy kevesebb fogyasztást sok nehézséggel, és ez más teendőt kíván.
 
 A magyar szöveg helyi fordítás, a validációját nem találtam. A WHO kézikönyvében publikált sávok (0–7, 8–15, 16–19, 20 fölött) csak ezzel a megjegyzéssel kerülnek ide. Az AUDIT nem diagnosztizál: a „függőség” szó az összegző címkékben csak lehetőségre utal, és a tényleges megállapítást szakember teszi meg interjúval.
 
 ## Hogyan működik {d}
 
-[modell] Az alkoholhasználat jellemzően fokozatosan formálódik. Először a fogyasztás nő vagy gyakoribbá válik, utána a szokás kontrollja lazul, majd megjelennek a következmények. A pontszám ezeknek a lépcsőfokoknak az összegzése, ezért érdemes megnézni, melyik részből jön a legtöbb pont.
+[modell] Sok embernél az alkoholhasználat fokozatosan formálódik: a fogyasztás nő vagy gyakoribbá válik, a szokás kontrollja lazul, majd megjelennek a következmények. Többféle lefutás lehetséges, van, akinél a következmény előbb jön, mint a mennyiség. A pontszám ezeknek a részeknek az összegzése, ezért érdemes megnézni, melyik alskálából jön a legtöbb pont.
 
 Egy ismerős kör: feszültség vagy fáradtság, ivás, átmeneti megkönnyebbülés, másnap rosszabb alvás és hangulat, ismét feszültség. A megkönnyebbülés tanítja a szokást, a következmény pedig a következő körhöz ad okot.
 
-[kutatás] Kashdan és munkatársai tapasztalatmintavételes vizsgálata szerint az érzelmek pontos megkülönböztetése védőfaktor lehet a túlzott fogyasztás ellen. Kotov és munkatársai metaanalízise a személyiségvonások és a szerhasználati zavarok közötti kapcsolatot vizsgálta.
+[kutatás] Kashdan és munkatársai tapasztalatmintavételes vizsgálatában, amelyben 106 kiskorú, társasági ivó vett részt, azoknál, akik erős negatív érzelmeket éltek át, kevesebb alkoholfogyasztással járt együtt, ha jobban meg tudták nevezni az érzelmeiket. Ez arra utal, hogy az érzelmek pontos megkülönböztetése védőfaktor lehet, de a minta fiatal és nem klinikai, ezért felnőttekre nem általánosítható egyszerűen. Kotov és munkatársai metaanalízise a személyiségvonások és a szerhasználati zavarok közötti kapcsolatot vizsgálta.
 
 [magyarázat] Mindez csoportszintű összefüggés. Nem következik belőle, hogy az érzelmi nehézség okozza az ivást, vagy fordítva.
 
@@ -66,13 +70,13 @@ Ezek a mondatok sokszor részben igazak, ezért is meggyőzőek. Ha viszont azt 
 
 Gyakori kiváltó helyzetek: munkahelyi stressz, társasági események, magány, konfliktus a kapcsolatban, rossz alvás, unalom, ünnepek. A fenntartó körök közé tartozik a másnapos szégyen, amely újabb ivásra ösztönözhet, és a tagadás, amely késlelteti a segítségkérést.
 
-[modell] A sématerápiás nyelv háromféle alapválaszt különböztet meg. Behódolsz („ez már ilyen”), kerülsz (az érzést itallal tompítod), vagy túlkompenzálsz (szigorú önuralom, aztán egy kiborulás). Mindegyik a pillanatnyi könnyebbséget szolgálja.
+[modell] Szerkesztői analógia a sématerápia megküzdési nyelvéből: az ivás leggyakrabban kerülésként értelmezhető, vagyis az érzést itallal tompítod. Előfordul, hogy valaki beletörődik („ez már ilyen”), vagy szigorú önuralommal próbálkozik, amit egy kiborulás követ. Mindegyik a pillanatnyi könnyebbséget szolgálja.
 
 ## Életterületek
 
 **Munka.** A teljesítmény, a pontosság és a másnapi állapot romolhat; az üzleti élet ivós kultúrája ezt el is fedheti.
 
-**Kapcsolatok.** A hozzátartozók gyakran korán észreveszik, mielőtt te kimondanád. Az aggodalom nem vád, hanem jelzés.
+**Kapcsolatok.** Előfordul, hogy a hozzátartozók korábban észreveszik, mint ahogy te kimondanád. Az aggodalom nem vád, hanem jelzés.
 
 **Egészség.** Az alvás, a máj, a vérnyomás, a gyomor és a hangulat egyaránt érintett lehet. Ezt orvos tudja felmérni.
 
@@ -100,6 +104,8 @@ A WHO kézikönyvében publikált sávok az alábbiak, a magyar fordítás nincs
 
 **0–7: alacsony kockázat.** A kérdőív szerint a mintád alacsony kockázatú zónába esik. Ez nem azt jelenti, hogy mindenkinek ugyanaz a biztonságos szint.
 
+[magyarázat] Az alacsony zóna nem „szabad” zóna bizonyos helyzetekben: terhesség alatt, bizonyos gyógyszerek szedésekor, vezetés előtt, idősebb korban vagy meglévő betegségnél az alkohol más mérlegelést kíván, és a pontszám ezt nem mutatja meg. Erről a háziorvosod vagy a kezelőorvosod személyre szabottan tud mondani; a fejezet általános szöveg, nem ad mennyiségi ajánlást.
+
 **8–15: kockázatos használat.** Érdemes átgondolni a szokásaidat, megnézni, melyik alrészben szereztél pontot, és szükség esetén beszélni a háziorvosoddal.
 
 **16–19: ártalmas használat.** Már következmények is megjelenhetnek. Ajánlott szakemberrel egyeztetni.
@@ -114,7 +120,7 @@ A három szereplő kitalált, más-más helyzetben élnek. A tied ettől eltérh
 
 ### Zsolt, 45 éves, értékesítési vezető
 
-Zsolt munkája sok vacsorával és találkozóval jár. Az AUDIT-on 9 pontot kapott, főleg a fogyasztási részből. Másnaponként nem érzi magát kikészültnek, de az ébredéseit egyre fáradtabbnak éli meg.
+Zsolt munkája sok vacsorával és találkozóval jár. Az AUDIT-on 9 pontot kapott, főleg a fogyasztási részből. Reggelente nem érzi magát kikészültnek, de az ébredéseit egyre fáradtabbnak éli meg.
 
 [példa] A pontszám jórészt a gyakoriságból jön, a következmények kevésbé jelennek meg.
 
@@ -124,7 +130,7 @@ Zsolt munkája sok vacsorával és találkozóval jár. Az AUDIT-on 9 pontot kap
 
 Zsolt egy hétig jegyzi, mikor és miért iszik, és meglepődik, mennyi automatizmus van benne.
 
-Mi látszik ebből? A szokás először a megfigyelésben válik láthatóvá.
+A szokás először a megfigyelésben válik láthatóvá.
 
 [kérdés] Mikor iszol úgy, hogy eszedbe sem jut megkérdezni, kell-e?
 
@@ -140,13 +146,13 @@ Kata hétvégenként iszik, és volt, hogy nem emlékezett az este végére. 14 
 
 Kata elmegy a háziorvosához, és megbeszéli a hétvégi szokásait. Az orvos is segít megtervezni a következő időszakot.
 
-Mi látszik ebből? Az emlékezetkiesés önmagában jelzés, amely megérdemli a komoly figyelmet.
+Az emlékezetkiesés önmagában jelzés, amely megérdemli a komoly figyelmet. Mit érdemes megfigyelni? Hogy az este vége mennyire követhető.
 
 [kérdés] Kinek mondanád el nyugodtan, amit eddig csak viccesen meséltél?
 
-### Ferenc, 67 éves, nyugdíjas műszerész
+### Tibor, 67 éves, nyugdíjas műszerész
 
-Ferenc felesége halála óta naponta iszik. Az eredménye 22 pont. Nem akarja, hogy a lánya tudja.
+Tibor felesége halála óta naponta iszik. Az eredménye 22 pont. Nem akarja, hogy a lánya tudja.
 
 [példa] A magas pontszám és a gyász együtt szakmai segítséget indokol.
 
@@ -154,9 +160,9 @@ Ferenc felesége halála óta naponta iszik. Az eredménye 22 pont. Nem akarja, 
 > „Nem kell. Jól vagyok.”
 > „Elkísérnélek a doktorhoz, ha szeretnéd.”
 
-Ferenc végül együtt megy a lányával a háziorvoshoz. Az orvos felvilágosítja az elvonás kockázatáról és addiktológiai segítséget ajánl.
+Tibor végül együtt megy a lányával a háziorvoshoz. Az orvos felvilágosítja az elvonás kockázatáról és addiktológiai segítséget ajánl.
 
-Mi látszik ebből? A magas szám és a gyász együtt nem szégyen, hanem jel, hogy segítség kell, és az orvosi egyeztetés fontos.
+A magas szám és a gyász együtt nem szégyen, hanem jel, hogy segítség kell, és az orvosi egyeztetés fontos.
 
 [kérdés] Kire bíznád rá, hogy veled tartson az első orvosi beszélgetésen?
 

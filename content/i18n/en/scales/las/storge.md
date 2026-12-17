@@ -15,6 +15,8 @@ title: Storge (friendship-based love style)
 
 The Storge scale consists of four items, the average of answers rated from 1 to 5. There is no reversed item, so a higher number always means that the friendship-based origin and character are stronger. The items all refer to your current (or most recent) relationship, in the past tense as well: to how you started and what your relationship grew into.
 
+The scale is one of the six love styles of John Alan Lee (1973): Eros (passion), Ludus (play), Storge (friendship), Pragma (sensible fit), Mania (possessive, anxious desire) and Agape (selfless care). The short form of the Love Attitudes Scale was developed by Hendrick, Hendrick and Dicke (1998): according to the abstract, in three studies with more than 2700 participants they created short versions with 4 and 3 items per subscale. A general pattern for the relationship between Storge and satisfaction cannot be established from the verified sources used here, so we do not claim one.
+
 [kutatás] The instrument is a short version of the Love Attitudes Scale; a Taiwanese study of 460 students reported on its 24- and 18-item forms, with a similar structure (Huang, 1999).
 
 [magyarázat] So the short form is used internationally, but I found no publication validating the Hungarian version. Here, our own translation runs, without reference values.
@@ -147,7 +149,21 @@ Edit invites her children to lunch so they can get to know József.
 
 [kérdés] How quickly do you like to dive in, and what helps others understand it too?
 
+### Orsolya, 34, graphic designer
+
 **What do Márta's, Tibor's and Edit's stories teach?** Márta was looking for the novelty missing from friendship, Tibor for rediscovery beyond the tasks, Edit struggled with how others judge a slowly built relationship. Storge is not a lack, but it needs tending.
+
+[példa] For Orsolya, the low Storge score does not indicate a lack; it shows that she started differently from what the scale asks. With a low number, the relationship can still be a good one.
+
+> “I used to think something was missing because we weren't friends first.”
+> “And now?”
+> “Now I see that for us the order is simply different.”
+
+Orsolya decides not to force the “friendship” story, but to look at what works in the relationship between the two of them.
+
+[kérdés] What works well in your relationship, regardless of how it started?
+
+**What do the stories of Márta, Tibor, Edit and Orsolya teach?** Márta looked for the novelty missing from friendship, Tibor for rediscovery beyond the tasks, Edit struggled with how others judge a slowly built relationship, and Orsolya with the fact that low Storge is not a lack. High Storge is not ready-made security either: it needs tending.
 
 ## Communication examples
 

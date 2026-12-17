@@ -5,9 +5,9 @@ title: Fondness and admiration (Gottman map)
 
 ## In brief {r}
 
-[példa] After a long week your partner comes home and says only: "I took care of the paperwork." And before they have even taken off their coat, you think "finally," and ask instead why not sooner. The other sentence, the one that would say "that was kind of you," gets stuck somewhere halfway.
+[példa] After a long week your partner comes home and only says: "I sorted out the paperwork." And you, before they have even taken off their coat, think "finally", and ask instead why it wasn't done sooner. But "that was kind of you" gets stuck somewhere halfway.
 
-[modell] According to Gottman, fondness and admiration are the "benevolent base color" of a relationship: how you think of your partner, what you see in them as valuable, how well you remember the beginnings, and how much you actually say these things out loud. In the questionnaire, five statements ask about this, scored from 1 to 5; a higher average means stronger appreciation.
+[modell] Appreciation and admiration are the benevolent undertone of a relationship (this is the chapter's own wording; in couples research the nearest concept is roughly positive sentiment override): how you think of your partner, what you see as valuable in them, how well you remember the beginning, and how much you actually say these things aloud. In the questionnaire five statements ask about it, scored from 1 to 5; a higher average means stronger appreciation.
 
 [magyarázat] Appreciation is not another name for happiness, and it is not "rose-colored glasses" either. It is made of small sentences that tell the other person they were noticed. If this drops out, the relationship may gradually turn cold, even if nothing bad has happened.
 
@@ -19,7 +19,11 @@ Of the five items, some are thoughts (I can easily recall what I admire; I am pr
 
 The answers are self-descriptions, so your mood strongly influences them. On the evening after an argument, admiration is harder to call up than after a good weekend. It is also possible that someone truly values their partner but does not usually say so, and so rates low on the "I express" item.
 
-The five sentences are our own wording based on the model, so they are not identical to the official questionnaire of the Gottman Institute, and I found no measurement data on them. They do not touch on love, attraction, or fidelity, nor on your partner's real feelings: they show only your point of view. Even with a low number, there can be love.
+The five sentences are my own wording based on the model, so they are not identical to the Gottman Institute's official questionnaire, and I found no measurement data on them.
+
+The studies cited come from an American research group and were done with newlywed or married couples. The abstracts do not say that same-sex, unmarried or long, decades-long relationships were included, so how far the results hold for them is not known. If you live in such a relationship, you can still fill in the items, but do not take the research figures as being about you.
+
+It does not touch on love, attraction or fidelity, nor on your partner's real feelings: it shows only your own point of view. Even with a low number there can be love.
 
 ## How it works {d}
 
@@ -29,15 +33,17 @@ Keeping it up is an active task. Admiration does not sustain itself: attention s
 
 [kutatás] When newlywed couples were asked to talk about their shared past, the perceived bond that emerged from the interview was, according to the report, related to later marital fate (Carrère et al. 2000; 95 couples). According to the authors, the picture of the relationship can also be tied to selective attention.
 
-[kutatás] In another study, a pleasant conversation after the argument was also coded: according to the report, the emotional data could signal divorce within four years with 92.7% accuracy, and the data from the argument with 82.6% (Gottman and Levenson 1999).
+[kutatás] In another study the pleasant conversation following the argument was also coded: over the four-year follow-up, divorce could be classified from emotional behaviour with 82.6% accuracy from the conflict conversation and with 92.7% accuracy from the pleasant conversation after the conflict (Gottman and Levenson 1999). The abstract does not say whether this held up in a new sample, so this is the accuracy of a classification, not a prediction about your relationship.
 
-[magyarázat] Both results suggest that good moments and sentences about the relationship are connected with the further fate of the relationship. The patterns concern American married couples; you cannot apply them to yourself as predictions.
+[kutatás] Carrère and Gottman (1999), in 124 newlywed couples, were able to indicate the outcome over a six-year follow-up from the emotional coding of the first three minutes of the conflict conversation, and Driver and Gottman (2004) observed in 49 newlywed couples that playfulness and enthusiasm during an everyday dinner were associated with the humour and affection that later appeared in the conflict. This is an observational, correlational study and does not prove the direction.
+
+[magyarázat] These results suggest that good moments and the sentences spoken about the relationship are associated with the later course of the relationship. The patterns concern American, married couples, and you cannot apply them to yourself as a prediction.
 
 ## Where it can come from {d}
 
 [modell] One path is the beginning of the relationship: in the getting-to-know-each-other phase, admiration is natural. The question is what remains of it as time passes.
 
-[magyarázat] The second is the habit of everyday recognition. Someone who saw at home that the adults said out loud to each other what they valued finds it easier to do the same. Someone who rarely heard such things may find it awkward.
+[magyarázat] The second is the habit of everyday appreciation. If at home you saw the adults say aloud to each other what they valued, it may be easier for you to do the same. If you rarely heard this, you may find it awkward.
 
 [modell] The third is the direction of attention. In a burdened period (children, money, work), attention locks onto the problems, and the other person's virtues recede into the background.
 
@@ -118,7 +124,7 @@ We marked three convenience ranges (below 2.5, from 2.5 to 3.4, from 3.5), which
 
 ## Cases
 
-Judit, Szabolcs, and Réka are fictional characters.
+Judit, Eszter and Réka are fictional characters.
 
 ### Judit, 36, IT specialist
 
@@ -135,16 +141,16 @@ What is worth observing? Saying it builds the relationship, not the feeling.
 
 [kérdés] What do you take for granted in your partner that is actually not so?
 
-### Szabolcs, 48, bricklayer
+### Eszter, 48, site manager
 
-Szabolcs's average is 3.9, he is sincere in his admiration, and yet he gives a 2 on the "I express" item. His wife, Anikó, says: "you never say it."
+Eszter's average is 3.9, she is sincere in her admiration, and yet she gives 2 on the "I express" item. Her husband, Gábor, says: "you never say it."
 
-[példa] According to Szabolcs, his actions speak: he fixes things, brings things home, sorts things out.
+[példa] Eszter says her actions speak: she fixes things, brings things home, sorts things out. This is only one pattern: the roles can be reversed for anyone.
 
 > "I'd like you to say, just once, that you're proud of me."
 > "Well, that's obvious, isn't it?"
 
-Over dinner Szabolcs manages to say one sentence: "I'm proud that you saw the exam through." Anikó bursts into tears.
+At dinner Eszter manages to say one sentence: "I'm proud that you saw the exam through." Gábor tears up.
 
 What is worth observing? The admiration was there, the saying was missing.
 
@@ -165,7 +171,13 @@ What is worth observing? Past appreciation is a resource for the present.
 
 [kérdés] What was the first thing you liked about the other person, and is it still there?
 
-**Summary of the three stories.** With Judit recognition had fallen into oblivion, with Szabolcs it was not spoken, and with Réka it lives only in memories; a different step fits each.
+**Summary of the three stories.** In Judit's case the appreciation had been forgotten, in Eszter's it was not said, and in Réka's it lives only in memories; a different step suits each.
+
+## When appreciation is missing from only one side
+
+The exercises assume reciprocity, but that is not always the situation. If you give and your partner does not give back, that can be sustained for a while, but then it may breed tiredness, bitterness or contempt.
+
+[magyarázat] It is worth separating two questions: whether they do not notice, or do not want to. The first improves with a request ("I'd appreciate it if you said something now and then"), the second calls for a different conversation. If it has been one-sided for months and nothing changes even when you ask, that does not depend on the quality of your appreciation. Do not keep giving in order to earn a return, but because it matters to you too. If this adds to your exhaustion, step back and talk it over with your partner or a professional.
 
 ## Communication examples
 
@@ -185,7 +197,7 @@ Four small experiments follow. If one feels forced, choose a smaller step. If th
 
 Say one concrete thing you valued that day.
 
-*Watch out:* do not attach a "but" to the sentence.
+*Take care:* do not put a "but" at the end of the sentence.
 
 ### 2. A memory of the beginning
 
@@ -213,10 +225,10 @@ Write a few lines by hand about what they did for you in the past month.
 
 ## When is it worth seeking help?
 
-If for months you have seen nothing good in the other person, contempt has taken the place of admiration, or there is humiliation, control, and fear in the relationship, ask a couples therapist for help. If you find a self-harming thought in yourself, besides 116-123 (Lelki Elsősegély, Hungary) it is worth seeking out someone in person as well; in immediate danger, 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+If for months you have seen nothing good in the other, contempt has taken the place of admiration, or you do not know how to go on in the relationship, ask a couples therapist for help. If there is humiliation, control or fear in the relationship, do not start with couples therapy, because it is not safe to say things openly there: look for the victim support helpline or your family doctor, individual help from a psychologist, and in immediate danger call 112. If you find self-harming thoughts in yourself, besides 116-123 (Lelki Elsősegély, emotional first aid) it is worth seeking out someone in person as well; in immediate danger, 112.
 
 ## Literature and limitations {d}
 
-[kutatás] Sources: Carrère 2000 (interview and bond), Gottman and Levenson 1999 and Carrère and Gottman 1999 (positive emotions and outcome), Gable 2006 (good news), Fredrickson 2001 (broadening positive emotions), Driver 2004 (everyday moments), Levenson 1993 (older marriages). Group averages, mainly American married couples.
+[kutatás] Sources: Carrère 2000 (interview and bond), Gottman and Levenson 1999 and Carrère and Gottman 1999 (positive emotions and outcome), Gable 2006 (good news), Fredrickson 2001 (broaden-and-build positive emotions), Driver 2004 (everyday moments), Levenson 1993 (older marriages). Group averages, from married American couples.
 
 Limits: five items, without measurement data, and the answers fluctuate with the mood of the moment. Not a diagnosis, not a prediction.

@@ -5,9 +5,9 @@ title: Eros (leidenschaftlicher Liebesstil)
 
 ## Kurz gesagt {r}
 
-[példa] Sie kennen sich seit einem Monat, und schon am zweiten Abend merkt Bence, dass er jeden Satz des Mädchens in Gedanken noch einmal abspielt. Beim gemeinsamen Abendessen fühlte es sich an, als würden sie sich schon lange kennen. Auch die körperliche Anziehung ist stark, und sie ist genau so, wie er sich seine Partnerin einmal vorgestellt hat.
+[példa] Sie haben sich vor einem Monat kennengelernt, und schon am zweiten Abend ertappt sich Bence dabei, wie er jeden Satz seiner neuen Bekanntschaft im Kopf wiederholt. Beim gemeinsamen Abendessen war ihm, als würden sie sich schon lange kennen. Auch die körperliche Anziehung ist stark, und die andere Person ist genau so, wie er sich einst seinen Partner vorgestellt hat.
 
-[modell] Nach der Theorie der Liebesstile ist Eros die Variante der Liebe, die auf starker Anziehung und schnellem emotionalem Zueinanderfinden beruht. In unserer Fassung messen vier Aussagen sie: körperliche „Chemie“, das Gefühl, „füreinander geschaffen“ zu sein, gegenseitiges Verstehen und dass der Partner deinem äußeren Ideal entspricht. Wenn dein Ergebnis hoch ist, lodert es in deiner jetzigen Beziehung stark; ob diese Beziehung gut oder schlecht ist, sagt es dir aber nicht.
+[modell] Nach der Theorie der Liebesstile ist Eros die Spielart der Liebe, die auf starker Anziehung und schnellem emotionalem Zueinanderfinden beruht. In dieser Fassung messen vier Aussagen sie: die körperliche „Chemie“, das Gefühl, „füreinander geschaffen“ zu sein, das gegenseitige Verstehen und dass der Partner deinem äußeren Ideal entspricht. Wenn dein Ergebnis hoch ist, lodert in deiner jetzigen Beziehung viel; ob diese Beziehung gut oder schlecht ist, sagt es allerdings nicht.
 
 [kérdés] In welchem Moment hast du zuletzt mit einem anderen Menschen einen so starken Gleichklang gespürt, dass er fast selbstverständlich wirkte?
 
@@ -15,17 +15,17 @@ title: Eros (leidenschaftlicher Liebesstil)
 
 Der Eros-Wert auf der Seite ist der Mittelwert aus vier Aussagen und bewegt sich zwischen der Antwort 1 (überhaupt nicht) und 5 (völlig). Es ist keine umgekehrte Aussage dabei, deshalb bedeutet eine höhere Antwort immer ein Erleben, das leidenschaftlichen, körperlich-emotionalen Gleichklang betont. Die Aussagen beziehen sich auf deine jetzige (oder letzte, oder vorgestellte) Beziehung, nicht auf „Liebe im Allgemeinen“.
 
-[kutatás] Den Hintergrund des Instruments bildet die Love Attitudes Scale; über deren Kurzfassungen berichtet eine taiwanesische Veröffentlichung, dass Hendrick, Hendrick und Dicke eine Form mit 24 Aussagen (je 4 pro Subtyp) und eine mit 18 Aussagen (je 3 pro Subtyp) vorgestellt haben und dass der Autor bei 460 taiwanesischen Befragten eine ähnliche Struktur wie in der Originalstudie fand (Huang, 1999).
+[kutatás] Den Hintergrund des Instruments bildet die Love Attitudes Scale; eine taiwanische Veröffentlichung berichtet zu ihren Kurzfassungen, dass Hendrick, Hendrick und Dicke eine Form mit 24 Aussagen (4 je Untertyp) und eine mit 18 Aussagen (3 je Untertyp) vorstellten, der Autor aber in Taiwan mit 460 Studierenden eigenständig seine eigene 18-Aussagen-Form entwickelte, die sich ebenfalls bemerkenswert ähnlich verhielt (Huang, 1999).
 
-[magyarázat] Das heißt, die Kurzform hat auch in einer anderen Kultur funktioniert. Eine Validierung der ungarischen Fassung habe ich dagegen nicht gefunden, den Text haben wir selbst übersetzt, niemand hat ihn Aussage für Aussage mit dem englischen Original verglichen, und Referenzdaten gibt es dazu nicht.
+[magyarázat] Das heißt, die Kurzform funktionierte auch in einer anderen Kultur. Die Validierung der ungarischen Fassung ist dagegen nicht belegt; der Text ist die eigene Übersetzung der Plattform, niemand hat ihn Aussage für Aussage mit dem englischen Original verglichen, und Referenzdaten gibt es dazu nicht.
 
-Bei so wenigen Fragen kann eine einzelne Antwort den Mittelwert um einen ganzen Punkt verschieben, grüble also nicht über die Zehntel. Aus dem Ergebnis geht nicht hervor, wie verliebt du bist, ob die Beziehung halten wird und was der andere fühlt. Als Diagnose taugt es nicht, als Bewertung deiner Beziehung auch nicht. Die Bandgrenzen haben wir gezogen, es steht kein veröffentlichter Wert dahinter.
+Bei so wenigen Fragen kann eine einzelne Antwort den Durchschnitt um einen ganzen Punkt verschieben, grüble also nicht über Zehntel. Aus dem Ergebnis geht nicht hervor, wie verliebt du bist, ob die Beziehung halten wird und was die andere Person fühlt. Als Diagnose taugt es nicht, als Bewertung deiner Beziehung ebenso wenig. Die Bandgrenzen sind eigene Einteilungen der Plattform; ein veröffentlichter Wert steht nicht dahinter.
 
 ## Wie es funktioniert {d}
 
-Liebesstile sind keine Typen, in die du dich einordnen müsstest, sondern sechs Schwerpunkte, die sich miteinander vermischen. Bei Eros richtet sich die Aufmerksamkeit darauf, wie sehr der andere „stimmt“: der Blick, die Berührung, das Gespür, dass du verstehst, was er denkt. In dieser Stimmung ist das Beziehungserleben intensiv, der andere wird wichtig, das Gespräch zieht sich mühelos in die Länge.
+Liebesstile sind keine Typen, in die du eingeordnet werden müsstest, sondern sechs Akzente, die sich vermischen. [modell] Bei Eros richtet sich die Aufmerksamkeit darauf, wie sehr der andere „stimmt“: der Blick, die Berührung, das Gefühl, dass du verstehst, was er denkt. In dieser Stimmung ist das Beziehungserleben intensiv, der andere wird wichtig, und ein Gespräch kann sich leicht in die Länge ziehen.
 
-Der Kreislauf baut sich oft so auf: Die Anziehung gibt ein starkes emotionales Signal, auf das Signal hin trittst du näher, die Annäherung wird erwidert, und das steigert die Anziehung weiter. Im Körper kann sich das als schneller Herzschlag, Wärme, unruhige Freude zeigen. Im Verhalten verbringst du mehr Zeit zusammen, achtest mehr, planst weniger voraus.
+[magyarázat] Der Kreislauf kann oft so aufgebaut sein: Die Anziehung gibt ein starkes emotionales Signal, auf das Signal hin trittst du näher, die Annäherung wird erwidert, und das kann die Anziehung weiter steigern. Im Körper kann sich das als schneller Herzschlag, Wärme, unruhige Freude zeigen. Im Verhalten verbringst du mehr Zeit zusammen, achtest mehr, planst weniger voraus. Das ist eine allgemeine Beschreibung, kein gemessener Prozess.
 
 [kutatás] Nach einer britischen Replikation, die sich auf eine amerikanische Untersuchung bezieht, zeigten Studierende, die sagten, dass sie gerade verliebt sind, höhere Eros- und Agape-Werte und einen niedrigeren Ludus-Wert (Erwin, 1999).
 
@@ -33,7 +33,7 @@ Der Kreislauf baut sich oft so auf: Die Anziehung gibt ein starkes emotionales S
 
 [magyarázat] Zusammen bestärken die beiden die Alltagserfahrung, dass starke emotionale Beteiligung Freude und Verletzlichkeit zugleich ist. Eine Querschnittsuntersuchung entscheidet jedoch nicht, ob Eros den späteren Schmerz verursacht.
 
-Wichtig: Eros ist nicht dasselbe wie Idealisierung. Der Fragebogen misst deine eigene Wahrnehmung, nicht die tatsächlichen Eigenschaften des Partners.
+Eros ist nicht dasselbe wie Idealisierung: Der Fragebogen misst deine eigene Wahrnehmung, nicht die tatsächlichen Eigenschaften des Partners.
 
 ## Woher es kommen kann {d}
 
@@ -42,6 +42,8 @@ Mehrere Wege können hierher führen, keiner ist sicher. [modell] Einer ist die 
 [kutatás] An einer Stichprobe von 439 Personen zwischen 15 und 89 Jahren erklärten sowohl Alter als auch Lebenszufriedenheit die Unterschiede zwischen den Liebestypen; die Vorhersagekraft der Lebenszufriedenheit war größer als die des Alters (Clemente et al., 2020).
 
 [magyarázat] Das bedeutet nicht, dass Eros mit den Jahren verblasst oder dass die Zufriedenen leidenschaftlicher sind: Stil und Lebensqualität können sich einfach gemeinsam bewegen.
+
+[kutatás] Laut dem Überblick von Acevedo und Aron kann Liebe auch in einer langen Beziehung mit Intensität, Hingabe und sexuellem Interesse bestehen bleiben, ohne die für die frühe Phase typische Besessenheit (Obsession); diese Art von Liebe ging mit Ehezufriedenheit und Wohlbefinden einher. In einer Metaanalyse, die 25 Studien zusammenfasst, hing romantische Liebe ohne Besessenheit sowohl in langen als auch in kurzen Beziehungen stark mit der Beziehungszufriedenheit zusammen, die Besessenheit dagegen in langen Beziehungen negativ, in kurzen positiv (Acevedo und Aron, 2009). [magyarázat] Daraus ist ersichtlich, dass der Übergang vom lodernden Anfang in eine ruhigere Form nicht unbedingt den Verlust der Liebe bedeutet: Leidenschaft kann sich wandeln. Der Fragebogen sagt dazu nichts, weil er zu einem einzigen Zeitpunkt misst.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -67,7 +69,7 @@ Hinter Eros kann das Bedürfnis nach Erkanntwerden und Beteiligung stehen: dass 
 
 **Arbeit.** Eine neue Liebe lenkt die Aufmerksamkeit ab, kann aber auch Energie geben. Wenn die Arbeit lange in den Hintergrund rückt, lohnt es sich, das auszusprechen.
 
-**Freundschaft.** Freundschaften schlafen in den ersten Monaten manchmal ein. Eine einfache Nachricht „Ich bin noch da“ bedeutet viel.
+**Freundschaft.** In den ersten Monaten kann für Freundschaften weniger Zeit bleiben. Eine einfache Nachricht „ich bin noch da“ bedeutet viel.
 
 **Gesundheit.** Verliebtsein kann sich auf Schlaf und Appetit auswirken. Wenn das ein übermäßiges, beunruhigendes Ausmaß hat, lohnt es sich, es einem Arzt zu sagen.
 
@@ -85,19 +87,23 @@ Hinter Eros kann das Bedürfnis nach Erkanntwerden und Beteiligung stehen: dass 
 
 **Eros und Bindungsangst.** Die ECR-Subskala, die die Angst vor Verlassenwerden misst (ecr.anx), und Eros stellen verschiedene Fragen: Die eine fragt nach der Angst, die andere nach der Stärke der Anziehung.
 
-**Eros und Verliebtheit im Sinne von Limerenz.** Letztere kann einseitig sein, die Eros-Aussagen dagegen handeln von einer bestehenden Beziehung.
+**Eros und romantische Schwärmerei (Limerenz).** Limerenz wird oft als einseitiger, um ein Bild des anderen kreisender Zustand beschrieben; der Fragebogen misst das nicht, und wir führen hier keine Quelle an. Die Eros-Aussagen beziehen sich auf eine bestehende Beziehung.
+
+**Wann es nicht „nur Leidenschaft“ ist.** Wenn die sehr schnelle, scheinbar perfekte Übereinstimmung auf der Seite des anderen von Drängen, Eifersucht, Isolierung von deinen Freunden, Kontrolle oder dem Druck „ich kann ohne dich nicht leben“ begleitet wird, ist es nicht mehr bloß starke Anziehung. Leidenschaft darf nicht zwingen und nicht zur Pflicht machen, dass du alles teilst, andere nicht triffst oder nicht Nein sagst. Wenn dir das bekannt vorkommt, bleib nicht allein damit: Sprich gemäß dem Abschnitt „Wann lohnt es sich, Hilfe zu suchen?“ weiter unten mit einer Fachperson oder jemandem, dem du vertraust.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die folgenden Bänder sind nur die eigenen Einteilungen der Seite, keine Normen. Was du siehst, ist der Mittelwert aus vier Antworten im Bereich 1–5.
 
-**Sehr niedrig und niedrig (unter 2 oder 2–3).** In deiner Beziehung ist dieser Stil wenig betont oder lebt leiser. Das kann ein Zeichen für eine lange, ruhige Beziehung sein, es kann sein, dass ein anderer Stil der Hauptstil ist, und es kann auch sein, dass du gerade keinen Partner hast, weshalb das Antworten schwerfiel.
+**Sehr niedrig (unter 2) und niedrig (2–2,99).** In deiner Beziehung ist dieser Stil wenig betont oder lebt leiser. Das kann ein Zeichen einer langen, ruhigen Beziehung sein, ein anderer Stil kann der Hauptstil sein, und es kann auch sein, dass du gerade keinen Partner hast und es dir deshalb schwerfiel zu antworten.
 
-**Mittel (3–4).** Anziehung und Gleichklang sind mal stärker, mal leiser vorhanden. Das ist der typische Bereich der meisten längeren Beziehungen, aber daraus folgt nichts.
+**Mittel (3–3,99, auf der Oberfläche „mäßig“).** Anziehung und Einklang sind mal stärker, mal leiser vorhanden. Da es keine Norm gibt, folgt daraus nichts.
 
-**Hoch oder sehr hoch (über 4).** Deine Beziehung ist stark von körperlich-emotionaler Anziehung und dem Erleben von Gleichklang durchdrungen. Das ist weder besser noch schlechter, es zeigt nur, wo der Schwerpunkt jetzt liegt. Es lohnt sich, dich von Zeit zu Zeit zu fragen, was die Beziehung neben der Intensität hält.
+**Hoch (4 oder mehr, auf der Oberfläche „stark“).** Deine Beziehung ist stark von körperlich-emotionaler Anziehung und dem Erleben von Einklang durchdrungen. Das ist weder besser noch schlechter, es zeigt nur, wo der Schwerpunkt jetzt liegt. Es lohnt sich, dich ab und zu zu fragen, was die Beziehung neben der Intensität trägt.
 
 Kein Band bewertet dich oder deine Beziehung.
+
+**Wenn du gerade keinen Partner hast.** Die Aussagen können sich auf eine aktuelle, die letzte oder eine vorgestellte Beziehung beziehen. Wenn du auf eine vorgestellte Beziehung geantwortet hast, zeigt das Ergebnis eher deine Wünsche und Vorstellungen als Erfahrung; es lohnt sich, denselben Fragebogen auch im Gedanken an eine reale Beziehung auszufüllen und beide zu vergleichen. **Die Vermischung der Stile.** Neben einem starken Eros kann auch der Agape- oder Mania-Wert hoch sein; die drei eigenen Kapitel ergeben zusammen das Bild, und die Stile schließen einander nicht aus. Wenn Eros und Mania zusammen hoch sind, lohnt es sich, bei Mania auch zu schauen, wie viel Sorge und Besitzdenken darin steckt.
 
 ## Fälle
 
@@ -119,7 +125,7 @@ Bence schreibt am selben Abend der Basketballmannschaft eine Nachricht und geht 
 
 ### Rita, 44 Jahre, Kindergärtnerin
 
-Rita lebt seit zwölf Jahren mit ihrem Mann. Neulich spürte sie nach einem gemeinsamen Ausflug, dass sie ihren Mann lange nicht mehr so angesehen hatte wie damals. Das war zugleich gut und beängstigend.
+Rita lebt seit zwölf Jahren mit ihrem Partner zusammen. Neulich spürte sie nach einem gemeinsamen Ausflug, dass sie ihren Partner lange nicht mehr so angesehen hatte wie damals. Das war zugleich schön und beängstigend.
 
 [példa] Bei Rita ist Eros nicht verschwunden, sondern war unter dem Alltag verborgen. Die Frage ist, wie man ihm Raum geben kann.
 
@@ -127,7 +133,7 @@ Rita lebt seit zwölf Jahren mit ihrem Mann. Neulich spürte sie nach einem geme
 > „Was war wie früher?“
 > „Wie du mich auf dem Berggipfel angesehen hast. Das hat mir gefehlt.“
 
-Ritas Mann ist überrascht und bittet dann darum, am Samstag wieder wandern zu gehen. Es ist keine Liebeserklärung, nur ein kleines gemeinsames Planen.
+Ritas Partner ist überrascht und bittet dann darum, am Samstag wieder einen Ausflug zu machen. Es ist keine Liebeserklärung, nur eine kleine gemeinsame Planung.
 
 [kérdés] Wann hast du deinen Partner zuletzt in einem neuen Licht gesehen?
 
@@ -198,6 +204,6 @@ Starke Anziehung ist an sich kein Problem. Du solltest dich an eine Fachperson w
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Worauf ich aufgebaut habe: die gekürzte Skala (Huang, 1999), der Unterschied zwischen verliebten und nicht verliebten Gruppen (Erwin, 1999), die Gefühle bei Trennungen (Hammock und Richardson, 2011), Verheiratete und Alleinlebende (Benfante et al., 2024), die Rolle von Alter und Zufriedenheit (Clemente et al., 2020), der bindungstheoretische Ausgangspunkt (Hazan und Shaver, 1987), der niedrigere Wert der leidenschaftlichen Liebe, den Bingöl und Kollegen (2023) bei Patienten mit remittierter Depression fanden, sowie Netos (2002) Untersuchung, in der die den Stilen zugeordneten Farben Lees ursprüngliche Farbanalogie nicht bestätigten.
+[kutatás] Das Kapitel baut auf Folgendem auf: die gekürzte Skala (Huang, 1999), der Unterschied zwischen verliebten und nicht verliebten Gruppen (Erwin, 1999), die Gefühle bei einer Trennung (Hammock und Richardson, 2011), Verheiratete und Alleinstehende (Benfante et al., 2024), die Rolle von Alter und Zufriedenheit (Clemente et al., 2020), der bindungstheoretische Ausgangspunkt (Hazan und Shaver, 1987), der niedrigere Wert leidenschaftlicher Liebe, den Bingöl und Kollegen (2023) bei Patienten mit remittierter Depression fanden, sowie Netos (2002) Studie, in der die den Stilen zugeordneten Farben Lees ursprüngliche Farbanalogie nicht bestätigten.
 
-Die zitierten Zahlen sind Durchschnitte von Studierenden und freiwilligen Online-Befragten, sie entscheiden also die Frage von Ursache und Wirkung nicht und gelten auch nicht automatisch für dich. Eine ungarische Validierung habe ich nicht gefunden; der Text ist unsere eigene Übersetzung, die Bänder sind willkürlich, eine fachliche Durchsicht gab es nicht. Ein Liebesstil ist kein Persönlichkeitstyp und kein Urteil: Mit einem anderen Partner könntest du anders antworten. Wenn dich das Thema lange belastet oder du an Selbstverletzung denkst, such eine Ärztin oder einen Psychologen auf, ruf die 116-123 (Ungarn) an, bei unmittelbarer Gefahr die 112.
+Die Stichproben der zitierten Studien sind unterschiedlich (Studierende, Erwachsene von 15 bis 89 Jahren, eine Online-Stichprobe von 1101 Personen, Patienten mit remittierter Depression und gesunde Kontrollen) und querschnittlich, sie entscheiden also nicht die Frage von Ursache und Wirkung und gelten nicht automatisch für dich. Eine Validierung auf Ungarisch ist nicht belegt; der Text ist die eigene Übersetzung der Plattform, die Bänder sind willkürlich, und eine fachliche Prüfung gab es nicht. Eigene Messungen dazu, wie sich die Stimmung der Liebe zeitlich entwickelt, haben wir hier nicht. Ein Liebesstil ist kein Persönlichkeitstyp und kein Urteil: Mit einem anderen Partner würdest du vielleicht anders antworten. Wenn dich das Thema lange belastet oder du an Selbstverletzung denkst, such eine Ärztin, einen Arzt oder eine Psychologin auf, ruf die 116-123 an, bei unmittelbarer Gefahr die 112.

@@ -5,7 +5,7 @@ instrument: iief
 tier: B
 status: mintafejezet
 review: nincs
-sources: [rosen1997, nimbi2020, sexuality]
+sources: [rosen1997, nimbi2020]
 related: [iief.EF, iief.OF, iief.IS, iief.OS, ysq.ss, smi.detached, ders.total]
 updated: 2026-12-15
 ---
@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Hosszú nap után a konyhában állsz, a másik mellett, és eszedbe jut: mikor kívántad utoljára igazán? Nem szomorú ez, inkább furcsa. A testeddel nincs baj, a kedved mégis valahol máshol jár, a naptárban, a levelekben, a holnapi teendőkön.
 
-[modell] A vágy skála két kérdést tesz fel az elmúlt négy hétről: milyen gyakran éreztél szexuális vágyat, és milyen magasnak ítéled a szintjét. Mindkettő 1–5 pont, az összeg tehát 2 és 10 között van. A nagyobb szám a gyakoribb, erősebb vágyat jelzi.
+Az IIEF-15 férfi-specifikus, merevedés-központú kérdőív, és ez a fejezet az öt területe közül a vágyat tárgyalja. A vágy skála két kérdést tesz fel az elmúlt négy hétről: milyen gyakran éreztél szexuális vágyat, és milyen magasnak ítéled a szintjét. Mindkettő 1–5 pont, az összeg tehát 2 és 10 között van. A nagyobb szám a gyakoribb, erősebb vágyat jelzi.
 
 [magyarázat] A vágy változó: függ az évszaktól, a fáradtságtól, a kapcsolattól és a hangulattól. Egy alacsony szám ezért pillanatkép, nem tulajdonság.
 
@@ -28,11 +28,11 @@ Két tétel adja a területet. Az egyik a vágy gyakoriságát vizsgálja („sz
 
 Amit viszont nem tud megmondani: azt, hogy a vágyad kinek szól, milyen helyzetben ébred, kívánsz-e magadtól vagy inkább a másik hívására, és hogy mennyire zavar az, amit találsz. A kérdőív egyetlen mércét sem állít fel arra, mennyi vágy „normális”. Nimbi és mtsai (2020) áttekintése szerint a férfi szexuális vágyról kevés többdimenziós vizsgálat készült, és a vágyat sokféle biológiai, lelki, kapcsolati és kulturális tényező alakítja.
 
-Mindössze két kérdésnél egyetlen zaklatott hét is látványosan elviszi az összeget. Az alábbi három sáv saját felosztás, publikált határérték nincs mögötte. A magyar változat validációját nem találtam, és hivatalos eszközzel való egyezést nem állítok.
+Mindössze két kérdésnél egyetlen zaklatott hét is látványosan elviszi az összeget. Két tétel összegének megbízhatósága korlátozott, és a vágy inkább állapot, mint állandó vonás: ugyanaz az ember egy évszakkal később másként válaszolhat. Ezért az egyszeri szám helyett érdemesebb a változást nézni, és néhány hetente újra kitölteni a kérdőívet; a felület mérési előzményei ebben segítenek. Az alábbi négy sáv a felület saját felosztása, publikált határérték nincs mögötte. A magyar változat validációját nem találtam, és hivatalos eszközzel való egyezést nem állítok.
 
 ## Hogyan működik {d}
 
-[modell] A vágy nem egyszerű „kapcsoló”. Lehet spontán, amikor a kedv magától jelentkezik, és lehet reaktív, amikor inger, közelség vagy hangulat hívja elő. Sok férfi számára nem ismert, hogy a második is teljesen hétköznapi, és hogy a vágy gyakran csak az együttlét megkezdése után válik érezhetővé.
+A vágy nem egyszerű „kapcsoló”. Lehet spontán, amikor a kedv magától jelentkezik, és lehet reaktív, amikor inger, közelség vagy hangulat hívja elő. Ez a különbségtétel a szexuális válasz modelljeiből ered, és főként női mintákon vizsgálták; a férfiakra való átvétele vitatott, ezért csak egy lehetséges olvasat. Annyi mindenesetre elképzelhető, hogy a te vágyad nem mindig magától indul, hanem közelség vagy hangulat hívja elő, és ez nem hiba.
 
 A kör egyik jellemző formája: a fáradtság vagy a feszültség csökkenti a kedvet, erre jön az „ennek már nem szabadna így lennie” gondolat, ami még több szorongást szül, a szorongás pedig újra elnyomja a kedvet. A másik forma a kapcsolati: a kimondatlan sérelem vagy a kötelességgé váló szex önmagában is visszahúzhatja a vágyat.
 
@@ -68,7 +68,9 @@ Csökkentheti a vágyat a hosszan tartó terhelés, a kialvatlanság, egy gyerek
 
 ## Életterületek
 
-**Párkapcsolat.** A vágybeli különbség a legtöbb párnál előfordul, nem feltétlenül jelent válságot.
+**Párkapcsolat.** A vágybeli különbség párok között gyakori jelenség, nem feltétlenül jelent válságot.
+
+**Életkor és életszakasz.** A vágy az életkorral, a betegségekkel és az élethelyzettel változik, és az egyéni hullámzás természetes. Hogy mi számít átlagosnak, arra a két tételből nem következtethetsz, hozzá viszonyítási adat sincs. Partner nélküli időszakban a vágy lehet kisebb vagy más irányú, ez önmagában nem baj. A fejezet alapjául szolgáló szakirodalom többnyire heteroszexuális, párkapcsolatban élő férfiakat vizsgált, ezért a nem heteroszexuális férfiak tapasztalatait ez a szöveg kevésbé tükrözi.
 
 **Munka és kimerültség.** A tartós feszültség a vágy egyik legérzékenyebb gátja.
 
@@ -90,15 +92,19 @@ Erősség lehet az őszinteség a saját igényeiddel szemben, a kapcsolódás m
 
 ## Alacsony, közepes és magas pontszám {d}
 
-**2–4.** Az elmúlt négy hétben ritkán vagy alig jelent meg a vágy. Lehet átmeneti, lehet tartós; nem baj, ha téged nem zavar.
+A felület négy sávot jelöl, a vágy két tételéből adódó 2–10 pont szerint.
 
-**5–7.** Változó vágy, amely helyzettől függ. Érdemes megfigyelni, mikor erősebb és mi segíti.
+**2–3 (Alacsony).** Az elmúlt négy hétben ritkán vagy alig jelent meg a vágy. Lehet átmeneti, lehet tartós; nem baj, ha téged nem zavar.
 
-**8–10.** Gyakori és erős vágy. Ha eltér a partnerétől, a különbség kommunikációs kérdés lehet. A határok helyi megegyezések, nem klinikai küszöbök.
+**4–5 (Közepes).** Változó vágy, amely helyzettől függ. Érdemes megfigyelni, mikor erősebb és mi segíti.
+
+**6–7 (Jó).** Rendszeresen megjelenő, érezhető vágy, amely a legtöbb helyzetben elérhető.
+
+**8–10 (Magas).** Gyakori és erős vágy. Ha eltér a partnerétől, a különbség kommunikációs kérdés lehet. A határok helyi megegyezések, nem klinikai küszöbök.
 
 ## Esetek
 
-Bálint, Imre és Sándor kitalált férfiak; semmilyen valódi személyhez nem kötődnek, és a te helyzeted más lehet.
+Bálint, Imre, Sándor és Gergely kitalált férfiak; semmilyen valódi személyhez nem kötődnek, és a te helyzeted más lehet.
 
 ### Bálint, 34 éves, apa
 
@@ -126,7 +132,7 @@ A háziorvos megkérdezi:
 
 > „Mióta csökkent a kedve?”
 > „Talán három éve.”
-> „Nézzük meg a vérképét, és beszéljünk az alvásáról.”
+> „Kérjünk laborvizsgálatot, és beszéljünk az alvásáról.”
 
 Imre vizsgálatra megy, és a lehangoltság is szóba kerül.
 
@@ -147,6 +153,22 @@ A párja így kérdez:
 Elkezdenek új közös programokat keresni.
 
 [kérdés] Neked a vágy inkább erő, inkább közelség, vagy inkább elvárás?
+
+### Gergely, 37 éves, grafikus
+
+Gergely vágya inkább magasabb, mint a párjáé. Az elején úgy érezte, hogy nála van a hiba, aztán úgy, hogy a másik utasítja el. Sokat vitatkoztak, mert mindketten a másikat tekintették a megoldandó problémának.
+
+[példa] Itt nem alacsony vágyról van szó, hanem a két fél kedve közötti eltérésről. Ez nem mérhető egyetlen pontszámból, és nem mondja meg, kinek kellene változnia.
+
+Egy este a párja ezt mondja:
+
+> „Nem arról van szó, hogy nem kívánlak. Csak a nap végére elfogy belőlem minden.”
+> „Én meg elutasításnak éltem meg.”
+> „Akkor talán nézzük meg, mikor van nekem is kedvem, és mikor neked.”
+
+Heteken át felírják, mikor jön az energia és a kedv, és a hétvégi délelőttökre helyeznek át közelséget. A különbség megmarad, de már nem sérelem.
+
+[kérdés] Ha a te kedved és a másiké eltér, melyik hétköznapi körülmény változtatható, és melyik nem?
 
 ## Kommunikációs példák
 
@@ -189,14 +211,14 @@ Jegyezd fel, mikor érzel valamit a kedvből: napszak, hangulat, helyzet. Nem a 
 
 Gyűjtsd össze, mióta csökkent a vágyad, milyen gyógyszert szedsz, és hogyan alszol.
 
-*Vigyázz:* orvosi kérdés, magadtól ne végezz hormon- vagy egyéb kúrát.
+*Vigyázz:* orvosi kérdés, magadtól ne végezz hormon- vagy egyéb kúrát. Ha az orvos által felírt gyógyszert szedsz (például antidepresszánst vagy vérnyomáscsökkentőt), ne hagyd abba és ne változtasd magadtól; a vágy változásáról beszélj az orvossal, mert a kezelés gyakran módosítható.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a vágy hónapok óta tartósan alacsony, és ez téged vagy a kapcsolatot terheli, vagy ha hirtelen változott meg betegség vagy gyógyszerváltás után, kérdezd meg háziorvosodat. Ha a lehangoltság, a szorongás vagy a kapcsolati feszültség áll előtérben, pszichológus vagy szexuálterapeuta segíthet. Ha kilátástalanságot érzel, felhívhatod a 116-123-at; közvetlen veszélyben 112.
+Ha a vágy hónapok óta tartósan alacsony, és ez téged vagy a kapcsolatot terheli, vagy ha hirtelen változott meg betegség vagy gyógyszerváltás után, kérdezd meg háziorvosodat. Az orvos által felírt gyógyszert ne hagyd abba magadtól. Ha a lehangoltság, a szorongás vagy a kapcsolati feszültség áll előtérben, pszichológus vagy szexuálterapeuta segíthet. Ha kilátástalanságot érzel, felhívhatod a 116-123-at; közvetlen veszélyben 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozott művek: az IIEF fejlesztése (Rosen 1997) és a férfi vágy tényezőit összegző szisztematikus áttekintés (Nimbi 2020).
+Hivatkozott művek: az IIEF fejlesztése (Rosen 1997) és a férfi vágy tényezőit összegző szisztematikus áttekintés (Nimbi 2020).
 
 A feldolgozott irodalom többsége párkapcsolatban élő, heteroszexuális férfiakra vonatkozik. A két tételt helyben fordították, validációjuk hiányzik, és eredményük semmilyen diagnózist nem takar.

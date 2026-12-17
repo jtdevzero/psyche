@@ -5,9 +5,9 @@ title: Selbstbestimmung (Schwartz-Werte)
 
 ## Kurz gefasst {r}
 
-[példa] Bei einem Angebot ist nicht die Frage, wie viel bezahlt wird, sondern wer mitredet, wie du es machst. Wenn dir von zwei Stellen die eine mehr Geld gibt und die andere mehr Freiheit, ist bei dir oft die zweite mehr wert.
+[példa] Bei einem Angebot ist die Frage nicht, wie viel bezahlt wird, sondern wer mitredet, wie du es machst. Wenn dir von zwei Stellen die eine mehr Geld, die andere mehr Freiheit bietet: Wenn dir Selbstbestimmung wichtig ist, zählt oft die zweite mehr.
 
-[modell] Nach Schwartz' Werttheorie ist Selbstbestimmung der Wert, der die Freiheit des eigenen Denkens, der eigenen Entscheidung und des Schaffens bedeutet. Im PVQ-21 gehören zwei Porträts dazu: das eine handelt von neuen Ideen und einer originellen Methode, das andere von der Eigenständigkeit beim Entscheiden. Die Oberfläche zieht von jeder deiner Antworten deinen eigenen 21-Item-Durchschnitt ab, das Ergebnis ist also keine absolute Zahl, sondern zeigt, wo Selbstbestimmung unter deinen anderen Werten steht. Eine positive Zahl: Sie ist dir wichtiger als im Durchschnitt, eine negative: weniger.
+[modell] Nach Schwartz' Werttheorie ist Selbstbestimmung der Wert, der die Freiheit des eigenen Denkens, der eigenen Entscheidung und des Schaffens bedeutet. Im PVQ-21 gehören zwei Porträts dazu: das eine handelt von neuen Ideen und einer eigenen Methode, das andere von der Eigenständigkeit der Entscheidung. Die Anwendung zieht vom Durchschnitt der beiden Selbstbestimmungs-Items deinen eigenen 21-Item-Durchschnitt ab, das Ergebnis ist also nicht die absolute Zahl, sondern wo die Selbstbestimmung unter deinen anderen Werten steht. Eine positive Zahl: für dich wichtiger als der Durchschnitt; eine negative: weniger wichtig.
 
 [magyarázat] Wenn die Zahl niedrig ist, folgt daraus nicht, dass du wenig eigenständig bist; nur, dass bei dir andere Werte vor ihr liegen.
 
@@ -17,13 +17,15 @@ title: Selbstbestimmung (Schwartz-Werte)
 
 Zwei Aussagen des PVQ-21 stehen für diesen Wert. Die erste beschreibt einen Menschen, dem neue Ideen, Kreativität und die Dinge auf seine eigene, originelle Art zu tun wichtig sind. Die zweite einen, dem es wichtig ist, selbst zu entscheiden, frei zu sein und nicht von anderen abzuhängen. Auf einer sechsstufigen Skala gibst du an, wie sehr dir das Porträt ähnelt. Ein umgekehrtes Item gibt es nicht.
 
-Die Auswertung hat drei Schritte: Sie berechnet den Durchschnitt deiner 21 Antworten, zieht ihn vom Durchschnitt der beiden Selbstbestimmungs-Items ab, und die Oberfläche zeigt das Ergebnis auf einer Skala zwischen −3 und +3. Den rohen Durchschnitt speichert sie ebenfalls. Die Zentrierung ist nötig, weil manche Menschen bei allem eine hohe Zahl angeben, andere bei allem eine niedrige, und dieser Antwortstil die wahre Reihenfolge verdecken würde. Auch die Metaanalyse von Parks-Leduc et al. (2015) empfiehlt, bei Werten die persönliche Skalennutzung zu berücksichtigen.
+Die Auswertung hat drei Schritte: Sie berechnet den Durchschnitt deiner 21 Antworten, zieht ihn vom Durchschnitt der beiden Selbstbestimmungs-Items ab und stellt das Ergebnis dann in einem Anzeigebereich von −3…+3 dar (die Formel könnte prinzipiell eine größere Differenz ergeben, bis etwa 4,5). Der Rohdurchschnitt wird ebenfalls gespeichert. Ein Beispiel: Gibst du den beiden Selbstbestimmungs-Items im Schnitt 5,0 und beträgt dein 21-Item-Durchschnitt 4,0, ist der zentrierte Wert +1,0. Hat jemand anderes denselben beiden Items 3,0 gegeben, aber einen Gesamtdurchschnitt von 2,0, ist auch sein Wert +1,0, obwohl die Rohzahlen zwei Punkte auseinanderliegen. Die +1,0 sagt dir also, dass die Selbstbestimmung bei dir einen Punkt über deiner durchschnittlichen Antwort liegt, nicht dass 5,0 oder 3,0 die „gute" Zahl wäre. Die Zentrierung ist nötig, weil manche Menschen auf alles hohe Zahlen geben, andere auf alles niedrige, und dieser Antwortstil die wahre Reihenfolge verdecken würde. Nach der abschließenden Feststellung von Parks-Leduc et al. (2015), einer Metaanalyse von 60 Studien zu Persönlichkeitseigenschaften und Werten, ist es bei Werten ebenfalls ratsam, den persönlichen Skalengebrauch zu kontrollieren.
 
-Wie eigenständig du im Alltag lebst, bildet die Zahl nicht ab, und sie ist auch nicht dasselbe wie deine Fähigkeit. In der verfeinerten Theorie (Schwartz et al., 2012) sind Selbstbestimmung des Denkens und des Handelns getrennte Werte, aber aus zwei Items lassen sie sich nicht trennen. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, und es gibt keine Bevölkerungsnorm.
+Die Zahl spiegelt nicht wider, wie selbstständig du im Alltag lebst, und sie ist nicht dasselbe wie deine Fähigkeit. In der verfeinerten Theorie (Schwartz et al., 2012) sind Selbstbestimmung im Denken und im Handeln getrennte Werte, aber mit zwei Items lässt sich das nicht trennen. Die Items stammen aus der PVQ-21-Fassung des European Social Survey; der ESS verwendet je Land offizielle Übersetzungen, der in der Anwendung angezeigte ungarische Text ist jedoch eine lokale Übersetzung, die ich nicht mit offizieller ESS-Dokumentation verglichen habe. Eine ungarische Validierungsstudie habe ich nicht gefunden, und Bevölkerungsnormen gibt es nicht.
 
 ## Wie es funktioniert {d}
 
 [modell] In Schwartz' Modell sind die zehn Grundwerte in einem Kreis angeordnet. Selbstbestimmung steht auf der Seite der Offenheit des Kreises, nahe bei Stimulation und Hedonismus, gegenüber von Konformität, Tradition und Sicherheit. Nachbarn passen meist zusammen; der Zug gegenüberliegender Werte ist gegensätzlich.
+
+[modell] Die zehn Werte werden üblicherweise in vier übergeordnete Gruppen geordnet, wie es auch die Anwendung tut: Offenheit für Wandel (Selbstbestimmung, Stimulation, Hedonismus), Selbststärkung (Leistung, Macht), Bewahrung (Sicherheit, Konformität, Tradition) und Selbsttranszendenz (Wohlwollen, Universalismus). Die Selbstbestimmung liegt in der Gruppe Offenheit für Wandel, ihr gegenüber steht die Bewahrung: Deshalb hast du oft das Gefühl, dass Freiheit und Sicherheit, der eigene Weg und die gewohnte Ordnung gegeneinander ziehen.
 
 [kutatás] In drei Untersuchungen hing Selbstbestimmung mäßig mit dem dazu passenden Verhalten zusammen (Bardi und Schwartz, 2003). Der Erklärung nach zeigt sich der Wert dort, wo das Umfeld etwas stark vorschreibt oder verbietet, weniger im Handeln.
 
@@ -119,7 +121,7 @@ Im folgenden Jahr schließt sich Lilla einer kleinen Gemeinschaft an, in der die
 
 ### Tamás, 44, Abteilungsleiter
 
-Tamás spürt selbst, dass er sein Team lenkt, und fragt dabei alle nach ihrer Meinung, trotzdem ärgert es ihn, wenn sein Vorgesetzter an seiner Stelle entscheidet. Die zentrale Leitung führt neue Verfahren ein.
+Tamás leitet sein Team selbst, fragt aber alle nach ihrer Meinung. Wenn jedoch sein Vorgesetzter an seiner Stelle entscheidet, wird er gereizt. Die Zentrale führt neue Verfahren ein.
 
 [példa] Hier erstreckt sich die Selbstbestimmung auch auf den eigenen Bereich, was Spannung mit der Hierarchie erzeugen kann.
 
@@ -134,7 +136,7 @@ Tamás sagt seinem Vorgesetzten, welche Entscheidung er behalten möchte und bei
 
 ### Margit, 66, Rentnerin
 
-Margit ist ihr Leben lang den Bedürfnissen der Familie gefolgt. Im Ruhestand ist im Fragebogen die Selbstbestimmung hoch, und das verwirrt sie: Sie weiß nicht, was sie mit der plötzlichen Freiheit anfangen soll.
+Margit richtete sich jahrzehntelang vor allem nach dem Zeitplan ihres Arbeitsplatzes und ihrer Familie. Nach dem Eintritt in den Ruhestand ist ihre Selbstbestimmung im Fragebogen hoch, und das verunsichert sie: Sie weiß nicht, was sie mit der plötzlichen Freiheit anfangen soll.
 
 [példa] Der Wert kann schon lange da gewesen sein, nur hatte er keinen Raum.
 
@@ -192,6 +194,6 @@ Wähle eine vernünftige Regel und befolge sie, während du weißt: Du wählst e
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Das Kapitel stützt sich auf die verfeinerte Werttheorie von Schwartz et al. (2012), die Wert-Verhaltens-Untersuchung von Bardi und Schwartz (2003), den Überblick von Sagiv und Schwartz (2022) und die Metaanalyse von Parks-Leduc et al. (2015), die 60 Untersuchungen zusammenfasst. Vecchione und Schwartz (2022) fanden in zwei italienischen Stichproben, dass Selbstbestimmung des Denkens positiv mit den Noten zusammenhing, Selbstbestimmung des Handelns nicht. Zercher et al. (2015) untersuchten die Vergleichbarkeit der PVQ-Items des ESS, und das Ergebnis mahnt zur Vorsicht beim Vergleich zwischen Kulturen.
+[kutatás] Das Kapitel stützt sich auf die verfeinerte Werttheorie von Schwartz et al. (2012), die Wert-Verhalten-Studie von Bardi und Schwartz (2003), die Übersicht von Sagiv und Schwartz (2022) und die Metaanalyse von Parks-Leduc et al. (2015), die 60 Studien zusammenfasst. Vecchione und Schwartz (2022) fanden in zwei italienischen Oberschulstichproben (PVQ-40 bzw. PVQ-RR, also nicht der PVQ-21), dass Selbstbestimmung im Denken positiv mit den Noten zusammenhing, Selbstbestimmung im Handeln nicht. Zercher et al. (2015) untersuchten im ESS nur die Vergleichbarkeit der PVQ-Items, die den Wert Universalismus messen, über 15 Länder und sechs Erhebungswellen (173 071 Befragte): Mit der traditionellen Methode ließen sich nur bei 37 der 90 Gruppen die Mittelwerte vergleichen, mit der approximativen (Bayes-)Methode bei 73. Das betrifft die Selbstbestimmung nicht direkt, mahnt aber zur Vorsicht beim kulturübergreifenden Vergleich.
 
-Zwei Items sind ein grobes Instrument, über die Validierung des ungarischen Textes habe ich keine Daten, und eine fachliche Durchsicht hat nicht stattgefunden. Aus der Zahl folgt nicht, was du für wichtig halten solltest. Wenn der Freiheitsdrang wiederholt deine Beziehungen oder deine Arbeit sprengt, lohnt es sich, es mit einem Psychologen oder einer Psychologin zu besprechen. Wenn du dich dem Auseinanderfallen nahe fühlst, kannst du die Nummer der seelischen Ersten Hilfe 116-123 (Ungarn) anrufen, bei Lebensgefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Zwei Items sind ein grobes Instrument, zur Validierung des ungarischen Textes habe ich keine Daten, und eine fachliche Durchsicht hat nicht stattgefunden. Aus der Zahl folgt nicht, was du für wichtig halten solltest. Wenn die Sehnsucht nach Freiheit wiederholt deine Beziehungen oder deine Arbeit sprengt, lohnt es sich, mit einer Psychologin oder einem Psychologen darüber zu sprechen. Wenn dich die Gefühle überwältigen und du meinst, es nicht auszuhalten, kannst du die 116-123 anrufen; bei Lebensgefahr die 112.

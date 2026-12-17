@@ -17,7 +17,9 @@ Die Zahl ist keine Diagnose, sagt nichts über deine Männlichkeit aus und sagt 
 
 SIS1 besteht aus fünfzehn Aussagen auf einer vierstufigen Skala (1 „stimmt gar nicht“, 4 „stimmt völlig“), ohne umgekehrt gepolte Items. Ein Teil der Items formuliert die Angst vor dem Versagen („wenn ich fürchte, nicht gut genug zu sein“), ein anderer berührt Aufmerksamkeit und Bewertung („wenn ich merke, dass ich beobachtet werde“), außerdem Faktoren wie Müdigkeit, Stress oder die Unzufriedenheit der Partnerin oder des Partners. Der Mittelwert liegt zwischen 1 und 4.
 
-Diese Subskala geht auf eine Entwicklungsarbeit aus dem Jahr 2002 zurück: Die Forschungsgruppe analysierte drei Stichproben von Männern (insgesamt etwa 1180 Personen) und gewann aus den Antworten drei Einheiten, darunter die Hemmung aus Versagensangst, die wir als SIS1 kennen. Was du hier liest, ist ein selbst angefertigter Text: Kein einziges Item wurde mit dem Englischen verglichen, und eine ungarische Studie dazu gibt es nicht. Das Ergebnis misst die Angst vor dem Versagen, nicht die tatsächliche körperliche Funktion.
+Diese Subskala stammt aus einer Entwicklung von 2002: Die Forschungsgruppe analysierte drei Männerstichproben (408, 459 und 313 Männer) und erhielt aus den Antworten drei Einheiten, darunter die aus Versagensangst entstehende Hemmung, die als SIS1 bekannt ist. Was du hier liest, ist ein selbst angefertigter Text: Kein einziges Item wurde mit dem Englischen verglichen, und es gibt keine ungarische Untersuchung dazu. Die Zahl der Items konnte ich mit der veröffentlichten Skala nicht abgleichen: Hier gibt es 15 Items pro Subskala, insgesamt 45, die Itemzahlen pro Subskala in den Veröffentlichungen können davon abweichen. Das Ergebnis misst die Angst vor dem Versagen, nicht die tatsächliche körperliche Funktion.
+
+Die Skala ist eine Männerversion. Für Leserinnen und Leser anderer Geschlechter gibt es gesonderte, für sie geschriebene Fassungen; die App enthält sie nicht, und ihre Einzelheiten konnte ich hier nicht überprüfen. Beziehen sich die Items auf die Erektion und treffen auf dich nicht zu, projiziere das Ergebnis nicht auf dich: Nutze lieber die Fragen der Übungen und das Gespräch.
 
 [kutatás] In der polnischen Adaptation bildeten 32 der ursprünglich 45 Items die Version mit der besten Passung. Nowosielski und Kollegen fanden bei 498 Männern, dass SIS1 nur geringfügig mit dem Alter zusammenhing, mit der allgemeinen Verhaltenshemmung dagegen mäßig.
 
@@ -29,7 +31,7 @@ Diese Subskala geht auf eine Entwicklungsarbeit aus dem Jahr 2002 zurück: Die F
 
 Barlows klassische Studie hebt die Rolle von Angst und Aufmerksamkeitsstörung (kognitive Interferenz) im Hintergrund sexueller Schwierigkeiten hervor. Der Kreis ist einfach: Die Angst vor dem Versagen lenkt die Aufmerksamkeit von den Reizen weg auf das „prüfende“ Ich, auf die Kontrolle der eigenen körperlichen Reaktion; das stört die körperliche Antwort, und das bestätigt beim nächsten Mal die Angst.
 
-[kutatás] In dem Laborexperiment, in dem 40 Männer unter verschieden hoher Aufgabenbelastung erotische Filme ansahen, zeigte sich zwischen der Gruppe mit hohem und der mit niedrigem SIS1 kein Unterschied in der Reaktion (Janssen und Kollegen 2002b). Louizos und Mitarbeiter fanden bei Männern, die wegen einer psychogenen erektilen Dysfunktion behandelt wurden, in der stärker betroffenen Gruppe ein höheres SIS1 und ein niedrigeres SES, aber die Skalen sagten den individuellen Verlauf kaum voraus.
+[modell] Nach dem Modell der kognitiven Interferenz (Barlow, 1986; ich habe nur den Titel überprüft und schreibe ihm daher keine Einzelheiten zu) lenkt Angst die Aufmerksamkeit von den Reizen auf das „prüfende“ Ich, auf die Kontrolle der eigenen körperlichen Reaktion. Der Kreislauf ist einfach: Die Angst vor dem Versagen verschlechtert die körperliche Reaktion, und das bestätigt die Angst beim nächsten Mal.
 
 [magyarázat] Diese Muster deuten darauf hin, dass Leistungsangst bei Schwierigkeiten oft mit dabei ist; aus dem Skalenwert folgt aber nicht, was geschehen wird, und eine Laborsituation ist auch nicht dasselbe wie echtes Zusammensein.
 
@@ -64,19 +66,19 @@ Der letzte Gedanke bringt sofort Erleichterung, und gerade deshalb hält er sich
 
 SIS1 tritt typischerweise bei einer neuen Partnerin oder einem neuen Partner in den Vordergrund, nach einer längeren Pause, bei der Erinnerung an ein früheres Versagen, bei Müdigkeit, bei Alkohol oder wenn du die Unzufriedenheit des Gegenübers wahrnimmst.
 
-[modell] Der aufrechterhaltende Kreislauf hat drei Stufen. Zuerst kommt die Vorab-Sorge („und wenn es nicht klappt?“). Dann die Beobachterhaltung: Die Aufmerksamkeit verengt sich auf die eigene körperliche Reaktion. Zuletzt die Folge: Wenn der Körper tatsächlich langsamer reagiert, „bestätigt“ das die Angst, und das nächste Mal wird noch angespannter. Dieser Kreis lässt sich in den meisten Situationen unterbrechen, wenn die Aufmerksamkeit von der eigenen Leistung zu den Empfindungen und zum Gegenüber zurückkehrt.
+[modell] Der aufrechterhaltende Kreislauf hat drei Stufen. Zuerst kommt die Vorab-Sorge („und wenn es nicht klappt?“). Dann die Beobachterhaltung: Die Aufmerksamkeit verengt sich auf die eigene körperliche Reaktion. Zuletzt die Folge: Wenn der Körper tatsächlich langsamer reagiert, „bestätigt“ das die Angst, und das nächste Mal wird noch angespannter. Dieser Kreis kann sich bei vielen lindern, wenn die Aufmerksamkeit von der eigenen Leistung zu den Empfindungen und zum Gegenüber zurückkehrt.
 
-Nach der theoretischen Vorhersage von Bancroft und Janssen sprechen Personen mit hohem SIS1 eher auf Medikamente an, solche mit hohem SIS2 eher auf psychologische Behandlung. Das ist eine Theorie, keine bewiesene Richtlinie; der individuelle Plan ist Sache der Ärztin oder des Arztes und der Therapeutin oder des Therapeuten.
+[modell] Nach der theoretischen Vorhersage von Bancroft und Janssen (2000) würden Personen mit hohem SIS1 eher auf medikamentöse, solche mit hohem SIS2 eher auf psychologische Behandlung ansprechen. Das ist Theorie, keine bewiesene Richtlinie; der individuelle Plan gehört zu Arzt und Therapeut, und du solltest nie eigenmächtig ein Medikament absetzen oder beginnen.
 
 ## Lebensbereiche
 
-**Partnerschaft.** Die Reaktion des Gegenübers ist entscheidend. Eine verständnisvolle Antwort senkt die Anspannung, eine gekränkte oder kritische erhöht sie. Oft hält das Unausgesprochene den Kreis am Laufen.
+**Partnerschaft.** Die Reaktion des Gegenübers ist entscheidend. Eine verständnisvolle Antwort senkt die Anspannung, eine gekränkte oder kritische erhöht sie. Oft hält das Unausgesprochene den Kreis am Laufen. Es lohnt sich auch, die Sicht deines Partners oder deiner Partnerin einzunehmen: Der Rückzug kann leicht als persönliche Ablehnung gelesen werden. Ein Satz ohne Schuldzuweisung kann helfen: „Es geht nicht um dich, ich bin aufgeregt, und es würde mir guttun, langsam vorzugehen.“
 
 **Neue Beziehung.** Ein unbekanntes Gegenüber und der Druck des „ersten Mals“ verschärfen die Leistungsangst.
 
 **Arbeit und Stress.** Erschöpfung und Hetze verringern die Reserven, und die Hemmung tritt leichter auf.
 
-**Körperliche Gesundheit und Gewohnheiten.** Alkohol, Schlaf, Rauchen, Medikamente und Erkrankungen wirken ebenfalls mit. Besteht die Schwierigkeit dauerhaft, ist eine ärztliche Abklärung nötig, denn die Ursache muss nicht rein seelisch sein.
+**Körperliche Gesundheit und Gewohnheiten.** Alkohol, Schlaf, Rauchen, Medikamente und Erkrankungen wirken ebenfalls mit. Besteht die Schwierigkeit dauerhaft, ist eine ärztliche Abklärung nötig, denn die Ursache muss nicht rein seelisch sein. Eine ärztliche Abklärung kann auch durch Herz-Kreislauf- oder Stoffwechselerkrankungen, hormonelle Ursachen, Schlafmangel, regelmäßig größeren Alkoholkonsum und Nebenwirkungen mancher Medikamente begründet sein. Setze Medikamente nicht eigenmächtig ab: Sprich mit deinem Arzt über Nebenwirkungen.
 
 ## Stärken und blinde Flecken
 
@@ -102,13 +104,13 @@ Die drei Bereiche sind nur eine Lesehilfe der Oberfläche und werden aus dem Mit
 
 **Mittlerer Mittelwert.** In einzelnen Situationen, zum Beispiel bei einer neuen Partnerin oder einem neuen Partner, bei Müdigkeit oder unter Anspannung, taucht sie auf, bestimmt aber nicht alles. Das ist der häufigste Bereich und ganz natürlich.
 
-**Höherer Mittelwert.** Der Gedanke „Was, wenn es nicht klappt“ bremst dich oft. Das ist keine Frage des Willens und kein Mangel an Männlichkeit, sondern eine empfindsame Neigung, mit der sich durch Übung, offenere Gespräche und bei Bedarf fachliche Hilfe gut umgehen lässt. Hält die Sorge lange an und führt zu Vermeidung, lohnt es sich, eine Fachperson aufzusuchen.
+**Höherer Mittelwert.** Der Gedanke „Was, wenn es nicht klappt“ bremst dich oft. Das ist keine Frage des Willens und kein Mangel an Männlichkeit, sondern eine empfindsame Neigung, die sich bei vielen durch Übung, offenere Gespräche und bei Bedarf fachliche Hilfe lindern lässt. Hält die Sorge lange an und führt zu Vermeidung, lohnt es sich, eine Fachperson aufzusuchen.
 
 Schau dir den Wert gemeinsam mit deinem SES und SIS2 an: Zu einem höheren SIS1 kann ein niedrigeres SES kommen, und das ist eine andere Ausgangslage als ein hohes SIS1 mit starker Erregungsneigung.
 
 ## Die drei Skalen zusammen (SES, SIS1, SIS2)
 
-Der Fragebogen liefert drei getrennte Werte. SES beschreibt, wie leicht du in Gang kommst, SIS1 die Bremse aus der Angst vor dem Versagen, SIS2 den Rückzug vor äußeren Risiken. Sie lassen sich nicht zu einer Zahl zusammenfassen: Was SIS1 bedeutet, hängt auch davon ab, wie stark deine Neigung zum Einsteigen ist und wie empfindlich du auf äußere Umstände reagierst.
+Der Fragebogen liefert drei getrennte Werte. SES beschreibt, wie leicht du in Gang kommst, SIS1 die Bremse aus der Angst vor dem Versagen, SIS2 den Rückzug vor äußeren Risiken. Sie lassen sich nicht zu einer Zahl zusammenfassen: Was SIS1 bedeutet, hängt auch davon ab, wie stark deine Neigung zum Einsteigen ist und wie empfindlich du auf äußere Umstände reagierst. Einige vorsichtige Lesarten: Bei hohem SES und niedrigem SIS1 kommt die Erregung leicht und die Bremse ist selten; bei hohem SES und hohem SIS1 ist das Verlangen stark, aber auch die Versagensangst, was Spannung erzeugen kann; bei niedrigem SES und hohem SIS1 ist auch die Erregung schwerer und die Angst stark, hier hilft langsame, druckfreie Nähe am meisten. Das sind beschreibende Beispiele, keine Prognosen.
 
 ## Fallbeispiele
 
@@ -116,7 +118,7 @@ Bence, Gábor und Zoltán sind erfundene Figuren und sagen nichts über reale Pe
 
 ### Bence, 24 Jahre, Student
 
-Seit einem misslungenen ersten Mal fürchtet Bence, dass es sich wiederholt. Bei einer neuen Frau ist er schon vor dem Zusammensein angespannt und erfindet lieber eine Ausrede.
+Seit einem missglückten ersten Mal fürchtet Bence, dass es sich wiederholt. Bei einer neuen Partnerin oder einem neuen Partner ist er schon vor dem Zusammensein ängstlich und erfindet lieber eine Ausrede.
 
 [példa] Bei Bence halten Leistungsangst und Vermeidung den Kreis am Laufen. Die Erinnerung an das erste Mal hat die Erwartung erhöht.
 
@@ -124,7 +126,7 @@ Seit einem misslungenen ersten Mal fürchtet Bence, dass es sich wiederholt. Bei
 > „Dass wir es schön hätten.“
 > „Sag ihr, dass du aufgeregt bist.“
 
-Beim nächsten Mal sagt Bence ehrlich, dass er nervös ist. Sie beruhigt ihn, und sie gehen langsamer vor.
+Beim nächsten Mal sagt Bence ehrlich, dass er nervös ist. Sein Gegenüber beruhigt ihn, und sie gehen langsamer vor.
 
 Was sehen wir daran? Die Ehrlichkeit nahm ihm eine Last von den Schultern, und das langsamere Tempo schuf Raum.
 
@@ -132,14 +134,14 @@ Was sehen wir daran? Die Ehrlichkeit nahm ihm eine Last von den Schultern, und d
 
 ### Gábor, 39 Jahre, Vertriebsleiter
 
-In einer stressigen Zeit ergreift Gábor immer seltener die Initiative. Er hat das Gefühl, dass seine Frau enttäuscht ist. Der Mann schweigt, und die Spannung wächst.
+In einer stressigen Zeit ergreift Gábor immer seltener die Initiative. Er hat das Gefühl, sein Gegenüber sei enttäuscht. Gábor schweigt, die Spannung wächst.
 
 [példa] Bei Gábor verbinden sich die Erschöpfung durch die Arbeit und der Leistungsgedanke. Die Vermeidung vergrößert auch die Distanz in der Beziehung.
 
 > „Es ist nicht deine Schuld, ich habe gerade eine schwere Zeit.“
 > „Ich wünsche mir, dass du nichts beweisen musst, dass wir einfach zusammen sind.“
 
-Gábor und seine Frau vereinbaren, dass es eine Woche lang kein „Ziel“ gibt, nur Nähe. Gábor geht in der Zwischenzeit auch zum Hausarzt, zu einer allgemeinen Untersuchung.
+Gábor und sein Gegenüber vereinbaren, dass es eine Woche lang kein „Ziel“ gibt, nur Nähe. Währenddessen geht Gábor auch zur allgemeinen Untersuchung zum Hausarzt.
 
 Was sehen wir daran? Das Nachlassen des Leistungsdrucks und die körperliche Abklärung haben gemeinsam geholfen.
 
@@ -154,7 +156,7 @@ Zoltán reagiert in den letzten Jahren langsamer. Er schämt sich, spricht nicht
 > „Es stört mich schon lange, aber ich habe mich nie getraut, es anzusprechen.“
 > „Viele kommen damit, und es gibt etwas, das man tun kann.“
 
-Der Arzt untersucht ihn und empfiehlt auch eine Sexualtherapeutin oder einen Sexualtherapeuten. Zoltán geht gemeinsam mit seiner Frau zum ersten Termin.
+Der Arzt untersucht ihn und empfiehlt bei Bedarf auch Fachleute. Zoltán geht gemeinsam mit seinem Partner oder seiner Partnerin zum ersten Termin.
 
 Was sehen wir daran? Schon das erste Gespräch hat die Einsamkeit verringert.
 

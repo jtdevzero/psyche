@@ -5,7 +5,7 @@ instrument: mlq
 tier: B
 status: mintafejezet
 review: nincs
-sources: [heintzelman2014, czekierda2017, boreham2023, winger2016, park2010, naghiyaee2020, lijb2019, negrusubtirica2016]
+sources: [martos2012, heintzelman2014, czekierda2017, boreham2023, winger2016, park2010, naghiyaee2020, lijb2019, negrusubtirica2016]
 related: [mlq.S, swls.total, who5.total, phq9.total, brs.total, scs.total, pss.total]
 updated: 2026-12-15
 ---
@@ -22,31 +22,33 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A megléte alskála öt állítást tartalmaz, például „Értem, mi az életem értelme” és „Az életemnek világos célja van”. Egyetlen tétel fordított: „Az életemnek nincs világos célja”, ennek értéke a pontozásnál megfordul. A válaszok az „teljesen hamis” (1) és a „teljesen igaz” (7) között mozognak, a középső fok a „nem tudom eldönteni”.
+A megléte alskála öt állítást tartalmaz, például „Értem, mi az életem értelme” és „Az életemnek világos célja van”. Egyetlen tétel fordított („Az életemnek nincs világos célja”), ennek értéke megfordul. A válaszok az „teljesen hamis” (1) és a „teljesen igaz” (7) között mozognak, a középső fok a „nem tudom eldönteni”.
 
-Az MLQ-t Steger és munkatársai dolgozták ki, két külön dimenzióval: a megléttel és a kereséssel. Naghiyaee és munkatársai 301 életveszélyes betegséggel élő embernél megerősítették a kétfaktoros szerkezetet, és a szerzők szerint a kérdőív ott is jól használható. Ugyanebben a vizsgálatban a két alskála egymással pozitívan függött össze, tehát nem kell, hogy ellentétesen mozogjanak.
+Az MLQ-t Steger és munkatársai dolgozták ki, két külön dimenzióval: a megléttel és a kereséssel. Naghiyaee és munkatársai 301 életveszélyes betegséggel élő embernél megerősítették a kétfaktoros szerkezetet. Ebben a mintában a két alskála pozitívan függött össze, tehát nem kell, hogy ellentétesen mozogjanak.
 
-Ez a magyar szöveg helyi fordítás, magyar mintán nem vizsgálták. A 24 fölötti „magas” sáv helyi megállapodás, nem validált sáv, forrás nem támasztja alá, ezért ne tekintsd normának. A skála nem azt mutatja, hogy objektíven van-e értelme az életednek, és nem mér boldogságot, vallásosságot vagy sikert. A válaszaid inkább arról szólnak, mennyire érzed helyénvalónak a saját utadat, mint arról, mit gondolsz a nagy kérdésekről.
+Az MLQ magyar változatát négy minta (1290 fő) adatai alapján megbízhatónak és érvényesnek találták (Martos és Konkolÿ Thege 2012); az itteni szöveg ettől független helyi fordítás, amelyet külön nem vizsgáltak. A 24 fölötti „magas” sávot a kérdőívfelület említi, de forrásból nem tudtuk igazolni, ezért helyi megállapodásként kezeld, ne normaként. A skála nem azt mutatja, hogy objektíven van-e értelme az életednek, és nem mér boldogságot, vallásosságot vagy sikert.
 
 ## Hogyan működik {d}
 
-[modell] Az értelemérzés három szálból szőhető: a céljaid (hová tartasz), a megérthetőség (az életed története összeáll-e) és a jelentőség (számít-e, amit teszel). Ha mind a három megvan, a megléte alskála magas lesz. Li és munkatársai kínai és olasz serdülőknél azt találták, hogy a megléte kisebb lelki distresszel járt együtt. Ha az egyik kiesik, például tudod, mit akarsz, de nem látod, mi a tétje, az öt tétel értéke is leeshet.
+[modell] Az értelemérzés három szálból szőhető: a céljaid (hová tartasz), a megérthetőség (az életed története összeáll-e) és a jelentőség (számít-e, amit teszel). Ha mind a három megvan, a megléte alskála magas lesz. Ha az egyik kiesik, például tudod, mit akarsz, de nem látod, mi a tétje, az öt tétel értéke is leeshet.
 
-[példa] Ágnes tanár, és szereti a munkáját, de egy hónapja nem érti, miért csinálja. A tantermi órák ugyanazok, mint tavaly. Amikor egy volt tanítványa megköszöni az egyik régi óráját, hirtelen visszatér a jelentőség, a célok pedig ugyanazok maradtak.
+[példa] Ágnes tanár, és szereti a munkáját, de egy hónapja nem érti, miért csinálja. Amikor egy volt tanítványa megköszöni az egyik régi óráját, hirtelen visszatér a jelentőség, a célok pedig ugyanazok maradtak.
 
-[kutatás] Heintzelman és King áttekintése szerint a különböző mintákban az emberek jellemzően a skála felezőpontja fölé értékelik az életük értelmét. Czekierda és munkatársai 66 vizsgálatot (összesen 73 546 fő) elemezve gyenge és mérsékelt összefüggést találtak az értelemérzés és a testi egészség között, a legerősebbet a szubjektív egészségmutatókkal. Boreham és Schutte 99 mintát átfogó metaanalízise szerint az élet céljának (purpose in life) érzete erősen, negatív irányban, r = −0,49 körül összefügg a depresszióval, r = −0,36 körül a szorongással. Ez rokon, de nem pontosan ugyanaz a fogalom, mint az MLQ megléte.
+[kutatás] Li és munkatársai kínai (N = 270) és olasz (N = 279) serdülőknél azt találták, hogy az értelem megléte kisebb lelki distresszel, az értelem keresése pedig nagyobb distresszel járt együtt, mindkét mintában hasonló mértékben.
 
-[magyarázat] Az összefüggések irányát ezek az adatok nem döntik el: az értelemérzés védhet, de a lehangoltság is elveheti. Mivel a legtöbb ember a felezőpont fölött pontoz, egy 22–24 körüli érték sem jelent hiányt.
+[kutatás] Heintzelman és King áttekintése szerint a különböző mintákban az emberek jellemzően a skála felezőpontja fölé értékelik az életük értelmét. Czekierda és munkatársai 66 vizsgálatot (összesen 73 546 fő) elemezve gyenge-mérsékelt összefüggést találtak az értelemérzés és a testi egészség között, a legerősebbet a szubjektív egészségmutatókkal. Boreham és Schutte 99 mintát átfogó metaanalízise szerint az élet céljának (purpose in life) érzete negatív irányban, r = −0,49 körül függ össze a depresszióval, r = −0,36 körül a szorongással. Ez rokon fogalom, de nem azonos az MLQ megléte alskálával.
+
+[magyarázat] Az összefüggések irányát ezek az adatok nem döntik el: az értelemérzés védhet, de a lehangoltság is elveheti. Mivel a legtöbben a felezőpont fölött pontoznak, egy 22–24 körüli érték sem jelent hiányt.
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad miért pont ennyi az értelem, a kérdőívből nem derül ki. Több útvonal képzelhető el, amelyek egymásra is épülhetnek.
+Hogy nálad miért pont ennyi az értelem, a kérdőívből nem derül ki. Több útvonal képzelhető el.
 
 [modell] Az egyik útvonal a kapcsolatok: akit gyerekként megbízható felnőttek vettek körül, és tapasztalta, hogy számít, könnyebben érezheti jelentősnek a saját életét. A másik a tevékenység: a hosszan vállalt feladat, hivatás, szerep, közösség vagy hit célt ad. A harmadik a megértés: az élet eseményeit összefüggő történetté lehet rendezni.
 
-[kutatás] Negru-Subtirica és munkatársai 1062 serdülőt követtek egy tanéven át. Azt találták, hogy a vállalt kötődések és az értelem megléte kölcsönösen erősítették egymást, és a rágódó kutakodás csökkentette a világos értelemérzés esélyét.
+[kutatás] Negru-Subtirica és munkatársai 1062 serdülőt követtek egy tanéven át. Azt találták, hogy az elköteleződések és az értelem megléte kölcsönösen erősítették egymást, és a rágódó kutakodás csökkentette a világos értelemérzés esélyét.
 
-[kutatás] Park elméleti áttekintése a „megélt értelmet” (meaning made) elkülöníti az értelemkereséstől, és úgy látja, hogy a megélt értelem minősége legalább annyit számíthat, mint a mennyisége.
+[kutatás] Park áttekintése szerint a megélt értelem (meaning made) minősége legalább annyit számíthat, mint a mennyisége.
 
 [magyarázat] A veszteség vagy a nehéz időszak lerombolhatja az addigi értelmet, de később újra is épülhet. Ez egyéni, nem jósolható meg a pontszámból.
 
@@ -64,7 +66,7 @@ A belső konfliktus gyakran a „kellene valami nagy” és a „ez is elég” 
 - „Másoknak jobban megvan a nagy cél.”
 - „Nem kell nagy ok, elég, hogy ők számítanak rám.”
 
-A gondolatok jelezhetnek biztonságot és kapaszkodót is, és válhatnak idővel gyanakvássá: ha minden értelmet egyetlen szerepre építesz, a szerep megrendülése az egész életérzést megrendítheti.
+Ezek a gondolatok kapaszkodók is lehetnek, de ha minden értelmet egyetlen szerepre építesz, a szerep megrendülése az egész életérzést megrendítheti.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -86,17 +88,24 @@ Az értelemérzés különösen a váltásoknál mozdul: új állás, költözé
 
 *Magasabb megléte vakfoltjai.* Az értelem egy szerepre szűkülése, a merev cél, a kétely elfojtása.
 
+[modell] Az életszakasz is számít: fiatal felnőttként gyakran a keresés kerül előtérbe (pálya, kapcsolat, hová tartozom), idősebb korban a veszteségekkel, a szerepek változásával, a megmaradó kapcsolatok és a visszatekintés kérdései. Az értelemforrások tehát életkorral eltolódhatnak, ez azonban nem szabály, és a pontszámból nem olvasható ki. Serdülőknél Negru-Subtirica és munkatársai mérései szerint az elköteleződés és az értelem megléte kölcsönösen erősítette egymást.
+
 *Alacsonyabb megléte erősségei.* Nyitottság az újrakezdésre, kritikus szemlélet a kapott szerepekkel szemben.
 
 *Alacsonyabb megléte vakfoltjai.* Tehetetlenségérzet, halogatás, a kapcsolatokból való kivonulás.
 
 ## Megkülönböztetés
 
-**Életelégedettség (swls.total).** Az elégedettség azt kérdezi, mennyire jó az életed, az értelem azt, mennyire érzed fontosnak és célravezetőnek. Lehet valaki értelmesnek érezni egy nehéz életet, és elégedettnek egy értelmetlennek érzettet.
+**Életelégedettség (swls.total).** Az elégedettség azt kérdezi, mennyire jó az életed, az értelem azt, mennyire érzed fontosnak és célravezetőnek. Valaki értelmesnek érezhet egy nehéz életet, és elégedett lehet egy olyannal, amelyet kevéssé érez értelmesnek.
 
 **Hangulat (phq9.total).** Levert időszakban sokszor az értelemérzés is halványabb, de a kettő külön dolog, és az értelmetlenség érzéséből nem következik semmilyen diagnózis.
 
-**Keresés (mlq.S).** Aki sokat keres, még lehet, hogy sok értelmet is érez. A két alskála független, ezért érdemes együtt nézni őket.
+**Keresés (mlq.S).** Aki sokat keres, még lehet, hogy sok értelmet is érez. A két alskála viszonylag külön dimenzió, és a kapcsolatuk mintától függ (Naghiyaee és munkatársai mintájában például pozitív volt), ezért érdemes együtt nézni őket. Négy elrendezés képzelhető el, mindegyik csak jelzés:
+
+- *Magas megléte, alacsony keresés:* az életed érthető, és most nem kérdezel rá újra.
+- *Magas megléte, magas keresés:* van irányod, és közben tovább kutatsz.
+- *Alacsony megléte, magas keresés:* hiányérzet és aktív keresés, átmeneti szakaszban gyakori.
+- *Alacsony megléte, alacsony keresés:* nem érzed az értelmet, és nem is keresed; lehet gyakorlatias életszemlélet, lehet kimerültség vagy lehangoltság jele.
 
 **Boldogság.** A jelentőségteljes élet nem mindig kellemes: a nehéz vállalások is értelmesek lehetnek.
 
@@ -104,13 +113,13 @@ Az értelemérzés különösen a váltásoknál mozdul: új állás, költözé
 
 Az alábbi tartományokat az oldal jelöli ki helyi megállapodásként, norma nincs mögöttük.
 
-**Alacsonyabb (5–17).** Most nem látod világosan, mi irányít vagy tart meg. Átmeneti szakaszban, veszteség után vagy lehangoltság mellett gyakori.
+**Alacsonyabb (5–17).** Most nem látod világosan, mi irányít vagy tart meg.
 
-**Közepes (18–24).** Van némi irány, de nem teljes. A legtöbb ember a felezőpont (20) körül vagy fölötte pontoz.
+**Közepes (18–24).** Az irány részben megvan, részben még keresed. A legtöbb ember a felezőpont (20) körül vagy fölötte pontoz.
 
-**Magasabb (25–35).** Világos célt és érthető életet érzel. Ez nem jelent állandó biztonságot, és nem véd a nehéz időszakoktól.
+**Magasabb (25–35).** Világos célt és érthető életet érzel.
 
-A sávok nem rangsorolnak: azt tükrözik, mennyire áll össze most az életed története.
+A sávok nem rangsorolnak, csak azt jelzik, mennyire áll össze most az életed története.
 
 ## Esetek
 
@@ -118,7 +127,7 @@ A sávok nem rangsorolnak: azt tükrözik, mennyire áll össze most az életed 
 
 ### Ágota, 33 éves, védőnő
 
-Ágota imádja a munkáját, az MLQ megléte alskáláján magas pontot ért el. Közben három éve kimerült. Egyszer egy anya köszönetet mond neki, és Ágota sírva fakad.
+[példa] Ágota imádja a munkáját, az MLQ megléte alskáláján magas pontot ért el. Közben három éve kimerült. Egyszer egy anya köszönetet mond neki, és Ágota sírva fakad.
 
 A kolléganője megkérdezi:
 
@@ -132,7 +141,7 @@ A kolléganője megkérdezi:
 
 ### Béla, 52 éves, vállalkozó
 
-Béla vállalkozása csődbe ment. A pontszáma most alacsonyabb, mint egy éve. Azt mondja: „Minden, amit építettem, elveszett.”
+[példa] Béla vállalkozása csődbe ment. A pontszáma most alacsonyabb, mint egy éve. Azt mondja: „Minden, amit építettem, elveszett.”
 
 A fia megkérdezi:
 
@@ -145,7 +154,7 @@ Béla elkezd heti egyszer segíteni a fia focicsapatának. Fél évvel később 
 
 ### Teréz, 71 éves, özvegy
 
-Teréz azt mondja, nincs miért felkelnie, mióta a férje meghalt. A pontszáma alacsony, és mostanában alig eszik.
+[példa] Teréz azt mondja, nincs miért felkelnie, mióta a férje meghalt. A pontszáma alacsony, és mostanában alig eszik.
 
 A lánya hívja:
 
@@ -153,7 +162,9 @@ A lánya hívja:
 > „Nem volt kedvem.”
 > „Átmegyek, és főzök.”
 
-A lánya elviszi Terézt az orvoshoz is, ahol a gyász mellett a lehangoltságról is szó esik. A beszélgetések után Teréz újra elkezd hetente templomba járni.
+Amikor a lánya átér, óvatosan rákérdez: „Anya, gondoltál már arra, hogy nem akarsz tovább élni?” Teréz sokáig hallgat, aztán azt mondja, néha eszébe jut, hogy minek is van itt. A lánya nem ijed meg, és nem vitatkozik. Azt mondja: „Köszönöm, hogy elmondtad. Ezzel nem maradsz egyedül.” Együtt felhívják a háziorvost, a lány megadja anyjának a 116-123-as számot is, és hozzáteszi, hogy közvetlen veszélyben a 112-t kell hívni.
+
+Az orvosnál a gyász mellett a lehangoltságról is szó esik. Teréz a következő hetekben lassan, nem egyenes vonalban jut előbbre: van, hogy hetente elmegy a templomba, és van, hogy nem.
 
 [kérdés] Kinek mondanád el, ha az értelem elfogyna?
 
@@ -207,4 +218,4 @@ Ha heteken át nem érzed az életed értelmét, és ehhez étvágy- vagy alvás
 
 [kutatás] Források: Heintzelman és King (általános szint), Czekierda és mtsai (testi egészség), Boreham és Schutte (célérzet, depresszió, szorongás), Winger és mtsai (daganatos betegek), Park (jelentésalkotás), Naghiyaee és mtsai (az MLQ szerkezete), Li és mtsai, valamint Negru-Subtirica és mtsai (serdülők). Winger és munkatársai metaanalízisében a daganatos betegeknél az értelemérzés és a distressz átlagos korrelációja r = −0,41 volt.
 
-Ami korlátozza a fejezetet: a magyar fordítást nem próbálták ki hazai mintán, a pontsávokat mi húztuk, a hivatkozott vizsgálatokból sok más-más népességről szól, és az önbeszámolóból nem derül ki, hogy valódi vagy csak érzett az értelem. Szakember nem lektorálta. Az eredmény nem diagnózis; az értelem hiányérzete nem betegség, de egy lehangoltabb állapot kísérője lehet.
+Korlátok: az itteni fordítást nem próbálták ki hazai mintán, a pontsávokat mi húztuk, a vizsgálatok más-más népességről szólnak, és az önbeszámolóból nem derül ki, hogy valódi vagy csak érzett az értelem. Szakember nem lektorálta. Az eredmény nem diagnózis; az értelem hiányérzete nem betegség, de egy lehangoltabb állapot kísérője lehet.

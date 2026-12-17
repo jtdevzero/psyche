@@ -26,9 +26,9 @@ Három tétel tartozik ide, és mind az „Amikor feldúlt vagyok…” kezdetű
 
 A hat alskálás rövid változatot Kaufman és munkatársai közölték 2016-ban, a hosszú DERS tételeinek felével. Gouveia és munkatársai portugál nyelvű, 646 fős mintán elfogadható illeszkedést találtak. A magyar megfogalmazás itt készült, hazai mintán még nem vizsgálták, normaadat sincs.
 
-[kutatás] Hallion és munkatársai 427, kezelést kereső felnőtt adatain vetették össze a DERS-t és rövid formáit. A rövid változatokban erős általános tényező mellett az alskálák kisebb, önálló részt is hordoztak. Az egyetlen alskála, amely a kognitív-viselkedésterápia kimenetelét előre jelezte, a Célirányos működés („Goals”) volt: akinek feldúltan nehezebben ment a célra törés, annál gyengébben reagált a kezelésre, miközben az általános zavartság súlyosabb foka jobb eredményt jósolt.
+[kutatás] Hallion és munkatársai 427, kezelést kereső felnőtt adatain vetették össze a DERS-t és rövid formáit. A rövid változatokban erős általános tényező mellett az alskálák kisebb, önálló részt is hordoztak. A kezelés kimenetelét az általános tényező mellett csak egyetlen specifikus tényező, a Célirányos működés („Goals”) jelezte előre egy 202 fős résztvevői körben: akinek feldúltan nehezebben ment a célra törés, annál gyengébben reagált a kognitív-viselkedésterápiára, miközben az általános zavartság súlyosabb foka jobb eredményt jósolt.
 
-[magyarázat] Ebből nem az következik, hogy a te pontszámod megmondja, hogyan fog menni a terápiád. Legfeljebb annyi, hogy ezen az egy területen érdemes figyelni, és a magas érték nem jelent reménytelenséget. A tényleges teljesítményromlás mértékét a skála nem tudja, csak azt, hogy te hogyan éled meg.
+[magyarázat] Ez csoportszintű eredmény egy kezelést kereső mintán. Ebből nem az következik, hogy a te pontszámod megmondja, hogyan fog menni a terápiád, és a magas érték nem jelent reménytelenséget. A tényleges teljesítményromlás mértékét a skála nem tudja, csak azt, hogy te hogyan éled meg.
 
 ## Hogyan működik {d}
 
@@ -52,7 +52,7 @@ A nehézség eredetét három tételből nem lehet megmondani. Több útvonal is
 
 [magyarázat] Józanul annyi mondható, hogy a figyelem és az érzelem összefügg, de a „kimerülés” mint mechanizmus bizonytalan. A hátrányos múltból, vagy akár gyerekkori eseményekből nem következik, hogy nálad így lenne. Lehet, hogy semmit nem tudsz a korai évekről, és a mostani időszak a ludas.
 
-A Sloan-féle 2026-os, 188 vizsgálatra épülő metaanalízis szerint az érzelemszabályozási nehézségek sok pszichés csoportban meghaladják az egészséges kontrollokét. Ebből arra lehet gondolni, hogy a feldúlt állapotbeli figyelemzavar sokféle háttérrel jelenhet meg; a kérdőív azonban az okokat nem különíti el.
+[kutatás] A Sloan és munkatársai 2026-os, 188 vizsgálatra épülő metaanalízise szerint az érzelemszabályozási nehézségek a vizsgált pszichés csoportokban meghaladják az egészséges kontrollokét. Ebből arra lehet gondolni, hogy a feldúlt állapotbeli figyelemzavar sokféle háttérrel jelenhet meg; a kérdőív azonban az okokat nem különíti el.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -72,13 +72,13 @@ A harmadik feszültség a teljesítmény és az érték kapcsolata: aki a saját
 - „Egy pillanat, csak megnézem a telefont.”
 - „Ennyi idő alatt már rég végezhettem volna.”
 
-A „majd éjjel behozom” és a „mások tudnak dolgozni” mondatok különösen jellemzőek, mert látszólag motiválnak, valójában az alvást vagy az önbecsülést terhelik tovább, és egy rosszabb következő napot készítenek elő. A „előbb rendbe kell jönnöm” mondat egyszerre igaz és csapda: ha a rendbe jövés nem fogalmazódik meg konkrétan, sosem érkezik meg.
+A „majd éjjel behozom” és a „mások tudnak dolgozni” mondatok gyakran előfordulnak, mert látszólag motiválnak, valójában az alvást vagy az önbecsülést terhelik tovább, és egy rosszabb következő napot készítenek elő. Az „előbb rendbe kell jönnöm” mondat egyszerre igaz és csapda: ha a rendbe jövés nem fogalmazódik meg konkrétan, sosem érkezik meg.
 
 ## Aktiváló helyzetek és fenntartó körök
 
 Akkor válik érezhetővé, ha a munka vagy a tanulás egybeesik egy feldúlt szakasszal: nehéz beszélgetés, feszült kapcsolat, rossz hír, kritika, betegség vagy gyász idején. Alváshiány, éhség vagy túl sok teendő mellett a hatások összeadódnak. Ilyenkor nem a szorgalmad a kérdés, hanem az, mennyi belső kapacitás maradt.
 
-[modell] A sématerápiás nézőpont szerint a feszültség alatti munka három jellegzetes irányt vehet.
+[modell] A sématerápia megküzdési fogalmaiból (megadás, elkerülés, túlkompenzálás) kölcsönzött, szemléltető felosztás; a skála nem méri, és kifejezetten a munkára ez a szöveg alkalmazza őket, nem külön kutatás. Eszerint a feszültség alatti munka három jellegzetes irányt vehet.
 
 **Megadás.** „Ma már nem megy.” A feladat kiesik, a nap elveszik, és a másnap terhe nő.
 
@@ -100,7 +100,7 @@ A leggyakoribb fenntartó kör: feldúltság, a figyelem szűkül, a munka nem h
 
 **Család és gyerekek.** A szülőnek vagy gondozónak a feladatai nem halaszthatók, ezért a feldúltság közbeni helytállás különösen fárasztó. Itt a legfontosabb a támogató hálózat.
 
-**Egészség és szokások.** A kevés alvás, a koffein és a mozgáshiány egyszerre rontja a figyelmet és a hangulatot. Egy kis rendszeresség többet ér, mint egy nagy elhatározás.
+**Egészség és szokások.** A kevés alvás, a koffein és a mozgáshiány egyszerre rontja a figyelmet és a hangulatot.
 
 ## Erősségek és vakfoltok
 
@@ -116,21 +116,23 @@ A leggyakoribb fenntartó kör: feldúltság, a figyelem szűkül, a munka nem h
 
 **Halogatás.** A halogatás szokás lehet, amely akkor is megjelenik, ha nem vagy feldúlt. A DERS-tétel csak a feldúlt állapotot kérdezi. Tice és munkatársai szerint a halasztás hangulatszabályozó is lehet, de nem minden halasztás ilyen.
 
-**Impulzuskontroll.** A viselkedés kontrolljának kérdése (lásd Impulzuskontroll nehézsége). Lehet valaki jól uralni a tetteit, és közben nem tud koncentrálni, és fordítva.
+**Impulzuskontroll.** A viselkedés kontrolljának kérdése (lásd ders.impulse). Lehet valaki jól uralni a tetteit, és közben nem tud koncentrálni, és fordítva.
 
-**Szorongás.** A szorongás a figyelmet a fenyegetésre irányíthatja (Eysenck és munkatársai). A DERS nem választja el azt, hogy a nehézség szorongásból, harag miatt vagy gyászból fakad.
+**Szorongás.** A szorongás a figyelmet a fenyegetésre irányíthatja (Eysenck és munkatársai). A DERS nem különíti el, hogy a nehézség szorongásból, haragból vagy gyászból fakad.
 
 **Tökéletességre törekvés.** A túlzott elvárás gyakran szétterjeszti a feszültséget a munkára. A Célirányos működés alskála nem méri az elvárásokat.
 
+**A DERS többi alskálája.** A Célirányos működés a munka és a figyelem kérdése. Az Elfogadás hiánya (ders.nonacc) arról szól, hogyan viszonyulsz a saját érzésedhez, a Stratégiák hiánya (ders.strat) arról, hiszed-e, hogy van mit tenni, amikor feldúlt vagy, az Impulzuskontroll (ders.impulse) a tetteidről. Lehet, hogy csak ez az egy terület magas, és a többi nem: ilyenkor a munka az, ahol a feldúltság leginkább megmutatkozik, nem feltétlenül az egész érzelemszabályozásod nehéz. A teljes kép a ders.total fejezetben van.
+
 ## Alacsony, közepes és magas pontszám {d}
 
-A három válasz összege 3 és 15 közé esik. A három tartományt az oldal jelölte ki (az átlag 2,5-nél és 3,5-nél vág), klinikai határként ne kezeld őket, hazai mintán nem tesztelték. Három tételnél egyetlen válasz is átcsúsztathat a szomszéd sávba, így az eredmény inkább irányt jelez.
+A három válasz összege 3 és 15 közé esik. A három tartományt az oldal jelölte ki: az eszköz teljes átlagára használt 2,5 és 3,5 határt alkalmaztuk a három tételes alskálára (átlag 2,5 alatt 3–7, 3,5 fölött 11–15 pont); a kód csak az összátlagra ad sávot, ez az alskála-olvasat szövegbeli megállapodás. Klinikai határként ne kezeld őket, hazai mintán nem tesztelték. Három tételnél egyetlen válasz is átcsúsztathat a szomszéd sávba, így az eredmény inkább irányt jelez.
 
 **Alacsony (3–7).** Úgy tűnik, feldúltan is többnyire meg tudsz maradni a feladatnál. Ez jó ritmus lehet, de előfordulhat az is, hogy a munkába menekülés a megküzdés módja: aki mindig dolgozik, az nem biztos, hogy meg is nyugszik. Érdemes megnézni, hogy a feladat az érzés elől véd-e.
 
 **Közepes (8–10).** Néha vagy bizonyos helyzetekben igen: sok teher, kevés alvás, kapcsolati feszültség esetén észrevehetően romlik a munkád. A legtöbbet az segít, ha tudod, melyik kiváltó viszi el a figyelmed, és van egy előre elkészített, alacsony igényű feladatlistád a rosszabb napokra.
 
-**Magas (11–15).** A feldúltságban gyakran vagy majdnem mindig nehezen működsz. Ez nem lustaság, és nem jelent betegséget, de jelzés, hogy a feszültséged és a munkád között erős a kapcsolat. Ha ez hónapok óta fennáll, a munkahelyi vagy tanulmányi teljesítményed érdemben romlik, vagy fáradtság és lehangoltság kíséri, érdemes beszélni háziorvossal, pszichológussal vagy pszichoterapeutával. Hallion és munkatársainak adatai szerint éppen ez a terület az, amely a terápiás válasz szempontjából külön figyelmet érdemel, tehát a segítségkérés időszerű lehet.
+**Magas (11–15).** A feldúltságban gyakran vagy majdnem mindig nehezen működsz. Ez nem lustaság, és nem jelent betegséget, de jelzés, hogy a feszültséged és a munkád között erős a kapcsolat. Ha ez hónapok óta fennáll, a munkahelyi vagy tanulmányi teljesítményed érdemben romlik, vagy fáradtság és lehangoltság kíséri, érdemes beszélni háziorvossal, pszichológussal vagy pszichoterapeutával. A segítségkérés indoka a tartós működési romlás, nem a pontszám nagysága.
 
 Ha a hat terület közül ez emelkedik ki, a leghasznosabb a konkrét helyzeteket követni: mikor, milyen feladatnál, milyen érzésnél romlik a munka.
 
@@ -153,7 +155,7 @@ Egy kollégájával így beszélnek:
 
 Vilmos kipróbál egy szabályt: ha dühös vagy zaklatott, tíz percig sétál, utána kezdi a munkát, és este tizenegykor abbahagyja. Az első héten a hibák száma csökkent.
 
-Mit érdemes megfigyelni? Vilmos nem a hozzáállásán, hanem az időzítésen és az alváson változtatott.
+Vilmos nem a hozzáállásán, hanem az időzítésen és az alváson változtatott.
 
 [kérdés] Mikor dolgozol úgy, hogy közben tudod: ma már nem hatékony?
 
@@ -171,7 +173,7 @@ A témavezetőjével megbeszéli:
 
 Henrietta bevezeti a „rossz napi feladatlistát”: jegyzetek rendezése, irodalom olvasása, egy bekezdés. Három hét alatt a nehéz napok nem tűntek el, de nem estek ki teljesen.
 
-Mit érdemes megfigyelni? Henrietta nem szigort kapott, hanem kisebb, teljesíthető kötelességet.
+Henrietta nem szigort kapott, hanem kisebb, teljesíthető kötelességet.
 
 [kérdés] Melyik a legkisebb munkarész, amit rossz állapotban is képes vagy elvégezni?
 
@@ -190,7 +192,7 @@ A háziorvosával a következőket mondja:
 
 Az orvos kiszűri a fizikai okokat, és javasol egy beszélgetést pszichológussal a tartós terhelés miatt. Kornél emellett jegyzettömböt vezet, amelybe leírja a teendőit.
 
-Mit érdemes megfigyelni? A nehezített figyelmet nem érdemes egyből a képességekre fogni. Az alvás és a tartós gond gyakran jobb magyarázat, és az orvosi kivizsgálás is része a megoldásnak.
+A nehezített figyelmet nem érdemes egyből a képességekre fogni. Az alvás és a tartós gond gyakran jobb magyarázat, és az orvosi kivizsgálás is része a megoldásnak.
 
 [kérdés] Mi az a tartós gond, amely a háttérben viszi a figyelmedet?
 
@@ -245,7 +247,7 @@ Válassz naponta tíz percet, amikor szándékosan az aggodalmaiddal foglalkozol
 
 ## Mikor érdemes segítséget kérni?
 
-Szakember segítségét akkor érdemes kérned, ha a teljesítményed hetek óta jelentősen romlik, a figyelmi nehézségek mellé alvászavar, tartós lehangoltság vagy örömtelenség társul, a feszültséget alkohollal vagy más szerrel oldod, vagy már az egyszerű feladatok sem mennek. Első lépésnek a háziorvos vagy a klinikai szakpszichológus megfelel. Ha reménytelenség, önsértő gondolat vagy a menekülés vágya jelentkezik, ne maradj egyedül: közvetlen veszélyben hívd a 112-t, egyébként a 116-123-as Lelki Elsősegély Telefonszolgálatot, amely ingyenes és éjjel-nappal elérhető.
+Szakember segítségét akkor érdemes kérned, ha a teljesítményed hetek óta jelentősen romlik, a figyelmi nehézségek mellé alvászavar, tartós lehangoltság vagy örömtelenség társul, a feszültséget alkohollal vagy más szerrel oldod, vagy már az egyszerű feladatok sem mennek. Első lépésnek a háziorvos vagy a klinikai szakpszichológus megfelel. Ha a munkahelyed engedi, jelezhetsz a közvetlen vezetődnek vagy a HR-nek, hogy átmenetileg terheltebb vagy; sok helyen van munkahelyi tanácsadás vagy foglalkozás-egészségügyi orvos, és tartós romlásnál a háziorvos a betegállományról is dönthet. Ne várd meg vele a teljes kiégést. Ha reménytelenség, önsértő gondolat vagy a menekülés vágya jelentkezik, ne maradj egyedül: közvetlen veszélyben hívd a 112-t, egyébként a 116-123-as Lelki Elsősegély Telefonszolgálatot, amely ingyenes és éjjel-nappal elérhető.
 
 ## Szakirodalom és korlátok {d}
 

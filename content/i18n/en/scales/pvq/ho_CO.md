@@ -15,7 +15,9 @@ title: Conservation (higher-order value dimension)
 
 This score is not made up of separate questions: it is calculated from the average of six existing PVQ-21 items. Two are about security (a safe environment, a strong state that protects), two about conformity (people should do what they are told; one should always behave properly, even when no one is watching), two about tradition (modesty, following the customs received from family or religion). Your answers on a six-point scale show how much you resemble the person described. The system subtracts your overall 21-item average from the average of the six items, so that the result does not reflect your usual response style, but what ranks higher for you than the rest.
 
-The questionnaire is our own translation, made from the short version of the European Social Survey. I have not found a Hungarian validation or norms for it. The number therefore reflects only your own ranking.
+Conservation consists of three sub-values. **Security** (SE) is about the stability of the environment and the community; **conformity** (CO) is about restraining actions that hurt others or cause upheaval by breaking norms; **tradition** (TR) is about modesty and respect for the customs received from family or religion. The questionnaire gives two items for each, and the conservation score is their average. If one stands out, the three separate chapters (Security, Conformity, Tradition) give a more precise picture: it may be, for example, that tradition is important and rule-following less so. Values differ by community and age group too, and we know of no Hungarian norm; since the score is relative to your own average, it does not tell you how tradition-respecting you are compared with your surroundings.
+
+The questionnaire is our own translation, made from the short version of the European Social Survey. There is no known publication on its Hungarian validation or norms. The number therefore reflects only your own ranking.
 
 What this number does not show: whether you actually follow rules, whether you avoid conflict, how curious you are, and what content the order you favor has (a religious community, a workplace procedure and a family custom mean entirely different things). The edges of the three bands (−0.5 and +0.5) are set by this site; there is no published benchmark behind them.
 
@@ -47,9 +49,7 @@ The tension is usually felt in two places. One: you would hold on to the familia
 
 ## What the voice sounds like in the body and in language
 
-The voice of conservation often speaks in planned, calm sentences: "we're used to it", "that's how it's done", "let's check the rule first", "let's not take risks". In the body it may be accompanied by a contracting, cautious posture when something unexpected happens, and a loosening when the routine is familiar.
-
-With a low weight, a more flexible, less bound language appears: "it'll sort itself out", "why not try it". This can be freedom, but also uncertainty if there is nothing to hold on to alongside it.
+The voice of conservation often speaks in pre-planned sentences: "we're used to it", "that's how it's done", "let's not take risks". With low weight: "it'll work itself out", "why not try".
 
 ## Typical automatic thoughts
 
@@ -74,9 +74,7 @@ One cycle: order gives calm in the short run, so you try new things less often, 
 
 **Family.** Passing on family traditions is a strong bond. It is difficult when a child or the younger generation chooses a different path, and you experience this as a rejection of tradition.
 
-**Work.** Procedures, quality assurance, legal and financial work, where precision is needed. A blind spot is when innovation meets resistance.
-
-**Health.** Regular habits, check-ups and taking medication support stability. At the same time, a new situation, such as an illness, is harder to bear.
+**Work.** Procedures, quality assurance, jobs that demand precision. A blind spot is when innovation meets resistance.
 
 ## Strengths and blind spots
 
@@ -90,9 +88,11 @@ One cycle: order gives calm in the short run, so you try new things less often, 
 
 **Conservation and anxiety.** Conservation is a value, anxiety is a state. Someone can be anxious without considering the rule important, and rule-abiding without anxiety.
 
-**Conservation and conscientiousness (Big Five).** The trait of conscientiousness is about organization and perseverance. According to the 2015 meta-analysis by Parks-Leduc et al., covering sixty studies, traits and values are related, but not to a large extent, which means they are two separate constructs.
+[kutatás] **Conservation and conscientiousness (Big Five).** Conscientiousness as a trait is about organisation and perseverance. According to the 2015 meta-analysis by Parks-Leduc and colleagues covering sixty studies, traits and values are related, but the associations are generally not large, so according to the authors they are separate constructs. This does not mean that the two cannot go together in you.
 
 **Conservation and self-direction.** Self-direction is about choosing your own path, conservation about protecting the shared order. These can strain against each other, but they are not each other's opposites.
+
+**Conservation and compulsiveness, perfectionism.** A value is chosen: you know why you consider order important, and you can deviate from it. Compulsive rule-following is compulsion: the rule rules the day, and breaking it causes fear or lasting tension. If you recognise the latter, do not blame the value; it is worth talking to a professional.
 
 **Value and behavior.** Someone who gives a lot to order does not necessarily keep every rule; someone who gives little does not necessarily break them.
 
@@ -100,13 +100,11 @@ One cycle: order gives calm in the short run, so you try new things less often, 
 
 The system calculates the average of the six items and subtracts your average across all 21 items.
 
-**Low (below −0.5).** Protecting order is less important to you. This may come from a desire for freedom and flexibility, but also from having few things to hold on to; it is worth thinking through what gives you stability nonetheless.
+**Low (below −0.5).** Protecting order is less important to you. The score is ipsative (relative to the other values), so a low value only means that protecting order carries less weight compared with your other values; it says nothing about support or the lack of it.
 
 **Medium (between −0.5 and +0.5).** Conservation weighs about as much as an average value of yours; the situation decides when it steps forward or withdraws.
 
 **High (above +0.5).** For you, the protection of order is among the front runners. This is not yet rigidity; it is worth weighing which rule serves you and others, and which is only habit.
-
-The bands do not mean merit or fault: the question is whether it fits your life.
 
 ## Cases
 
@@ -127,7 +125,7 @@ His mentor asks:
 
 Gergely makes a list of what he would take with him to the new place, and asks for two conditions in the agreement.
 
-What can be seen here? Order is not an obstacle but a condition that can be built.
+Here order is not an obstacle but a condition that can be built.
 
 [kérdés] What could you take with you into the new situation?
 
@@ -146,7 +144,7 @@ The neighbor asks:
 
 Ilona cuts the Sunday lunch down to twice a month, and for the rest, her daughter decides what they cook together.
 
-What does this show? Tradition lives when there is choice in it.
+Tradition lives when there is choice in it.
 
 [kérdés] In which of your traditions could someone else have a say too?
 
@@ -158,18 +156,16 @@ Zoltán has lost his wife. He does not want to move anything in the house, and h
 
 His daughter asks quietly:
 
-> "What would Mom keep, if she were the one left?"
+> "What would Mum keep if she were here now?"
 > "The kitchen. And the roses."
 > "What if we went through the rest together?"
 > "Maybe the wardrobe. Slowly."
 
 Zoltán lets one wardrobe be rearranged, the kitchen and the garden unchanged.
 
-What does this teach? Conserving and letting go are not each other's opposites; the pace can also be a choice.
+Conservation and letting go are not opposites; the pace can also be a choice.
 
 [kérdés] What would you keep at all costs, and what is something of which you could let go a piece?
-
-**Summary.** Gergely asked for conditions, Ilona gave room, Zoltán moved slowly. None of them abandoned order, but reshaped it.
 
 ## Communication examples
 
@@ -217,7 +213,7 @@ Write down one situation in which order was protected and one in which change br
 
 ## When is it worth asking for help?
 
-If the inner tension is lasting because you have nothing to hold on to; if keeping the rules has become compulsive and dominates your day; if holding on is tearing your relationships apart; or if someone is forcing you by appealing to "order", talk to your family doctor or a psychologist. If you feel you are on the edge of collapse, the Lelki Elsősegély (Mental First Aid) number 116-123 (Hungary) can be called; in immediate danger, 112 will help. If you are outside Hungary, call your local emergency number (112 in the EU).
+If the inner tension is lasting because you have nothing to hold on to; if rule-keeping is already compulsive and rules the day; if clinging is tearing your relationships apart; or if someone coerces you by invoking "order", talk to your family doctor or a psychologist. If months after a loved one's death the grief does not ease, your everyday life stands still, or thoughts of not wanting to live come alongside the loss, do not stay alone with this: clinging is natural in grief, but so is help. If you feel on the edge of collapse, the Emotional First Aid number 116-123 can be called; in immediate danger 112 helps.
 
 ## Literature and limits {d}
 

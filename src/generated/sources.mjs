@@ -62,7 +62,7 @@ export const sourcesData8={
   2002
  ],
  "regulation": [
-  "Aldao és mtsai · Emotion-regulation strategies",
+  "Aldao és mtsai · Emotion-regulation strategies across psychopathology: A meta-analytic review",
   "Metaanalízis",
   "20015584",
   2010
@@ -116,8 +116,8 @@ export const sourcesData8={
   2023
  ],
  "positive": [
-  "Interventions fostering strengths and virtues",
-  "21 áttekintés összegzése",
+  "Cebolla és mtsai · Interventions fostering strengths and virtues",
+  "Szisztematikus áttekintés RCT-kről (162 RCT, 33 032 fő)",
   "40825671",
   2025
  ],
@@ -171,7 +171,7 @@ export const sourcesData8={
  ],
  "saggino2018": [
   "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
-  "Mérőeszköz-vizsgálat (olasz változat)",
+  "Mérőeszköz-vizsgálat (148 klinikai és 918 nem klinikai fő)",
   "29636710",
   2018
  ],
@@ -488,7 +488,7 @@ export const sourcesData8={
   2017
  ],
  "vukasovic2015": [
-  "Vukasović és mtsai · Heritability of personality: A meta-analysis of behavior genetic studies",
+  "Vukasović és Bratko · Heritability of personality: A meta-analysis of behavior genetic studies",
   "Metaanalízis",
   "25961374",
   2015
@@ -506,7 +506,7 @@ export const sourcesData8={
   2004
  ],
  "poropat2009": [
-  "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+  "Poropat · A meta-analysis of the five-factor model of personality and academic performance",
   "Metaanalízis",
   "19254083",
   2009
@@ -666,6 +666,12 @@ export const sourcesData8={
   "Randomizált kontrollált vizsgálat",
   "24322378",
   2014
+ ],
+ "lobbestael2010": [
+  "Lobbestael és mtsai · Reliability and validity of the short Schema Mode Inventory (SMI)",
+  "Mérőeszköz-vizsgálat (N = 863)",
+  "20487590",
+  2010
  ],
  "dunne2018": [
   "Dunne és mtsai · The role of aggression-related early maladaptive schemas and schema modes in aggression in a prisoner sample",
@@ -1122,6 +1128,12 @@ export const sourcesData8={
   "Keresztmetszeti vizsgálat (314 fő)",
   "29593627",
   2018
+ ],
+ "gratz2004": [
+  "Gratz és Roemer · Multidimensional Assessment of Emotion Regulation and Dysregulation: Development, Factor Structure, and Initial Validation of the Difficulties in Emotion Regulation Scale",
+  "Mérőeszköz-vizsgálat",
+  "https://doi.org/10.1023/B:JOBA.0000007455.08539.94",
+  2004
  ],
  "kaufman2016": [
   "Kaufman és mtsai · The Difficulties in Emotion Regulation Scale Short Form (DERS-SF): Validation and Replication in Adolescent and Adult Samples",
@@ -2043,7 +2055,7 @@ export const sourcesData8={
  ],
  "sofferdudek2017": [
   "Soffer-Dudek · Daily Elevations in Dissociative Absorption and Depersonalization in a Nonclinical Sample Are Related to Daily Stress and Psychopathological Symptoms",
-  "Naplóvizsgálat (184 egyetemista, 14 nap)",
+  "Naplóvizsgálat (184 egyetemista, közülük 78 napi napló 14 napon át)",
   "29087250",
   2017
  ],
@@ -3877,6 +3889,12 @@ export const sourcesData8={
   "39611198",
   2024
  ],
+ "carlson1993": [
+  "Carlson és mtsai · Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study",
+  "Többközpontú validációs vizsgálat (1051 fő)",
+  "8317572",
+  1993
+ ],
  "bernstein1986": [
   "Bernstein és Putnam · Development, reliability, and validity of a dissociation scale",
   "Eszközfejlesztési vizsgálat",
@@ -4045,6 +4063,12 @@ export const sourcesData8={
   "25526910",
   2015
  ],
+ "acevedo2009": [
+  "Acevedo és Aron · Does a long-term relationship kill romantic love?",
+  "Áttekintés és metaanalízis (25 vizsgálat)",
+  "https://doi.org/10.1037/a0014226",
+  2009
+ ],
  "campbell1996": [
   "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
   "Mérőeszköz-fejlesztés és validálás",
@@ -4086,6 +4110,12 @@ export const sourcesData8={
   "Hosszmetszeti és kísérleti vizsgálatok (négy vizsgálat)",
   "20438221",
   2010
+ ],
+ "papp2017mspss": [
+  "Papp-Zipernovszky és mtsai · Multidimensional Scale of Perceived Social Support – Hungarian Version",
+  "Mérőeszköz-nyilvántartás (PsycTESTS)",
+  "https://doi.org/10.1037/t65343-000",
+  2017
  ],
  "zimet1988": [
   "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",
@@ -4347,7 +4377,7 @@ export const sourcesData8={
  ],
  "lee2014": [
   "Lee és Kim · Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale",
-  "Pszichometriai vizsgálat (koreai RRS)",
+  "Pszichometriai vizsgálat (koreai RRS-R, 79 depressziós beteg)",
   "24605125",
   2014
  ],
@@ -4446,6 +4476,204 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "schwartz2002": [
+  "Schwartz és mtsai · Maximizing versus satisficing: happiness is a matter of choice",
+  "Kérdőíves és kísérleti vizsgálatok",
+  "12416921",
+  2002
+ ],
+ "iyengar2006": [
+  "Iyengar és mtsai · Doing better but feeling worse. Looking for the \"best\" job undermines satisfaction",
+  "Követéses vizsgálat (végzős hallgatók álláskeresése)",
+  "16466422",
+  2006
+ ],
+ "somer2016": [
+  "Somer és mtsai · Development and validation of the Maladaptive Daydreaming Scale (MDS)",
+  "Mérőeszköz-vizsgálat (447 fő, 45 ország)",
+  "26707384",
+  2016
+ ],
+ "schmitt2005": [
+  "Schmitt és Allik · Simultaneous administration of the Rosenberg Self-Esteem Scale in 53 nations: exploring the universal and culture-specific features of global self-esteem",
+  "Kultúrák közti mérőeszköz-vizsgálat (53 ország, 16 998 fő)",
+  "16287423",
+  2005
+ ],
+ "bowen2009": [
+  "Bowen és Marlatt · Surfing the urge: brief mindfulness-based intervention for college student smokers",
+  "Randomizált kísérlet (123 egyetemista dohányos)",
+  "20025372",
+  2009
+ ],
+ "bernard2018": [
+  "Bernard és mtsai · Racial discrimination, racial identity, and impostor phenomenon: A profile approach",
+  "Longitudinális vizsgálat (157 afroamerikai egyetemista)",
+  "28414495",
+  2018
+ ],
+ "hendrick1998": [
+  "Hendrick és mtsai · The Love Attitudes Scale: Short Form",
+  "Skálafejlesztés (3 vizsgálat, több mint 2700 résztvevő)",
+  "https://doi.org/10.1177/0265407598152001",
+  1998
+ ],
+ "chrysant2013": [
+  "Chrysant · Effectiveness and safety of phosphodiesterase 5 inhibitors in patients with cardiovascular disease and hypertension",
+  "Áttekintés",
+  "23917809",
+  2013
+ ],
+ "taylor2015": [
+  "Taylor és mtsai · Changes in attachment representations during psychological therapy",
+  "Szisztematikus áttekintés",
+  "24559454",
+  2015
+ ],
+ "yafi2016": [
+  "Yafi és mtsai · Erectile dysfunction",
+  "Áttekintés",
+  "27188339",
+  2016
+ ],
+ "carrillo2019": [
+  "Carrillo és mtsai · Effects of the Best Possible Self intervention: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "31545815",
+  2019
+ ],
+ "hewitt1991": [
+  "Hewitt és Flett · Perfectionism in the self and social contexts: conceptualization, assessment, and association with psychopathology",
+  "Mérőeszköz- és személyiségvizsgálat",
+  "2027080",
+  1991
+ ],
+ "colquitt2001": [
+  "Colquitt · On the dimensionality of organizational justice: a construct validation of a measure",
+  "Mérőeszköz-vizsgálat",
+  "11419799",
+  2001
+ ],
+ "serretti2009": [
+  "Serretti és Chiesa · Treatment-emergent sexual dysfunction related to antidepressants: a meta-analysis",
+  "Metaanalízis",
+  "19440080",
+  2009
+ ],
+ "snell1991": [
+  "Snell és mtsai · Development of the Sexual Awareness Questionnaire: Components, reliability, and validity",
+  "Mérőeszköz-fejlesztés",
+  "https://doi.org/10.1007/bf00850140",
+  1991
+ ],
+ "worthington2007": [
+  "Worthington és mtsai · Forgiveness, Health, and Well-Being: A Review of Evidence for Emotional Versus Decisional Forgiveness, Dispositional Forgivingness, and Reduced Unforgiveness",
+  "Áttekintés",
+  "https://doi.org/10.1007/s10865-007-9105-8",
+  2007
+ ],
+ "snyder1991": [
+  "Snyder és mtsai · The will and the ways: development and validation of an individual-differences measure of hope",
+  "Mérőeszköz-fejlesztés és validálás (remény: akaraterő és utak)",
+  "2037968",
+  1991
+ ],
+ "diener2006": [
+  "Diener és mtsai · Beyond the hedonic treadmill: revising the adaptation theory of well-being",
+  "Elméleti áttekintés",
+  "16719675",
+  2006
+ ],
+ "diener1995": [
+  "Diener és Diener · Cross-cultural correlates of life satisfaction and self-esteem",
+  "Keresztmetszeti vizsgálat (31 ország, 13 118 egyetemista)",
+  "7738768",
+  1995
+ ],
+ "martin2003": [
+  "Martin és mtsai · Individual differences in uses of humor and their relation to psychological well-being: Development of the Humor Styles Questionnaire",
+  "Mérőeszköz-fejlesztés (humorstílusok)",
+  "https://doi.org/10.1016/S0092-6566(02)00534-2",
+  2003
+ ],
+ "schmitt2014": [
+  "Schmitt és mtsai · The consequences of perceived discrimination for psychological well-being: a meta-analytic review",
+  "Metaanalízis (328 hatásméret, N = 144 246)",
+  "24547896",
+  2014
+ ],
+ "chen2015": [
+  "Chen és mtsai · Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+  "Mérőeszköz-vizsgálat (négy kultúra)",
+  "https://doi.org/10.1007/s11031-014-9450-1",
+  2015
+ ],
+ "yogman2018": [
+  "Yogman és mtsai · The Power of Play: A Pediatric Role in Enhancing Development in Young Children",
+  "Klinikai állásfoglalás (AAP)",
+  "30126932",
+  2018
+ ],
+ "taras2010": [
+  "Taras és mtsai · Examining the impact of Culture's consequences: a three-decade, multilevel, meta-analytic review of Hofstede's cultural value dimensions",
+  "Metaanalízis (598 vizsgálat)",
+  "20476824",
+  2010
+ ],
+ "pauwels2018": [
+  "Pauwels és mtsai · Validation of the Young Schema Questionnaire-Short Form in a Flemish Community Sample",
+  "Mérőeszköz-vizsgálat (672 fő)",
+  "30479806",
+  2018
+ ],
+ "franz2008": [
+  "Franz és mtsai · Alexithymia in the German general population",
+  "Reprezentatív felmérés (1859 fő, TAS-20 német változata)",
+  "17934682",
+  2008
+ ],
+ "feng2026": [
+  "Feng és mtsai · Exploring the relationship between social media use and loneliness in adolescents and young adults: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (59 vizsgálat)",
+  "42479167",
+  2026
+ ],
+ "ghazisaeedi2022": [
+  "Ghazisaeedi és mtsai · Validity, Reliability, and Optimal Cut-off Scores of the WHO-5, PHQ-9, and PHQ-2 to Screen Depression Among University Students in Iran",
+  "Mérőeszköz-vizsgálat (400 iráni egyetemista)",
+  "33495691",
+  2022
+ ],
+ "steel2010": [
+  "Steel · Arousal, avoidant and decisional procrastinators: Do they exist?",
+  "Mérőeszköz-közlés (IPS)",
+  "https://doi.org/10.1016/j.paid.2010.02.025",
+  2010
+ ],
+ "braun2024": [
+  "Braun és mtsai · Mindful self-compassion for veteran women with a history of military sexual trauma: feasibility, acceptability, potential benefits, and considerations",
+  "Programértékelés (9 fő)",
+  "38349003",
+  2024
+ ],
+ "kristensen2005": [
+  "Kristensen és mtsai · The Copenhagen Burnout Inventory: A new tool for the assessment of burnout",
+  "Mérőeszköz-fejlesztés (CBI)",
+  "https://doi.org/10.1080/02678370500297720",
+  2005
+ ],
+ "martos2012": [
+  "Martos és Konkolÿ Thege · Those who search and those who find – Assessing the presence of and search for the meaning in life with the Hungarian version of the Meaning in Life Questionnaire",
+  "Mérőeszköz-adaptáció (magyar MLQ, négy minta, 1290 fő)",
+  "https://doi.org/10.1556/mpszle.67.2012.1.8",
+  2012
+ ],
+ "cowden2022": [
+  "Cowden és mtsai · Religious/spiritual struggles and psychological distress: A test of three models in a longitudinal study of adults with chronic health conditions",
+  "Követéses vizsgálat (302 felnőtt, krónikus betegség)",
+  "34398979",
+  2022
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

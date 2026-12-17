@@ -99,50 +99,50 @@ Die Position in der Rangfolge sagt mehr als die rohe Zahl: Wenn die Neugier unte
 
 ## Fallbeispiele
 
-Réka, Tamás und Erzsi stammen aus meiner Fantasie und beziehen sich auf keine reale Person. Dein Leben kann sich davon beliebig unterscheiden.
+Panna, Marcell und Ilus stammen aus meiner Fantasie und beziehen sich auf keine reale Person. Dein Leben kann sich davon beliebig unterscheiden.
 
-### Réka, 29, Krankenschwester
+### Panna, 29, Krankenschwester
 
-Réka liest auch nach der Nachtschicht über die Geschichte des Heilens. Ihre Kolleginnen und Kollegen mögen ihre Fragen, aber laut der Stationsleiterin sollte sie vor den Patienten weniger fragen.
+Panna liest auch nach der Nachtschicht über die Geschichte des Heilens. Ihre Kolleginnen und Kollegen mögen ihre Fragen, aber laut der Stationsleiterin sollte sie vor den Patienten weniger fragen.
 
-[példa] Bei Réka bereichert die Neugier die Beziehung, sprengt aber manchmal den Zeitrahmen.
+[példa] Bei Panna bereichert die Neugier die Beziehung, sprengt aber manchmal den Zeitrahmen.
 
 > „Wann fragst du gut?“
 > „Wenn der Patient wirklich erzählen will.“
 > „Und wann schlecht?“
 > „Wenn ich ihm ansehe, dass er müde ist, und ich trotzdem weitermache.“
 
-Réka lernt, zuerst zu schauen, ob der andere die Kraft für das Gespräch hat.
+Panna lernt, zuerst zu schauen, ob der andere die Kraft für das Gespräch hat.
 
 [kérdés] Woran merkst du, dass deine Frage für den anderen schon eine Last ist?
 
-### Tamás, 41, Informatiker
+### Marcell, 41, Informatiker
 
-Tamás seziert in jeder Besprechung die Nebenäste der Lösung. Das Team schätzt ihn, aber die Fristen verrutschen.
+Marcell seziert in jeder Besprechung die Nebenäste der Lösung. Das Team schätzt ihn, aber die Fristen verrutschen.
 
-[példa] Bei Tamás stoßen Neugier und Abschluss zusammen: viele offene Fragen, wenige Entscheidungen.
+[példa] Bei Marcell stoßen Neugier und Abschluss zusammen: viele offene Fragen, wenige Entscheidungen.
 
 > „Welche Frage wird für die Lösung gebraucht?“
 > „Vielleicht zwei von elf.“
 > „Und die übrigen?“
 > „Die sind nur interessant.“
 
-Tamás führt für die Nebenfragen eine „Später“-Liste und beschäftigt sich einmal pro Woche damit.
+Marcell führt für die Nebenfragen eine „Später“-Liste und beschäftigt sich einmal pro Woche damit.
 
 [kérdés] Welche deiner Fragen ist interessant, aber nicht dringend?
 
-### Erzsi, 72, Bibliothekarin im Ruhestand
+### Ilus, 72, Bibliothekarin im Ruhestand
 
-Erzsi hat von ihrem Enkelkind das Videotelefonieren gelernt, dann einen Sprachkurs begonnen. Ihre Umgebung wurde einsamer, aber ihre Welt nicht enger.
+Ilus hat von ihrem Enkelkind das Videotelefonieren gelernt, dann einen Sprachkurs begonnen. Ihre Umgebung wurde einsamer, aber ihre Welt nicht enger.
 
-[példa] Bei Erzsi ist die Neugier eine der Ressourcen des Älterwerdens: Neues bindet sie an die Gegenwart.
+[példa] Bei Ilus ist die Neugier eine der Ressourcen des Älterwerdens: Neues bindet sie an die Gegenwart.
 
 > „Was hat dich zum Kurs getrieben?“
 > „Dass ich nicht nur über die Vergangenheit rede.“
 > „Was bringt das?“
 > „Neue Bekannte und neue Fragen.“
 
-Erzsi schließt sich jetzt einem lokalen Geschichtskreis an.
+Ilus schließt sich jetzt einem lokalen Geschichtskreis an.
 
 [kérdés] Was hält dich in der Gegenwart, jetzt, in deinem jetzigen Lebensabschnitt?
 

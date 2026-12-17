@@ -19,21 +19,23 @@ The four items name different routes to calming down: finding a calm inner point
 
 It does not measure whether you actually do them, but how characteristic they are of you in your own view. It doesn't tell you how effective they are, and it doesn't distinguish attending to the body from other soothing methods (a walk, a conversation, music). Two people can be calm by entirely different paths.
 
-The items are a local translation; I know of no study of the Hungarian version. The English work that showed the eight areas was carried out with visitors to a London museum, and it concerns the MAIA-2 as developed by Mehling. The bands were drawn by us.
+The items are a local translation; I know of no study of the Hungarian version. The English work confirming the eight-area structure of the MAIA-2 (Mehling et al., 2018) was carried out with visitors to the Science Museum in London (N = 1,090). The bands were drawn by us.
+
+The MAIA-2 consists of 37 items in total, divided into eight areas. Of these, this chapter covers only the four items of self-regulation (items 28–31); the other seven areas have their own chapters.
 
 This is not a measure of anxiety or mood, and not a diagnostic tool. With a low average you can still be a good self-regulator by other routes, and with a high average you can still have hard periods. If paying attention to your breathing feels more unsettling than calming for you, "no" may be the true answer to the item.
 
 ## How it works {d}
 
-The pattern is simple: the body signals (it tightens, it speeds up), you notice, and you take a step that works with the body (a slower exhale, loosening up, feeling the soles of your feet), and then you check what has changed. If it goes well, your thoughts quiet down as well.
+The pattern is simple: the body signals (it tightens, it speeds up), you notice, and you take a step that works with the body (a slower exhale, loosening up, feeling the soles of your feet), and then you check what has changed. If it goes well, your thoughts may quiet down as well.
 
 [kutatás] According to the review by Price and Hooven (2018), emotion regulation is linked to sensing internal bodily signals, and teaching body awareness skills may improve regulation. The therapeutic model they describe (MABT) is built on identifying, accessing and appraising those signals.
 
 [magyarázat] This is a conceptual framework, not a promise: whether your own method works only trying it out can show.
 
-[kutatás] In a primary care sample of 281 people (Dunne et al., 2021), the average self-regulation score of those with more severe depression was lower (p < 0.05); the most striking difference, however, appeared in body trust. They were measured at a single point in time.
+[kutatás] In a primary care sample of 281 people (Dunne et al., 2021), the average self-regulation score of those with moderate or severe depression was lower (p < 0.05); the strongest association, however, appeared with body trust, and after correction for multiple comparisons only that one remained significant. They were measured at a single point in time.
 
-[magyarázat] We don't know whether low mood reduced self-regulation or the other way around. The right reading is that using the body to calm yourself and mood are probably connected, and we don't know the direction.
+[magyarázat] We don't know whether low mood reduced self-regulation or the other way around. The right reading is that using the body to calm yourself and mood may be connected, and we don't know the direction.
 
 ## Where it may come from {d}
 
@@ -44,6 +46,8 @@ Why the bodily route to calming down comes easily or with difficulty for you is 
 [modell] Another: if someone received physical soothing, such as a hug or rocking, it could later become a routine of their own.
 
 [magyarázat] The third: sport, yoga, singing or playing an instrument can teach you how your breathing changes with tension. The fourth: a hard period can teach you to avoid the body, because every sensation seemed frightening; this works against self-regulation, but it is not final.
+
+[modell] If paying attention to the body feels frightening or overwhelming (for example after a difficult experience or dissociation), start by paying attention to an external object: look around, name three things in the room, and only then approach your body, preferably with a professional. Paying attention to the body is not an obligatory path.
 
 ## Unmet needs and inner conflict
 
@@ -59,7 +63,7 @@ Inner conflict: one part wants calm, while another fears that if you slow down, 
 - "I'd rather think; at least that gets me somewhere."
 - "It must be silly to try something like this."
 
-These thoughts are not wrong, but if they rule out the experiment, they strengthen the belief.
+These thoughts are understandable; it is only worth noticing that if they rule out the experiment, the belief is never put to the test.
 
 ## Triggering situations and maintaining loops
 
@@ -83,13 +87,13 @@ The triggers: a deadline, an argument, an exam, a long wait, waking up in the ni
 
 ## Strengths and blind spots
 
-*Strengths of a high average:* quicker recovery, more confidence in difficult situations.
+*Strengths of a high average:* you may recover faster and have more confidence in difficult situations. Four self-report items do not establish this.
 
 *Blind spots of a high average:* calming through the body can turn into avoidance ("I'm just breathing, I'm not dealing with the problem").
 
 *Strengths of a low average:* you may have other methods: talking, movement, writing.
 
-*Blind spots of a low average:* tension can keep growing because there is nothing to stop it with.
+*Blind spots of a low average:* if you have no other means either, tension can keep growing.
 
 ## Distinctions
 
@@ -103,11 +107,11 @@ The triggers: a deadline, an argument, an exam, a long wait, waking up in the ni
 
 ## Low, medium and high score {d}
 
-We read the average of the four items between 0 and 5. The cut-offs around 2.5 and 3.5 are convenience divisions in the app; there is neither clinical nor Hungarian norm data behind them.
+We read the average of the four items between 0 and 5. The cut-offs (low: below 2.5; middle: 2.5–3.5; high: above 3.5) are convenience divisions in the app; there is neither clinical nor Hungarian norm data behind them.
 
-**Low range.** You rarely turn to your body for calm: you may not know this route, or you may be calming yourself in another way.
+**Low range (below 2.5).** You rarely turn to your body for calm: you may not know this route, or you may be calming yourself in another way.
 
-**Middle range.** Sometimes it works, sometimes it doesn't. It is worth noting on which days it succeeds.
+**Middle range (2.5–3.5).** Sometimes it works, sometimes it doesn't. It is worth noting on which days it succeeds.
 
 **High (above 3.5).** You rely on your body. Take care that the content of the problem doesn't slip past you.
 
@@ -141,9 +145,7 @@ Before exams Zsolt freezes up, and the nights are long.
 > "If you had a button that calms you down, what would you do?"
 > "I'd go for a run."
 
-[példa] Zsolt regarded running as regulation, and began to follow his breathing while running.
-
-**Summary:** calming through the body has many forms, and you have to find your own path.
+[példa] Zsolt regarded running as regulation, and began to follow his breathing while running: this way the movement became a practice that fits the items of the scale.
 
 ## Communication examples
 
@@ -163,7 +165,7 @@ If paying attention to your breath or body brings on panic, dizziness or strong 
 
 Inhale for a count of four, exhale for a count of six, sitting or standing.
 
-*Careful:* don't force it; if you feel dizzy, return to normal breathing.
+*Careful:* don't force it; if you feel dizzy, return to normal breathing. In case of respiratory or heart disease (for example asthma, COPD), talk to your doctor first.
 
 ### 2. Sole point
 
@@ -188,6 +190,8 @@ Find a less tense part of your body (a hand, an ankle) and keep your attention t
 Note down: what the tension was, what you did, what changed on a 0–10 scale.
 
 *Careful:* don't score the outcome as "good" or "bad".
+
+One line for one day: *What did I notice?* (where the body is, what changed) · *Tension before/after* (0–10) · *What did I do?* Only you see the pattern; the goal is experience, not performance.
 
 ## When is it worth asking for help?
 

@@ -5,7 +5,7 @@ instrument: tfeq
 tier: B
 status: mintafejezet
 review: nincs
-sources: [karlsson2000, delauzon2004, malkkikeinanen2024, evers2018, sze2025, borm2025, giddens2023, arnow1995, regulation, emotion]
+sources: [karlsson2000, delauzon2004, malkkikeinanen2024, evers2018, sze2025, borm2025, giddens2023, arnow1995, chang2026, regulation, emotion]
 related: [tfeq.UE, tfeq.CR, ders.strat, ders.impulse, smi.soother, smi.vuln, scs.SK]
 updated: 2026-12-15
 ---
@@ -26,15 +26,15 @@ Három állítás tartozik ide, és mindegyik egy érzést köt az evéshez: szo
 
 Ebben a fejezetben a Three-Factor Eating Questionnaire egyik részskálájáról van szó. A tizennyolc tételes rövid változatot Karlsson és mtsai (2000) hozták létre egy 4377 fős, elhízással élő svéd mintán, ahol az eredeti háromfaktoros szerkezet nem ismétlődött meg, ezért állították össze a tizennyolc tételes változatot. A mi változatunk helyi fordítás, magyar normaadat és nyelvi validálás nélkül. Más mintákon sem mindenütt tartott a szerkezet: finn, idősödő férfiaknál Malkki-Keinänen és mtsai (2024) három tételt kihagytak, a skálák mégis hasonlóan rendeződtek.
 
-Három tételnél egyetlen válasz is nagyot mozdít az összegen. A skála nem mutatja meg, mennyit eszel, mit eszel, és nem mond semmit az étkezési zavarokról. Azt sem tudja, hogy az evés a feszültségre válasz vagy puszta szokás; csak azt, hogy te hogyan látod.
+Három tételnél egyetlen válasz is nagyot mozdít az összegen. A skála nem mutatja meg, mennyit eszel, mit eszel, és nem mond semmit az étkezési zavarokról. Csak a túlevés irányát kérdezi: sokan stressz alatt épp elveszítik az étvágyukat, és ez a skálán alacsony számként jelenik meg, miközben a feszültség ugyanúgy hat az evésre. Az étvágyat és az evést más tényezők is módosíthatják: néhány gyógyszer, az alváshiány, a hormonális ciklus, a pajzsmirigy vagy más testi betegség. Ha az étvágyad tartósan, magyarázat nélkül megváltozott, először ezt érdemes az orvosoddal átbeszélni. Azt sem tudja, hogy az evés a feszültségre válasz vagy puszta szokás; csak azt, hogy te hogyan látod.
 
 A sávhatárokat mi húztuk meg (lásd lejjebb); nem publikált klinikai értékek.
 
 ## Hogyan működik {d}
 
-Az érzelmi evés kör: valami kellemetlen jön (szorongás, rossz hír, üres este), a test feszültséget jelez, és a kéznél lévő, gyors megkönnyebbülést adó dolog az evés. Íz, rágás, a figyelem elterelése: pár percig tényleg enyhül a nyomás. Ez erősíti a mintát, mert az agy megtanulja, hogy a rossz érzésre ez a válasz.
+[modell] Az érzelmi evés kör: valami kellemetlen jön (szorongás, rossz hír, üres este), a test feszültséget jelez, és a kéznél lévő, gyors megkönnyebbülést adó dolog az evés. Íz, rágás, a figyelem elterelése: pár percig tényleg enyhül a nyomás. Ez erősítheti a mintát: a megkönnyebbülés megtanítja, hogy a rossz érzésre ez a válasz.
 
-[kutatás] Borm és mtsai (2025) 42 vizsgálat, 1745 résztvevő adatait összesítették, amelyekben az emberek a napi életben, telefonos kérdéssel jelezték hangulatukat. Az evési rohamok előtt következetesen romlott a hangulat, a roham utáni javulás viszont vegyes képet mutatott.
+[kutatás] Borm és mtsai (2025) 42 önálló vizsgálat, 1745 résztvevő adatait összesítették, amelyekben az emberek a mindennapi életben, applikációval jelezték hangulatukat. Az evési rohamok előtt következetesen romlott a hangulat, a roham utáni javulás viszont vegyes képet mutatott.
 
 [magyarázat] Az eredmény evési rohamokról szól, ezért a te mindennapi, enyhébb evésedre csak óvatosan vonatkoztatható. Annyit mutat, hogy a rossz hangulat megelőzheti az evést, a megkönnyebbülés pedig nem biztos, hogy tartós.
 
@@ -111,11 +111,13 @@ Tipikus kiváltók: este, egyedül, hosszú nap után, munkahelyi vita, magányo
 
 ## Megkülönböztetés
 
-**Érzelmi evés és éhség.** A test éhsége lassan épül és bármilyen étellel csillapodik; az érzelmi késztetés gyors, és gyakran egy bizonyos ízt akar.
+**Érzelmi evés és éhség.** A test éhsége általában lassan épül, és többnyire bármilyen étellel csillapodik; az érzelmi késztetés gyakran gyors, és sokszor egy bizonyos ízt akar.
 
 **Érzelmi evés és kontrollálatlan evés.** Az előbbi az okot kérdezi (érzés), az utóbbi a kontroll érzetét; a kettő átfedhet (tfeq.UE).
 
 **Érzelmi evés és visszafogás.** Arnow és mtsai (1995) szerint a kettő külön dimenzió (tfeq.CR).
+
+**Érzelmi evés és evési rohamok.** Az érzelmi evés lehet apró, szinte észrevétlen vigasz is. Az evési roham ennél más: rövid idő alatt szokatlanul sok étel fogy el, közben úgy érzed, hogy nem tudod abbahagyni, utána pedig erős szégyen vagy bűntudat jön, és sokan titkolják. Fontos határ még a diétázás vagy a visszafogás utáni „leszakadás” is: ha napokig szigorúan korlátozod az evést, a későbbi túlevés mögött a megvonás is állhat, nemcsak az érzés. Ez a három minta keveredhet, és egy háromtételes skála nem tudja szétválasztani őket. Ha az evés kontrollvesztéssel, titkolózással vagy erős szégyennel jár, szakember segít eligazodni.
 
 **Érzelmi evés és étkezési zavar.** Három kérdésből ilyet nem lehet megállapítani. Ha az evés titkolózással, kontrollvesztéssel vagy erős szégyennel jár, szakember tud továbblépni veled.
 
@@ -146,7 +148,7 @@ Bence a hibajavítás utáni estéken a hűtő előtt találja magát. Nem éhes
 
 Bence egy rövid sétát próbál ki, és megfigyeli, hogy a mozgás után az „üresség” enyhül. Nem mindig, de gyakran.
 
-Figyeld meg: az érzés neve (üresség) eltér a megoldástól.
+Mire érdemes figyelni: az érzés neve (üresség) eltér a megoldástól.
 
 [kérdés] Mitől érzed, hogy véget ért a napod?
 
@@ -161,7 +163,7 @@ Dóra az iskolai szünetek után lehangolt. Ilyenkor édességgel vigasztalja ma
 
 Dóra naplót kezd írni a lehangoltságról, nem az evésről.
 
-Figyeld meg: a szégyen levétele után kicsit könnyebb a valódi érzésre nézni.
+Mire érdemes figyelni: a szégyen levétele után kicsit könnyebb a valódi érzésre nézni.
 
 [kérdés] Mikor szoktad magadat megbüntetni egy vigasz miatt?
 
@@ -176,7 +178,7 @@ Lilla messze él a családjától. Vizsgaidőszakban magányosnak érzi magát, 
 
 Hívni kezdi a testvérét evés közben. Az evés megmarad, de a magány kisebb.
 
-Figyeld meg: nem az evés megszüntetése volt a cél, hanem a kapcsolódás hozzáadása.
+Mire érdemes figyelni: nem az evés megszüntetése volt a cél, hanem a kapcsolódás hozzáadása.
 
 [kérdés] Kit hívhatnál ilyenkor, ha nem a hűtőt?
 
@@ -187,7 +189,7 @@ Figyeld meg: nem az evés megszüntetése volt a cél, hanem a kapcsolódás hoz
 Lehetséges megfogalmazások, nem előírások.
 
 - Magadnak, ehelyett: „Már megint ez.” Próbáld így: „Most szomorú vagyok, és enni szeretnék. Mindkettő jelen van.”
-- Partnernek, „hagyj békén” helyett: „Szar napom volt. Ülj le mellém, magyarázkodni nem fogok.”
+- Partnernek, „hagyj békén” helyett: „Nehéz napom volt. Ülj le mellém, magyarázkodni nem fogok.”
 - Barátnak: „Mostanában evéssel nyugtatom magam. Meghallgatnád?”
 - Családtagnak: „Kérlek, ne kommentáld, mit eszem; segít, ha csak ott vagy.”
 
@@ -229,11 +231,11 @@ Evés után mondd magadnak: „nehéz napom volt, megnyugtattam magam”.
 
 ## Mikor érdemes segítséget kérni?
 
-Az alkalmankénti vigaszevés nagyon gyakori. Fordulj háziorvoshoz vagy pszichológushoz, ha az evést titkolod, gyakran érzed, hogy nem tudod abbahagyni, ha utána bűntudat, hányinger vagy önbüntetés jön, ha a testsúly vagy az étkezés gondolatai mindent elnyomnak, vagy ha a hangulatod hónapok óta rossz. Chang és mtsai (2026) brit kvalitatív vizsgálatokat áttekintve azt írják, hogy sokaknak nehéz felismerni a saját étkezési zavarukat, ezért a korai beszélgetés nem túlzás. Ha úgy érzed, hogy nem bírod tovább, a Lelki Elsősegély 116-123-as száma segít; közvetlen veszélyben a 112-t hívd.
+Az alkalmankénti vigaszevés nagyon gyakori. Fordulj háziorvoshoz vagy pszichológushoz, ha az evést titkolod, gyakran érzed, hogy nem tudod abbahagyni, ha utána bűntudat, hányinger vagy önbüntetés jön, ha a testsúly vagy az étkezés gondolatai mindent elnyomnak, vagy ha a hangulatod hónapok óta rossz. Chang és mtsai (2026) az Egyesült Királyságban végzett, 14 kvalitatív és vegyes módszerű vizsgálatot áttekintve az akadályok között említik, hogy sokaknak nehéz felismerni a saját étkezési zavarukat, ezért a korai beszélgetés nem túlzás. Ha úgy érzed, hogy nem bírod tovább, a Lelki Elsősegély 116-123-as száma segít; közvetlen veszélyben a 112-t hívd.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozott közlemények: a kérdőív kialakítása (Karlsson 2000; Malkki-Keinänen 2024), az érzelmi evés mérése és gyakorisága (Arnow 1995; de Lauzon 2004; Sze 2025), érzelmek és evés kapcsolata (Evers 2018; Borm 2025; Giddens 2023), segítségkérés (Chang 2026).
+[kutatás] Hivatkozott közlemények: a kérdőív kialakítása (Karlsson és mtsai, 2000; Malkki-Keinänen és mtsai, 2024), az érzelmi evés mérése és gyakorisága (Arnow és mtsai, 1995; de Lauzon és mtsai, 2004; Sze és mtsai, 2025), érzelmek és evés kapcsolata (Evers és mtsai, 2018; Borm és mtsai, 2025; Giddens és mtsai, 2023), segítségkérés (Chang és mtsai, 2026).
 
 [kutatás] Sze és mtsai (2025) 38 vizsgálat, 13 662 résztvevő alapján 16%-ra becsülték a negatív érzelmi evés előfordulását középkorúaknál. De Lauzon és mtsai (2004) általános francia mintán azt látták, hogy az érzelmi evők több nassolnivalót fogyasztottak.
 

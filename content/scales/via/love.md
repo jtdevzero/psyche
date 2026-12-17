@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Van valaki, akinek bármikor felhívnád hajnali kettőkor, és tudod, hogy felvenné. Közben azon is gondolkodtál már, hogy te hányszor voltál ilyen valakinek, és hányszor hagytad, hogy a másik is segítsen neked. A szeretet nem csak az, amit adsz: az is, amit el tudsz fogadni.
 
-[modell] A VIA-72 szeretet-erőssége három állításból áll. Az első azt kérdezi, mennyit jelentenek neked a közeli kapcsolatok, a második azt, mennyire fontos számodra, hogy szeretve érezd magad, a harmadik azt, hogy építesz-e mély kapcsolatokat. Mindegyik 1–5-ös válasz, az összeg 3 és 15 között van, fordított tétel nincs.
+[modell] A platform saját, VIA-ihletésű 72 tételes készletében a szeretet-erősség három állításból áll. Az első azt kérdezi, mennyit jelentenek neked a közeli kapcsolatok, a második azt, mennyire fontos számodra, hogy szeretve érezd magad, a harmadik azt, hogy építesz-e mély kapcsolatokat. Mindegyik 1–5-ös válasz, az összeg 3 és 15 között van, fordított tétel nincs.
 
 [magyarázat] Ez az érték arról szól, hogyan látod magad a közelségben, nem arról, hogy hány barátod van, vagy hogy a kapcsolataid jók-e. Magas és alacsony pontszám mögött egyaránt állhat sok minden.
 
@@ -26,7 +26,9 @@ A három tétel: „Sokat jelentenek nekem a közeli emberi kapcsolatok”, „F
 
 Ez a rövidített, házi tételkészlet; azt, hogy a hivatalos VIA-IS-szel egyezik, nem tudom állítani. A hivatalos eszköz átdolgozott változatát McGrath és Wallace (2021) két felnőtt mintán vizsgálta, és megfelelőnek ítélte, ám ez e három mondatra nem érvényes. Magyar validációról nem találtam adatot.
 
-Fontos pontatlanság: a három állítás a kapcsolatok fontosságát és az építés szándékát kérdezi, a tényleges kapcsolat minőségét nem. Egy nagyon vágyakozó, de magányos ember és egy elégedett, szoros családban élő ember egyaránt kaphat magas pontszámot. A középső tétel („fontos, hogy szeretve érezzem magam”) szorongó kötődésnél is magas lehet, ott inkább a megerősítés szükségletét tükrözi.
+Mit jelent, ha a Szeretet az első ötben van? Azt, hogy a 24 erősség rangsorában a közeli, kölcsönös kapcsolatok fontossága és építése nálad viszonylag előrébb áll. Nem azt jelenti, hogy jó kapcsolataid vannak, és azt sem, hogy másoknál szeretőbb vagy: a rangsor a saját erősségeidet rendezi egymáshoz képest. Mit jelent, ha nincs az első ötben? Hogy most más erősségeid állnak előrébb, például a kíváncsiság vagy a kitartás; a szeretet ettől még lehet fontos és élő, és a hátrébb lévő hely nem hidegség jele.
+
+A három állítás a kapcsolatok fontosságát és az építés szándékát kérdezi, a tényleges kapcsolat minőségét nem. Egy nagyon vágyakozó, de magányos ember és egy elégedett, szoros családban élő ember egyaránt kaphat magas pontszámot. A középső tétel („fontos, hogy szeretve érezzem magam”) szorongó kötődésnél is magas lehet, ott inkább a megerősítés szükségletét tükrözi.
 
 ## Hogyan működik {d}
 
@@ -42,11 +44,13 @@ Fontos pontatlanság: a három állítás a kapcsolatok fontosságát és az ép
 
 Az út, amely idáig vezetett, a három mondatból nem olvasható ki, és több szál is összeszövődhet.
 
-[modell] Az egyik a korai tapasztalatok sora: ha gyerekként kiszámítható gondoskodást kaptál, könnyebben lehetett természetes a közelség. A másik a későbbi kapcsolatok: egy jó barátság, egy támogató tanár, egy szerető társ korrigálhat. A harmadik az alkat: van, aki gyorsabban kötődik, van, aki lassabban, és ez nem érték, csak különbség. A negyedik a mostani élethelyzet: költözés, gyász, új gyerek vagy váltás átrendezi, kire jut energia.
+[modell] Az egyik a korai tapasztalatok sora: ha gyerekként kiszámítható gondoskodást kaptál, könnyebben lehetett természetes a közelség. A másik a későbbi kapcsolatok: egy jó barátság, egy támogató tanár, egy szerető társ korrigálhat. A harmadik az alkat (lásd lejjebb). A negyedik a mostani élethelyzet: költözés, gyász, új gyerek vagy váltás átrendezi, kire jut energia.
 
-[kutatás] Fraley és Roisman (2019) a felnőtt kötődési stílusok fejlődését áttekintő cikke szerint a korai tapasztalatok és a későbbi kötődési minták kapcsolata összetett, nem determinisztikus. Fraley és mtsai (2011) követéses vizsgálata a felnőtt kötődés folytonosságát és változását tesztelte, és jelzi, hogy a minta az idővel nem zárul le véglegesen.
+[kutatás] Fraley és Roisman (2019) a felnőtt kötődési stílusok fejlődését áttekintő cikke szerint a korai tapasztalatok és a későbbi kötődési minták kapcsolata összetett, nem determinisztikus. Fraley és mtsai (2011) két intenzív követéses vizsgálatban (203 fő 30 napon át naponta, 388 fő egy éven át hetente) azt találták, hogy a felnőtt kötődés stabilitása leginkább egy „prototípus-modellel” írható le: van egy tartós alap, amely körül a kötődési élmény átmenetileg ingadozhat.
 
-[magyarázat] Vagyis a mostani szeretet-pontszámod nem megváltoztathatatlan sors. A kapcsolati tapasztalatok, még felnőttként is, formálhatják.
+[magyarázat] Ebből két dolog olvasható ki: a mostani pontszámod nem véletlen pillanatfelvétel, de nem is kőbe vésett sors, mert a helyzet és a kapcsolataid ingadozást hozhatnak. Hogy ez milyen mértékben és milyen gyorsan változtat tartósan, azt ezek a vizsgálatok nem mondják meg.
+
+[magyarázat] Az alkatról: van, aki gyorsabban kötődik, van, aki lassabban. Ez a megfogalmazás nem értékel, csak különbséget mutat, és nem jelent hiányt.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -66,7 +70,7 @@ A tipikus belső konfliktus a közelség vágya és félelme: „szeretnék köz
 
 Szeretet-érzést ébreszt az együtt töltött idő, a hosszú beszélgetés, egy közös öröm vagy valaki gondoskodása. Fájdalmat okozhat az elutasítás, a költözés, a gyász, a kapcsolat megszakadása vagy a figyelem elmaradása.
 
-[modell] Megküzdési minták. *Elkerülés:* a közelség veszélyesnek tűnik, ezért az ember távol tartja magát. *Behódolás:* mindent megtesz a másikért, hogy ne hagyják el. *Túlkompenzálás:* a függetlenséget hangsúlyozza, hogy ne látszódjon a vágy.
+[modell] Megküzdési minták Young sématerápiás modelljében. *Elkerülés:* a közelség veszélyesnek tűnik, ezért az ember távol tartja magát. *Behódolás:* mindent megtesz a másikért, hogy ne hagyják el. *Túlkompenzálás:* a függetlenséget hangsúlyozza, hogy ne látszódjon a vágy.
 
 Fenntartó kör: a sérüléstől való félelem távolságot teremt, a távolság miatt kevesebb a visszajelzés, a kevesebb visszajelzés pedig igazolni látszik, hogy nem szeretnek.
 
@@ -96,6 +100,8 @@ Fenntartó kör: a sérüléstől való félelem távolságot teremt, a távols�
 
 **Társas elszigeteltség.** Ha a szeretet iránti vágy mellett nincs senki, akivel beszélhetsz, a pontszám a hiányt is jelezheti.
 
+**Szerelem és párkapcsolati státusz.** A VIA-szeretet a kölcsönös közelség képessége, nem a szerelmi érzés és nem a kapcsolati státusz. Magas pontszám mellett is lehetsz egyedül, és alacsony mellett is élhetsz stabil párkapcsolatban. A kérdés nem az, hogy van-e párod, hanem hogy a közelség mennyire fontos, és mennyire építed.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 Az alkalmazás nem ad sávokat, a rangsorban csak az számít, hol áll a szeretet a többi erősség között. A három tartomány ennek a fejezetnek a saját olvasási beosztása, publikált határérték nem áll mögötte.
@@ -104,7 +110,7 @@ Az alkalmazás nem ad sávokat, a rangsorban csak az számít, hol áll a szeret
 
 **Közepes (8–11).** A kapcsolatok fontosak, de nem mindig könnyű őket mélyíteni, vagy nem mindig vannak meg hozzájuk az erőforrásaid.
 
-**Magas (12–15).** Erősen vágysz a közeli, kölcsönös kapcsolatokra, és hajlandó vagy építeni is őket. Ez örömforrás, de sebezhetőség is lehet, ha a másik nem ad vissza semmit.
+**Magas (12–15).** Fontosnak tartod a közeli, kölcsönös kapcsolatokat, és úgy látod, hogy építed is őket. Ez örömforrás, de sebezhetőség is lehet, ha a másik nem ad vissza semmit.
 
 Azonos összegnél a lista korábbi tagja kerül előre, így a szeretet a lelkesedés mögé csúszhat, anélkül hogy ez valódi különbséget jelentene.
 
@@ -194,7 +200,7 @@ Hagyd, hogy valaki segítsen neked valamiben, vagy fogadj el egy dicséretet an�
 
 *Vigyázz:* ha kellemetlen, ennek utánanézhetsz; hasznos jele lehet annak, hol a határod.
 
-### 4. Szeretet-naplóm
+### 4. Szeretet-napló
 
 *Cél:* a közelség apró pillanatainak észrevétele. *Idő:* két hét, esténként egy mondat.
 
@@ -204,8 +210,8 @@ Hagyd, hogy valaki segítsen neked valamiben, vagy fogadj el egy dicséretet an�
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Fredrickson (2004) a szeretetet a pozitív érzelmek elméletébe illeszti. A kapcsolatok hiányának árát Holt-Lunstad és mtsai (2015) metaanalízise, illetve Cacioppo és mtsai (2010) öt éves követése mutatja, a kötődés alakulását pedig Fraley és mtsai (2011), valamint Fraley és Roisman (2019) elemzi. Weziak-Bialowolska és mtsai (2021) két követéses vizsgálatban (1209 és 495 fő) azt találták, hogy a mások javát szolgáló beállítottság az idővel jobb életelégedettséggel, kevesebb szorongással és kisebb magánnyal járt együtt; ez megfigyeléses adat, nem bizonyítja az ok-okozatot.
+[kutatás] Fredrickson (2004) a szeretetet a pozitív érzelmek elméletébe illeszti. A kapcsolatok hiányának árát Holt-Lunstad és mtsai (2015) metaanalízise, illetve Cacioppo és mtsai (2010) öt éves követése mutatja, a kötődés alakulását pedig Fraley és mtsai (2011), valamint Fraley és Roisman (2019) elemzi. Weziak-Bialowolska és mtsai (2021) két követéses vizsgálatban (1209 amerikai és 495 mexikói munkavállaló) azt találták, hogy a jó előmozdítására irányuló beállítottság, amely a karaktererősségek egy csoportja és nem a szeretet-erősség külön, az idővel jobb életelégedettséggel, kevesebb szorongással és kisebb magánnyal járt együtt; ez megfigyeléses adat, nem bizonyítja az ok-okozatot, és a szeretet-erősségre külön nem érvényes.
 
 [magyarázat] A felsorolt tanulmányok egyike sem a három tételes alkalmazásbeli változatot vizsgálta, ezért a pontszámodra csak óvatos következtetések vonhatók le.
 
-Végül a határok. A skála a kapcsolatokhoz fűződő viszonyodat érinti, a kapcsolataid minőségét nem; a fordításnak nincs validációja, a tartományok magamtól jöttek, szakértő nem nézte át. A szeretet-erősség nem helyettesít terápiát, és nem diagnózis. Ha a kapcsolataid fájnak, ha magányodban elnehezülsz, vagy bántalmazást, kontrollt, fenyegetést élsz át, fordulj szakemberhez. Ha nagyon elmerülsz a sötét gondolatokban, a 116-123-as Lelki Elsősegély vonal fogadja a hívásod; közvetlen veszélynél a 112 az út.
+A határok: a skála a kapcsolatokhoz fűződő viszonyodat érinti, a kapcsolataid minőségét nem; a fordításnak nincs validációja, a tartományok magamtól jöttek, szakértő nem nézte át. A szeretet-erősség nem helyettesít terápiát, és nem diagnózis. Ha a kapcsolataid fájnak, ha magányodban elnehezülsz, vagy bántalmazást, kontrollt, fenyegetést élsz át, fordulj szakemberhez. Ha önsértésre vagy az életed megszüntetésére gondolsz, a 116-123-as Lelki Elsősegély Telefonszolgálat fogadja a hívásod; közvetlen veszélynél a 112 hívható.

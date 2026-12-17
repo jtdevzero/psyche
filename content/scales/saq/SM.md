@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Az SAQ-t Snell, Fisher és Miller 1991-ben négy alskálával írta le; a monitorozás ezek közül a második. A felület kilenc állítása főként előzetes vagy általános aggódásról szól: milyen benyomást keltesz, hogyan látnak a megjelenésedben, mennyire vonzónak tűnsz, hogyan teljesítesz egy új partnernél. Egy tétel a saját szexuális teljesítményed általános tudatosságáról szól. Az értékelés egytől ötig tart, az alskála 9–45 pont között mozog, fordított tétel nincs.
+Az SAQ-t Snell, Fisher és Miller 1991-ben négy alskálával írta le (szexuális tudatosság, monitorozás, vonzerő-tudatosság, szexuális asszertivitás); a monitorozás ezek közül a második. Ez a fejezet csak a monitorozást tárgyalja, a másik három alskála külön fejezetben szerepel (saq.SC, saq.SA, saq.AS). A monitorozás önmagában nem „probléma”: a másik három alskálával együtt, egymás fényében érdemes olvasni, és az, hogy figyelsz a hatásodra, a kapcsolódás része is lehet. A felület kilenc állítása főként előzetes vagy általános aggódásról szól: milyen benyomást keltesz, hogyan látnak a megjelenésedben, mennyire vonzónak tűnsz, hogyan teljesítesz egy új partnernél. Egy tétel a saját szexuális teljesítményed általános tudatosságáról szól. Az értékelés egytől ötig tart, az alskála 9–45 pont között mozog, fordított tétel nincs.
 
 A skála nem azonos a szex közbeni, pillanatról pillanatra zajló önmegfigyeléssel. Aki aggódik a benyomása miatt, még nem biztos, hogy az együttlét alatt is kívülről nézi magát, és fordítva is igaz. Nem találtam olyan forrást, amely az SAQ monitorozás-pontszámát közvetlenül egyenlővé tenné a spectatoring mérésével, ezért ezt a felület egyik értelmezési lehetőségének tekintem.
 
@@ -36,9 +36,9 @@ A figyelmünk korlátos. Ha egy része a külső nézőpontra figyel („hogy fe
 
 A kör jól leírható. A kiváltó helyzet egy új partner, egy fontos este vagy egy korábbi kínos pillanat emléke. A gondolat: „vajon elég jó vagyok?” Az érzés szorongás vagy feszültség, a testben mellkasi szorítás, pergő szív, merev tartás. A viselkedés: a helyzet kerülése, az erős kontroll, a partner arcának figyelése vagy gyors lezárás. A következmény: a figyelem tovább szűkül, és a következő alkalom előtt az aggodalom nagyobb.
 
-[kutatás] Dove és Wiederman 2000-ben 74 fiatal felnőtt nőt kérdezett meg. Akik a partnerrel való együttlét közben nagyobb kognitív elterelődésről számoltak be, alacsonyabb szexuális önértékelésről, kisebb szexuális elégedettségről, következetlenebb orgazmusról és gyakoribb orgazmus-színlelésről is beszámoltak, még az általános hangulat, a vágy, az önfókusz, a szexuális attitűdök és a testtel való elégedetlenség kontrollja után is. A vizsgálat keresztmetszeti volt, ezért oksági irányt nem bizonyít.
+[kutatás] Dove és Wiederman 2000-ben 74, párkapcsolati tapasztalattal rendelkező fiatal felnőtt nőt kérdezett meg. Akik a partnerrel való együttlét közben nagyobb kognitív elterelődésről számoltak be, alacsonyabb szexuális önértékelésről, kisebb szexuális elégedettségről, következetlenebb orgazmusról és gyakoribb orgazmus-színlelésről is beszámoltak, még az általános hangulat, a vágy, az önfókusz, a szexuális attitűdök és a testtel való elégedetlenség kontrollja után is. A vizsgálat keresztmetszeti volt, ezért oksági irányt nem bizonyít.
 
-[kutatás] Tavares és munkatársai 2020-as szisztematikus áttekintése 67 vizsgálatot összegezve következetes összefüggést talált a kognitív folyamatok (köztük az elterelődés, a figyelem iránya és a teljesítményelvárás) és a szexuális működés között nőknél és férfiaknál is. Silva és munkatársai 2016-ban 426 fős mintán azt mutatták ki, hogy a testi megjelenés miatti elterelődés közvetítette a megjelenéssel kapcsolatos hiedelmek hatását a szexuális működésre.
+[kutatás] Tavares és munkatársai 2020-as szisztematikus áttekintése 67 vizsgálatot összegezve következetes összefüggést talált a kognitív folyamatok (köztük az elterelődés, a figyelem iránya és a teljesítményelvárás) és a szexuális működés között nőknél és férfiaknál is. Silva és munkatársai 2016-ban 426 (129 férfi és 297 nő) elkötelezett párkapcsolatban élő, heteroszexuális résztvevőből álló mintán azt találták, hogy a testi megjelenés miatti elterelődés teljes mértékben közvetítette a megjelenéssel kapcsolatos hiedelmek és a szexuális működés összefüggését mindkét nemnél.
 
 [magyarázat] Mindez keresztmetszeti, csoportszintű mintázat, és nem az SAQ-t használta. A monitorozás-skála nekünk annyit mond, hogy az aggodalom valószínűleg e körhöz tartozik, de arról nem, hogy nálad ez mennyire működik közre.
 
@@ -46,9 +46,9 @@ A kör jól leírható. A kiváltó helyzet egy új partner, egy fontos este vag
 
 Hogy ez nálad honnan ered, azt a tételekből nem lehet kiolvasni; az alábbiak csak mérlegelhető lehetőségek.
 
-[modell] Az egyik az értékelő környezet: ha a szexualitásról főként megítélő mondatok, viccek vagy összehasonlítások hangzottak el, az ember könnyebben tanulja meg, hogy a testét és a viselkedését mások szeme felől nézze. A másik a médiából és a pornográfiából vagy a közösségi térből jövő idealizált kép, amelyhez az ember hozzámér.
+[modell] Az egyik lehetséges útvonal az értékelő környezet: ha a szexualitásról főként megítélő mondatok, viccek vagy összehasonlítások hangzottak el, az ember könnyebben tanulja meg, hogy a testét és a viselkedését mások szeme felől nézze. A másik az idealizált képek (média, közösségi tér) hatása: ezek összehasonlításra késztethetnek, de hogy ez milyen mértékben hat a monitorozásra, hipotézis, kutatási adatot itt nem idézünk.
 
-[magyarázat] A harmadik a korábbi kínos vagy bántó tapasztalat: egy elutasítás, gúnyos megjegyzés vagy kudarc után a figyelem védekezően ellenőrzővé válhat. A negyedik a személyes érzékenység: aki egyébként is szorongóbb a megítélés iránt, az szexuális helyzetben is hajlamosabb az önmegfigyelésre.
+[modell] A harmadik a korábbi kínos vagy bántó tapasztalat: egy elutasítás, gúnyos megjegyzés vagy kudarc után a figyelem védekezően ellenőrzővé válhat. Ide tartozhat a kényszerrel, nyomásgyakorlással vagy erőszakkal járó szexuális tapasztalat is: ha ilyen emlék áll a háttérben, ez nem „teljesítményprobléma”, és nem a te hibád. Ilyenkor trauma-ismeretes szakember segíthet, ne egyedül próbáld feldolgozni; krízisben a 116-123-as Lelki Elsősegély Telefonszolgálat, közvetlen veszélyben a 112 hívható. A negyedik a személyes érzékenység: aki egyébként is szorongóbb a megítélés iránt, az szexuális helyzetben is hajlamosabb az önmegfigyelésre.
 
 [kutatás] Woertman és van den Brink 2012-es összegzése szerint az önmagunkra figyelés a testkép és a szexualitás kapcsolatának egyik kulcsa. Ebből nem következik, hogy a te aggodalmad testképi eredetű.
 
@@ -58,7 +58,7 @@ A monitorozás mögött gyakran az elfogadás szükséglete húzódik: szeretné
 
 A feszültség abból adódik, hogy minél jobban kontrollálnád a benyomást, annál kevésbé tudsz jelen lenni, és annál kevésbé élsz át szabadságot. Egyik oldalon a szeretett lenni vágya áll, a másikon az, hogy ne kelljen mindig bizonyítani.
 
-## Hogyan hangzik a hang a testben és a nyelvben
+## Hogyan szól a belső figyelő a testben és a beszédben
 
 A figyelő hang rendszerint kérdez: „ez jó volt?”, „most mit gondol?”. A testben a vállak megemelkedése, a tartott levegő, a feszes arc kísérheti. Beszédben gyakori az öncenzúra, az előzetes mentegetőzés vagy a poénba fordítás.
 
@@ -109,19 +109,19 @@ Fenntartó körként működik a kerülés is: ha kihagyod a helyzeteket, megmar
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Három vágás osztja a sávokat (18, 27, 36); a pontszám a kilenc válasz összege.
+Három vágás osztja a sávokat (18, 27 és 36 pontnál kezdődik a következő sáv); a pontszám a kilenc válasz összege.
 
-**Nagyon alacsony és alacsony (27 alatt).** Ritkán gyötör a kérdés, mit gondolnak rólad. Mögötte állhat belső nyugalom, de közöny is.
+**Nagyon alacsony (9–17) és alacsony (18–26).** Ritkán gyötör a kérdés, mit gondolnak rólad. Mögötte állhat belső nyugalom, de közöny is.
 
 **Közepes (27–35).** Bizonyos helyzetekben, például új partnernél, jelentkezik az aggodalom, de általában nem uralja a helyzetet.
 
-**Magas (36 fölött).** Gyakran foglalkoztat a másik véleménye. Ez nem betegség, de ha nehezíti a jelenlétet vagy a kapcsolatot, érdemes foglalkozni vele. Tartós működési nehézség vagy erős szorongás esetén kérj segítséget.
+**Magas (36–45).** Gyakran foglalkoztat a másik véleménye. Ez nem betegség, de ha nehezíti a jelenlétet vagy a kapcsolatot, érdemes foglalkozni vele. Tartós működési nehézség vagy erős szorongás esetén kérj segítséget.
 
 Egyik sáv sem rangsorol.
 
 ## Esetek
 
-Vera, Bálint és Edit kitalált szereplők.
+Vera, Bálint, Edit és Dani kitalált szereplők.
 
 ### Vera, 27 éves, grafikus
 
@@ -133,9 +133,9 @@ Vera új kapcsolatban él. Az első együttlétek előtt napokig szorong. A köz
 > „Félek, hogy nem tetszem neked eléggé.”
 > „Mondtam, hogy tetszel. Mit tehetnék, hogy biztosabb legyél?”
 
-Vera megkönnyebbül, hogy kimondta. A következő alkalmon a szorongása kisebb.
+Vera megkönnyebbül, hogy kimondta. A következő alkalmon is izgul, de már nem egyedül.
 
-Mit érdemes megfigyelni? A kimondott aggodalom gyakran kevesebb hatalmat gyakorol.
+A kimondott aggodalom lehet, hogy kisebb súllyal nehezedik rád, mint a kimondatlan.
 
 [kérdés] Mit kérnél a partnertől, ha tudnád, hogy nem gyengeség?
 
@@ -150,7 +150,7 @@ Bálint válás után újra randizik. Aggódik, hogy „teljesít-e”. A munká
 
 Bálint ezután a háziorvosával is beszél egy testi kérdésről, és egy terapeutát keres.
 
-Mit érdemes megfigyelni? A teljesítménykeret feloldása a beszélgetésen kezdődött.
+A teljesítménykeret feloldása a beszélgetésen kezdődött.
 
 [kérdés] Hol vagy a legszigorúbb vizsgabiztos, és ki jelölte ki ezt a szerepet?
 
@@ -162,15 +162,28 @@ Edit a menopauza után megváltozott testét idegennek érzi. A párja szeretett
 
 > „Szeretlek így is.”
 > „Tudom. Csak nehezen hiszem el.”
-> „Majd megszokod. Én is hozzászoktam a ráncaimhoz.”
+> „Szeretlek így is. Ha akarod, beszélhetünk arról, mi zavar a leginkább.”
 
 Edit elmegy a nőgyógyászához is, mert a testi kényelmetlenség is szerepet játszik.
 
-Mit érdemes megfigyelni? A testi és a pszichés rész együtt kapott helyet.
+A testi és a pszichés rész együtt kapott helyet.
 
 [kérdés] Mit mondanál a barátnődnek, ha ő mondaná el ugyanezt?
 
-**A három történet együtt:** Vera kimondta az aggodalmát, Bálint oldotta a teljesítménykeretet, Edit a testi és a belső réteget is kezelte. Egyikük sem szűnt meg egy nap alatt aggódni, de másképp viszonyultak hozzá.
+### Dani, 29 éves, grafikus
+
+Dani férfi, és egy férfival él együtt. Mindig figyeli, mennyire „elég férfias” vagy „elég jó” a partnere szemében, és közben nem a teljesítmény, hanem az hajtja, hogy a barátai között is megfeleljen egy elképzelt képnek. Úgy érzi, a környezetében mások is így néznek rá.
+
+[példa] Daninál a megítéléstől való félelem nem a szex közbeni teljesítményről szól, hanem a kisebbségi helyzetből is eredő figyelésről. A monitorozás-pont emelkedett lehet attól is, hogy másokhoz képest elfogadást keres.
+
+> „Mintha mindig lenne egy külső szem.”
+> „Én nem azt látom, amit te félsz, hogy látok.”
+
+Dani a következő hetekben megpróbálja észrevenni, mikor jelenik meg a külső szem, és egyszer felolvassa a naplójából a partnerének. Nem szűnik meg, de már megnevezi.
+
+[kérdés] Kinek a szemével nézed magad, amikor figyeled magad: a partnerédével, vagy egy elképzelt közönségével?
+
+**A négy történet együtt:** Vera kimondta az aggodalmát, Bálint oldotta a teljesítménykeretet, Edit a testi és a belső réteget is kezelte, Dani a megnevezett „külső szemet” hozta a beszélgetésbe. Egyikük sem szűnt meg egy nap alatt aggódni, de másképp viszonyultak hozzá.
 
 ## Kommunikációs példák
 
@@ -227,4 +240,4 @@ Szakember akkor segíthet, ha a „mit gondolnak rólam” kérdés miatt egyre 
 
 [kutatás] A női szexuális működés és az elterelődés kapcsolatát Dove és Wiederman (2000) vizsgálta, a kognitív tényezők átfogó képét Tavares és munkatársai (2020) adták, a megjelenési hiedelmek közvetítő szerepét Silva és munkatársai (2016) írták le, a testkép és a szexualitás viszonyát Woertman és van den Brink (2012) foglalta össze, a szorongás és a kognitív interferencia elméleti hátterét Barlow (1986) tárgyalta, a figyelmesség-alapú kezelések hatásáról Stephenson és Kerth (2017) számolt be.
 
-Mindezek közös hiányossága, hogy nem az SAQ-t használták, és többnyire kérdőíves, csoportszintű adatokra épülnek, így oksági állítást nem alapoznak meg. A jelen alskála saját fordítás, nem validált, viszonyítási érték és szakmai lektorálás nélkül; a pontszám nem diagnózis. Tartós szorongás vagy működési nehézség esetén orvos vagy pszichológus a következő lépés. Ha elviselhetetlennek érzed, éjjel is hívható a 116-123 (Lelki Elsősegély), közvetlen veszélyben pedig a 112.
+Mindezek közös hiányossága, hogy nem az SAQ-t használták, a Dove-, Woertman- és Stephenson-vizsgálatok pedig női mintákra épülnek (Tavares és Silva mindkét nemet vizsgálta), és többnyire kérdőíves, csoportszintű adatokra épülnek, így oksági állítást nem alapoznak meg. A jelen alskála helyi fordítás, nem validált, viszonyítási érték és szakmai lektorálás nélkül; a pontszám nem diagnózis. Tartós szorongás vagy működési nehézség esetén orvos vagy pszichológus a következő lépés. Ha elviselhetetlennek érzed, éjjel is hívható a 116-123 (Lelki Elsősegély), közvetlen veszélyben pedig a 112.

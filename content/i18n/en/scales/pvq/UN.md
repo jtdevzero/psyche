@@ -19,7 +19,11 @@ The items are local Hungarian translations based on the short form used in the E
 
 It also does not reveal what you do: whether you vote, donate or separate your waste. The edges of the bands (−0.5 and +0.5) were set by the interface itself.
 
+The score is centered, that is, relative to your own average: from the mean of the universalism items we subtract the mean of all 21 of your answers, so it does not matter whether someone generally answers high or low. If, for example, the universalism mean is 5.3 and your overall mean is 4.6, the value is +0.7: compared with your other values it ranks higher for you. A raw 5.3 would not allow such a comparison.
+
 ## How it works {d}
+
+[kutatás] The refined theory of Schwartz and colleagues (2012) distinguishes 19 values and confirmed the circular motivational continuum in 15 samples from 10 countries. The PVQ-21 works with the ten basic values, one of which is universalism.
 
 [modell] On the circle of values, universalism belongs to the self-transcendence group, next to benevolence. Opposite it stand self-enhancement, power and achievement; it can also clash with tradition and conformity, because those protect the customs of one's own group, while universalism breaks through group boundaries as well.
 

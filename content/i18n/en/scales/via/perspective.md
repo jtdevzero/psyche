@@ -15,9 +15,9 @@ title: Wisdom / perspective
 
 ## What the scale measures, and what it doesn't {d}
 
-Through three items it looks at the "Wisdom / perspective" strength by way of your own description: whether people ask you for advice on big questions, whether you see the connections, and whether you usually draw lessons from your experiences. There is no reversed item. You answer on a five-point scale (no, rather not, sometimes, often, very much), and the sum of the three answers gives the number.
+Through three items it looks at the "Wisdom / perspective" strength by way of your own description. The items: "People often ask me for advice on important questions."; "I am able to see the big connections."; "I draw valuable lessons from my experiences." There is no reversed item. You answer on a five-point scale (no, rather not, sometimes, often, very much), and the sum of the three answers gives the number.
 
-The version running in the app is a shortened, local, model-based item set: I do not claim that it matches the official VIA-IS instrument, and I found no validation of the Hungarian text. The factor analyses on large samples concern the official, longer questionnaire. On the answers of 458,998 American adults, McGrath (2014) did not clearly confirm the original six virtues, and found a five-factor second-level solution, while Ng and colleagues (2017), on a sample of 447,573, described six virtues and a general positivity factor. With three items, these results can only be used as distant background.
+The version running in the app is a shortened, local, model-based item set: I do not claim that it matches the official VIA-IS instrument measuring twenty-four strengths, and I found no validation of the Hungarian text. The factor analyses on large samples concern the official, longer questionnaire. On the answers of 458,998 American adults, McGrath (2014) did not clearly confirm the original six virtues, and found a five-factor second-level solution, while Ng and colleagues (2017), on a sample of 447,573, described six virtues and a general positivity factor. With three items, these results can only be used as distant background.
 
 The result does not show whether your advice is good, whether others really consider you wise, or how you think in a difficult situation. According to the review by Glück (2018), wisdom is measured both with self-report questionnaires and with open, performance-based tasks, and both have weaknesses; the items here belong to the former group. Strengths do not rank a person, and they do not give a diagnosis.
 
@@ -63,25 +63,29 @@ A maintaining loop: the helper role brings recognition, the recognition reinforc
 
 ## Areas of life
 
-**Partnership.** Your partner can get the "I'll tell you what you should do" tone even without your noticing; good listening is often worth more than a solution.
+**Partnership.** Your partner may get the "I'll tell you what you should do" tone even when they only want to be listened to; good listening is often worth more than a solution.
 
 **Friendship.** You are often the confidant who knows everything, but people may not ask about you.
 
-**Family.** For growing children, a calm, questioning parent gives security; the all-knowing voice, however, creates distance.
+**Family.** For growing children, a calm, questioning parent gives security; the all-knowing voice, however, creates distance. With a teenager, "I'll tell you what to do" often hits a wall; a question ("how do you see it?") opens the door more often.
 
-**Work.** Mediation and long-term thinking are valuable, but indecision or too much weighing slows things down.
+**Work.** Mediation and long-term thinking are valuable, but indecision or too much weighing slows things down. As a manager, what matters is that besides the big picture you also ask for your team members' views before you decide.
 
 ## Strengths and blind spots
 
-*Strengths:* a wider picture, mature weighing, calm presence in a crisis, passing on experience.
+[modell] *Strengths:* if perspective really is your strength, it may show up as a wider picture, weighing things up, calm presence in a crisis and passing on experience.
 
-*Blind spots:* your own affairs growing dim, being locked into the role, thinking in place of others, impatience with faster decision-makers.
+[modell] *Blind spots:* your own affairs growing dim, being locked into the role, thinking in place of others, impatience with faster decision-makers.
 
 ## Telling it apart from similar things
 
 **Judgment (via.judgment).** That measures analysis and weighing of arguments; perspective is the big picture and the lesson that can be passed on.
 
 **Love of learning.** Acquiring knowledge is not the same as putting knowledge into life.
+
+**Wisdom as performance and as self-report.** A self-report questionnaire records how you see yourself; performance-based measures (open, situation-based tasks, as the overview by Glück describes) record how you think in a concrete situation. The two scores do not measure the same construct, so they cannot be compared.
+
+**Perspective and self-compassion (scs.CH).** "Common humanity" is the experience that difficulty happens to others too. Perspective similarly lifts you out of a narrow view, but its object is not your own pain but the big picture of the matter.
 
 **Exhausted helper.** If you give advice because you cannot say no, that is more about boundaries.
 
@@ -107,7 +111,7 @@ In the crew, Gábor is the one everyone turns to when there is a dispute. At hom
 
 [példa] Authority at work does not work in the family, where emotions speak too.
 
-> "What would you ask the crew leader if he were telling you this?"
+> "What would you ask one of your subordinates if he told you this about his daughter?"
 > "What the girl actually wants."
 > "And did you ask her?"
 > "No. I suggested something."
@@ -189,10 +193,14 @@ Choose a decision you are pondering, and write the advice you would ask of someo
 
 *Be careful:* if it is very depressing, talk it over with someone.
 
+## When is it worth seeking help?
+
+Perspective is a strength, but it does not replace help. See a psychologist or your family doctor if you have been low or exhausted for weeks, if you feel a lasting insensitive distance from other people's affairs, or if you are left alone with your own decisions and it weighs on you. If you feel you are a burden to others, or thoughts of death or self-harm are in your mind, do not stay alone with this: the 116-123 Lelki Elsősegély (Mental First Aid) telephone service is available around the clock, and in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+
 ## Literature and limits {d}
 
 [kutatás] The chapter builds on structural studies of the VIA model (McGrath, 2014; Ng and colleagues, 2017), the review of wisdom measurement (Glück, 2018) and the self-distancing experiments of Grossmann's research group (2014, 2017, 2021). The 3D-WS-12 (Thomas and colleagues, 2017) is a twelve-item wisdom scale built on the data of 1546 adults; the local version does not use it.
 
-[magyarázat] The experiments on wise reasoning concern longer situations measured with other instruments, not the three-item self-assessment, so only a cautious link can be drawn between the two. The parts about excessive distance and the shadow sides of the helper role are [modell] in nature, without a research source.
+[magyarázat] The experiments on wise reasoning concern longer situations measured with other instruments, not the three-item self-assessment, so only a cautious link can be drawn between the two. The parts about excessive distance and the shadow sides of the helper role are model-like in nature, without a research source.
 
-A person's character cannot be read from three questions. I found no validation of the Hungarian version, the band limits are the app's own decisions, and no professional has seen the chapter. If decisions made alone, a long-lasting low mood or an insensitive distance from other people's affairs weighs on you, a psychologist can help. If a night becomes unbearable, the Lelki Elsősegély (mental health first-aid) number 116-123 (Hungary) can be called, and in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+A person's character cannot be read from three questions. I found no validation of the Hungarian version, the band limits are the app's own decisions, and no professional has seen the chapter. For help-seeking, see the section "When is it worth seeking help?".

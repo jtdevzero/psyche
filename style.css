@@ -249,7 +249,7 @@ main:focus{outline:none}.portraitGrid .card .row{margin-top:0}.portraitGrid .car
 @media print{body.dark,body.dark .pane,body.dark .panel,body.dark .card,body.dark .taskBox{background:white!important;color:#172e35!important;--blue:#174957;--muted:#415360;--line:#c8d6d7;color-scheme:light}body.dark p,body.dark small,body.dark h1,body.dark h2,body.dark h3{color:#172e35!important}.tools:has([data-period]){display:flex}}
 
 @font-face{font-family:"DM Sans";src:url("./dm-sans.woff2") format("woff2");font-style:normal;font-weight:100 1000;font-display:swap}
-:root{--radar-label:32px;--radar-value:33px;--type:"DM Sans","Segoe UI Variable","Segoe UI",system-ui,sans-serif}
+:root{--radar-grid:#7a8794;--radar-label:35px;--radar-value:36px;--type:"DM Sans","Segoe UI Variable","Segoe UI",system-ui,sans-serif}
 body,body.dark,body :is(h1,h2,h3,h4,h5,h6,button,input,textarea,select,summary,.brand,.tag,.btn,.dial strong,.quick b,.readCard strong,.paper h2,.paper,.axis b,.partialrow strong,.summary b){font-family:var(--type);font-optical-sizing:auto}
 body{font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 body h1,body .welcome h1,body .hubHero h1{letter-spacing:-.05em;line-height:1.08;font-weight:730;font-size:clamp(32px,4.2vw,56px)}
@@ -313,7 +313,7 @@ body main .readHead button#resume.btn:hover{background:#fff}
 @media(max-width:600px){.readTop a{font-size:12px}.readHeadRow svg{width:63px}.readHeadRow{padding:15px 0}.readHeadRow small{line-height:1.2;display:block}.readHead button#resume{padding:13px 5px}main .panel:has(.readHead){padding:12px}.readCard>summary>b{font-size:19px}}
 
 .readShortcuts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
-body main .readShortcuts button{font:650 14px/1.35 var(--type);padding:9px 13px;border:1px solid var(--line);border-radius:13px;background:var(--faint);color:var(--accentRead);min-height:40px}
+body main .readShortcuts button{font:650 14px/1.35 var(--type);padding:9px 13px;border:1px solid var(--line);border-radius:13px;background:var(--faint);color:var(--accentRead);min-height:44px}
 body main .readShortcuts button:hover{background:#176358;color:white}
 .chapter{scroll-margin:20px}
 @media print{.readShortcuts{display:none!important}}
@@ -359,7 +359,7 @@ body main .heat6 button{background:color-mix(in srgb,#42c4a8 var(--level6),#eff9
 .bars6{counter-reset:metric}
 .metric6>span:first-child:before{counter-increment:metric;content:counter(metric) " · ";color:var(--jade6);font-variant-numeric:tabular-nums}
 body{--jade6:#12665b;--mist6:#e6f4f0;--gold6:#92642a;--rim6:1px solid var(--line);--shadow6:0 12px 38px #12373b0a;background:#f6f5ef;color:#132e38;line-height:1.62}
-body.dark{--jade6:#95ebd6;--mist6:#1c3c45;--gold6:#f6cd91;background:#0d1928;color:#edf4fa}
+body.dark{--radar-grid:#6f878e;--jade6:#95ebd6;--mist6:#1c3c45;--gold6:#f6cd91;background:#0d1928;color:#edf4fa}
 body main :is(h1,h2,h3,button,summary,input,select,textarea){font-family:var(--type)}
 body main h2{letter-spacing:-.03em;line-height:1.18}
 body main h3{line-height:1.35}
@@ -437,9 +437,9 @@ body main :focus-visible{outline:3px solid #c68335;outline-offset:3px}
 }
 
 /* PSYCHE 7 */
-body[data-theme=obsidian]{--jade6:#74e4d3;--gold6:#ffcd86;--surface:#152635;--line:#354956;--blue:#8debd9;--mist6:#183b40;background:radial-gradient(ellipse at 70% 0,#133647,transparent 65vh),#0b1722}
+body[data-theme=obsidian]{--radar-grid:#6f878e;--jade6:#74e4d3;--gold6:#ffcd86;--surface:#152635;--line:#354956;--blue:#8debd9;--mist6:#183b40;background:radial-gradient(ellipse at 70% 0,#133647,transparent 65vh),#0b1722}
 body[data-theme=porcelain]{--surface:#fffffc;--jade6:#16594f;--blue:#175d53;--mist6:#e6f1e9;--line:#d2dfd8;background:radial-gradient(ellipse at 15% 0,#e3f0e9,transparent 65vh),#f6f5ef}
-body[data-theme=aurora]{--surface:#251f43;--mist6:#342b59;--line:#504976;--jade6:#c6b6ff;--blue:#d4cbff;--ink:#f4f1ff;--muted:#d0c8e8;--accentRead:#b8e3ff;--faint:#342967;background:radial-gradient(ellipse at 80% 0,#433671,transparent 70vh),#141329;color:#f5f2ff}
+body[data-theme=aurora]{--radar-grid:#8b84b4;--surface:#251f43;--mist6:#342b59;--line:#504976;--jade6:#c6b6ff;--blue:#d4cbff;--ink:#f4f1ff;--muted:#d0c8e8;--accentRead:#b8e3ff;--faint:#342967;background:radial-gradient(ellipse at 80% 0,#433671,transparent 70vh),#141329;color:#f5f2ff}
 body[data-theme=aurora] :is(header,.pane,.panel,.card,.readCard,.paper,header nav){background-color:var(--surface);color:var(--ink);border-color:var(--line)}
 body[data-theme=aurora] main :is(.welcome,.atlas6,.stage7){background:radial-gradient(ellipse at 70% 42%,#53529d,transparent 70%),linear-gradient(130deg,#271e50,#181d44)}
 body[data-theme=aurora] main :is(.btn,.option.chosen){background:#d2c2ff;color:#241e40}
@@ -464,7 +464,7 @@ body main button.swatch7[data-palette=obsidian]{background:radial-gradient(circl
 #form7 textarea{width:100%}
 #form7 fieldset{min-width:0}
 #form7 legend{font-weight:680;line-height:1.45}
-body.zen7 main :is(.markbar,#jump,#liveScores,.quiztools+div,.quiztools label){display:none}
+body.zen7 main :is(.markbar,#jump,.quiztools label,.qsec,.qtoolsbox>small){display:none}
 body.zen7 main .panel{border:none;background:none;box-shadow:none}
 body.zen7 main #prompt7{font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin-block:2rem}
 body.zen7 main #zen7{color:var(--surface);background:var(--jade6)}
@@ -584,7 +584,7 @@ body main .toc7 button{display:block;width:100%;padding:14px;text-align:left;whi
 .personal10{max-width:820px;margin:18px auto}.personal10 summary{cursor:pointer;font-weight:650}
 @media print{.personal10{display:none}}
 .crisis h3{font-size:20px;margin:0 0 6px;letter-spacing:0}.crisis p{color:inherit;margin:8px 0}
-#md10 .md10{max-width:57ch;margin:0 auto 34px}#md10 .md10 p,#md10 .md10 li{font-size:17.5px;line-height:1.7}#md10 h2{font-size:28px;margin:30px 0 12px}#md10 h3{font-size:21px;margin:22px 0 8px}.lay10{position:relative}.layer10{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--blue);margin:0 0 2px}.lay10[data-layer="példa"]{border-left:3px solid #9ce6cf;padding-left:14px}.lay10[data-layer="kérdés"]{border-left:3px solid #c57d31;padding-left:14px}.dlg10{border-left:3px solid var(--line);margin:12px 0;padding:2px 0 2px 14px}.dlg10 p{margin:4px 0}.dark .layer10{color:#bbbdff}@media(prefers-reduced-motion:reduce){#md10 *{scroll-behavior:auto}}
+#md10 .md10{max-width:55ch;margin:0 auto 34px}#md10 .md10 p,#md10 .md10 li{font-size:17.5px;line-height:1.7}#md10 h2{font-size:28px;margin:30px 0 12px}#md10 h3{font-size:21px;margin:22px 0 8px}.lay10{position:relative}.layer10{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--blue);margin:0 0 2px}.lay10[data-layer="példa"]{border-left:3px solid #9ce6cf;padding-left:14px}.lay10[data-layer="kérdés"]{border-left:3px solid #c57d31;padding-left:14px}.dlg10{border-left:3px solid var(--line);margin:12px 0;padding:2px 0 2px 14px}.dlg10 p{margin:4px 0}.dark .layer10{color:#bbbdff}@media(prefers-reduced-motion:reduce){#md10 *{scroll-behavior:auto}}
 
 body[data-theme=obsidian].thDark,body[data-theme=aurora].thDark{background:#05080d}body[data-theme=obsidian].thDark #thPane,body[data-theme=aurora].thDark #thPane{color:#cfd8e3}
 #thBadge{background:#3b2a6b;color:#fff;border-color:#8a73d6}
@@ -621,7 +621,7 @@ body main button.lolli10:hover,body main button.lolli10:focus-visible{border-col
 .lolli10 small{grid-column:1/-1;color:var(--muted)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .attach10 svg{max-width:560px;margin-inline:auto}
-@media(min-width:431px){:root{--radar-label:24px;--radar-value:25px}}@media(min-width:601px){:root{--radar-label:17px;--radar-value:18px}}@media(min-width:900px){:root{--radar-label:14px;--radar-value:15px}.board10{max-width:980px}.ysqboard10 ul,.listboard10 ul{grid-template-columns:repeat(2,minmax(0,1fr))}.radar10 svg{max-width:720px;margin-inline:auto}}
+@media(min-width:431px){:root{--radar-label:27px;--radar-value:28px}}@media(min-width:601px){:root{--radar-label:19px;--radar-value:20px}}@media(min-width:900px){:root{--radar-label:16px;--radar-value:17px}.board10{max-width:980px}.ysqboard10 ul,.listboard10 ul{grid-template-columns:repeat(2,minmax(0,1fr))}.radar10 svg{max-width:720px;margin-inline:auto}}
 /* 10.16 · részeredmény: kompakt rács, a kinyitott kártya nem nyújtja meg a szomszédot */
 .foldgrid10{display:grid;gap:12px;align-items:start}
 @media(min-width:900px){.foldgrid10{grid-template-columns:repeat(2,minmax(0,1fr))}.foldgrid10>details[open]{grid-column:1/-1}.foldgrid10>*{margin:0}}
@@ -952,3 +952,79 @@ body main h1.state10-t{margin:0 0 8px;letter-spacing:normal;font-family:var(--ty
 .panel:has(.quiztools) :is(.row>a.tag,a.tag#reviewLink,.quiztools label){display:inline-flex;align-items:center;min-height:44px}
 .panel:has(.quiztools) .quiztools label{gap:8px}
 .panel:has(.quiztools) details>summary{min-height:44px;display:list-item;padding-block:10px}
+/* 10.65 · 14 napos útvonal és csoportosított menüoldalak: 44 px-es célpontok */
+.rt66-list{list-style:none;padding:0;margin:1rem 0;display:grid;gap:12px}
+.rt66-day{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.rt66-day p{margin:.3rem 0 .7rem}
+.rt66-next{border-color:var(--blue);border-width:2px}
+.rt66-done>div{opacity:.78}
+.rt66-go,.rt66 .tools :is(button,a){display:inline-flex;align-items:center;min-height:44px}
+.rt66-check{display:inline-flex;align-items:center;gap:8px;min-height:44px;min-width:44px;cursor:pointer}
+.rt66-check input{width:24px;height:24px}
+#main section.sp>h2,main>section.sp>h2{font-size:26px;margin:18px 0 8px}
+
+
+/* 10.66 · h1 a korábbi h2-méretű nézetcímeken (vizuálisan változatlan) */
+body h1.h2v{font-weight:690;letter-spacing:-.03em;line-height:1.18;text-wrap:pretty;font-size:clamp(25px,3vw,36px)}
+body main .readHeadRow h1.h2v{color:#fff;margin:3px 0;font-size:clamp(22px,4vw,36px);line-height:1.16}
+body h1.h3v{font-size:25px;line-height:1.2;letter-spacing:-.02em}
+.intro40 h1.h2v{font-size:clamp(24px,5vw,32px);margin:8px 0}
+/* 10.66 · radar rácsvonal: tokenből, mindhárom témában legalább 3:1 a kártyafelületen; Big Five címke mérete */
+.rg10{stroke:var(--radar-grid);opacity:1;fill:none}
+.radar svg text{font-size:22px}
+
+/* 10.66 · érintési célpontok: önálló sorban vagy sávban álló hivatkozások, címkék és csúszkák legalább 44 px (a szövegközi hivatkozások kivételek) */
+main :is(.tools,.readTop,.scrub,.chapter,.summaryBlock6,.pane,.optTests,details,dt,dd)>a:not(.btn):not(.readBanner):not(.readChip),main a.hubLine,main a.row,main .readTop a{display:inline-flex;align-items:center;min-height:44px}
+main a.hubLine{display:flex}
+main label:has(>input[type=checkbox],>input[type=radio]),main .tools>label,main label.meter{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+main label.meter{display:flex}
+main input[type=range]{min-height:44px}
+main input#auto,main input[type=checkbox],main input[type=radio]{min-width:24px;min-height:24px}
+main a.tl,main .hubLine>a{display:inline-flex;align-items:center;min-height:44px;margin-inline-end:12px}
+main form>label:has(>input[type=number]){display:inline-flex;align-items:center;gap:8px;min-height:44px}
+
+
+/* 10.69 · Gyors kitöltés: tömör fejléc-sor, másodlagos vezérlők az „Eszközök” alatt, kérdés és válaszok elöl */
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+.qhead>small{margin-right:auto}
+.qhead .qtoolsbox{margin:0;flex:0 0 auto}
+.qhead .qtoolsbox[open]{order:9;flex:1 0 100%}
+.qhead .qtoolsbox>summary{display:inline-flex;align-items:center;min-height:44px;padding-block:0;list-style-position:inside;float:right}
+.qhead .qtoolsbox[open]>summary{float:none;display:flex;justify-content:flex-end}
+.qhead .qtoolsbox>.row{justify-content:flex-start;gap:6px 12px;margin:4px 0}
+.qhead .qtoolsbox select{padding:6px 8px;border-radius:10px}
+.panel:has(.qhead) .qhead>a.tag{display:inline-flex;align-items:center;min-height:44px}
+.qsec{display:block;margin:6px 0 0;line-height:1.3}.qdesc{margin:2px 0!important;font-size:13px!important}
+.qnav{position:sticky;bottom:0;z-index:5;margin:10px 0 0;padding:8px 0 calc(8px + env(safe-area-inset-bottom));background:var(--surface,#fff);gap:8px;flex-wrap:nowrap}
+.qnav button{flex:1 1 0;min-width:0;min-height:44px;padding:8px 6px;font-size:14px}
+.qnav #undo4{flex:0 1 auto;font-size:13px}
+.qhead+progress{height:6px;margin:0}
+@media screen and (max-width:640px){
+body.focus4 main.wrap{padding:0 0 env(safe-area-inset-bottom);width:100%}
+body.focus4 main .panel:has(.qhead){margin:0;border-radius:0;border-width:0;padding:4px 12px 0;border-top-width:3px;min-height:100dvh;display:flex;flex-direction:column}
+.panel:has(.qhead) #prompt7,body.zen7 main #prompt7{font-size:clamp(17px,5vw,20px);line-height:1.28;margin:4px 0 6px;letter-spacing:-.01em}
+.panel:has(.qhead) #optgroup .option{margin:4px 0;min-height:44px;padding:7px 12px;gap:12px;font-size:15px;line-height:1.25;border-radius:13px}
+body.focus4 main .panel:has(.qhead) #optgroup .option{min-height:44px;padding-block:7px}
+.panel:has(.qhead) .option b{padding:1px 8px}
+.qnav{margin-top:auto}
+.qnav #undo4{font-size:0;gap:0;padding-inline:12px}.qnav #undo4::first-letter{font-size:18px}
+.qnav #next{flex:1.4 1 0}
+}
+@media(prefers-reduced-motion:no-preference){.qhead .qtoolsbox>summary{transition:color .15s}}
+@media screen and (max-width:640px) and (min-height:760px){body.focus4 main .panel:has(.qhead) #optgroup .option{min-height:52px;margin:6px 0}.panel:has(.qhead) #prompt7{font-size:20px}}
+
+/* 10.69 · alul horgonyzott válasz-panel: a gombok helye nem függ a kérdés hosszától */
+.qbody{min-height:0}
+.qdock{position:sticky;bottom:0;z-index:5;background:var(--surface,#fff)}
+.qdock .qnav{position:static;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+@media screen and (max-width:640px){
+body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
+.qbody{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;padding-bottom:6px;scrollbar-width:thin}
+.qdock{flex:0 0 auto;margin-top:0}
+.qdock .qnav{margin-top:0}
+.qbody[data-len=l] #prompt7{font-size:clamp(16px,4.5vw,18px)}
+.qbody[data-len=xl] #prompt7{font-size:15px;line-height:1.25}
+.qhead .qtoolsbox[open]{max-height:max(132px,24dvh);overflow-y:auto;overscroll-behavior:contain;border-bottom:1px solid var(--line)}.qhead .qtoolsbox[open]>summary{position:sticky;top:0;z-index:2;background:var(--surface,#fff);min-height:36px}.qhead .qtoolsbox[open]>.row{margin:2px 0}.qhead,.qhead+progress,.qsec{flex:0 0 auto}
+}
+
+.mail70 label{display:block;margin:8px 0}.mail70 input[type=password]{display:block;min-height:44px;width:100%;max-width:26rem}.mail70-opt{display:flex!important;align-items:center;gap:10px;min-height:44px}.mail70-opt input{width:24px;height:24px;flex:none}.mail70 h3 .mail70-i,.mail70 .btn .mail70-i{vertical-align:-4px;margin-right:6px}.mail70 #mail70Out ol{padding-left:1.4em}.mail70 #mail70Out a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline}@media print{.mail70{display:none}}

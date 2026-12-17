@@ -17,7 +17,9 @@ Der Wert ist die Summe deiner zehn Antworten und verrät ausschließlich etwas �
 
 Die zehn Aussagen handeln vom Lesen der Gefühle und Gesten anderer, von Einfühlung, mehrperspektivischem Sehen, Intuition, der Wichtigkeit von Tiefe in Beziehungen, guter Sprachfähigkeit, Idealismus, leichter Rührung, dem gleichzeitigen Abwägen vieler Faktoren und dem Vorrang des Vertrauensaufbaus. Du bewertest sie von eins bis fünf, die Summe liegt zwischen zehn und fünfzig. Ein umgekehrt gepoltes Item gibt es auch hier nicht.
 
-Diese Liste ist vom geschützten FTI mit sechsundfünfzig Items unabhängig und von uns selbst formuliert; dass sie dasselbe misst, behaupte ich nicht, und eine Validierung der ungarischen Fassung habe ich nicht gefunden. Es ist außerdem eine gemischte Itemgruppe: Empathie (emotional und kognitiv), Intuition und Sprachgewandtheit sind drei verschiedene Dinge.
+Diese Liste ist vom geschützten FTI mit sechsundfünfzig Items unabhängig und von uns selbst formuliert; das ist keine identische Messung; die Items wurden vor Ort geschrieben und sind nicht validiert. Die Itemgruppe ist gemischt: Empathie (emotional und kognitiv), Intuition und Sprachgewandtheit sind drei verschiedene Dinge.
+
+[modell] Das Fisher-Modell beschreibt vier Merkmalsgruppen, die an neurochemische Systeme geknüpft sind: Entdecker (in der Veröffentlichung „Curious/Energetic“, Dopamin), Baumeister („Cautious/Social Norm Compliant“, Serotonin), Direktor („Analytical/Tough-minded“, Testosteron) und Vermittler („Prosocial/Empathetic“, Östrogen/Oxytocin); die Entsprechungen sind Hypothesen. Nach dem Modell sind das keine ausschließlichen Typen: Jeder Mensch hat alle vier, in unterschiedlichem Maß, und diese Skala berührt nur die vierte. Deshalb spricht das Kapitel von Zügen statt von einem „Vermittler-Typ“ (siehe Abschnitt Literatur).
 
 [magyarázat] Das tatsächliche Zeigen von Empathie misst er nicht. Bei einem hohen Wert hält sich jemand für empathisch, aber ob das Umfeld es auch so sieht oder ob er die Gefühle anderer genau liest, ist eine eigene Frage. Auch darüber, wie gut du in einem Streit vermitteln kannst, sagt er nichts.
 
@@ -25,13 +27,13 @@ Diese Liste ist vom geschützten FTI mit sechsundfünfzig Items unabhängig und 
 
 [modell] Fisher hat das Östrogen- und Oxytocinsystem mit sozialer Sensibilität, verbalem und vernetztem Denken sowie Empathie verbunden. Nach dem Modell hilft dieses System dabei, zwischen vielen Fäden die Zusammenhänge zu sehen und in Beziehungen zu denken.
 
-Eine typische Kette: Eine soziale Situation ergibt sich (auslösende Situation), der Gedanke ist „was könnte der andere fühlen, was steckt dahinter?“, im Körper erhöhte Wachheit, feines Einstimmen, im Verhalten Fragen, Differenzieren, Konflikte abmildern. Die Folge: warme Beziehungen, aber Erschöpfung und aufgeschobene Entscheidungen, wenn du zu viele Perspektiven trägst.
+[modell] Eine mögliche Kette: Eine soziale Situation ergibt sich (auslösende Situation), der Gedanke ist „was könnte der andere fühlen, was steckt dahinter?“, im Körper erhöhte Wachheit, feines Einstimmen, im Verhalten Fragen, Differenzieren, Konflikte abmildern. Die Folge kann sein: warme Beziehungen, aber Erschöpfung und aufgeschobene Entscheidungen, wenn du zu viele Perspektiven trägst.
 
-[kutatás] Fisher und Kolleginnen und Kollegen (2015) identifizierten an einer großen Online-Stichprobe die Gruppe Prosocial/Empathetic als vierte Dimension und verglichen sie bei Studierenden auch mit dem NEO-FFI. Welcher Big-Five-Dimension sie genau nahestand, geht aus dem Abstract nicht hervor.
+[kutatás] Fisher und Kolleginnen und Kollegen (2015) identifizierten an einer großen Online-Stichprobe (39 913 Mitglieder einer US-Dating-Seite und über 70 000 aus anderen Ländern) die Gruppe Prosocial/Empathetic als vierte Dimension und verglichen sie an einer Studierendenstichprobe (n = 215) auch mit dem NEO-FFI; sie berichteten konvergente Validität. Welcher Big-Five-Dimension sie genau nahestand, geht aus dem Abstract nicht hervor.
 
 [kutatás] Brown und Kolleginnen und Kollegen (2013) fanden in zwei fMRT-Studien, dass der Wert Prosocial/Empathetic mit der Aktivität des Gyrus frontalis inferior, der vorderen Insula und des Gyrus fusiformis einherging; diese Areale bringen die Autoren mit Spiegelneuronen und Empathie in Verbindung und deuten sie als Stützung der Östrogen-Oxytocin-Hypothese. Sie haben weder Oxytocin noch Östrogen gemessen. Die Spiegelneuronen-Deutung ist zudem selbst ein umstrittenes Feld.
 
-[kutatás] Die direkte Oxytocin-Forschung ist schwieriges Terrain: Nach Walum, Waldman und Young (2016) haben die Oxytocin-Studien mit Nasenspray meist eine geringe statistische Aussagekraft, und es ist sehr wahrscheinlich, dass der Großteil der veröffentlichten Ergebnisse kein echter Effekt ist. Die Autoren empfehlen deshalb, mit den Ergebnissen vorsichtig umzugehen.
+[kutatás] Die direkte Oxytocin-Forschung ist schwieriges Terrain: Nach Walum, Waldman und Young (2016) haben die Oxytocin-Studien mit Nasenspray in der Regel eine zu geringe statistische Aussagekraft, und es ist sehr wahrscheinlich, dass der Großteil der veröffentlichten Befunde zu intranasalem Oxytocin keine echten Effekte darstellt. Die Autoren empfehlen deshalb, mit den Ergebnissen vorsichtig umzugehen.
 
 [magyarázat] Das alles bedeutet: Das Etikett „Oxytocin-Typ“ lässt sich heute nicht mit verlässlichen Daten stützen, und auch das populäre Bild vom „Liebeshormon“ gibt keine Grundlage, um ein Persönlichkeitsmerkmal zu erklären.
 
@@ -41,7 +43,7 @@ Aus zehn Items lässt sich nicht auf den Ursprung eines feinen Einstimmens schli
 
 [modell] Temperament: Viele Kinder reagieren schon als kleine auf die Stimmung anderer empfindlicher. Lernen: Wenn in der Familie Gefühle ein Gesprächsthema waren oder du die Stimmung der Erwachsenen beobachten musstest (zum Beispiel in einem angespannten Zuhause), stellte sich deine Aufmerksamkeit früh ein. Rolle: In einem pflegenden, lehrenden oder vermittelnden Beruf verstärkt sich der Zug weiter.
 
-[kutatás] Zum Zusammenhang mit Hormonen hat die Forschung großenteils mit fetalem Testosteron gearbeitet: Chapman und Kolleginnen und Kollegen (2006) fanden bei 193 Kindern einen negativen Zusammenhang zwischen dem fetalen Testosteronspiegel und Empathiemaßen (EQ-C, Reading the Mind in the Eyes). Das handelt nicht von Östrogen oder Oxytocin, gilt nicht für Erwachsene und ist auf Gruppenebene.
+[kutatás] Zum Zusammenhang mit Hormonen hat die Forschung großenteils mit fetalem Testosteron gearbeitet: Chapman und Kolleginnen und Kollegen (2006) fanden bei 193 Kindern im Alter von 6–8 Jahren einen negativen Zusammenhang zwischen dem fetalen Testosteronspiegel (aus Fruchtwasser im zweiten Trimester) und Empathiemaßen (der von den Müttern ausgefüllte EQ-C und die Reading-the-Mind-in-the-Eyes-Aufgabe der Kinder). Das handelt nicht von Östrogen oder Oxytocin, gilt nicht für Erwachsene und ist auf Gruppenebene.
 
 [magyarázat] Das Vorkommen und die Stärke von Empathie sind also wahrscheinlich das Ergebnis vielfältiger Einflüsse. Wenn du dich selbst als sehr einfühlsam erlebst, kann das eine frühkindliche Anpassung, eine besondere Sensibilität, eine erlernte Gewohnheit oder eine Mischung davon sein; nichts davon ist „bewiesen“.
 
@@ -53,7 +55,7 @@ Ein weiterer Konflikt: zwischen Tiefe und einer geschäftsmäßigen, sachlichen 
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Vermittler-Ton: Fragen, Vergleiche, „wenn ich es richtig verstehe, fühlst du…“, „einerseits… andererseits…“. Im Körper ein offenes Gesicht, flexibler Blickkontakt, häufiges Nicken; bei Müdigkeit Enge in Brust und Kehle, ein schwerer Kopf.
+Vermittler-Ton: Fragen, Vergleiche, „wenn ich es richtig verstehe, fühlst du…“, „einerseits… andererseits…“. Im Körper ein offenes Gesicht, flexibler Blickkontakt, häufiges Nicken; bei Müdigkeit kann Enge in Brust und Kehle oder ein schwerer Kopf auftreten. Das ist eine allgemeine Beschreibung, keine gemessenen Daten.
 
 ## Typische automatische Gedanken
 
@@ -99,15 +101,17 @@ Die Vermittler-Züge verstärken sich, wenn angespannte Menschen um dich sind, w
 
 **Empathie und emotionale Ansteckung.** Wer die Angst des anderen übernimmt, versteht nicht unbedingt besser, und auch die eigenen Grenzen verschwimmen.
 
+[modell] **Kognitive und affektive Empathie, empathische Erschöpfung.** Kognitive Empathie bedeutet, dass du verstehst, was der andere denkt und fühlt; affektive Empathie, dass du selbst einen Teil davon miterlebst. Die beiden gehen nicht immer zusammen: Jemand kann den anderen gut lesen, ohne berührt zu sein, und umgekehrt etwas mitfühlen, ohne den Grund zu verstehen. Wenn du den Schmerz anderer Tag für Tag übernimmst (zum Beispiel in helfenden Berufen), kann sich auch empathische Erschöpfung oder Mitgefühlsmüdigkeit entwickeln: Müdigkeit, Reizbarkeit, Abstumpfung. Das ist keine stärkere Empathie, sondern ein Zeichen, dass das Auftanken fehlt. Die zehn Aussagen fragen überwiegend nach dem Selbstbild und trennen die kognitive und die affektive Seite nicht. Verwandte Kapitel: bf.A (Verträglichkeit und Fürsorge, aber nicht dasselbe wie Empathie) und bf.O (Offenheit, also Aufgeschlossenheit für neue Perspektiven).
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Bereiche sind lokale Vereinbarungen dieser Seite, ohne Norm und klinische Schwelle.
 
-**Unter 25.** Die beschriebenen Merkmale sind weniger kennzeichnend für dich: das weitreichende Einstimmen auf die inneren Zustände anderer und die Suche nach dem großen Bild sind nicht deine stärkste Seite.
+**10–24.** Die beschriebenen Merkmale sind weniger kennzeichnend für dich: das weitreichende Einstimmen auf die inneren Zustände anderer und die Suche nach dem großen Bild sind nicht deine stärkste Seite.
 
-**Zwischen 25 und 35.** Manchmal fühlst du dich in den anderen ein und differenzierst, ein andermal entscheidest du sachlich.
+**25–35.** Manchmal fühlst du dich in den anderen ein und differenzierst, ein andermal entscheidest du sachlich.
 
-**Über 35.** Einstimmendes, beziehungszentriertes Denken, das mehrere Blickwinkel abwägt, ist stark vorhanden. Achte auf deine eigenen Grenzen und darauf, dass du entscheiden kannst.
+**36–50.** Einstimmendes, beziehungszentriertes Denken, das mehrere Blickwinkel abwägt, ist stark vorhanden. Achte auf deine eigenen Grenzen und darauf, dass du entscheiden kannst.
 
 Aus keinem Band folgt, wie gut du als Mensch bist oder wie genau du andere liest.
 
@@ -216,6 +220,6 @@ Wenn du die Gefühle anderer so sehr übernimmst, dass du erschöpft bist, wenn 
 
 [kutatás] Quellen: Fisher et al. (2015) zum Modell und zu den vier Merkmalsgruppen; Brown et al. (2013) zur Gehirnaktivität; Walum et al. (2016) zur Verlässlichkeit der Oxytocin-Studien; Chapman et al. (2006) zum Zusammenhang von fetalem Testosteron und Empathie. Die Fisher-Veröffentlichungen stammen von den Modellautoren, und für die Östrogen-/Oxytocin-Zuordnung habe ich keine unabhängige Bestätigung gefunden.
 
-Gerlach et al. (2018) fanden an großen Daten zwar vier Persönlichkeitstypen, doch diese ergaben sich aus den Big Five, nicht aus Fishers Zügen; deshalb schreibe ich statt eines „Vermittler-Typs“ von Zügen.
+Gerlach et al. (2018) fanden an großen Daten zwar vier Persönlichkeitstypen, doch diese ergaben sich aus den Big Five, nicht aus Fishers Zügen; deshalb spricht das Kapitel statt von einem „Vermittler-Typ“ von Zügen.
 
 Der Fragebogen besteht aus zehn vor Ort geschriebenen Aussagen, keine Fachperson hat ihn durchgesehen, und es gibt keine ungarische Validierung. Der Wert ist keine Diagnose, kein Indikator für die Eignung für helfende Berufe und sagt nicht, wer zu dir passt.

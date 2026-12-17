@@ -15,6 +15,8 @@ title: Führungsstärke
 
 ## Was die Skala misst und was nicht {d}
 
+[modell] Im VIA-Modell ist Führungsfähigkeit eine der 24 Charakterstärken, in der Tugendgruppe Gerechtigkeit, neben Teamwork (via.teamwork) und Fairness (via.fairness). Wenn du die Rangfolge deiner VIA-Stärken aus dem offiziellen VIA-Fragebogen kennst, nutze diese drei Items nur als Ergänzung: Diese kurze Fassung ersetzt die Rangfolge nicht und weiß nicht, ob Führung bei dir zu den ersten fünf Stärken gehört.
+
 Die drei Aussagen der lokalen VIA-Fassung: Du übernimmst in einer Gruppe ganz selbstverständlich die Führung, du kannst andere gut auf ein gemeinsames Ziel hin motivieren, und die Menschen folgen dir. Die Antworten gehen von eins bis fünf, es gibt kein umgepoltes Item; die Summe ergibt den Wert.
 
 Diese kurze, hauseigene Fassung ist nicht identisch mit dem offiziellen VIA-IS-Fragebogen, und eine Validierung der ungarischen Übersetzung habe ich nicht gefunden. Das Item „Menschen folgen mir“ fragt nach dem Verhalten anderer, also nach deinem eigenen Eindruck davon, wie sie dich sehen.
@@ -29,7 +31,9 @@ Die Skala zeigt nicht, ob du eine gute Führungskraft bist. Sie trennt nicht das
 
 [kutatás] Ein anderes Experiment (Cheng u. a., 2013) wies zwei Wege zum Einflussgewinn nach: Dominanz (Furcht einflößen, Gewalt) und Prestige (Fachwissen teilen) steigerten beide den Einfluss, aber die nach Prestige Strebenden wurden gemocht, die Dominanten nicht.
 
-[magyarázat] Beide Ergebnisse messen auf Gruppenebene und betreffen Situationen unter Fremden oder Bekannten. Sie zeigen aber gut, dass Führung kein einziger Stil ist.
+[kutatás] Nach der Metaanalyse zu Gruppen von Beal und Kollegen (2003) war der Zusammenhang zwischen Gruppenzusammenhalt und Leistung stärker, wenn der Arbeitsablauf die Mitglieder enger verband.
+
+[magyarázat] Die Ergebnisse messen auf Gruppenebene und betreffen nicht dein eigenes Führungsmuster. Die Ergebnisse von Judge und Cheng zeigen, dass Führung kein einzelner Stil ist; aus dem Beal-Ergebnis kann sich vorsichtig ergeben, dass eine mögliche Aufgabe von Führung darin besteht, die Mitglieder aufeinander abzustimmen, doch die Studie untersuchte keine Führungskräfte.
 
 ## Woher es kommen kann {d}
 
@@ -38,8 +42,6 @@ Woher kommt es? Das verrät der Wert nicht, und mehrere Stränge können zugleic
 [modell] Ein Weg ist die frühe Rolle: Wenn du als Kind die Organisatorin unter den Geschwistern oder in der Klasse warst, kann das Führen zur Routine geworden sein. Ein anderer ist der Zwang: Wenn in deiner Familie plötzlich jemand die Lenkung der Fürsorge übernehmen musste, hast du früh Verantwortung gelernt, und das kann sich später auch im Führen gezeigt haben. Der dritte ist die Anerkennung: Wenn Führen Belohnung brachte, wurde es gefestigt.
 
 [magyarázat] Die Führungsrolle kann allmählich entstehen: Viele sind nicht „zur Führung geboren“, sondern bekamen eine Gelegenheit und wuchsen hinein. Der Wert sieht das nicht.
-
-[kutatás] Nach der Metaanalyse zu Gruppen von Beal und Kollegen (2003) war der Zusammenhang zwischen Gruppenzusammenhalt und Leistung stärker, wenn der Arbeitsablauf die Mitglieder enger verknüpfte. Daraus folgt vorsichtig, dass eine mögliche Aufgabe der Führung darin besteht, die Mitglieder aufeinander abzustimmen; die Studie hat das für Führungskräfte nicht untersucht.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -58,6 +60,8 @@ Der typische Widerspruch: „Ich will lenken“ und „Ich will keinen Druck aus
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
 Hervorgerufen wird sie am ehesten durch Gruppen ohne Leitung, Fristen, Krisen und Situationen, in denen andere auf dich schauen.
+
+[modell] Eine dauerhafte Führungslast kann auch zu Burnout führen. Mögliche Zeichen: Es fällt immer schwerer, die Arbeit loszulassen, ständige Müdigkeit, Zynismus gegenüber dem Team, das Gefühl, die Verantwortung allein zu tragen. Wenn das seit Wochen anhält oder Schlaf, Essen oder Beziehungen betrifft, widersprich nicht mit dem Grundsatz „eine gute Führungskraft hält das aus“: Sprich mit einer Hausärztin oder einem Hausarzt, einer Psychologin oder einem Psychologen oder bitte am Arbeitsplatz um Entlastung.
 
 [modell] Bei Übernutzung kann das Führen in Herrschen oder Mikromanagement abgleiten, und die anderen werden passiv. Bei Unternutzung ziehst du dich zurück, während die Gruppe deine Lenkung bräuchte. Beide Beschreibungen sind vorsichtige Modelle, kein Urteil.
 
@@ -88,6 +92,8 @@ Aufrechterhaltender Kreislauf: Du übernimmst die Lenkung, die anderen lassen es
 **Demut (via.humility).** Führung und Demut sind keine Gegensätze: Wer zurücktreten kann, ist oft die bessere Führungskraft.
 
 **Extraversion (bf.E).** Durchsetzungskraft geht oft mit einer extravertierten Persönlichkeit einher, aber nicht jede Führungskraft ist extravertiert.
+
+**Führung und kulturelles Umfeld.** [kutatás] In der Metaanalyse von Taras und Kollegen (2010) über 598 Studien (mehr als 200 000 Personen) zeigten Hofstedes kulturelle Wertedimensionen (darunter Machtdistanz) im Durchschnitt einen kleinen bis mittleren (ρ = 0,18) Zusammenhang mit organisationalen Ergebnissen, der bei Managern stärker war als bei Studierenden. [magyarázat] Daraus folgt, dass das Bild von Führung und das „richtige“ Führungsverhalten auch vom Umfeld abhängen kann: Wo die Machtdistanz größer ist, erwartet die Gruppe von einer Führungskraft etwas anderes als dort, wo die Verhältnisse flacher sind. Aus den drei Items geht nicht hervor, welches Umfeld für dich zählt.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -190,6 +196,10 @@ Bevor du eine Richtung vorgibst, frag einen Menschen, was er davon hält, und sp
 Bitte eine vertraute Kollegin, zwei Dinge zu sagen: wobei deine Führung hilft, wobei sie hindert.
 
 *Achtung:* Wenn die Antwort wehtut, mach eine Pause, bevor du reagierst.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn dich das Gewicht der Führung aufreibt, du seit Wochen erschöpft oder zynisch bist, Machtstreitigkeiten deinen Alltag zerreißen oder Schlaf, Appetit oder Stimmung schlechter werden, sprich mit einer Hausärztin oder einem Hausarzt, einer Psychologin oder einem Psychologen oder einer vertrauten Person. Wenn deine Kraft zu Ende geht oder ein selbstverletzender Gedanke kommt, ist der ungarische Lelki Elsősegély Telefonszolgálat unter 116-123 rund um die Uhr erreichbar; bei unmittelbarer Gefahr 112.
 
 ## Literatur und Grenzen {d}
 

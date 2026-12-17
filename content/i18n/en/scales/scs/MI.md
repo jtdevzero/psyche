@@ -57,7 +57,7 @@ How someone relates to their own pain can develop along several paths, and the q
 
 ## Unmet needs and inner conflict
 
-If this subscale of yours is low, the need behind it is often safety and predictability: if the pain comes close enough for you to give it a name, that can feel like losing control. Distraction is then protection, not negligence. In other people the opposite is true: the lack of a mindful relationship is driven by the longing to be understood, that is, they spread the pain around so that someone takes notice of it.
+[magyarázat] If this subscale of yours is low, the need behind it is often safety and predictability: if the pain comes close enough for you to give it a name, that can feel like losing control. Distraction is then protection, not negligence. In other people the opposite is true: the lack of a mindful relationship is driven by the longing to be understood, that is, they spread the pain around so that someone takes notice of it.
 
 The inner conflict often stretches between two sentences. One: "I don't want to feel it." The other: "If I don't feel it, I can't do anything with it." Both are true, and both are defensible. The high range of the scale eases this tension but does not abolish it: it still hurts, only the pain does not fill the whole inner space.
 
@@ -79,9 +79,9 @@ If you recognize many of the last three, that is not a fault; it may indicate th
 
 ## Triggering situations and maintaining loops
 
-Mindfulness is decided in those situations where pain comes suddenly: direct criticism, failure in a public place, a relationship conflict, health news, an unexpected loss. In such moments there is no time to prepare, so the behavior you use most often takes over.
+[modell] Mindfulness is decided in those situations where pain comes suddenly: direct criticism, failure in a public place, a relationship conflict, health news, an unexpected loss. In such moments there is no time to prepare, so the behavior you use most often takes over.
 
-The maintaining loops can be divided into two groups. The first is the loop of distraction: something unpleasant happens, you turn your attention away, the tension temporarily drops, so next time you do it the same way. The consequence is that the feeling gets no room, and often returns later, in an unexpected place, out of proportion.
+[modell] The maintaining loops can be divided into two groups. The first is the loop of distraction: something unpleasant happens, you turn your attention away, the tension temporarily drops, so next time you do it the same way. The consequence is that the feeling gets no room, and often returns later, in an unexpected place, out of proportion.
 
 The second is the loop of fixation: something hurts, your attention sticks to the pain, and every following thought strengthens the previous one. Here the word "presence" is misleading, because this is not noticing but immersion. This second loop is tracked by the OI subscale, and the two loops can mix: someone distracts during the day and sinks in at night.
 
@@ -91,7 +91,7 @@ A third, common possibility is the trap of the "right technique". Someone who ha
 
 ## Areas of life
 
-Mindfulness is the same movement in every area, but the situations call for different things, so it is worth going through them separately.
+[magyarázat] Mindfulness is the same movement in every area, but the situations call for different things, so it is worth going through them separately.
 
 **Partnership.** In an argument the bodily signs come faster than the arguments. Someone who knows "my anger is rising right now" can ask for a break before saying something they later regret. Someone who does not know speaks more easily in the name of anger. The reverse is also true: silence too can be a reaction to pain, and your partner does not necessarily understand it.
 
@@ -105,7 +105,7 @@ Mindfulness is the same movement in every area, but the situations call for diff
 
 ## Strengths and blind spots
 
-The strength of the higher range is that in painful situations room for choice has remained. You notice sooner when a reaction of yours is excessive, and you more often find the moment when it can still be adjusted. Such people are often steadier supports for others too, because they are not swept along with the mood.
+[magyarázat] The strength of the higher range is that in painful situations room for choice has remained. You notice sooner when a reaction of yours is excessive, and you more often find the moment when it can still be adjusted. Such people are often steadier supports for others too, because they are not swept along with the mood.
 
 The blind spot, however, lies in the routine. Someone who "balances" themselves often, well and quickly may learn to skip the phase when the feeling is still raw. Balance is then already a dulling strategy, and the outer environment often praises it ("how calm you are"), thus strengthening it further.
 

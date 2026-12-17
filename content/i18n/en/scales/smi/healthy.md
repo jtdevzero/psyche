@@ -29,11 +29,11 @@ What it leaves out is what you actually do, and what others see in you. It is a 
 
 [magyarázat] This is a small, purposively selected qualitative sample, so it cannot be generalized. It shows only that the functioning of the Healthy Adult can be described with concrete moves: it goes close to the vulnerable part, weighs speaking up against holding back, and does not let the harsh voice dictate.
 
-Several lines of research shed light on how emotions become manageable. In the imaging study by Lieberman and colleagues, the amygdala response to negative images weakened when participants named the emotion, while activity in the right ventrolateral prefrontal cortex increased. In the meta-analysis by Aldao and colleagues, pooling 114 studies, rumination was most strongly linked to symptoms; avoidance, problem solving and suppression moderately, and reappraisal and acceptance to a smaller degree. According to five studies by Gross and John, people who used reappraisal more often experienced more positive and fewer negative emotions, those who suppressed did the opposite, and reappraisal went along with better social functioning and well-being.
+[kutatás] Several lines of research shed light on how emotions become manageable. In the imaging study by Lieberman and colleagues, the amygdala response to negative images weakened when participants named the emotion, while activity in the right ventrolateral prefrontal cortex increased. In the meta-analysis by Aldao and colleagues, pooling 114 studies, rumination was most strongly linked to symptoms; avoidance, problem solving and suppression moderately, and reappraisal and acceptance to a smaller degree. According to five studies by Gross and John, people who used reappraisal more often experienced more positive and fewer negative emotions, those who suppressed did the opposite, and reappraisal went along with better social functioning and well-being.
 
 [magyarázat] These are general emotion regulation results, not direct studies of the Healthy Adult mode. Together they suggest that healthy functioning is a flexible toolkit: naming, reappraisal, acceptance, problem solving, and not a single "right" technique.
 
-Self-compassion may play a similar role. The analysis by Zessin and colleagues was based on 79 samples (16,416 people in total), and the mean association between self-compassion and well-being was r = 0.47. MacBeth and Gumley found r = -0.54 between self-compassion and psychopathology across 20 samples. In the pooled analysis of 21 randomized trials by Kirby and colleagues, compassion-based interventions had a medium effect on self-compassion (d = 0.70), on depression (d = 0.64) and on well-being (d = 0.51). Self-compassion is a separate construct, not the same as this scale, but the caring inner voice touches it there.
+[kutatás] Self-compassion may play a similar role. The analysis by Zessin and colleagues was based on 79 samples (16,416 people in total), and the mean association between self-compassion and well-being was r = 0.47. MacBeth and Gumley found r = -0.54 between self-compassion and psychopathology across 20 samples. In the pooled analysis of 21 randomized trials by Kirby and colleagues, compassion-based interventions had a medium effect on self-compassion (d = 0.70), on depression (d = 0.64) and on well-being (d = 0.51). Self-compassion is a separate construct, not the same as this scale, but the caring inner voice touches it there.
 
 ## Where it can come from, and how it can grow {d}
 
@@ -95,6 +95,8 @@ The coping styles appear like this. Surrender: you do not speak up, you do not a
 
 **Body and health.** Sleep, eating and visiting the doctor are the most tangible area. Someone who takes on a lot postpones this first.
 
+Social and financial circumstances matter too. Where saying "no" brings sanctions (a strict hierarchy, caregiving burdens, insecure livelihood), setting boundaries is not merely an individual decision, and the difficulty is not necessarily your shortcoming.
+
 ## Strengths and blind spots
 
 *Strengths.* Self-knowledge, self-regulation, respect for needs, flexibility, authenticity, trust in relationships, the ability to handle mistakes, the ability to bear difficult feelings. Someone who functions this way is also more predictable for those around them.
@@ -111,6 +113,8 @@ The coping styles appear like this. Surrender: you do not speak up, you do not a
 
 **Independence and isolation.** Independence comes with the possibility of asking for help, isolation with being without asking for help.
 
+**Happy Child, demanding and punitive modes.** Read the Healthy Adult together with the other modes: if the Happy Child is also high, there is room for joy and play; if the Demanding or Punitive Parent is also high, there may be strictness behind the "caring". It is worth repeating the measurement after a few months under similar circumstances; a single occasion is only a snapshot.
+
 **Compliant Surrenderer.** The surrendering one does not set boundaries, because they fear rejection. The Healthy Adult can say no, and knows they can bear the consequence.
 
 **Self-compassion and self-esteem.** Self-compassion is measured by a separate questionnaire, and the results are not comparable. The two are related, but not identical.
@@ -124,6 +128,14 @@ The interface drew the bands at averages of 2, 3, 4 and 5. This is its own decis
 **Medium (3-4).** It works, but not in every situation. If, for example, you hold the boundary well at work but not in the family, the average makes this disappear.
 
 **High and very high (above 4).** Lately you have mostly managed to pay attention to yourself, to ask and to hold boundaries. Check whether this is true in your everyday life too, and not only in your markings. Exhaustion can occur even with a very high average, so do not take it as a justification.
+
+Read separately, the five items say more than the average:
+
+- "I know what I need emotionally and physically": low means you find it hard to notice your signals; high means you know them.
+- "I take care of myself in a healthy way": low means neglected sleep, eating, rest; high means working daily care.
+- "I can set boundaries when needed": low means saying no is hard; high means you can state the boundary.
+- "I have realistic expectations of myself": low means the bar may be too high or too low; high means mostly achievable goals.
+- "I ask for help when I need it": low means asking is hard; high means you ask when needed.
 
 The relationship between the five items says something too. Someone who is high on "I know my needs" but low on "I ask for help" knows what they need but does not dare to ask. Someone who is the other way around may ask, but does not know exactly what for. Each calls for a different practice.
 
@@ -243,8 +255,8 @@ Finding it hard to pay attention to yourself is not yet pathological. Outside su
 
 ## Literature and limitations {d}
 
-[kutatás] I cited eleven sources and read the abstract of each. The description of the instrument is from Lobbestael and colleagues (2010). Three works discuss the Healthy Adult mode directly: the interview study by Yakın and Arntz (2023), the review by van Donzel and colleagues (2026), and the summary by Videler and colleagues (2020). Zessin (2015), MacBeth and Gumley (2012), Kirby (2017) and Neff-Germer (2013) relate to the caring inner voice, and Lieberman (2007), Aldao (2010) and Gross-John (2003) to the handling of emotions. Most of them are questionnaire or laboratory data about groups, which does not settle the direction of cause and effect.
+[kutatás] The description of the instrument is from Lobbestael and colleagues (2010). Three works discuss the Healthy Adult mode directly: the interview study by Yakın and Arntz (2023), the review by van Donzel and colleagues (2026), and the summary by Videler and colleagues (2020). Zessin (2015), MacBeth and Gumley (2012), Kirby (2017) and Neff-Germer (2013) relate to the caring inner voice, and Lieberman (2007), Aldao (2010) and Gross-John (2003) to the handling of emotions. Most of them are questionnaire or laboratory data about groups, which does not settle the direction of cause and effect.
 
-[magyarázat] In the eight-week self-compassion program by Neff and Germer (2013), 25 participants improved more in self-compassion, mindfulness and well-being than the 27-person waitlist control group, and the change was still visible after six months and then after a year. The sample is small and consisted mostly of middle-aged women, so the result is best read with caution.
+[kutatás] In the eight-week self-compassion program by Neff and Germer (2013), 25 participants improved more in self-compassion, mindfulness and well-being than the 27-person waitlist control group, and the change was still visible after six months and then after a year. The sample is small and consisted mostly of middle-aged women, so the result is best read with caution.
 
 On the limitations: there are no comparison data for the five-item Hungarian version, and no professional has yet read this chapter. The Healthy Adult is a conceptual notion of schema therapy, not a diagnosis, and it does not measure maturity. Most of the cited studies were carried out on Western samples. If exhaustion does not let up, or you think of self-harm, turn to your family doctor or a psychologist. The Lelki Elsősegély Telefonszolgálat can be called at 116-123 (Hungary) free of charge, around the clock; in immediate danger, call 112.

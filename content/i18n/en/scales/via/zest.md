@@ -39,7 +39,13 @@ The score does not show why your drive is the way it is. Several paths can lie b
 
 [magyarázat] All of this is supposition. Behind a low score there may simply be exhaustion, which is not part of your character.
 
-[kutatás] Summarizing twenty-one reviews, Cebolla and colleagues (2025) found the strongest experimental evidence for developing kindness, humor, hope, perspective and gratitude. Zest is not among these five, and according to the authors, reliable RCTs are still few for most of the 24 strengths. This does not mean that zest cannot be developed, only that it is not yet known which exercise targets it best.
+[kutatás] The summarizing review by Cebolla and colleagues (2025) took stock of 162 randomized trials (33,032 participants, 15 strengths) and found that the best evidence is for developing kindness, humor, hope, perspective and gratitude. According to the authors, for most of the 24 strengths there is not yet enough evidence.
+
+[magyarázat] Zest is not among the five best-supported. That does not mean it cannot be developed, only that it is not yet known which practice targets it best.
+
+[kutatás] In an online study with six random-assignment groups, Seligman and colleagues (2005) tried five supposed happiness exercises and a control task: three of the exercises lastingly increased happiness and reduced depressive symptoms. The abstract does not say which three these were, and the study did not focus on zest.
+
+[magyarázat] So we do not claim here that zest can be proven to be strengthened by a particular exercise; the exercises below are things to try, not proven treatments.
 
 ## Unmet needs and inner conflict
 
@@ -73,6 +79,8 @@ Maintaining cycle: overdriving leads to exhaustion, exhaustion leads to a lack o
 
 **Work.** Zest helps in a role, but it does not replace the framework: breaks, predictable workload, recognition.
 
+**Health and body.** Energy level is shaped by sleep, movement, chronic illness and medication, so with persistently low drive let the body have a say too: talk to a doctor. According to the review by Yan and Chan (2020), in people with chronic illness strengths-based interventions may have improved self-esteem and self-efficacy and reduced depression; however, the number of studies is small (eight, 692 patients) and they differ from each other, so read this cautiously.
+
 ## Strengths and blind spots
 
 *Strengths:* initiative, contagious good cheer, quick recovery, commitment, energizing others.
@@ -84,6 +92,8 @@ Maintaining cycle: overdriving leads to exhaustion, exhaustion leads to a lack o
 **Extraversion (bf.E).** bf.E measures the general tendency toward social activity and positive emotions. Zest is narrower than that: it asks about zest for life and devotion to activities, in any social environment.
 
 **Hope and gratitude (via.hope).** Hope builds on the future, zest on the present energy.
+
+**Zest and burnout.** Zest is the feeling of energy and joy; burnout comes with exhaustion, cynicism and a decreasing sense of effectiveness. Someone heading toward burnout can look enthusiastic for a long time while their strength drains away; the three items do not see this.
 
 **Hypomanic or overdriven state.** If the high energy lasts for days alongside little sleep, the activity level rises unusually, and others notice it too, that is a different question, and a health professional can judge it.
 

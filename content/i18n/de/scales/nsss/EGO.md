@@ -19,15 +19,21 @@ Die NSSS wurde von Štulhofer, Buško und Brouillard entwickelt und 2010 veröff
 
 In der App besteht die Ego-Subskala aus zehn Aussagen, du bewertest von 1 („sehr unzufrieden“) bis 5 („sehr zufrieden“), die Summe liegt zwischen 10 und 50. Eine umgekehrt gepolte Aussage gibt es nicht. Die Antworten beziehen sich auf die letzten sechs Monate. Wenn du keinen Partner oder keine Partnerin hast, lassen sich die Aussagen der Ego-Subskala trotzdem beantworten; dann erhält nur diese Subskala ein Ergebnis.
 
-Der in der App laufende ungarische Text ist eine lokale Übersetzung: Sie wurde nicht Aussage für Aussage überprüft, eine Veröffentlichung zu einer ungarischen Validierung habe ich nicht gefunden, und ich behaupte nicht, dass sie das Originalinstrument genau wiedergibt.
+Der in der App laufende ungarische Text ist eine lokale Übersetzung: Sie wurde nicht Aussage für Aussage überprüft, es ist keine Veröffentlichung zu einer ungarischen Validierung bekannt, und das Kapitel behauptet nicht, dass sie das Originalinstrument genau wiedergibt.
+
+Die beiden Orgasmus-Aussagen (2 und 9) sind nicht für jeden ein Maßstab: Zufriedenheit erschöpft sich nicht im Orgasmus, und wer andere Erlebnisse schätzt (Nähe, Spiel, Berührung), kann niedriger bewerten, ohne dass etwas fehlt. Wenn der Orgasmus für dich kein Kriterium ist, achte bei diesen Aussagen auf deinen eigenen Maßstab.
 
 Die Skala zeigt keine Diagnose, stellt nicht fest, ob deine sexuelle Funktion in Ordnung ist, und gibt auch auf die Frage „warum“ keine Antwort: Niedrige Zufriedenheit kann körperliche, partnerschaftliche und psychische Ursachen haben. Die Bänder (niedrig 10–29, mittel 30–39, hoch 40–50) sind eigene Festlegungen der Oberfläche, keine veröffentlichten klinischen Werte.
 
+Vielfalt: Die Autoren vertrauen darauf, dass das Instrument unabhängig von Geschlecht, sexueller Orientierung und Beziehungsstatus verwendet werden kann; das kann dieses Kapitel nicht bestätigen. Ohne Partner, in einer gleichgeschlechtlichen Beziehung oder als asexueller Mensch kann das Ergebnis ebenfalls sinnvoll sein, doch die Aussagen beruhen auch auf einer heterosexuellen Lesart in einer Beziehung, und auch die Fälle des Kapitels und der McElroy-Überblick betreffen heterosexuelle Situationen. Betrachte nicht als Norm, was dort ein Ergebnis ist.
+
 ## Wie es funktioniert {d}
+
+Die zehn Aussagen einzeln: Aussage 1 fragt nach der Intensität deiner Erregung (nicht danach, ob sie häufig genug ist); die Aussagen 2 und 9 nach Qualität und Häufigkeit deiner Orgasmen; Aussage 3 nach dem Loslassen; Aussage 4 nach deiner Konzentration dabei; Aussage 5 danach, wie du auf deinen Partner reagierst; Aussage 6 nach der Funktion deines Körpers; Aussage 7 nach der emotionalen Öffnung; Aussage 8 nach deiner Stimmung danach; Aussage 10 nach der Freude, die du deinem Partner bereitest. Die Aussagen 5 und 10 sind an den Partner gebunden, und wenn nur sie niedrig sind, handelt das Ergebnis eher von der Verbindung als von deinem eigenen Erleben. Eine einzelne niedrige Aussage ist keine „schlechte Skala“: Sie zeigt, wo es sich lohnt anzufangen.
 
 [modell] Sexuelle Zufriedenheit ist nicht ein einzelnes Gefühl, sondern die Zusammenfassung mehrerer Schichten der Erfahrung: Empfindungen, Aufmerksamkeit, Loslassen, emotionale Offenheit und Nachwirkung. Die ego-fokussierte Seite der NSSS fragt, wie viel von dieser geschichteten Erfahrung bei dir ankommt.
 
-Einige der Aussagen betreffen den Körper (die Intensität der Erregung, die körperliche Funktion, der Orgasmus), einige deinen Geist (Fokus, Loslassen), einige deine Gefühle (Öffnung, Stimmung danach). Die letzte Aussage, die Freude, die du dem Partner oder der Partnerin bereitest, gehört in der App hierher, obwohl ihr Inhalt nach außen zeigt; für diese Einordnung gibt es keine quellengestützte Begründung.
+Einige der Aussagen betreffen den Körper (Intensität der Erregung, Körperfunktion, Orgasmus), einige den Geist (Konzentration, Loslassen), einige deine Gefühle (Öffnung, Stimmung danach). Aussage 10 (die dem Partner bereitete Freude) gehört in der App hierher, obwohl sie nach außen zeigt.
 
 [kutatás] Der explorative Überblick von McElroy und Perry untersuchte dreißig Jahre Forschung zur Orgasmuslücke in heterosexuellen Begegnungen. Nach Angaben der Autoren steigt die Orgasmusrate von Frauen deutlich, wenn unter den Verhaltensweisen auch klitorale Stimulation vorkommt, die Lücke entsteht also eher aus sozialer Dynamik als aus rein biologischen Gründen; die Lücke ist in Situationen mit wenig Partnererfahrung, geringerer Vertrautheit oder geringerer Verbindlichkeit größer.
 
@@ -49,15 +55,14 @@ Die Grundlage der Zufriedenheit auf der eigenen Seite sind Präsenz, Freude und 
 
 Die typische innere Spannung: Du möchtest mehr bekommen, willst aber nicht, dass der andere sich ungenügend fühlt. Eine andere Variante: „Mir genügt es, wenn es für ihn oder sie gut ist“, während etwas fehlt. Eine dritte: Du weißt, was du möchtest, hältst es aber nicht für berechtigt, darum zu bitten.
 
-## Automatische Gedanken
+## Typische automatische Gedanken
 
 - „Das liegt nur an mir, und es klappt nicht.“
-- „Andere bekommen davon mehr als ich.“
-- „Ich will nicht verletzen, wenn ich es sage.“
+- „Andere bekommen davon mehr.“
+- „Ich will ihn nicht verletzen, wenn ich es sage.“
 - „Das löst sich von selbst.“
-- „Heute war es gut, das genügt.“
 
-Der letzte Satz ist kein Urteil, nur eine Feststellung, die bei sexueller Zufriedenheit oft zugleich genug und wahr ist.
+Es lohnt sich, auch den gegenteiligen, gesunden Satz zu kennen: „Heute war es gut, das reicht.“ Er ist kein Urteil, nur eine Feststellung, die oft zugleich genug und wahr ist.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe {d}
 
@@ -75,19 +80,15 @@ Der Kreislauf wirkt auch in die Gegenrichtung: Eine gute Erfahrung bringt mehr O
 
 **Körperbild und Gesundheit.** Die körperliche Funktion kann sich durch Krankheit, Operation, Geburt, Alter oder Medikamente verändern. Wenn es anhaltend, plötzlich oder mit Schmerzen auftritt, ist eine ärztliche Abklärung empfehlenswert.
 
-**Arbeit und Müdigkeit.** Anhaltende Erschöpfung kann Lust, Aufmerksamkeit und Zufriedenheit herunterziehen, selbst in einer guten Beziehung.
-
 ## Stärken und blinde Flecken
 
-*Stärken.* Eine hohe Ego-Zufriedenheit kann auf eine gute Kenntnis des eigenen Körpers, der eigenen Gefühle und Erfahrungen hinweisen. Wer zufrieden ist, fragt und sagt Dinge in der Regel leichter.
+[magyarázat] *Stärken.* Eine hohe Ego-Zufriedenheit kann darauf hindeuten, dass du deinen eigenen Körper, deine Gefühle und Erlebnisse gut kennst, und vielleicht fällt es dir leichter zu fragen und zu erzählen; das ist eine Annahme, kein gemessenes Ergebnis.
 
 *Blinde Flecken.* Ein hoher Wert kann verdecken, wenn das Erleben des Partners oder der Partnerin zu kurz kommt; ein niedriger kann sich mit hohen Erwartungen vermischen, die du vielleicht nicht selbst aufgestellt hast.
 
 ## Abgrenzung
 
 **Zufriedenheit und Funktion.** Zufriedenheit ist ein Erleben; Funktion (z. B. Erektion, Lubrikation, Orgasmusstörung) ist ein physiologischer Vorgang. Auch mit einem gut funktionierenden Körper kann man unzufrieden sein und umgekehrt (siehe iief.OS).
-
-**Zufriedenheit und Lust.** Jemand kann zufrieden sein, ohne oft Lust auf Sex zu haben, und jemand mit starker Lust kann unzufrieden sein.
 
 **Ego- und Partner-Subskala.** Die beiden bewegen sich nicht zwingend gemeinsam (siehe nsss.PA).
 
@@ -121,8 +122,6 @@ Annas Beziehung ist ausgeglichen, aber auf der Ego-Subskala gibt sie einen niedr
 
 Anna beginnt, in ihrem Tagebuch festzuhalten, was ihr wann beim Entspannen hilft, und spricht später mit ihrem Partner darüber.
 
-Beachte: Wer sich dabei selbst bewertet, spürt weniger vom Augenblick.
-
 [kérdés] Wann konntest du zuletzt den inneren Kommentator abschalten?
 
 ### Péter, 45, Lkw-Fahrer
@@ -135,9 +134,7 @@ Péter ist viel unterwegs, und die Zeiten zu zweit sind selten. Sein Ego-Wert is
 > „Wann fühlst du dich am wenigsten müde?“
 > „Morgens, vor dem Kaffee. Also ist es gar nicht die Lust, die das Problem ist.“
 
-Péter geht wegen Schlaf und Müdigkeit zum Hausarzt, und er und seine Frau verlegen ihre gemeinsame Zeit.
-
-Beachte: Körperlicher Zustand und Zufriedenheit verändern sich oft gemeinsam.
+Péter geht wegen Schlaf und Müdigkeit zum Hausarzt, und er und seine Frau teilen ihre gemeinsame Zeit anders ein.
 
 [kérdés] Welche Tageszeit ist es bei dir, zu der du am meisten Energie hast?
 
@@ -153,11 +150,9 @@ Erzsébet lebt seit Jahrzehnten mit demselben Partner zusammen, und nach den Wec
 
 Erzsébet spricht mit ihrer Frauenärztin, und gemeinsam probieren sie neue Wege aus.
 
-Beachte: Veränderung bedeutet keinen Verlust, nur eine andere Art.
+Beachte: Eine Veränderung kann auch ein Verlust sein und auch neue Wege bringen; beides hat seinen Platz.
 
 [kérdés] Was ist dir im Laufe der Jahre wichtiger geworden, als es früher war?
-
-**Gemeinsamer Faden.** Bei Anna ist es die Aufmerksamkeit, bei Péter die Müdigkeit, bei Erzsébet die Veränderung des Körpers, die eine Abweichung verursacht, und bei allen dreien ist das Gespräch oder ärztliche Hilfe der nächste Schritt.
 
 ## Beispiele für die Kommunikation
 
@@ -206,7 +201,9 @@ Suche auch in alltäglichen, nicht sexuellen Momenten, wo in deinem Körper Ruhe
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Fachliche Hilfe ist nötig, wenn die Unzufriedenheit seit Monaten besteht, wenn die Zweisamkeit schmerzhaft ist, wenn sich deine körperlichen Reaktionen verändert haben, wenn du in der Beziehung Druck oder Zwang spürst oder wenn du wegen einer alten verletzenden Erfahrung nicht präsent sein kannst. Zuerst kommen der Hausarzt bzw. die Hausärztin, der Frauenarzt bzw. die Frauenärztin oder der Urologe bzw. die Urologin infrage, daneben Psychologen und Sexualtherapeuten.
+Fachliche Hilfe ist nötig, wenn die Unzufriedenheit seit Monaten besteht, wenn das Zusammensein schmerzhaft ist, wenn sich deine körperlichen Reaktionen verändert haben, wenn du in der Partnerschaft Druck oder Zwang spürst oder wenn du wegen einer alten verletzenden Erfahrung nicht präsent sein kannst. Zuerst kommen die Hausärztin, der Frauenarzt oder der Urologe infrage, daneben die Psychologin und der Sexualtherapeut. Wenn du eine Medikamentennebenwirkung vermutest, setze das Mittel nicht eigenmächtig ab: Bespreche es mit der Ärztin oder dem Arzt.
+
+Wenn du Druck, Zwang oder Gewalt erlebst oder die Erinnerung an einen alten Missbrauch auftaucht, ist nicht der Fragebogen der erste Schritt. Such eine einzelne, trauma- und gewaltkundige Fachperson oder einen Opferhilfedienst (Hausarzt oder Psychologin helfen dir bei der Orientierung; ungeprüfte Telefonnummern schreiben wir hier nicht). Bei unmittelbarer Gefahr ruf die 112 an; zum Sprechen ist der Telefondienst für seelische Erste Hilfe unter 116-123 rund um die Uhr erreichbar.
 
 ## Literatur und Grenzen {d}
 

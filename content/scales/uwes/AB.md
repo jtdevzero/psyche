@@ -16,15 +16,15 @@ updated: 2026-12-15
 
 [modell] Az elmerülés az UWES harmadik összetevője: az a gyakoriság, amellyel a munkád olyan teljesen leköt, hogy a külvilágot és az időt kevésbé érzékeled. A skála három tételére adott 0–6 közötti válaszokból számolt átlag mutatja.
 
-Ez a mérőszám a három közül a legkülönlegesebb: a legnehezebb megfogni, és a kutatások szerint a leggyengébben kapcsolódik a többi munkahelyi jellemzőhöz. Nem érdem és nem teljesítmény, csak annyit mond meg, milyen gyakran szippant be a munka.
+Ez a mérőszám a három közül a legnehezebben megfogható, és Mazzetti és mtsai metaanalízise szerint a vizsgált változókkal gyengébben függ össze, mint a lendület és az elkötelezettség. Nem érdem és nem teljesítmény, csak annyit mond meg, milyen gyakran szippant be a munka.
 
 [kérdés] Melyik tevékenységnél veszted el leggyakrabban az időérzékedet, és mi van abban, ami másnál hiányzik?
 
 ## Mit mér a skála, és mit nem {d}
 
-Az elmerülés alskála három állítása: boldog vagy, amikor intenzíven dolgozol; elmerülsz a munkádban; munka közben elragad a lendület. Mindháromra a nulla és a hat közötti gyakorisági skálán felelsz, a három szám átlaga adja az alskála pontját. Fordított tételt nem tartalmaz.
+Az elmerülés alskála három állítása: boldog vagy, amikor intenzíven dolgozol (6. tétel); elmerülsz a munkádban (8.); munka közben elragad a lendület (9.). Az első inkább az élvezetet, a második a lekötöttséget kérdezi, a harmadik a lendületet idézi, ezért a lendület-alskálával átfed. Mindháromra a nulla és a hat közötti gyakorisági skálán felelsz, a három szám átlaga adja az alskála pontját. Fordított tételt nem tartalmaz.
 
-Fontos, hogy a harmadik állítás szóhasználata („elragad a lendület”) átfedésben van a lendület fogalmával, ami már a kérdőív megfogalmazásában is nehezíti a tiszta elkülönítést. Az alkalmazásban szereplő magyar szöveg helyi fordítás, validált magyar változatról nem tudok. A sávok az egész skála nem magyar mintából származó tájékozódó értékeire (2,88 és 4,66) épülnek, az alskálán helyi konvenciónak számítanak.
+Fontos, hogy a harmadik állítás szóhasználata („elragad a lendület”) átfedésben van a lendület fogalmával, ami már a kérdőív megfogalmazásában is nehezíti a tiszta elkülönítést. Az alkalmazás ezt az alskálát Elmélyülésnek, a fejezet elmerülésnek hívja (az UWES angol „absorption” fogalmának magyarítása); a 8. tétel szó szerint: „Elmerülök a munkámban.” Az alkalmazásban szereplő magyar szöveg helyi fordítás, validált magyar változatról nincs ismert közlemény. A sávok az egész skála nem magyar mintából származó tájékozódó értékeire (2,88 és 4,66) épülnek, az alskálán helyi konvenciónak számítanak; a kézikönyv esetleges külön alskála-normáit nem ellenőriztük, ezért ne tekintsd normának őket.
 
 A kérdőív nem méri a „flow” élményt a maga teljességében, nem mondja meg, hogy mi köt le, és azt sem, hogy a figyelmed jól vagy rosszul működik. Nem különbözteti meg a hasznos elmélyülést a kényszeres elkerüléstől (például amikor a munka azért kell, hogy más ne jusson eszedbe).
 
@@ -32,11 +32,11 @@ Kulikowski (2017) 21 vizsgálatot áttekintő összefoglalója szerint a háromf
 
 ## Hogyan működik {d}
 
-Az elmerülés lényege a figyelem összpontosulása: a feladat addig tart, amíg a belső kérdés („mi másról szól még a világ?”) elhallgat. Ilyenkor a feladat nehézsége és a képességeid többnyire egymáshoz illeszkednek, és a visszajelzés gyors.
+Az elmerülés lényege a figyelem összpontosulása: a feladat addig tart, amíg a belső kérdés („mi másról szól még a világ?”) elhallgat. [modell] Csikszentmihalyi flow-elmélete szerint ilyenkor a feladat nehézsége és a képességeid többnyire egymáshoz illeszkednek, és a visszajelzés gyors; ez az elmélet nem szerepel a forrásjegyzékben, tehát itt csak keretként használjuk, nem ellenőrzött állításként.
 
 [kutatás] Mazzetti és mtsai (2023) metaanalízise szerint az elmerülés a vizsgált erőforrásokkal, kimenetekkel és jóllét-mutatókkal gyengébben függött össze, mint a lendület és az elköteleződés.
 
-[magyarázat] Ez azt valószínűsíti, hogy az elmerülés kevésbé függ a munkahelyi körülményektől, és inkább a feladat természetétől vagy az egyéni stílustól. Ez azonban csak feltevés: a metaanalízis a kapcsolat erejét méri, a hátterét nem.
+[magyarázat] A szerzők az alskálákat külön vizsgálták, és az elmerülés mindegyik változóval gyengébb összefüggést mutatott. Ez azt valószínűsíti, hogy az elmerülés kevésbé függ a munkahelyi körülményektől, és inkább a feladat természetétől vagy az egyéni stílustól. Ez azonban csak feltevés: a metaanalízis a kapcsolat erejét méri, a hátterét nem. Ezért a fejezet környezetre vonatkozó megjegyzései (például a zavartalan idő) tapasztalati ötletek, nem a metaanalízis eredményei.
 
 [példa] Nóra fordító. A szövegek nagy részénél kényelmesen halad, de van egy irodalmi kötet, amelynél elfelejt ebédelni. Ugyanaz az ember, ugyanaz a munkahely, mégis nagyon más élmény, mert a feladat lekötötte.
 
@@ -46,9 +46,9 @@ Az elmerülésnek ára is van: ha nem veszed észre a testi jelzéseket (éhség
 
 Hogy miért merülsz el egyes feladatokban, azt egy szám nem árulja el. Három, egymást nem kizáró lehetőség:
 
-[modell] Az egyik a feladat: világos cél, azonnali visszajelzés és az erőfeszítés illeszkedése a tudásodhoz. A másik a környezet: zavartalan idő, csend, nem sürgető határidő. A harmadik a személyes stílus: van, aki alkatilag könnyebben koncentrál hosszabb ideig egy dologra, de erről nincs elég ismeretem, hogy biztosan állítsam.
+[modell] Az egyik a feladat: világos cél, azonnali visszajelzés és az erőfeszítés illeszkedése a tudásodhoz. A másik a környezet: zavartalan idő, csend, nem sürgető határidő. A harmadik a személyes stílus: van, aki alkatilag könnyebben koncentrál hosszabb ideig egy dologra, de erről nincs elég adat.
 
-[kutatás] Mazzetti és munkatársai szerint a személyes és fejlődési erőforrások a bevonódással összességében erősebb kapcsolatot mutattak, mint a munkahelyi támogatás. Az elmerülésre külön erre vonatkozó állítást nem teszek.
+[kutatás] Mazzetti és munkatársai szerint a személyes és fejlődési erőforrások a bevonódással összességében erősebb kapcsolatot mutattak, mint a munkahelyi támogatás. Az elmerülésre külön nincs állításunk.
 
 [magyarázat] Ha ritkán merülsz el, az nem jelent hibát. Lehet, hogy a munkád sok megszakítással jár, vagy a feladataid nem adnak elég kihívást.
 
@@ -88,11 +88,7 @@ Az elmerülést kiváltja a világos és kihívást jelentő feladat, a csendes 
 
 **Munka.** A legközvetlenebb terület: a feladatok jellege és a zavartalan sávok mennyisége határozza meg.
 
-**Tanulás.** A hosszabb tanulási blokkok az elmerülést segítik, a folyamatos váltás gátolja.
-
 **Egészség.** A mozgás és az evés kihagyása, a „még egy óra” sorozata hosszú távon megterhelő.
-
-**Pénz és mindennapok.** A teljes figyelem hiánya hibákat okozhat a hivatalos ügyekben, ahogy a túl mély belemerülés is késleltetheti a számlák, határidők kezelését.
 
 ## Erősségek és vakfoltok
 
@@ -100,7 +96,7 @@ Az elmerülést kiváltja a világos és kihívást jelentő feladat, a csendes 
 
 *Gyakori elmerülés vakfoltjai.* Az időérzék és a testi jelzések elvesztése, nehéz elszakadás, a környezet sérelme, ha mindig „nincs rád idő”.
 
-*Ritka elmerülés erősségei.* Széles figyelem, jó észlelés a környezetben történő változásokra, könnyebb váltás.
+*Ritka elmerülés erősségei.* Lehet, hogy nálad könnyebb a váltás a feladatok között; ez feltevés, a pontszám ezt nem méri.
 
 *Ritka elmerülés vakfoltjai.* A mély munka hiánya, az állandó szétszórtság és a haladás érzésének hiánya.
 
@@ -108,13 +104,11 @@ Az elmerülést kiváltja a világos és kihívást jelentő feladat, a csendes 
 
 **Flow.** A flow az optimális élmény tágabb fogalma; az UWES három elmerülés-tétele ennek csak a munkához kötött, durva közelítése, ezért a pontszámot ne tekintsd a flow mérésének.
 
-**Munkafüggőség.** Shimazu és munkatársai (2012) japán munkavállalók 7 hónapos követésében a kényszeres munkavégzés és a bevonódás különbözőképp jósolta a jóllétet. A magas elmerülés tehát lehet egészséges is, de ha nem tudsz abbahagyni, és ez szorongással jár, a kép más.
+**Elmerülés, munkafüggőség és kiégés.** Shimazu és munkatársai (2012) japán munkavállalók 7 hónapos követésében a kényszeres munkavégzés és a bevonódás különbözőképp jósolta a jóllétet. Ez még nem azt jelenti, hogy a magas elmerülés egészséges; azt jelzi, hogy a kettő elválasztható. A munkafüggőségnél nem tudsz abbahagyni, és ez szorongással jár; a kiégésnél a kimerültség, a cinizmus és a hatékonyság-érzés csökkenése a jellemző, és a pihenés után sem tér vissza az energia (lásd Személyes kiégés, cbi.P). A regeneráció, vagyis a munka utáni valódi kikapcsolás azt segíti, hogy az elmerülés ne váljon kimerüléssé.
 
-**Figyelemzavar.** A nehéz átállás és a nagyon mély belemerülés figyelemzavar mellett is előfordulhat, de ezt a kérdőív nem tudja eldönteni; ha régóta és több területen zavar, kérdezz szakembert.
+**Figyelem és neurodivergencia.** A hiperfókusz és a nehéz átállás ADHD vagy autizmus mellett is előfordulhat, de ezt a kérdőív nem tudja eldönteni, és nem diagnózis; ha régóta és több területen zavar, kérdezz szakembert.
 
 **Elkerülés.** Ha azért ülsz a munka mellett, hogy ne kelljen mással foglalkoznod, az elmerülés menekülés is lehet.
-
-**Digitális elvonás.** A képernyőn töltött idő „elfolyása” nem mindig azonos az elmerüléssel; a különbség, hogy utána feltöltve vagy üresen érzed-e magad.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -144,9 +138,9 @@ A barátja megkérdezi:
 > „Amikor már fáj a szemem.”
 > „Mi lenne, ha egy hangjelzés szólna tízkor?”
 
-Dani beállít egy hangjelzést, és minden hangjelzésnél hagy egy mondatot félbe, hogy másnap könnyebben visszataláljon.
+Dani beállít egy hangjelzést tízre, és amikor megszólal, hagy egy mondatot félbe, hogy másnap könnyebben visszataláljon.
 
-Mire figyelj? Az elmerülés nem csökkent, csak kapott keretet.
+Az elmerülés nem csökkent, csak kapott keretet.
 
 [kérdés] Melyik jelzésedet szoktad átlépni, amikor elmerülsz?
 
@@ -163,7 +157,7 @@ A vezetője megjegyzi:
 
 Kata megállapodik, hogy napi egy órára „csendes sávot” kap, és abban nem kell telefont felvennie. A haladás érzése néhány hét alatt javul.
 
-Mire figyelj? A hiány a környezetben volt, nem a személyben.
+A hiány itt a környezetben volt; hogy ez az elmerülésnél általános-e, a metaanalízis alapján nem tudjuk (lásd fent).
 
 [kérdés] Mennyi összefüggő, megszakítatlan időd van egy átlagos munkanapon?
 
@@ -181,11 +175,11 @@ A felesége javasol:
 
 Ferenc a szendvicset a pad szélére teszi, és néha észreveszi, hogy megette.
 
-Mire figyelj? Az apró, megszakítás nélküli testi gondoskodás sokszor elég.
+Az apró, megszakítás nélküli testi gondoskodás sokszor elég.
 
 [kérdés] Mit tudnál a munkád mellé tenni úgy, hogy ne törje meg az elmélyülést?
 
-**Mit mutat a három történet együtt?** Dani keretet, Kata védett időt, Ferenc kisebb gondoskodást kapott. Az elmerülés nem vált ellenséggé, csak mellé került valami.
+**Mit mutat a három történet együtt?** Dani keretet, Kata védett időt, Ferenc kisebb gondoskodást kapott.
 
 ## Kommunikációs példák
 
@@ -240,7 +234,7 @@ Szakember segíthet, ha a munkától nem tudsz elszakadni, és ez az alvásodat 
 
 [kutatás] A fejezet Mazzetti és mtsai (2023) metaanalízisére (az elmerülés gyengébb kapcsolatai), Kulikowski (2017) szerkezeti áttekintésére és Shimazu és mtsai (2012) munkafüggőséget vizsgáló követésére épül; a napi átterjedést Bakker és Xanthopoulou (2009), a beavatkozásokat Knight és mtsai (2017) elemezték.
 
-[kutatás] Bakker és Xanthopoulou 62 kollégapárt vizsgáló vizsgálatában a bevonódás napról napra átterjedt a kollégára, ha gyakoribb volt a beszélgetés, és ez a kolléga teljesítményében is megjelent.
+[kutatás] Bakker és Xanthopoulou 62 kollégapárt vizsgáló naplóvizsgálatában a bevonódás napról napra átterjedt a kollégára, de csak azokon a napokon, amikor gyakoribb volt a kettőjük közötti beszélgetés; a lendület átterjedése a kolléga teljesítményében is megjelent.
 
 [magyarázat] Ez a közös munkahelyi légkör szerepére utal, de az elmerülés külön nem szerepelt benne.
 

@@ -15,9 +15,13 @@ title: Fordernder Elternteil
 
 ## Was die Skala misst und was nicht {d}
 
-Diese Skala erfasst einen der dreizehn Modi des SMI: die innere elterliche Stimme, die dich nie genug tun lässt. Du beurteilst fünf Aussagen auf einer sechsstufigen Skala zwischen „nie“ und „immer“, und der Wert ist der Durchschnitt. Die Aussagen kreisen um vier Themen: Du bist nie gut genug, du solltest immer mehr tun, du darfst nicht ruhen, solange du nicht fertig bist, und dein Wert steht und fällt mit deiner Leistung. Die fünfte ist die Erwartung eines perfekten Ergebnisses.
+Die Plattform fragt dreizehn Modi ab (je fünf Aussagen, insgesamt 65); diese Skala verfolgt einen davon, den fordernden Elternteil: die innere elterliche Stimme, die dich nie genug tun lässt. Du beurteilst fünf Aussagen auf einer sechsstufigen Skala zwischen „nie“ und „immer“, und der Wert ist der Durchschnitt. Die Aussagen kreisen um vier Themen: Du bist nie gut genug, du solltest immer mehr tun, du darfst nicht ruhen, solange du nicht fertig bist, und dein Wert steht und fällt mit deiner Leistung. Die fünfte ist die Erwartung eines perfekten Ergebnisses.
 
 Beachte: Der Fragebogen auf dieser Plattform ist eine gekürzte, ins Ungarische übertragene Fassung. Den längeren SMI mit 118 Items haben Lobbestael und Kollegen an 863 Personen erprobt (2010) und vierzehn Faktoren darin gefunden; deren Zahlen dürfen hier nicht übernommen werden, weil unsere fünf Items ein anderes Instrument sind. Die Übertragung wurde nicht Item für Item überprüft, Vergleichsdaten gibt es nicht.
+
+[kutatás] Lobbestael und Kollegen (2010) erprobten den 118 Aussagen umfassenden Kurz-SMI an einer Stichprobe von 863 Personen (Nichtpatienten, Patienten mit Achse-I- und Achse-II-Störungen) und fanden darin vierzehn Faktoren. In einer gemischten Stichprobe von 489 Personen ging der Zusammenhang zwischen Modi und Persönlichkeitsstörungsmerkmalen meist in die erwartete Richtung, doch nach den Autoren stellen die vielen Zusammenhänge auch die Spezifität des Modusmodells infrage (Lobbestael u. a., 2008).
+
+[magyarázat] Die Zahlen dieser Studien dürfen hier nicht übernommen werden, denn unsere fünf Aussagen sind ein anderes Instrument. Die Übertragung wurde nicht Aussage für Aussage geprüft, und Vergleichsdaten gibt es nicht.
 
 Außen vor bleiben dein Leistungsniveau, dein Talent und deine Arbeitskraft. Auch ob du zu viel arbeitest, zeigt sich nicht, denn das hängt von deiner Lebenssituation ab. Der Wert ist keine Diagnose und sagt nichts über deine Eltern. Ein hoher Wert kann eine wirklich dichte Phase widerspiegeln, etwa eine Prüfungszeit, eine Firmengründung oder die Arbeit neben einem kleinen Kind. Bei so wenigen Items verschiebt eine Antwort den Durchschnitt um einen ganzen Punkt, deshalb haben Unterschiede in den Dezimalstellen keine Bedeutung.
 
@@ -58,6 +62,10 @@ Aus dem Wert geht nicht hervor, was deine Stimme geformt hat. Ich beschreibe vie
 Tief unter dem Antrieb liegt oft das Bedürfnis nach bedingungsloser Annahme, nach dem Recht auf Ruhe, nach spontaner Freude und nach Sicherheit. Wenn du gelernt hast, dass dein Wert von deiner Leistung abhängt, wird auch Ruhe zur Belohnung: „Wenn ich gut genug bin, kann ich endlich ausruhen.“ Doch das „endlich“ rückt immer weiter weg.
 
 Der innere Konflikt spielt sich zwischen zwei Stimmen ab. Die eine sagt: „Wenn ich nachgebe, falle ich zurück, und es kommt heraus, dass ich nicht genug bin.“ Die andere, leiser: „Ich bin erschöpft und weiß nicht, wozu das alles gut ist.“ Die Angst, dass die Leistung ohne die Stimme ausbliebe, ist real, aber nicht unbedingt wahr. Bei vielen Menschen senkt ein zufriedenerer Zustand nicht die Motivation, sondern nur den Druck.
+
+[kutatás] Nach dem Überblick von Neff (2023) widerlegt die Forschung die verbreitete Annahme, Selbstmitgefühl schwäche die Motivation. In der Metaanalyse von Wakelin und Kollegen (2022), die 1350 Teilnehmende aus 19 Studien zusammenfasst, verringerten auf Selbstmitgefühl beruhende Interventionen die Selbstkritik im Vergleich zu Kontrollgruppen mittelstark (Hedges g = 0,51); die Studienqualität war mäßig, die Ergebnisse uneinheitlich.
+
+[magyarázat] Das verspricht nicht, dass es bei dir genauso sein wird, deutet aber darauf hin, dass die Angst, den Schwung zu verlieren, keine sichere Grundlage hat.
 
 Nach schematherapeutischer Auffassung kann der Gesunde Erwachsene den Umgang mit den Maßstäben übernehmen: Er setzt Ziele, die wirklich deine sind, und ein Tempo, das du auch langfristig durchhältst.
 
@@ -119,7 +127,11 @@ So sehen die drei Bewältigungsformen aus. Das Fügen ist maximale Hingabe: lang
 
 **Gesunder Ehrgeiz.** Mit einem ehrgeizigen Ziel verbinden sich Freude, Neugier und Wahl. Bei der fordernden Stimme sind „soll“ und „muss“ die Hauptfiguren, und auch aus dem Erreichen des Ziels folgt keine Erleichterung.
 
+**Perfektionismus-Fragebögen.** Zur Messung von Perfektionismus gibt es eigene Fragebögen (zum Beispiel die mehrdimensionalen Perfektionismus-Skalen). Die fordernde Stimme und Perfektionismus können sich überschneiden, doch der Modus ist ein Zustand, Perfektionismus eher eine dauerhafte Grundhaltung, und die Werte beider Skalen lassen sich nicht ineinander umrechnen.
+
 **Burnout und Depression.** Anhaltender Antrieb kann zu Burnout führen, doch Niedergeschlagenheit und Erschöpfung können auch andere Ursachen haben. Der Wert ist keine Diagnose. Wenn deine Energie, dein Schlaf oder deine Stimmung lange nachlassen, wende dich an eine Fachperson.
+
+**ADHS, Autismus, Starrheit.** Hinter der Starrheit gegenüber Maßstäben und Regeln kann auch eine andere Erklärung stehen: Bei Autismus oder ADHS können Systematisieren, Umstellungsschwierigkeiten oder die Aufmerksamkeitsregulation ähnlich wirken. Die Skala kann das nicht trennen.
 
 **Die tatsächlichen Eltern.** Der Name des Modus ist elterlich, aber die Stimme ist keine Beschreibung deiner Eltern. Denselben inneren Maßstab kann ein unterstützendes, aber erfolgreiches familiäres Umfeld, eine Schule oder dein Temperament mitgebracht haben.
 
@@ -137,7 +149,7 @@ Kein Bereich ist ein Verdienst oder ein Makel. Es kommt darauf an, ob die Stimme
 
 ## Fallbeispiele
 
-Bence, Márta und Tamás sind fiktive Figuren. Sie gehen drei mögliche Wege; deiner kann anders aussehen.
+Bence, Márton, Tamás und Júlia sind fiktive Figuren. Sie gehen vier mögliche Wege; deiner kann anders aussehen.
 
 ### Bence, 22, Student
 
@@ -158,22 +170,22 @@ Was lohnt sich zu beobachten? Die negative Vorhersage (wenn er sich ausruht, fä
 
 [kérdés] Welche deiner Erwartungen würdest du einmal eine Stufe niedriger ausprobieren, um zu sehen, was passiert?
 
-### Márta, 47, Projektleiterin und Mutter von zwei Kindern
+### Márton, 47, Projektleiter und Vater von zwei Kindern
 
-Márta kontrolliert bei der Arbeit alles selbst. Wenn das Team ein Dokument nicht in der gewünschten Form abgibt, schreibt sie es um, weil es „so schneller geht“. Auch zu Hause lebt sie nach Listen: das Lernen der Kinder, der Haushalt, die aufgeräumte Küche. Ihr Mann sagt, sie sei nie da, selbst wenn sie da ist. Márta wird immer gereizter, und abends liegt sie vergeblich im Bett, die Liste dreht sich weiter.
+Márton kontrolliert bei der Arbeit alles selbst. Wenn das Team ein Dokument nicht in der gewünschten Form abgibt, schreibt er es um, weil es „so schneller geht“. Auch zu Hause lebt er nach Listen: das Lernen der Kinder, der Haushalt, die aufgeräumte Küche. Seine Frau sagt, er sei nie da, selbst wenn er da ist. Márton wird immer gereizter, und abends liegt er vergeblich im Bett, die Liste dreht sich weiter.
 
-[példa] Bei Márta ist das Überkompensieren die Hauptform: Kontrolle gibt Sicherheit, nimmt aber dem Team und der Familie die Verantwortung und ihr selbst die Ruhe.
+[példa] Bei Márton ist das Überkompensieren die Hauptform: Kontrolle gibt Sicherheit, nimmt aber dem Team und der Familie die Verantwortung und ihm selbst die Ruhe.
 
-An einem Wochenende fragt ihr Mann:
+An einem Wochenende fragt seine Frau:
 
 > „Was würde passieren, wenn du am Sonntag eine Sache nicht machst?“
 > „Ich würde zurückfallen.“
 > „Wobei?“
 > „Na ja … eigentlich bei nichts. Nur dieses Gefühl.“
 
-Márta probiert an diesem Tag eine Kleinigkeit aus: Sie kontrolliert die Hausaufgabe ihres Kindes nicht. Das Kind gibt sie mit einem Fehler ab, die Lehrerin markiert ihn rot. Márta bleibt erstaunlich ruhig, und ihr kleiner Sohn sagt: „Mama, das ist nicht schlimm.“
+Márton probiert an diesem Tag eine Kleinigkeit aus: Er kontrolliert die Hausaufgabe seines Kindes nicht. Das Kind gibt sie mit einem Fehler ab, die Lehrerin markiert ihn rot. Márton bleibt erstaunlich ruhig, und sein kleiner Sohn sagt: „Papa, das ist nicht schlimm.“
 
-Was lohnt sich zu beobachten? Das kleine, kontrollierte Risiko zeigte, dass ein Fehler auszuhalten ist. Mártas Aufgabe ist nicht, den Maßstab abzuschaffen, sondern ihn vernünftig zu verteilen.
+Was lohnt sich zu beobachten? Das kleine, kontrollierte Risiko zeigte, dass ein Fehler auszuhalten ist. Mártons Aufgabe ist nicht, den Maßstab abzuschaffen, sondern ihn vernünftig zu verteilen.
 
 [kérdés] Welche Aufgabe würdest du heute jemandem übergeben, wenn du akzeptieren könntest, dass sie nicht genau so erledigt wird, wie du es tätest?
 
@@ -196,7 +208,26 @@ Was lohnt sich zu beobachten? Der konkrete, vorher ausgesprochene „Gut-genug�
 
 [kérdés] Was würdest du auf den Zettel schreiben, wenn du vorher sagen müsstest, wann deine nächste Aufgabe „fertig“ ist?
 
-**Was zeigen die drei Geschichten zusammen?** Bence probierte die Ruhe aus, Márta überließ eine Kleinigkeit einem anderen, Tamás sprach den Maßstab aus, bevor er anfing. Bei keinem von ihnen verschwand die fordernde Stimme, aber die Frage „Was ist genug?“ meldete sich neben ihr zu Wort.
+### Júlia, 54, Oberärztin für Innere Medizin
+
+Júlia arbeitet seit dreißig Jahren im Krankenhaus. Ihre fachlichen Maßstäbe sind teils real: Ein Irrtum kann Patienten schaden. Die Stimme verlangt aber auch, dass sie nie müde wird, nie um Hilfe bittet und sich nicht einmal nach Bereitschaftsnächten ausruht. Wenn sie krank wird, betrachtet sie auch das als Arbeit: „Wer würde mich vertreten?“
+
+[példa] Bei Júlia sind die fordernde Stimme und echte fachliche Verantwortung durcheinandergeraten, deshalb ist schwer zu sagen, wo der Maßstab endet und wo die Stimme beginnt.
+
+Ein junger Kollege fragt:
+
+> „Was würdest du sagen, wenn dieser Maßstab aus dem Mund einer Assistenzärztin käme?“
+> „Dass er zu streng ist und sie erschöpft.“
+> „Und die Patientensicherheit?“
+> „Die hängt nicht von Müdigkeit ab. Eine ausgeruhte Ärztin ist sicherer.“
+
+Júlia legt zwei feste Pausen in eine Schicht und bittet ihren Kollegen, etwas zu sagen, wenn sie zu lange nicht geruht hat.
+
+Was lohnt sich zu beobachten? Die echten Maßstäbe der fachlichen Verantwortung und die Forderungen der Stimme lassen sich trennen; die ersten behältst du am besten, die zweiten drehst du leiser.
+
+[kérdés] Welcher deiner Maßstäbe spricht für jemand anderen, und welcher nur für die Stimme?
+
+**Was zeigen die vier Geschichten zusammen?** Bence probierte die Ruhe aus, Márton überließ eine Kleinigkeit einem anderen, Tamás sprach den Maßstab aus, bevor er anfing, und Júlia trennte die echte Verantwortung von den Forderungen der Stimme. Bei keinem von ihnen verschwand die fordernde Stimme, aber die Frage „Was ist genug?“ meldete sich neben ihr zu Wort.
 
 ## Beispiele für die Kommunikation
 
@@ -210,7 +241,7 @@ Mögliche Sätze, keine Vorschriften.
 
 ## Übungen
 
-Ich schlage vier Versuche vor. Wenn anhaltende Erschöpfung, Angst oder selbstverletzende Gedanken aufkommen oder die Übung starke Unruhe auslöst, brich sie ab und sprich mit jemandem oder such dir eine Fachperson.
+Ich schlage fünf Versuche vor. Wenn anhaltende Erschöpfung, Angst oder selbstverletzende Gedanken aufkommen oder die Übung starke Unruhe auslöst, brich sie ab und sprich mit jemandem oder such dir eine Fachperson.
 
 ### 1. Der „Fertig“-Satz
 
@@ -243,6 +274,14 @@ Trag die Ruhe in deinen Kalender ein, genau wie einen Termin: Geh spazieren, hö
 Schreib drei Dinge auf, die nicht deine Leistung sind, aber trotzdem wichtig an dir, zum Beispiel deine Freundlichkeit, dein Humor, die Art, wie du zu deinen Freunden stehst. Dann frag dich: Wenn ich morgen nichts erreichen würde, blieben diese Dinge dann bestehen?
 
 *Gib acht:* Wenn diese Frage Traurigkeit oder Leere auslöst, ist das verständlich. Sprich darüber mit jemandem, dem du vertraust.
+
+### 5. Zwei Minuten für die Schultern
+
+*Ziel:* die körperliche Anspannung des Antriebs bemerken. *Zeit:* zwei Minuten, jederzeit am Tag.
+
+Setz dich aufrecht hin, lass die Schultern sinken und atme langsam aus, länger, als du eingeatmet hast. Achte darauf, wie fest Nacken und Kiefer waren, und lass sie ein wenig locker werden.
+
+*Vorsicht:* Wenn das Entspannen Schwindel, Angst oder Unruhe bringt, hör auf und sieh dich im Raum um.
 
 ## Wann ist es sinnvoll, Hilfe zu suchen?
 

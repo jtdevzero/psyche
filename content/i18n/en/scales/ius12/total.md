@@ -5,7 +5,7 @@ title: Intolerance of uncertainty (IUS-12 total score)
 
 ## In brief {r}
 
-[példa] A medical result has been "being processed" for two days. You do not know what it will say, and the waiting is harder than anything the result could contain. Meanwhile you do all sorts of things so as not to think about it, but the thought comes back.
+[példa] A medical test result has been "in processing" for two days. You do not know what it will say, and the waiting is often harder than the result itself would be. Meanwhile you do all sorts of things so as not to think about it, but the thought comes back.
 
 [modell] The twelve statements of the IUS-12 examine how hard you find it when the outcome of something cannot be foreseen. You give a five-step answer to every item, so the total score runs from twelve to sixty, and as it rises, the difficulty is greater. There are no reverse-scored statements. The questionnaire has two parts: one asks about unease projected into the future, the other about freezing because of uncertainty.
 
@@ -17,15 +17,17 @@ title: Intolerance of uncertainty (IUS-12 total score)
 
 Carleton and colleagues describe intolerance of uncertainty as the tendency to consider the possibility of a negative event unacceptable, regardless of the probability of its occurrence. The twelve-item short version was derived from the original 27-item scale in two student samples, and a two-factor structure was found.
 
-The total of the twelve statements describes a trait-like attitude to uncertainty. It does not measure how much worry you have at the moment, it is not a clinical anxiety level, and it says nothing about an anxiety disorder. According to the wording and scoring checked in open-access papers, each item is 1–5 and the total is 12–60 (Vadivel 2022, Feng 2022).
+The total of the twelve statements describes a trait-like attitude to uncertainty. It does not measure how much worry you have at the moment, it is not a clinical anxiety level, and it says nothing about an anxiety disorder. According to the wording and scoring checked in open-access papers, each item is 1–5 and the total is 12–60 (Feng 2022).
 
-The Hungarian translation here is our own work. A Hungarian validation study exists (Bakos and Koós 2024, a non-clinical sample of 1,747); I did not copy the text used there, I only refer to it. That study did not confirm the two-factor structure by confirmatory factor analysis, but exploratory analysis found the same two factors, and internal reliability was excellent. We give no cut-off: no published value was taken over.
+The Hungarian translation here is local work. A Hungarian validation study exists (Bakos and Koós 2024, a non-clinical sample of 1,747); I did not copy the text used there, I only refer to it. That study did not confirm the two-factor structure with confirmatory factor analysis, but the exploratory analysis found the same two factors, the internal reliability was excellent (α = 0.897), and the scale showed a moderate association with perceived stress (r = 0.438). According to the authors, further large-sample study is needed before use. We give no cut-off: we have not adopted any published value.
+
+[modell] The twelve items consist of two parts. The seven items of the prospective part ask about worry directed at the future: whether the unexpected bothers you and whether you must see everything in advance (7–35 points). The five items of the inhibitory part ask whether uncertainty stops or paralyses you (5–25 points). The total is 12–60. Behind the same total two people can present a different picture: in one, worrying ahead dominates, in the other, putting things off and freezing; and a different move suits each: for the first, setting limits to preparation, for the second, small, manageable steps. The two parts have their own chapters: ius12.pros and ius12.inh.
 
 ## How it works {d}
 
 [modell] According to the model, an uncertain situation acts as a signal: attention turns to the possible bad outcome, thinking takes a "what if" direction, the body becomes more tense, and action either shifts toward reassurance (checking, asking, over-planning) or fails to happen, because a decision is also a risk. After a brief relief, the uncertainty returns.
 
-[kutatás] In the early study by Dugas and colleagues, intolerance of uncertainty was the most important factor distinguishing patients with generalised anxiety from non-clinical controls (24 patients, 20 controls). The sample was small, so this is rather a starting point. In 328 people seeking treatment, McEvoy and Mahoney found that intolerance of uncertainty partially mediated the relationship between neuroticism and several anxiety symptoms as well as depression. Shihata and colleagues regard the construct as a risk and maintaining factor spanning several disorders.
+[kutatás] In the early study by Dugas and colleagues, intolerance of uncertainty played a key role in separating patients with generalized anxiety disorder from the non-clinical control group (24 patients, 20 controls). The sample was small, so this is more of a starting point. McEvoy and Mahoney found in 328 treatment-seeking people that intolerance of uncertainty partially mediated the relationship between neuroticism and several anxiety symptoms, as well as depression. Shihata and colleagues regard the construct as a risk-raising and maintaining factor across several disorders.
 
 [magyarázat] This is a research association, not a causal judgement about you. It means that one's relationship to uncertainty may play a part in many different difficulties.
 
@@ -58,7 +60,7 @@ A further tension lies between flexibility and predictability: you would like li
 
 Typical triggers: waiting for a result, a new situation, change at work, ambiguity in a relationship, a medical examination, a financial decision.
 
-[modell] The language of schema therapy distinguishes three reactions.
+[modell] These three reactions are described in the language of schema therapy (surrender, avoidance, overcompensation); this is my own interpretation, not derived from IUS-12 research.
 
 **Surrender.** You accept uncertainty as unbearable and live accordingly: you do not commit, you do not begin.
 
@@ -82,7 +84,7 @@ The cycle closes like this: an open situation, unease, seeking reassurance, brie
 
 *Strengths.* Someone who finds uncertainty hard to bear is often farsighted, thorough and reliable.
 
-*Blind spots.* First: complete certainty does not exist, so searching for it can exhaust you. Second: seeking reassurance may strengthen the belief that uncertainty is dangerous. Third: a smaller number is not always calm, it can be carelessness.
+*Blind spots.* First: complete certainty does not exist, so the search for it can be exhausting. Second: seeking reassurance can strengthen the belief that uncertainty is dangerous. Third: a lower number is not necessarily calm; it may be that risks recede into the background. The scale does not show this.
 
 ## Distinctions
 
@@ -96,7 +98,7 @@ The cycle closes like this: an open situation, unease, seeking reassurance, brie
 
 We set no cut-off, since there is no published limit. The lines below are reference points only.
 
-**Lower range.** Not knowing is mostly bearable. This can also be flexibility, but it sometimes means you notice risks less.
+**Lower range.** Not knowing is mostly bearable. This can also be flexibility. It may happen that you notice risks less, but the scale gives no evidence of this.
 
 **Middle range.** It depends on the situation: some things do not bother you, and others do. It is worth seeing which topic raises it.
 
@@ -108,7 +110,7 @@ The two people below are fictional; your circumstances may be different.
 
 ### Réka, 29, researcher
 
-Réka is waiting for the result of a grant application, and for three weeks the waiting has been unbearable. Her IUS-12 total is high.
+Réka is waiting for the result of a grant application, and for three weeks the waiting has been unbearable. Réka's total is in the upper part of the scale, but that is not a band.
 
 [példa] For Réka the unease is mainly about the waiting, not the outcome.
 
@@ -183,7 +185,7 @@ List what worries you, then mark what you have some influence over. For the rest
 
 Note how many times you asked for reassurance or checked. Just observe, do not forbid yourself.
 
-*Note:* the number is not a problem in itself; the pattern is the point.
+*Note:* the number in itself is not a problem; the pattern is what matters. If asking for reassurance or checking is compulsive, that is, you cannot stop and it hinders daily life (takes up hours, stops you at work or in the relationship), that is not a matter for self-help: it is worth turning to a professional.
 
 ## When is it worth seeking help?
 
@@ -191,6 +193,6 @@ If tension caused by uncertainty does not ease for months, hinders your decision
 
 ## Literature and limitations {d}
 
-[kutatás] The short version of the scale (Carleton 2007), comparison of clinical and non-clinical samples (Carleton 2012), the review of theoretical models (Carleton 2016), the mediating role (McEvoy 2012), the worry model (Dugas 1998), the structure of the original scale (Buhr 2002), the study of the Hungarian version (Bakos 2024), the research agenda for emotional disorders (Shihata 2016).
+[kutatás] The short version of the scale (Carleton 2007), the overview of theoretical models (Carleton 2016), the mediating role (McEvoy 2012), the worry model (Dugas 1998), the structure of the original scale (Buhr 2002), the study of the Hungarian version (Bakos 2024), the research agenda for emotional disorders (Shihata 2016), the open-access check of items and scoring (Feng 2022).
 
 Most of the research was done on English-language samples, is correlational, and the underlying model is disputed. We present the Hungarian items in our own translation, the score is not a diagnosis, and no professional has reviewed it.

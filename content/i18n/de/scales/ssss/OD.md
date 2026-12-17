@@ -29,7 +29,7 @@ Die Bänder (sehr schwach 0–16, schwach 17–26, mittel 27–40, stark 41–54
 
 [kutatás] Andersen und Kollegen untersuchten das sexuelle Selbstbild von Männern in mehreren Studien, und nach ihrem Abstract stammt das Bild aus früheren sexuellen Erfahrungen, zeigt sich in aktuellen Erlebnissen und lenkt auch das künftige Verhalten.
 
-Offenheit wird in der Beziehung durch Kommunikation sichtbar. Mallorys Metaanalyse umfasst 93 Studien mit insgesamt 38 499 Personen, die in einer aktuellen Beziehung lebten. Sexuelle Selbstoffenbarung (wenn du dem anderen sagst, was du magst) hing mit der sexuellen Zufriedenheit mit r = 0,39 und mit der Beziehungszufriedenheit mit r = 0,28 zusammen. Die Qualität der Kommunikation hing stärker mit der Zufriedenheit zusammen (r = 0,52 beziehungsweise 0,43).
+[kutatás] Offenheit wird in der Beziehung durch Kommunikation sichtbar. Mallorys Metaanalyse umfasst 93 Studien mit insgesamt 38 499 Personen, die in einer aktuellen Beziehung lebten. Sexuelle Selbstoffenbarung (wenn du dem anderen sagst, was du magst) hing mit der sexuellen Zufriedenheit mit r = 0,39 und mit der Beziehungszufriedenheit mit r = 0,28 zusammen. Die Qualität der Kommunikation hing stärker mit der Zufriedenheit zusammen (r = 0,52 beziehungsweise 0,43).
 
 [magyarázat] Das ist kein Ergebnis zur SSSS-Dimension, sondern zur Kommunikation von Paaren. Es deutet nur an, dass Offenheit der Beziehung dann nützt, wenn sie zu einem tatsächlichen, qualitativ guten Gespräch wird und nicht ein innerer oder allgemeiner Stil bleibt.
 
@@ -108,7 +108,7 @@ Keines der beiden Enden ist von Vorteil: Das Zusammenpassen hängt von euren Bed
 
 ## Fallbeispiele
 
-Bence, Viktor und Lajos sind erfundene Figuren; sie zeigen, wie sich die Skala in drei verschiedenen Lebenssituationen deuten lässt.
+Bence, Viktor, Gaspar und Réka sind erfundene Figuren; sie zeigen, wie sich die Skala in vier verschiedenen Lebenssituationen deuten lässt.
 
 ### Bence, 24 Jahre, Student
 
@@ -142,23 +142,39 @@ Beachte: Schon ein einziger konkreter Satz ist ein Gespräch.
 
 [kérdés] Welcher wäre der kürzeste Satz, den du dir bequem zu sagen traust?
 
-### Lajos, 63 Jahre, Gärtner im Ruhestand
+### Gaspar, 63 Jahre, Gärtner im Ruhestand
 
-In jüngeren Jahren war Lajos offen, in letzter Zeit hat er aber das Gefühl, weniger erfahren zu sein. Nach dem Tod seiner Frau lernt er jemanden kennen und ist unsicher.
+In jüngeren Jahren war Gaspar offen, in letzter Zeit hat er aber das Gefühl, weniger erfahren zu sein. Nach dem Tod seiner Frau lernt er jemanden kennen und ist unsicher.
 
-[példa] Lajos’ Bild hat sich mit der Zeit und dem Verlust verändert.
+[példa] Gaspar’ Bild hat sich mit der Zeit und dem Verlust verändert.
 
 > „Früher ging das von allein, jetzt muss ich alles neu lernen.“
 > „Was würdest du vom Alten mitnehmen?“
 > „Die Ehrlichkeit. Den Rest sehe ich dann.“
 
-Lajos erzählt seinem Hausarzt, was sich verändert hat, und geht mit seiner Bekanntschaft in einem Tempo voran, das beiden guttut.
+Gaspar erzählt seinem Hausarzt, was sich verändert hat, und geht mit seiner Bekanntschaft in einem Tempo voran, das beiden guttut.
 
 Beachte: Offenheit lässt sich neu beginnen, sie verschwindet nicht für immer.
 
 [kérdés] Was aus deinen früheren Jahren würdest du weitertragen, und was würdest du dort lassen?
 
-**Zusammenfassung.** Bei Bence ist das Thema laute Offenheit, bei Viktor stille Verschlossenheit, bei Lajos der Neubeginn, und bei allen dreien ist das Gespräch der Schlüssel.
+### Réka, 31, freiberufliche Übersetzerin
+
+Réka lebt allein und hat keine Partnerschaft. Sie weiß nicht, ob die Skala auch für sie gilt, weil die Adjektive meist auf eine Beziehungssituation abgestimmt sind und sie über Sexualität hauptsächlich mit ihren Freundinnen spricht.
+
+[példa] Bei Réka ist ein Teil der Skala deutbar: „offen“ und „ehrlich“ gibt es auch in Freundschaften. Bei Wörtern, die auf eine Beziehung oder Erfahrung verweisen, zeigt der Wert aber nicht deinen Mangel, sondern deine Situation. Die Untersuchungen wurden meist mit Stichproben heterosexueller Menschen in Beziehungen gemacht, daher spiegelt sie sich weniger darin.
+
+> „Ich weiß nicht, ob ‚erfahren‘ jetzt auf mich zutrifft.“
+> „Was bedeutet dir dieses Wort?“
+> „Dass ich weiß, was ich mag, und es sagen kann.“
+
+Réka liest die neun Wörter mit ihren eigenen Bedeutungen neu.
+
+Was lohnt sich zu beobachten? Die Bedeutung der Adjektive kannst du selbst bestimmen; der Wert ist kein offizieller Maßstab.
+
+[kérdés] Welches Adjektiv bedeutet für dich etwas anderes, als du es auf den ersten Blick lesen würdest?
+
+**Zusammenfassung.** Bei Bence ist das Thema laute Offenheit, bei Viktor stille Zurückhaltung, bei Gaspar der Neubeginn, bei Réka die eigenen Worte, und bei allen ist das Gespräch der Schlüssel.
 
 ## Beispiele für das Gespräch
 

@@ -24,9 +24,11 @@ updated: 2026-12-15
 
 A felületi változat a férfiaknak szóló Sexual Self-Schema Scale 27 melléknevéből áll, amelyek közül tizenegy a szenvedélyes-szerető csoportba tartozik. Ide soroltuk: meleg, szerető, romantikus, szenvedélyes, érzékeny, meleg szívű, megértő, gyengéd, együttérző, kedves és ragaszkodó. Minden szónál a „egyáltalán” (0) és a „rendkívül” (6) között jelölöd, mennyire jellemez. A pontszám az összeg: legfeljebb 66. A felületi sávhatárok a lehetséges összeg arányai: legfeljebb 19 nagyon gyenge, 20–32 gyenge, 33–49 közepes, 50 vagy több erős.
 
-Fontos fordítási megjegyzés: a magyarban a „meleg” szónak két jelentése van, a hőmérsékleti, illetve érzelmi (angolul „warm”), és a szexuális irányultságra is utalhat. A skálában az érzelmi melegségre gondolunk. Ha emiatt bizonytalan voltál, az első tételnél kicsi pontszám-torzulás lehetséges. A fordítás tételenként nem ellenőrzött, és a magyar validációt nem találtam.
+Fontos fordítási megjegyzés: a magyarban a „meleg” szónak két jelentése van, a hőmérsékleti, illetve érzelmi (angolul „warm”), és a szexuális irányultságra is utalhat. A skálában az érzelmi melegségre gondolunk. Ha emiatt bizonytalan voltál, az első tételnél kicsi pontszám-torzulás lehetséges. A fordítás tételenként nem ellenőrzött, és magyar validáció nem ismert. A hatodik tétel („meleg szívű”) ugyanazt az érzelmi melegséget fejezi ki, ezért ha az első szót másként értetted, a hatodikra érdemes támaszkodnod; a „meleg” szó cseréje a kérdőív jövőbeli változatában mérlegelendő, a pontozáshoz most nem nyúltunk.
 
-Az eredeti kérdőívet Andersen, Cyranowski és Espindle fejlesztették ki férfiakkal, és három dimenziót azonosítottak: szenvedélyes-szerető, erőteljes-agresszív és nyitott-liberális jellemzőket (Andersen és mtsai, 1999). A felület a két másik csoportot „erős-független” és „nyitott-direkt” néven nevezi, ezért a megnevezések nem biztosan egyeznek az eredetivel. A skála nem mér vágyat, működést, élvezetet vagy viselkedést, nem mond semmit a szexuális irányultságodról, és nem diagnosztizál. A „szenvedélyes-szerető” elnevezés nem jelent „szenvedélyes szex”-et: a szerelmes, gyengéd oldalra utal.
+Ez a kérdőív a férfiaknak szóló skála, mégis mindenki kitöltheti. Ha nő vagy nem bináris vagy, a pontszámod a férfi mintákra kidolgozott szavak szerint értelmezhető, nem a saját nemedre kidolgozott normák szerint: ezért érdemes a saját szavaidhoz mérni magad, és nem egy átlaghoz. A nőkre kidolgozott skála más felépítésű, és a közös, férfiaknak és nőknek szóló változatot Hill (2007) írta le.
+
+Az eredeti kérdőívet Andersen, Cyranowski és Espindle fejlesztették ki férfiakkal, és három dimenziót azonosítottak: szenvedélyes-szerető, erőteljes-agresszív és nyitott-liberális jellemzőket (Andersen és mtsai, 1999). Az eredeti skála melléknévszáma ezen a felületen 27; az eredeti tételszámot az absztrakt nem közli, ezért ezt nem tudtuk külön ellenőrizni. A felület a két másik csoportot „erős-független” és „nyitott-direkt” néven nevezi, ezért a megnevezések nem biztosan egyeznek az eredetivel. A skála nem mér vágyat, működést, élvezetet vagy viselkedést, nem mond semmit a szexuális irányultságodról, és nem diagnosztizál. A „szenvedélyes-szerető” elnevezés nem jelent „szenvedélyes szex”-et: a szerelmes, gyengéd oldalra utal.
 
 ## Hogyan működik {d}
 
@@ -38,9 +40,9 @@ Az eredeti kérdőívet Andersen, Cyranowski és Espindle fejlesztették ki fér
 
 [magyarázat] A női adatok nem vonatkoztathatók közvetlenül a férfi skálára, és ezek csoportszintű összefüggések, nem ok-okozatok. Itt csak annyit támasztanak alá, hogy a szexuális önkép kutatott fogalom, és a kötődéssel, a vággyal is kapcsolatban állhat.
 
-[kutatás] Hill 2007-es tanulmánya szerint egy közös férfi-női skálán a nemi különbségek kicsik: a férfiak a szerető-melegség és a tartózkodó-konzervatív faktoron alacsonyabban pontoztak (Hill, 2007).
+[kutatás] Hill 2007-es tanulmánya szerint egy közös férfi-női skálán a nemek közti különbségek kicsik: a férfiak a szerető-melegség és a tartózkodó-konzervatív faktoron is alacsonyabban pontoztak a nőknél (Hill, 2007).
 
-[magyarázat] Ez egyetemista adat; az, hogy a te pontszámod magas vagy alacsony, nem a nemedtől függ.
+[magyarázat] Ez csoportátlag, nem a te pontszámod magyarázata: az egyén pontszáma sok mindentől függ, és egy kis csoportkülönbségből nem következik, hogy a te értéked a nemed miatt alakult így.
 
 ## Honnan alakulhat ki {d}
 
@@ -48,7 +50,7 @@ A skálából nem derül ki, hogyan formálódott az önképed. Néhány lehets�
 
 [modell] Tapasztalat: korábbi kapcsolatok, elfogadás vagy elutasítás, nyílt vagy hallgatással körülvett beszélgetések a testről és az érzésekről. Megfigyelés és minta: milyen kapcsolatot láttál magad körül, ki mutatta ki a gyengédséget és ki nem.
 
-[magyarázat] Kulturális és értékrendi hatás: milyen szerepeket társítanak a férfi vagy női szexualitáshoz. Egyes környezetekben a gyengédség szégyennek számít, máshol természetes. Az egyéni alkat is számít: az érzékenyebb ember könnyebben ír le magáról érzelmes jelzőket. A kötődési stílus kapcsolata sem kizárt, de ezt a kérdőív nem méri.
+[magyarázat] Kulturális és értékrendi hatás: milyen szerepeket társítanak a férfi vagy női szexualitáshoz. Egyes környezetekben a gyengédség szégyennek számít, máshol természetes. Az egyéni alkat is számít: az érzékenyebb ember könnyebben ír le magáról érzelmes jelzőket. A kötődési stílus kapcsolata sem kizárt, de ezt a kérdőív nem méri. A vallási és családi értékrend, valamint a média ábrázolása is formálhatja, mit tartasz „szabad” szónak magadról: ahol a szexualitás szégyennel vagy hallgatással járt, a gyengéd szavak is nehezebben jönnek, a romantikus filmek és a közösségi média képei viszont elvárásokat is teremthetnek, amelyek nem a te szavaid. Ezek lehetséges hatások, nem mért okok.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -71,7 +73,7 @@ Az érzelmes oldal leginkább új kapcsolatban, szakítás után, intim beszélg
 
 ## Életterületek
 
-**Párkapcsolat.** A gyengédség és a szexuális közelség összekapcsolhatja a feleket. **Egyedüllét.** A szerető oldal akkor is létezik, ha nincs jelenleg partnered. **Munka.** Ritkán jelenik meg, bár az empátia és a kedvesség munkahelyi tulajdonság is. **Barátság.** Az érzelmi melegség itt is a kapcsolódás alapja.
+**Párkapcsolat.** A gyengédség és a szexuális közelség összekapcsolhatja a feleket. Egy tartós kapcsolatban az is változhat, mennyire mondod ki ezeket a szavakat: a kezdeti lelkesedés után sok pár a hétköznapi gesztusokra vált, mint Laci esete mutatja. **Szakítás után.** Ilyenkor a gyengédség iránti igényed és a bizalmad külön mozoghat: lehet, hogy a szerető oldal megvan, de a kockázatvállalásra kevesebb az erőd. Ágnes története ilyen helyzet. **Egyedüllét.** A szerető oldal akkor is létezik, ha nincs jelenleg partnered: megnyilvánulhat barátságban, gondoskodásban, a magad iránti gyengédségben. **Munka.** Ritkán jelenik meg, bár az empátia és a kedvesség munkahelyi tulajdonság is. **Barátság.** Az érzelmi melegség itt is a kapcsolódás alapja.
 
 ## Erősségek és vakfoltok
 
@@ -85,11 +87,17 @@ Az érzelmes oldal leginkább új kapcsolatban, szakítás után, intim beszélg
 
 A négy tartomány határa (19, 32, 49) a lehetséges összeg arányából jött, nem szakirodalomból. Jó vagy rossz irány nincs.
 
-**Nagyon gyenge és gyenge (32 pont vagy kevesebb).** A melegség, a romantika, a gyengédség kevéssé jellemzi a szexuális önképedet. Lehet, hogy más szavak írnak le jobban, lehet, hogy védekezés, vagy a kérdőív szavaitól idegenkedsz. Ha ez zavar, vagy a közelség nehéz, érdemes elgondolkodni rajta, esetleg szakemberrel beszélni.
+**Nagyon alacsony és alacsony (32 pont vagy kevesebb).** A melegség, a romantika, a gyengédség kevéssé jellemzi a szexuális önképedet. Lehet, hogy más szavak írnak le jobban, lehet, hogy védekezés, vagy a kérdőív szavaitól idegenkedsz. A felület „gyenge” feliratot használ erre a sávra, de ez csak egy címke, nem értékítélet. Ha ez nem zavar, nincs mit tenni. Ha viszont szenvedést okoz, vagy a közelség nehéz, érdemes elgondolkodni rajta, és szakemberrel beszélni.
 
 **Közepes (33–49).** A szenvedélyes-szerető vonások is jelen vannak, de nem uralkodnak. Ebben a sávban az a legizgalmasabb, hogy a három dimenzió milyen arányban áll.
 
 **Erős (50 vagy több).** Erőteljesen jellemzi az önképedet a gyengédség, a romantika, a szenvedély. Ez nem jelenti automatikusan, hogy a kapcsolataid jók, és a partnered igényeit sem helyettesíti.
+
+## Alacsony pontszám és az aszexualitás
+
+Az alacsony pontszám nem hiány és nem tünet.
+
+[magyarázat] Aszexuális, szürke-aszexuális vagy kevés szexuális vágyat érző embernél a szexuális önképet leíró szavak is lehetnek távolabb, mert a szexuális lény szerepe kevésbé fontos az identitásukban. Ettől még lehetnek mély, gyengéd kapcsolataik, csak máshogy fogalmaznak róluk. Nem kell „megjavítani”, és a kérdőív sem erre való. Ha ez a te helyzeted, a gyengéd szavak a barátságokra, a párkapcsolat más elemeire vagy a magadhoz való viszonyra is vonatkozhatnak.
 
 ## Esetek
 
@@ -107,7 +115,7 @@ Péter a kérdőív többi szavát gyorsan kitöltötte, a „szenvedélyes-szer
 
 ### Ágnes, 47 éves, gyógyszerész
 
-Ágnes válása után azt gondolta, a romantika nem neki való. A kérdőívben azonban magas pontszámot adott magának.
+Ágnes válása után azt gondolta, a romantika nem neki való. A kérdőívben azonban magas pontszámot adott magának. A kérdőív férfiaknak szóló skála, ezért Ágnes nem a nők átlagához, hanem a saját szavaihoz viszonyítja az eredményét.
 
 > „Nem értem, mert én már elhatároztam, hogy ebből nem kérek.”
 > „Mi történt a kérdések közben?”
@@ -159,6 +167,6 @@ Szakemberhez fordulj, ha a közelség vagy az intimitás kerülése szenvedést 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az eredeti férfi skálát Andersen és mtsai (1999), a női adatokat Cyranowski és Andersen (1998), a diathesis-stressz keretet Cyranowski és mtsai (1999), a közös skálát Hill (2007) írta le. Mindegyik absztraktját elolvastam.
+[kutatás] Az eredeti férfi skálát Andersen és mtsai (1999), a női adatokat Cyranowski és Andersen (1998), a diathesis-stressz keretet Cyranowski és mtsai (1999), a közös skálát Hill (2007) írta le. Mindegyik forrás absztraktját PubMed-rekordból ellenőriztük.
 
-Amit a felületen látsz, az az eredeti melléknévlista helyi fordítása; az egyezést nem állítom, a magyar validáció pedig nem található. A tartományok házi határok. Szakmai átnézés nem történt, diagnózis nem következik belőle.
+Amit a felületen látsz, az az eredeti melléknévlista helyi fordítása; az egyezést nem állítjuk, magyar validáció nem ismert. A tartományok házi határok. Szakmai átnézés nem történt, diagnózis nem következik belőle.

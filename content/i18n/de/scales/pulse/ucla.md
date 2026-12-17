@@ -65,11 +65,13 @@ Das Einsamkeitsgefühl verstärkt sich typischerweise in Übergängen: neuer Ort
 
 **Schlaf.** Bei älteren Erwachsenen gehen Einsamkeit und schlechte Schlafqualität zusammen (Deng et al. 2023, OR = 1,75); darüber wird auch im Schlafkapitel gesprochen.
 
+**Online und digitaler Kontakt.** Kontakt über den Bildschirm ist für viele eine echte Stütze, doch es kommt darauf an, wie du ihn nutzt. In der Metaanalyse von Feng und Kolleginnen und Kollegen (2026) über 59 Studien mit Jugendlichen und jungen Erwachsenen zeigte problematische Social-Media-Nutzung einen mäßigen, durchgängigen Zusammenhang mit Einsamkeit (r = 0,29), die auf Social Media verbrachte Zeit dagegen nur einen kleinen (r = 0,07). Das sind Zusammenhänge, keine Ursachen: Ein einsamerer Mensch kann sich auch mehr dem Bildschirm zuwenden. Wenn dir digitaler Kontakt hilft, ein Treffen zu verabreden oder einen fernen Menschen zu erreichen, ist er nützlich; ersetzt er alles, lohnt sich die Frage, was dir fehlt.
+
 ## Stärken und blinde Flecken
 
-*Stärke.* Wer weiß, dass er oder sie einsam ist, hat den ersten Schritt schon getan: Du spürst, dass du dich nach Verbundenheit sehnst. Die Monatsmessung zeigt auch, wenn die Zahl nach einer guten Phase zurückfällt, und hinterlässt eine Spur davon, was geholfen hat.
+[magyarázat] *Stärke.* Wer weiß, dass er oder sie einsam ist, hat den ersten Schritt schon getan: Du spürst, dass du dich nach Verbundenheit sehnst. Die Monatsmessung zeigt auch, wenn die Zahl nach einer guten Phase zurückfällt, und hinterlässt eine Spur davon, was geholfen hat.
 
-*Blinder Fleck.* Drei Fragen zeigen die Art der Einsamkeit nicht (intim, freundschaftlich, gemeinschaftlich), und wer sich schämt, antwortet möglicherweise milder.
+[magyarázat] *Blinder Fleck.* Drei Fragen zeigen die Art der Einsamkeit nicht (intim, freundschaftlich, gemeinschaftlich), und wer sich schämt, antwortet möglicherweise milder.
 
 ## Abgrenzung
 
@@ -90,6 +92,8 @@ Die folgenden Abschnitte dienen nur der Orientierung; weder ein fachlicher Grenz
 **Mittel (5–6).** Manchmal taucht das Gefühl des Mangels oder des Ausgeschlossenseins auf. Hier ist die Richtung der Veränderung wichtig: Ein schlechter Monat ist noch kein dauerhafter Zustand.
 
 **Hoch (7–9).** Das Einsamkeitsgefühl ist häufig. Das ist keine Krankheit, aber wenn der Wert in den kommenden Monaten hoch bleibt oder mit gedrückter Stimmung einhergeht, lohnt es sich, es jemandem zu erzählen und auch mit einer Fachperson zu sprechen.
+
+**Die monatliche Veränderung lesen.** Auf der 3–9-Skala bewegt eine einzelne Antwort den Wert um 1 Punkt; eine Veränderung um einen Punkt in einem Monat kann daher noch die Stimmung der Woche oder des Anlasses sein. Mehr Aufmerksamkeit verdient es, wenn der Wert sich zwei, drei Monate in Folge in dieselbe Richtung bewegt oder von einem Monat zum nächsten um mindestens 2–3 Punkte springt. Lies es an deinen eigenen Messungen, nicht im Vergleich mit den Zahlen anderer. Das ist eine lokale Faustregel, kein veröffentlichter Grenzwert; die Entwicklung über die Monate sagt mehr als eine einzelne Zahl.
 
 ## Fälle
 

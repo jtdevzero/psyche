@@ -23,7 +23,7 @@ The Hungarian text here is a local translation, without validation or norm data.
 
 ## How it works {d}
 
-The loop starts when, faced with a difficulty, the question comes up: "can I solve this?" If according to your experience you can, you get started, ask for help or break it into pieces, and the smaller success strengthens the confidence. If not, you either postpone, or avoid, or invest excessive effort, and the failure or exhaustion supports the doubt.
+[modell] The loop starts when, faced with a difficulty, the question comes up: "can I solve this?" If according to your experience you can, you get started, ask for help or break it into pieces, and the smaller success strengthens the confidence. If not, you either postpone, or avoid, or invest excessive effort, and the failure or exhaustion supports the doubt.
 
 [modell] According to Bandura's (1977) theory, belief in your own efficacy is shaped by earlier successes, other people's example, encouragement and your bodily state.
 
@@ -35,7 +35,7 @@ The loop starts when, faced with a difficulty, the question comes up: "can I sol
 
 ## Where it can come from {d}
 
-Several paths are possible. Experience: someone who has often lived through a difficulty being resolved generally trusts in that. The environment: if at home or at work you were encouraged, allowed to try things out, or on the contrary everything was taken over from you, this can build different beliefs. Temperament: with a greater tendency toward anxiety, doubt comes sooner. The present: in times of exhaustion or low mood your resources also seem smaller.
+[modell] Several paths are possible. Experience: someone who has often lived through a difficulty being resolved generally trusts in that. The environment: if at home or at work you were encouraged, allowed to try things out, or on the contrary everything was taken over from you, this can build different beliefs. Temperament: with a greater tendency toward anxiety, doubt comes sooner. The present: in times of exhaustion or low mood your resources also seem smaller.
 
 [kutatás] According to data from 1099 older adults, the confidence in coping (self-efficacy) subscale went together with a wider range of cognitive performance, even after taking depressive symptoms and sense of control into account (Korten et al., 2017).
 
@@ -72,9 +72,15 @@ The strength of high confidence is initiative. Its blind spot is overconfidence:
 
 ## Low, medium and high score {d}
 
-Because the scoring is reversed, a number between 0 and 16 means a lack of confidence. The boundaries (the average of 1.5 and 2.5) are local conventions, not published values.
+Because the scoring is reversed, a number between 0 and 16 means a lack of confidence. The boundaries (the average of 1.5 and 2.5) are local conventions, not published values. The names of the bands therefore refer to confidence, not to the number.
 
-**Low (0–5).** For the most part you were sure you would cope. **Medium (6–9).** Your confidence fluctuated: there were times when yes, times when no. **High (10–16).** You rarely felt secure when facing difficulties. This is not your trait, but a mirror of the past month; if it is lasting, it is worth talking to someone.
+**Sure (0-5).** For the most part you were sure you would cope.
+
+**Fluctuating (6-9).** Your confidence fluctuated: there were times when yes, times when no.
+
+**Uncertain (10-16).** You rarely felt secure when facing difficulties.
+
+This is not your trait, but a mirror of the past month; if it is lasting, it is worth talking to someone.
 
 ## Cases
 
@@ -82,7 +88,7 @@ Three invented stories follow, in each of which the gap between confidence and r
 
 ### Zsolt, 23, recent graduate
 
-Before his first job interviews Zsolt says: "They'll need someone better anyway."
+Before his first job interviews Zsolt says: "They'll need someone better anyway." His score for the lack of confidence is high.
 
 During his university years he never did a big piece of work on his own, and he carried out his thesis together with his supervisor as well. At dinner at home his sibling asks:
 
@@ -92,9 +98,11 @@ During his university years he never did a big piece of work on his own, and he 
 
 [példa] Confidence can be built from a concrete experience. Zsolt writes down three concrete examples for the interview, and at the meeting he first says what he did alone. The nervousness remains, but he has something to lean on.
 
+[kérdés] Which concrete experience of yours could you lean on in a similar situation?
+
 ### Bernadett, 38, mother of young children
 
-"Nothing turns out the way I planned," says Bernadett after the birth of her younger son. Meanwhile she takes the children out every day of the week, cooks, and holds her own at work too. Yet at the scale's fourth item she marks the lowest answer.
+"Nothing turns out the way I planned," says Bernadett after the birth of her younger son. Meanwhile she takes the children out every day of the week, cooks, and holds her own at work too. Yet at the scale's fourth item (whether you were sure you could solve your problems) she marks the answer "never."
 
 > "What did you manage to get done today?"
 > "Well, nothing. The laundry is still there too."
@@ -106,7 +114,7 @@ During his university years he never did a big piece of work on his own, and he 
 
 ### Katalin, 57, manager
 
-During the reorganization of her company Katalin kept saying: "I've been through this before, we'll sort it out." She did not listen to the team's concerns. Her score on the questionnaire, which indicates a lack of confidence, is low, that is, it shows strong belief in coping; her blind spot is that she glides past warnings.
+During the reorganization of her company Katalin kept saying: "I've been through this before, we'll sort it out." She did not listen to the team's concerns. Her score on the questionnaire for the lack of confidence is low, which shows strong belief in coping; her blind spot is that she glides past warnings.
 
 > "Why do you think nobody spoke up?"
 > "Because I was sure I knew."
@@ -128,19 +136,35 @@ If one of the trials stirs up anxiety or self-blame rather than confidence, brea
 
 ### 1. Success diary
 
-*Goal:* making what you have solved visible. *Time:* 5 minutes a day, for two weeks. Write down the three small things that worked out.
+*Goal:* making what you have solved visible. *Time:* 5 minutes a day, for two weeks.
+
+Write down the three small things that worked out.
+
+*Be careful:* if writing the list stirs up self-blame ("was that all?"), shorten it to one sentence.
 
 ### 2. Small step
 
-*Goal:* gathering experience. *Time:* once a week. Choose a small difficulty, and solve it. *Be careful:* do not choose one that is too big.
+*Goal:* gathering experience. *Time:* once a week.
+
+Choose a small difficulty, and solve it.
+
+*Be careful:* do not choose one that is too big.
 
 ### 3. Reappraisal
 
-*Goal:* a more useful interpretation of the tension. *Time:* 5 minutes. Before you step into a difficult situation, say: "my heartbeat shows that I'm ready." *Be careful:* it does not suit every situation.
+*Goal:* a more useful interpretation of the tension. *Time:* 5 minutes.
+
+Before you step into a difficult situation, say: "my heartbeat shows that I'm ready."
+
+*Be careful:* it does not suit every situation. If the heartbeat is fast and comes with chest pain, shortness of breath, a feeling of fainting or a panic-like attack, or you have a heart complaint, do not explain it away to yourself: ask for a medical examination. This technique does not replace a medical workup.
 
 ### 4. Example
 
-*Goal:* other people's example. *Time:* one conversation. Ask someone how they solved something similar.
+*Goal:* other people's example. *Time:* one conversation.
+
+Ask someone how they solved something similar.
+
+*Be careful:* do not compare yourself with the answer; the other person's path is not a yardstick.
 
 ## When is it worth seeking help?
 

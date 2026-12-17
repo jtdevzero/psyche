@@ -99,50 +99,50 @@ The place in the ranking says more than the raw number: if Curiosity is in the t
 
 ## Cases
 
-Réka, Tamás and Erzsi come from my imagination and do not refer to any real person. Your life may differ from them by any amount.
+Panna, Marcell and Ilus come from my imagination and do not refer to any real person. Your life may differ from them by any amount.
 
-### Réka, 29, nurse
+### Panna, 29, nurse
 
-Even after a night shift Réka reads about the history of healing. Her colleagues like her questions, but according to the head nurse she should ask fewer in front of the patients.
+Even after a night shift Panna reads about the history of healing. Her colleagues like her questions, but according to the head nurse she should ask fewer in front of the patients.
 
-[példa] In Réka's case curiosity enriches the relationship, but at times it strains the time frame.
+[példa] In Panna's case curiosity enriches the relationship, but at times it strains the time frame.
 
 > "When do you ask well?"
 > "When the patient really wants to talk."
 > "And when badly?"
 > "When I can see they're tired, and I go on anyway."
 
-Réka learns to first check whether the other person has the strength for the conversation.
+Panna learns to first check whether the other person has the strength for the conversation.
 
 [kérdés] How do you notice that your question has already become a burden for the other?
 
-### Tamás, 41, IT specialist
+### Marcell, 41, IT specialist
 
-In every meeting Tamás dissects the side branches of the solution. The team values him, but the deadlines slip.
+In every meeting Marcell dissects the side branches of the solution. The team values him, but the deadlines slip.
 
-[példa] In Tamás's case curiosity and closure collide: many open questions, few decisions.
+[példa] In Marcell's case curiosity and closure collide: many open questions, few decisions.
 
 > "Which question is needed for the solution?"
 > "Maybe two out of eleven."
 > "And the rest?"
 > "Those are just interesting."
 
-Tamás keeps a "later" list for the side questions, and deals with them once a week.
+Marcell keeps a "later" list for the side questions, and deals with them once a week.
 
 [kérdés] Which of your questions is interesting but not urgent?
 
-### Erzsi, 72, retired librarian
+### Ilus, 72, retired librarian
 
-Erzsi learned to video call from her grandchild, then started a language course. Her neighbourhood became lonelier, but her world did not narrow.
+Ilus learned to video call from her grandchild, then started a language course. Her neighbourhood became lonelier, but her world did not narrow.
 
-[példa] In Erzsi's case curiosity is one of the resources of ageing: new things tie her to the present.
+[példa] In Ilus's case curiosity is one of the resources of ageing: new things tie her to the present.
 
 > "What drove you to the course?"
 > "So that I wouldn't only talk about the past."
 > "What does it bring?"
 > "New acquaintances and new questions."
 
-Erzsi is now joining a local history circle.
+Ilus is now joining a local history circle.
 
 [kérdés] What keeps you in the present, now, in the current stage of your life?
 

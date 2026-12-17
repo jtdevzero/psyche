@@ -5,7 +5,7 @@ instrument: via
 tier: B
 status: mintafejezet
 review: nincs
-sources: [duckworth2007, duckworth2009, crede2017, jachimowicz2018, wrosch2003, vukasovic2015, mcgrath2014]
+sources: [duckworth2007, duckworth2009, crede2017, jachimowicz2018, wrosch2003, vukasovic2015, rimfeld2016, mcgrath2014]
 related: [grit.PE, grit.CI, bf.C, via.self_regulation, via.bravery, via.hope]
 updated: 2026-12-15
 ---
@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A skála három állításból áll: „Amit elkezdek, azt befejezem”, „Nem adom fel könnyen, még akadályok esetén sem”, és „Kitartó vagyok, akkor is, ha lassan halad”. Egyiket sem kell megfordítani; az ötfokú válaszok összege 3 és 15 között van, és a felület a huszonnégy erősség közé rendezve mutatja.
 
-Az itteni VIA-sor házi rövidítés, nem a hivatalos eszköz; azzal való azonosságot nem állítok, a magyar fordítás validálását pedig nem találtam. McGrath (2014) 458 998 felnőtt válaszain a hosszú eredetit elemezte, és az egyes skálák tartalmi egységességét is megkérdőjelezte.
+Az itteni VIA-sor házi rövidítés, nem a hivatalos eszköz; a tételek helyi összeállítások, nem validáltak. McGrath (2014) 458 998 felnőtt válaszain a hosszú eredetit elemezte, és az egyes skálák többdimenziós voltára is felhívta a figyelmet.
 
 Ami a skálából nem derül ki: miért tartasz ki, vagy mikor lenne jobb elengedni. Nem különbözteti meg a kitartást a makacsságtól, a belső szenvedélyt a kötelességtől, és nem mér szenvedélyt. Duckworth és Quinn (2009) grit-skálája hasonló, de nyolc tételes, és két faktorból áll; a kitartás ettől külön erősség a VIA-ban, ezért a két pontszámot ne tekintsd azonosnak.
 
@@ -34,7 +34,7 @@ Ami a skálából nem derül ki: miért tartasz ki, vagy mikor lenne jobb elenge
 
 [kutatás] Duckworth és mtsai (2007) a gritet a hosszú távú célok iránti kitartásként és szenvedélyként írták le, és több mintán a sikerkimenetek varianciájának átlagosan 4%-át magyarázta. Credé és mtsai (2017) 88 független mintát (66 807 fő) összegző metaanalízise szerint a grit csak mérsékelten korrelál a teljesítménnyel, nagyon erősen a lelkiismeretességgel, és főleg az erőfeszítés kitartása tűnik hasznosnak.
 
-[kutatás] Jachimowicz és mtsai (2018) szerint a grit-skála valójában inkább a kitartást fogja meg, a szenvedély hozzáadása pedig előrejelzi a teljesítményt: 127 vizsgálat metaanalízisében az effektusok nagyobbak voltak ott, ahol a résztvevők szenvedélyesebbek voltak a területen.
+[kutatás] Jachimowicz és mtsai (2018) szerint a grit-skála csak a kitartást ragadja meg, a szenvedélyt nem; a kitartás önmagában nem, a szenvedély elérésével együtt viszont jósolta a teljesítményt. A 127 vizsgálatot (n = 45 485) összegző metaanalízisükben az összefüggések nagyobbak voltak ott, ahol a résztvevők szenvedélyesebbek voltak az adott területen, és két további vizsgálatuk is a kitartás és a szenvedély együttesét találta előrejelzőnek.
 
 [magyarázat] Ezek a kutatások a grit-konstruktumra vonatkoznak, nem a VIA-kitartásra, de a közös mag, a hosszú távú erőfeszítés, ide is kapcsolódik: a kitartás önmagában kevesebbet ér, ha nincs mögötte érték.
 
@@ -47,6 +47,8 @@ Hogy nálad honnan jön a kitartás, azt a számból nem lehet kiolvasni; a lehe
 [modell] Mellette több útvonal lehetséges: a példa, ha olyan felnőttek vettek körül, akik nehézségben sem adták fel; a siker kicsi élménye, amely megmutatta, hogy a kitartás kifizetődik; a felelősségvállalás korán; vagy éppen az, hogy a feladás kudarcként vagy szégyenként volt megélve, és ezért nem mersz kiszállni.
 
 [magyarázat] Az utolsó út árnyékos: a kitartás néha nem szabad választás, hanem félelem attól, hogy ha nem tartasz ki, értéktelennek számítasz.
+
+[magyarázat] A kitartás mögött családi vagy társas elvárás is állhat: „a nőnek bírnia kell”, „a férfi nem adja fel”, „a gyerekekért kitartunk”. Az ilyen elvárás a kitartást önfeláldozássá alakíthatja, és kevés teret hagy annak a kérdésnek, hogy neked mi tesz jót. Ha a helyzet ártalmas (bántalmazó kapcsolat, tartós kiégés), a kitartás nem erény, hanem kockázat, és segítséget érdemes kérni.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -62,7 +64,7 @@ A kitartás mögött lehet teljesítmény, elismerés, biztonság iránti szüks
 
 ## Aktiváló helyzetek és fenntartó körök
 
-A kitartás próbája a hosszú projekt, a lassú gyógyulás, a tanulás platója, a rutinmunka és minden olyan helyzet, ahol nincs gyors visszajelzés. Gyengíti az alváshiány, a magány, a világos cél hiánya.
+A kitartás próbája a hosszú projekt, a lassú gyógyulás, a tanulás platója, a rutinmunka és minden olyan helyzet, ahol nincs gyors visszajelzés. Gyengítheti az alváshiány, a magány, a világos cél hiánya.
 
 [modell] Megküzdési minták. *Elkerülés:* a nehéz részt halogatod, és csak a végén kapsz erőre. *Behódolás:* mindent végigcsinálsz, és nem kérdezed meg, érdemes-e. *Túlkompenzálás:* mások helyett is kitartasz, a többiek feladásától ideges leszel.
 
@@ -92,11 +94,11 @@ Fenntartó kör: a kitartás elismerést ad, az elismerés megerősíti, és egy
 
 **Makacsság.** A makacsság a változtatás nélküli ragaszkodás, a kitartás az értékes cél melletti állhatatosság.
 
-**Kényszeres vonások vagy kiégés.** Ha a kitartás kényszerűen, önbüntetéssel jár, vagy már kimerít, érdemes szakemberrel beszélni.
+**Túlzott önkorlátozás, perfekcionizmus vagy kiégés.** Ha a kitartás kényszerűen, önbüntetéssel jár, vagy már kimerít, érdemes szakemberrel beszélni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három tartományt én húztam a 3–15-ös összegre, publikált norma nincs mögötte, a felület pedig inkább az erősségek egymás közötti sorrendjét emeli ki.
+A három tartományt helyileg húztuk meg a 3–15-ös összegre, publikált norma nincs mögötte, a felület pedig inkább az erősségek egymás közötti sorrendjét emeli ki.
 
 **Alacsony (3–7).** Hamarabb elengeded a nehéz dolgokat, vagy nehezen viszed végig, amit elkezdtél. Ez lehet a prioritások tisztázása is, nem csak hiány.
 
@@ -178,6 +180,8 @@ Válassz egy hosszú célt, és minden nap csak egy tíz perces részt tegyél b
 
 Írd fel három hosszú vállalásod mellé: miért fontos, mi az ára, mit adnék érte.
 
+A döntéshez segíthet néhány szempont. Mit nyerek, ha tovább csinálom, és mit veszítek? Mit mondanék egy barátomnak ugyanebben a helyzetben? Van-e már kimerülés vagy ártalom a helyzetben (alvás, kapcsolatok, egészség)? A „még egy kicsit” az eddig befektetett időről szól, vagy arról, ami előttem áll? Ez az „elmúlt költségek csapdája”: a már ráfordított idő és energia nem jó érv a folytatás mellett. Végül: mi lehet a következő, kis, tesztelhető lépés (egy beszélgetés, egy hét próbaidő), mielőtt végleg döntesz?
+
 *Vigyázz:* az ítélet ne legyen szigorú.
 
 ### 3. Pihenő a tervben
@@ -204,4 +208,4 @@ Gondolj egy elengedett dologra, és írd le, mit adott, mit vett el.
 
 [magyarázat] Ezért a kitartás önmagában nem kívánatos: a rugalmas elengedés is erősség. A kitartás és a grit kapcsolatát a VIA-skálára csak óvatosan lehet átvinni.
 
-Három tétel kevés a mélységhez; magyar validációt nem találtam, a tartományok házi határok, szakember nem lektorálta. Ha az állandó hajtás kimerít, vagy semmi nem érdekel már, pszichológus segíthet. Elviselhetetlen pillanatban tárcsázhatod a 116-123-at (Lelki Elsősegély), közvetlen veszélyben a 112-t.
+Három tétel kevés a mélységhez; magyar validáció nincs, a tartományok házi határok, szakember nem lektorálta. Ha az állandó hajtás kimerít, vagy semmi nem érdekel már, pszichológus segíthet. Elviselhetetlen pillanatban tárcsázhatod a 116-123-at (Lelki Elsősegély), közvetlen veszélyben a 112-t.

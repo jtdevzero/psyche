@@ -25,7 +25,7 @@ Die Bereichsgrenzen haben wir selbst gezogen (siehe unten); es sind keine veröf
 
 ## Wie es funktioniert {d}
 
-Der Kreislauf des emotionalen Essens: Etwas Unangenehmes kommt (Angst, eine schlechte Nachricht, ein leerer Abend), der Körper meldet Anspannung, und das Naheliegende, das schnelle Erleichterung gibt, ist das Essen. Geschmack, Kauen, Ablenkung der Aufmerksamkeit: Für ein paar Minuten lässt der Druck wirklich nach. Das verstärkt das Muster, weil das Gehirn lernt, dass dies die Antwort auf ein schlechtes Gefühl ist.
+[modell] Der Kreislauf des emotionalen Essens: Etwas Unangenehmes kommt (Angst, eine schlechte Nachricht, ein leerer Abend), der Körper meldet Anspannung, und das Naheliegende, das schnelle Erleichterung gibt, ist das Essen. Geschmack, Kauen, Ablenkung der Aufmerksamkeit: Für ein paar Minuten lässt der Druck wirklich nach. Das kann das Muster verstärken: Die Erleichterung lehrt, dass dies die Antwort auf ein schlechtes Gefühl ist.
 
 [kutatás] Borm und Kollegen (2025) fassten die Daten von 42 Studien mit 1745 Teilnehmenden zusammen, in denen Menschen im Alltag auf Telefonabfragen hin ihre Stimmung angaben. Vor Essanfällen verschlechterte sich die Stimmung durchgängig, die Besserung nach dem Anfall zeigte dagegen ein gemischtes Bild.
 
@@ -104,11 +104,13 @@ Typische Auslöser: Abend, allein sein, nach einem langen Tag, Streit bei der Ar
 
 ## Abgrenzung
 
-**Emotionales Essen und Hunger.** Der Hunger des Körpers baut sich langsam auf und lässt mit jeder Speise nach; der emotionale Drang ist schnell und will oft einen bestimmten Geschmack.
+**Emotionales Essen und Hunger.** Der Hunger des Körpers baut sich in der Regel langsam auf und lässt meist mit jeder Speise nach; der emotionale Drang ist oft schnell und will häufig einen bestimmten Geschmack.
 
 **Emotionales Essen und unkontrolliertes Essen.** Ersteres fragt nach dem Grund (Gefühl), Letzteres nach dem Gefühl der Kontrolle; beides kann sich überschneiden (tfeq.UE).
 
 **Emotionales Essen und Restriktion.** Nach Arnow und Kollegen (1995) sind die beiden getrennte Dimensionen (tfeq.CR).
+
+**Emotionales Essen und Essanfälle.** Emotionales Essen kann ein kleiner, kaum bemerkter Trost sein. Ein Essanfall ist etwas anderes: In kurzer Zeit wird ungewöhnlich viel gegessen, du hast das Gefühl, nicht aufhören zu können, danach kommen starke Scham oder Schuldgefühle, und viele verheimlichen es. Eine weitere wichtige Grenze ist das „Durchbrechen“ nach Diät oder Restriktion: Wenn du tagelang streng einschränkst, kann auch der Entzug hinter dem späteren Überessen stehen, nicht nur das Gefühl. Diese drei Muster können sich mischen, und eine Skala mit drei Items kann sie nicht trennen. Wenn das Essen mit Kontrollverlust, Heimlichkeit oder starker Scham einhergeht, kann dir eine Fachperson helfen, dich zurechtzufinden.
 
 **Emotionales Essen und Essstörung.** Aus drei Fragen lässt sich das nicht feststellen. Wenn das Essen mit Heimlichkeit, Kontrollverlust oder starker Scham einhergeht, kann eine Fachperson mit dir weitergehen.
 
@@ -222,11 +224,11 @@ Sag dir nach dem Essen: „Ich hatte einen schweren Tag, ich habe mich beruhigt.
 
 ## Wann ist es sinnvoll, Hilfe zu suchen?
 
-Gelegentliches Trostessen ist sehr häufig. Wende dich an eine Hausärztin oder einen Psychologen, wenn du dein Essen verheimlichst, wenn du oft das Gefühl hast, nicht aufhören zu können, wenn danach Schuldgefühle, Übelkeit oder Selbstbestrafung kommen, wenn Gedanken an Gewicht oder Essen alles andere verdrängen oder wenn deine Stimmung seit Monaten schlecht ist. Chang und Kollegen (2026) schreiben in ihrem Überblick über britische qualitative Studien, dass es vielen schwerfällt, die eigene Essstörung zu erkennen, deshalb ist ein frühes Gespräch keine Übertreibung. Wenn du das Gefühl hast, nicht mehr zu können, hilft dir die Nummer der Lelki Elsősegély 116-123 (Ungarn); bei unmittelbarer Gefahr ruf die 112 an. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Gelegentliches Trostessen ist sehr häufig. Wende dich an eine Hausärztin oder einen Psychologen, wenn du dein Essen verheimlichst, wenn du oft das Gefühl hast, nicht aufhören zu können, wenn danach Schuldgefühle, Übelkeit oder Selbstbestrafung kommen, wenn Gedanken an Gewicht oder Essen alles andere verdrängen oder wenn deine Stimmung seit Monaten schlecht ist. Chang und Kollegen (2026) nennen in ihrem Überblick über 14 qualitative und gemischt-methodische Studien aus dem Vereinigten Königreich unter den Hindernissen, dass es vielen schwerfällt, die eigene Essstörung zu erkennen, deshalb ist ein frühes Gespräch keine Übertreibung. Wenn du das Gefühl hast, nicht mehr zu können, hilft dir die Nummer der Lelki Elsősegély 116-123 (Ungarn); bei unmittelbarer Gefahr ruf die 112 an. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Zitierte Veröffentlichungen: die Entwicklung des Fragebogens (Karlsson 2000; Malkki-Keinänen 2024), Messung und Häufigkeit des emotionalen Essens (Arnow 1995; de Lauzon 2004; Sze 2025), der Zusammenhang von Gefühlen und Essen (Evers 2018; Borm 2025; Giddens 2023), Hilfesuche (Chang 2026).
+[kutatás] Zitierte Veröffentlichungen: die Entwicklung des Fragebogens (Karlsson et al., 2000; Malkki-Keinänen et al., 2024), Messung und Häufigkeit des emotionalen Essens (Arnow et al., 1995; de Lauzon et al., 2004; Sze et al., 2025), der Zusammenhang von Gefühlen und Essen (Evers et al., 2018; Borm et al., 2025; Giddens et al., 2023), Hilfesuche (Chang et al., 2026).
 
 [kutatás] Sze und Kollegen (2025) schätzten auf Grundlage von 38 Studien und 13 662 Teilnehmenden die Häufigkeit negativen emotionalen Essens bei Menschen mittleren Alters auf 16 %. De Lauzon und Kollegen (2004) sahen in einer allgemeinen französischen Stichprobe, dass emotionale Esser mehr Knabbereien verzehrten.
 

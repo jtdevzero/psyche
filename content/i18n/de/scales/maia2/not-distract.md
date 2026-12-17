@@ -21,7 +21,7 @@ Die Skala sagt nicht, dass Ablenkung „schlecht“ ist. Kurzfristig kann Ablenk
 
 ## Wie es funktioniert {d}
 
-Ein unangenehmes Signal wirkt wie eine Bedrohung, und Ablenkung bringt sofortige Linderung: Es stört weniger, solange dich der Bildschirm, das Essen, die Arbeit oder eine Aufgabe beschäftigt. Die Erleichterung ist eine Belohnung, deshalb festigt sich die Gewohnheit.
+[modell] Ein unangenehmes Signal wirkt wie eine Bedrohung, und Ablenkung bringt sofortige Linderung: Es stört weniger, solange dich der Bildschirm, das Essen, die Arbeit oder eine Aufgabe beschäftigt. Die Erleichterung ist eine Belohnung, deshalb festigt sich die Gewohnheit.
 
 [modell] Der Preis des Kreislaufs ist, dass dabei die Information des Signals nicht genutzt wird. Das Signal von Rücken, Kopf oder Magen kann eine frühe Warnung vor Müdigkeit, Schlafmangel oder Überlastung sein; wenn du es unterdrückst, kommt es später lauter zurück.
 
@@ -37,9 +37,11 @@ Warum Ablenkung bei dir typisch ist, geht aus dem Fragebogen nicht hervor. Mehre
 
 [kutatás] Nach der Konsenskarte zur psychischen Gesundheit spielen Aufmerksamkeits-, Denk- und Gefühlsprozesse in der Interozeption getrennte Rollen (Khalsa et al., 2018), sodass auch hinter der Ablenkung mehrere Ursachen stehen können.
 
+[magyarázat] Anhaltspunkte für deine eigenen Gründe geben die obigen Möglichkeiten, nicht die Konsens-Übersicht: Hinter dem Ablenken können mehrere Gründe stehen, und sie können sich gegenseitig verstärken.
+
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter der Ablenkung steht oft das Bedürfnis nach Wirksamkeit und Kontrolle: Du willst funktionieren, nicht zusammenbrechen. Der Konflikt spannt sich zwischen zwei wahren Sätzen: „Im Moment kann ich nichts anderes tun“ und „mein Körper hätte auch etwas zu sagen“. Vielen fehlt die Erlaubnis, dass auch Ausruhen Arbeit sein kann.
+[magyarázat] Hinter der Ablenkung steht oft das Bedürfnis nach Wirksamkeit und Kontrolle: Du willst funktionieren, nicht zusammenbrechen. Der Konflikt spannt sich zwischen zwei wahren Sätzen: „Im Moment kann ich nichts anderes tun“ und „mein Körper hätte auch etwas zu sagen“. Vielen fehlt die Erlaubnis, dass auch Ausruhen Arbeit sein kann.
 
 ## Typische automatische Gedanken
 
@@ -59,11 +61,13 @@ Es zeigt sich vor allem bei Arbeit unter Termindruck, im Bereitschaftsdienst, ne
 
 ## Stärken und blinde Flecken
 
-*Stärke:* bei einem niedrigen Ablenkungswert Präsenz und früher Selbstschutz; bei hoher Ablenkungsneigung die Funktionsfähigkeit unter Stress und der Aufgabenfokus. *Blinder Fleck:* Ablenkung kann Information abschneiden, und gute Leistung kann Erschöpfung verdecken. Das Gefühl „mir fehlt nichts“ kann echt sein, aber auch das Ergebnis von Unterdrückung.
+[magyarázat] *Stärke:* bei einem niedrigen Ablenkungswert Präsenz und früher Selbstschutz; bei hoher Ablenkungsneigung die Funktionsfähigkeit unter Stress und der Aufgabenfokus. *Blinder Fleck:* Ablenkung kann Information abschneiden, und gute Leistung kann Erschöpfung verdecken. Das Gefühl „mir fehlt nichts“ kann echt sein, aber auch das Ergebnis von Unterdrückung.
 
 ## Abgrenzung
 
 **Ablenkung und Ruhe.** Ruhe ist eine bewusste Entscheidung, Ablenkung eine automatische Flucht vor dem Signal; der Unterschied ist, ob du dich danach besser oder schlechter fühlst. **Ablenkung und emotionale Vermeidung.** Emotionale Vermeidung messen andere Teile der DERS-Skalen (siehe ders.nonacc). **Ablenkung und Gefühllosigkeit.** Wer weniger fühlt, lenkt sich nicht unbedingt ab; die Subskala Bemerken hilft, beides zu trennen. **Ablenkung und Aufmerksamkeitsstörung.** Das Abgleiten des Fokus ist nicht dasselbe, wie sich absichtlich vom Signal abzuwenden.
+
+**Nicht-Ablenken und Nicht-Sorgen zusammen (maia2.not-worry).** Die beiden Subskalen fragen nach Verschiedenem: die eine, ob du die Aufmerksamkeit von einem unangenehmen Signal abwendest, die andere, ob es dich erschreckt oder beunruhigt. Hohes Nicht-Ablenken und hohes Nicht-Sorgen: Du bleibst ruhig beim Signal, die günstigste Kombination. Hohes Nicht-Ablenken, niedriges Nicht-Sorgen: Du beachtest das Signal, sorgst dich aber dabei, die Aufmerksamkeit kann dann eher Anspannung als Orientierung bringen. Niedriges Nicht-Ablenken, hohes Nicht-Sorgen: Du lenkst dich ab, hast aber keine Angst vor dem Signal; das Vermeiden der Aufmerksamkeit kann hier die Hauptbewältigung sein. Beides niedrig: Ablenken und Sorge treten zusammen auf, und die Unterstützung durch Ärztin, Arzt oder Psychologin kann besonders hilfreich sein. Diese Vierer-Lesart ist eine Orientierung, keine Einordnung.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -97,7 +101,9 @@ In der Nachtschicht ist Anikó so müde, dass sie jedes Signal mit Kaffee und Ha
 > „Was passiert, wenn du eine halbe Minute hinsiehst?“
 > „Vielleicht fange ich an zu weinen.“
 
-[modell] Die Ablenkung ist hier Schutz: Während der Schicht ist die Aufmerksamkeit bei den Patienten. Die Frage ist, ob nach der Schicht Platz für die eigenen Signale ist.
+[példa] Die Ablenkung ist hier Schutz: Während der Schicht ist die Aufmerksamkeit bei den Patienten. Die Frage ist, ob nach der Schicht Platz für die eigenen Signale ist.
+
+[kérdés] Wann könntest du am Ende des Tages fünf Minuten nur nachsehen, was dein Körper meldet?
 
 ### Tamás, 19, Student
 
@@ -107,7 +113,9 @@ In der Prüfungszeit lenkt sich Tamás mit Spielen und Energydrinks ab, wenn Ans
 > „Und in der Nacht vor der Prüfung?“
 > „Schlimmer. Mein Magen zieht sich zusammen.“
 
-[magyarázat] Tamás’ Ablenkung funktioniert ein paar Minuten, aber die sich aufstauende Anspannung kehrt zum schlimmsten Zeitpunkt zurück. Eine Schulberatung kann ihm helfen, vor den Prüfungen auch andere Möglichkeiten zu bekommen.
+[példa] Tamás’ Ablenkung funktioniert ein paar Minuten, aber die sich aufstauende Anspannung kehrt zum schlimmsten Zeitpunkt zurück. Eine Schulberatung kann ihm helfen, vor den Prüfungen auch andere Möglichkeiten zu bekommen.
+
+[kérdés] Was würdest du tun, wenn du beim ersten Zusammenziehen des Magens nicht weiterspielst, sondern eine Minute prüfst, was er melden will?
 
 **Was die drei Fälle gemeinsam haben.** Gábor lenkt sich wegen der Leistung ab, Anikó wegen der Fürsorge, Tamás wegen der Anspannung. Die Ablenkung dient drei verschiedenen Bedürfnissen.
 

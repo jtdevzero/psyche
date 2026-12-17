@@ -37,6 +37,8 @@ Eine mögliche Kette: Ein Problem oder Streit entsteht (auslösende Situation), 
 
 Die zehn Sätze verraten nichts über unseren Hintergrund; es können mehrere Wege gleichzeitig bestehen.
 
+[magyarázat] Auch das Temperament, also die angeborene Neigung, kann eine Rolle spielen, ebenso die gegenwärtigen Umstände: Eine stressige Zeit, eine neue Rolle oder ein konkurrenzbetontes Arbeitsumfeld kann den sachlichen, entschiedenen Stil vorübergehend verstärken, und der Wert spiegelt so auch die aktuelle Situation wider.
+
 [modell] Es kann sein, dass dich schon als kleines Kind eher die Frage „wie funktioniert das?“ interessiert hat als „was fühlt er oder sie?“. Es kann sein, dass in der Familie Fakten und Leistung zählten, das Aussprechen von Gefühlen weniger. Es kann sein, dass du in einem beruflichen Umfeld arbeitest, in dem Genauigkeit und Wettbewerb belohnt werden, und das hat den Zug verstärkt. Es kann auch ein Schutz sein: Wer sich verletzlich fühlte, lernte, dass Analyse sicherer ist als direktes Gefühl.
 
 [kutatás] Die meisten Daten zum Zusammenhang von Testosteron und Empathie betreffen den fetalen Hormonspiegel. Chapman und Kolleginnen und Kollegen fanden bei 193 Kindern (6–8 Jahre), dass das im Fruchtwasser gemessene fetale Testosteron negativ mit der Kinderversion des Empathy Quotient und mit dem Test „Reading the Mind in the Eyes“ korrelierte. Auf den Testosteronspiegel im Erwachsenenalter oder im Alltag bezieht sich das nicht, und der Fragebogen misst auch nichts davon.
@@ -45,13 +47,15 @@ Die zehn Sätze verraten nichts über unseren Hintergrund; es können mehrere We
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter den Direktor-Zügen steht oft der Wunsch nach Selbstständigkeit, Kompetenz und Anerkennung. Der innere Gegensatz klingt typischerweise so: „ich will genau und effizient sein“ gegen „ich will nah und warm sein“. Wer sich für das eine entscheidet, kann es zulasten des anderen tun.
+[magyarázat] Hinter den Direktor-Zügen steht oft der Wunsch nach Selbstständigkeit, Kompetenz und Anerkennung. Der innere Gegensatz klingt typischerweise so: „ich will genau und effizient sein“ gegen „ich will nah und warm sein“. Wer sich für das eine entscheidet, kann es zulasten des anderen tun.
 
 Ein weiterer Konflikt: zwischen Selbstständigkeit und Hilfesuchen. Wer alles selbst löst, sagt schwerer, dass er nicht zurechtkommt, und kann so einsamer sein, als er es möchte.
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
 Direktor-Ton: kurze Sätze, Fakten, Zahlen, „der Punkt ist, dass…“, „das funktioniert nicht“. Im Körper knappe Bewegungen, wenig Verzierung, ein gerader Blick; unter Spannung spannen sich Kiefer und Schultern an. Für die Zuhörenden wirkt das oft härter, als du es meinst.
+
+[magyarázat] Im Körper können knappe Bewegungen, wenig Schmuck und ein gerader Blick auftreten; unter Anspannung können sich Kiefer oder Schultern verspannen, doch das ist individuell verschieden. Für Zuhörende kann der Stil härter wirken, als du es meinst.
 
 ## Typische automatische Gedanken
 
@@ -65,7 +69,7 @@ Die ersten beiden zeigen Klarsicht an, die letzten beiden können auch eine Bots
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
-Die Direktor-Züge verstärken sich, wenn es eine Wettbewerbssituation, eine Frist, einen Fehler oder unsichere Führung gibt und eine schnelle, klar begründete Entscheidung nötig ist. Emotionaler Druck, lange Konsenssuche und unsichere Regeln lösen eher Ungeduld aus.
+[magyarázat] Die Direktor-Züge verstärken sich, wenn es eine Wettbewerbssituation, eine Frist, einen Fehler oder unsichere Führung gibt und eine schnelle, klar begründete Entscheidung nötig ist. Emotionaler Druck, lange Konsenssuche und unsichere Regeln lösen eher Ungeduld aus.
 
 [modell] Der Kreislauf: Sachliche Rede bringt schnelle Ergebnisse und festigt sich dadurch; währenddessen zieht sich das Gegenüber zurück oder verteidigt sich, und das siehst du beim nächsten Mal als „emotionale Last“, was einen noch sachlicheren Ton bringt. Die Beziehung entfernt sich, die Aufgabe läuft gut.
 
@@ -77,7 +81,7 @@ Die Direktor-Züge verstärken sich, wenn es eine Wettbewerbssituation, eine Fri
 
 **Familie.** Die Entschlossenheit als Elternteil kann nützlich sein, aber die Gefühlswelt eines Kindes kann mehr Zeit verlangen.
 
-**Arbeit.** Ingenieurwesen, Recht, Finanzen, Forschung, Führungsrollen: Hier sind Logik und Geradlinigkeit ein Wert. Konflikte können entstehen, wenn Teammitglieder eher Beziehung suchen als eine Lösung.
+[magyarázat] **Arbeit.** Ingenieurwesen, Recht, Finanzen, Forschung, Führungsrollen: Hier sind Logik und Geradlinigkeit ein Wert. Konflikte können entstehen, wenn Teammitglieder eher Beziehung suchen als eine Lösung.
 
 **Gesundheit und Körper.** Leistungs- und wettkampfartige Bewegung kann anziehen; es lohnt sich darauf zu achten, dass du Müdigkeit und Schmerz nicht als Schwäche ansiehst.
 
@@ -90,6 +94,8 @@ Die Direktor-Züge verstärken sich, wenn es eine Wettbewerbssituation, eine Fri
 ## Abgrenzung
 
 **Direktor-Zug und emotionale Unterdrückung.** Wer sich auf Fakten stützt, kann trotzdem sehr viel fühlen; bei jemandem, der unterdrückt, erreicht das Gefühl dagegen das Bewusstsein nicht. Die TAS-20 (Alexithymie) fragt das gesondert.
+
+**Lenkende Züge und die anderen drei Dimensionen.** Jeder Mensch hat alle vier Zuggruppen in einem gewissen Maß: neben der Lenkenden die Erkundende (fti.exp), die Aufbauende (fti.bld) und die Vermittelnde (fti.neg). Dein Profil ist die Kombination, nicht eine einzelne Zahl. Hoch Lenkend und hoch Vermittelnd kann zum Beispiel bedeuten, dass du sachlich und zugleich zugewandt bist; bei hoch Lenkend und niedrig Vermittelnd fällt der härtere Ton eher auf. Diese Lesarten sind Skizzen und beruhen nicht auf einem validierten Itemsatz.
 
 **Direktor-Zug und antisoziale Züge.** Entschlossenheit ist nicht dasselbe wie das Übergehen anderer. Der Fragebogen misst keinen Mangel an Empathie.
 

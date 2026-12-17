@@ -10,7 +10,7 @@
  "header.statusText": "Model-based short version · not an official item set · this local translation is not validated",
  "header.eyebrow": "IPIP-based 60-item version · built on the structure of the 30 facets of the NEO-PI-R (Johnson, 2014)",
  "header.title": "Your <em style=\"color:#60a5fa\">OCEAN profile</em>",
- "header.lead": "The Big Five model is the result of 60 years of consensus that personality traits can be described systematically along 5 basic dimensions. It is the best-validated personality model in psychology, and it holds across cultures.",
+ "header.lead": "The Big Five model rests on decades of research showing that personality traits can be described systematically along 5 basic dimensions. It is one of the most widely researched personality models; this short, locally translated version, however, is not validated.",
  "header.intro": "<p><strong>How to answer:</strong> You will read 60 statements. Rate each one on a 1–5 scale for how true it is of you. Do not answer for your \"ideal self\", answer for how you actually are right now.</p><p>1 = not true at all · 2 = rather not · 3 = neutral · 4 = rather yes · 5 = completely true. Some items are reverse-scored (the system handles that).</p>",
  "sections.0.title": "Part I — Neuroticism (emotional stability)",
  "sections.0.desc": "Anxiety · Anger · Depression · Self-Consciousness · Immoderation · Vulnerability. Low score = stable; high = reactive.",

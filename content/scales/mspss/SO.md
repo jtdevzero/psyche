@@ -24,7 +24,7 @@ updated: 2026-12-16
 
 A skálát Zimet és mtsai (1988) fejlesztették ki az észlelt társas támogatás három forrásának megkülönböztetésére. A jelentős másik alskála tételei a közelségről szólnak: elérhetőség, megosztás, vigasz és az érzések iránti figyelem. Egy későbbi vizsgálatban terhes nők, Európában élő serdülők és gyermekorvos-rezidensek adataival is megerősítették a háromalskálás szerkezetet, és a család és a jelentős másik alskála érvényességére különösen erős bizonyítékot találtak (Zimet és mtsai, 1990).
 
-A mérőszám az észlelést rögzíti, nem a ténylegesen kapott segítséget, és nem is a kapcsolat minőségét. Ha ugyanazt a személyt a „család” és a „jelentős másik” kérdéseknél is magad előtt látod, a két alskála pontszáma együtt mozoghat. Magyar nyelvű validálásról nem tudok, és az eredeti közleményből sávhatárt sem tudtam ellenőrizni, ezért az app nem sorol sávba.
+A mérőszám az észlelést rögzíti, nem a ténylegesen kapott segítséget, és nem is a kapcsolat minőségét. Ha ugyanazt a személyt a „család” és a „jelentős másik” kérdéseknél is magad előtt látod, a két alskála pontszáma együtt mozoghat. Magyar nyelvű validálásról nem tudunk, és az eredeti közleményből sávhatárt sem tudtunk ellenőrizni, ezért az app nem sorol sávba. Az alábbi „Alacsony, közepes és magas” szakasz csak leíró olvasat, nem sáv.
 
 ## Hogyan működik {d}
 
@@ -46,6 +46,8 @@ A mérőszám az észlelést rögzíti, nem a ténylegesen kapott segítséget, 
 
 Az alapszükséglet az, hogy legyen valaki, aki rád figyel, és akinek te is fontos vagy. A konfliktus sokszor ott van, hogy közel szeretnél engedni valakit, ugyanakkor tartasz tőle, hogy teher leszel, vagy a kérésed visszautasításba ütközik.
 
+[magyarázat] A „teherré válás” félelme gyakran így hangzik: „neki is megvan a baja”, „nem akarom, hogy aggódjon miattam”, „majd később, ha kevésbé lesz fontos”. Ilyenkor a kérés és a terhelés összemosódik. A kérés egy konkrét, kicsi, elutasítható dolog („van öt perced, hogy meghallgass?”), a terhelés az, ha a másiktól elvárod, hogy mindent megoldjon, és nem engedsz teret a nemnek. A kérésre a másik igent és nemet is mondhat, és mindkettő információ; a terhelés félelme sokszor azt a lehetőséget veszi el tőled és tőle, hogy ez kiderüljön.
+
 ## Tipikus automatikus gondolatok
 
 - „Nem akarom megterhelni vele.”
@@ -61,9 +63,11 @@ Estéken, hétvégéken, betegség idején, kudarc után és nagy öröm pillana
 
 **Párkapcsolat:** a jelentős másik nem kell, hogy párkapcsolati partner legyen, de gyakran az. **Barátság:** egy bizalmas barát betöltheti ezt a szerepet. **Munka:** egy mentor vagy kolléga is lehet olyan személy, aki az érzéseidre is figyel. **Család:** a családtag is jelentős másik lehet, de az MSPSS külön kérdezi a családot.
 
+Egyes élethelyzetekben a „különleges ember” kérdése másképp hangzik. *Özvegység:* ha éppen ő hiányzik, akire a tételek vonatkoznának, az alacsony szám a gyász része lehet, nem a kapcsolati képességed jele. *Költözés vagy kivándorlás:* a régi ember messze van, az újat még építeni kell; ez időbe telik. *Új szülők:* a gyerek érkezése után az addigi támasz ideje és figyelme átrendeződhet, és a párod lehet egyszerre a támaszod és az, akivel te is osztozol a terheken. *Idős kor:* a kortársak egyre fogynak, ezért érdemes tudatosan fiatalabb kapcsolatokat is ápolni. *Online kapcsolatok:* egy távoli, csak üzenetben létező ember is lehet jelentős másik, ha tényleg figyel rád; a kérdés itt is az, hogy neked számít-e.
+
 ## Erősségek és vakfoltok
 
-Ha a pontszámod magas, van egy ember, akire kiemelten számíthatsz, és ez erőforrás lehet nehéz időkben. A vakfolt az, hogy minden támaszt egy emberre építeni kockázatos: ha az ő élethelyzete változik, a támogatásod is megingathat. Alacsony pontszámnál az erősség lehet a függetlenség és az önállóság; a vakfolt a magány csendes vállalása.
+Ha a pontszámod magas, van egy ember, akire kiemelten számíthatsz, és ez erőforrás lehet nehéz időkben. A vakfolt az, hogy minden támaszt egy emberre építeni kockázatos: ha az ő élethelyzete változik, a támogatásod is megingathat. Alacsony pontszámnál lehet, hogy megszoktad az önállóságot, de ez nem mindig választás: könnyen előfordulhat, hogy a függetlenség mögött kimondatlan magány áll. A vakfolt a magány csendes vállalása.
 
 ## Megkülönböztetés
 
@@ -71,7 +75,7 @@ Ha a pontszámod magas, van egy ember, akire kiemelten számíthatsz, és ez er�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi három leírás a lehetséges 1–7 tartomány harmadain alapul. Ez az app saját tájékozódó beosztása, nem publikált határérték.
+Ez leíró olvasat, nem sáv, és az app nem is sorolja be az eredményedet. A három leírás a lehetséges 1–7 tartomány harmadain alapul (hozzávetőleg 1–3, 3–5, 5–7). Ez saját tájékozódó beosztás, nem publikált határérték.
 
 **Alacsonyabb átlag:** most nem érzed, hogy lenne egy igazán közeli, számíthatónak érzett ember. Ez nem ítélet, csak információ a kapcsolataidról. **Közepes átlag:** van valaki, de nem minden helyzetben érzed biztosnak. **Magasabb átlag:** van egy ember, akire úgy érzed, hogy bajban is számíthatsz. A pontszám önmagában azt nem mondja meg, mennyire kölcsönös ez.
 
@@ -106,31 +110,43 @@ Katalin átlaga 3,5. A férje halála után a gyerekei rendszeresen hívják, de
 
 [kérdés] Kinek tudnád elmondani, hogy nem a segítség mennyisége, hanem a megértés hiányzik?
 
+Ha a gyász és a magány hónapok után sem enyhül, az alvásodat, az étkezésedet vagy a mindennapi teendőidet rontja, vagy egyre inkább elhúzódsz az emberektől, érdemes háziorvoshoz vagy pszichológushoz fordulni. A tartós, életvitelt zavaró gyász segítséget érdemel, és a segítségkérés nem azt jelenti, hogy nem jól gyászolsz.
+
 ## Kommunikációs példák
 
 - Valakinek, aki fontos: „Szeretnék elmondani valamit, és fontos lenne, hogy te hallgass meg.”
 - Magadnak: „Az, hogy kérek, nem ugyanaz, mint hogy terhelek.”
 - Ha a másik megoldani próbál: „Ezúttal elég, ha végighallgatsz.”
+- Ha konkrétan kérnél: „Szombaton elkísérnél a rendelőbe? Hozzád bátran fordulok, ha nem tudsz, megértem.”
+- Ha megköszönnéd: „Jólesett, hogy ma végighallgattál. Ez sokat segített nekem.”
 
 ## Gyakorlatok
 
-Ha egy feladat közben fájdalmas emlék tör fel, tedd le, és beszélj valakivel.
+Ha egy feladat közben fájdalmas emlék tör fel, tedd le, és beszélj valakivel. Az MSPSS az észlelt támogatást méri, nem a biztonságot: ha az a személy, akire gondolsz, kontrolláló vagy bántó, ne kezdd a gyakorlatokat vele; keress bizalmas embert vagy szakembert.
 
 ### 1. A négy mondat
 
 *Cél:* felismerni, kire gondolsz az egyes állításoknál. *Időigény:* tíz perc. Írd le a négy állítást, és mindegyik mellé azt a személyt, akire gondolsz. Ha mindegyiknél más név áll, az is információ.
 
+*Vigyázz:* ne ítéld meg a nevek alapján a kapcsolataidat.
+
 ### 2. Egy kicsi kérés
 
 *Cél:* a kérés megtapasztalása. *Időigény:* öt perc. Válassz valakit, és kérj tőle valami aprót, amiben szívesen segít, például egy tanácsot, egy hívást vagy egy sétát.
+
+*Vigyázz:* ha a válasz nem, az nem ítélet rólad; kérj valaki mást.
 
 ### 3. Közös ritmus
 
 *Cél:* a hétköznapi közelség erősítése. *Idő:* hetente egyszer. Állapodj meg valakivel egy rendszeres időpontról, amikor semmi különös dolgotok nincs, csak együtt vagytok.
 
+*Vigyázz:* ne tegyél be a ritmusba olyat, ami már most teher; kicsiről indulj.
+
 ### 4. Kölcsönösség
 
-*Mire jó:* a támogatás kétirányú természetének észrevételére. *Mennyi:* tíz perc. Írd le, kinek vagy te a támasza, és mit adsz neki.
+*Cél:* a támogatás kétirányú természetének észrevétele. *Időigény:* tíz perc. Írd le, kinek vagy te a támasza, és mit adsz neki.
+
+*Vigyázz:* ne számolj el, ki mennyit adott; csak vedd észre, mi van.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -140,4 +156,4 @@ Ha a közeli ember hiánya már a mindennapjaidat is nehezíti, eltűnik az érd
 
 [kutatás] Az MSPSS alapközleménye Zimet és mtsai (1988) munkája; a háromalskálás szerkezetet több mintán megerősítették (Zimet és mtsai, 1990; Dahlem és mtsai, 1991). Az észlelt és a kapott támogatás megkülönböztetését Uchino (2009), a mechanizmus alternatív magyarázatát Lakey és Orehek (2011) tárgyalja; a támogatás forrásainak életszakaszok szerinti szerepéről Gariépy és mtsai (2016) áttekintése szól. A tételek angol szövegét és az alskála-besorolást Goulart és mtsai (2026) 1. táblázata adja, a válaszfokozatokat Hayat és mtsai (2026).
 
-Nem ellenőriztem: a magyar fordítás érvényességét, az eredeti közlemény teljes szövegét (a tételeket nyílt hozzáférésű másodforrásból vetettem össze) és a sávhatárokat. Az eredmény nem diagnózis.
+Nem ellenőriztük: a magyar fordítás érvényességét, az eredeti közlemény teljes szövegét (a tételeket nyílt hozzáférésű másodforrásból vetettük össze) és a sávhatárokat. A 2026-os két másodforrás (Goulart és mtsai; Hayat és mtsai) valós, PubMed Central-ben indexelt közlemény; témájuk (zambiai fiatal munkavállalók, demenciával élőket gondozók) eltér a magyar olvasóétól, ezért csak a tételszöveg és a válaszfokozat egyeztetéséhez használtuk. Az eredmény nem diagnózis.

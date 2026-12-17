@@ -19,13 +19,15 @@ Alle vier Items beziehen sich auf das Erleben von Zwang und Druck, nicht darauf,
 
 Wichtig ist, dass die Skala nicht sagt, ob du tatsächlich gezwungen wirst. Das Erleben kann zutreffend sein, aber auch verzerrt: Wer alte Erwartungen in sich trägt, kann Zwang spüren, selbst wenn die Umgebung sie längst losgelassen hat. Auch wir prüfen nicht, wer recht hat.
 
-Vier Aussagen sind wenig: Schon eine einzige dichte Woche kann den Mittelwert anheben. Die drei Bereiche (unter 2,5, 2,5–3,4, ab 3,5) sind unsere eigene Festlegung, ein veröffentlichter Wert steht nicht dahinter. Eine Validierung der ungarischen Fassung habe ich nicht gefunden.
+Vier Aussagen sind wenig: Schon eine einzige dichte Woche kann den Mittelwert anheben. Die drei Bereiche (unter 2,5, 2,5–3,49, ab 3,5) sind unsere eigene Festlegung, ein veröffentlichter Wert steht nicht dahinter. Eine Validierung der ungarischen Fassung habe ich nicht gefunden. Die Originalskala wurde von Chen und Kolleginnen und Kollegen (2015) anhand von Daten aus vier Kulturen beschrieben; den Text dieser Arbeit konnten wir nicht öffnen, deshalb zitieren wir keine Einzelheiten, und „validiert“ bezieht sich nur auf die Originalfassung, nicht auf die lokale Übersetzung.
+
+[példa] Die vier Items in der lokalen Übersetzung: „Bei den meisten Dingen, die ich tue, habe ich das Gefühl, dass ich muss.“ · „Ich habe das Gefühl, zu vielem gezwungen zu werden, was ich von mir aus nicht wählen würde.“ · „Ich spüre Druck, zu viel zu tun.“ · „Mein Alltag fühlt sich wie eine Kette von Pflichten an.“ Die Erfüllung (AS) wird von vier anderen Items gemessen und ist eine eigene Skala. Lies beide getrennt: AS und AF können beide hoch sein, etwa wenn du deine Arbeit frei gestalten kannst und trotzdem unter dem Gewicht des Übernommenen Druck spürst. Ein Wert hebt den anderen nicht auf.
 
 ## Wie es funktioniert {d}
 
-Der Kreislauf kann dir bekannt vorkommen. Etwas wird zur Pflicht, weil eine äußere Regel, eine Belohnung, Scham oder Angst es antreibt, und die Frage, was du willst, tritt in den Hintergrund. Die Tätigkeit ist nicht unbedingt schwerer, aber sie ist schwerer auszuhalten. Auch das Abschalten wird oft zur Pflicht („ich muss mich ausruhen“), sodass sogar die Pause wie eine Aufgabe wirkt.
+[modell] Der Kreislauf kann dir bekannt vorkommen. Etwas wird zur Pflicht, weil eine äußere Regel, eine Belohnung, Scham oder Angst es antreibt, und die Frage, was du willst, tritt in den Hintergrund. Die Tätigkeit ist nicht unbedingt schwerer, aber sie ist schwerer auszuhalten. Auch das Abschalten wird oft zur Pflicht („ich muss mich ausruhen“), sodass sogar die Pause wie eine Aufgabe wirkt.
 
-Die Reaktion kann unterschiedlich ausfallen: Gehorsam (du machst es, bist aber innerlich unzufrieden), Rebellion (du leistest absichtlich Widerstand) oder Verwischen (du schiebst es auf und verlierst den Faden). Jede Form hat ihren Preis, und aus jeder kann ein Kreislauf werden, in dem sich sogar der Widerstand wie Zwang anfühlt.
+[magyarázat] Die Reaktion kann unterschiedlich ausfallen: Gehorsam (du machst es, bist aber innerlich unzufrieden), Rebellion (du leistest absichtlich Widerstand) oder Verwischen (du schiebst es auf und verlierst den Faden). Jede Form hat ihren Preis, und aus jeder kann ein Kreislauf werden, in dem sich sogar der Widerstand wie Zwang anfühlt.
 
 [kutatás] Pietrek und Kolleginnen und Kollegen (2022) verglichen 115 depressive und 201 nicht depressive Erwachsene im Hinblick auf die Grundbedürfnisse. Die depressiven Teilnehmenden beschrieben in allen drei Bereichen mehr Frustration und weniger Erfüllung. Bei Verbundenheit und Kompetenz war der Unterschied auf der Seite der Frustration größer; zur Autonomie sagt die Zusammenfassung nichts Gesondertes.
 
@@ -40,6 +42,8 @@ Die Reaktion kann unterschiedlich ausfallen: Gehorsam (du machst es, bist aber i
 Aus dem Fragebogen lässt sich nicht erkennen, warum dieser Druck bei dir stark oder schwach ist. Das Folgende sind Möglichkeiten, keine davon behaupten wir als sicher.
 
 [modell] Ein Weg ist ein strenges oder kontrollierendes Umfeld: Wo es viele Regeln, wenig Erklärung und Strafen für Fehler gab, kann sich leicht entwickeln, dass jede Bitte wie ein Befehl wirkt. Das kann zu Hause gewesen sein, in der Schule, im Sportstudio oder später am Arbeitsplatz.
+
+[kutatás] Die Metaanalyse von Slemp und Kolleginnen und Kollegen (2024) umfasste 4561 Effektstärken: In Umfeldern, in denen andere die drei Grundbedürfnisse unterstützten, war die Erfüllung deutlich höher und die Frustration deutlich niedriger. Das ist ein Zusammenhang; er sagt nicht, was den Druck bei dir geprägt hat.
 
 [modell] Der zweite ist die verinnerlichte Erwartung: Die äußere Regel wird zur inneren („ich sollte“, „das darf ich mir nicht erlauben“), und selbst wenn die zwingende Person verschwindet, bleibt der Druck.
 
@@ -83,13 +87,15 @@ Auch die Flucht kann zum Kreislauf werden: Wenn sich Widerstand oder Aufschieben
 
 ## Stärken und blinde Flecken
 
-*Stärken eines hohen Werts.* Du bemerkst den Druck, der auf dich gelegt wird, schnell, und das kann Grenzen sichtbar machen. Oft bist du ein verlässlicher, gewissenhafter Mensch.
+[magyarázat] Das Folgende sind Vermutungen; die Skala misst sie nicht, vergleiche sie also mit deiner eigenen Erfahrung.
+
+*Stärken eines hohen Werts.* Du bemerkst den Druck, der auf dich gelegt wird, schnell, und das kann dir helfen, Grenzen zu setzen.
 
 *Blinde Flecken eines hohen Werts.* Die Anspannung kann sich verallgemeinern: Du hältst auch Situationen für Zwang, die es nicht sind. Und der Widerstand arbeitet manchmal gegen deine eigenen Interessen.
 
 *Stärken eines niedrigen Werts.* Du gehst flexibel mit Erwartungen um, die Aufgaben erdrücken dich nicht.
 
-*Blinde Flecken eines niedrigen Werts.* Eine sich langsam ansammelnde Last bemerkst du vielleicht spät, oder du misst dich an einem strengen Maßstab.
+*Blinde Flecken eines niedrigen Werts.* Eine sich langsam ansammelnde Last bemerkst du vielleicht spät, oder du beurteilst dich streng und räumst weniger Druck ein, als du tatsächlich spürst.
 
 ## Abgrenzung
 
@@ -173,7 +179,7 @@ Worauf du achten kannst: Bei Ilona muss nicht die Sichtweise geändert werden, s
 
 ## Übungen
 
-Vier eigenständige Versuche. Wenn sie starke Anspannung oder Überflutung auslösen, hör auf und wende dich an jemanden.
+Fünf eigenständige Versuche. Wenn sie starke Anspannung oder Überflutung auslösen, hör auf und wende dich an jemanden.
 
 ### 1. „Ich muss“-Tagebuch
 
@@ -206,6 +212,14 @@ Beantworte bei einer Aufgabe: „Ich mache das, weil ...“. Wenn der Grund dein
 Halte dir eine Stunde frei, die für nichts verpflichtend ist.
 
 *Gib acht:* Wenn auch das zur Pflicht wird, bemerke es.
+
+### 5. Aus Pflicht wählen
+
+*Ziel:* den Sinn einer bleibenden Pflicht finden. *Dauer:* eine Woche, täglich zwei Minuten.
+
+Wähle eine Pflicht, die du nicht lassen kannst, und schreib auf, welcher Wert dahintersteht (zum Beispiel Fürsorge, Verlässlichkeit, Sicherheit). Formuliere um: „Ich tue das, weil mir wichtig ist, dass ...“ Frag dich dann: Was davon kann ich auf meine Weise, in meinem Rhythmus oder in meiner Reihenfolge tun?
+
+*Gib acht:* Wenn du keinen Wert dahinter findest, ist auch das eine Information; zwinge keine Bedeutung hinein.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

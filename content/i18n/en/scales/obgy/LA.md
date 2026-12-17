@@ -19,7 +19,14 @@ title: Visibility and recognition (Practical self-confidence)
 
 The four items cover three different things: accepting praise, tolerating public attention, and attributing success. These may be related, but they are not identical: someone gladly steps onto a stage, yet attributes the success to luck. This average can hide such differences. The questionnaire is not validated, it has no norm data, and I did not find a validation of the Hungarian version; one item moves the average by 0.25 points.
 
+- Accepting praise (item 1): accepting praise.
+- Staying in the background, reversed (item 2): tolerating public attention.
+- What I am good at (item 3): accepting praise and saying aloud your own merit.
+- Luck, reversed (item 4): attributing success.
+
 It does not measure the "impostor phenomenon"; separate, studied questionnaires exist for that. It does not show whether you are actually good at what you are recognized for, nor whether withdrawing into the background is your decision or a compulsion. The band boundaries (about 2.8 and 3.8) are local conventions.
+
+It does not measure the “impostor phenomenon”; separate, studied questionnaires exist for that. However, deflecting praise and attributing success to luck is a pattern close to the impostor experience, so the chapter refers to impostor research as a neighbouring field, not as results produced for these four items. It does not show whether you are really good at what you are recognised for, nor whether staying in the background is your own decision or a constraint. The band limits (2.8 and 3.8) are local conventions.
 
 ## How it works {d}
 
@@ -38,6 +45,8 @@ The number does not show why attention became awkward in your case either. Four 
 [modell] The first is the modesty norm: if around you "showing off" was bad news, accepting praise may have become awkward. The second is conditional recognition: someone who learned that praise requires achievement may hear a new yardstick in praise. The third is earlier unpleasant attention: the humiliation after mockery or being singled out may link visibility with danger. The fourth is environmental difference: if you belong to a group different from others (for example because of background, sex or age), attention may mean more.
 
 [kutatás] In 2017 Patzak and colleagues surveyed 459 high-achieving first-year university students online (315 women). A higher impostor phenomenon score went together with lower self-compassion, and self-compassion mediated the relationship between gender roles and the impostor experience. [magyarázat] This is a cross-sectional study, so no causal claim can be made, and it concerns university students.
+
+[kutatás] Bernard and colleagues surveyed 157 African American university students at two time points. According to the study, experiences of racial discrimination predicted higher later impostor levels. [magyarázat] This is an American student sample and concerns the impostor experience, not this scale; it shows that minority status and discrimination can also shape how attention and recognition are experienced. It cannot be transferred one-to-one to Hungarian conditions.
 
 ## Unmet needs and inner conflict
 
@@ -167,23 +176,25 @@ Four trials follow. If strong anxiety, shame or panic hits you, slow down and ta
 
 ### 1. Thank you, and that's it
 
-*Goal:* accepting praise. *Time:* two weeks.
-In response to praise, say only this: "Thank you." Note what you felt.
+*Goal:* accepting praise. *Time:* two weeks. In response to praise, say only this: "Thank you." Note what you felt.
+
+*Take care:* if praise brings up a painful memory, stop and talk to someone about it.
 
 ### 2. The record of success
 
-*Goal:* making your own merit visible. *Time frame:* four weeks, one entry a week.
-Write down a success in a way that includes your role.
+*Goal:* making your own merit visible. *Time frame:* four weeks, one entry a week. Write down a success in a way that includes your role.
+
+*Take care:* do not overestimate yourself; write down only the steps you actually took.
 
 ### 3. One sentence about myself
 
-*Goal:* saying "what I am good at." *Time:* one week.
-Write down one sentence, then say it to someone trustworthy.
+*Goal:* saying "what I am good at." *Time:* one week. Write down one sentence, then say it to someone trustworthy.
+
+*Take care:* if this feels like too much, start smaller, or it is enough just to write it down.
 
 ### 4. Small visibility
 
-*Goal:* tolerating attention. *Time:* three weeks.
-Speak up at a meeting, or share something you made.
+*Goal:* tolerating attention. *Time:* three weeks. Speak up at a meeting, or share something you made.
 
 *Be careful:* do not start with the hardest setting.
 

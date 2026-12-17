@@ -15,7 +15,7 @@ title: Love Maps (Gottman map, knowing your partner's inner world)
 
 ## What the scale measures, and what it does not {d}
 
-The five items ask about three things: how well you know your partner's current sources of stress and social circle (their closest friends), their plans for the future, their leisure habits, and how much you ask about their inner world. The last item is behavior, the first four are knowledge, so the score measures a mix of what you know and whether you update it regularly.
+The five items ask about four things: how well you know your partner's current sources of stress and social circle (their closest friends), their plans and dreams for the future, their leisure habits, and how much you ask about their inner world. The last item is behavior, the first four are knowledge, so the score measures a mix of what you know and whether you update it regularly.
 
 The score reflects your own conviction. It does not check whether your answers are actually true of your partner. Someone may confidently believe they know the other person while their knowledge is out of date; another may rate more modestly than what they really know. The items were written on the elements of the model; this is not an instrument of the Gottman Institute, and I know nothing about psychometric testing of our set. Five items are a thin basis, and a single answer moves the average by a whole point.
 
@@ -27,7 +27,7 @@ The logic of the model is simple: someone who knows the other person's inner wor
 
 The map can be expanded in two ways. One is asking directly ("what is the hardest thing right now?"), the other is attention in everyday life: what they said on the phone, what they told you on the way home. Both take time, and both signal curiosity about the other person.
 
-[kutatás] In a 2000 longitudinal study, 95 newlywed couples talked about their shared story in an interview (Carrère et al.). The analysis brought out a latent factor called "perceived marital bond," and according to the report the discriminant analysis separated the relationships that would last from those that would break up with 87.4% accuracy at the first follow-up point.
+[kutatás] In a 2000 longitudinal study, 95 newlywed couples talked about their shared story in an interview (Carrère et al.). The analysis brought out a latent factor called "perceived marital bond," and according to the report the discriminant analysis separated the relationships that would last from those that would break up with 87.4% accuracy at the second data collection point and 81% at the third.
 
 [magyarázat] The interview did not measure the love map but how couples talk about their shared story, so the association is indirect. The sample was made up of newlywed American couples; the result cannot be applied one to one to your situation.
 
@@ -64,11 +64,11 @@ The map becoming outdated often shows after big changes: a new job, the birth of
 
 [modell] The cycle: few new questions → little new information → the picture of your partner becomes an "old film" → conversation gets duller → even fewer questions. In the reverse cycle, one new question opens another story, and that gives rise to further questions.
 
-[kutatás] According to Driver and Gottman's 2004 study of the dinner-time period, everyday playfulness and enthusiasm predicted the positive features of the argument. Refreshing the love map can happen in such everyday moments.
+[kutatás] According to Driver and Gottman's 2004 study of the dinner-time period, everyday playfulness and enthusiasm predicted the positive features of the argument. Refreshing the love map can happen in such everyday moments. Gable et al. (2006) studied 79 dating couples: two months later, responses to discussions of positive events were more closely related to relationship well-being and break-up than responses to negative events. Being present for good news may thus be part of the map: you can ask not only about worries but about joys too.
 
 ## Areas of life
 
-**Partnership.** The map is most direct here: do you know the current stress, the wishes, the recent events.
+**Partnership.** The map is most direct here: do you know the current stress, the wishes, the recent events. "Your partner" can mean a relationship of any gender and form (same-sex, non-traditional or long-distance too): the questions work the same way. For the cited studies I do not always know whether their samples included such couples.
 
 **Family.** In a period with small children the map is about the children: when did you last ask what is on your partner's mind?
 
@@ -78,7 +78,7 @@ The map becoming outdated often shows after big changes: a new job, the birth of
 
 **Health.** In illness, knowing the other person's fears and wishes is especially important.
 
-**Long marriage.** According to the research, in the Levenson study of 156 marriages, older couples named more sources of joy (Levenson et al. 1993), so the map can grow richer in older age too.
+**Long marriage.** [kutatás] In the work of Levenson et al. (1993) on 156 marriages, older couples showed less potential for conflict and more sources of pleasure than middle-aged ones. [magyarázat] This does not prove it, but it leaves room for the map to grow richer in older age too.
 
 ## Strengths and blind spots
 
@@ -88,7 +88,7 @@ The map becoming outdated often shows after big changes: a new job, the birth of
 
 *Strengths of a low average.* There is something to discover, and a fresh start can be exciting. If you are curious, few things open a person up as much.
 
-*Blind spots of a low average.* The absence of a map does not mean you do not love the other person. But if neither half of the relationship is interested, over time it may lead to drifting apart.
+[magyarázat] *Blind spots of a low average.* The absence of a map does not mean you do not love the other person. But if neither half of the relationship is interested, it may be linked to gradual drifting apart.
 
 ## Distinctions
 
@@ -102,11 +102,13 @@ The map becoming outdated often shows after big changes: a new job, the birth of
 
 **Self-description and reality.** We do not know whether confident answers are actually accurate.
 
+[magyarázat] **Reading the five items separately.** Four items ask about knowledge, one about behavior. If only the asking item is low, your map may be accurate but the updating has lapsed: start with one small regular question. If the knowledge items are low but the asking item is high, the curiosity is there and the information is still missing, which can improve quickly. If all five are low, it is worth starting with a single area (for example sources of stress).
+
 ## Low, medium, and high scores {d}
 
 The three ranges of the average (below 2.5, between 2.5 and 3.4, and 3.5 or higher) were set by the developers for convenience; do not regard them as official values.
 
-**Low (below 2.5).** You have little fresh knowledge of your partner's inner world, or you rarely ask about it. Over the longer term this may lead to drifting apart, but it can be quickly improved.
+**Low (below 2.5).** You have little fresh knowledge of your partner's inner world, or you rarely ask about it. [magyarázat] This may contribute to distance, but it can be quickly improved.
 
 **Medium (2.5–3.4).** You know some areas and not others. See which item gave a lower score, and start asking from there.
 
@@ -155,7 +157,7 @@ Mariann's husband, Béla, has retired and has changed. Mariann's average is ther
 > "What do you enjoy doing these days?"
 > "Nothing. I feel I'm not needed."
 
-It is then that Mariann understands that Béla's sense of lack is deeper than she believed.
+It is then that Mariann understands that Béla's sense of lack is deeper than she believed. If Béla's low mood has lasted for weeks and his enjoyment, sleep or appetite have changed too, it is worth him speaking to a doctor or a psychologist; and Mariann can look for support on 116-123.
 
 What is worth observing? The change of life stage redraws the map as well.
 
@@ -207,12 +209,31 @@ Imagine your partner's day, then ask whether it was like that.
 
 *Watch out:* do not take it as an insult if you were wrong.
 
+### 5. Map questions
+
+*Goal:* open questions that cannot be answered with yes or no. *Time:* one or two questions at a time.
+
+- What is weighing on you most these days?
+- Whom do you count on when you have a hard day?
+- What do you still want to try in life?
+- What was the best moment of the last few weeks?
+- What recharges you, and what drains you?
+- Which relationship or friend do you miss right now?
+- What do you wish I understood better about you?
+- What would be your ideal free afternoon?
+- What do you fear about the future that you have not said yet?
+- What would help to make this week easier?
+
+*Watch out:* one or two questions an evening are enough; if the other person does not want to answer, let it go.
+
 ## When is it worth seeking help?
 
 If you have been living like strangers next to each other for months, or every question turns into a quarrel, a couples or family therapist can help you start talking again. If "asking" slips into monitoring, tracking, or threatening, that is no longer interest but a situation that calls for professional and safety help. In emotional crisis you can call 116-123 (Lelki Elsősegély, Hungary), in danger to life 112. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## Literature and limitations {d}
 
-[kutatás] What the chapter builds on: the interview-based relationship bond (Carrère 2000), the link between dinner-time and the argument (Driver 2004), presence with good news (Gable 2006), older marriages (Levenson 1993), and the methodological debate on the Gottman model (DeKay 2002). I found no controlled publication that directly tests the love map concept: the concept comes from Gottman's clinical model.
+[kutatás] What the chapter builds on: the interview-based relationship bond (Carrère 2000), the link between dinner-time and the argument (Driver 2004), presence with good news (Gable 2006), older marriages (Levenson 1993), and the exploratory analysis by Gottman and Levenson (2002), which fitted a model post hoc to 14-year follow-up data. I found no controlled publication that directly tests the love map concept: the concept comes from Gottman's clinical model.
+
+[magyarázat] The reception of the Gottman model is not unanimous. According to its abstract, the 2002 analysis mentioned above was built on the 21 couples (of 79) who divorced over time, so it was a post hoc model, not a pre-registered prediction. The accuracy of "who will stay together" claims is therefore not the same as that of a prediction fixed in advance, and the love map is a clinical concept, not a measured construct.
 
 Where the chapter's knowledge ends: it is five items, with no measurement study, and self-report does not show how accurate your map is. It gives no diagnosis. If it is urgent: 112; if you need emotional support: 116-123 (Hungary).

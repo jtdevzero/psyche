@@ -110,7 +110,7 @@ Der Wert ist keine Note für deine Beziehung, sondern eine Momentaufnahme deiner
 
 ## Fallbeispiele
 
-Márk, Katalin und Dóra sind erfundene Figuren. In drei verschiedenen Beziehungssituationen zeigen sie die Verwendung der Subskala.
+Márk, Katalin, Dóra und Anna sind erfundene Figuren. In vier verschiedenen Beziehungssituationen zeigen sie, wie die Subskala verwendet wird.
 
 ### Márk, 33, Pfleger
 
@@ -160,7 +160,22 @@ Beachte: Entfernung verlangt eine andere Form, schließt aber Zufriedenheit nich
 
 [kérdés] Welche kleine Geste hält die Beziehung am Leben, wenn ihr nicht zusammen seid?
 
-**Gemeinsamer Faden.** Bei Márk steht der Schichtplan, bei Katalin das unausgesprochene Bedürfnis, bei Dóra die Entfernung im Hintergrund, und in allen drei Fällen ist gemeinsames Planen oder ein Gespräch der erste Schritt.
+### Anna, 36, Lehrerin
+
+Anna lebt seit acht Jahren mit ihrer Partnerin Eszter zusammen. Sie ergreift immer die Initiative, was zunehmend zur Last wird. Eszter wusste nicht, dass das sie stört.
+
+[példa] Bei Anna kommt der niedrige Wert auf der Partner-Subskala aus der unausgesprochenen Gewohnheit des Initiierens, nicht aus der Qualität der Beziehung.
+
+> „Ich warte darauf, dass auch du einen Schritt machst.“
+> „Ich dachte, so ist es dir recht. Sag mir, wann du es möchtest.“
+
+Einmal pro Woche schlagen sie abwechselnd etwas vor.
+
+Worauf du achten kannst: Das Muster hängt nicht vom Geschlecht des Paares ab: Es entsteht dort, wo eine Person initiiert und die andere wartet.
+
+[kérdés] Was würdest du gern anstoßen, wenn du sicher wüsstest, dass die andere Person auch darauf wartet?
+
+**Roter Faden.** Bei Márk liegt der Schichtplan, bei Katalin das unausgesprochene Bedürfnis, bei Dóra die Entfernung, bei Anna die Einseitigkeit des Initiierens im Hintergrund, und in jedem Fall ist gemeinsames Planen oder Gespräch der erste Schritt.
 
 ## Beispiele für die Kommunikation
 

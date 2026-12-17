@@ -7,7 +7,7 @@ title: Selbsttranszendenz (übergeordnete Wertdimension)
 
 [példa] Im Bus lässt jemand seine Tasche fallen, und der Inhalt rollt in alle Richtungen. Ein paar Leute schauen weg, du bückst dich schon. Ein andermal ertappst du dich dagegen dabei, dass wegen der Sorgen anderer keine Zeit für deine eigenen bleibt, und halb gekränkt, halb müde fragst du: Wer achtet auf mich?
 
-[modell] Schwartz' Werttheorie baut die Selbsttranszendenz aus zwei Werten auf: dem Wohlwollen (das Wohlergehen der Menschen in deiner Nähe) und dem Universalismus (das Wohlergehen aller Menschen und der Natur, Gleichheit, Verständnis). Diese Dimension steht der Selbststärkung gegenüber, die auf den eigenen Status und Erfolg achtet. Das Ergebnis verrät nicht, wie gut du als Mensch bist: Es zeigt nur, wo die Fürsorge für andere und für die Welt in deiner eigenen Wertrangfolge steht, gemessen am Durchschnitt. Es ist eine Momentaufnahme; dein tatsächliches Verhalten zeigt sie nicht, und auch nicht, wie viele Stunden Kraft dir für Fürsorge bleiben.
+[modell] Schwartz' Werttheorie baut die Selbsttranszendenz aus zwei Werten auf: Wohlwollen (das Wohl der nahen Menschen) und Universalismus (das Wohl aller Menschen und der Natur, Gleichheit, Verständnis). Diese Dimension steht der Selbststärkung gegenüber, die auf den eigenen Status und Erfolg achtet. Das Ergebnis verrät nicht, wie gut du als Mensch bist: nur, wo die Sorge um andere und die Welt in deiner eigenen Wertrangfolge steht, gemessen am Mittel deiner eigenen Antworten (nicht am Bevölkerungsmittel). Es ist eine Momentaufnahme; dein tatsächliches Verhalten zeigt es nicht, und auch nicht, wie viele Stunden Energie dir für Fürsorge bleiben.
 
 [kérdés] Auf wessen Wohlergehen zu verzichten fällt dir schwer?
 
@@ -15,9 +15,9 @@ title: Selbsttranszendenz (übergeordnete Wertdimension)
 
 Die Dimension wird aus fünf PVQ-21-Aussagen berechnet. Zwei sind der Inhalt des Wohlwollens: den Menschen um dich herum helfen und den Freunden treu sein. Drei gehören zum Universalismus: Alle sollen gleich behandelt werden, es lohnt sich, auch Menschen anzuhören, die anders sind als du, und man muss auf die Natur achten. Bei jeder Aussage gibst du auf einer sechsstufigen Skala an, wie sehr dir die beschriebene Person ähnelt. Das Endergebnis ist der Mittelwert der fünf Aussagen abzüglich deines eigenen Gesamtmittelwerts.
 
-Die Aussagen haben wir aus der Kurzform des European Social Survey übersetzt; eine ungarische Validierung oder Norm habe ich nicht gefunden. Die beiden Werte werden nicht gleich stark abgedeckt: Den Universalismus vertreten drei Aussagen, das Wohlwollen zwei.
+Die Aussagen hat die Plattform aus der Kurzform des European Social Survey übersetzt; eine ungarische Validierung oder Norm ist nicht belegt. Die beiden Werte werden nicht gleich abgedeckt: Den Universalismus vertreten drei Aussagen, das Wohlwollen zwei.
 
-Es zeigt sich nicht, ob du tatsächlich hilfst, wie sehr dich die Sorgen anderer auslaugen und auch nicht, ob du jemanden verändern möchtest. Die Bandgrenzen um −0,5 und +0,5 legt diese Seite fest; einen veröffentlichten Maßstab gibt es dafür nicht.
+Es zeigt nicht, ob du tatsächlich hilfst, wie sehr dich die Sorgen anderer erschöpfen, und auch nicht, ob du jemanden verändern möchtest. Die Bandgrenzen um −0,5 und +0,5 setzt diese Seite; ein veröffentlichter Maßstab steht nicht dahinter. Da der Ausgangspunkt dein eigenes 21-Aussagen-Mittel ist, handelt das Ergebnis immer von deiner eigenen Rangfolge: Auch ein hohes „alles ist mir wichtig“-Antwortmuster kann ein Ergebnis nahe null ergeben.
 
 ## Wie es funktioniert {d}
 
@@ -27,29 +27,31 @@ Es zeigt sich nicht, ob du tatsächlich hilfst, wie sehr dich die Sorgen anderer
 
 [kutatás] Schwartz et al. fanden im Jahr 2000 an sieben Stichproben (N = 1441), dass Menschen, die die Selbsttranszendenz in den Vordergrund stellten, weniger persönliche Sorgen (bezogen auf das eigene Leben) und mehr gesellschaftliche Sorgen angaben, während die Selbststärkung das umgekehrte Muster zeigte. Nach Ansicht der Autoren wirken Werte auch darauf, worauf wir achten: Was ein wichtiges Ziel bedroht, bemerken wir eher.
 
-[magyarázat] Deshalb kann jemand, der die Selbsttranszendenz hoch ansetzt, von den Nachrichten ängstlicher sein als seine Umgebung: nicht überempfindlich, nur sind ihm die Angelegenheiten der Welt näher.
+[magyarázat] Es ist also denkbar, dass jemand, der Selbsttranszendenz hoch einordnet, sich mehr um die Angelegenheiten der Welt sorgt als um sein Umfeld. Die Studie maß die Richtung der Sorge (persönlich oder sozial), nicht Angst oder Empfindlichkeit; daraus lässt sich also weder behaupten, die Person sei „nicht überempfindlich“, noch, sie sei es.
 
 ## Woher sie kommen kann {d}
 
 Aus einer Zahl geht nicht hervor, woher deine Empfindsamkeit stammt. Es folgen einige denkbare Wege, die sich verflechten können, oder keiner ist deiner.
 
-[modell] Vielleicht bist du in einem Umfeld aufgewachsen, in dem Hilfe selbstverständlich war: Nachbarn, Großeltern, Gemeinschaft. Eine andere Möglichkeit ist, dass du Ausgeliefertsein erlebt hast und seitdem für die Lage anderer empfindsam bist. Eine dritte ist das Vorbild aus Beziehungen: Wem du Liebe verdankst, dessen Beispiel kannst du folgen. Eine vierte ist ein Beruf oder ein Glaube, der täglich die Frage stellt, was ich anderen gebe. All das ist eine Annahme auf der Ebene [modell].
+[modell] Vielleicht bist du in einem Umfeld aufgewachsen, in dem Hilfe selbstverständlich war: Nachbarn, Großeltern, Gemeinschaft. Eine andere Möglichkeit ist, dass du Ausgeliefertsein erlebt hast und dadurch für das der anderen empfindlicher bist. Dritte Möglichkeit ist das durch Beziehungen gegebene Muster: Wem du Liebe verdankst, dessen Beispiel kannst du folgen. Viertens ein Beruf oder Glaube, der täglich die Frage stellt: Was gebe ich anderen? All das sind Annahmen, keine belegten Ursachen.
 
-[kutatás] Fischer und Boer analysierten die Daten von insgesamt 9935 Personen aus 14 Ländern (2015). Den stärksten Zusammenhang fanden sie zwischen dem Zug Verträglichkeit und der Wertdimension Transzendenz, doch in Umfeldern mit größerer materieller, ökologischer und gesellschaftlicher Bedrohung waren diese schwächer. Das heißt, Zug und Wert hängen zusammen, sind aber nicht identisch.
+[kutatás] Fischer und Boer analysierten Daten von insgesamt 9935 Personen aus 14 Ländern (2015). Zwischen dem Merkmal Verträglichkeit und, unter den Werten, der von den Autoren „Transzendenz“ genannten Dimension (hier: Selbsttranszendenz) fanden sie einen der stärksten Zusammenhänge, doch in Umfeldern mit größerer materieller, ökologischer und gesellschaftlicher Bedrohung war der Zusammenhang zwischen Persönlichkeitsmerkmal und Wert im Allgemeinen schwächer. Merkmal und Wert hängen also zusammen, sind aber nicht identisch.
+
+[kutatás] Sagiv und Schwartz' Überblick behandelt persönliche Werte kulturübergreifend, einschließlich des Ursprungs der Wertprioritäten und ihrer zeitlichen Stabilität oder Veränderung (Sagiv und Schwartz, 2022). [magyarázat] Daraus folgt, dass die durchschnittliche Betonung von Werten nach Alter, Kultur und Umfeld abweichen kann; deine Selbsttranszendenz ist also nicht bloß persönliches Verdienst oder Mangel: Teil davon ist auch, wo und in welchem Milieu du lebst und gelebt hast. Die Skala trennt diesen Umfeldeinfluss nicht heraus.
 
 [kutatás] Russo et al. führten 2022 eine quasi-experimentelle Untersuchung an 140 italienischen Jugendlichen durch. Während der Pandemie wurde nach einer Online-Intervention, die selbsttranszendente Werte aktivierte, der Zusammenhang zwischen Wert und prosozialem Verhalten in der Interventionsgruppe stärker, aber nur bei denen, die eine starke positive Orientierung angaben. Das zeigt, dass sich Werte möglicherweise formen lassen, die Wirkung aber an Bedingungen gebunden ist und das Ergebnis einer kleinen, jungen Stichprobe darstellt.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter der Selbsttranszendenz steht oft das Bedürfnis nach Verbundenheit, Sinn und Gerechtigkeit. Wer verlassen, ausgeliefert oder ungerecht behandelt wurde, ist oft schon früh dafür empfindsam, dass das anderen nicht geschieht.
+Hinter der Selbsttranszendenz kann oft das Bedürfnis nach Verbindung, Sinn und Gerechtigkeit stehen. [magyarázat] Es kann vorkommen, dass jemand, der Untreue, Ausgeliefertsein oder Ungerechtigkeit erlebt hat, empfindlicher dafür ist, dass anderen das nicht geschieht; aber das ist ein wichtiger Weg unter anderen, keine allgemeine Regel. Selbsttranszendenz kann auch ohne eine solche Vorgeschichte hoch sein.
 
-Der innere Konflikt bricht an zwei Stellen auf. Der eine: „Ich muss helfen", während „ich bin erschöpft, und mir steht auch etwas zu". Der andere: Die Fürsorge für Nahe und Ferne stößt aufeinander: Der Familie hast du ein Wochenende versprochen, der Gemeinschaft auch. Das ist keine Schwäche, zwei wichtige Werte stehen gegeneinander.
+Der innere Konflikt kann an zwei Stellen aufbrechen. Der eine: „Ich muss helfen“, während „ich bin erschöpft, und mir steht auch etwas zu“. Der andere: Die Sorge für Nahe und Ferne kollidiert: Der Familie hast du das Wochenende versprochen, der Gemeinschaft auch. Das ist keine Schwäche, zwei wichtige Werte stehen gegeneinander.
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Die Stimme der Selbsttranszendenz spricht oft im „Wir": „Was wird aus ihnen", „das dürfen wir nicht zulassen", „so viel sind wir schuldig". Im Körper können eine offenere Haltung, eine wärmere Stimme und eine dem anderen zugewandte Aufmerksamkeit auftreten. Wenn die Fürsorge zu weit reicht, ist die Stimme müde: „Wieder rechnen alle mit mir."
+[példa] Das Folgende sind veranschaulichende, nicht gemessene Beschreibungen; körperlicher und sprachlicher Ausdruck unterscheidet sich von Person zu Person stark. Die Stimme der Selbsttranszendenz kann manchmal im „Wir“ sprechen: „was wird aus ihnen“, „das dürfen wir nicht zulassen“, „so viel schulden wir“. Im Körper können eine offenere Haltung, eine wärmere Stimme und eine dem anderen zugewandte Aufmerksamkeit erscheinen. Wenn die Fürsorge zu weit geht, kann die Stimme müde sein: „schon wieder zählen alle auf mich“.
 
-Bei geringem Gewicht verengt sich die Sprache auf die eigene Sache: „Meine Sache", „damit habe ich nichts zu tun". Das kann eine nüchterne Grenze sein, aber auch Isolation.
+[példa] Bei niedrigem Gewicht kann die Sprache sich auf die eigene Sache verengen: „meine Sache“, „damit habe ich nichts zu tun“. Das kann eine vernünftige Grenze sein, aber auch Isolation.
 
 ## Typische automatische Gedanken
 
@@ -66,7 +68,7 @@ Darin steckt Wahrheit; das Problem beginnt dort, wo die Fürsorge auf Kosten dei
 
 [modell] Die Selbsttranszendenz wird stärker, wenn jemand in der Nähe in Not ist, wenn eine Nachricht Ungerechtigkeit zeigt oder wenn du selbst Hilfe bekommen hast. Sie kann auch mit dem Elternwerden, mit Krankheit und Trauer wachsen.
 
-Ein wiederkehrendes Muster: Wer viel gibt, gerät bald in die Rolle des „immer Helfenden", deshalb bitten andere immer mehr, und er traut sich nicht, Nein zu sagen. Eine andere Form ist die Distanz: Wer sich um die ganze Welt sorgt, schenkt seinen engen Beziehungen weniger Aufmerksamkeit, was Einsamkeit bringen kann.
+[magyarázat] Ein denkbares Muster: Wer viel gibt, kann leicht in die Rolle des „immer Helfenden“ geraten, andere können immer mehr von ihm verlangen, und er wagt schwerer, Nein zu sagen. Eine andere denkbare Form ist Distanz: Wer sich um die ganze Welt sorgt, schenkt den nahen Beziehungen möglicherweise weniger Aufmerksamkeit, was Einsamkeit bringen kann. Keines von beiden ist zwangsläufig, und die Skala misst es nicht.
 
 ## Lebensbereiche
 
@@ -94,6 +96,8 @@ Ein wiederkehrendes Muster: Wer viel gibt, gerät bald in die Rolle des „immer
 
 **Wohlwollen und Universalismus.** Das eine gilt den nahen Menschen, das andere fernen Menschen und der Natur; jedes kann für sich hoch oder niedrig sein.
 
+**Die beiden Werte getrennt lesen.** Von den fünf Aussagen gehören zwei zum Wohlwollen (12 und 18), drei zum Universalismus (3, 8 und 19); im Mittel hat der Universalismus also mehr Gewicht. [magyarázat] Wenn die Wohlwollen-Aussagen hoch, die Universalismus-Aussagen aber niedrig sind, kann das Engagement für nahe Beziehungen bedeuten, während die größeren gemeinschaftlichen und natürlichen Anliegen dir weniger wichtig sind; im umgekehrten Fall liegen die Angelegenheiten der weiteren Welt nahe, die nahen Beziehungen treten weniger in den Vordergrund. Beide Bilder können gesund sein, und beide verlangen anderes: Beim ersten kann die Frage die Öffnung zum größeren Bild sein, beim zweiten zu den Nahen. Der einzige Durchschnitt von drei Aussagen reicht aber nicht, um die getrennte Stärke der beiden Werte verlässlich zu beurteilen; es lohnt sich, deine Antworten auch auf Aussagenebene anzusehen.
+
 **Wert und Verhalten.** Auch bei einer hohen Zahl ist Selbstaufopferung nicht sicher, und eine niedrige bedeutet nicht Egoismus.
 
 ## Niedriger, mittlerer und hoher Wert {d}
@@ -102,15 +106,15 @@ Vom Mittelwert der fünf Aussagen zieht das System deinen über alle 21 Aussagen
 
 **Niedrig (unter −0,5).** Die Fürsorge für andere steht in der hinteren Hälfte deiner Wertrangfolge. Das kann eine gesunde Grenze sein, aber auch Isolation; schau, wo du bei Dingen außen vor bleibst, zu denen du gern gehören würdest.
 
-**Mittel (zwischen −0,5 und +0,5).** Die Fürsorge hat bei dir eine durchschnittliche Betonung; die Umstände können sie verstärken oder verblassen lassen.
+**Mittel (zwischen −0,5 und +0,5).** Die Fürsorge steht nahe am Mittel deiner eigenen Antworten: nicht herausragend, aber auch nicht hinten; die Umstände können sie stärken oder verblassen lassen.
 
-**Hoch (über +0,5).** Die Fürsorge ist an die Spitze deiner Werte gerückt. Daraus folgt nicht, dass du immer und jedem hilfst; es weist eher darauf hin, dass auch deine eigenen Bedürfnisse zählen.
+**Hoch (über +0,5).** Die Fürsorge ist an die Spitze deiner Werte gerückt. Daraus folgt nicht, dass du immer und jedem hilfst, und auch nicht, dass du deine eigenen Bedürfnisse vernachlässigst; die Skala zeigt nur deine Wertrangfolge. Wenn die Fürsorge bei dir tatsächlich auf Kosten deiner eigenen Bedürfnisse geht, zeigt das die Zahl nicht; das lohnt sich mit der Übung „Fürsorge-Tagebuch“ anzusehen.
 
 Keines der Bänder ist vorteilhafter; entscheidend ist, ob sich der Wert mit deinem Alltag verträgt.
 
 ## Fallbeispiele
 
-Dóra, Péter und Erzsébet sind erfundene Figuren; sie lassen drei verschiedene Klänge der Fürsorge hörbar werden.
+Dóra, Péter und Erzsébet sind erfundene Figuren; sie zeigen drei verschiedene Arten der Fürsorge.
 
 ### Dóra, 31 Jahre, Heilpädagogin
 
@@ -127,7 +131,7 @@ Ihre Freundin fragt:
 
 Dóra bestimmt zwei Abende, an denen sie nur im Notfall antwortet.
 
-Was ist die Lehre? Die Grenze ist nicht das Ende der Fürsorge, sondern ihre Voraussetzung.
+Worauf achten? Die Grenze ist nicht das Ende der Fürsorge, sondern ihre Bedingung.
 
 [kérdés] Welcher Abend wäre der, den du für dich behalten würdest?
 
@@ -135,7 +139,7 @@ Was ist die Lehre? Die Grenze ist nicht das Ende der Fürsorge, sondern ihre Vor
 
 Nach Péters Ansicht ist bei seiner Arbeit das Wichtigste, dass das Team genau liefert. Seine Kollegen sagen, er sei gefühllos. Neulich hat ihm ein junger Arbeiter erzählt, dass sein Kind krank ist, und Péter wusste nicht, was er sagen sollte.
 
-[példa] Péters Selbsttranszendenz ist niedrig, seine Empfindsamkeit für die Welt fehlt nicht, ihm fehlen nur die Worte dafür.
+[példa] In Péters Wertrangfolge steht die Fürsorge weiter hinten, und das zeigt sich auch in seinem Arbeitsstil. Das bedeutet nicht, dass ihn sein Umfeld nicht interessiert: Die Frage ist, wie er zeigt, dass man auf ihn zählen kann.
 
 Ein älterer Kollege fragt:
 
@@ -154,7 +158,7 @@ Worauf du achten kannst? Fürsorge ist nicht unbedingt eine große Geste, sie ka
 
 In ihrer Jugend war Erzsébet ehrenamtlich tätig, jetzt organisiert sie im Dorf eine kleinere Gemeinschaft. Nach Ansicht ihres Enkelkinds „hilft sie allen, nur sich selbst nicht". Erzsébet hat Schmerzen im Knie, schiebt den Arztbesuch aber auf.
 
-[példa] Für Erzsébet ist die Fürsorge auch eine Identität. Auf die Signale ihres eigenen Körpers achtet sie dagegen nicht, das mit einem Arzt zu besprechen ist berechtigt.
+[példa] Für Erzsébet ist Fürsorge auch Identität. Auf ihre eigenen Körpersignale achtet sie aber nicht; das lohnt sich mit einem Arzt zu besprechen.
 
 Ihr Enkelkind sagt:
 
@@ -165,7 +169,7 @@ Ihr Enkelkind sagt:
 
 Erzsébet bittet um einen Termin und übergibt das Programm an einen anderen Ehrenamtlichen.
 
-Was lohnt sich zu sehen? Auf den eigenen Körper zu achten heißt auch, an die Gemeinschaft zu denken.
+Worauf achten? Wenn du auch auf deinen eigenen Körper achtest, tust du auch der Gemeinschaft Gutes, weil du länger helfen kannst.
 
 [kérdés] Was schiebst du auf, weil die Angelegenheiten der anderen dringlicher erscheinen?
 
@@ -181,7 +185,7 @@ Ein paar Sätze zum Ausprobieren; du kannst sie frei umformulieren.
 
 ## Übungen
 
-Es kommen vier Versuche. Wenn dich starke Gefühle oder Schuld überkommen oder du dich in deiner Beziehung bedroht fühlst, brich ab und such dir Hilfe.
+Es folgen fünf Versuche. Wenn dich starke Gefühle oder Schuld überkommen oder du dich in deiner Beziehung bedroht fühlst, brich ab und hole dir Hilfe.
 
 ### 1. Fürsorge-Tagebuch
 
@@ -215,6 +219,14 @@ Zeichne zwei Kreise: die Nahen und die Fernen. Schreibe in jeden, was von dir au
 
 *Denk daran:* Verurteile dich nicht.
 
+### 5. Wenn Selbsttranszendenz und Selbststärkung kollidieren
+
+*Was es geben kann:* Klärung, wann dein eigenes Bedürfnis zurückgestellt werden kann. *Zeitbedarf:* fünfzehn Minuten, einmalig.
+
+Wähle eine reale Situation, in der die Sorge für andere und dein eigenes Interesse kollidieren (zum Beispiel das Wochenende, Geld, Ruhe). Schreib zwei Spalten: was die Fürsorge verlangen würde und was dein eigenes Interesse, Erfolg oder Ruhe verlangen würde. Dann markiere, welches Bedürfnis kurz oder einmalig zurückgestellt werden kann und welches nicht, weil davon deine körperliche oder seelische Unversehrtheit abhängt. Schreib zuletzt, was du unter Achtung beider tun würdest.
+
+*Denk daran:* Es gibt keine „richtige“ Seite; die Kollision ist die Spannung zwischen zwei wertvollen Dingen. Wenn du in einer solchen Situation Zwang, Drohung oder Misshandlung erlebst, versuche nicht, es mit der Übung zu lösen: Hole dir Hilfe (112 bei unmittelbarer Gefahr, 116-123 seelische Hilfe).
+
 ## Wann lohnt es sich, Hilfe zu suchen?
 
 Wenn dich das Helfen erschöpft und du nicht Nein sagen kannst; wenn deshalb deine Gesundheit oder deine Beziehungen leiden; wenn dich die Sorgen anderer lange bedrücken; oder wenn du misshandelt wirst, sag es einer Fachperson: einem Hausarzt oder einer Hausärztin, einer Psychologin oder einem Psychologen, einem Psychotherapeuten oder einer Psychotherapeutin. In einer seelischen Krise hilft die Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn), bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
@@ -223,4 +235,4 @@ Wenn dich das Helfen erschöpft und du nicht Nein sagen kannst; wenn deshalb dei
 
 [kutatás] Ihre Grundlagen: die verfeinerte Werttheorie (Schwartz et al. 2012), der Zusammenhang zwischen Sorgen und Werten (Schwartz et al. 2000), Zug und Wert (Fischer und Boer 2015), die Intervention bei Jugendlichen (Russo et al. 2022), zwei Wohlbefindensstudien (Bojanowska und Urbańska 2021; Chmiel und Kroplewski 2025) sowie ein Überblick (Sagiv und Schwartz 2022).
 
-Bei alledem: Die Zahl beruht auf fünf von uns selbst übersetzten Aussagen, ohne ungarische Validierung, wir haben die Bänder selbst gezogen, und es gab keine fachliche Durchsicht. Sie zeigt eine Wertrichtung an; über deinen Charakter und dein künftiges Handeln sagt sie nichts.
+Bei alledem: Die Zahl beruht auf fünf von der Plattform übersetzten Aussagen, ohne heimische Validierung, die Bänder hat die Plattform gezogen, und eine fachliche Prüfung gab es nicht. Sie weist eine Wertrichtung aus; über deinen Charakter und künftige Taten sagt sie nichts.

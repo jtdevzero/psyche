@@ -7,7 +7,7 @@ title: Sexual desire
 
 [példa] After a long day you are standing in the kitchen next to the other person, and it occurs to you: when did you last really want them? It isn't sad, more strange. There is nothing wrong with your body, yet your mood is somewhere else, in the calendar, in the emails, in tomorrow's to-dos.
 
-[modell] The desire scale asks two questions about the past four weeks: how often you felt sexual desire, and how high you judge its level to be. Each is worth 1-5 points, so the sum is between 2 and 10. A higher number indicates more frequent, stronger desire.
+The desire scale asks two questions about the past four weeks: how often you felt sexual desire, and how high you judge its level to be. Each is worth 1-5 points, so the sum is between 2 and 10. A higher number indicates more frequent, stronger desire.
 
 [magyarázat] Desire varies: it depends on the season, tiredness, the relationship and your mood. A low number is therefore a snapshot, not a trait.
 
@@ -25,7 +25,7 @@ With only two questions, even a single stressful week visibly drags the sum. The
 
 ## How it works {d}
 
-[modell] Desire is not a simple "switch". It can be spontaneous, when the mood appears on its own, and it can be responsive, when a stimulus, closeness or atmosphere brings it out. Many men do not know that the second is also entirely ordinary, and that desire often only becomes noticeable after the time together has begun.
+Desire is not a simple "switch". It can be spontaneous, when the mood appears on its own, and it can be responsive, when a stimulus, closeness or atmosphere brings it out. Many men do not know that the second is also entirely ordinary, and that desire often only becomes noticeable after the time together has begun.
 
 One typical form of the loop: tiredness or tension lowers the mood, then comes the thought "it shouldn't be like this any more", which breeds even more anxiety, and the anxiety suppresses the mood again. The other form is relational: unspoken grievance, or sex that becomes a duty, can in itself pull desire back.
 
@@ -61,7 +61,9 @@ Desire can be lowered by long-lasting strain, lack of sleep, the arrival of a ch
 
 ## Life areas
 
-**Relationship.** A difference in desire occurs in most couples and does not necessarily mean a crisis.
+**Relationship.** A difference in desire between partners is a common phenomenon and does not necessarily mean a crisis.
+
+**Age and stage of life.** Desire changes with age, illness and life circumstances, and individual ups and downs are natural. What counts as average cannot be inferred from the two items, and there is no reference data for it either. In a period without a partner desire may be smaller or take another direction; this is not a problem in itself. The literature on which this chapter rests mostly studied heterosexual men in relationships, so this text reflects the experience of non-heterosexual men less.
 
 **Work and exhaustion.** Lasting tension is one of the most sensitive inhibitors of desire.
 
@@ -83,15 +85,19 @@ Strengths can be honesty towards your own needs, commitment to connection and a 
 
 ## Low, medium and high scores {d}
 
-**2-4.** In the past four weeks desire appeared rarely or hardly at all. It may be temporary, it may be lasting; it is not a problem if it doesn't bother you.
+The platform marks four bands, according to the 2-10 points arising from the two desire items.
 
-**5-7.** Variable desire that depends on the situation. It is worth observing when it is stronger and what helps.
+**2-3 (Low).** In the past four weeks desire appeared rarely or hardly at all. It may be temporary, it may be lasting; it is not a problem if it doesn't bother you.
 
-**8-10.** Frequent and strong desire. If it differs from your partner's, the difference may be a question of communication. The boundaries are local agreements, not clinical thresholds.
+**4-5 (Medium).** Variable desire that depends on the situation. It is worth observing when it is stronger and what helps.
+
+**6-7 (Good).** Regularly appearing, noticeable desire that is available in most situations.
+
+**8-10 (High).** Frequent and strong desire. If it differs from your partner's, the difference may be a question of communication. The boundaries are local agreements, not clinical thresholds.
 
 ## Cases
 
-Bálint, Imre and Sándor are fictional men; they are connected to no real person, and your situation may be different.
+Bálint, Imre, Sándor and Gergely are fictional men; they are connected to no real person, and your situation may be different.
 
 ### Bálint, 34, father
 
@@ -140,6 +146,22 @@ His partner asks:
 They start looking for new things to do together.
 
 [kérdés] For you, is desire more of a strength, more of a closeness, or more of an expectation?
+
+### Gergely, 37, graphic designer
+
+Gergely's desire is rather higher than his partner's. At first he felt the fault was with him, then that the other was rejecting him. They argued a lot, because each saw the other as the problem to be solved.
+
+[példa] This is not about low desire but about a mismatch between the two people's desire. It cannot be measured from a single score, and it doesn't say who should change.
+
+One evening his partner says:
+
+> "It's not that I don't desire you. By the end of the day there's nothing left in me."
+> "And I experienced it as rejection."
+> "Then maybe let's look at when I feel like it, and when you do."
+
+For weeks they write down when energy and desire come, and move closeness to weekend mornings. The difference remains, but it is no longer a grievance.
+
+[kérdés] If your desire and the other's differ, which everyday circumstance can be changed, and which cannot?
 
 ## Communication examples
 
@@ -190,6 +212,6 @@ If desire has been lastingly low for months and this burdens you or the relation
 
 ## Literature and limitations {d}
 
-[kutatás] Works cited: the development of the IIEF (Rosen 1997) and the systematic review summarising the factors of male desire (Nimbi 2020).
+Works cited: the development of the IIEF (Rosen 1997) and the systematic review summarising the factors of male desire (Nimbi 2020).
 
 Most of the literature reviewed concerns heterosexual men living in relationships. The two items were translated locally, their validation is missing, and their results do not stand for any diagnosis.

@@ -36,7 +36,7 @@ const ITEMS=[
   ['A','A5-Modesty','Ritkán dicsekszem a teljesítményeimmel.'],['A','A5-Modesty','Úgy érzem, jobb vagyok, mint mások.',1],
   ['A','A6-Sympathy','Együttérzek a nehéz helyzetben lévőkkel.'],['A','A6-Sympathy','A "puha szívűség" a gyengeség jele.',1],
   ['C','C1-Self-Efficacy','Hiszek abban, hogy amit elkezdek, sikeresen befejezem.'],['C','C1-Self-Efficacy','Sokszor kudarcot vallok.',1],
-  ['C','C2-Orderliness','Rendszeretők vagyok, minden a helyén van.'],['C','C2-Orderliness','Rendetlen vagyok.',1],
+  ['C','C2-Orderliness','Rendszerető vagyok, minden a helyén van.'],['C','C2-Orderliness','Rendetlen vagyok.',1],
   ['C','C3-Dutifulness','Betartom a szabályokat és megígért dolgokat.'],['C','C3-Dutifulness','A szabályok nem mindig érvényesek rám.',1],
   ['C','C4-Achievement-Striving','Magas célokat tűzök ki magam elé.'],['C','C4-Achievement-Striving','Elégedett vagyok a jelenlegi teljesítményemmel.',1],
   ['C','C5-Self-Discipline','A kellemetlen feladatokat is befejezem.'],['C','C5-Self-Discipline','Halogatok.',1],
@@ -102,7 +102,7 @@ makeTest({
   header:{status:'model',statusText:'Modell-alapú rövid változat · nem hivatalos tételkészlet',
     eyebrow:'IPIP-alapú 60 tételes változat · a NEO-PI-R 30 facetjének szerkezetére (Johnson, 2014)',
     title:'A te <em style="color:#60a5fa">OCEAN-profilod</em>',
-    lead:'A Big Five modell 60 éves konszenzus arról, hogy 5 alapdimenzió mentén szisztematikusan leírhatók a személyiségjegyek. Ez a legjobban validált, kultúrákon átívelő személyiségmodell a pszichológiában.',
+    lead:'A Big Five modell évtizedes kutatási hagyományra épül, amely szerint 5 alapdimenzió mentén szisztematikusan leírhatók a személyiségjegyek. Ez az egyik legszélesebb körben kutatott személyiségmodell; ez a rövid, helyi fordítású változat viszont nem validált.',
     intro:'<p><strong>Kitöltési útmutató:</strong> 60 állítást olvasol. Mindegyiknél értékeld 1–5 skálán, mennyire igaz rád. Ne "az ideális self"-et válaszold — hanem az aktuális működésedet.</p><p>1 = egyáltalán nem igaz · 2 = inkább nem · 3 = semleges · 4 = inkább igen · 5 = teljesen igaz. Bizonyos itemek fordított pontozásúak (a rendszer kezeli).</p>'},
   sections:['N','E','O','A','C'].map(d=>({title:SECTIONS[d].title,desc:SECTIONS[d].desc,items:ITEMS.filter(x=>x[0]===d).map(x=>Object.assign({s:x[0],t:x[2]},x[3]?{r:true}:{}))})),
   score(R){const o={};ORDER.forEach(d=>o[d]=R.sum(d));

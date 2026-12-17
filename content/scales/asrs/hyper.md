@@ -22,9 +22,13 @@ updated: 2026-12-15
 
 Az ASRS v1.1 tizennyolc kérdéséből a platform kilencet rendel ide: az 5., 6., 12., 13., 14., 15., 16., 17. és 18. kérdést. Ezek közül az 5. és 6. a szűrő első, hatos részében is szerepel. Fordított tétel nincs, a magasabb válasz mindig gyakoribbat jelent.
 
-[kutatás] A hatos szűrő a közösségi mintán jobb volt, mint a teljes tizennyolc tételes összeg (Kessler és mtsai, 2005), és egy másik, egészségbiztosítói mintán is erős egyezést mutatott a klinikai diagnózissal (Kessler és mtsai, 2007). Egy svéd lakossági vizsgálatban viszont a hatos szűrő egydimenziós volt, a hiperaktivitási és impulzivitási tételek pedig kevésbé illeszkedtek, mint a figyelmi tételek (Lundin és mtsai, 2019). Vagyis ez az oldal a kérdőív „puhább” fele.
+[kutatás] Kessler és mtsai (2005) 154 fős közösségi mintán, vak klinikai besorolással vetették össze a kérdőívet: a hatos szűrő a teljes tizennyolc tételes összegnél jobban talált (érzékenység 68,7% és fajlagosság 99,5%, szemben a 56,3%-kal és 98,3%-kal). Egy 668 fős egészségbiztosítói mintán a szűrő négykategóriás változata erősen egyezett a klinikusi diagnózissal (AUC = 0,90; Kessler és mtsai, 2007). Egy svéd lakossági vizsgálatban viszont a hatos szűrő egydimenziós volt, a hiperaktivitási és impulzivitási tételek pedig kevésbé jól illeszkedtek, mint a figyelmi tételek (Lundin és mtsai, 2019).
+
+[magyarázat] A magas fajlagosság és a mérsékelt érzékenység azt jelenti, hogy a szűrő sok olyan embert kihagyhat, akinek van ADHD-ja, ezért egy alacsony szám sem zár ki semmit. A hiperaktivitási–impulzivitási tételek a hatos szűrőben is a kevésbé jól illeszkedő rész, az itt összeadott kilenc tételre pedig külön ellenőrzés nincs.
 
 A fordításunk nem validált, a kilenc tétel összegére nincs publikált határérték. Az összeg azt mutatja, mennyire gyakori nálad a nyugtalanság és az impulzív reakció; azt nem, hogy ez mióta áll fenn, mi okozza, és nem is ad diagnózist.
+
+[magyarázat] Felnőtteknél a hiperaktivitás gyakran belső marad: nem rohangálsz, hanem nem tudsz megállni a gondolataidban, és a pihenés is feladatnak érződik. Ez a megjelenés kívülről alig látszik, ezért előfordul, hogy sokáig senki nem gondol rá, és te sem. Mielőtt a nyugtalanságot bármilyen címkével látnád el, az orvosi kivizsgálás az alvást, a pajzsmirigyet és a szedett gyógyszereket is megnézi.
 
 ## Hogyan működik {d}
 
@@ -42,7 +46,7 @@ Hogy nálad mi mozgatja a pörgést, azt innen nem lehet látni, és több magya
 
 [kutatás] Az európai szakértői konszenzus az ADHD-t olyan állapotnak írja le, amely gyakran gyerekkorban indul, és felnőttkorra is átnyúlhat (Kooij és mtsai, 2019).
 
-[magyarázat] Másik lehetőség a pillanatnyi állapot. Tartós szorongás, túl sok kávé, kevés alvás vagy bizonyos gyógyszerek mellékhatásai ugyanúgy felkorbácsolhatják a belső izgalmat. Tong és mtsai (2016) egyetemistákon, ASRS-sel azt találták, hogy a magasabb hiperaktivitás-impulzivitás nagyobb dohányzási és alkoholfogyasztási kockázattal társult, részben a szorongás és a lehangoltság közvetítésével. Egyetlen méréspontról van szó, így nálad mi történik, azt nem tudhatjuk. Harmadik lehetőség a temperamentum: aki erősen keresi az ingereket, ADHD nélkül is türelmetlenebb lehet.
+[magyarázat] Másik lehetőség a pillanatnyi állapot. Tartós szorongás, túl sok kávé, kevés alvás vagy bizonyos gyógyszerek mellékhatásai ugyanúgy felkorbácsolhatják a belső izgalmat. Egyetlen kérdőíves méréspontból nálad mi történik, azt nem tudhatjuk. Harmadik lehetőség a temperamentum: aki erősen keresi az ingereket, ADHD nélkül is türelmetlenebb lehet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -67,11 +71,19 @@ Leginkább hosszú ülés, várakozás, szabályozott beszélgetés és olyan al
 
 ## Erősségek és vakfoltok
 
-A magas érték mellett gyakori erősség az energia, a lelkesedés, a gyors reagálás, a társaságban való könnyed jelenlét. A vakfolt, hogy a sürgetés elnyomja a tervezést, és hogy a környezet reakcióját nehéz észlelni a lendületben. Az alacsony érték erőssége a nyugodt jelenlét; a vakfoltja lehet, hogy a gyorsabb, élénkebb embereket túl hangosnak vagy kiszámíthatatlannak látod.
+A magas érték mellett gyakori erősség az energia, a lelkesedés, a gyors reagálás, a társaságban való könnyed jelenlét. A vakfolt, hogy a sürgetés elnyomja a tervezést, és hogy a környezet reakcióját nehéz észlelni a lendületben. Például: közbevágsz, a másik elhallgat, te pedig a saját mondatod végén veszed észre, hogy a lendületed elvitte a beszélgetést. Ez nem rosszindulat; az észlelésnek a lendület mögé kell lépnie. Az alacsony érték erőssége a nyugodt jelenlét; a vakfoltja lehet, hogy a gyorsabb, élénkebb embereket túl hangosnak vagy kiszámíthatatlannak látod.
 
 ## Megkülönböztetés
 
 **Nyugtalanság és szorongás.** A szorongásnál a feszültséget aggodalom táplálja; a hiperaktivitásnál a mozgásigény akkor is megvan, ha semmi sem aggaszt. **Nyugtalanság és hangulati állapot.** Ha napokig szokatlanul sok az energiád, alig alszol, és közben nem érzel fáradtságot, ez más hátteret is jelezhet; ilyenkor szakemberhez érdemes fordulni. **Impulzivitás és érzelmi reaktivitás.** Egy 13 vizsgálatot egyesítő metaanalízis az ADHD-s felnőtteknél erősebb érzelemszabályozási nehézséget talált (Beheshti és mtsai, 2020); a két terület átfedhet, ezért érdemes külön megnézni (lásd ders.impulse).
+
+[modell] **Impulzivitás és erős érzelem.** Az impulzív cselekvésnek van érzelemvezérelt formája is: erős pozitív vagy negatív érzés hatására sietve cselekszel (Cyders és Smith, 2008). Ez a skála nem választja szét, hogy nálad a türelmetlenség vagy az érzelem sürgetése hajt.
+
+[kutatás] **Nyugtalanság és szerhasználat.** Egy 1870 fős kínai egyetemista mintán (ASRS-v1.1, keresztmetszeti vizsgálat) a hiperaktivitás-impulzivitás a dohányzással és az alkoholfogyasztással is összefüggött, és ezt az összefüggést részben a szorongás és a lehangoltság közvetítette (Tong és mtsai, 2016).
+
+[magyarázat] Egyetlen időpontban mért adatból az irány nem olvasható ki; annyit viszont jelez, hogy ha a nyugtalanságot cigivel, itallal vagy késő esti szórakozással oldod, érdemes a szorongást és a hangulatot is megnézni.
+
+**Orvosi háttér.** Kevés alvás, túl sok koffein, pajzsmirigy-túlműködés, bizonyos gyógyszerek mellékhatása is kelthet belső izgalmat; ezt az orvos tudja kizárni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -96,7 +108,7 @@ Zoltán szeret az emberekkel lenni, a megbeszéléseken azonban gyakran belevág
 
 Dorottya egész nap úton van: munka, iskola, bevásárlás. Esténként nem tud leülni, mert „valamit mindig csinálni kellene”. A férje szerint soha nem pihen.
 
-[modell] A pörgés itt nem feltétlenül tünet: a terhelés és az elvárás maga is hajtja.
+[magyarázat] A pörgés itt nem feltétlenül tünet: a terhelés és az elvárás maga is hajthatja.
 
 > „Mikor volt utoljára olyan este, hogy nem csináltál semmit?”
 > „Nem tudom. Valahogy kényelmetlen.”
@@ -121,7 +133,7 @@ Géza életében mindig volt benne mozgás, de a nyugdíj óta rosszabbul alszik
 
 ## Gyakorlatok
 
-Röviden végezhetők a feladatok. Ha egyikük a feszültséget növeli, tedd félre, és hívj magad mellé valakit.
+Rövid gyakorlatok. Ha valamelyik növeli a feszültséget, tedd félre, és hívj magad mellé valakit.
 
 ### 1. Mozgásszünet
 
@@ -141,10 +153,10 @@ Röviden végezhetők a feladatok. Ha egyikük a feszültséget növeli, tedd f�
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a nyugtalanság vagy az indulatos reakciók már hónapok óta árthatnak a munkádnak és a kapcsolataidnak, főleg ha gyerekkorodból is ismerős a minta, pszichiáter vagy klinikai szakpszichológus tud részletesen megnézni. Ha viszont a feszültség közben az a gondolat is megjelenik, hogy kárt tennél magadban, vagy nem bírod tovább, a Lelki Elsősegély munkatársai a 116-123-on várnak; közvetlen életveszélynél a 112-t hívd.
+Ha a nyugtalanság vagy az indulatos reakciók már hónapok óta árthatnak a munkádnak és a kapcsolataidnak, főleg ha gyerekkorodból is ismerős a minta, pszichiáter vagy klinikai szakpszichológus tud részletesen megnézni. A kivizsgálás beszélgetésből, gyerekkori előzmények áttekintéséből és további kérdőívekből áll; ehhez hozd magaddal ennek a kérdőívnek az eredményét is, de az nem helyettesíti a vizsgálatot. Gyógyszert csak orvos írhat fel, állíthat be vagy hagyhat el; ne módosíts önállóan. Ha viszont a feszültség közben az a gondolat is megjelenik, hogy kárt tennél magadban, vagy nem bírod tovább, a Lelki Elsősegély munkatársai a 116-123-on várnak; közvetlen életveszélynél a 112-t hívd.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az ASRS-t Kessler és mtsai (2005) írták le, a hatos szűrőt Kessler és mtsai (2007) vizsgálták tovább. A tételek szerkezetét lakossági mintán Lundin és mtsai (2019) elemezték. A felnőttkori ADHD klinikai kérdéseihez az európai konszenzust (Kooij és mtsai, 2019) használtuk; az elméleti keretet Barkley (1997) adja. A késleltetés kerülésének kutatása Marx és mtsai (2021), az érzelemszabályozásé Beheshti és mtsai (2020), a kockázatos viselkedéssel való kapcsolaté Tong és mtsai (2016) nevéhez fűződik. Az érzelem-alapú rohamos cselekvést Cyders és Smith (2008) írta le.
+[kutatás] Az ASRS-t Kessler és mtsai (2005) írták le, a hatos szűrőt Kessler és mtsai (2007) vizsgálták tovább. A tételek szerkezetét lakossági mintán Lundin és mtsai (2019) elemezték. A felnőttkori ADHD klinikai kérdéseihez az európai konszenzust (Kooij és mtsai, 2019) használtuk; az elméleti keretet Barkley (1997) adja. A késleltetés kerülésének kutatása Marx és mtsai (2021), az érzelemszabályozásé Beheshti és mtsai (2020), a szerhasználattal való kapcsolaté Tong és mtsai (2016) nevéhez fűződik. Az érzelem-alapú sietős cselekvést Cyders és Smith (2008) írta le.
 
 Ehhez a kilenc tételhez nincs validált magyar változat, hazai normaadat vagy önálló küszöb, és szakmai lektorálás sem készült. A szám nem diagnózis, és azt sem mondja meg, mi tartja fenn a nyugtalanságodat.

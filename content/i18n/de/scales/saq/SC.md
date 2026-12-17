@@ -37,13 +37,15 @@ Die Aufmerksamkeit kann zwei gegensätzliche Qualitäten haben. Die eine ist off
 
 ## Woher es kommen kann {d}
 
-Warum dein Wert gerade so hoch ist, verraten die Aussagen nicht. Es folgen einige denkbare Wege, die sich auch überlagern können.
+Warum dein Wert gerade so hoch ist, verraten die Items nicht. Es folgen einige denkbare Wege, die sich auch überlagern können.
 
-[modell] Einer ist die natürliche Neigung: Manche analysieren ihre inneren Zustände generell mehr, andere neigen weniger dazu. Ein anderer ist die Sprache: Wenn Sexualität zu Hause, in der Schule oder im Freundeskreis ein unaussprechliches Thema war, stehen wenige Worte zur Verfügung, um zu benennen, was man fühlt, und ein unbenanntes Gefühl bleibt weniger in der Aufmerksamkeit.
+[modell] Einer ist die natürliche Neigung: Manche analysieren ihre inneren Zustände im Allgemeinen mehr, andere sind weniger dazu geneigt. Ein anderer ist die Sprache: Wenn Sexualität zu Hause, in der Schule oder im Freundeskreis ein unaussprechliches Thema war, stehen kaum Worte zur Verfügung, um zu benennen, was man fühlt, und ein unbenanntes Gefühl bleibt weniger in der Aufmerksamkeit.
 
-[magyarázat] Der dritte ist der Schutz: Wenn sich mit dem Verlangen Scham, Warnung oder eine schlechte Erfahrung verband, kann sich die Aufmerksamkeit davon abwenden. Dann ist Vorsicht die Erklärung, nicht Gleichgültigkeit. Der vierte ist die spätere Erfahrung: Eine vertraute Beziehung, ein gutes Gespräch, ein Buch oder eine Therapie kann öffnen, was verschlossen war, und eine verletzende Situation kann es auch verschließen.
+[modell] Der dritte ist Schutz: Wenn sich mit dem Begehren Scham, Warnung oder eine schlechte Erfahrung verband, kann sich die Aufmerksamkeit davon abwenden. Dann ist Vorsicht die Erklärung, nicht Gleichgültigkeit. Der vierte ist spätere Erfahrung: Eine vertraute Beziehung, ein gutes Gespräch, ein Buch oder eine Therapie kann öffnen, was verschlossen war, eine verletzende Situation kann es auch verschließen.
 
-[kutatás] Barlow behandelte 1986 in einer theoretischen Übersicht die Rolle von Angst und kognitiver Interferenz unter den Ursachen sexueller Funktionsstörungen. Daraus folgt, dass Inhalt und Qualität der Aufmerksamkeit wichtig sind, doch wie sich das bei einzelnen Menschen entwickelt hat, lässt sich daraus nicht ablesen.
+[modell] Barlows theoretischer Überblick von 1986 behandelt die Rolle von Angst und kognitiver Interferenz unter den Ursachen sexueller Funktionsstörungen. Das ist kein gemessenes Ergebnis, sondern ein Modell: Es legt nahe, dass Inhalt und Qualität der Aufmerksamkeit wichtig sein können, wie das Muster eines einzelnen Menschen entstanden ist, lässt sich daraus aber nicht ablesen.
+
+Wenn Vermeidung nach sexueller Gewalt oder Missbrauch im Hintergrund steht, ist das kein Fehler und keine „geringe Bewusstheit“, sondern Schutz: Die Aufmerksamkeit wendet sich ab, weil innere Signale Schmerz oder Gefahr wachrufen können. Du musst dich nicht beeilen, und du musst es nicht allein lösen. Wenn die Erinnerung an Missbrauch dich belastet oder körperliche Empfindungen beängstigend sind, such Unterstützung bei einer vertraulichen Fachperson (Psychologin, traumafokussierter Therapeut, Hausarzt). Wenn du hoffnungslos bist oder dir etwas antun könntest, ruf den Lelki Elsősegély Telefonszolgálat (116-123) an; bei unmittelbarer Gefahr 112.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -53,7 +55,7 @@ Die Spannung zeigt sich zwischen zwei Seiten: Du möchtest genau wissen, was du 
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Ein Mensch mit hoher Bewusstheit beschreibt seinen Zustand auch in Worten: „Gerade bin ich eher ruhig“, „diese Spannung sitzt woanders“. Bei geringer Bewusstheit kommt es häufiger vor, dass das Gefühl nur als körperliches Signal ankommt (Wärme, Enge, Unruhe), das Wort dazu fehlt oder es allgemein bleibt („komisch“, „ich weiß nicht“).
+[modell] Ein Mensch mit hoher Bewusstheit beschreibt seinen Zustand auch in Worten: „Gerade bin ich eher ruhig“, „diese Spannung sitzt woanders“. Bei geringer Bewusstheit kommt es häufiger vor, dass das Gefühl nur als körperliches Signal ankommt (Wärme, Enge, Unruhe), das Wort dazu fehlt oder es allgemein bleibt („komisch“, „ich weiß nicht“).
 
 Es kann nützlich sein zu beobachten, wo sich das innere Signal zuerst meldet. Das ist keine diagnostische Frage, nur ein Fenster der Selbsterkenntnis.
 
@@ -114,58 +116,74 @@ Kein Bereich ist ein Werturteil.
 
 ## Fallbeispiele
 
-Réka, Tamás und Margit sind nicht existierende Menschen; ihre Geschichten zeichnen drei denkbare Varianten.
+Boglarka, Domokos, Ibolya und Dorina sind keine realen Personen; ihre Geschichten zeichnen vier denkbare Varianten.
 
-### Réka, 34, Buchhalterin
+### Boglarka, 34, Buchhalterin
 
-Réka weiß, wann sich ihre Stimmung verändert. Sie führt ein Tagebuch, in dem sie körperliche Empfindungen und die Stimmung festhält. Das hilft ihr, aber in ihrer Beziehung hat sie manchmal das Gefühl, dass ihr Partner das zu analytisch findet.
+Boglarka weiß, wann sich ihre Stimmung ändert. Sie führt ein Tagebuch, in dem sie auch körperliche Empfindungen und Stimmung festhält. Das hilft ihr, aber in ihrer Beziehung hat sie manchmal das Gefühl, dass ihr Partner es zu analytisch findet.
 
-[példa] Réka ist sehr bewusst, und sie nutzt das gut, aber ihr Partner verarbeitet nicht alles auf dieselbe Weise.
+[példa] Boglarka ist sehr bewusst und nutzt das gut, aber ihr Partner verarbeitet nicht alles auf die gleiche Weise.
 
 > „Du hast für alles Worte, und ich habe nur ein Gefühl.“
 > „Und dieses Gefühl ist auch gut, es braucht kein Wort.“
 > „Dann erzähl mir davon so, wie es dir leichtfällt.“
 
-Réka lächelt, und in den folgenden Wochen erklärt sie weniger und fragt mehr.
+Boglarka lächelt, und in den folgenden Wochen erklärt sie weniger und fragt mehr.
 
-Was lohnt sich zu beobachten? Die Bewusstheit ist hier kein Wettkampf mit dem Partner, sondern die Suche nach einer gemeinsamen Sprache.
+Was lohnt sich zu beobachten? Bewusstheit ist hier kein Wettbewerb mit dem Partner, sondern die Suche nach einer gemeinsamen Sprache.
 
-[kérdés] Wie könntest du deine Beobachtungen so teilen, dass es auch für den anderen angenehm ist?
+[kérdés] Wie könntest du deine Beobachtungen so teilen, dass es auch für die andere Person angenehm ist?
 
-### Tamás, 52, Lehrer
+### Domokos, 52, Lehrer
 
-Tamás hat bisher kaum an seine innere sexuelle Welt gedacht. Nach einer langen Krankheit hat er eine neue Beziehung begonnen, und jetzt spürt er zum ersten Mal, dass er nicht weiß, was er möchte.
+Domokos hat bisher kaum über seine innere sexuelle Welt nachgedacht. Nach einer langen Krankheit hat er eine neue Beziehung begonnen, und zum ersten Mal spürt er, dass er nicht weiß, was er möchte.
 
-[példa] Bei Tamás baut sich die innere Bewusstheit langsam auf. Mit ihm ist nichts falsch: Er hatte bisher einfach nichts, wofür er Worte hätte finden müssen.
+[példa] Bei Domokos entsteht die innere Bewusstheit langsam. Mit ihm ist nichts falsch: Er hatte bisher einfach nichts, wofür er Worte hätte finden müssen.
 
 > „Ich kann nicht sagen, was ich möchte.“
-> „Das musst du jetzt auch nicht. Was hast du gespürt, als wir dort am Ufer saßen?“
-> „Ruhe. Und so eine Wärme.“
+> „Das musst du jetzt auch nicht. Was hast du gefühlt, als wir am Ufer saßen?“
+> „Ruhe. Und etwas Wärme.“
 
-Tamás merkt an: Am Anfang genügt auch das.
+Domokos merkt sich: Am Anfang genügt auch das.
 
-Beobachte: Hier haben die kleinen, konkreten Zeichen weitergeführt, nicht die große Selbstanalyse.
+Was lohnt sich zu beobachten? Hier brachten kleine, konkrete Zeichen ihn voran, nicht große Selbstanalyse.
 
 [kérdés] Welcher ruhige, angenehme Moment hat dir zuletzt ein Zeichen gegeben, was dir guttut?
 
-### Margit, 67, pensionierte Krankenschwester
+### Ibolya, 67, pensionierte Postangestellte
 
-Margit vermied es jahrzehntelang, über ihre sexuellen Gefühle nachzudenken, weil das in ihrer Familie ein Tabu war. In ihrer Witwenschaft interessiert sie sich nun dafür, schämt sich aber.
+Ibolya vermied es jahrzehntelang, über ihre sexuellen Gefühle nachzudenken, weil das in ihrer Familie ein Tabu war. Jetzt, als Witwe, ist sie neugierig, aber schämt sich.
 
-[példa] Bei Margit war die Vermeidung ein Schutz. Jetzt sind Neugier und Scham gleichzeitig da.
+[példa] Bei Ibolya war Vermeidung Schutz. Jetzt sind Neugier und Scham gleichzeitig da.
 
-> „In meinem Alter schickt es sich nicht mehr, über solche Dinge nachzudenken.“
+> „In meinem Alter denkt man über so etwas nicht mehr nach.“
 > „Wer hat das gesagt?“
 > „Meine Mutter. Aber sie lebt schon lange nicht mehr.“
 > „Dann kannst du heute entscheiden, was zu dir passt.“
 
-Margit spricht mit ihrer Hausärztin über einige körperliche Veränderungen und kauft sich ein Buch.
+Ibolya spricht mit ihrem Hausarzt über einige körperliche Veränderungen und kauft ein Buch.
 
-Beobachte: Auch das Aussprechen der Scham ist ein Fortschritt, und man muss sich damit nicht beeilen.
+Was lohnt sich zu beobachten? Die Scham auszusprechen ist auch ein Fortschritt, und es muss nicht schnell gehen.
 
-[kérdés] Welche alte Regel von „schickt sich“ und „schickt sich nicht“ würdest du weitertragen, und welche würdest du loslassen?
+[kérdés] Welche alte „Das gehört sich“-Regel würdest du weitertragen, und welche loslassen?
 
-**Das Gemeinsame der drei Geschichten:** Bewusstheit ist ein Werkzeug, kein Ziel. Réka nutzte sie für eine gemeinsame Sprache, Tamás für einen Neuanfang, Margit zum Lösen einer alten Scham.
+### Dorina, 29, Freiberuflerin
+
+Dorina lebt in einer Beziehung mit einer Frau und bemerkt, dass die Gespräche um sie herum meist von woanders ausgehen als ihre eigene Erfahrung. Es fällt ihr schwer, Worte für ihre Gefühle zu finden, weil sie die Muster, die sie gesehen hat, nicht als ihre eigenen empfindet.
+
+[példa] Bei Dorina liegt die Schwierigkeit nicht in mangelnder Bewusstheit, sondern in einer fehlenden gemeinsamen Sprache: Ein Großteil der Literatur handelt von heterosexuellen Paaren, daher gibt es wenige Maßstäbe, an denen sie sich messen könnte.
+
+> „Ich weiß nicht, ob das bei mir dasselbe bedeutet.“
+> „Gehen wir nicht von den Fragen aus. Was hast du beobachtet?“
+> „Dass sich bei mir vor der Nähe zuerst die Stimmung ändert.“
+
+Dorina beginnt, in eigenen Worten zu beschreiben, was mit ihr geschieht, und bespricht das mit ihrer Partnerin.
+
+Was lohnt sich zu beobachten? Die Items des Fragebogens passen nicht auf jede Lebenssituation; deine eigene Beobachtung gilt auch dann, wenn die Sprache der Skala nicht genau deine ist.
+
+[kérdés] Welches Wort oder Bild drückt dein inneres Signal besser aus als die Sätze des Fragebogens?
+
+**Was die vier Geschichten gemeinsam haben:** Bewusstheit ist ein Werkzeug, kein Ziel. Boglarka nutzte sie für eine gemeinsame Sprache, Domokos für einen Neubeginn, Ibolya zur Lösung alter Scham, Dorina zum Finden eigener Worte.
 
 ## Kommunikationsbeispiele
 
@@ -178,39 +196,47 @@ Mögliche Sätze, keine Vorschriften.
 
 ## Übungen
 
-Es folgen vier kleine Experimente. Wenn eines davon belastende Erinnerungen, Angst oder starke Scham mit sich bringt, hör auf und wende dich an eine vertraute Person oder eine Fachperson.
+Es folgen fünf kleine Experimente. Wenn eines davon belastende Erinnerungen, Angst oder starke Scham weckt, brich ab und wende dich an eine vertraute Person oder eine Fachperson.
 
 ### 1. Drei-Wörter-Tagebuch
 
-*Wozu es gut ist:* innere Signale benennen. *Wie lange:* zwei Wochen, abends eine Minute.
+*Wofür gut:* Innere Signale benennen. *Wie lange:* zwei Wochen, jeden Abend eine Minute.
 
-Schreib abends drei Wörter darüber, wie du dich körperlich und emotional gefühlt hast. Sexueller Inhalt ist nicht Pflicht.
+Schreib abends drei Wörter darüber, wie du dich körperlich und emotional gefühlt hast. Sexuelle Inhalte sind nicht nötig.
 
-*Vorsicht:* Wenn es unangenehm ist, lass es einfach „ruhig“ oder „müde“ sein.
+*Pass auf:* Wenn es unangenehm ist, lass es einfach „ruhig“ oder „müde“ sein.
 
 ### 2. Der neugierige Beobachter
 
-*Wozu es gut ist:* Aufmerksamkeit ohne Urteil. *Wie lange:* drei Wochen, zweimal pro Woche fünf Minuten.
+*Wofür gut:* Aufmerksamkeit ohne Urteil. *Wie lange:* drei Wochen, zweimal pro Woche fünf Minuten.
 
-Horch neugierig und ohne Bewertung auf eine körperliche Empfindung. Wenn ein Urteil kommt, vermerke „Urteil“ und kehre zur Empfindung zurück.
+Hör einer körperlichen Empfindung neugierig zu, ohne zu bewerten. Wenn ein Urteil kommt, vermerke „Urteil“ und kehre zur Empfindung zurück.
 
-*Vorsicht:* Wenn die Empfindung unangenehm ist, wechsle zu deinem Atem.
+*Pass auf:* Wenn die Empfindung unangenehm ist, wechsle zu deinem Atem.
 
 ### 3. Worte suchen
 
-*Wozu es gut ist:* ein nuancierterer Wortschatz. *Wie lange:* zwei Wochen, einmal pro Woche zehn Minuten.
+*Wofür gut:* ein nuancierterer Wortschatz. *Wie lange:* zwei Wochen, einmal pro Woche zehn Minuten.
 
-Schreib zehn Wörter auf, die verschiedene Schattierungen von Anziehung, Stimmung und Ruhe beschreiben. Unterstreiche das, das zu dir passt.
+Schreib zehn Wörter auf, die verschiedene Schattierungen von Anziehung, Stimmung und Ruhe beschreiben. Unterstreiche das, was zu dir passt.
 
-*Vorsicht:* Teilen ist nicht Pflicht.
+*Pass auf:* Teilen ist nicht verpflichtend.
 
-### 4. Ein Satz für den Partner
+### 4. Langsame Körperwahrnehmung
 
-*Wozu es gut ist:* damit die innere Beobachtung in die Beziehung gelangt. *Wie lange:* eine Woche.
+*Wofür gut:* innere Signale ohne Druck beobachten. *Wie lange:* zwei Wochen, zweimal pro Woche, drei Minuten.
 
-Sag deinem Partner eine kurze, freundliche Beobachtung, oder schreib sie für dich auf, wenn du keinen Partner hast.
+Setz oder leg dich bequem hin. Beobachte zuerst deinen Atem. Geh dann deinen Körper von den Füßen bis zum Kopf durch und vermerke an jeder Stelle nur: warm, kalt, angespannt oder locker. Such keinen sexuellen Inhalt; es genügt zu bemerken, was da ist.
 
-*Vorsicht:* Wenn das Gespräch angespannt wird, macht eine Pause.
+*Pass auf:* Hör sofort auf, wenn Angst, Schwindel, eine belastende Erinnerung oder Taubheit kommt; öffne die Augen, sieh dich um und benenne drei Dinge, die du siehst. Wenn das oft vorkommt, sprich mit einer Fachperson.
+
+### 5. Ein Satz an die Partnerin oder den Partner
+
+*Wofür gut:* die innere Beobachtung in die Beziehung tragen. *Wie lange:* eine Woche.
+
+Sag deinem Partner oder deiner Partnerin eine kurze, freundliche Beobachtung, oder schreib sie für dich auf, wenn du keine Partnerschaft hast.
+
+*Pass auf:* Wenn das Gespräch angespannt wird, macht eine Pause.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

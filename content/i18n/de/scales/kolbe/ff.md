@@ -15,7 +15,7 @@ title: Faktensucher (Handlungsmodi)
 
 Die Skala enthält sechs Aussagen, die du von 1 bis 5 bewertest. Vier handeln von gründlicher Nachforschung, Datensammlung, dem Vergleich von Optionen und präziser Formulierung; zwei sind umgepolt: die eine über Langeweile bei Kernpunkt und Details, die andere über schnelle Entscheidungen auf Grundlage weniger Informationen. Bei den umgepolten Items senkt hohe Zustimmung den Wert. Die Umrechnung des Mittelwerts: (Mittelwert − 1) / 4 × 9 + 1, gerundet, sodass eine ganze Zahl von eins bis zehn entsteht.
 
-[magyarázat] Das ist ein wichtiger Unterschied: Der offizielle Kolbe A Index ist ein Forced-Choice-Instrument, geschützt und kostenpflichtig, unseres dagegen eine einfachere Likert-Skala. Eine Übereinstimmung mit dem offiziellen Messinstrument behaupten wir nicht, und wir haben sie auch nicht untersucht.
+[magyarázat] Der offizielle Kolbe A Index ist ein Forced-Choice-Instrument, geschützt und kostenpflichtig, unseres dagegen eine einfachere Likert-Skala. Eine Übereinstimmung mit dem offiziellen Messinstrument behaupten wir nicht, und wir haben sie auch nicht untersucht.
 
 [kutatás] Zum Kolbe-Modell habe ich in PubMed keine verlässliche Validierungsstudie gefunden, auf die ich mich stützen könnte; den Begriff der „Konation" behandle ich deshalb als theoretisches Modell.
 
@@ -29,13 +29,17 @@ Ein möglicher Kreislauf: Der Einsatz ist hoch oder die Unsicherheit groß, desh
 
 [modell] Die Logik des Modells: Entscheidend ist nicht, welcher Weg klüger ist, sondern ob dein natürliches Tempo auf die Erwartung des Umfelds trifft. In einer Forschungsgruppe ist der Modus Faktensucher ein Schatz, bei schnellem Krisenmanagement eine Last.
 
+[kutatás] Mit dem Verhältnis von Informationssuche und Zufriedenheit befassen sich die Untersuchungen zum Maximieren. Schwartz und Kollegen (2002) fanden in sieben Stichproben, dass bei denen, die immer das Beste suchen (Maximierern), Glück, Optimismus, Selbstwert und Lebenszufriedenheit niedriger, Depression, Perfektionismus und Bedauern höher sind. Iyengar und Kollegen (2006) begleiteten die Jobsuche von Studierenden im Abschlussjahr: Wer stärker zum Maximieren neigte, erhielt Stellen mit 20 % höherem Einstiegsgehalt, war damit aber unzufriedener und erlebte mehr negative Gefühle; das wurde zum Teil durch eine stärkere Stützung auf externe Informationsquellen vermittelt.
+
+[magyarázat] Maximieren ist nicht dasselbe wie der Modus Faktensucher: Beide betreffen Information, doch der Maximierer sucht das „Beste“, der Faktensucher festen Boden. Das Ergebnis zeigt dennoch, dass mehr Information nicht immer mehr Zufriedenheit bedeutet, und es lohnt sich, vorher festzulegen, wann es genug ist.
+
 [kutatás] Nach einer Metaanalyse, die 29 Experimente zusammenfasst, halfen konkrete „Wenn-dann"-Pläne, die festlegen, wann und was du tust, in klinischen oder durch Symptome gekennzeichneten Stichproben stark beim Erreichen von Zielen (Toli et al., 2016).
 
 [magyarázat] Das handelt nicht vom Modus Faktensucher, ist aber praktisch nützlich: Wenn die Nachforschung bei dir die Entscheidung verlangsamt, kann ein vorab festgelegter Plan „wenn ich bis dahin nicht mehr finde, entscheide ich" helfen.
 
 ## Woher es sich entwickeln kann {d}
 
-Sicher wissen wir es nicht, aber einige mögliche Wege bieten sich an. [modell] Erstens: Du bist von vornherein so verdrahtet, erst zu verstehen und dann zu handeln. Zweitens: Du hast es gelernt, weil gründliche Arbeit in deinem Umfeld geschätzt wurde. Drittens: Der Preis einer überstürzten Entscheidung hat dich Nachforschung gelehrt. Viertens: Dein Beruf, etwa juristische, medizinische oder prüfende Tätigkeit, lässt dich täglich die Aufmerksamkeit für Details üben.
+Sicher wissen wir es nicht, aber einige mögliche Wege bieten sich an. [modell] Der erste: Du arbeitest von vornherein so, erst zu verstehen und dann zu handeln. Der zweite: Du hast es gelernt, weil gründliche Arbeit in deinem Umfeld geschätzt wurde. Der dritte: Der Preis einer überstürzten Entscheidung hat dich Nachforschung gelehrt. Der vierte: Dein Beruf, etwa juristische, medizinische oder prüfende Tätigkeit, lässt dich täglich die Aufmerksamkeit für Details üben.
 
 [magyarázat] All das ist nur Vermutung; welcher Weg bei dir eine Rolle spielt, lässt sich dem Fragebogen nicht entnehmen.
 
@@ -43,7 +47,7 @@ Sicher wissen wir es nicht, aber einige mögliche Wege bieten sich an. [modell] 
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hier wirkt der Wunsch nach Sicherheit, Überschaubarkeit und einer fundierten Entscheidung. Schwierig wird es dort, wo die Frist drängt und du den Boden noch nicht für fest hältst. Wer in diesem Modus eher widerstehend ist, kann durch Bemerkungen wie „du fragst zu viel" in Verlegenheit geraten.
+[magyarázat] Hier wirkt der Wunsch nach Sicherheit, Überschaubarkeit und einer fundierten Entscheidung. Schwierig wird es dort, wo die Frist drängt und du den Boden noch nicht für fest hältst. Wer in diesem Modus eher initiierend ist, kann durch Bemerkungen wie „du fragst zu viel“ in Verlegenheit geraten; wer eher widerstehend ist, den können Fragen wie „du weißt noch nicht genug“ stören.
 
 ## Typische automatische Gedanken
 
@@ -87,9 +91,13 @@ Hier wirkt der Wunsch nach Sicherheit, Überschaubarkeit und einer fundierten En
 
 **Faktensucher und Intelligenz.** Der Modus beschreibt keine Fähigkeit, sondern eine instinktive Methode.
 
+**Faktensucher und Offenheit, Gewissenhaftigkeit (bf.O, bf.C).** Offenheit ist Neugier auf neue Erfahrungen und Gedanken, Gewissenhaftigkeit ist Ordnung und Sorgfalt; der Faktensucher zeigt, wie viel Information du vor einer Entscheidung sammelst. Du kannst neugierig und ein schneller Entscheider sein oder sorgfältig und mit wenig Hintergrund zufrieden; die drei sind nicht dasselbe.
+
+[magyarázat] **Faktensucher und Perfektionismus, Kontrollzwang.** Hinter Perfektionismus oder zwanghaftem Kontrollieren kann nicht ein Informationsbedürfnis, sondern Angst stehen: Wenn die Nachforschung die Unsicherheit nicht senkt, sondern weiteres Kontrollieren nach sich zieht, ist es keine Frage des Arbeitsstils mehr. Der Abschnitt „Wann lohnt es sich, Hilfe zu suchen?“ behandelt das.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Dreiteilung (widerstehend, flexibel, initiierend) ist die eigene, lokale Konvention dieses Fragebogens; die Grenzen haben wir nicht aus veröffentlichten Werten übernommen, und es sind keine klinischen Schwellen.
+Die Dreiteilung (widerstehend, flexibel, initiierend) ist die eigene, lokale Konvention dieses Fragebogens, keine klinische Schwelle. Das Kolbe-System verwendet ähnliche Zonen, doch die offiziellen Grenzen konnte ich hier nicht überprüfen, und wir behaupten keine Übereinstimmung.
 
 **1–3 (widerstehend).** Du entscheidest schnell, startest auch mit wenig Information, und Details stören eher. Die Stärke ist das Tempo; der blinde Fleck das ausgelassene Detail.
 
@@ -98,6 +106,8 @@ Die Dreiteilung (widerstehend, flexibel, initiierend) ist die eigene, lokale Kon
 **7–10 (initiierend).** Ohne fundierte Grundlage fällt dir der Aufbruch schwer. Die Stärke ist die Gründlichkeit; der blinde Fleck, dass du trotz der Entscheidung viel wartest.
 
 Keiner der Bereiche ist besser als der andere, und die Zahl zeigt keine Leistung.
+
+[modell] **Die vier Modi zusammen.** Es lohnt sich, die vier Modi (Faktensucher, Systematiker, Schnellstarter, Umsetzer) nebeneinander zu lesen. Hoher Faktensucher und niedriger Schnellstarter: Du sammelst viel und kommst schwer in Gang; ein vorab festgelegter Zeitrahmen kann helfen. Hoher Faktensucher und hoher Schnellstarter: Du willst viel Information und zugleich schnell entscheiden, die Spannung kann sich innen zeigen. Niedriger Faktensucher und hoher Systematiker: Du gehst mit wenig Hintergrund geordnet voran, Details können aber untergehen. Das sind Modell-Lesarten; sechs Items eignen sich nicht für feine Profilierung.
 
 ## Fallbeispiele
 
@@ -109,9 +119,9 @@ Zsolt sucht zu jedem Vertrag frühere Fälle heraus. Nach Meinung seiner Kollege
 
 [példa] Bei Zsolt ist die Nachforschung eine Stärke, die Frist setzt ihn aber unter Druck.
 
-> „Wann reicht die Nachforschung?"
-> „Wenn ich jeden Präzedenzfall gesehen habe."
-> „Nehmen wir drei, und dann entscheiden wir."
+> Kollege: „Wann reicht die Nachforschung?“
+> Zsolt: „Wenn ich jeden Präzedenzfall gesehen habe.“
+> Kollege: „Nehmen wir drei, und dann entscheiden wir.“
 
 Zsolt führt die Regel „drei Präzedenzfälle" ein.
 
@@ -123,9 +133,9 @@ Eszter entscheidet bei der Themenwahl schnell, und dann stellt sich mitten in de
 
 [példa] Bei Eszter gibt die schnelle Entscheidung Schwung, der fehlende Hintergrund ist aber hinterher teuer.
 
-> „Was hast du dir vor dem Thema angesehen?"
-> „Nichts, ich hatte das Gefühl, es wird gut."
-> „Wie wäre es, wenn du dem Hintergrund einen Nachmittag widmest?"
+> Betreuer: „Was hast du dir vor dem Thema angesehen?“
+> Eszter: „Nichts, ich hatte das Gefühl, es wird gut.“
+> Betreuer: „Wie wäre es, wenn du dem Hintergrund einen Nachmittag widmest?“
 
 Eszter beginnt mit einer kurzen Übersichtslektüre.
 
@@ -137,13 +147,15 @@ Márton baut auf Genauigkeit. Auf die Fragen der jüngeren Kollegen antwortet er
 
 [példa] Bei Márton ist Präzision ein Wert, die Kommunikation wird aber schwerfällig.
 
-> „Ich möchte den Kern wissen."
-> „Aber ohne den Hintergrund wäre es irreführend."
-> „Sag es in zwei Sätzen, den Rest auf Nachfrage."
+> Jüngere Kollegin: „Ich möchte den Kern wissen.“
+> Márton: „Aber ohne den Hintergrund wäre es irreführend.“
+> Chef: „Sag es in zwei Sätzen, den Rest auf Nachfrage.“
 
 Márton sagt zuerst den Kern und fragt dann, ob das Detail gebraucht wird.
 
 [kérdés] Was kannst du in zwei Sätzen über das Wichtigste sagen?
+
+[példa] **Zwei Pole in einem Team.** Dóra entscheidet schnell und informiert in zwei Sätzen; Gergely dokumentiert alles und verlangt drei Quellen. Beim Projektstart ist Dóra ungeduldig, Gergely angespannt. Sie vereinbaren: Dóra nennt die Entscheidungsgrundlage in zwei Sätzen, und Gergely sagt, welche Angabe die Entscheidung ändern würde. Beide bekommen etwas von dem, was sie brauchen.
 
 **Was zeigen die drei Geschichten zusammen?** Bei Zsolt war die Grenze der Nachforschung das Thema, bei Eszter der fehlende Hintergrund, bei Márton das Maß der Mitteilung. Derselbe Modus hilft, wenn du weißt, wann es genug ist.
 
@@ -194,10 +206,10 @@ Entscheide bei etwas mit kleinem Einsatz (Restaurant, Film) innerhalb von fünf 
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Es ist keine Frage des Arbeitsstils, wenn hinter der Nachforschung ständige Sorge oder ein wiederkehrender Kontrollzwang steckt und das deinen Schlaf, deine Arbeit oder deine Beziehungen verschlechtert: Dann ist eine Psychologin, ein Psychologe oder der Hausarzt ein guter erster Kontakt. Bei Gedanken, dir selbst etwas anzutun, hilft der kostenlose Lelki Elsősegély (seelischer Erste-Hilfe-Telefondienst) unter 116-123 (Ungarn); bei unmittelbarer Gefahr wähle die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Es ist keine Frage des Arbeitsstils, wenn hinter der Nachforschung ständige Sorge oder ein wiederkehrender Kontrollzwang steckt und das deinen Schlaf, deine Arbeit oder deine Beziehungen verschlechtert: Dann ist eine Psychologin, ein Psychologe oder der Hausarzt ein guter erster Kontakt. Bei Gedanken, dir selbst etwas anzutun, hilft der kostenlose Lelki Elsősegély (seelischer Erste-Hilfe-Telefondienst) unter 116-123 (Ungarn); bei unmittelbarer Gefahr wähle die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Zeichen, dass es nicht mehr um den Arbeitsstil geht: Eine Entscheidung erscheint tagelang unlösbar, selbst bei geringem Einsatz; die Nachforschung bringt nur kurze Erleichterung und es braucht immer neues Kontrollieren; die Gedanken kreisen minutenlang und schmerzen; oder neben der Entscheidungsunfähigkeit treten Angst, Schlafstörungen oder anhaltende Niedergeschlagenheit auf.
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Die Metaanalyse zu Wenn-dann-Plänen (Toli et al., 2016) ist der Hintergrund des praktischen Vorschlags; zum Modus Faktensucher habe ich keine direkte Forschung gefunden.
+[kutatás] Die Metaanalyse zu Wenn-dann-Plänen (Toli et al., 2016) ist der Hintergrund des praktischen Vorschlags, und Schwartz und Kollegen (2002) sowie Iyengar und Kollegen (2006) berichteten über das Verhältnis von Maximieren und Zufriedenheit; zum Modus Faktensucher habe ich keine direkte Forschung gefunden.
 
 Der Kolbe A Index ist ein geschütztes, kommerzielles Instrument; diese Seite ist eine lokale, auf Grundlage des Modells geschriebene Fassung, die mit ihm nicht identisch ist und keine Übereinstimmung misst. Eine ungarische Validierung habe ich nicht gefunden, die Bereiche haben wir selbst gezogen, und keine Fachperson hat den Text durchgesehen. „Konation" ist ein Modell, keine bewiesene psychologische Tatsache, und der Modus ist kein Typ. Wenn dich das Thema lange belastet, kannst du bei einer Fachperson Hilfe finden; die 116-123 (Ungarn) kannst du jederzeit anrufen, bei Gefahr die 112.

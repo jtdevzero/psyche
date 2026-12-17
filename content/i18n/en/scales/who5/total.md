@@ -19,7 +19,9 @@ The questionnaire consists of five positively worded statements: "I have felt ch
 
 According to the review of 213 publications by Topp and colleagues, the WHO-5 is one of the most widely used questionnaires for measuring subjective psychological well-being; it has been translated into more than thirty languages, and the authors say it can be used with adequate validity both as a screening tool for depression and as a treatment outcome.
 
-It doesn't establish an illness, it doesn't look for the cause, and it doesn't replace a medical or psychological examination. Nor does it tell you how "happy" you are: it sums up two weeks of good spirits, calm and energy. I found no validation of the Hungarian version; it is a local translation.
+It does not diagnose illness, does not look for the cause, and does not replace a medical or psychological examination. Nor does it tell you how "happy" you are: it sums up your good mood, calm and energy over two weeks. No publication on the validation of the Hungarian version is known; it is a local translation.
+
+The five items one by one: good spirits and cheerfulness; calm and relaxation; activity and energy; waking up rested; and whether your days were filled with things that interested you. If only one item is low (for example feeling rested), it points more to a specific area (sleep, load) than to a general low mood. If all five are low, the picture is broader, and it is worth looking more deeply at what has tipped the balance.
 
 ## How it works {d}
 

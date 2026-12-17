@@ -25,7 +25,7 @@ Der Wert misst weder Dissoziation noch Depression noch eine Persönlichkeitsstö
 
 ## Wie es funktioniert {d}
 
-Die Funktionsweise des Distanzierten Beschützers lässt sich meist in vier Schritten beschreiben. Erstens beginnt etwas, das eine emotionale Last bringt: Nähe, Kritik, Misserfolg, Trauer, eine Erinnerung. Zweitens stellt sich Überwältigung ein, möglicherweise mit körperlichen Zeichen: Enge in der Brust, Magenkrampf, Schwindel. Drittens „wendet sich“ die Aufmerksamkeit „ab“: Das Denken verlangsamt sich, der Kopf leert sich, auch die Stimme wird flacher. Viertens kommt die Erleichterung, die sich wie Stille anfühlt, aber der Preis der Stille ist auch der Verlust von Verbundenheit und Freude. Das ist keine bewusste Entscheidung, und oft bemerkst du es erst hinterher.
+[modell] Nach einer möglichen Beschreibung läuft der Distanzierte Beschützer in vier Schritten ab; nicht bei allen ist es so. Erstens wird etwas ausgelöst, das emotionale Last bringt: Nähe, Kritik, Misserfolg, Trauer, eine Erinnerung. Zweitens stellt sich Überflutung ein, vielleicht mit körperlichen Zeichen: Enge in der Brust, Magenkrampf, Schwindel. Drittens „wendet sich“ die Aufmerksamkeit ab: Das Denken verlangsamt sich, der Kopf leert sich, die Stimme wird flacher. Viertens kommt Erleichterung, die sich wie Stille anfühlt, doch der Preis der Stille ist auch der Verlust von Verbindung und Freude. Das ist keine bewusste Entscheidung; oft bemerkst du es erst hinterher.
 
 [példa] Zwei Tage nach der Beerdigung seiner Schwester geht András schon wieder zur Arbeit und sagt allen, es gehe ihm gut. Abends sitzt er in der Küche und denkt: „Es tut nicht einmal weh. Mit mir stimmt bestimmt etwas nicht.“ Der Beschützer hat das Gefühl für ein paar Tage abgeschaltet, aber mit ihm auch den Trost: Er weint nicht und bittet niemanden, bei ihm zu sein.
 
@@ -93,7 +93,7 @@ Der Zustand wird am häufigsten durch Nähe (ein liebevoller Satz, eine Umarmung
 
 ## Lebensbereiche
 
-**Partnerschaft.** Der andere Teil erlebt oft, dass er nicht zu dir durchdringt, obwohl er nicht versteht, was er falsch gemacht hat. Die Nähe verschwindet gerade dann, wenn sie nötig wäre. Der Rückzug im Moment der Intimität ist ein häufiges Muster.
+**Partnerschaft.** Das Gegenüber erlebt oft, dass es nicht zu dir durchdringt, obwohl es nicht versteht, was es falsch gemacht hat. Die Nähe schwindet gerade dann, wenn sie nötig wäre. Wenn du der Partner bist, der den Rückzug sieht: Oft geht es nicht um dich. Geduld, Verlässlichkeit und konkrete Sätze können helfen: „Ich sehe, dass du gerade weit weg bist. Du musst nichts sagen, ich bin da. Wann können wir reden?“ Du musst keine Offenheit erzwingen, kannst aber auch deine eigenen Grenzen wahren: Auch deine Erschöpfung zählt, und wenn die Abwesenheit schon lange schmerzt, können Paar- oder Einzeltherapie helfen.
 
 **Familie.** Als Elternteil kann es schwer sein, in den Gefühlen des Kindes präsent zu sein oder schwierige Themen zu besprechen. Als Kind ist es häufig, dass du bei einem Familienstreit „abschaltest“ und später niemand weiß, was du denkst.
 
@@ -103,7 +103,7 @@ Der Zustand wird am häufigsten durch Nähe (ein liebevoller Satz, eine Umarmung
 
 **Gesundheit.** Statt der Gefühle sprechen körperliche Zeichen: Kopfschmerzen, Verspannung, Schlafstörungen. Wer häufig abschaltet, nimmt auch die Körpersignale mit gedrosselter Lautstärke wahr.
 
-**Trauer und Verlust.** Der Beschützer kann in den ersten Tagen der Trauer nützlich sein, denn er ermöglicht dir, das Nötige zu organisieren. Wenn er Monate später noch anhält, kann die Trauer stecken bleiben.
+**Trauer und Verlust.** In den ersten Tagen der Trauer kann der Beschützer nützlich sein, da er dir ermöglicht, das Nötige zu organisieren. Trauer hat viele Stile: Manche weinen, manche sind geschäftig, und beides kann natürlich sein. Gehen monatelang tiefe Niedergeschlagenheit oder Funktionsunfähigkeit damit einher, oder kannst du nicht schlafen oder essen, kann eine Fachperson helfen.
 
 ## Stärken und blinde Flecken
 
@@ -187,7 +187,7 @@ Was lohnt sich zu beobachten? Eszter hat ein Signal bekommen und sich rechtzeiti
 
 Gizellas Mann ist vor drei Jahren gestorben. Seitdem hält sie die Wohnung in Ordnung, kocht, bezahlt Rechnungen. Ihre Tochter macht sich Sorgen, weil ihre Mutter nie weint und nicht über ihren Mann spricht. Gizella sagt: „Ich sehe keinen Sinn darin. Mit Weinen hole ich ihn nicht zurück.“ Nachts wacht sie manchmal auf, weil das Haus leer ist, aber bis zum Morgen vergeht es.
 
-[példa] Bei Gizella schützt der Distanzierte Beschützer vor der Trauer. Der Satz „Ich sehe keinen Sinn darin“ verdeckt Angst: Wenn der Schmerz sich öffnete, könnte sie nicht mehr aufhören. Der Beschützer hielt drei Jahre lang die Ordnung, aber die Trauer kam dabei nicht voran.
+[példa] Bei Gizella kann der Distanzierte Beschützer sie vor der Trauer schützen; es kann auch einfach ihr Trauerstil sein. Der Satz „ich sehe keinen Sinn“ kann auch Angst verbergen: Würde sich der Schmerz öffnen, könnte sie nicht mehr aufhören. Ihre Tochter macht sich Sorgen, doch das Fehlen von Tränen zeigt für sich allein nicht, dass die Trauer feststeckt.
 
 Ihre Tochter fragt an einem Sonntag:
 
@@ -249,6 +249,10 @@ Such einen Menschen, dem du wenigstens ein bisschen vertraust, und sag ihm einen
 Schreib dem Beschützer einen kurzen Brief: „Danke, dass du all die Jahre auf mich aufgepasst hast. Ich glaube, du wusstest, dass es damals das war, was gebraucht wurde. Jetzt möchte ich ausprobieren, wie es wäre, wenn ich mir manchmal erlaube, ein wenig zu fühlen, und du bleibst neben mir.“ Du musst es nicht annehmen, nur lesen.
 
 *Gib acht:* Wenn der Brief heftigen Schmerz oder Selbstvorwürfe weckt, leg ihn beiseite und erzähl es jemandem.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wende dich an eine Fachperson (Hausarzt, Psychologe, Psychiater), wenn die Gefühllosigkeit oder Leere seit Wochen anhält und schmerzt, wenn du Zeitlücken, anhaltende Unwirklichkeitsgefühle oder das Erleben erlebst, dich von außen zu betrachten, wenn dadurch deine Arbeit oder deine Beziehungen leiden oder wenn die Distanz mit dem Erinnern an ein schwieriges Erlebnis einhergeht. Du musst nicht warten, bis es „schlimm genug“ ist. Bei Gedanken an Selbstverletzung oder Hoffnungslosigkeit bleib nicht allein: Der Lelki Elsősegély Telefonszolgálat (seelischer Erste-Hilfe-Telefondienst) ist Tag und Nacht unter 116-123 erreichbar; bei unmittelbarer Gefahr ruf die 112 an.
 
 ## Literatur und Grenzen {d}
 

@@ -19,7 +19,11 @@ Die Aussagen sind lokale ungarische Übersetzungen nach der Kurzform des Europea
 
 Ebenso wenig erfährst du, was du tust: ob du wählst, spendest oder Müll trennst. Die Bandgrenzen (−0,5 und +0,5) hat die Oberfläche selbst festgelegt.
 
+Der Wert ist zentriert, also auf deinen eigenen Durchschnitt bezogen: Vom Mittelwert der Universalismus-Items ziehen wir den Mittelwert aller 21 deiner Antworten ab, sodass es nicht darauf ankommt, ob jemand generell hoch oder niedrig antwortet. Beträgt der Universalismus-Mittelwert zum Beispiel 5,3 und dein Gesamtmittelwert 4,6, ist der Wert +0,7: Im Vergleich zu deinen anderen Werten steht er bei dir weiter vorn. Eine rohe 5,3 erlaubte keinen solchen Vergleich.
+
 ## Wie es funktioniert {d}
+
+[kutatás] Die verfeinerte Theorie von Schwartz und Kolleginnen und Kollegen (2012) unterscheidet 19 Werte und bestätigte das kreisförmige Motivationskontinuum in 15 Stichproben aus 10 Ländern. Der PVQ-21 arbeitet mit den zehn Grundwerten, von denen einer der Universalismus ist.
 
 [modell] Auf dem Wertekreis gehört der Universalismus neben dem Wohlwollen zur Gruppe der Selbsttranszendenz. Ihm gegenüber stehen Selbststärkung, Macht und Leistung; auch zu Tradition und Konformität kann er in Spannung stehen, denn diese schützen die Gepflogenheiten der eigenen Gruppe, der Universalismus dagegen durchbricht auch die Gruppengrenzen.
 

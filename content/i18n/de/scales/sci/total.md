@@ -33,6 +33,8 @@ Die lokale ungarische Übersetzung ist nicht validiert. Der Fragebogen misst die
 
 [magyarázat] Auch körperliche Ursachen kommen infrage: Schmerzen, Reflux, Nebenwirkungen, ein Schilddrüsenproblem, Schlafapnoe oder unruhige Beine. Diese lassen sich mit einem Fragebogen nicht ausschließen.
 
+[magyarázat] Schlafhygiene (Licht, Kaffee, Bildschirme, regelmäßiges Aufstehen) und KVT-I sind nicht dasselbe. Hygiene ordnet Grundgewohnheiten; KVT-I ist ein strukturiertes Programm: Schlaftagebuch, die Zeit im Bett an den tatsächlichen Schlaf anpassen, Bett und Schlaf wieder verbinden und mit sorgenvollen Gedanken arbeiten. Nach der ACP-Leitlinie ist die erste Behandlung der chronischen Schlaflosigkeit die KVT-I, nicht ein Medikament (Qaseem et al., 2016). Sie wird am besten mit einer geschulten Fachperson, bei Bedarf in Absprache mit der Ärztin oder dem Arzt durchgeführt; die Übungen in diesem Kapitel ersetzen sie nicht.
+
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
 Das Bedürfnis nach Erholung und Sicherheit. Der innere Konflikt spannt sich zwischen „Ich muss schlafen“ und „Ich kann nicht abschalten“, und je mehr du es willst, desto weniger klappt es.
@@ -65,6 +67,8 @@ Ein hoher SCI-Wert zeigt, dass dein Schlaf dich derzeit überwiegend unterstütz
 Die Grenzen sind lokale Konventionen, keine veröffentlichten klinischen Werte; die ungarische Fassung ist nicht validiert.
 
 **25–32:** Dein Schlaf ist überwiegend gut genug. **17–24:** Es gibt schwierigere Phasen; es lohnt sich, ein Schlaftagebuch zu führen. **0–16:** Der Schlaf bereitet anhaltend Schwierigkeiten. Das ist keine Diagnose. Wenn das seit Monaten besteht, sprich mit deiner Hausärztin oder deinem Hausarzt.
+
+Die Bereiche gelten für ganze Punktzahlen und überlappen nicht: 16 ist noch der unterste Bereich, 17 schon der mittlere. Die Grenze 16 ist der veröffentlichte Trennwert (Espie et al.); die Grenzen 24 und 25 sind lokale Einteilungen, keine veröffentlichten Werte. Jedes der acht Items zählt 0–4 Punkte; die „schwachen Punkte“ im Ergebnis sind die Items, bei denen deine Antwort 0 oder 1 Punkt ergab, also wo die Schwierigkeit am größten ist. Zwei gleiche Gesamtwerte können daher verschiedene Probleme verbergen: beim einen das Einschlafen, beim anderen die Tagesfolgen.
 
 ## Fälle
 
@@ -110,6 +114,8 @@ Die folgenden Übungen betreffen allgemeine Schlafgewohnheiten; wenn sie deine A
 ### 1. Zwei Wochen Schlaftagebuch
 
 *Ziel:* das tatsächliche Muster. *Zeit:* 3 Minuten jeden Morgen. Schreib auf, wann du ins Bett gegangen bist, wann du aufgestanden bist und wie du dich gefühlt hast.
+
+Beispielzeile: „Montag: um 23:15 ins Bett, Einschlafen nach etwa 45 Minuten, zweimal aufgewacht, um 6:30 aufgestanden; morgens müde, 2/5.“ Du kannst eine Zeile zu Kaffee und abendlichen Bildschirmen ergänzen. Das dient dazu, das Muster zu erkennen, nicht zur genauen Messung. *Vorsicht:* Wenn nächtliches Auf-die-Uhr-Schauen es schlimmer macht, schätze am Morgen, statt zu messen.
 
 ### 2. Abendliches Herunterfahren
 

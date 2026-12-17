@@ -115,7 +115,7 @@ const DOMAINS = [
     en:'Trusting',
     color:'#8b9a5b',
     icon:'VIII',
-    desc:'Mennyire bízol a tested és tartod barátságos, biztonságos helynek. Ez a legmagasabb szintű interoceptív dimenzió — sokszor ez sérül legkorábban traumánál.',
+    desc:'Mennyire bízol a tested és tartod barátságos, biztonságos helynek. Ez a MAIA-2 egyik területe; betegség, fájdalom vagy nehéz tapasztalat után csökkenhet.',
     items:[
       {n:35, t:'Otthon érzem magam a testemben.'},
       {n:36, t:'Úgy érzem, a testem biztonságos hely.'},
@@ -183,7 +183,11 @@ const SCALES = {
 };
 
 // teljes itemlista — Janssen et al. (2002) men's 45-item változat
-// magyar fordítás (validált változat alapján)
+// magyar fordítás: házi fordítás, nem validált (a tételszámok eltérhetnek a közölt alskálákétól)
+
+// magyar szöveg: helyi, nem validált; a tételek saját szövegezésűek, nem az eredeti Janssen-tételek fordításai
+
+// magyar fordítás: helyi; az eredeti angol skála validált, a magyar szöveget hivatalos validációval nem vetették össze
 const ITEMS = [
   // SES (14)
   {n:1, scale:'ses', t:'Amikor egy nagyon vonzó embert látok, már az is felizgat.'},
@@ -274,7 +278,7 @@ const SCHEMAS = [
    items:["Aggódom, hogy azok, akiket szeretek hamarosan meghalnak, annak ellenére, hogy nincs olyan egészségügyi problémájuk, ami ezt indokolttá tenné.","Azt veszem észre, hogy a hozzám közel állókhoz betegesen ragaszkodom, mert attól félek, hogy el fognak hagyni.","Aggódom, hogy szeretteim elhagynak, vagy elhanyagolnak.","Úgy érzem, nincsen stabil érzelmi támaszom.","Nem hiszem, hogy a fontos kapcsolatok örökké tartanak, azt hiszem, előbb-utóbb véget érnek.","A függőségig ragaszkodom az olyan partnerkapcsolatokhoz, ahol a másik fél nem tudja elkötelezni magát irányomban.","Végül, azt hiszem, egyedül maradok.","Kétségbe esem, mikor azt érzem, hogy egy szeretett személy kezd eltávolodni tőlem.","Néha annyira félek, hogy elhagynak, hogy inkább elüldözöm magamtól az embereket.","Nagyon felzaklat, ha valaki elhagy, akár csak rövid időre is.","Nem számíthatok arra, hogy azok, akik támogatnak, rendszerint velem lesznek, amikor erre szükségem van.","Nem engedhetem meg magamnak, hogy túl közel kerüljek másokhoz, mert soha sem lehetek biztos benne, hogy mindig mellettem lesznek, amikor kell.","Úgy tűnik, az életemben legfontosabb szerepet játszó személyek mindig jönnek és mennek.","Sokat aggódom amiatt, hogy az általam szeretett személyek találnak valakit, akit nálam jobban szeretnek, és elhagynak.","A hozzám közel állók mindig nagyon kiszámíthatatlanok voltak. Egyik percben figyelmesek és kedvesek, a másikban haragosak, zaklatottak, magukba zárkóznak, veszekszenek stb.","Annyira szükségem van másokra, hogy aggódom, mi lesz, ha elveszítem őket.","Annyira védtelennek érzem magam, ha nincs mellettem valaki, aki megvédjen, hogy sokszor aggódom, elveszíthetem támaszaimat.","Nem adhatom igazán önmagamat, és nem fejezhetem ki azt, aki valójában vagyok, mert akkor elhagynának."]},
   {kod:"ma", nev:"Bizalmatlanság / Abúzus",      dom:"I", start:28, end:44,
    leiras:"A Bizalmatlanság/Abúzus séma azt a várakozást jelenti, hogy mások szándékosan bántani, kihasználni, becsapni vagy megalázni fognak.",
-   eredet:"Fizikai, érzelmi vagy szexuális bántalmazás gyermekkorban. Szülői kihasználás, manipuláció. Olyan környezet, ahol valóban veszélyes volt megbízni másokban.",
+   eredet:"Lehetséges, de nem biztos háttér: gyermekkori fizikai, érzelmi vagy szexuális bántalmazás, szülői kihasználás vagy manipuláció, illetve olyan környezet, ahol valóban veszélyes volt megbízni másokban. A séma ilyen tapasztalat nélkül is kialakulhat, és a kérdőív nem mutatja meg az okot.",
    viselkedes:"Állandó éberség és gyanakvás. Mások próbára tétele. Védekezőség és nehézség az intimitással. Preemptív támadás.",
    terapia:"Lassú bizalomépítés kis kockázatú helyzetekben. Különbségtétel múlt és jelen között. Kérdezd meg: Van-e valódi jele a rossz szándéknak?",
    items:["Úgy érzem, ki akarnak használni.","Gyakran úgy érzem, meg kell védenem magam másoktól.","Úgy érzem, mások jelenlétében nem engedhetem el magam igazán, mert akkor szándékosan bántani próbálnának.","Ha valaki kedvesen viselkedik velem, feltételezem, hogy akar valamit.","Csak idő kérdése, mielőtt valaki elárul.","A legtöbb ember mindig csak magára gondol.","Nehezemre esik, hogy megbízzak másokban.","Elég gyanakvó vagyok mások hátsó szándékait illetően.","A legtöbb ember ritkán őszinte, és általában nem az, aminek látszik.","Általában próbálom kitalálni, mi lehet a másik hátsó gondolata.","Ha azt gondolom valakiről, hogy bántani akar, igyekszem, hogy én üssek először.","Ha valaki azt akarja, hogy megbízzak benne, előbb be kell bizonyítania a jó szándékát.","Próbára teszem az embereket, hogy lássam, igazat mondanak-e, és valóban jó szándékkal közelednek hozzám.","Hiszek a mondásban: Uralkodj, vagy mások fognak uralkodni rajtad.","Elönt a harag, ha arra gondolok, hogy életem során milyen sokan bántak méltánytalanul velem.","Életem során a hozzám közel állók kihasználtak, vagy felhasználtak saját céljaik érdekében.","Számomra fontos személyek testileg, érzelmileg vagy szexuálisan bántalmaztak."]},
@@ -364,7 +368,7 @@ const SCHEMAS = [
    items:["Fontos számomra, hogy szinte mindenki, akit ismerek, szeressen.","Azért hogy jobban szeressenek, attól függően változtatok magamon, hogy éppen kivel vagyok.","Keményen küzdök, hogy elfogadtassam magam.","Önbecsülésem elsősorban azon múlik, hogy mások milyennek tartanak.","Ha van pénzem, és fontos embereket ismerek, úgy érzem, értékesebb vagyok.","Sok időt töltök külsőm ápolásával, hogy értékesnek tartsanak az emberek.","A teljesítmény akkor ér a legtöbbet számomra, ha mások is észreveszik.","Annyira figyelek arra, hogy elfogadtassam magam másokkal, hogy néha nem is tudom, ki vagyok.","Nehezemre esik célokat tűzni magam elé anélkül, hogy figyelembe venném mások véleményét a választásomról.","Ha visszatekintek életem fontos döntéseire, azt látom, hogy többnyire arra gondoltam: másoknak tetszeni fog, amit teszek.","Azt akarom, hogy szeressenek, még azok is, akiket nem kedvelek.","Ha nem kapok másoktól elég figyelmet, kevésbé fontosnak érzem magam.","Ha egy gyűlésen felszólalok vagy bemutatnak egy találkozón, alig várom, hogy elismerésben részesüljek és csodáljanak.","Sok dicséretre és bókra van szükségem, hogy értékesnek érezzem magam."]},
   {kod:"np", nev:"Negativizmus",                    dom:"V",  start:220, end:230,
    leiras:"A Negativizmus/Pesszimizmus séma azt jelenti, hogy automatikusan a negatív oldalra fókuszálsz, és elvársz, hogy a dolgok rosszul sülnek el.",
-   eredet:"Pesszimista, aggodalmaskodó szülők. Korai traumatikus tapasztalatok. Csalódások sorozata.",
+   eredet:"Pesszimista, aggodalmaskodó szülők mintája lehet. Veszteségek, csalódások sorozata vagy bizonytalan helyzetek is szerepet játszhatnak; az alkat is. Egyik sem biztos nálad.",
    viselkedes:"Automatikus negatív gondolatok. Jó dolgok leértékelése. Mások optimizmusának lehűtése.",
    terapia:"Kognitív átstrukturálás. Hála-napló. Mindfulness a jelenbeli pozitív élményekre.",
    items:["Még ha jól is mennek a dolgok, azt érzem, hogy ez csak átmeneti.","Ha valami jó történik, aggódom, hogy valószínűleg valami rossz fogja követni.","Nem lehet az ember elég elővigyázatos; szinte mindig akad valami, ami rosszul sül el.","Bármennyire keményen dolgozom, aggódom, hogy anyagilag teljesen tönkremehetek.","Aggódom, hogy egy rossz döntés katasztrófához vezethet.","Gyakran kisebb döntéseken is sokat rágódom, mert ha hibát követek el, annak komoly következményei lehetnek.","Jobban érzem magam, ha eleve feltételezem, hogy a dolgok nem fognak sikerülni, így nem fogok csalódni, amikor bekövetkezik a kudarc.","Többet foglalkozom az élet, és a velem történt dolgok negatív oldalával, mint a pozitívval.","Hajlamos vagyok a pesszimizmusra.","A hozzám közelállók aggodalmaskodónak tartanak.","Ha az emberek túlságosan lelkesednek valamiért, kellemetlenül kezdem magam érezni, és úgy érzem, figyelmeztetnem kell őket a fenyegető veszélyekre."]},
@@ -465,16 +469,16 @@ const SECTIONS = [
     titleEm: 'test',
     desc: 'Reflektív funkció — mennyire tudod egyszerre látni magadat és a másikat mint különálló, belső világgal rendelkező lényeket. Plusz testi tudatosság.',
     items: [
-      { text: 'Amikor konfliktus van, képes vagyok elképzelni, hogy a partnerem szemszögéből hogyan néz ki a helyzet.', r: true, sub: 'other_mind' },
-      { text: 'Észreveszem, ha a saját érzésem elhomályosítja, hogy mit érez valójában a másik.', r: true, sub: 'self_mind' },
-      { text: 'Tudom, hogy a mostani reakcióm legtöbbször régebbi mintából jön, nem a jelenből.', r: true, sub: 'temporal' },
-      { text: 'Amikor erős érzésem van, meg tudom nevezni pontosan, hogy mit érzek (nem csak „rossz" vagy „jó").', r: true, sub: 'granularity' },
-      { text: 'Érzem a testemben, mikor aktiválódik egy régi minta — a gondolat előtt már tudom, hogy valami történik.', r: true, sub: 'interoception' },
-      { text: 'Szorongásban a légzésem gyorsul vagy felszínesebb lesz, és ezt észreveszem.', r: true, sub: 'interoception' },
-      { text: 'El tudom képzelni, hogy a partnerem viselkedése mögött saját történet van, ami nem rólam szól.', r: true, sub: 'other_mind' },
-      { text: 'Ha erős érzelmi reakcióm támad, tudok egy percet adni magamnak, mielőtt reagálok.', r: true, sub: 'pause' },
-      { text: 'A testem jelzéseit (feszültség, laza vagy szorító érzés) érzelmi információként használom.', r: true, sub: 'interoception' },
-      { text: 'Tudok különbséget tenni érzelem és tény között („úgy érzem, hogy..." nem ugyanaz, mint „ez történik").', r: true, sub: 'differentiation' }
+      { text: 'Amikor konfliktus van, képes vagyok elképzelni, hogy a partnerem szemszögéből hogyan néz ki a helyzet.', sub: 'other_mind' },
+      { text: 'Észreveszem, ha a saját érzésem elhomályosítja, hogy mit érez valójában a másik.', sub: 'self_mind' },
+      { text: 'Tudom, hogy a mostani reakcióm legtöbbször régebbi mintából jön, nem a jelenből.', sub: 'temporal' },
+      { text: 'Amikor erős érzésem van, meg tudom nevezni pontosan, hogy mit érzek (nem csak „rossz" vagy „jó").', sub: 'granularity' },
+      { text: 'Érzem a testemben, mikor aktiválódik egy régi minta — a gondolat előtt már tudom, hogy valami történik.', sub: 'interoception' },
+      { text: 'Szorongásban a légzésem gyorsul vagy felszínesebb lesz, és ezt észreveszem.', sub: 'interoception' },
+      { text: 'El tudom képzelni, hogy a partnerem viselkedése mögött saját történet van, ami nem rólam szól.', sub: 'other_mind' },
+      { text: 'Ha erős érzelmi reakcióm támad, tudok egy percet adni magamnak, mielőtt reagálok.', sub: 'pause' },
+      { text: 'A testem jelzéseit (feszültség, laza vagy szorító érzés) érzelmi információként használom.', sub: 'interoception' },
+      { text: 'Tudok különbséget tenni érzelem és tény között („úgy érzem, hogy..." nem ugyanaz, mint „ez történik").', sub: 'differentiation' }
     ]
   },
   {
@@ -484,16 +488,16 @@ const SECTIONS = [
     titleEm: 'security',
     desc: 'A szerzett biztonság jelzői — rupture-repair képesség, bizonytalanság-tolerancia, múltra való reflexió, és hogy van-e biztonságos horgony-kapcsolatod.',
     items: [
-      { text: 'A múltbeli kötődési mintáimra reflektálva megértem, honnan jönnek — még ha fájdalmas is.', r: true, sub: 'reflection' },
-      { text: 'Ha aktiválódik a régi minta, képes vagyok megállítani magam — nem mindig, de gyakrabban, mint régen.', r: true, sub: 'pause' },
-      { text: 'Ki tudom mondani a szükségleteimet a partneremnek anélkül, hogy menekülnék vagy támadnék.', r: true, sub: 'need_expression' },
-      { text: 'Tudom önállóan szabályozni az érzelmeimet, nem csak külső megerősítésre támaszkodva.', r: true, sub: 'self_regulation' },
-      { text: 'Már tudom tolerálni a kapcsolati bizonytalanságot anélkül, hogy eltűnjek vagy ráugornék a másikra.', r: true, sub: 'tolerance' },
-      { text: 'Konfliktus után képes vagyok visszatalálni a másikhoz — akár én kérek bocsánatot, akár ő.', r: true, sub: 'repair' },
-      { text: 'Tudok úgy közel maradni egy konfliktusban, hogy nem menekülök el és nem is támadok.', r: true, sub: 'staying' },
-      { text: 'Van legalább egy ember, akivel a legnehezebb pillanatokban is vissza tudunk találni egymáshoz.', r: true, sub: 'secure_base' },
-      { text: 'A visszatalálás (repair) után nem maradnak bennem napokig emésztő érzések.', r: true, sub: 'repair' },
-      { text: 'Érzelmileg nehéz időszakokban van belső erőforrásom, amit a múltbeli tapasztalataimból tudok meríteni.', r: true, sub: 'resilience' }
+      { text: 'A múltbeli kötődési mintáimra reflektálva megértem, honnan jönnek — még ha fájdalmas is.', sub: 'reflection' },
+      { text: 'Ha aktiválódik a régi minta, képes vagyok megállítani magam — nem mindig, de gyakrabban, mint régen.', sub: 'pause' },
+      { text: 'Ki tudom mondani a szükségleteimet a partneremnek anélkül, hogy menekülnék vagy támadnék.', sub: 'need_expression' },
+      { text: 'Tudom önállóan szabályozni az érzelmeimet, nem csak külső megerősítésre támaszkodva.', sub: 'self_regulation' },
+      { text: 'Már tudom tolerálni a kapcsolati bizonytalanságot anélkül, hogy eltűnjek vagy ráugornék a másikra.', sub: 'tolerance' },
+      { text: 'Konfliktus után képes vagyok visszatalálni a másikhoz — akár én kérek bocsánatot, akár ő.', sub: 'repair' },
+      { text: 'Tudok úgy közel maradni egy konfliktusban, hogy nem menekülök el és nem is támadok.', sub: 'staying' },
+      { text: 'Van legalább egy ember, akivel a legnehezebb pillanatokban is vissza tudunk találni egymáshoz.', sub: 'secure_base' },
+      { text: 'A visszatalálás (repair) után nem maradnak bennem napokig emésztő érzések.', sub: 'repair' },
+      { text: 'Érzelmileg nehéz időszakokban van belső erőforrásom, amit a múltbeli tapasztalataimból tudok meríteni.', sub: 'resilience' }
     ]
   }
 ];

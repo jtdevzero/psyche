@@ -2,6 +2,7 @@
 // kötelező titkosítás, ügyfélenkénti végleges törlés, álnév/kód. Csak fiktív adat.
 import assert from 'node:assert/strict'
 import {readFile} from 'node:fs/promises'
+import {fakeIdb} from './lib-fake-idb.mjs'
 import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thRecordResult,thDeleteClient,thSeries,thExportClient,thImportClient,thOpenStore,thValidCode,thCheckAlias,TH_DB,TH_FORMAT,TH_CLIENT_FORMAT} from '../src/core/therapist.mjs'
 import {seal,unpack} from '../backup.mjs'
 const PW='nagyadat-terapeuta-1234'
@@ -55,32 +56,11 @@ await assert.rejects(async()=>thOpenVault(await thExportClient(v,ids[codes[0]],P
 await assert.rejects(async()=>thOpenVault(await seal({drafts:{},history:[],notes:[],goals:[],favorites:[]},'sajat-jelszo-1234'),'sajat-jelszo-1234'),/nem terapeutamódos/)
 await assert.rejects(()=>thOpenVault(sealed,'rossz-jelszo-1234'),/Hibás jelszó/)
 // a lemezre kerülő tároló: csak a lezárt fájl (az idb csere a thOpenStore paraméterén át)
-function fakeIdb(){
- const stores={},names=new Set(),log=[]
- const tick=fn=>queueMicrotask(fn)
- const open=()=>{
-  const req={}
-  tick(()=>{
-   const db={objectStoreNames:{contains:n=>names.has(n)},createObjectStore:n=>{names.add(n);stores[n]=stores[n]||new Map()},close(){},
-    transaction:(n,mode)=>{
-     const tx={},store=stores[n]
-     const wrap=(op)=>(...a)=>{const r={};tick(()=>{r.result=op(...a);tick(()=>tx.oncomplete?.())});return r}
-     tx.objectStore=()=>({get:wrap(k=>store.get(k)),put:wrap((x,k)=>{log.push(JSON.stringify(x));store.set(k,structuredClone(x));return k}),delete:wrap(k=>{store.delete(k)})})
-     return tx
-    }}
-   req.result=db
-   if(!names.has('vault'))req.onupgradeneeded?.()
-   req.onsuccess?.()
-  })
-  return req
- }
- return {idb:{open},stores,log}
-}
 {
  const fake=fakeIdb(),store=thOpenStore(fake.idb)
  assert.equal(await store.load(),undefined)
  await store.save(sealed)
- assert.deepEqual([...fake.stores.vault.keys()],['sealed'])
+ assert.deepEqual([...fake.stores.vault.keys()].sort(),['rev','sealed'])
  const disk=fake.log.join('\n')
  // a titkosított adat véletlen base64: a rövid, tisztán base64-karakterű szavakat (phq9) csak a hosszú mezőkön kívül keressük
  const diskMeta=disk.replace(/[A-Za-z0-9+/=]{65,}/g,'')
@@ -97,7 +77,7 @@ function fakeIdb(){
  const plain=JSON.stringify(work)
  for(const s of [victim,victimId,'FIKTÍV-'+victim+'-','Zöld'])assert.ok(!plain.includes(s),'a törölt ügyfél nyoma a tárolóban: '+s)
  const resealed=await thSealVault(work,PW);await store.save(resealed)
- assert.deepEqual([...fake.stores.vault.keys()],['sealed'],'a tároló egynél több rekordot őriz')
+ assert.deepEqual([...fake.stores.vault.keys()].sort(),['rev','sealed'],'a tárolóban a lezárt rekordon és a rev számlálón kívül más van')
  same(fake.stores.vault.get('sealed'),resealed,'nem az újrazárt fájl van a tárolóban')
  const back=await thOpenVault(await store.load(),PW)
  assert.equal(Object.keys(back.clients).length,CLIENTS-1);assert.ok(!back.clients[victimId])

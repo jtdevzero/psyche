@@ -166,7 +166,7 @@ Ein Gespräch darüber, wann Nachdenken hilft und wann nicht mehr:
 
 ## Übungen
 
-Drei kleine Experimente; sie gehören nicht an die Stelle einer Therapie. Wenn beim Analysieren immer dunklere Gedanken oder ein selbstverletzender Impuls auftauchen, höre auf und sprich mit jemandem, der dir nahesteht.
+Vier kleine Experimente; sie gehören nicht an die Stelle einer Therapie. Wenn beim Analysieren immer dunklere Gedanken oder ein selbstverletzender Impuls auftauchen, höre auf und sprich mit jemandem, der dir nahesteht.
 
 ### 1. Frage und Schritt
 
@@ -191,6 +191,14 @@ Stelle einen Timer. Wenn er abläuft, schreibe auf, was du herausgefunden hast u
 Erzähle jemandem von einer Analyse deiner selbst und bitte um Rückmeldung.
 
 *Hinweis:* Du musst seine Meinung nicht übernehmen, es genügt, wenn sie einen neuen Gesichtspunkt liefert.
+
+### 4. Die „Wie?“-Frage
+
+*Ziel:* vom Kreisen um das „Warum?“ zu konkretem Denken wechseln. *Dauer:* eine Woche, jeweils fünf Minuten.
+
+Wenn du dich fragst „Warum fühle ich das?“ und keine neue Antwort kommt, wechsle die Frage. Zum Beispiel: „Was wäre der nächste kleine Schritt?“ oder „Wie könnte ich heute zehn Prozent besser damit umgehen?“ Schreibe zu einer konkreten Situation eine Frage und zwei, drei mögliche Antworten auf und wähle eine.
+
+*Achtung:* Das ist keine Forderung nach positivem Denken. Wenn das schwere Gefühl nicht nachlässt, genügt es, es zu notieren und morgen darauf zurückzukommen.
 
 ## Wann ist es sinnvoll, Hilfe zu suchen?
 

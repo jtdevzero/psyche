@@ -15,13 +15,15 @@ Die Zahl, die du erhältst, hält nur fest, wie sehr die Aussagen über Argwohn 
 
 ## Was die Skala misst und was nicht {d}
 
-In dieser App ist die Skala eine Einheit des langen YSQ-Fragebogens mit sechsstufigen Antworten. Ihre Aussagen fragen danach, ob du damit rechnest, ausgenutzt oder verletzt zu werden, und wie sehr du deshalb Abstand hältst oder in Bereitschaft bleibst.
+In dieser App ist die Skala eine Einheit des langen YSQ-Fragebogens, mit sechsstufigen Antworten. Ihre Aussagen fragen, ob du damit rechnest, ausgenutzt oder verletzt zu werden, und wie sehr du deshalb Abstand hältst oder in Bereitschaft bleibst.
 
-[modell] Das Instrument beruht auf dem schematherapeutischen Modell von Jeffrey Young. Die ungarische Fassung ist eine lokale Übersetzung, deshalb dienen die Zahlen hier nur der Orientierung.
+[modell] Das Instrument beruht auf Jeffrey Youngs schematherapeutischem Modell. Die ungarische Fassung ist eine lokale Übersetzung, daher dienen die Zahlen hier nur der Orientierung.
 
-Lies drei Dinge nicht in das Ergebnis hinein. Eine hohe Zahl ist keine Paranoia und keine Persönlichkeitsstörung. Sie ist auch keine Erinnerung: Sie spiegelt dein heutiges Urteil und ist kein Protokoll vergangener Ereignisse. Und sie entscheidet nicht, ob dein Argwohn berechtigt ist: Wenn du tatsächlich ausgenutzt oder verletzt wurdest, ist deine Vorsicht verständlich und wertvoll, auch wenn sie im Fragebogen einen hohen Wert ergibt.
+Neben dem Durchschnitt erscheint auch ein ergänzender Indikator: bei wie vielen der 17 Items der Skala du mit 5 oder 6 geantwortet hast („x / 17“). Das ist kein Grenzwert und kein diagnostisches Zeichen; es zeigt nur, wie viele Aussagen stark auf dich zutreffen, auch wenn mittlere Antworten den Durchschnitt nach unten ziehen. Neben einem mäßigen Durchschnitt kann es einige sehr starke Items geben, und umgekehrt.
 
-Anders ist es, wenn du jetzt misshandelt, bedroht oder zu etwas gezwungen wirst: Dann ist nicht das Schema das Thema, sondern deine Sicherheit. Sprich mit einer Vertrauensperson, deiner Hausärztin oder deinem Hausarzt oder einer Fachperson; bei unmittelbarer Gefahr ruf die 112.
+Lies drei Dinge nicht in das Ergebnis hinein. Eine hohe Zahl ist keine Paranoia und keine Persönlichkeitsstörung. Sie ist auch keine Erinnerung: Sie spiegelt dein heutiges Urteil, kein Protokoll vergangener Ereignisse. Und sie entscheidet nicht, ob dein Misstrauen berechtigt ist: Wenn du wirklich ausgenutzt oder verletzt wurdest, ist deine Vorsicht verständlich und wertvoll, auch wenn sie im Fragebogen einen hohen Wert ergibt.
+
+Anders ist es, wenn du gerade misshandelt, bedroht oder genötigt wirst: Dann ist nicht das Schema das Thema, sondern deine Sicherheit. Sag es einer Vertrauensperson, deinem Hausarzt oder einer Fachperson; bei unmittelbarer Gefahr ruf 112 an.
 
 ## Wie es funktioniert {d}
 
@@ -63,9 +65,11 @@ Was hier fehlt, sind Sicherheit und verlässliche Bindung: das Erleben, dass der
 
 ## Wie Argwohn sich im Körper zeigt
 
-Misstrauen ist nicht nur ein Gedanke, sondern auch eine körperliche Bereitschaft. Viele bemerken, dass sich bei einem sich nähernden Fremden oder bei unerwarteter Freundlichkeit der Nacken anspannt, der Kiefer sich zusammenpresst, der Blick schnell umherwandert oder die Stimme ungewöhnlich ruhig und sachlich wird. In anderen Situationen zeigt sich dasselbe als Müdigkeit: Nach einem Tag, an dem du viel auf andere achten musstest, fühlst du dich erschöpft, obwohl scheinbar nichts passiert ist. Körperliche Signale sind nützlich, weil sie die Bereitschaft früher zeigen als die Gedanken. Wenn du erkennst, dass du dich schon angespannt hast, bevor du weißt, warum, kannst du innehalten und dich fragen: Gibt es hier gerade ein konkretes Zeichen, oder ist der alte Alarm losgegangen?
+Misstrauen ist nicht nur ein Gedanke, sondern auch körperliche Bereitschaft. [modell] Es ist möglich, dass sich bei einem sich nähernden Fremden oder unerwarteter Freundlichkeit dein Nacken anspannt, dein Kiefer sich zusammenpresst, dein Blick schnell umherwandert oder deine Stimme ungewöhnlich ruhig und sachlich wird. In anderen Situationen kann sich dasselbe als Müdigkeit zeigen: Nach einem Tag, an dem du viel auf andere achten musstest, fühlst du dich erschöpft, obwohl scheinbar nichts passiert ist. Das sind Beschreibungen, keine gemessenen Daten: Nicht bei allen zeigt es sich so. Körpersignale können nützlich sein, weil sie die Bereitschaft vielleicht früher zeigen als Gedanken. Wenn du erkennst, dass du dich schon angespannt hast, bevor du weißt, warum, kannst du innehalten und dich fragen: Gibt es hier jetzt ein konkretes Zeichen, oder hat der alte Alarm angeschlagen?
 
-Die Grenze zwischen Misstrauen und vernünftiger Vorsicht ist nicht das Ausmaß des Argwohns, sondern seine Flexibilität. Ein vorsichtiger Mensch passt seine Wachsamkeit den Zeichen an: Wenn jemand sein Versprechen mehrmals hält, lässt er nach. Der am Schema hängende Argwohn dagegen besteht unabhängig von Belegen und verbucht gute Erfahrungen als Ausnahme. Wenn du merkst, dass manche Menschen „Ausnahmen“ sind, die Regel selbst sich aber nie ändert, lohnt es sich, bei diesem Gedanken innezuhalten.
+**Vernünftige Vorsicht und Betrug.** Misstrauen und vernünftige Vorsicht gegenüber Betrug sind nicht dasselbe. Bei Online-Betrug, finanzieller Manipulation und verdächtigen Angeboten ist Argwohn Schutz, und es lohnt sich, ihn zu behalten; den Schemagedanken unterscheidet, dass er auch gegenüber nahen, bekannten, wohlmeinenden Menschen wirkt und auch durch gute Erfahrung nicht nachlässt.
+
+Die Grenze zwischen Misstrauen und vernünftiger Vorsicht ist nicht das Maß des Argwohns, sondern seine Flexibilität. Ein vorsichtiger Mensch passt seine Wachsamkeit den Zeichen an: Wenn jemand sein Versprechen mehrfach hält, lässt er nach. Schemagebundener Argwohn dagegen ist oft unabhängiger von Belegen und verbucht gute Erfahrungen meist als Ausnahme. Wenn du Missbrauch erlebt hast oder jetzt in einer missbrauchenden Situation bist, ist deine Vorsicht kein Schema, sondern vernünftiger Schutz; Flexibilität ist dann nicht das Ziel. Wenn du bemerkst, dass manche Menschen „Ausnahmen“ sind, die Regel selbst sich aber nie ändert, lohnt es sich, bei diesem Gedanken innezuhalten.
 
 ## Typische automatische Gedanken
 
@@ -97,15 +101,17 @@ Der Kreislauf wird dadurch aufrechterhalten, dass die Abwehr das kurzfristige Ri
 
 ## Lebensbereiche
 
-**Partnerschaft.** Nähe und Verletzlichkeit sind hier am größten, deshalb ist das Schema hier am stärksten. Vertrauen baut sich langsam auf, und eine kleinere Kränkung kann einen großen Rückschritt bedeuten. Eine häufige Schwierigkeit ist, dass du auch wohlmeinende Gesten des anderen verdächtig findest oder dass du testest: Du erfindest Fragen und Situationen, damit sich zeigt, ob er verlässlich ist.
+**Partnerschaft.** Nähe und Verletzlichkeit sind hier am größten, deshalb ist das Schema hier am stärksten. Vertrauen entsteht langsam, und eine einzelne kleinere Kränkung kann einen großen Rückschritt bedeuten. Eine häufige Schwierigkeit ist, dass du selbst wohlmeinende Gesten des anderen verdächtig findest oder dass du testest: Du erfindest Fragen und Situationen, um herauszufinden, ob er oder sie verlässlich ist. Wenn dein Partner oder Angehöriger misstrauisch ist, kann es helfen, berechenbar zu sein: Du hältst, was du versprichst, sagst vorher Bescheid, wenn sich etwas ändert, und nimmst seine Fragen nicht als persönlichen Angriff. Teste nicht und dräng nicht zur Öffnung: Das Tempo bestimmt er. Wenn Argwohn in Überwachung, Kontrolle oder Misshandlung übergeht, ist das nicht deine Aufgabe: Hol dir Hilfe (Lelki Elsősegély 116-123; bei Gefahr 112).
 
-[kutatás] Einer 35-tägigen Tagebuchstudie mit 228 Paaren zufolge fühlten sich Menschen, die mehr über schlechte Behandlung in der Kindheit berichteten, im Durchschnitt weniger von ihrem Partner verstanden und umsorgt. Dieses Muster beruht auf Selbstauskunft und ist kein Urteil über die Beziehung.
+[kutatás] Laut der 35-tägigen Tagebuchstudie von Vaillancourt-Morel und Kollegen (2023) mit 228 Paaren fühlten sich Menschen, die mehr Misshandlung in der Kindheit berichteten, durchschnittlich weniger von ihrem Partner verstanden und umsorgt. Dieses Muster beruht auf Selbstauskunft und ist kein Urteil über die Beziehung.
 
-**Freundschaft.** Häufig gibt es wenige enge Freunde, und das Teilen fällt schwer. Manche sprechen lange nur über „sichere“ Themen und vertiefen erst, wenn der andere sich schon bei vielen Gelegenheiten bewährt hat.
+**Gesellschaftliche und gemeinschaftliche Wurzeln.** [modell] Misstrauen ist nicht immer eine individuelle Geschichte: Diskriminierung, Minderheitenerfahrung, schlechte Erfahrungen in Institutionen (Behörde, Gesundheitswesen, Arbeitsplatz) oder anhaltende Demütigung können Vorsicht ebenso begründen. Dann ist Argwohn eine vernünftige Antwort auf Signale der Umgebung, nicht deine Schuld, und muss nicht unbedingt „behandelt“ werden. Der Fragebogen trennt das nicht, deshalb lohnt es sich, einen hohen Durchschnitt an deiner eigenen Lebenserfahrung zu messen. Vorsicht und Vertrauen in eine Gemeinschaft schließen sich nicht aus: Vielen hilft es, Vertrauen in einem Umfeld (Gruppe, Gemeinschaft) zu erleben, in dem die Regeln durchschaubar sind.
 
-**Familie.** In der Familie kehren die Rollen der Kindheit schnell zurück. Es lohnt sich, getrennt zu betrachten, was damals geschah und was jetzt geschieht. Du bist nicht verpflichtet, jemandem zu verzeihen oder in Kontakt zu bleiben, der dich verletzt hat.
+**Freundschaft.** Häufig gibt es wenige enge Freunde, und Teilen fällt schwer. Manche Menschen sprechen lange nur über „sichere“ Themen und vertiefen erst, wenn der andere sich schon oft bewährt hat.
 
-**Arbeit.** Hierarchische Verhältnisse, Bewertung und zurückgehaltene Informationen können den Argwohn verstärken. Am Arbeitsplatz kommt es häufig vor, dass jemand alles dokumentiert, nicht delegiert oder nur schwer Hilfe annimmt. Ein schlechter Chef oder ein ausnutzender Arbeitsplatz kann Vorsicht tatsächlich begründen.
+**Familie.** In der Familie kehren Kindheitsrollen schnell zurück. Es lohnt sich, getrennt zu betrachten, was damals geschah und was jetzt geschieht. Du bist nicht verpflichtet, jemandem zu verzeihen oder mit ihm in Kontakt zu bleiben, der dich verletzt hat.
+
+**Arbeit.** Hierarchische Verhältnisse, Beurteilung und zurückgehaltene Informationen können Argwohn verstärken. Am Arbeitsplatz kommt es häufig vor, dass jemand alles dokumentiert, nicht delegiert oder schwer Hilfe annimmt. Ein schlechter Chef oder ein ausbeutender Arbeitsplatz kann Vorsicht tatsächlich begründen.
 
 ## Stärken und blinde Flecken
 

@@ -31,6 +31,8 @@ Der Ablauf sieht typischerweise so aus: Ein Fehler oder eine Verletzung geschieh
 
 [kutatás] Schumann und Dweck fanden in vier Studien, dass es damit zusammenhängt, wie jemand über seine Persönlichkeit denkt, ob er für ein Vergehen die Verantwortung übernimmt: Wer Persönlichkeit für veränderbar hält, übernahm mit größerer Wahrscheinlichkeit Verantwortung, vermutlich weil die Situation für ihn eher eine Entwicklungschance als eine Bedrohung ist. In Schumanns und Ross’ Studie von 2010 entschuldigten sich Frauen häufiger, berichteten aber auch mehr Vergehen, und die Einschätzung der Schwere des Vergehens sagte die Entschuldigung vorher.
 
+[modell] Eine Entschuldigung zu empfangen und eine zu geben ist nicht dasselbe: Dieser Wert zeigt, wodurch du die Entschuldigung eines anderen glaubst, und daraus folgt nicht, dass du selbst so um Verzeihung bittest. Lies ihn zusammen mit den anderen vier Sprachen: Ein 8–0-Profil stützt sich auf ein einziges Element, ein ausgeglichenes (um 4) lässt mehrere Signale gelten. Ist das Profil einseitig, können die fehlenden Sprachen diejenigen sein, die andere benutzen.
+
 [magyarázat] Das deutet darauf hin, dass die Verantwortungsübernahme nicht einfach eine Frage von Charakterfehler oder Tugend ist, sondern auch von der Denkweise und der Schwelle abhängt, ab der eine Kränkung wahrgenommen wird. Die Studien haben jedoch nicht die Kategorie gemessen, sondern allgemeine Prozesse.
 
 ## Woher es kommen kann {d}
@@ -47,13 +49,13 @@ Warum bei dir das Übernehmen von Verantwortung entscheidend wurde, kann die Ska
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Im Hintergrund steht hier oft, dass das Geschehene in Worte gefasst wird und du die Wahrheit nicht allein hüten musst. Bleibt das aus, kann sich zur Kränkung der quälende Zweifel gesellen, dass du vielleicht doch etwas missverstanden hast.
+[magyarázat] Im Hintergrund steht hier oft, dass das Geschehene in Worte gefasst wird und du die Wahrheit nicht allein hüten musst. Bleibt das aus, kann sich zur Kränkung der quälende Zweifel gesellen, dass du vielleicht doch etwas missverstanden hast.
 
-Die innere Spannung besteht aus zwei Sätzen: „Wenn er es doch zugeben würde“ und „wenn ich das verlange, wirke ich kalt“. Das ist besonders dort schwer, wo die Verantwortung tatsächlich geteilt ist, du aber ein einseitiges Eingeständnis erwarten würdest.
+[modell] Die innere Spannung besteht aus zwei Sätzen: „Wenn er es doch zugeben würde“ und „wenn ich das verlange, wirke ich kalt“. Das ist besonders dort schwer, wo die Verantwortung tatsächlich geteilt ist, du aber ein einseitiges Eingeständnis erwarten würdest.
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Im Körper können Anspannung im Oberkörper, ein zusammengepresster Kiefer und schnelles Sprechen auftreten, wenn der andere abwehrt. Die Sprache ist charakteristisch: „du machst immer …“, „du auch …“, „das gehört nicht hierher“. Die authentische Version ist einfach: „Ich habe es verbockt“, „das ist meine Verantwortung“, „ich kann nicht zulassen, dass du es trägst“.
+[példa] Im Körper können Anspannung im Oberkörper, ein zusammengepresster Kiefer und schnelles Sprechen auftreten, wenn der andere abwehrt. Die Sprache ist charakteristisch: „du machst immer …“, „du auch …“, „das gehört nicht hierher“. Die authentische Version ist einfach: „Ich habe es verbockt“, „das ist meine Verantwortung“, „ich kann nicht zulassen, dass du es trägst“.
 
 ## Typische automatische Gedanken
 
@@ -75,7 +77,7 @@ Der Kreislauf kann sich lösen, wenn der, der den Fehler gemacht hat, zuerst sei
 
 **Partnerschaft.** Hier ist das Eingeständnis oft emotional aufgeladen: „Du hattest recht“ bekommt mehr Gewicht als ein Versprechen.
 
-**Familie.** Wenn ein Erwachsener ausspricht, dass er einen Fehler gemacht hat, lernt das Kind auch, dass man das überleben kann.
+[magyarázat] **Familie.** Wenn ein Erwachsener ausspricht, dass er einen Fehler gemacht hat, lernt das Kind auch, dass man das überleben kann.
 
 **Arbeit.** Die genaue Klärung der Verantwortung ist oft nötig und erwartet, wie sicher es ist, einen Fehler zuzugeben, hängt aber auch von der Organisationskultur ab.
 
@@ -85,9 +87,9 @@ Der Kreislauf kann sich lösen, wenn der, der den Fehler gemacht hat, zuerst sei
 
 ## Stärken und blinde Flecken
 
-*Stärken.* Wer die Verantwortungsübernahme sucht, sieht klar, lässt den Fehler nicht verschwimmen und neigt selbst dazu, es zuzugeben, wenn er sich geirrt hat.
+[magyarázat] *Stärken.* Wer die Verantwortungsübernahme sucht, sieht klar, lässt den Fehler nicht verschwimmen und neigt selbst dazu, es zuzugeben, wenn er sich geirrt hat.
 
-*Blinde Flecken.* Die Suche nach der Wahrheit verengt sich manchmal starr zur Schuldfrage und lässt keinen Raum für Umstände und Gegenseitigkeit. Dann kann auch das Einfordern von Verantwortungsübernahme Teil eines Machtkampfs sein.
+[magyarázat] *Blinde Flecken.* Die Suche nach der Wahrheit verengt sich manchmal starr zur Schuldfrage und lässt keinen Raum für Umstände und Gegenseitigkeit. Dann kann auch das Einfordern von Verantwortungsübernahme Teil eines Machtkampfs sein.
 
 ## Abgrenzung
 
@@ -98,6 +100,8 @@ Der Kreislauf kann sich lösen, wenn der, der den Fehler gemacht hat, zuerst sei
 **Verantwortungsübernahme und Misshandlung.** In einer misshandelnden Beziehung kann nach dem wiederholten „Ich bin schuld“ dasselbe Verhalten zurückkehren; dann bedeutet der Satz keine Besserung, sondern kann Teil des Kreislaufs sein.
 
 **Verantwortung und Schuldgefühl.** Schuldgefühl ist ein Gefühl, Verantwortung ein Eingeständnis; beides kann vorhanden sein, ist aber nicht dasselbe.
+
+**Erzwungene und aufrichtige Entschuldigung.** [magyarázat] Wird der Satz unter Druck herausgepresst („Sag, dass es dir leidtut!“), sind die Worte da, die Übernahme aber nicht, und das Gegenüber spürt es oft. [modell] Entschuldigungsnormen unterscheiden sich je nach Kultur und Familie: Mancherorts zählt das gesprochene Wort, anderswo die Tat oder die bloße Anwesenheit. Diese Skala misst eine einzelne Präferenz, nicht die richtige Kultur.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -168,6 +172,8 @@ Vilmos schweigt zuerst, dann nickt er. Das Versetzen des Zauns wird schon Teil d
 Beachte: Ein konkreter Satz, in dem der Sprecher die Tat übernimmt, kann einen alten Frost schmelzen.
 
 [kérdés] Gibt es eine alte Angelegenheit, in der ein einziger Satz zum Öffnen genügen würde?
+
+[példa] **Wenn die Verantwortung tatsächlich geteilt ist.** Zwei Kollegen geraten über ein gemeinsames Projekt aneinander: Der eine schickte das Material zu spät, der andere sagte nicht, dass sich die Frist geändert hatte. Ein „teilweises Eingeständnis“ geht dann in Schritten: zuerst der eigene Anteil („Ich habe das Material zu spät geschickt“), dann die Bitte („Schauen wir, wo das Signal verloren ging“), zuletzt ein eigenes Gespräch über den Anteil des anderen. Ein teilweises Eingeständnis ist keine Leugnung, sondern Genauigkeit, und es bringt oft weiter als gegenseitige Schuldzuweisung.
 
 **Was zeigen die drei Geschichten zusammen?** Péter hat das „aber“ abgelegt, Anita hat den konkreten Handelnden verlangt, Vilmos hat ein ausgesprochenes „Das ist mein Fehler“ gehört. Gemeinsam ist die einfache, konkrete Form des Übernehmens.
 

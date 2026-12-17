@@ -5,7 +5,7 @@ instrument: tki
 tier: B
 status: mintafejezet
 review: nincs
-sources: [ogunyemi2010, sportsman2007, labrague2018, gelfand2002, kulesa2023]
+sources: [ogunyemi2010, labrague2018, gelfand2002]
 related: [tki.coll, tki.compr, tki.avoid, smi.angry, smi.demanding, bf.A]
 updated: 2026-12-15
 ---
@@ -32,9 +32,11 @@ A pontszám nem mondja meg, hogy kemény vagy-e, és nem jósolja meg, hogyan ha
 
 A modell két tengelyt használ: mennyire viszed a saját érdekedet, és mennyire a másikét. A versengő mód a „sokat az enyémből, keveset a tiédből” sarok. A modell szerint mindenki mind az öt módot használja, csak különböző gyakorisággal és helyzetben.
 
-A pillanatnyi sor jól követhető. Kiváltó helyzet: valaki az utadba áll, vagy olyasmit kér, amit nem tartasz helyesnek. A gondolat: „ebből nem engedhetek.” Az érzés: feszültség, lendület, néha düh vagy bizonyítási vágy. A testben: kiegyenesedő tartás, emelkedő hang, gyorsuló szívverés. Viselkedésben: határozott érvelés, megszakítás, nyomás, döntés előre. A következmény helyzetfüggő: ha igazad volt és sürgős volt, nyertél időt; ha nem, elveszíthetsz információt és bizalmat.
+[modell] A pillanatnyi sor jól követhető. Kiváltó helyzet: valaki az utadba áll, vagy olyasmit kér, amit nem tartasz helyesnek. A gondolat: „ebből nem engedhetek.” Az érzés: feszültség, lendület, néha düh vagy bizonyítási vágy. A testben megjelenhet kiegyenesedő tartás, emelkedő hang, gyorsuló szívverés. Viselkedésben: határozott érvelés, megszakítás, nyomás, döntés előre. A következmény helyzetfüggő: ha igazad volt és sürgős volt, nyertél időt; ha nem, elveszíthetsz információt és bizalmat.
 
 [kutatás] Ogunyemi és munkatársai 2010-ben 19 rezidenst vizsgáltak a TKI-vel. Az adminisztratív feladatot is ellátó „hozzájáruló” rezidensek között magasabb volt a versengő pontszám (58% szemben 17%-kal), a problémás, felzárkóztatásra szoruló csoportban pedig magasabb az elkerülés és az alkalmazkodás. A minta nagyon kicsi, és a vizsgálat nem mondja, hogy a versengés „jó”.
+
+[kutatás] Labrague és mtsai (2018) 25 vizsgálatot összegző integratív áttekintése szerint az ápolók leggyakrabban az együttműködő (integráló) módot használták, utána az alkalmazkodást, a kerülést és a versengést pedig a legritkábban. Ez csoportszintű, nem magyar eredmény, és nem a te helyzetedet írja le.
 
 [magyarázat] Ebből legfeljebb annyi látszik, hogy a határozott kiállás bizonyos szerepekben és helyzetekben együtt járhat az eredményes működéssel. Hogy mi az ok és mi a következmény, nem derül ki.
 
@@ -42,21 +44,19 @@ A pillanatnyi sor jól követhető. Kiváltó helyzet: valaki az utadba áll, va
 
 Hogy nálad honnan jön a keménység, azt egy kérdőív nem tudja. Négy lehetséges út következik; kombinálódhatnak, de akár egyik sem a tiéd.
 
-[modell] Az első a szerep: ahol a döntés a te felelősséged, ott a határozottság elvárás, és idővel megszokássá válhat. Vezetők, mentők, sportolók gyakran ide tartoznak.
+[modell] Az első a szerep: ahol a döntés a te felelősséged, ott a határozottság elvárás, és idővel megszokássá válhat. Ez gyakrabban fordulhat elő vezetői vagy sürgősségi szerepben, de ebből nem következik, hogy mindenki ilyen.
 
 [magyarázat] A második a tanult siker. Ha a kitartás sokszor bevált (például a családban vagy iskolában), a versengő lépés magától érthetővé válik. A harmadik a védelem: aki korábban azt tapasztalta, hogy ha nem küzd, nem veszi figyelembe senki, könnyebben választja a harcot. A negyedik temperamentum és kultúra.
 
-[kutatás] Gelfand és munkatársai 2002-ben négy vizsgálatban azt találták, hogy a vita során az igazságosságról alkotott, önmagunkat előnyben részesítő ítéletek az individualista kultúrákban (például az Egyesült Államokban) gyakoribbak, a kollektivista kultúrákban (például Japánban) kevésbé. A minta nem magyar, és ez nem a versengő mód eredetéről szól.
-
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A versengés mögött gyakran a hatékonyság, a méltóság, az igazság vagy a biztonság szükséglete áll. Aki megtanulta, hogy az enyhe hang elvész, az nem mer kevesebbet használni.
+[magyarázat] A versengés mögött gyakran a hatékonyság, a méltóság, az igazság vagy a biztonság szükséglete állhat. Aki megtanulta, hogy az enyhe hang elvész, annak nehezebb lehet kevesebbet használni belőle.
 
-A belső feszültség általában két mondat között húzódik: „ha nem nyomom, nem történik meg” és „miért nem akarnak velem dolgozni?” A kettő egyszerre lehet igaz.
+[modell] A belső feszültség általában két mondat között húzódik: „ha nem nyomom, nem történik meg” és „miért nem akarnak velem dolgozni?” A kettő egyszerre lehet igaz.
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A versengő állapot tempója gyors, a mondatok rövidek, gyakran kijelentő módúak: „ez így lesz”, „nincs miről beszélni”. A kérdések retorikaiak. Testben izomfeszülés a vállban és az állkapocsban, előreforduló törzs, kevés szemkontaktus-szünet.
+[példa] A versengő állapot tempója gyors, a mondatok rövidek, gyakran kijelentő módúak: „ez így lesz”, „nincs miről beszélni”. A kérdések retorikaiak. Testben izomfeszülés a vállban és az állkapocsban, előreforduló törzs, tartós szemkontaktus.
 
 Figyeld meg, hol érzed előbb a „nyerni kell”-t: a mellkasodban, a kezedben, a torkodban? Ez a korai jel arra is jó, hogy még a mondat előtt eldöntsd, valóban ezt a módot akarod-e használni.
 
@@ -82,11 +82,11 @@ A fenntartó kör egyszerű: nyomás, a másik visszahúzódik vagy elhallgat, t
 
 **Család.** Szülőként a határozott szabály hasznos, de ha minden vita parancsba torkollik, a gyerek nem tanul tárgyalni.
 
-**Munka.** Itt a legnagyobb a hasznos tartomány (válság, határidő), és a legnagyobb a kockázat is: a csapat nem szól, ha hibázol.
+**Munka.** Itt a legnagyobb a hasznos tartomány (válság, határidő), és a legnagyobb a kockázat is: a csapat nem szól, ha hibázol. Hatalmi aszimmetriánál (főnök és beosztott) a versengő viselkedés a másik félnek biztonsági kérdés is lehet: ha ő nem mer nemet mondani, a csend nem egyetértés. Előfordulhat, hogy nőktől és férfiaktól más határozottságot várnak el; ez helyzetfüggő, és ebben a fejezetben nem vizsgáltuk.
 
 **Barátság.** A baráti vitákban a győzelem ritkán ér annyit, mint a barát.
 
-**Egészség és test.** A tartós versengő feszültség a testen is nyomot hagyhat: alvás, izomfeszülés, ingerlékenység.
+[magyarázat] **Egészség és test.** A tartós versengő feszültség a testen is nyomot hagyhat: alvás, izomfeszülés, ingerlékenység.
 
 ## Erősségek és vakfoltok
 
@@ -106,15 +106,17 @@ A fenntartó kör egyszerű: nyomás, a másik visszahúzódik vagy elhallgat, t
 
 **Zaklatás, bántalmazás.** A versengő mód nem azonos azzal, ha valaki fenyeget vagy megfélemlít. Ez a skála erre nem alkalmas.
 
+[magyarázat] **A másik négy móddal együtt.** A versengő pontot érdemes az együttműködő, a kompromisszumos, a kerülő és az alkalmazkodó móddal együtt olvasni (tki.coll, tki.compr, tki.avoid, tki.acc); a kérdőív összesítő mutatói, az önérvényesítés (tki.assert) és az együttműködés (tki.coop) is ezt segítik. Magas versengő és magas együttműködő pont: határozott, de a másikat is komolyan vevő stílus; magas versengő és alacsony együttműködő pont: a „győzni kell” szokás.
+
 ## Alacsony, közepes és magas pontszám {d}
 
-Az érték 1 és 5 közé esik. A három tartományt mi húztuk meg, nem mögöttük álló mérés: se norma, se klinikai küszöb.
+Az érték 1 és 5 közé esik. A három tartományt mi húztuk meg (2,4 vagy kevesebb; 2,5–3,5; 3,6 vagy több), nem mögöttük álló mérés: se norma, se klinikai küszöb.
 
-**Alacsony (2 alatt, illetve 2–3 között).** Ritkán érvényesíted nyíltan az álláspontodat. Ez békés is lehet, de ha közben elmarad egy fontos kiállás, érdemes megnézni, kinek fizet ez.
+**Alacsony (2,4 vagy kevesebb).** Ritkán érvényesíted nyíltan az álláspontodat. Ez békés is lehet, de ha közben elmarad egy fontos kiállás, érdemes megnézni, kinek fizet ez.
 
-**Közepes (3–4).** Helyzettől függően váltasz: van, amikor keményebben kiállsz, van, amikor nem.
+**Közepes (2,5–3,5).** Helyzettől függően váltasz: van, amikor keményebben kiállsz, van, amikor nem.
 
-**Magas (4 fölött).** Gyakran a versengő mód az első reakciód. Ez nem hiba, de érdemes megnézni, hány vitában választottad tudatosan.
+**Magas (3,6 vagy több).** Gyakran a versengő mód az első reakciód. Ez nem hiba, de érdemes megnézni, hány vitában választottad tudatosan.
 
 A tartományok nem osztályzatok; a mód értéke a helyzettől függ.
 
@@ -124,9 +126,9 @@ Bence, Réka és Márta költött alakok; a versengés három különböző arc�
 
 ### Bence, 34 éves, építésvezető
 
-Bence a lépcsőház szerkezeti hibáját észreveszi, és a vita nem tűr halasztást: leállítja a munkát. A brigádvezető tiltakozik, de Bence nem enged. Később kiderül, hogy a hiba valós volt.
+Bence a lépcsőház szerkezeti hibáját észreveszi, és a veszély nem tűr halasztást: leállítja a munkát. A brigádvezető tiltakozik, de Bence nem enged. Később kiderül, hogy a hiba valós volt.
 
-[példa] A versengő mód itt életmentő volt: a tét nagy, az idő kevés. A gond az utána jött: Bence az egész héten parancsokat osztott, és a brigád elhallgatott.
+[példa] A leállítás nem versengés a TKI értelmében, hanem határozott, kötelező kiállás egy biztonsági ügyben: a tét nagy, az idő kevés. A versengés utána kezdődött: Bence az egész héten parancsokat osztott, és a brigád elhallgatott.
 
 > „Nem tudtunk szólni, mert te úgyis lezártad.”
 > „A hiba miatt kellett.”
@@ -168,6 +170,8 @@ Márta ezen napokig gondolkodik, aztán egy következő gyűlésen kérdezéssel
 Mit érdemes megfigyelni? A távolmaradás is visszajelzés.
 
 [kérdés] Kik hallgatnak el melletted, és mit mondanának, ha biztonságban éreznék magukat?
+
+[példa] **A másik oldalról.** Dani a brigádban azt mondja: „Mire kinyitnám a számat, már döntöttek.” Nem ellenkezik, mert fél, hogy kiesik a csapatból, de a hibákat sem jelzi időben. Ha Bence kérdezne („Te mit látsz?”), Dani szóba hozhatná, amit lát. A visszahúzódó fél csendje információ, nem egyetértés.
 
 **Mit mutat a három történet együtt?** Bence a mód mellé időt adott a csapatnak, Réka a szerep váltását gyakorolta, Márta a kérdezést. Mindhárom nyereség a határozottság megtartásával járt.
 
@@ -216,12 +220,20 @@ Egy erős vita után mondd ki: „A tartalommal kiállok, a hangnemért bocsána
 
 *Vigyázz:* csak akkor, ha így érzed.
 
+### 5. Időkérés vita közben
+
+*Cél:* a hevület megszakítása a helyreállítás érdekében. *Idő:* alkalmanként.
+
+Mondd ki: „Most túl hevesen beszélek, kérek tíz percet, és visszajövök.” Lépj el, lélegezz lassan, majd térj vissza, és kezdd azzal, mit hallottál a másiktól. Helyreállító mondat: „Az álláspontom megmarad, a hangnemet sajnálom, nézzük meg együtt.”
+
+*Vigyázz:* az időkérés nem elmenekülés: mondd meg, mikor jössz vissza, és tartsd be.
+
 ## Mikor érdemes segítséget kérni?
 
 Ha a vitáid rendre eldurvulnak, emiatt romlanak a kapcsolataid, vagy magadtól vagy másoktól félsz a dühöd miatt, pszichológus, mediátor vagy coach tud segíteni. Önmagad vagy más bántására irányuló gondolatnál a 116-123 számon beszélhetsz valakivel, azonnali veszélyben pedig a 112-t kell hívni.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozások: a TKI és a rezidensi teljesítmény (Ogunyemi 2010), a stílusok eloszlása egészségügyi hallgatóknál (Sportsman 2007) és ápolóknál (Labrague 2018, az áttekintés szerint az ápolók a versengést használták a legritkábban), a mód stabilitása az első rezidensi évben (Kulesa 2023, ahol az átlagos stílusok alig változtak), és a kultúra szerepe a vitában (Gelfand 2002). Mindegyik csoportszintű, nem magyar mintán készült.
+[kutatás] Hivatkozások: a TKI és a rezidensi teljesítmény (Ogunyemi 2010), az ápolók konfliktuskezelési stílusai (Labrague 2018) és a kultúra szerepe a vitában (Gelfand 2002). Mindegyik csoportszintű, nem magyar mintán készült.
 
 Végül a szűk keretek: öt kérdésből álló, helyben készült, nem validált összeállítás; szakértő nem olvasta át; az eredmény helyzetfüggő hajlamot mutat, nem típust.

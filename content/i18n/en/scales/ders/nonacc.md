@@ -21,6 +21,8 @@ Of eighteen items you see only three here, and that is too few for a fine pictur
 
 What it doesn't measure: it doesn't tell you whether your feelings are “right”, it doesn't distinguish sober shame from the kind that is harmful, and it doesn't show why the shame is there. It doesn't measure a mood disorder, anxiety or a personality disorder, and it points to no diagnosis. Nor does it show how much you show your feelings outwardly. Someone who holds back a lot but bears it calmly inside can land as low as someone who cries openly and isn't ashamed of it.
 
+[magyarázat] It is worth separating this from two nearby ideas. The self-judgment side of the self-compassion scale (scs.SJ) asks how harsh you are toward yourself; this DERS area asks what you do with being upset. Norms of emotional expression also differ between communities: in many Hungarian families “don't cry” is part of everyday language, and this scale cannot tell whether it lives in you as a cultural rule or as your own judgment.
+
 We drew the line between low, medium and high ourselves: we put the values of 2.5 and 3.5 used for the average of the whole questionnaire onto the average of the three items. No study confirms that in your life the difficulty begins exactly there.
 
 ## How it works {d}
@@ -37,7 +39,7 @@ Three typical outcomes can be seen. One is holding back: you swallow it, don't s
 
 [magyarázat] The last distinction matters in everyday life: acceptance here does not mean that you resign yourself to a bad situation. It means that you don't treat your feeling as a mistake. Meanwhile you can change the situation at any time.
 
-The other side of the loop is the body. During embarrassment the face often warms up, breathing flattens, the gaze drops, and we almost compulsively start to look for who saw. These sensations are not symptoms of the original feeling but the bodily companions of shame. Someone who learns to separate them often sees more clearly after the first minute what their “main” feeling is.
+[magyarázat] The other side of the loop is the body. During embarrassment the face often warms up, breathing flattens, the gaze drops, and we almost compulsively start to look for who saw. These sensations are not symptoms of the original feeling but the bodily companions of shame. Someone who learns to separate them often sees more clearly after the first minute what their “main” feeling is.
 
 ## Where it may come from {d}
 
@@ -115,13 +117,21 @@ Nonacceptance most often kicks in in situations where the feeling may be publicl
 
 ## Distinctions
 
-**Shame and guilt.** Guilt points to an act (“I did this wrong”), shame to the whole person (“something is wrong with me”). In the work by Kim and colleagues (2011), summarizing 108 studies and 22,411 people in total, shame and depressive symptoms were related at r = 0.43, guilt and symptoms at r = 0.28. General guilt, independent of the specific situation (r = 0.42), fell barely behind shame. All of this is co-occurrence; it doesn't show the direction.
+**Shame and guilt.** Guilt points to an act (“I did this wrong”), shame to the whole person (“something is wrong with me”).
+
+[kutatás] In the work by Kim and colleagues (2011), summarizing 108 studies and 22,411 people in total, shame and depressive symptoms were related at r = 0.43, guilt and symptoms at r = 0.28. General guilt, independent of the specific situation (r = 0.42), fell barely behind shame.
+
+[magyarázat] All of this is co-occurrence; it doesn't show the direction, nor which feeling causes which in you.
 
 **Acceptance and resignation.** Acceptance concerns feelings, resignation concerns situations. The result of Ford and colleagues (2018) too was tied to the acceptance of emotional experiences.
 
 **Acceptance and suppression.** Someone who accepts doesn't necessarily say aloud what they feel. Acceptance is an inner relationship; expression is an outer decision, determined by the given situation.
 
-**Nonacceptance and avoidance.** The concept of experiential avoidance is broader: it describes that someone doesn't want to remain in contact with unpleasant inner experiences. According to the 2007 review by Chawla and Ostafin, the concept may play a role in many disorders, but its exact definition and measurement are still unclear. The DERS nonacceptance area is narrower than this: it measures only the judging reaction.
+**Nonacceptance and avoidance.** The concept of experiential avoidance is broader: it describes that someone doesn't want to remain in contact with unpleasant inner experiences.
+
+[kutatás] According to the 2007 review by Chawla and Ostafin, the concept may play a role in many disorders, but its exact definition and measurement are still unclear.
+
+[magyarázat] The DERS nonacceptance area is narrower than this: it measures only the judging reaction.
 
 **High score and depression or anxiety.** A high score doesn't indicate that you have such a disorder. The questionnaire gives no diagnosis, and there can be a significant mood problem even with a low score.
 
@@ -141,7 +151,7 @@ The bands don't grade you. What's at stake is how much shame stands in your way,
 
 ## Cases
 
-Zsuzsa, Bence and Lilla are not real people: I edited them so that we see three different ways in which the judging of feelings can show itself. Your story may differ from any of them.
+Zsuzsa, Bence, Lilla and Ilona are not real people: we edited them so that we see four different ways in which the judging of feelings can show itself. Your story may differ from any of them.
 
 ### Zsuzsa, 34, graphic designer
 
@@ -198,7 +208,23 @@ What is worth observing? Lilla's suffering didn't decrease immediately. The chan
 
 [kérdés] Is there a loss or a change that you think it is “not legitimate” for you to grieve?
 
-**What do the three stories show together?** Zsuzsa wrote the two down in two columns, Bence looked for words for what he feels, Lilla received permission from herself. They arrived at the same place by different paths: the accusation and the feeling began to separate.
+### Ilona, 71, retired
+
+Ilona nursed her husband for three years, and now he has died. After the funeral she notices that alongside the grief she also feels relief, and this makes her feel guilty: “How can this be in me?” She thinks she is doing grief wrong too, because she doesn't cry enough, and the relief hurts her even more.
+
+[példa] In Ilona's case nonacceptance appears not as shame but as guilt: she brings an accusation against her own feeling, even though after long caregiving pain and relief can exist together.
+
+> “Mum, you did everything for three years. Could both be true?”
+> “Both?”
+> “The loss, and the relief.”
+
+Ilona is silent for a long time, then nods. That evening she says both out loud for the first time.
+
+What is worth observing? The guilt here was not about an act but about the mere existence of a feeling. If grief comes with weeks of loss of appetite, sleep problems or hopelessness, it is worth seeing a family doctor.
+
+[kérdés] Is there a feeling in your grief, or in a hard period, for which you bring an accusation against yourself?
+
+**What do the four stories show together?** Zsuzsa wrote the two down in two columns, Bence looked for words for what he feels, Lilla received permission from herself, Ilona said the two feelings out loud side by side. They arrived at the same place by different paths: the accusation and the feeling began to separate.
 
 ## Communication examples
 
@@ -213,7 +239,7 @@ Sentence ideas for putting feelings into words; adapt them to your own voice.
 
 ## Exercises
 
-The four experiments work separately, and you don't have to keep an order. If panic, a sudden flood of memories or strong anxiety comes up in any of them, stop, and talk to someone you trust or to a professional. After grief or abuse, try them with a companion.
+The five experiments work separately, and you don't have to keep an order. If panic, a sudden flood of memories or strong anxiety comes up in any of them, stop, and talk to someone you trust or to a professional. After grief or abuse, try them with a companion.
 
 ### 1. Two columns
 
@@ -246,6 +272,14 @@ If you feel guilty, ask: what did I do or not do that I would like to make amend
 Choose a moderate feeling that is not too painful (at most 3–4 on a ten-point scale). Sit down for ten minutes, name where you feel it in your body, and watch what it does as time passes. If the feeling becomes too strong, stop and turn your attention to your surroundings.
 
 *Be careful:* don't use it alone during strong grief, trauma or panic.
+
+### 5. Sixty seconds with the body
+
+*Goal:* to name the bodily signs of shame without judging them. *Duration:* one minute, whenever shame comes up.
+
+Take a slow breath and name to yourself where you feel it: in your face, your chest, your gaze? Don't change anything, just give it a name: “my face is warm, my chest is tight.”
+
+*Be careful:* if the bodily sensation grows, you feel dizzy, you drift away from yourself or a memory pushes in, stop and name five objects in the room. After trauma, try it only with a professional alongside.
 
 ## When is it worth asking for help?
 

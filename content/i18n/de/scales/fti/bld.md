@@ -19,19 +19,25 @@ Zehn Aussagen mit Antworten von eins bis fünf: die Bedeutung von Regeln und bew
 
 Hier läuft nicht der offizielle FTI: Seine sechsundfünfzig Items sind geschützt, und die zehn Sätze hier sind der eigene Text dieser Seite. Dass beide dasselbe messen, behaupte ich nicht, und eine Veröffentlichung zur Validierung einer ungarischen Fassung habe ich ebenfalls nicht gefunden.
 
+[kutatás] Die Stichproben von Fisher und Kollegen (2015) bestanden aus Mitgliedern von Dating-Portalen (39 913 Personen in den USA, mehr als 70 000 in sechs weiteren Ländern), repräsentieren also nicht die gesamte Bevölkerung.
+
+[magyarázat] Die Achtung vor Tradition und Autorität hängt auch von Kultur und Alter ab, derselbe Wert kann daher in einem anderen Umfeld oder Alter etwas anderes bedeuten.
+
 [magyarázat] Ein hoher Wert bedeutet keinen „disziplinierteren“ oder „besseren“ Menschen, ein niedriger Wert keinen, der Regeln bricht. Die Skala misst, wie sehr du dich mit den Aussagen identifizierst, nicht ob du tatsächlich verlässlich oder ordentlich bist. Das könnte eine fünfzehnminütige Selbstauskunft auch gar nicht leisten.
 
 ## Wie es funktioniert {d}
 
 [modell] Fisher beschreibt die Baumeister-Züge als Verlässlichkeit gegenüber Erfahrung, Regeln und Gemeinschaft, die sich mit dem Serotoninsystem verbinden lässt. Im Alltagsbild: Das Bekannte und Erprobte ist ein Halt, der Unsicherheit verringert.
 
-Eine mögliche Kette: Eine neue Situation oder eine Veränderung kommt (auslösende Situation), der Gedanke ist „was ist der bewährte Weg?“, im Körper kontrollierte Ruhe oder leichte Anspannung, und das Verhalten ist Prüfen, Planen, sich auf Regeln stützen. Die Folge: berechenbares Funktionieren, Verlässlichkeit, aber Müdigkeit oder Widerstand bei Veränderung.
+[modell] Eine mögliche Kette: Eine neue Situation oder eine Veränderung kommt (auslösende Situation), der Gedanke ist „was ist der bewährte Weg?“, im Körper kontrollierte Ruhe oder leichte Anspannung, und das Verhalten ist Prüfen, Planen, sich auf Regeln stützen. Die Folge: berechenbares Funktionieren, Verlässlichkeit, aber Müdigkeit oder Widerstand bei Veränderung.
 
 [kutatás] In ihrem Artikel von 2015 bestätigten Fisher und Kolleginnen und Kollegen an großen Online-Stichproben und einer Universitätsgruppe, dass die Items in vier Gruppen fallen. Die Autoren verglichen den FTI mit fünf Variablen (Geschlecht, Bildungsstand, Religionszugehörigkeit, politische Ausrichtung, Bedeutung von Sex in der Beziehung). Das Abstract führt nicht aus, wie welche Dimension damit zusammenhing, deshalb behaupte ich für die Baumeister-Züge keine Richtung. Die Ergebnisse gelten auf Gruppenebene.
 
 [kutatás] Brown und Kolleginnen und Kollegen (2013) fanden in zwei fMRT-Studien einen gemeinsamen Verlauf zwischen dem Wert „Social Norm Conformity“ und der Aktivität einer Region des ventrolateralen präfrontalen Kortex; die Autoren erklärten das mit serotoningebundener Normbefolgung. Das ist eine Deutung: Die Aktivität eines Kortexareals sagt nichts über den Serotoninspiegel aus, und eine unabhängige Wiederholung habe ich nicht gefunden.
 
-[magyarázat] Die direkten Daten, die über Serotonin bekannt sind, sammelten Ergebnisse eher rund um Angst und Neurotizismus, und das ist etwas anderes als Normbefolgung. Schinka und Kolleginnen und Kollegen fanden bei der Analyse von 26 Studien über die gesamte Sammlung keinen Zusammenhang zwischen 5-HTTLPR und Angst als Eigenschaft; gemessen mit der Costa–McCrae-Neurotizismusskala zeigte sich ein kleiner Effekt (d = 0,23). Sen und Kolleginnen und Kollegen fanden an einer Stichprobe von 5629 Personen einen Zusammenhang mit Neurotizismus, nicht mit Schadensvermeidung. Keine der beiden Untersuchungen handelt von „Regelbefolgung“.
+[kutatás] Die direkten genetischen Daten zum Serotonin sammelten sich eher rund um Angst und Neurotizismus. Schinka und Kollegen (2004) fanden in der Analyse von 26 Studien über die gesamte Sammlung keinen Zusammenhang zwischen einer Variante des Serotonintransporter-Gens (5-HTTLPR) und Zustandsangst-Disposition (Trait-Angst); mit der Neurotizismus-Skala nach Costa und McCrae gemessen zeigte sich ein kleiner Effekt (d = 0,23). Sen und Kollegen (2004) fanden an einer Stichprobe von 5629 Personen einen Zusammenhang mit Neurotizismus, nicht aber mit Schadensvermeidung.
+
+[magyarázat] Keine der Studien handelt vom Regelbefolgen, daher folgt aus ihnen für das Konstruktive Merkmal nichts direkt.
 
 ## Woher es kommen kann {d}
 
@@ -51,7 +57,7 @@ Ein weiterer Konflikt liegt zwischen Treue und Veränderung: Der alte Freundeskr
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Baumeister-Ton: ein langsameres, bedachtes Tempo, „sehen wir es erst durch“, „wie war es bisher?“, „wer ist dafür verantwortlich?“. Im Körper eine stabile Haltung, weniger Herumspringen, die Hand ordnet und richtet oft zurecht. Unter Spannung können Schultern und Nacken steif werden.
+[modell] Baumeister-Ton: ein langsameres, bedachtes Tempo, „sehen wir es erst durch“, „wie war es bisher?“, „wer ist dafür verantwortlich?“. Im Körper eine stabile Haltung, weniger Herumspringen, die Hand ordnet und richtet oft zurecht. Unter Spannung können Schultern und Nacken steif werden.
 
 ## Typische automatische Gedanken
 
@@ -108,6 +114,8 @@ Diese Bänder sind hausgemachte Einteilungen dieser Seite; dahinter steht weder 
 **Über 35.** Ordnung, Treue und Verlässlichkeit sind stark vorhanden. Es lohnt sich zu beachten, wann aus Stabilität Starrheit wird.
 
 Kein Bereich ist eine Tugend oder ein Fehler; die Situation entscheidet, was hilft.
+
+[modell] Der Wert zeigt nur eines der vier Fisher-Merkmale. Es lohnt sich, die Kapitel Entdecker (fti.exp), Lenker (fti.dir) und Vermittler (fti.neg) mitzulesen: Alle vier sind in jedem Menschen in gewissem Maß vorhanden. Das sind keine Typen, und es folgt daraus auch nicht, welches „dein Merkmal“ ist. Bei hohen Werten für Konstruktiv und Entdecker kannst du zum Beispiel zugleich Ordnung und Neues wollen, was einen inneren Streit auslösen kann.
 
 ## Fälle
 

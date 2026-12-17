@@ -17,9 +17,11 @@ The number only records your own judgment. It cannot decide whether people reall
 
 ## What the scale measures, and what it does not {d}
 
-The statements of the questionnaire ask how far you consider yourself unlovable, clumsy, boring or unpleasant in appearance in social situations. The six-point answers become an average. The scale is connected to Young's schema therapy theory; the Hungarian text is a local translation, and it has not yet been compared with the original item by item.
+The nine items of the scale ask from three directions: about your appearance (“I am not sexually attractive”, “I am too fat”, “I am ugly”), about your social skills (“I cannot hold a conversation normally”, “In social situations I am stupid and boring”, “I never know what I should say”), and about social acceptance and standing (“People do not want me to belong to their circle”, “…would not talk to me because of my low social status”, “I am very embarrassed in the presence of others”). The six-point answers become an average. The scale is connected to Young's schema therapy theory: “Social Undesirability” is a schema known from the older, 16-schema long version of the YSQ (YSQ-L2) (Pauwels et al., 2018); where it stands in the newer, 18-schema version I cannot determine from this source, here the nine local items measure it. The Hungarian text is a local translation and has not yet been compared with the original item by item.
 
-Three things are worth keeping in mind. The scale measures your own judgment, not your actual social success. Someone who says “nobody likes me” often has more acquaintances and friendships than they think. Second, the scale is not about your looks: ideals of beauty and body image are a separate question, though they may overlap with it. Third, it does not decide whether a particular unpleasant experience of yours (being shut out, mockery) was real. If you were truly hurt because of your appearance or behavior, your mistrust and withdrawal are understandable.
+Besides the average, the result page also shows on how many items you answered 5 or 6 (out of nine here, and what percentage that is). This is a supplementary indicator, not a threshold and not a diagnosis; with nine items one answer shifts the proportion by about 11 percentage points.
+
+Three things are worth keeping in mind. The scale measures your own judgment, not your actual social success. Someone who says “nobody likes me” may in fact have more acquaintances and friendships than they think. Second, the scale also touches on appearance, but it does not measure body-image disturbance: ideals of beauty and body image are a separate question, though they may overlap with it. Third, it does not decide whether a particular unpleasant experience of yours (being shut out, mockery) was real. If you were truly hurt because of your appearance or behavior, your mistrust and withdrawal are understandable.
 
 ## How it works {d}
 
@@ -119,7 +121,7 @@ One of the hardest features of social undesirability is that the feeling rarely 
 
 ## Strengths and blind spots
 
-*Strengths.* People who live this way are often attentive to others, sense social subtleties well, and are kind and free of defensive aggression. Many are very good listeners, and like smaller, deeper conversations.
+[modell] *Strengths.* You may be attentive to others, sense social subtleties well, and like smaller, deeper conversations. This is not a characterization, only one possible picture: it is not like this for everyone.
 
 *Blind spots.* The most common is that you take your own tension for other people's opinion. Another is that safety behavior (avoidance, checking) prevents situations from improving. The third is that you write off positive feedback as “politeness.”
 
@@ -260,6 +262,8 @@ After a social situation, give yourself 10 minutes to think it over. Write down 
 Group situations are the natural terrain of the schema: this is where it shows most who withdraws, who watches awkwardly, and who asks for the floor. A smaller, structured setting (a shared task, a hobby club, a course) is generally more manageable than free, informal company, because the topic gives an external focus. If the schema is strong, it is not worth starting with the biggest gathering, but with an occasion where there is something to do and which also has an end.
 
 It is also important not to measure your progress against the hardest situations. A greeting, a short question or a confirming sentence is also a meaningful step. The measure of success is not that everyone will like you, but that you stayed in the situation, and your attention partly moved to the other person.
+
+Groups can also do harm. In a critical, mocking or excluding setting the experience may confirm the fear, and it is not the schema that is “wrong” but the setting that is hurtful; then part of the solution is changing the setting. A group can also be harmful where your self-confidence stays in avoidance: if you always move in the same safe circle where nobody expects anything else of you, the schema's prediction is never put to the test. A yardstick: after the group you are more curious than humiliated, and you have a new, real experience.
 
 ## Literature and limits {d}
 

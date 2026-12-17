@@ -13,11 +13,15 @@ title: Bindungsangst je Beziehung (ECR-RS)
 
 [kérdés] In welcher Beziehung spürst du am meisten Unsicherheit darüber, ob du dem anderen etwas bedeutest?
 
+Die Aussagen fragen nach vier Beziehungen, aber nicht jeder hat alle vier. Vielleicht hast du deinen Vater nicht gekannt, jemand ist gestorben, oder du hast derzeit keinen Partner. Der Fragebogen bittet dich dann, an die Person zu denken, die dieser Rolle am nächsten kommt (zum Beispiel Pflegeeltern, Großeltern, eine Lehrkraft oder ein früherer Partner). Das ist eine gute Lösung, aber das Ergebnis muss anders gelesen werden: Steht jemand anderes für eine fehlende Beziehung, betrifft der Wert diese Person, nicht die, die fehlt. Deshalb sagt in solchen Fällen die Aufschlüsselung nach Beziehung mehr als der Gesamtmittelwert, und es lohnt sich, sie gesondert zu lesen.
+
 ## Was die Skala misst und was nicht {d}
 
-Der Fragebogen ist die Arbeit von Fraley, Heffernan, Vicary und Brumbaugh aus dem Jahr 2011. Ihr Ziel war, Bindungsangst und Vermeidung in mehreren Beziehungen gleichzeitig zu messen, weil Menschen nach Ansicht der Forschenden in verschiedenen Beziehungen unterschiedliche innere Modelle ausbilden können. Anhand der Daten von mehr als 21 000 Online-Teilnehmenden fanden die Autoren die Werte zuverlässig und die Struktur ähnlich der anderer Instrumente.
+Der Fragebogen ist die Arbeit von Fraley, Heffernan, Vicary und Brumbaugh aus dem Jahr 2011. Ihr Ziel war, Bindungsangst und Vermeidung in mehreren Beziehungen gleichzeitig zu messen, weil Menschen nach Ansicht der Forschenden in verschiedenen Beziehungen unterschiedliche innere Modelle ausbilden können.
 
-In einer zweiten Studie (N = 388) sagten beziehungsspezifische Messungen Ergebnisse innerhalb und zwischen Personen im Allgemeinen besser voraus als allgemeine Bindungsmaße, während die allgemeineren Maße Persönlichkeitsmerkmale besser vorhersagten. Sie berichteten außerdem, dass Unterschiede zwischen den Modellen, für sich genommen und unabhängig vom durchschnittlichen Sicherheitsniveau, nicht mit psychischen Ergebnissen zusammenhingen.
+[kutatás] Anhand der Daten von mehr als 21 000 Online-Teilnehmenden fanden die Autoren die Werte zuverlässig und die Struktur ähnlich der anderer Instrumente.
+
+[kutatás] In einer zweiten Studie (N = 388) sagten beziehungsspezifische Messungen Ergebnisse innerhalb und zwischen Personen im Allgemeinen besser voraus als allgemeine Bindungsmaße, während die allgemeineren Maße Persönlichkeitsmerkmale besser vorhersagten. Sie berichteten außerdem, dass Unterschiede zwischen den Modellen, für sich genommen und unabhängig vom durchschnittlichen Sicherheitsniveau, nicht mit psychischen Ergebnissen zusammenhingen.
 
 Die Angstskala erfasst die Furcht vor dem Verlust von Nähe und vor Zurückweisung. Sie misst nicht die Menge an Liebe, bewertet deine Beziehungen nicht und urteilt nicht über den anderen; eine Diagnose steht nicht dahinter. Die Items sind lokale Übersetzungen, und für dieses Instrument habe ich keine ungarische Validierung gefunden (die ungarische Fassung des ECR-R ist ein anderer Fragebogen). Wir geben keine Bandgrenzen an, weil wir keinen veröffentlichten Grenzwert verwendet haben.
 
@@ -27,7 +31,9 @@ Die Angstskala erfasst die Furcht vor dem Verlust von Nähe und vor Zurückweisu
 
 [kutatás] Laut der Zusammenfassung von Mikulincer und Shaver ist unsichere Bindung ein bedeutsamer Faktor bei psychischen Störungen, und die Stärkung von Sicherheit kann die Genesung unterstützen. Feddern Donbaek und Elklit untersuchten den ECR-RS bei 15- bis 18-jährigen Jugendlichen (n = 1999) in der Mutter-Vater- und der Beste-Freund-Beziehung und fanden zwei miteinander korrelierende Faktoren, Angst und Vermeidung.
 
-[magyarázat] Die Forschung bezieht sich auf Gruppen. Über dich lässt sich nur sagen, dass der Fragebogen festhält, wie du bestimmte Beziehungen heute erlebst, nicht, dass es immer so war oder so bleibt.
+[kutatás] Fraley, Waller und Brennan (2000) analysierten vier gängige Bindungsfragebögen an einer Stichprobe von 1085 Personen und kamen zu dem Schluss, dass die übliche Auswertung (Mitteln oder Summieren der Items) zu fehlerhaften Schlüssen führen kann, etwa über die Stabilität der Bindungssicherheit. Laut dem Überblick von Simpson und Rholes (2017) gehen ängstliche und vermeidende Bindung in bedrohlichen oder belastenden Situationen mit unterschiedlichen Mustern der Emotionsregulation einher.
+
+[magyarázat] Den Mittelwert solltest du daher mit Vorsicht lesen: Der Wert ist ein Hinweis, kein Messband. Die Forschung bezieht sich auf Gruppen. Über dich lässt sich nur sagen, dass der Fragebogen festhält, wie du bestimmte Beziehungen heute erlebst, nicht, dass es immer so war oder so bleibt.
 
 ## Woher es kommen kann {d}
 
@@ -98,7 +104,7 @@ Der aufrechterhaltende Kreislauf: Signal, Sorge, Suche nach Bestätigung, kurze 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Wir geben keine Grenzwerte an. Der Mittelwert liegt zwischen 1 und 7; das Folgende dient nur der Veranschaulichung.
+Wir geben keine Grenzwerte an. Der Mittelwert liegt zwischen 1 und 7; die drei folgenden Beschreibungen dienen der Veranschaulichung und sind keine Bänder: Es gibt keine Zahl, ab der dein Mittelwert „niedriger“, „mittel“ oder „höher“ wäre.
 
 **Niedrigerer Mittelwert.** Über die vier Beziehungen hinweg sorgst du dich wenig, dass der andere dich verlässt oder sich nicht um dich kümmert. Das spiegelt in der Regel Sicherheit wider, kann aber auch unterdrückte Sorge bedeuten.
 
@@ -106,7 +112,12 @@ Wir geben keine Grenzwerte an. Der Mittelwert liegt zwischen 1 und 7; das Folgen
 
 **Höherer Mittelwert.** In deinen Beziehungen tritt oft die Furcht vor Verlassenwerden oder Gleichgültigkeit auf. Wenn das eine Last ist, lohnt sich ein Gespräch mit einer Fachperson.
 
-Die Aufschlüsselung nach Beziehung kann viel helfen: Hinter dem Mittelwert kann eine einzige Beziehung stehen. Die Aufschlüsselung siehst du im Kopf des Ergebnisses; dieses Kapitel bewertet sie nicht gesondert.
+Die Aufschlüsselung nach Beziehung kann viel helfen: Hinter dem Mittelwert kann eine einzige Beziehung stehen. Die Aufschlüsselung siehst du im Kopf des Ergebnisses; dieses Kapitel bewertet sie nicht gesondert. Einige häufige Muster und was sie aussagen und was nicht:
+
+- *In allen vier Beziehungen hoch.* Die Sorge hängt nicht an einer Person, sondern an Beziehungen allgemein. Das heißt nicht, dass mit dir etwas nicht stimmt; eher lohnt es sich, das gemeinsame Muster anzuschauen.
+- *Nur in einer Beziehung hoch.* In genau dieser Beziehung entsteht gerade Unsicherheit: durch das Verhalten der anderen Person, die Situation oder eure gemeinsame Geschichte. Diese Beziehung braucht ein konkretes Gespräch, keine Selbstprüfung.
+- *In der Partnerschaft hoch, in den anderen niedrig.* Ein häufiges Muster: Der höhere Einsatz bei einem Partner kann die Angst verstärken. Das Ergebnis sagt nicht, ob der Partner verlässlich ist, nur wie viel Unsicherheit du erlebst.
+- *In keiner hoch.* Das kann Sicherheit sein, aber die Angst kann auch verborgen bleiben (siehe den Abschnitt zu Stärken und blinden Flecken).
 
 ## Fälle
 

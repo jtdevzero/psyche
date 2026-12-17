@@ -48,7 +48,7 @@ makeTest({
     eyebrow:'Short Grit Scale · Angela L. Duckworth & Patrick D. Quinn',
     title:'Mennyire <em style="color:#d4a017">tartasz ki</em> a céljaid mellett',
     lead:'A grit (állhatatosság) a hosszú távú célok iránti <strong>kitartás</strong> és <strong>szenvedély</strong> keveréke. Két összetevője: mennyire marad ugyanaz az érdeklődésed hónapokon, éveken át, és mennyire viszed végig az erőfeszítést akadályok ellenére.',
-    intro:'<p><strong>Kitöltés:</strong> mennyire jellemzőek rád az alábbi állítások? Az érdeklődés állandóságára vonatkozó négy állítás fordított pontozású.</p><p>Eredmény: 1–5 átlag. Tájékozódó sávok: 3 alatt alacsony, 4 felett magas.</p>'},
+    intro:'<p><strong>Kitöltés:</strong> mennyire jellemzőek rád az alábbi állítások? Az érdeklődés állandóságára vonatkozó négy állítás fordított pontozású.</p><p>Eredmény: 1–5 átlag. Tájékozódó sávok: 3 alatt alacsony, 3–3,99 közepes, 4 vagy több magas.</p>'},
   sections:[{title:'8 állítás',desc:'',items:[
     {s:'CI',t:'Az új ötletek és projektek néha elterelik a figyelmemet a korábbiakról.',r:true},
     {s:'PE',t:'A kudarcok nem vesznek el a kedvemtől.'},

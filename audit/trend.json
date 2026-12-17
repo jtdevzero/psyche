@@ -2532,10 +2532,10 @@
    }
   },
   {
-   "sha": "d557fa1",
+   "sha": "60f9444",
    "date": "2026-12-16",
-   "version": "10.59",
-   "title": "10.59 – Forrásjegyzék lusta betöltése",
+   "version": "10.62",
+   "title": "10.62 – Integrációs kiadás (10.59, 10.60, 10.61)",
    "scales": 264,
    "tiers": {
     "A": {
@@ -2587,10 +2587,10 @@
    }
   },
   {
-   "sha": "5ee7b63",
+   "sha": "e855790",
    "date": "2026-12-16",
-   "version": "10.62",
-   "title": "10.62: 10.60 beolvasztva",
+   "version": "10.63",
+   "title": "10.63 – DES-II krízisblokk (átlag ≥ 30, Carlson és mtsai 1993)",
    "scales": 264,
    "tiers": {
     "A": {
@@ -2621,12 +2621,12 @@
    "sectionsFull": 264,
    "reviewed": 0,
    "sources": {
-    "total": 714,
-    "verified": 714,
+    "total": 742,
+    "verified": 742,
     "mismatched": 0,
     "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 256,
+   "chaptersWithAllSourcesVerified": 264,
    "translation": {
     "huTests": 67,
     "en": {
@@ -2640,6 +2640,2206 @@
      "uiKeys": 2663
     }
    }
+  },
+  {
+   "sha": "89ed511",
+   "date": "2026-12-17",
+   "version": "10.64",
+   "title": "Merge feat/10.64-jelszo-nfc",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "1cdb963",
+   "date": "2026-12-17",
+   "version": "1cdb963",
+   "title": "CHANGELOG: üres sor",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "2ed8218",
+   "date": "2026-12-17",
+   "version": "10.71",
+   "title": "Merge feat/10.71-kotodes-pontozas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "cbd42b4",
+   "date": "2026-12-17",
+   "version": "11.0",
+   "title": "Merge feat/11.0-mentes-javitas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "9c423c4",
+   "date": "2026-12-17",
+   "version": "10.67",
+   "title": "Merge feat/10.67-terapeuta-rev",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "22a39b0",
+   "date": "2026-12-17",
+   "version": "10.65",
+   "title": "Merge feat/10.65-utvonal-nav",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "d071c99",
+   "date": "2026-12-17",
+   "version": "10.66",
+   "title": "Merge feat/10.66-h1-radar",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "2d7e02b",
+   "date": "2026-12-17",
+   "version": "10.69",
+   "title": "Merge feat/10.69-gyors-kitoltes",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "70002f5",
+   "date": "2026-12-17",
+   "version": "10.70",
+   "title": "Merge feat/10.70-email-kuldes",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "85be99a",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-00",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "6b0c0f6",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-01",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "e8751e0",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-02",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "172b46d",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-03",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "e6bb39b",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-04",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "db97fa4",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-05",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "59a48e5",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-06",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "c9cfede",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-07",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "e4e5ae4",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-08",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "2ce0e07",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-09",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "e8df14d",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-10",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "0529e60",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-11",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "9e83eba",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-12",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "eb8a3fb",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-13",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "c103440",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-14",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "93cae9c",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-15",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "c5faf73",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-16",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "70418df",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-17",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "b33a124",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-18",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "57a540b",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-19",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "0a52737",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-20",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "97ce2a7",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-21",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "cf332eb",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-22",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "e3a9c0c",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-23",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "c8c9990",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-24",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "623870e",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-25",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "32fb6c9",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-26",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "041e50c",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-27",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "da5e79e",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-28",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "2ae95ff",
+   "date": "2026-12-17",
+   "version": "10.68",
+   "title": "Merge feat/10.68-lektor-29",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1647,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1433,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 515940,
+   "uniqueWords": 482325,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 263,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "d6da3a3",
+   "date": "2026-12-17",
+   "version": "10.72",
+   "title": "10.72: VERSION, CHANGELOG-egységesítés, újragenerált fájlok, forráskulcs-javítások",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3617,
+     "avgShared": 9
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1878,
+     "avgShared": 8
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.6
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 583599,
+   "uniqueWords": 542709,
+   "sharedPctSite": 8.3,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 222,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
   }
  ],
  "current": {
@@ -2649,48 +4849,48 @@
    "A": {
     "scales": 55,
     "meetMinimum": 55,
-    "avgDeep": 3277,
-    "avgShared": 8
+    "avgDeep": 3620,
+    "avgShared": 8.4
    },
    "B": {
     "scales": 169,
     "meetMinimum": 169,
-    "avgDeep": 1634,
+    "avgDeep": 1879,
     "avgShared": 7.6
    },
    "C": {
     "scales": 40,
     "meetMinimum": 40,
-    "avgDeep": 1426,
-    "avgShared": 7.4
+    "avgDeep": 1682,
+    "avgShared": 7.5
    }
   },
   "meetMinimum": 264,
   "coveragePct": 100,
-  "totalWords": 513393,
-  "uniqueWords": 479864,
-  "sharedPctSite": 7.7,
+  "totalWords": 583940,
+  "uniqueWords": 545489,
+  "sharedPctSite": 7.9,
   "ready": 0,
   "sectionsFull": 264,
   "reviewed": 0,
   "sources": {
-   "total": 714,
-   "verified": 714,
+   "total": 742,
+   "verified": 742,
    "mismatched": 0,
    "notRun": 0
   },
-  "chaptersWithAllSourcesVerified": 256,
+  "chaptersWithAllSourcesVerified": 222,
   "translation": {
    "huTests": 67,
    "en": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2663
+    "uiKeys": 2682
    },
    "de": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2663
+    "uiKeys": 2682
    }
   }
  }

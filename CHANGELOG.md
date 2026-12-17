@@ -2,6 +2,383 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.72 – Integrációs kiadás (2026-12-17)
+
+- Beolvasztva egy kiadásba: 10.63 (DES-II krízisblokk), 10.64 (jelszó NFC), 10.65 (14 napos útvonal, menü), 10.66 (h1, radar, érintési célpontok), 10.67 (terapeutamód rev), 10.69 (gyors kitöltés mobilon), 10.70 (e-mailes küldés), 10.71 (kötődés fordított pontozás, pontozási revízió 2), a mentési hibák javítása (P1, P2) és a 30 lektori csomag (10.68).
+- **Visszafelé nem kompatibilis irány:** a 10.65-ös `route-YYYY-MM-DD` napló-kulcsot és a 2-es pontozási revíziójú kötődés-mérést a korábbi kiadások elutasítják (az új kiadás a régi mentéseket olvassa).
+- A számozás a külön ágakon elkészült 10.63–10.71-es bejegyzéseket követi; a VERSION az integrációs kiadásé.
+- **Teljesítménykeret:** az `ysq` fejezetcsomag a lektori bővítések miatt 525 KB-ról 590 KB-ra nőtt (188 KB gzip); a „fejezet többlete” keret (`tests/browser-perf-test.mjs`) 700 KB-ról 800 KB-ra, az önálló `PSYCHE.html` kerete (`tests/perf-budget-test.mjs`) 7400 KB-ról 7600 KB-ra emelve (a mért méret 7437 KB). Az indulási keretek változatlanok.
+- A fordítások (en/de) a módosított magyar fejezetekhez gépi úton igazodnak, részben elavultak; szakmai és anyanyelvi átnézés nincs.
+
+## 10.63 – DES-II krízisblokk (2026-12-16)
+
+- **Hiba (docs/AUDIT-BIZTONSAG.md, 3. tétel, D2):** a szabályzat felsorolta a disszociációt, de a DES-II eredménye nem váltott ki támogatási blokkot (`crisisKinds` csak a PHQ-9-et és az AUDIT-ot ismerte).
+- **Forrás (PubMed-rekordból ellenőrizve):** Carlson és mtsai 1993, *Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study*, Am J Psychiatry 150(7):1030, PMID 8317572, DOI 10.1176/ajp.150.7.1030. Az absztrakt szerint 1051 fő mellett a diszkriminanciaanalízis érzékenysége 76%, specificitása 76–85%, a 30-as határérték hasonló eredményt adott; a 30 vagy afeletti pontszámúak 17%-ánál, a 30 alattiak 99%-ánál nem állt fenn a vizsgált rendellenesség. A határ tehát szűrési jelzés, nem diagnózis. A forrás a `content/sources.json`-ban `carlson1993` kulccsal van (`claimCheck`: alátámasztott).
+- **Változás:** új `dissociation` krízisfajta: DES-II tételátlag (0–100) ≥ 30 esetén ugyanaz a nem kikapcsolható blokk jelenik meg, mint a többi fajtánál, minden nézetben (eredmény, részeredmény teljes piszkozatnál, Eredményeim, Összehasonlítás, idősor, profilkártya, riport, terapeutamód). Szöveg: nyugodt hangú, 116-123 és 112, szakember felkeresése, „nem diagnózis”, „a magyar fordítás nem validált”, módszerleírás nélkül; hu/en/de. Hiányos piszkozatnál nem jelez.
+- **Nem változott:** a DES-II pontozása, a pontozási verzió, a mentésformátum.
+- **Tesztek:** `tests/crisis-test.mjs` (határ: 29,9 nem, 30 igen), `tests/crisis-matrix-test.mjs` (8 feltétel × 8 felület, 3 nyelv, 967 ellenőrzés; DES-II 30 és 100 jelez, 29,6 és 0 nem), `tests/browser-crisis-views-test.mjs` (DES-II 31 → blokk az Eredményeim és Összehasonlítás nézeten, 29 → nincs).
+
+## 10.64 – Jelszó Unicode-normalizálása (NFC) (2026-12-16)
+
+**Titkosítást érint, visszafelé kompatibilis.** A `docs/AUDIT-BIZTONSAG.md` B1 pontja (K): az NFC és NFD alakú ékezetes jelszó eltérő kulcsot adott (a `árvíztűrő-tükörfúrógép` jelszó 22, illetve 31 UTF-16 egység, az NFD-vel a visszafejtés `OperationError`-ral bukott).
+
+- **Kulcsképzés:** új titkosításnál (`backup.mjs` `seal`, `src/core/therapist.mjs` `thSealJson`) a jelszó a PBKDF2 előtt `normalize('NFC')`-n megy át; a 12 karakteres minimumot a normalizált jelszóra ellenőrizzük. Az iterációszám (600 000), a hash (SHA-256), a só és a formátumazonosítók (`psyche-aes-v1`, `psyche-th-vault-v1` stb.) nem változtak.
+- **Kompatibilitás:** visszafejtésnél sorban NFC, nyers (a beírt), NFD alakkal próbálkozunk, ismétlődés nélkül; a régi, normalizálatlan jelszóval készült mentések és terapeuta-tárolók így változatlanul nyílnak. Hibás jelszónál mindhárom próba elbukik, a hibaüzenet változatlan. Nyitáskor semmi nem íródik át automatikusan; a következő, felhasználó által indított mentés már NFC-vel készül.
+- **Teszt:** új `tests/password-nfc-test.mjs` (a CI-ben is fut): a 10.63-as kulcsképzés önálló másolatával készült régi mentés és tároló nyers NFC, NFD és vegyes alakú jelszóval is megnyílik; az új mentés NFC és NFD beírással is; hibás jelszó elutasít; rövid jelszó elutasít.
+- A `sw.js` gyorsítótár-neve a fájlok hash-éből újraszámolva (`tools/stamp-sw.mjs`, 170 asset). VERSION nem változott.
+
+## 10.71 – Kötődés: fordított pontozás javítása (2026-12-17)
+
+- **Hiba (reprodukálva a mainen):** a Kötődési mélytérkép (`kotodes`) mentalizáció (§ 05) és szerzett biztonság (§ 06) szakaszának mind a 20, pozitívan megfogalmazott tételén hibásan `r: true` volt, ezért az egyetértés *csökkentette* a `mental`, `otherMind`, `interoception`, `earned` és `repairScore` mutatót (minden válasz 7 → 0; minden válasz 1 → 100), miközben a leírások (`bands.mjs`, `readings-0.mjs`) a magasabb értéket tekintették jobbnak.
+- **Javítás:** a 20 tételről leveszi a fordítást (`content/special.mjs`). Az elkerülés két „open" tétele (15., 18.) továbbra is fordított. A szorongás és az elkerülés pontszáma nem változik.
+- **Pontozási verzió:** a `kotodes` mérései mostantól `revision: 2` jelölést kapnak (`scoringRevision` a `backup.mjs`-ben); a többi kérdőív 1-es marad. A régi (1-es, vagy jelölés nélküli) kotodes-mérések változatlanul olvashatók, de az idősor és az összevetés nem kapcsolja őket az újakhoz. A régi mérések mentalizáció- és szerzettbiztonság-mutatója fordított irányú, ezért nem összevethető.
+- **Teszt:** új `tests/kotodes-reverse-test.mjs` (arany esetek, régi mentés, verzió), felvéve a `verify.yml`-be; az aranyfixture a fordított tételek jegyzékét és a verzióleírást frissíti.
+
+## 10.72 – Mentési hibák javítása (P1, P2)
+
+- **P1 (reprodukálva a mainen):** újranyitás után az első helyben módosítás nem íródott ki, mert a `connectStore().read()` az élő rekordobjektumokat adta vissza, és a `write` eltérésvizsgálata ezért azonos értéket látott. A `read()` mostantól minden ágon (`profile` rekord, összeállított profil) strukturált mélymásolatot ad. A rev-ellenőrzés, a sorba állított írás és a BroadcastChannel-védelem változatlan; a tárolóformátum nem változott.
+- **P2:** a piszkozat-egyesítés tartalom szerint történik. Azonos válaszok: nincs duplikálás, a helyi marad. Ellentmondás nélküli eltérés: a két oldal válaszai egyesülnek. Ellentmondó válasz: a több válaszú, azonos számnál a (mindkét oldalon megadott, eltérő) frissebb `updated` az automatikus nyertes, egyébként az import-előnézetben választani kell (megtartom a helyit / a fájlét); a Hozzáadás addig le van tiltva. A nem választott változat eltérő válaszai nem kerülnek a profilba (a fájlban megmaradnak).
+- Idő szerint azonosított mérések, jegyzetek és célok: azonos idő és tartalom kimarad, azonos idő és eltérő tartalom esetén a fájl eleme a legközelebbi szabad ezredmásodpercre kerül (előtte elveszett), ismételt importnál nem duplázódik. Megfigyelések (`log`): a helyi kulcs továbbra is nyer (nem módosítottuk).
+- `dryRestore`: külön számolja a teljes visszaállításnál hiányzó, rövidebb, eltérő és azonos piszkozatokat és az eldobott választ, a mérés/jegyzet/cél „elveszne” számát tartalom szerint adja; a próba nem ír a profilba.
+- Az első sikeres mentéskor egyszer kérjük a `navigator.storage.persist()`-et (ha támogatott, hibánál csendben kimarad). A Beállítások a tartós tár állapotát (igen/nem/nem támogatott) már korábban kijelezte.
+- Új tesztek: `tests/storage-reopen-test.mjs`, `tests/merge-conflict-test.mjs`, közös hamis IndexedDB: `tests/lib-fake-idb-store.mjs`.
+
+## 10.67 – Terapeutamód: többlapos védelem (rev), ütközésjelzés (2026-12-16)
+
+- **Hiba (`docs/AUDIT-BIZTONSAG.md`, B2):** két böngészőlapon nyitott terapeutamódnál a `thOpenStore.save` az egyetlen `sealed` rekordot ellenőrzés nélkül felülírta, az utolsó írás elvitte a másik lap módosítását. A hiba a `tests/therapist-rev-test.mjs` 2. pontjában (két „fül”, azonos kiinduló rev) a javítás előtt reprodukálható volt.
+- **Javítás:** a tároló a lezárt rekord MELLETT, külön `rev` kulcsban egész számlálót őriz. Mentéskor egyetlen tranzakcióban összeveti a tárolt rev-et azzal, amelyből a lap dolgozott; eltérésnél `ThConflict`, a tároló nem változik. A felület magyarul jelzi („Másik lapon módosult az adat”, a mentés leállt), és két választást ad: **Összefésülés** (háromutas: új elemek mindkét oldalról megmaradnak, a végleg törölt ügyfél nem támad fel, azonos azonosítójú vagy kódú új elem nem vész el, a kód -2 utótagot kap) vagy **Újratöltés** (a nem mentett módosítás elvész, ezt a gomb szövege előre jelzi). Adat nem íródik felül némán.
+- **Értesítés:** azonos eredetű `BroadcastChannel` (`psyche-therapist-rev`), amely kizárólag a rev számot küldi, adatot soha; nincs hálózat. A másik lap „Frissítés” gombot kap, a nézet magától nem íródik át. Zárolt lapon a következő megnyitáskor újraolvas.
+- **Tárolóformátum-bővítés, visszafelé kompatibilis:** az adatbázis neve és verziója (`psyche-therapist-v1`, 1) és a lezárt rekord (formátum, kulcsképzés, titkosítás) változatlan. A rev nélküli, 10.66 előtti tároló rev=0-val töltődik be, az első mentés rev=1-et ír (a `tests/therapist-rev-test.mjs` 7. pontja, régi alakú tárolóval). A régi `load()` és a várt rev nélküli `save()` megmaradt. Korlát: a 10.67 előtti kód (régi, gyorsítótárazott lap) nem frissíti a rev-et, így az ő írását az új lap nem veszi észre; frissítés után ez megszűnik.
+- **Nem változott:** titkosítás és kulcsképzés, ügyfélenkénti végleges törlés, álnév és kód ellenőrzése, pontozás, mentésformátum a saját profilnál.
+- **Tesztek:** új `tests/therapist-rev-test.mjs` (két „fül”, ütközés, értesítés, összefésülés, törlés végleges, régi tároló) és `tests/browser-therapist-rev-test.mjs` (két oldal egy kontextuson; rev=7 a teszt végén); közös `tests/lib-fake-idb.mjs`. A `tests/therapist-large-test.mjs` a tárolókulcsokat `['rev','sealed']`-re várja. `app.mjs` 93 021 bájt (változatlan, a módosítás a lusta betöltésű terapeutamodulokban van); `sw.js` gyorsítótár-neve újrabélyegezve.
+
+## 10.65 – 14 napos útvonal, rendezett menüoldalak, páros nézetek elnevezése (2026-12-16)
+
+- **14 napos „hol kezdjem” útvonal (`#route`, F7):** napi egy apró lépés (check-in, WHO-5, egy mondat a naplóba, PSS, visszanézés, Energiamérleg, Big Five, Életkerék, cél, zárás és újramérés), haladás-követéssel, pontszám, sorozat és határidő nélkül; a kimaradt nap bármikor pótolható. A szöveg kimondja: egy újramérés nem bizonyítja, hogy az útvonal okozta a változást. Lusta modul (`src/features/use-route.mjs`, `globalThis.psycheUse.routeView`), az `app.mjs` indulási gráfjába nem kerül; a „Hol kezdjem” oldalról és a Fejlődés oldalról érhető el.
+- **Mentésformátum (új, opcionális `log` kulcs):** `route-ÉÉÉÉ-HH-NN` (a kezdőnap), `{time, text:'start', values:[14 elem, 0 vagy 1]}`. A mentés-ellenőrzés érvényes naptári napot, pontosan 14 elemet, 0/1 értéket és `[a-z0-9]{1,12}` azonosítót követel; titkosítva és JSON-ban is körbejár. Összefésüléskor a két oldal kész napjai egyesülnek. A régi (kulcs nélküli) mentések változatlanul betöltődnek. Visszafelé: a 10.64-nél régebbi kiadás az ismeretlen `route-` kulcsot tartalmazó fájlt elutasítja (mint a `checkin-` kulcsnál a 10.19-ben), ezért ilyen mentést régi kiadásba ne tölts vissza. Az idővonal eseménylistája és a CSV nem tartalmazza az útvonalat.
+- **F6 – menüoldalak (útvonalak változatlanok):** a Fejlődés oldal 15+ soros listája 6 csoportra bomlott (Napi rutin, Célok és tervek, Gyakorlás és írás, Változás követése, Olvasás és utak, Párban), a Továbbiak oldal 5 csoportra (Eredmények és összevetés, Adatok és megosztás, Tudás és források, Keresés és tájékozódás, Párban). Feloldott névütközések: az `#journal6` neve „Időrendi napló” (a `#timeline` marad „Idővonal”), a `#paths` egy menüpont („Olvasási és vezetett utak”), a Könyvtár fül neve „Könyvajánló” (a Tudástár külön marad). Minden kártya legalább 44 px magas.
+- **Páros nézetek:** az audit nem ad egyértelmű javaslatot, ezért megmaradtak; érthető nevük „Páros összevetés” (`#partners`, két fájl összevetése közös hozzájárulással) és „Közös gyakorlat” (`#duo`, két nézőpont csúszkákkal), mindkettő mindkét menüoldalon szerepel, a régi hash-ek változatlanok.
+- **Tesztek:** új `tests/route-test.mjs` (logika, escape, mentés-ellenőrzés) és `tests/browser-route-test.mjs` (üres állapot, indítás, kipipálás, újratöltés, mentés-visszaállítás, régi mentés, menüpontok, régi hash-ek, 44 px, lusta betöltés, nincs külső kérés); a `backup-test.mjs` új blokkja a `route` kulcsot, az érvénytelen alakokat, az összefésülést és a titkosítást fedi; `tests/lib-routes.mjs` a `route` nézettel bővült.
+- **Nem változott:** pontozás, krízisblokk, a kérdőívek és a tartalom.
+
+## 10.66 – h1 minden nézeten, radar, érintési célpontok (nincs kiadott verzió, a VERSION nem változott)
+
+- **h1:** a `tests/lib-routes.mjs` 82 útvonalából (üres és feltöltött profil, 390 px) 9 nézetnek nem volt `main h1`-je (`#info/ysq`, `#review/who5`, `#preview/who5`, `#compare`, `#compare/ysq`, `#history`, `#map/0`, `#notes`, `#intro`); mostantól mind a 82 nézeten pontosan egy van. A meglévő cím lett h1 (nincs új, duplikált szöveg); a `style.css` `h1.h2v` / `h1.h3v` szabályai a korábbi h2/h3 megjelenést tartják.
+- **Radar (Imágó, Szükséglet-ábra):** a címke közös előtagja („Szükséglet: ”) kikerült az ábrából (a rejtett táblázat teljes nevet ad); a sorok közti távolság `em`, így az érték („3”) nem csúszik a címke alá (korábban a sortávolság viewBox-egység volt, 12 px-es betűnél 7,8 px, vagyis fedés). A viewBox `-90 5 700 440`, a `--radar-label` / `--radar-value` tokenek ehhez igazodnak: a megjelenített címke 320 px-en 12,0 px, 1280 px-en 14,1 px; egyik vizsgált szélességen (320–1280) sem lóg az ábrából.
+- **Radar rácsvonal:** új `--radar-grid` token témánként (világos `#7a8794`, sötét `#6f878e`, aurora `#8b84b4`), a három radar (Big Five, eredménytábla, profil `spider`) `.rg10` osztállyal használja. A `tools/contrast-check.mjs` két új párja (kártyafelület, halvány háttér) 3:1 felett: a `tests/contrast-test.mjs` 198 helyett 210 párt mér, mind rendben. A korábbi rács `currentColor` 0,18–0,4 átlátszósággal készült; a számított arány a belső gyűrűkön és a tengelyeken 1,68:1 (sötét, 0,18) és 1,41:1 (világos, 0,18), a külső gyűrűn 3,09:1 és 2,28:1 (0,4) volt (számítás, böngészőben nem mértem).
+- **Egységes méret:** a Big Five radar betűje 22 egység (korábban 9,0–13,9 px, most 12,3 px felett); a profil `spider` számjelölése r=20 / 22 egység (768 px-en 12,3 px, korábban 8,9 px).
+- **Célpontok:** a 82 útvonalból 65-ön volt 44 px alatti önálló hivatkozás, címke vagy csúszka (a `main a.tag`, `.tools` hivatkozásai, `.hubLine`, `.readTop`, jelölőnégyzet- és rádiócímkék, `input[type=range]`, olvasó-gyorsgombok); mostantól 0. A szövegközi hivatkozások és a jelölőnégyzetek maguk (24 px, a címkéjük 44 px) kivételek.
+- **Teszt:** új `tests/browser-h1-targets-test.mjs` (82 útvonal h1-je és célpontjai; radar kilógás, sorfedés, rácsvonal-kontraszt 320/390/1280 px, világos és sötét); a CI `verify.yml` futtatja. A `tests/contrast-test.mjs` a rácspárokkal bővült.
+- **Nem változott:** pontozás, mentésformátum, krízisblokk. `app.mjs`: 93 021 → 93 101 bájt.
+
+## 10.69 – Gyors kitöltés mobilon
+
+- **Probléma:** a kérdőív-kitöltő nézetben a kérdés a képernyő ~65%-ánál kezdődött (sok vezérlő fölötte), az 1–6 gomb alig fért ki, hosszú kérdésnél lejjebb csúszott, és az alsó böngészősáv takarta.
+- **Átrendezés (`app.mjs` `question()`, `style.css`):** egy tömör fejléc-sor (← Szünet, n / N · ~perc, Eszközök) vékony folyamatsávval; a másodlagos vezérlők (Fókusz, Teljes képernyő, Automatikus továbblépés, Tempó, Megjelölés, Áttekintés, Részeredmény, Élő részpontok, Kérdések-lista) az alapból zárt „Eszközök” összecsukóba kerültek (nyitott állapotát a kérdések között megőrzi). A skála neve kis címke a kérdés fölött.
+- **Alul horgonyzott válasz-panel:** a hat válaszgomb és az Előző / Visszavonás / Tovább sor a képernyő aljára tapad (`safe-area-inset-bottom`, `100dvh`), így a gombok helye kérdéstől függetlenül azonos; a kérdés szövege a fölötte lévő területen él, hosszú szövegnél ott görgethető, 130 és 220 karakter fölött kisebb betűvel. A gombok ≥ 44 px magasak. A krízisblokk a kérdés területén marad, nem rejthető el.
+- Változatlan: `role=radiogroup` egy Tab-megállóval, szám- és Backspace-gyorsbillentyűk, automatikus továbblépés, hash-útvonalak.
+- Új teszt: `tests/browser-fastfill-test.mjs` (390×844 és 360×640; 40 tételen azonos gomb-y ±1 px, 44 px célpontok).
+
+## 10.70 – E-mailes küldés
+
+- **Új: „Küldés e-mailben”** az eredményoldalon, a riportközpontban és a Beállítások mentés-kártyáján (lusta modul: `src/features/use-mail.mjs`; az `app.mjs` csak a helyet és a hívást kapta). Mobilon, ahol a böngésző fájlt is tud megosztani (`navigator.canShare({files})`), a riportfájl és a mentésfájl csatolmányként megy a megosztási lapnak. Tartalék: a fájlok letöltődnek, és előre kitöltött `mailto:` levél nyílik (címzett nélkül), három lépéses leírással.
+- **Levélszöveg:** rövid, nem diagnosztikai összefoglaló (kérdőív neve, dátum, az érték helye a skála harmadában szóban, „nem diagnózis”, „a helyi fordítás nem validált”); nyers pontszám, tételes válasz, teljes név nincs benne. PHQ-9, AUDIT és DES-II esetén a név és az eredmény sem; krízisre utaló eredménynél csak a nyugodt támogatási sor (116-123, 112), eredményadat nélkül. A riportfájlban a krízisblokk (`support`) marad. Törzs legfeljebb 1500 karakter, `encodeURIComponent`, vezérlő- és szögletes karakterek kiszűrve.
+- **Titkosítás:** jelszó nélkül a gomb előtt figyelmeztetés („a csatolmány olvasható lesz”) és megerősítés; jelszóval a meglévő `seal()` (psyche-aes-v1) készíti a mentésfájlt. A `backup.mjs` és a mentés formátuma nem változott.
+- **Terapeutamód:** csak az eleve jelszóval titkosított ügyfélfájl küldhető, a levélszövegben nincs ügyféladat.
+- Nincs hálózati kérés, analitika vagy új függőség; en/de felületi szövegek a `content/i18n/*/ui.json`-ban. Új tesztek: `tests/email-share-test.mjs`, `tests/browser-email-share-test.mjs` (verify.yml).
+
+## 10.68 – Lektori javítások (00. csomag)
+
+- Kilenc fejezet átnézése a lektori jelentés alapján: apo.A, csi.total, gott.maps, kolbe.ff, mspss.FA, pvq.SE, sisses.sis1, tki.comp, via.teamwork. A pontozási kódhoz nem nyúltunk.
+- **Súlyos hibák:** csi.total: a fejezet sávokat adott („7 vagy kevesebb”, „14 vagy több”), miközben a kérdőív szándékosan nem használ sávot; a szakasz leíró, sávmentes szöveg lett (en/de is). gott.maps: a „DeKay 2002” tévesen szerepelt, a forrás Gottman és Levenson 2002 (az absztrakt szerint utólagos modell 21 elvált párral a 79-ből); a kapcsolat.mjs bevezetőjéből kikerült a „nagy pontossággal jelezte előre” állítás.
+- **Források:** 28 PubMed-rekord összevetve az absztraktokkal; az `sources.json`-ban 26 bejegyzés kapott `claimCheck`-et, két új ellenőrzött forrás (Schwartz 2002, Iyengar 2006) került a kolbe.ff-hez, a kulesa2023 és sportsman2007 kikerült a tki.comp-ból. Javítva: Carrère 2000 (87,4% a második mérési időpontnál, 81% a harmadiknál), Canty-Mitchell 2000 (diszkriminatív érvényesség), Rueger 2016 (341 vizsgálat, 273 149 fő), mspss.FA `dahlem1991` kulcs.
+- **Bővítés:** új szakaszok, bekezdések, esetek és gyakorlatok mind a három nyelven (az en/de gépi fordítás); új „Mikor érdemes segítséget kérni?” szakasz a via.teamwork-ben.
+- Mért állapot: 264/264 fejezet teljesíti a szint-minimumot, közös szöveg 7,7%.
+
+## 10.68 – Lektori javítások (01. csomag)
+
+- Kilenc fejezet átdolgozva a lektori jelentés alapján (apo.F, ders.aware, gott.repair, kolbe.ft, mspss.FR, pvq.ST, sisses.sis2, tki.compr, via.zest): szószám (Részletesen) 1978 / 3818 / 1714 / ~1757 / 1464 / 1752 / 1998 / 1764 / 1962; közös szöveg 4,6–8,4%.
+- Javított állítások: forrásokhoz igazított megfogalmazások (Beyens, Bardi, Nowosielski, Gottman, Nook, Fredrickson stb.), kitalált testi jelek és általánosítások törlése, új szakaszok (pvq.ST „Mikor érdemes segítséget kérni?”), új életterületek és esetek (Imre, Bence).
+- Új forrás: Gratz és Roemer (2004); 39 meglévő forráshoz claimCheck-bejegyzés (PubMed-absztrakt alapján).
+- A fejezetek en/de fordítása szerkezetileg igazítva (build-index zöld: 264 fejezet, en 264, de 264); a helyben átfogalmazott bekezdések fordítása elavult lehet, újrafordítás javasolt.
+- Tesztek: build-index, content-audit, content-trend, stamp-sw (--check), check, v4, content-lint, content-audit-test, consistency, perf-budget, translation-completeness, i18n-check --strict, verify-sources, partial, analysis, backup – mind zöld.
+- Nem módosult: verzió, pontozás (csak a content/special.mjs egy megjegyzése). A vizuális javaslatok a külön listában vannak, nincsenek megvalósítva.
+
+## 10.68 – Lektori javítások (02. csomag)
+
+- **Érintett fejezetek (9):** apo.M, ders.clarity, gott.risk, kolbe.im, mspss.SO, pvq.TR, smi.angry, tki.coop, wfc.FIW. A lektori jelentés 16 közepes, 31 kisebb észrevétele és 31 bővítési javaslata mind kezelve; 21 ellenőrizendő tételből 18-at PubMed-absztraktból ellenőriztünk (a `tools/content-audit.mjs` szerint a szószámok a szint sávjában maradtak, a közös szöveg mindenhol 10% alatt).
+- **Tartalmi javítások forrásellenőrzés alapján:** ders.clarity: a Honkalampi-metaanalízis d = 0,64 csak az azonosítás nehézségére igaz (a leírásé 0,44), a Seah–Coifman-kimenetek és a Niles-eredmény pontosítva; gott.risk: a 82,6% a vitából, a 92,7% a vita utáni beszélgetésből jósolt pontosság, a lépcső sorrendje a kérdőívé (kritika, megvetés, védekezés, falazás); pvq.TR: Bardi–Schwartz, Fischer–Boer és Bojanowska–Urbańska állítások az absztraktokhoz igazítva; smi.angry: Pilkington-sávok, Lewis-féle váratlan eredmény, a hiányzó „Nagyon alacsony” sáv; wfc.FIW: a Nohe-féle β-k iránya; ders.clarity: az alskálára az alkalmazás nem ad sávot, ezért a fejezet leíró olvasatnak nevezi.
+- **Új szakaszok és bővítések:** biztonsági „Vigyázz” sorok (apo, mspss, tki, wfc), a harag és az erőszak elhatárolása (smi), számolt példa (tki), a négy lovas kívülről/belülről párosa (gott), a négy mód áttekintése (kolbe), a távmunka, életszakaszok és gyász kiegészítései (wfc, mspss, ders).
+- **en/de:** 18 fordított fejezetfájl szerkezete igazítva a magyarhoz (gépi fordítás az új blokkokra); a csak szövegükben módosult bekezdések fordítása elavult lehet.
+- **Nem változott:** pontozás, kérdőívfájlok, mentésformátum, krízisblokk, VERSION.
+
+## 10.68 – Lektori javítások (03. csomag)
+
+- Javított és bővített fejezetek (9): `apo.P`, `ders.goals`, `gott.stone`, `kolbe.qs`, `mspss.total`, `pvq.UN`, `smi.bully`, `ucla.total`, `wfc.WIF`. A jelentés 1 súlyos és 18 közepes észrevétele mind kezelve; a kisebbek és a bővítendő tételek is (kivéve az alább jelzetteket).
+- **Súlyos hiba:** `mspss.total`, Anna-eset: az összátlag 5,6 és a jelentős másik alskála 2,0 számtanilag lehetetlen volt (a másik két alskálának 7,4 átlag kellett volna); javítva: összátlag 5,0, a másik két alskála 6,5 körül.
+- **Forrásellenőrzés (PubMed-absztraktból):** igazolt: Fehr 2010 (175 vizsgálat, 26 006 fő, r = 0,42), Hornsey 2020 (6 vizsgálat, N = 3818; a „kisebbnek ítélték az újbóli elkövetés valószínűségét” óvatosabbra cserélve, mert az absztrakt az irányt nem mondja ki), Baer–Oldham 2006 (170 dolgozó és 10 felettes), Levenson–Gottman 1983 (60%), Rueger 2016, Holt-Lunstad 2010 és 2015, Bojanowska 2021 (N = 215), Nezlek 2023, Dunne 2018 (208 fogvatartott; a három mód neve az absztrakt szerint javítva), Lobbestael 2010 (118 tétel, N = 863), Hughes 2004, Curtis 2025 (r = 0,30), Amstad 2011, Nohe 2015, Masi 2011, Angelidis 2019, Christian 2020, Sloan 2026, Hallion 2018. Zimet 1990 mintája pontosítva (terhes nők, Európában élő serdülők, gyermekgyógyász-rezidensek; nem „orvosok”).
+- **Új forrás:** `lobbestael2010` (PMID 20487590, absztrakt alapján alátámasztott); `papp2017mspss` (a magyar MSPSS PsycTESTS-rekordja, Crossref-DOI feloldva; csak a létezése igazolt, tartalma nem). Az MSPSS-fejezet „validált magyar változatot nem ismerek” állítása ezzel megszűnt.
+- **Kényes tartalom:** segélyvonal-számok bővítve (Áldozatsegítő Vonal 116-006 és NANE 06 80 505 101 az e-justice.europa.eu magyar oldala és egy hírközlés szerint; Kék Vonal 116-111 a tárban már szereplő adat). Alkohol- és hozzátartozói segítség (`apo.P`), harag és kontrolláló kapcsolat jelzőkérdései (`smi.bully`), munkahelyi és munkajogi tájékozódás (`ders.goals`, `wfc.WIF`), idősködéshez és betegséghez kötött elszigetelődés (`mspss.total`, `ucla.total`) – mind a „mikor kérj segítséget” kerettel, módszer nélkül.
+- Réteg- és hangnemjavítás: jelöletlen rétegek jelölve ([modell], [magyarázat], [kutatás], [példa]), a gyermekkori tényként írt példák (Noémi, Kolbe-gyerekkor) feltételes alakra cserélve, a kutatásnaplós hang az olvasói szövegből kikerült, a Bence-eset (`pvq.UN`) valóban az univerzalizmust mutatja, `smi.bully` sávszövegei és vádló megfogalmazásai mérsékelve.
+- Kérdőívszöveg: `content/nyelvek.mjs` „A ismétlődés” → „Az ismétlődés” (elgépelés; pontozás és tételek jelentése nem változott), `content/i18n/hu/tests/apo.json` újragenerálva. A `ucla` kérdőív bevezetőjének „kutatásokban gyakran használt határ: 6” állítása forrás nélkül maradt: a fejezet jelzi, a kérdőívszöveghez (és az en/de eredményfordításhoz) nem nyúltunk.
+- Szószám (audit szerint, törzs): `apo.P` 1895 → 2012, `ders.goals` 3087 → 3229, `gott.stone` 1421 → 1619, `kolbe.qs` 2115 → 2133 (a B-sáv 2000 fölött, a bővítések mellett csökkentve), `mspss.total` 850 → 1115 (C, részletes 549), `pvq.UN` 1749 → 1947, `smi.bully` 3500 → 3824, `ucla.total` 900 → 1199, `wfc.WIF` 1254 → 1446. Közös szöveg mindenütt 10% alatt.
+- en/de: a szerkezetileg érintett szakaszok (új bekezdések, réteg-jelölők) gépi fordítással igazítva, hogy a `build-index` blokk-ellenőrzése zöld legyen; a szövegükben módosított, de blokkszerkezetet nem érintő mondatok fordítása elavult lehet (lásd a jelentést). Anyanyelvi átnézés nincs.
+- A vizuális javaslatok nem készültek el, külön listában (`visual-03.md`) várnak a megvalósításra.
+- **Nem változott:** pontozás, sávhatár, mentésformátum, krízisblokk, `VERSION`.
+
+## 10.68 – Lektori javítások (04. csomag)
+
+- Kilenc fejezet átdolgozva a lektori jelentés alapján: apo.R, ders.impulse, gott.strength, kotodes.anx, nsss.EGO, pvq.ho_CO, smi.compliant, uwes.AB, who5.total.
+- Forrásokhoz kötött állítások ellenőrizve és szükség szerint szűkítve (Beyens, Fehr, Christian, Schmeichel, Dozier–Kobak, Mazzetti, Bakker–Xanthopoulou, Bornstein, Nguyen, Štulhofer, McElroy); a nem ellenőrizhető WHO-5 küszöbök kikerültek.
+- Biztonsági keretek: erőszak és kontroll mellett nem párterápia, hanem egyéni, bántalmazás-ismerő szakember (116-123, 112); ellenőrizetlen telefonszám nincs.
+- Új szakaszok és eseteket bővítő szövegek (kotodes.anx három új szakasz, smi.compliant új eset, tételenkénti magyarázatok); kötődési forrásból `luyten2024`, a smi-ből `peng2026`, `gross2003` kikerült a hivatkozások közül.
+- Pontozás nem változott. Generált fájlok újragenerálva: audit, trend, service worker, fejezetindex (264 fejezet, en 264, de 264).
+- Nyitott: a nem szerkezeti en/de szövegváltozások fordítása elmaradt a módosult fejezeteknél.
+
+## 10.68 – Lektori javítások (05. csomag)
+
+Kilenc fejezet lektori javítása (asrs.hyper, ders.nonacc, gott.turn, kotodes.avo, nsss.PA, pvq.ho_OC, smi.demanding, uwes.DE, ysq.ab). A jelentés: 27 közepes, 44 kisebb, 22 ellenőrizendő, 33 bővítendő, 22 vizuális tétel; súlyos nem volt.
+
+- Állításokat PubMed-absztraktból ellenőriztünk újra (Kessler 2005/2007, Gable 2006, Mallory 2022, Boer 2013, Kulikowski 2017, Shimazu 2012, Saggino 2018 és mások); a számok és az irányok a lekért rekordokhoz igazodnak, a nem alátámasztott mondatok megszelídültek vagy kikerültek.
+- Új esetek: ders.nonacc (Ilona), nsss.PA (Anna és Eszter), pvq.ho_OC (Anita), smi.demanding (Júlia), uwes.DE (Dóri); új gyakorlat: ders.nonacc, smi.demanding, ysq.ab; új „Mikor érdemes segítséget kérni?” szakasz: ysq.ab.
+- smi.demanding: a sávok a kérdőív beosztásához igazítva; Márta helyett Márton.
+- A bántalmazási segélyvonal számát nem tudtuk ellenőrizni, ezért nincs leírva; a szöveg az országos szolgálat hivatalos oldalára utal.
+- en/de fordítás: a szerkezet mind a 9 fejezetben egyezik a magyarral (gépi fordítás); a módosított mondatok egy része még a régi szöveget tartalmazza.
+- Közös szöveg: ysq.ab 9,7%, minden fejezet 10% alatt; a verziószám nem változott.
+
+## 10.68 – Lektori javítások (06. csomag)
+
+Kilenc fejezet szakmai átolvasás utáni javítása: `asrs.inatt`, `ders.strat`, `gq6.total`, `las.agape`, `nsss.total`, `pvq.ho_SE`, `smi.detached`, `uwes.VI`, `ysq.as`.
+
+- Források és számok újraellenőrizve a PubMed-összefoglalók alapján (Kessler 2005/2007, Tong, Pilkington, Gerber, Lobbestael és mások); a nem ellenőrizhető állítások (pl. magyarországi segélyvonalak száma, Kulikowski 2017, a `mode` és `schema` webes források) nincsenek számként a szövegben, vagy jelezve vannak.
+- Sávhatárok a műszerfájlokhoz igazítva (LAS, UWES, YSQ). Pontozás nem változott; a PVQ −0,5/+0,5 határa a platform saját beosztása, forrás nélkül nem módosítottuk.
+- Bővítés: új esetek (nsss, pvq, uwes), egy új szakasz (smi: „Mikor érdemes segítséget kérni?”), krízis- és segítségkérési keretek 116-123 / 112 számmal, módszerleírás nélkül.
+- Mért szószám (összes / közös szöveg aránya): smi 3458 / 7,4%, nsss 2420 / 8,4%, las 2170 / 7,0%, pvq 2123 / 6,7%, ders 3530 / 8,2%, asrs 1747 / 8,6%, uwes 2306 / 7,8%, gq6 2432 / 8,7%, ysq 3405 / 9,3%.
+- Az en/de fordítások szerkezete a magyarhoz igazítva: 18 fájl újraépítve, a változatlan blokkok régi fordításával és 77 új blokk fordításával. 84 blokk fordítása csak részben egyezik a megváltozott magyar szöveggel, ezeket nyelvi átnézésre érdemes jelölni.
+- Vizuális javaslatok (31 db) nincsenek megvalósítva.
+- Ellenőrzések: `build-index`, `content-audit`, `content-trend`, `stamp-sw` `--check` zöld; `check`, `partial`, `analysis`, `backup`, `v4`, `content-lint`, `content-audit`, `consistency`, `perf-budget`, `translation-completeness`, `i18n-check --strict`, `verify-sources`, `i18n`, `crisis`, `therapist`, `ysq-extra`, `result-board`, `backup-large` zöld.
+
+## 10.68 – Lektori javítások (07. csomag)
+
+Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.CI, las.eros, obgy.HA, pvq.ho_ST, smi.grandiose, uwes.total, ysq.di). A szószámok az `audit/content.json`-ból valók (előtte → utána): asrs.partA 1278 → 1579, ders.total 3310 → 3802, grit.CI 1597 → 1820, las.eros 1856 → 2185, obgy.HA 1835 → 2410, pvq.ho_ST 1897 → 2374, smi.grandiose 3637 → 4110, uwes.total 1251 → 1674, ysq.di 3016 → 3539. Közös szöveg mindegyiknél 10% alatt (legmagasabb: ders.total 9,3%).
+
+- Forrásokból ellenőrzött javítások (PubMed-/Crossref-absztrakt alapján): Aldao 2010, Roberts 2006, Kidd 2022, Knight, Rutten, Oliva állítása; új forrás: `acevedo2009` (DOI-rekord).
+- A mérőeszközök kódjában szereplő sávokhoz igazítva: LAS, SMI, UWES. A pontozás nem változott; a grit-kérdőív bevezetője (`content/munka.mjs`) tájékozódó sávjai pontosítva.
+- Új gyakorlatok és szakaszok: DERS 5. gyakorlat, PVQ 5. gyakorlat, SMI „Ha másban ismered fel”; bővített segítségkérési keretek (112, 116-123).
+- En/de fordítás: a megváltozott részek gépi fordítása, szakmai átnézés nélkül; a szerkezet és a rétegjelölők egyeznek a magyarral.
+- Nem ellenőrizhető: magyar ASRS-validáció, az UWES-kézikönyv (Schaufeli és Bakker, 2003); a szövegben ennek megfelelően jelölve.
+- Vizuális javaslatok csak gyűjtve, nem készültek el.
+
+## 10.68 – Lektori javítások (08. csomag)
+
+- **Fejezetek (9):** asrs.partB, des.ABS, grit.PE, las.ludus, obgy.HI, rrs.brood, smi.happy, via.beauty, ysq.ds – a lektori észrevételek javítása és a javasolt bővítések megírása. Szószám a `node tools/content-audit.mjs` kimenete szerint (rövid / részletes / mély): asrs.partB 92/598/1243, des.ABS 155/803/1807, grit.PE 141/680/1603, las.ludus 137/811/1922, obgy.HI 145/828/1669, rrs.brood 129/826/1887, smi.happy 175/1364/3357, via.beauty 128/813/1875, ysq.ds 152/1169/3381.
+- **Források:** a PubMed-absztraktok alapján javított állítások (pl. Soffer-Dudek, Giesbrecht, Lyssenko, Credé, Rimfeld, Breines és Chen, Limburg, May és mtsai); egy új forrás (`somer2016`), három címke/típus javítva, 35 forrásnál új `claimCheck`. Egy nem forrásolható olasz YSQ-vizsgálat törölve a ysq.ds fejezetből.
+- **des.ABS / `content/funkcio.mjs`:** csak a `totalBand` leírószövege változott (pontozás és sávhatár nem): a 15 helyi, tájékozódó határ; a 30-as szűrőértéket publikált vizsgálat használta (Carlson és mtsai, 1993), „a helyi fordítás nem validált”, nem diagnózis.
+- **Fordítások:** az en/de változat mind a 9 fejezetnél szerkezetileg egyezik a magyarral. Az új és erősen módosult egységek gépi fordítással készültek; a kisebb módosítású egységek régi fordítása marad (elavult lehet): asrs 5, ABS 7, grit 6, ludus 19, obgy 17, rrs 8, smi 18, via 7, ysq 12 egység.
+- **Nem változott:** pontozás, kérdések, VERSION; az ábrajavaslatok külön listába kerültek, nem készültek el.
+
+## 10.68 – Lektori javítások (09. csomag)
+
+- **Fejezetek:** audit.C, des.AMN, grit.total, las.mania, obgy.KE, rrs.reflect, smi.healthy, via.bravery, ysq.ed. A lektori jelentés (SÚLYOS 1, KÖZEPES 25, KISEBB 50, ELLENŐRIZENDŐ 25, BŐVÍTENDŐ 33) tételei javítva vagy bővítve; a VIZUÁLIS tételek külön listába kerültek, nem készültek el.
+- **Pontozás és sáv:** a kérdőívfájlok nem változtak. A des.AMN fejezet a `funkcio.mjs` összpontszám-címkéit (Tipikus / Emelt / Klinikailag jelentős, 15 és 30) helyi, nem validált megegyezésként nevezi meg; a grit.total, smi.healthy és obgy.KE sávhatára a kódhoz igazodik (4,00 már magas); az audit.C alskálára kimondott házi harmadolás szerepel.
+- **Források a PubMed-absztraktból újra ellenőrizve:** Nadkarni 2019 (54 tanulmány, a határértékek tartománya), Keyes 2010, Lyssenko 2018, Beker 2024, Kate 2020, Jachimowicz 2018, Rimfeld 2016 (az r = 0,53 az erőfeszítés-alskálára és 16 évesekre vonatkozik), Lee 2014, Pichon 2020, Pérez-Díaz 2026, Sheeran 2016, Gustafsson 2017, Ng 2017, McGrath 2014, Roberts 2006, Vaillancourt-Morel 2023, Yakın és Arntz 2023. Javított állítások: Huang 1999 (a 24 és 18 tételes forma Hendrick és mtsaié), Yakın és Arntz (az „10” a témák, nem a résztvevők száma). Új hivatkozás: Wrosch 2003 (grit.total), Lee 2009 (des.AMN); kikerült: via.bravery Roberts 2006, las.mania hazan1987 és benfante2024, smi.healthy `mode`.
+- **Tartalmi bővítés:** audit.C (italegység, házi sávok, biztonsági pontok), des.AMN (alskálák, biztonság, kivizsgálás), grit.total (5. gyakorlat, elengedés), las.mania (5. gyakorlat, kontrollált fél jelei), obgy.KE (négy tétel, kockázati típusok, BFNE-II), rrs.reflect (4. gyakorlat, „Hogyan?”), smi.healthy (tételenkénti olvasás), via.bravery (VIA-keret, bejelentés, önálló segítségkérés szakasz), ysq.ed (5–6-os válaszok mutatója, önálló segítségkérés szakasz, alexitímia).
+- **Szószám (tools/content-audit.mjs):** mind a 264 skála teljesíti a szint minimumát; a Mélyebben szint: audit.C 1996, des.AMN 1877, grit.total 1509 (C-szint, Részletesen 655 a 600-as sáv fölött), las.mania 1975, obgy.KE 1844, rrs.reflect 1779, via.bravery 1613, smi.healthy 3293, ysq.ed 3509.
+- **en/de:** a szerkezet (blokkok, szakaszok) igazítva, az újonnan beszúrt szakaszok gépi fordítással; a módosított mondatok en/de változata több helyen elavult (lásd a PR-ben).
+
+## 10.68 – Lektori javítások (10. csomag)
+
+- **Érintett fejezetek (9):** `audit.D`, `des.DPD`, `gse.total`, `las.pragma`, `obgy.KI`, `rses.total`, `smi.impulsive`, `via.creativity`, `ysq.ei` (10. lektori jelentés: 31 közepes, 47 kisebb, 32 ellenőrzendő, 30 bővítendő tétel). A pontozási kód és a VERSION változatlan.
+- **Tartalom:** sávhatárok egyeztetve a kóddal (las.pragma: <2 / 2–3 / 3–4 / ≥4; smi.impulsive: 4–4,99 magas, ≥5 nagyon magas), az audit.D és a YSQ 2,7/4,3 beosztás szerkesztői beosztásként jelölve; a DES teljes skálás 30-as szűrési határa és az alskála 15/30-as olvasási segédlete szétválasztva; forrásállítások az absztraktok szerint javítva (Lyssenko, Soffer-Dudek, Schönfeld, Orth, Chen, Ben Cherifa, Muris, Kim, Huang, Arntz/Lobbestael); párbeszédek `>` idézetblokkban, megnevezett beszélőkkel; ismétlődő nevek és tartalmak cserélve.
+- **Bővítés:** új eset (las.pragma: Ákos és Márton; smi.impulsive: Ottó), új gyakorlat (des.DPD: 5-4-3-2-1; rses.total: Alapok; via.creativity: Két összeférhetetlen dolog), kockázati, biztonsági és segítségkérési szövegek (audit.D, des.DPD, obgy.KI, smi.impulsive, ysq.ei), kulturális keret (las.pragma, obgy.KI, rses.total), DESC-szerű helyzet–hatás–kérés példa.
+- **Új források (2):** `schmitt2005` (PMID 16287423), `bowen2009` (PMID 20025372), `check`/`claimCheck` mezőkkel; `sofferdudek2017` típusleírása pontosítva.
+- **Fordítások:** az en/de változatban csak a szerkezet lett helyreállítva (blokksorrend, rétegjelölők, az új blokkok gépi fordítása); mind a 9 fejezet en/de szövege tartalmilag elavult a magyarhoz képest, lektorálásra vár.
+- **Nem ellenőrzött:** Carlson-féle DES-II 22. tétel faktorbesorolása, a GSE-bevezető átlag/szórás (≈29,5 / ≈5,3), Rosenberg 1965-ös eredet, a DESC-technika, Jack „silencing the self” szerzője, a magyar áldozatsegítő vonal száma (a szöveg a hivatalos oldalra mutat). A DES Carlson (1993) hivatkozását a 10.63 beolvasztása után kell forráskulccsal bekötni.
+- **Vizuális javaslatok** (nem megvalósítva): 22 tétel a lektori csomagban, `visual-10.md`.
+- **Ellenőrzés:** `content-audit` 264/264 szint-minimum, közös szöveg az oldalon 7,7%; `build-index`, `content-audit`, `content-trend`, `stamp-sw` `--check` rendben.
+
+## 10.68 – Lektori javítások (11. csomag)
+
+- **Fejezetek (9):** audit.H, des.total, iief.EF, las.storge, obgy.LA, saps.D, smi.punitive, via.curiosity, ysq.em. A lektori jelentés minden észrevétele kezelve: a sávhatárok egységesítve a kérdőívfájlokkal (pl. „6 vagy több”, „30 vagy több”, „4 vagy több”, „16 vagy több”), a forrásállítások a PubMed- és Crossref-rekordok absztraktjához igazítva, a jelöletlen állítások rétegjelölést kaptak, a gyakorlatokhoz hiányzó „Vigyázz” megjegyzések, kényes helyeken a 116-123 / 112 keret.
+- **Bővítés:** járművezetés és hozzátartozói szakasz (audit.H), megkülönböztetés és földelés-alternatíva (des.total), biztonsági és nem közösülés-központú szakasz (iief.EF), Orsolya-eset (las.storge), tétel–szempont lista (obgy.LA), önkritika és kényszeres ellenőrzés (saps.D), önegyüttérzés-kutatás és bűntudat–szégyen (smi.punitive), online kíváncsiság és rangsor-óvatosság (via.curiosity), védő távolságtartás és magyar kontextus (ysq.em).
+- **Új források (a `content/sources.json`-ban, absztrakt alapján ellenőrizve):** `carlson1993` (a 30-as DES-szűrési érték; ugyanaz a bejegyzés, mint a feat/10.63-des-krizis ágon), `hendrick1998`, `chrysant2013`, `bernard2018`.
+- **Fordítások:** a módosított fejezetek en/de változatának blokk-szerkezete igazítva (42 új blokk gépi fordítással mindkét nyelven); a szövegében módosított, de szerkezetében azonos bekezdések fordítása elavult, lásd a PR-leírást.
+- **Nem változott:** pontozás, kérdőívfájlok, mentésformátum.
+
+## 10.68 – Lektori javítások (12. csomag)
+
+- 9 fejezet átdolgozva a lektori jelentés alapján: audit.total, ecr.anx, iief.IS, lotr.total, obgy.total, saps.S, smi.soother, via.fairness, ysq.et.
+- A sávok a kódban lévő határokhoz igazítva (iief.IS 5 sáv, ecr.anx 5 sáv, saps.S 2 határ és 4 profil, via.fairness csak összeg); a pontozás nem változott.
+- smi.soother: a 118 tételes változat a rövid SMI (Lobbestael és mtsai, 2010), az eredeti Young, Arntz és Atkinson 2007; javítva.
+- content/sources.json: 5 új forrás (taylor2015, yafi2016, carrillo2019, hewitt1991, colquitt2001), 25 `claimCheck` bejegyzés PubMed-absztraktból.
+- content/eroforras.mjs: csak a LOT-R bevezető szövege (a 14/19 határ „helyi megegyezés”); pontozás érintetlen.
+- Új szakaszok és bővítések: ecr.anx „Merre lehet elmozdulni?”, saps.S „Perfekcionizmus és lelki nehézségek”, ysq.et „Szülőként”, lotr.total 5. gyakorlat, smi.soother 4. gyakorlat; segítségkérési keretek (116-123, 112) a kényes témáknál.
+- en/de fordítások: a szerkezet igazítva (264/264 fejezet), az új bekezdések gépi fordítással; az egyes bekezdéseken belüli kisebb magyar módosítások (nevek, finomított mondatok) az en/de szövegben még nem szerepelnek.
+- Mért: szint-minimum 264/264, közös szöveg az oldalon 7,7%, a fejezetek közös szöveg aránya mind 10% alatt.
+
+## 10.68 – Lektori javítások (13. csomag)
+
+- Kilenc fejezet átdolgozva a lektori jelentés alapján: `bas.total`, `ecr.avd`, `iief.OF`, `love.A`, `pedt.total`, `saq.AS`, `smi.vuln`, `via.forgiveness`, `ysq.fa`.
+- **Súlyos hiba:** `pedt.total`, Cooper-összefoglaló: a „lerövidítette a késleltetési időt” téves volt; a PubMed-absztrakt szerint a technikák két várólistás összehasonlításban 7–9 perccel megnövelték az ejakulációs késleltetési időt, kettőben nem volt különbség. Javítva.
+- Ellenőrzés az absztraktokkal (PubMed): 33 forrás kapott `claimCheck` bejegyzést; három új forrás (`serretti2009`, `snell1991`, `worthington2007`). Eltérés: `ecr.avd` 20. tétel nem partnerviselkedés (22. és 36. maradt), Fraley–Spieker a minták eloszlásáról szól.
+- Új szakaszok és esetek: `ecr.avd` (Lilla), `iief.OF` (Ákos), `love.A` (Anita), `pedt.total` (Kristóf), `smi.vuln` (Lilla), `saq.AS` esetei nemben felcserélve (Bence, Ibolya), önálló „Mikor érdemes segítséget kérni?” szakasz: `via.forgiveness`, `ysq.fa`; 116-123 és 112 a hiányzó helyeken.
+- Eredményoldal-címkék: a PEDT sávjai „Alacsony / Átmeneti / Magas pontszám” lettek (`content/funkcio.mjs`, en/de/hu `results.json`), a `ecr` stílusleírásokból a forrás nélküli százalékok törölve (`content/terkepek.mjs`). Pontozás nem változott.
+
+## 10.68 – Lektori javítások (14. csomag)
+
+- **Fejezetek:** bf.A, ecrrs.anx, iief.OS, love.B, phq9.total, saq.SA, smi.wise, via.gratitude, ysq.is. A lektori jelentés 20 KÖZEPES és 39 KISEBB észrevételét javítottuk, a 26 bővítési javaslatot megírtuk (új szakaszok, bekezdések, esetek; pl. smi.wise Mária-esete, phq9 bipoláris és „tizedik kérdés” bekezdése, ysq 5–6-os válaszok mutatója).
+- **Szakirodalom:** 78 forrásbejegyzés kapott `check` és `claimCheck` mezőt PubMed-rekordból; új forrás: `snell1991` (részben alátámasztott, az eredeti absztrakt nem érhető el). Hibás állítások pontosítva (pl. Kotov, Anglim, Byers, Beaulieu, Flicker, Tavares, Li 2019). A 116-006 és a NANE-szám nem került be, mert az engedélyezett forrásokból nem ellenőrizhető.
+- **Pontozás:** nem változott; a sávleírások a műszerfájlokhoz igazodnak (bf 5 sáv, smi.wise öt félig nyílt tartomány, saq 9–17/18–26/27–35/36–45, iief 6–7 és 8–10).
+- **Krízisblokk:** a phq9 krízis- és 9. tétel szövege érintetlen.
+- **Fordítás:** a kilenc fejezet en/de blokkszerkezete a magyarhoz igazítva; az új szövegek gépi fordítással készültek, a kisebb szövegjavítások (esetnevek, sávleírások, évszámok) az en/de-ben még nem mind követve.
+- **Mérés (audit):** bf.A 3387 szó, 7,6% közös; ecrrs.anx 1966, 9,0%; iief.OS 1842, 8,7%; love.B 1911, 8,1%; phq9.total 2223, 8,5%; saq.SA 1792, 7,6%; smi.wise 4099, 6,6%; via.gratitude 1899, 8,1%; ysq.is 3268, 8,4%. Teljes oldal: 264/264 szint-minimum, közös szöveg 7,7%.
+- **Tesztek:** build-index, content-audit, content-trend, stamp-sw `--check`, check, v4-test, content-lint, content-audit, consistency, perf-budget, translation-completeness, i18n-check `--strict`, verify-sources-test: mind zöld.
+
+## 10.68 – Lektori javítások (15. csomag)
+
+- Kilenc fejezet lektori javítása és bővítése: bf.C (3532 szó, A), ecrrs.avd (1837), iief.SD (1725), love.C (2026), pss.E (1812), saq.SC (2512), ssss.OD (2001), via.honesty (1765), ysq.ma (3514, A); közös szöveg 5,9–9,4%, minden fejezet teljesíti a minimumot (audit/content.json).
+- A sávok a kérdőívfájlok kódjához igazodtak (bf.C öt sáv, iief.SD négy sáv, saq.SC négy sáv); a pontozás nem változott.
+- Új forrás: `snell1991` (Crossref-rekord alapján); az iief.SD-ből kikerült az ellenőrizhetetlen `sexuality`, a ysq.ma-ból a `schema` hivatkozás. Új esetek: Gergely (iief.SD), Dorina (saq.SC), Réka (ssss.OD); új szakasz: bf.C „Külső struktúra nagyon alacsony pontszámnál".
+- Az en/de fordítások szerkezete igazodik a magyarhoz (gépi fordítás, a módosított bekezdések szövege részben elavult lehet).
+
+## 10.68 – Lektori javítások (16. csomag)
+
+- **Fejezetek (9):** bf.E, ess.total, imago.n48, love.D, pss.H, saq.SM, ssss.PI, via.hope, ysq.np. A szakmai lektori jelentés (report16) minden tétele javítva vagy bővítve; ami nem ellenőrizhető, a szövegben megjelölve maradt.
+- **Szószám (audit, részletes + mély szint) és közös szöveg aránya:** bf.E 3364 (8,5%), ess.total 1062 (7,5%), imago.n48 2269 (9,1%), love.D 2050 (7,8%), pss.H 1698 (8,0%), saq.SM 2165 (8,5%), ssss.PI 1988 (9,3%), via.hope 1742 (9,2%), ysq.np 3663 (8,0%).
+- **Ellenőrzött állítások:** a PubMed-absztraktokkal egyeztetve javítva (pl. Johns 1992, Rosenthal & Dolan 2008, Koğar 2024, Bastianon 2020, Hamvai 2021, Murray 2023, Silva 2016, Pilkington 2021). Új forrás: `snyder1991` (PMID 2037968).
+- **Sávhatárok:** a bf.E, saq.SM és via.hope fejezetek sávjai a kódban lévő pontozáshoz igazítva (a pontozás nem változott).
+- **Biztonsági szövegek:** a bántalmazásra, kényszerre és reménytelenségre vonatkozó segítségkérő részek a 116-123 és 112 számmal bővítve; módszer nincs leírva.
+- **Új esetek:** Imre (imago.n48), Dani (saq.SM), Máté (ssss.PI), Nóra (ysq.np). Nemi szempontból kiegyensúlyozott példák a love.D és ssss.PI fejezetekben.
+- **Szövegmódosítás a kérdőívfájlokban (pontozás nélkül):** `content/attitudok.mjs` (saq.SM leírás, sávszövegek), `content/special.mjs` (ysq.np eredet, feltételes megfogalmazás).
+- **Fordítás:** az en/de fájlok szerkezete egyezik (264/264), az új bekezdések gépi fordítással készültek; a helyben módosított magyar mondatok fordítása nem frissült, ezért a kilenc fejezet en/de változata részben elavult.
+- A VERSION nem változott. Generált fájlok újragenerálva (`build-index`, `content-audit`, `content-trend`, `stamp-sw`).
+
+## 10.68 – Lektori javítások (17. csomag)
+
+- Kilenc fejezet átnézése a 17. lektori jelentés alapján: `bf.N`, `ft.O`, `imago.n49`, `love.E`, `pss.total`, `sas.total`, `ssss.PL`, `via.humility`, `ysq.pu`. Pontozási kódhoz, kérdőívfájlhoz és tesztekhez nem nyúltunk.
+- Pontosítva a jelentés ellenőrizendő tételei a PubMed-rekordok szerint: Toli 2016 (29 kísérlet, egy kiugró értéket kihagyva k = 28, N = 1636), Assor 2004 (két vizsgálat, nincs „harmadik”), Holt-Lunstad 2008 (68 fő, férjek és feleségek, vérnyomás a férjeknél), Cohen 2015 (14 este, fertőzéskockázat), Koğar 2024 (57 vizsgálatból 76 minta), Wakelin 2022 (20 vizsgálat, 19 közlemény), Kirk 2017 (szerzők: Rubin, a modell megalkotója), Hill 2007, Davis 2011 (Kapcsolati Alázat Skála).
+- Javított sávleírások (bf.N: 30 vagy kevesebb, sas.total: 33 vagy több), a pss.total E-alskála értelmezése (magas pont = alacsony megküzdési bizalom), jelöletlen rétegek jelölése, esetek nemi sztereotípiáinak cseréje (bf.N: Zita, Márton; via.humility: Dániel), gyermekkori okot állító mondatok feltételessé tétele.
+- Új vagy bővített részek: életkor és nem szerinti átlagok (bf.N), kiégés és Kötelességtudó (ft.O), emlékezeti torzítás és kulturális különbség (imago.n49), érzékenység és erőszak esetén segítségkérés (love.E), alskála-együttolvasat, terhelési példák és kilégítés (pss.total), nem és vágópont, szülői minta (sas.total), férfi skála korlátja és aszexualitás (ssss.PL), kultúra és vallás (via.humility), 5–6-os válaszok aránya, módok és fiatal eset (ysq.pu).
+- `content/sources.json`: 28 forrás kapott `check` és `claimCheck` bejegyzést (PubMed-rekord szerint); a `positive` forrás címkéje a szerzővel egészült ki.
+- en/de fordítás: a szerkezeti változások (új szakaszok, bekezdések, rétegjelölők) mindkét nyelven követve; a szövegen belüli módosítások nagy része még nincs átvezetve (lásd a PR-leírást).
+- Mért: a 9 fejezet szószáma (Részletesen/Mélyebben) bf.N 1063/3349, ft.O 878/1847, imago.n49 1170/2314, love.E 953/2353, pss.total 684/1296, sas.total 795/1768, ssss.PL 1029/1904, via.humility 957/1779, ysq.pu 1029/3513; közös szöveg 6–9,2%.
+
+## 10.68 – Lektori javítások (18. csomag)
+
+- Javított fejezetek (magyar, mindhárom nyelven szinkronban): bf.O, ft.Q, imago.n50, maas.total, pswq.total, sccs.total, swls.total, via.humor, ysq.sb. Az en/de fejezetek gépi fordítással frissültek, szakmai lektorálásuk nincs meg.
+- A jelentés tételei: 13 közepes, 31 kisebb, 19 ellenőrizendő, 19 bővítendő; 28 vizuális javaslat listázva, megvalósítás nélkül.
+- Forrásjegyzék: 3 új forrás (diener2006, diener1995, martin2003); 41 forrás kapott `claimCheck` mezőt (PubMed-absztrakt vagy teljes szöveg alapján).
+- Ismétlődő névhasználat megszüntetve a kilenc fejezetben (hat esetnév cserélve, en/de-ben is).
+- Új vagy bővített szakaszok: Mikor érdemes segítséget kérni (116-123 / 112), Mi segíthet? (pswq), A négy humorstílus, Mikor nem segít a humor? (via), ötödik tétel-eloszlási mutató és Bianka-eset (ysq.sb).
+- Ellenőrzés: build-index, content-audit, content-trend, stamp-sw (--check), check, v4-test, content-lint, content-audit-test, consistency-test, perf-budget, translation-completeness, i18n-check --strict, verify-sources-test: mind zöld. Minden fejezet teljesíti a tartalmi minimumot, a közös szöveg 10% alatt.
+- A VERSION nem változott.
+
+## 10.68 – Lektori javítások (19. csomag)
+
+- Fejezetek: bfne.total, ft.R, imago.n51, maia2.attention, pulse.cbiP, sci.total, tas.DDF, via.judgment, ysq.si (9 fejezet, a lektori jelentés minden észrevételére válasz; a pontozás és a kérdőívfájlok változatlanok).
+- Forrásellenőrzés PubMed-rekordból: Kirk 2017 (Rubin ötödik szerző; a PMID késői indexelés, az év helyes), Stok 2015 (N = 88 és 51), Haase (online 2014, nyomtatásban 2016), Espie 2014 (30 941 fő; a ≤16 vágópont a szabad hozzáférésű teljes szövegben szerepel, az absztraktban nem), Borritz 2006 (2391 fő, a szöveg helyes), Toplak 2011, Arican-Dinc és Gable 2023, Honkalampi 2022 (DDF d = 0,44; DIF 0,64; EOT 0,19), Seah és Coifman 2022 (r = −0,15), Gaggero 2021 (N = 814), Berenguer 2019 (340 fő), Peng 2026 (143 vizsgálat, N = 80 285, r = 0,53), Saggino 2018 (148 klinikai + 918 nem klinikai).
+- Új forrás: schmitt2014 (PMID 24547896); a saggino2018 bejegyzés típusa és ellenőrzési mezői kiegészültek. A ysq.si olasz mintás állítása így forrással igazolt.
+- Ellentmondás-javítás: maia2.attention sávjai az alkalmazás öt sávjához (0–1, 1–2, 2–3, 3–4, 4–5) igazodnak; sci.total: a ≤16 határ közölt vágópont, nem „helyi konvenció”.
+- Biztonság: ysq.si külön „Mikor érdemes segítséget kérni?” szakaszt kapott (116-123, 112), Gyula esetéhez és a tizedik tételhez kapcsolódó segítségkérési jelzéssel; ft.R: gyógyszer/kezelés nem hagyható el „autonómiából”.
+- Bővítés: tétellisták és pontozás (pulse.cbiP), Imágó-párbeszéd lépései, két példa a kérés befogadására (imago.n51), CBT-I és alvási higiénia, alvásnapló mintasor (sci.total), árnyalatlista (tas.DDF), döntési napló sablon (via.judgment), 2×2 elszigeteltség–magány magyarázat és kisebbségi stressz (ysq.si).
+- Mért szám: közös szöveg aránya 5,2–8,5% (kilenc fejezet), az oldalon 7,7% alatt; a szint-minimum 264/264.
+- en/de: a szerkezetet (szakaszok, bekezdések, rétegek) mindkét nyelven igazítottuk (gépi fordítás), a sorbeli apróbb javítások egy része nem került át (lásd a jelentést).
+
+## 10.68 – Lektori javítások (20. csomag)
+
+- Kilenc fejezet lektori javítása és bővítése (`bpns.AF`, `ft.U`, `imago.n52`, `maia2.body-listen`, `pulse.pss4`, `scs.CH`, `tas.DIF`, `via.kindness`, `ysq.ss`): rétegjelölők pótlása, a kérdőív tételeinek és sávjainak összhangba hozása a pontozással, forrásokra hivatkozó állítások pontosítása a PubMed-rekordok alapján, óvatosabb megfogalmazás ott, ahol az állítás nem volt alátámasztva, új szakaszok és gyakorlatok (köztük a `via.kindness` „Mikor érdemes segítséget kérni?” szakasza a 116-123 és 112 számmal).
+- Mélyfejezet-szószám és közös szöveg a generált auditból: bpns.AF 1980 / 8,7%, ft.U 1933 / 5,2%, imago.n52 1881 / 5,2%, maia2.body-listen 1582 / 8,0%, pulse.pss4 1140 (Részletesen 550) / 4,0%, scs.CH 3931 / 8,8%, tas.DIF 1983 / 9,3%, via.kindness 1800 / 8,6%, ysq.ss 3337 / 8,0%. Az oldalon a közös szöveg 7,7%.
+- `content/sources.json`: új forrás `chen2015` (nem ellenőrzött jelzéssel); a `tas.DIF` frontmatteréből kikerült a már nem hivatkozott `berenguer2019`.
+- Az en és de fordítások szerkezete követi a magyart (gépi fordítás); a nem szerkezeti szövegcserék egy része még csak magyarul frissült.
+
+## 10.68 – Lektori javítások (21. csomag, 2026-12-17)
+
+- **Érintett fejezetek (9):** `bpns/AS`, `fti/bld`, `imago/n53`, `maia2/emotional-aware`, `pulse/sleep`, `scs/IS`, `tas/EOT`, `via/leadership`, `ysq/su`. Szószám a Részletesen szinten (audit): 2097 · 1936 · 1786 · 1831 · 1280 · 3662 · 1967 · 1730 · 3458; közös szöveg 4,4–8,5%; mind a 264 fejezet eléri a szint-minimumot.
+- **Tartalmi hibák javítása:** pulse/sleep pontozási példa (3 éjszaka + „valamennyire” = 4 pont), maia2 érzelmi tudatosság tételei (2 kellemetlen + 3 jó érzelmi tétel), ysq/su „Mit mér” a kilenc tétel tartalma szerint, a YSQ 5–6-os válaszok kiegészítő mutatójának magyarázata, bpns/AS Liga-minta és Józefacka-profilok, scs/IS Reinhard-minta, via/leadership és fti/bld hivatkozások pontosítása.
+- **Bővítések:** új bekezdések a skálák együttolvasásáról (EOT–DIF–DDF, Észrevevés–Testbizalom–Érzelmi tudatosság, FTI-vonások), kulturális közegről (scs/IS, via/leadership, tas/EOT), segítségkérésről (via/leadership új szakasz 116-123 és 112, sleep CBT-I, ysq/su csoport árthat is, imago, fti). Az óvatlan állítások „modell” vagy „magyarázat” jelölést kaptak.
+- **Források:** 3 új forrás (`yogman2018`, `taras2010`, `pauwels2018`); 38 forrásbejegyzés kapott PubMed-absztrakton alapuló `claimCheck` mezőt; `dunne2021` és `swee2021` „részben alátámasztott”.
+- **en/de:** a kilenc fejezet blokkszerkezete és rétegjelölői követik a magyart (`build-index`: en 264, de 264; `i18n-check --strict`: 138/138). Egyes finomabb magyar módosítások szövegszinten még nincsenek lefordítva.
+- Nem változott: pontozás, kérdések, `VERSION`. A vizuális javaslatok listája külön készült (nem implementálva).
+
+## 10.68 – Lektori javítások (22. csomag)
+
+- Kilenc fejezet lektori átolvasás alapján javítva és bővítve: `bpns.CF`, `fti.dir`, `imago.n54`, `maia2.not-distract`, `pulse.ucla`, `scs.MI`, `tas.total`, `via.learning`, `ysq.us`. Szószám (audit): 1579 · 1944 · 1791 · 1750 · 1435 · 4083 · 1801 · 1594 · 3431; közös szöveg legfeljebb 9,2% (tas.total).
+- Javítva: fordított értelmű hivatkozás (Gerlach 2018, `fti.dir`), jelöletlen rétegek és túlzó ténymondatok, elírások, a pontozási sáv és a fejezet ellentmondása (`tas.total`), nehézkes vagy ismétlődő szakaszok.
+- Forrásellenőrzés (PubMed-absztraktból): Liga 2020, Holden 2025, Huyghebaert-Zouaghi 2024, Gerlach 2018, Chapman 2006, Fisher 2015, Laurenceau 2005, Vaillancourt-Morel 2023, Colgan 2022, Haase 2016, Mehling 2018, Khalsa 2018, Hughes 2004, Curtis 2025, Deng 2023, Luminet 2001, Casale 2024, Curran 2026, Khossousi 2024, Pilkington 2021, Guo 2022, Raes 2011, Yamasaki 2024. A szövegek az absztrakthoz igazodtak (pl. Mehling 2018: az absztrakt nem nevezi meg a bővített skálákat; Khalsa 2018: a korábbi állítás nem szerepelt benne, kikerült). Új, ellenőrzött források: Franz 2008 (TAS-20 határérték, `content/sources.json`), Feng 2026, Shah 2016; a `check` és `claimCheck` mezők kitöltve.
+- `tas.total` és `content/terkepek.mjs`: a „Nincs alexitímia / Lehetséges alexitímia / Alexitímia” és „Klinikai küszöb felett” címkék nem diagnosztikus „Alacsonyabb / Átmeneti / Magasabb tartomány” címkékre cserélve (csak szöveg; a pontozás, a sávhatárok és a kulcsok változatlanok). A fejezet csak a Franz 2008 absztraktjában ellenőrzött 61-es értéket nevezi meg, „helyi fordítás nem validált” jelzéssel; az 51-es és az 52–60-as sáv forrását nem sikerült igazolni, helyi segédletként szerepel. `content/i18n/{hu,en,de}/results.json` igazítva.
+- Bővítések: kompetencia-kielégülés és -frusztráció együttolvasása, életterületi példák, a négy Fisher-dimenzió kapcsolata, Imágó kétszemélyes gyakorlat és kapcsolati erőszakra vonatkozó segítségkérés, MAIA-2 2×2 olvasat és sürgős testi jelek (112), magány és online kapcsolat (Feng 2026), MI–OI együttolvasás, TAS-20 alskálák, YSQ „Mit mér” kiegészítő mutatóval, Gergő-eset, a VIA felidézéses gyakorlat.
+- Nyelvek: a módosított szakaszok blokkszerkezete en/de nyelven igazítva, az új bekezdések gépi fordításúak; a javított mondatok en/de változata több fejezetben még a régi szöveg (elavult: mind a kilenc fejezet, kivéve a szerkezetileg érintetlen `via.learning` szövegét).
+- Nem változott: pontozás, mentésformátum, krízisblokk.
+- A kapcsolati erőszak elleni segélyvonal telefonszáma nincs a szövegben, mert hivatalos forrásból nem volt ellenőrizhető.
+
+## 10.68 – Lektori javítások (23. csomag)
+
+- Kilenc fejezet lektori javítása: bpns.CS, fti.exp, imago.n55, maia2.not-worry, pulse.who5, scs.OI, tfeq.CR, via.love, ysq.vh. A magyar fejezetfájlokban 177 sor lett beszúrva, 107 törölve vagy átírva.
+- Súlyos tartalmi hiba javítva: a MAIA-2 Nem aggódás skálája 5, a Nem elterelés skálája 6 tételes (összesen 37 tétel); a fejezet ezt a PMC6279042 teljes szövege alapján írja (tétellista, fordított tételek: 11, 12, 15).
+- Ellenőrzés nélküli állítások visszavéve vagy puhítva: a pulse.who5 magyar validációra utaló mondata (nem találtam forrást), a WHO-5 határértékei, a scs.OI Neff-sávjának eredete, az ysq.vh sémalista forrása, több kutatási leírás a megtalált absztraktok szerint.
+- Új források a `content/sources.json`-ban: `chen2015`, `ghazisaeedi2022` (mindkettő feloldva).
+- Bővítések: életterületek, „mit jelent / mit nem jelent” blokkok, megkülönböztetések, a mikor kérj segítséget keretek 116-123 / 112 elérhetőséggel, az ysq.vh sávmagyarázata (az 5–6-os arány kiegészítő mutató, nem határérték).
+- A `bands.mjs` not-worry/alacsony szövege óvatosabb lett (csak szöveg, pontozás nem változott).
+- Az en és de fordítások módosított szakaszait gépi fordítással igazítottam a magyar szerkezethez; 9 fejezet × 2 nyelv, a `build-index` mind a 264+264 fordítást elfogadja.
+- Mérések: 264 skála, szint-minimum 264/264, közös szöveg 7,7%. A szint: 55 / 169 / 40 skála; „kész” fejezet 0.
+
+## 10.68 – Lektori javítások (24. csomag)
+
+- Nyolc fejezet átdolgozva lektori jelentés alapján: `bpns.RF`, `fti.neg`, `imago.n56`, `maia2.noticing`, `pvq.AC`, `scs.SJ`, `tfeq.EE`, `via.perseverance`. A pontozáshoz, sávokhoz a kódban és a kérdőívfájlokhoz nem nyúltunk.
+- **Javítva:** jelöletlen ténymondatok rétegjelölővel és óvatos igékkel; a „nem találtam” típusú folyamatmondatok és a kitalált „elolvastam az absztraktot” állítás törölve; `scs.SJ` elrontott szerkezetű, ismétlő bekezdése törölve; `maia2.noticing` sávjai az alkalmazás öt sávjához igazítva (0–1, 1–2, 2–3, 3–4, 4–5); `fti.neg` sávhatárai egyértelműek (10–24 / 25–35 / 36–50); `pvq.AC` centrált érték tartománya, Jachimowicz-, Vecchione-, Bardi-, Chapman-, Fisher-, Walum-állítások az absztrakt szerint pontosítva.
+- **Források:** 35 PubMed-rekord absztraktja egybevetve a szöveggel; új forrás: `chen2015` (BPNSFS, DOI: 10.1007/s11031-014-9450-1, Crossref-rekorddal egyeztetve); `chang2026` és `rimfeld2016` felvéve a fejezetek `sources` listájába; `vukasovic2015` címkéje „Vukasović és Bratko”.
+- **Bővítés:** kapcsolódás-kielégülés és -frusztráció együtt (RF), zaklatás-jelzés Katánál (RF), kognitív és affektív empátia (neg), ötödik út és kérés-lépések (n56), óvatossági keret testfigyelemhez (noticing), kulturális jelentés és önálló „Mikor érdemes segítséget kérni?” szakasz (AC), önegyüttérzés vs. önsajnálat és segítségkérési irányok (SJ), evési roham vs. érzelmi evés és étvágytalanság (EE), „megy vagy marad” szempontok és elvárás-bekezdés (perseverance).
+- Az en/de fordítások szerkezete és a fő változtatások (gépi fordítás) követik a magyart; a kisebb szövegcsiszolások (elgépelések, óvatos igék) az en/de-ben nem mind szerepelnek.
+
+## 10.68 – Lektori javítások (25. csomag)
+
+- **Fejezetek:** `bpns.RS`, `gad7.total`, `imago.n57`, `maia2.self-reg`, `pvq.BE`, `scs.SK`, `tfeq.UE`, `via.perspective` (8 fejezet). Szószám (Mélyebben, audit): 1834 · 1448 · 1530 · 1472 · 1966 · 3651 · 1903 · 1789; közös szöveg 9,6 / 8,9 / 7,8 / 7,6 / 8,3 / 8,3 / 8,5 / 8,5%. Mindegyik a szintsávján belül van, a tartalmi lint zöld.
+- **Hibajavítás:** munkafolyamat-megjegyzések törölve az olvasói szövegből (bpns, scs); jelöletlen ténymondatok `[modell]`/`[magyarázat]` jelöléssel és feltételes megfogalmazással; a GAD-7 szokásainál a kávé nem „enyhít”; a Kroenke-adat (41%) a szorongászavarral élőkre vonatkozik; a Nezlek-adat az univerzalizmus negatív összefüggését írja; a Westenhoefer-, Giddens-, Timko-, Chang-, Bardi- és Hayek-hivatkozás az absztrakt szerint pontosítva; a MAIA-2 londoni mintája (Science Museum, N = 1090) helyesen a MAIA-2-hez kötve; sávhatárok egységesítve (bpns, maia2, scs); az `scs.SK` fejléc nélküli bekezdése a Röviden blokkba került; a `via.perspective` önálló „Mikor érdemes segítséget kérni?” szakaszt kapott.
+- **Bővítés:** tételszövegek (bpns, gad7, scs, via), életterületek (bpns, pvq, imago, via), megkülönböztetések (bpns–MSPSS/UCLA, pvq, imago, via, tfeq), értékkör szöveges leírása (pvq), trauma-érzékeny megjegyzés és napló-sablon (maia2), 5. gyakorlat (imago: mentorbeszélgetés; scs: önegyüttérzés-szünet), krízis- és sürgősségi mondatok (gad7: mellkasi fájdalom → 112; tfeq: étkezési zavar jelzései).
+- **Források:** új `chen2015` (DOI, Crossref-rekord szerint ellenőrzött); 22 meglévő forráshoz `claimCheck` (PubMed-absztrakt alapján, megjegyzésekkel).
+- **en/de:** a nyolc fejezet en és de fordítása a módosított magyar blokkokhoz igazítva (gépi fordítás, nyelvi lektor nem látta).
+- **Generált:** `AUDIT-CONTENT.md`, `audit/*`, `docs/TREND.md`, `sw.js` gyorsítótár-név frissítve. Pontozás, kérdőívfájl és `src/` nem változott.
+
+## 10.68 – Lektori javítások (26. csomag)
+
+- Nyolc fejezet átdolgozva a lektori jelentés alapján: `brs.total`, `gott.cont`, `ips.total`, `maia2.trusting`, `pvq.CO`, `scs.total`, `tki.acc`, `via.prudence`. Javítva: forrás nélküli ténymondatok (jelölt rétegre vagy feltételes módra cserélve), első személyű megfogalmazások, pontatlan számok és minták az absztraktok alapján (PubMed), a kérdőívfájl és a fejezet közti eltérések.
+- Bővítés: a megvetést kapó fél nézőpontja és erőszak elleni segítség (gott), irracionális késleltetés, időmotivációs elmélet, ADHD/depresszió elhatárolás (ips), interocepció, krónikus állapotok, földelés (maia2), életkor/kultúra, veszélyes alkalmazkodás (pvq), backdraft, példaprofil (scs), biztonságos határkijelölés, magas alkalmazkodás+elkerülés (tki), döntési stílusok, önálló segítségkérési szakasz (via), Bonanno-pályák és gyász (brs).
+- Források: új `steel2010`, `braun2024`, `schwartz2002`; a `positive` címke szerzővel; 28 forráshoz `claimCheck` (PubMed-absztrakt).
+- `content/special.mjs`: a MAIA-2 testbizalom leírásából kikerült a forrás nélküli traumaállítás (pontozás nem változott).
+- en/de: az új és átjelölt blokkok (szerkezet) gépi fordítással kerültek be mind a nyolc fejezetben; a módosított meglévő bekezdések fordítása a magyar szöveghez képest elavult (brs, gott, ips, maia2, pvq, scs, tki, via: en és de). Gépi fordítás, anyanyelvi átnézés nélkül.
+- Mérés: `scs.total` közös szövege 9,3% (a bővítés 10,3%-ra emelte, a szakirodalmi és példaszakaszok átfogalmazása után lett 10% alatt); az oldal közös szövege 7,7%.
+- Nem ellenőrizhető: hazai párkapcsolati erőszak elleni segélyvonal száma (nincs elérhető forrás, a szöveg nem közöl számot); a BRS-sávhatárok forrása; Steel 2010 absztrakt; Bonanno négy pályája (csak a teljes szövegben).
+
+## 10.68 – Lektori javítások (27. csomag)
+
+- **Fejezetek (8):** bscs.total, gott.crit, ius12.inh, meq.total, pvq.HE, sdi.D, tki.assert, via.self_regulation. A lektori jelentés tételeit (KÖZEPES és KISEBB) javítottuk, az ellenőrizendő állításokat a PubMed-absztraktok alapján (25 forrás) ellenőriztük, a bővítendő részeket megírtuk.
+- **Pontosítások:** a BSCS sávhatárai (2,67 és 3,67) nem „harmadolásból” jönnek, a szöveg ezt kimondja; a MEQ és a PVQ-szövegek az örökletességet, a skálatartományt és az érték-kört pontosabban írják le; a TKI-fejezet kimondja, hogy az asszertivitás-irodalom rokon, de nem azonos konstruktum, és hogy egészségügyi mintákból származik; a VIA-fejezet a BSCS-sel közös bekezdéseket hivatkozásra cseréli.
+- **Biztonsági bővítések:** párkapcsolati bántalmazás és megfélemlítés a gott.crit, tki.assert és via.self_regulation fejezetben; gyógyszert saját döntésből elhagyni tilos (sdi.D); álmos vezetés és műszakmunka (meq.total); játékszenvedély (bscs.total); kitettségi gyakorlat csak kis tétű (ius12.inh).
+- **Források:** 25 forrásbejegyzés kapott `claimCheck` mezőt (alátámasztott, az absztrakt szerint). A Vadivel 2022 (PMID 35756321) közlemény visszavont (Front Psychol 2023;14:1339783), az ius12.inh fejezetből kikerült; az ius12.total és ius12.pros fejezetben még szerepel, külön javítandó.
+- **Esetek:** nemi szereposztás cserélve vagy semlegesítve (gott.crit, pvq.HE, sdi.D, tki.assert).
+- **en/de:** a módosított szakaszok gépi fordítással frissültek mind a nyolc fejezetben (`build-index` blokk-szerkezet-ellenőrzése zöld).
+- Mért számok: 264 fejezet, B szint 169/169 minimumot teljesít, közös szöveg 7,7% az oldalon.
+
+## 10.68 – Lektori javítások (28. csomag)
+
+- Nyolc fejezet lektori javítása és bővítése (cbi.P, gott.def, ius12.pros, mlq.P, pvq.PO, sdi.S, tki.avoid, via.social_iq). A jelentés 4 súlyos, 20 közepes és 31 kisebb észrevételét, 23 ellenőrizendő és 24 bővítendő tételét kezeltük; a 16 vizuális javaslat nincs megvalósítva, csak listázva.
+- Szószám a `content-audit` szerint (rövid / részletes / mély, közös szöveg): cbi.P 137/782/1984, 8,9%; gott.def 124/715/1624, 7,5%; ius12.pros 104/578/1450, 6,2%; mlq.P 123/807/1861, 7,8%; pvq.PO 126/785/1991, 7,9%; sdi.S 125/790/1705; via.social_iq 126/819/1785; tki.avoid 143/776/1741, 9,4%.
+- Források: új `kristensen2005` (CBI szerzősége) és `martos2012` (magyar MLQ-adaptáció). A Seligman 2005 hivatkozás kikerült a via.social_iq fejezetből (intervenciós vizsgálat, nem az osztályozás). A Vadivel 2022 (PMID 35756321) a PubMedben visszavont cikk: kikerült az ius12.pros fejezetből (hu, en, de), a `sources.json`-ban `claimCheck` jelzi; az ius12.total és ius12.inh még hivatkozik rá.
+- Új vagy átírt segítségkérés-szakaszok (116-123, 112), köztük a via.social_iq új „Mikor érdemes segítséget kérni?” szakasza és kényszerítő kapcsolatra vonatkozó bekezdések a pvq.PO és tki.avoid fejezetben.
+- A nyolc fejezet en/de változata szerkezetileg követi a magyart (gépi fordítású részekkel, ellenőrizetlen).
+- Nem ellenőrizhető, ezért nem állítjuk: a „24 felett magas” MLQ-határ, az SDI 6 tételes magányos szerkezete tételenként, a Schwartz 2012 hatalom-alfaktorai, magyar bántalmazás-segélyvonalak.
+
+## 10.68 – Lektori javítások (29. csomag)
+
+- Átnézett fejezetek (8): `cbi.W`, `gott.fond`, `ius12.total`, `mlq.S`, `pvq.SD`, `sisses.ses`, `tki.coll`, `via.spirituality`. A lektori jelentés tételeit javítottuk és a javasolt kiegészítéseket megírtuk; a vizuális javaslatok nem készültek el, azokat külön lista tartalmazza.
+- Biztonság: a `gott.fond` és a `tki.coll` segítség-szakasza már nem javasol párterápiát vagy mediációt bántalmazó, megfélemlítő helyzetben (áldozatsegítő vonal, háziorvos, egyéni segítség, 112; telefonszám nélkül, mert nem tudtuk ellenőrizni). A `mlq.S` segítség-szakasza konkrétabb (nem akarsz élni, önsértésre gondolsz; 116-123, 112); a `sisses.ses` fájdalomról, kényszerről, erőszakról és gyógyszerekről szóló kiegészítést kapott.
+- Források: 2 új forrás (`kristensen2005`: Crossref-rekord alapján; `cowden2022`: PubMed-absztrakt), 31 meglévő forráshoz `claimCheck` (a `content/sources.json` ellenőrzött bejegyzései 111-ről 144-re nőttek). Az absztraktok alapján pontosítottuk többek között: a CBI eredete (Kristensen 2005, nem Borritz 2006), az Aiello-féle 69/90-es határ (alskála nélkül), Gottman–Levenson 82,6% / 92,7% (besorolási pontosság, nem jóslat), Zercher 2015 (csak az univerzalizmus), Vecchione–Schwartz 2022 (PVQ-40 és PVQ-RR), Kulesa 2023, Sportsman–Hamilton 2007 (a TKI-normák nem alkalmazhatók a saját skálára), Park 2010.
+- Kérdőívfájlok (csak szöveg, pontozás nélkül): `content/ertelem.mjs` (az MLQ „szerző javasolta” 24-es határ helyett „helyi megállapodás”), `content/special.mjs` (komment a magyar fordítás státuszáról).
+- Új szakaszok: `cbi.W` „A két alskála együtt”, `gott.fond` „Ha a megbecsülés csak az egyik oldalról hiányzik”, `tki.coll` „Mikor nem az együttműködés a jó mód”, `via.spirituality` vallási/spirituális küzdelem és új 4. gyakorlat (veszteség, hit nélkül). Szereplők cseréje sztereotípia miatt: `gott.fond` (Szabolcs → Eszter), `sisses.ses` (Réka → Márk, a skála férfiakra készült).
+- Fordítások: a módosított blokkok en/de változata gépi fordítás, szerkesztői átnézés nélkül.
+- Visszavont forrás: Vadivel 2022 (PMID 35756321) kikerült az `ius12` fejezetekből (hu, en, de), a `content/sources.json`-ban „nem alátámasztott” jelzést kapott.
+- Nem változott: pontozás, mentésformátum, krízisblokk. Verziószám nem nőtt.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

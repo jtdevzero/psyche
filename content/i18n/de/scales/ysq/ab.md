@@ -19,7 +19,9 @@ In PSYCHE ist Verlassenheit / Instabilität die zweite Skala des 244 Items umfas
 
 [modell] Die Skala beruht auf dem Modell der Schematherapie und fasst zwei Dinge zusammen: die Angst vor Verlust und die Erfahrung von Instabilität. Daraus folgt, dass sie nicht mit Bindungsangst identisch ist, auch wenn es viele Überschneidungen geben kann. Die Fragebögen der Bindungsforschung (zum Beispiel der ECR-R) fragen nach Nähe und Unsicherheit in Paarbeziehungen, der Schemafragebogen ist breiter: Er bezieht sich auch auf Freundschaften, die Familie und Beziehungen am Arbeitsplatz.
 
-[kutatás] Bei der italienischen Erprobung der Langversion umfassten die klinische und die nichtklinische Gruppe zusammen mehr als tausend Personen; die Skalen maßen einzeln zuverlässig, die Struktur des Gesamtmodells bestätigte sich jedoch nur annähernd. Eine Überprüfung in Ungarn ist uns nicht bekannt.
+[kutatás] In der italienischen Erprobung der langen Fassung (Saggino u. a., 2018) umfassten die klinische (148 Personen) und die nichtklinische (918 Personen) Gruppe zusammen mehr als tausend Menschen; die innere Zuverlässigkeit war bei jedem Schema angemessen, die Faktorenstruktur bestätigte aber kein Modell überzeugend (das hierarchische war das beste), und die Autoren selbst bezeichneten die Ergebnisse als vorläufig. Eine Überprüfung in Ungarn kennen wir nicht.
+
+Neben dem Durchschnitt siehst du auch, bei wie vielen Aussagen du 5 oder 6 geantwortet hast (auf der Ergebnisseite: x / Zahl der Aussagen der Skala). Das ist eine in der Schematherapie gebräuchliche ergänzende Übersicht, kein Grenzwert und keine validierte Schwelle: Sie zeigt, wie viele Aussagen stark zutreffend klingen, nicht, ob es ein „Schema“ gibt.
 
 Es lohnt sich, auf drei Dinge zu achten. Die Skala diagnostiziert nichts, ein hoher Wert bedeutet keine Beziehungsstörung. Sie beweist kein vergangenes Ereignis, denn deine Antwort spiegelt deine heutige Deutung. Und sie sagt nicht voraus, wie sich deine nächste Beziehung entwickelt. Wenn das Verhalten nahestehender Menschen tatsächlich unberechenbar oder verletzend ist, ist das keine Frage des Schemas, sondern ein Merkmal der Beziehung und verdient gesonderte Aufmerksamkeit.
 
@@ -114,6 +116,8 @@ Alle drei Stile führen in dieselbe Falle: Kurzfristig lindern sie die Anspannun
 **Bindungsangst (ECR-R).** Die Skala Bindungsangst fragt nach Nähe in der Paarbeziehung, und ihre Forschungstradition ist viel reicher. Die Schemaskala ist breiter und deckt mehr Beziehungsarten ab. Die Ergebnisse solltest du nicht direkt vergleichen, denn sie messen unterschiedliche Konstrukte.
 
 **Echte Unzuverlässigkeit.** Es kommt vor, dass deine Sorge berechtigt ist: Der andere verschwindet tatsächlich oft, verspricht etwas und hält es nicht ein oder verhält sich unberechenbar. Dann geraten Schema und Wirklichkeit durcheinander, und ob du aufmerksam sein solltest, hängt nicht vom Skalenwert ab. Eine gute Frage: Wenn ein Freund dir dasselbe erzählen würde, was würdest du über die Beziehung denken? Die Antwort kann helfen zu unterscheiden, was aus der heutigen Situation kommt und was aus der alten Erwartung.
+
+**Trennung, Trauer und andere Ängste.** Der Schmerz einer Trennung oder der Trauer ist eine natürliche Reaktion, kein Schema: Beim Verlassenheitsschema ist die Erwartung des Verlusts schon lange da und tritt auch in einer neuen Beziehung auf. Das Schema ist kein Screening auf Persönlichkeitsstörungen, und die Skala benennt keine Störung. Ein Teil der Aussagen fragt auch nach der Angst vor dem Tod und dem Verlust durch den Tod; das ist ein eigenes Thema, und wenn die todesbezogene Angst überhandnimmt, lohnt sich ein Gespräch mit einer Fachperson.
 
 **Angststörungen, Stimmungslage.** Wenn die Angst allgemein ist, also nicht nur in Beziehungen auftritt, oder wenn Schlafstörungen oder Antriebslosigkeit sie begleiten, ist die Hilfe einer Fachperson angezeigt, denn ein Fragebogen kann das Schema und den aktuellen Zustand nicht trennen.
 
@@ -231,6 +235,18 @@ Schreib die Gelegenheiten auf, bei denen jemand nach einer Pause zurückkam: zur
 Überleg dir eine konkrete, erfüllbare Bitte an einen nahestehenden Menschen („sag Bescheid, wenn du später nach Hause kommst“, „sag mir, wann ich dich anrufen kann“). Wenn es sich sicher anfühlt, sprich sie aus und schreib dann auf, was er geantwortet hat und was du gefühlt hast.
 
 *Achtung:* Wenn der andere verletzend oder spöttisch antwortet, sagt das viel über die Beziehung aus. Du musst es nicht noch einmal versuchen, du kannst dir Hilfe holen.
+
+### 5. Alleinsein in kleinen Schritten
+
+*Ziel:* erleben, dass Alleinsein auszuhalten ist. *Aufwand:* zehn Minuten, zweimal pro Woche, vier Wochen lang.
+
+Wähle eine übliche Zeit, in der du allein bist, und verbringe zehn Minuten, ohne jemandem zu schreiben. Notiere danach die Anspannung auf einer Skala von 0–10. Wenn es gut geht, kannst du die Dauer allmählich verlängern.
+
+*Vorsicht:* Wenn das Alleinsein Hoffnungslosigkeit, Panik oder einen selbstverletzenden Gedanken bringt, brich sofort ab und ruf jemanden an; diese Übung ist nicht für einen solchen Zustand gedacht.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Such dir Hilfe, wenn die Angst vor dem Verlassenwerden seit Monaten deine Tage beherrscht, wenn Beobachten, Kontrollieren oder Zur-Rede-Stellen deine Beziehungen vergiftet, wenn du nach einer Trennung lange nicht schlafen, essen oder arbeiten kannst oder wenn du in deiner Beziehung Demütigung, Drohung oder Kontrolle erlebst. Ein erster Schritt kann die Hausärztin oder der Hausarzt, eine Psychologin oder ein Psychologe, eine Psychotherapeutin oder ein Psychotherapeut oder eine Beziehungsberatung sein. Wenn ein selbstverletzender Gedanke oder Hoffnungslosigkeit auftaucht, ist der ungarische Lelki Elsősegély Telefondienst rund um die Uhr unter 116-123 erreichbar; bei unmittelbarer Gefahr ruf die 112. In einer gewalttätigen Beziehung helfen auch Opferhilfe- und Anti-Gewalt-Dienste; ihre Kontaktdaten findest du auf der Seite des offiziellen nationalen Dienstes.
 
 ## Literatur und Grenzen {d}
 

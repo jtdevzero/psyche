@@ -15,15 +15,15 @@ Das Ergebnis ist weder eine Diagnose noch ein Maßstab dafür, welche Gefühle �
 
 ## Was die Skala misst und was nicht {d}
 
-Der Fragebogen enthält achtzehn Aussagen, sechs Bereiche mit je drei Aussagen. Ein Bereich betrifft die Aufmerksamkeit und das Verstehen deiner Gefühle („Ich achte darauf, wie ich mich fühle“, „Ich habe keine Ahnung, wie ich mich fühle“), ein anderer, wie du hängen bleibst, wenn du aufgewühlt bist. Du antwortest auf einer fünfstufigen Skala: 1 = „fast nie“, 5 = „fast immer“. Die drei Aussagen, die danach fragen, ob du deine Gefühle bemerkst, werden umgekehrt gewertet, damit alle Bereiche in dieselbe Richtung zeigen. Der Wert eines Bereichs liegt zwischen 3 und 15, der Gesamtwert zwischen 18 und 90.
+Der Fragebogen enthält achtzehn Aussagen, sechs Bereiche, je drei pro Bereich. Zwei Bereiche betreffen die Aufmerksamkeit für und das Verstehen von Gefühlen („Ich achte darauf, wie ich mich fühle“, „Ich habe keine Ahnung, wie ich mich fühle“), ein weiterer, wie du steckenbleibst, wenn du aufgewühlt bist. Du antwortest auf fünf Stufen: 1 = „fast nie“, 5 = „fast immer“. Die drei Aussagen zum Bemerken der Gefühle werden umgekehrt gewertet, damit alle Bereiche in dieselbe Richtung zeigen. Ein Bereich kann 3–15 Punkte haben, die Gesamtsumme 18–90.
 
-Die Kurzform stammt aus einer Veröffentlichung von Kaufman und Kolleg:innen aus dem Jahr 2016: Sie enthält die Hälfte der Aussagen der ursprünglichen DERS mit sechsunddreißig Aussagen und behält alle sechs Subskalen bei. Die Autor:innen entwickelten sie an drei Stichproben von Jugendlichen (257 Personen) und zwei Stichproben von Erwachsenen (797 Personen); die Werte der kurzen und der langen Version korrelierten zwischen 0,90 und 0,98. Die portugiesische Fassung untersuchten Gouveia und Kolleg:innen an einer Stichprobe von 646 Personen und fanden eine akzeptable Passung und eine gute Zuverlässigkeit, auch zwischen den Geschlechtern.
+Die Kurzform stammt aus der Veröffentlichung von Kaufman und Kollegen von 2016: Sie enthält die Hälfte des ursprünglichen DERS mit sechsunddreißig Aussagen und behält die sechs Subskalen. Die Autoren bauten sie an drei Jugend- (257 Personen) und zwei Erwachsenenstichproben (797 Personen) auf; die Werte der kurzen und der langen Fassung korrelierten zwischen 0,90 und 0,98. Die portugiesische Fassung untersuchten Gouveia und Kollegen an 646 Personen und fanden eine akzeptable Passung, gute Reliabilität und dieselbe Faktorstruktur bei den Geschlechtern.
 
 Die guten Kennwerte aus dem Ausland gelten nicht automatisch für den ungarischen Text. Wir haben ihn vor Ort übersetzt, niemand hat seine Aussagen mit dem englischen Original abgeglichen, es gibt keine ungarischen Vergleichsdaten, und 45 und 63 sind die eigenen Trennwerte dieser Seite, keine fachlichen Grenzwerte. Der Gesamtwert sagt mehr als eine einzelne Subskala: Mit drei Aussagen pro Bereich lässt sich kein genaues Bild gewinnen.
 
-[kutatás] An einer Stichprobe von 427 behandlungssuchenden Erwachsenen verglichen Hallion und Kolleg:innen die DERS mit ihren drei Kurzformen (DERS-16, DERS-18, DERS-SF). Die interne Zuverlässigkeit der Kurzversionen war gut, und es zeigte sich ein starker allgemeiner Faktor; in der langen Version erwies sich die Subskala Emotionale Aufmerksamkeit als die schwächste. Bjureberg und Kolleg:innen empfehlen die DERS-16 ausschließlich zur Messung der allgemeinen Schwierigkeit.
+[kutatás] An einer Stichprobe von 427 behandlungssuchenden Erwachsenen verglichen Hallion und Kollegen den DERS mit drei Kurzformen (DERS-16, DERS-18, DERS-SF). Die interne Reliabilität der Kurzformen war gut, und es zeichnete sich ein starker allgemeiner Faktor ab; in der ursprünglichen langen Fassung war die interne Reliabilität aller Subskalen außer der emotionalen Wahrnehmung stark, diese erwies sich also als die schwächste. Bjureberg und Kollegen empfehlen den DERS-16 ausschließlich zur Messung der allgemeinen Schwierigkeit.
 
-[magyarázat] Deshalb ist es sinnvoll, den Gesamtwert für wichtiger zu halten als die sechs Subskalen und den Wert der „emotionalen Aufmerksamkeit“ vorsichtiger zu lesen. Die Skala misst weder die Intensität von Gefühlen noch Stimmungsstörungen, und sie zeigt nichts darüber, was du in schwierigen Situationen getan hast, sondern nur, wie du dich dabei selbst siehst.
+[magyarázat] Deshalb ist der Gesamtwert die stabilere erste Lesart; die sechs Subskalen setzt man besser als Muster und Ergänzung daneben, und den Wert der „emotionalen Wahrnehmung“ liest man vorsichtiger, weil die Messung dort am wenigsten zuverlässig ist. Die Markierung „Hauptstolperstelle“ der Oberfläche ist nur eine Veranschaulichung, keine diagnostische Aussage. Die Skala misst weder Gefühlsintensität noch eine Stimmungsstörung und zeigt nichts darüber, was du in schwierigen Situationen getan hast, nur darüber, wie du dich selbst darin siehst.
 
 ## Wie es funktioniert {d}
 
@@ -31,15 +31,15 @@ Die guten Kennwerte aus dem Ausland gelten nicht automatisch für den ungarische
 
 Eine typische Kette sieht so aus. Etwas wühlt dich auf, und die körperliche Welle kommt schnell: Enge, Hitze, Zittern. In der ersten Schicht weißt du entweder nicht genau, was das ist („Bin ich nervös oder wütend?“), oder du weißt es, schämst dich aber. In der zweiten Schicht legt sich der Gedanke „So sollte ich nicht fühlen“ auf das ursprüngliche Gefühl und vervielfacht es. In der dritten verengt sich die Aufmerksamkeit, die Arbeit geht nicht, oder die Tat kommt vor dem Gedanken. Am Ende steht eine Überzeugung: Das bleibt sowieso so, ich kann nichts damit anfangen. Dieser letzte Schritt hält am längsten an, weil er die nächste Runde verstärkt.
 
-[kutatás] In der Meta-Analyse von Aldao et al. (2010), die 114 Studien zusammenfasst, hing das Grübeln am stärksten mit psychischen Symptomen zusammen, Akzeptanz und Neubewertung schwächer. Nach den experimentellen und Fragebogendaten von Gross und John berichteten Menschen, die gewohnheitsmäßig neu bewerten, über mehr Freude, Menschen, die unterdrücken, über weniger, und sie gaben auch mehr Schwierigkeiten in ihren Beziehungen an.
+[kutatás] Aldao und Nolen-Hoeksema (2010) untersuchten an 252 Studierenden vier kognitive Strategien. Die ungünstigen Strategien (Grübeln, Gedankenunterdrückung) hingen stärker mit depressiven, ängstlichen und essgestörten Symptomen zusammen als das Fehlen der günstigeren (Neubewertung, Problemlösen). Nach den experimentellen und Fragebogendaten von Gross und John berichteten Menschen, die gewohnheitsmäßig neu bewerten, von mehr Freude, jene, die unterdrücken, von weniger, und sie gaben auch mehr Schwierigkeiten in ihren Beziehungen an.
 
 [magyarázat] Dieses Muster deutet darauf hin, dass nicht entscheidend ist, wie stark du das Gefühl niederdrückst, sondern ob du bei ihm bleiben kannst und ob du außer Grübeln oder Unterdrücken noch einen anderen Schritt hast. Der Großteil der Forschung ist querschnittlich, belegt also keine ursächliche Richtung.
 
-Die DERS kennt keine einzelne „gute“ Strategie. Wer gut reguliert, ist flexibel: Manchmal lenkt man sich ab, manchmal stellt man sich dem Gefühl, manchmal bittet man um Hilfe. Auf eine Schwierigkeit weist es hin, wenn immer derselbe Schritt kommt, auch wenn er nicht funktioniert.
+Der DERS kennt keine einzige „gute“ Strategie. Wer gut reguliert, ist flexibel: Mal lenkt er sich ab, mal stellt er sich dem Gefühl, mal bittet er um Hilfe. Die Schwierigkeit zeigt sich daran, dass immer derselbe Schritt kommt, auch wenn er nicht funktioniert.
 
 ## Woher es kommen kann {d}
 
-Die Ursache bei dir lässt sich aus so wenigen Aussagen nicht erfahren. Mehrere Erklärungen können infrage kommen, auch gleichzeitig.
+Was die Ursache deiner Schwierigkeit ist, lässt sich aus so wenigen Aussagen nicht erfahren. Mehrere Erklärungen kommen infrage, auch gleichzeitig.
 
 [modell] Ein Weg ist das Temperament: Wer empfindlicher und schneller reagiert, erlebt in derselben Situation eine größere Welle und braucht mehr Regulationsarbeit. Ein anderer Weg ist das Lernen: Als Kind kannst du auch gelernt haben, dass Gefühle benannt und ausgehalten werden können und dass jemand dir dabei hilft. Fehlte das, oder wurden Gefühle mit Strafe, Spott oder Ausweichen beantwortet, kann sich die Fähigkeit langsamer entwickeln. Der dritte Weg ist spätere Belastung: Anhaltender Stress, Krankheit, Schlafmangel, Verlust, jede große Veränderung verringert vorübergehend die Regulationskapazität.
 
@@ -47,13 +47,13 @@ Die Ursache bei dir lässt sich aus so wenigen Aussagen nicht erfahren. Mehrere 
 
 [magyarázat] Das sind Zusammenhänge, keine Einzelgeschichten. Wer mit der Regulation Mühe hat, hatte nicht unbedingt eine misshandelnde Kindheit, und wer Misshandlung erlebt hat, hat nicht zwangsläufig einen hohen Wert. Deine Erinnerungen können viel bewahren oder kaum etwas; in keinem der beiden Fälle entscheidet das Ergebnis. Es ist auch möglich, dass die Schwierigkeit aus einer jüngeren Zeit stammt, die deine Reserven aufgebraucht hat.
 
-Zur Meta-Analyse von Sloan und Kolleg:innen aus dem Jahr 2026 gehören 188 Studien und 563 Fall-Kontroll-Vergleiche. In allen zwölf untersuchten Störungsgruppen war die DERS deutlich höher als bei gesunden Kontrollpersonen (Effektstärken zwischen 0,94 und 2,55). Demnach ist die Schwierigkeit bei der Emotionsregulation vielen Störungen gemeinsam, deshalb lässt sich aus einem hohen Wert nicht auf eine einzelne Störung zurückschließen, und die umgekehrte Richtung funktioniert ebenfalls nicht.
+[kutatás] Zur Metaanalyse von Sloan und Kollegen von 2026 gehören 188 Studien und 563 Fall-Kontroll-Vergleiche. Beim DERS war der Wert in allen zwölf untersuchten Störungsgruppen deutlich höher als bei gesunden Kontrollen (Effektstärke zwischen 0,94 und 2,55). [magyarázat] Demnach ist die Schwierigkeit der Emotionsregulation bei vielen Störungen gemeinsam, deshalb lässt sich von einem hohen Wert nicht auf eine einzelne Störung zurückschließen, und die umgekehrte Richtung funktioniert ebenfalls nicht.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
 Hinter Schwierigkeiten bei der Emotionsregulation steht meist das Bedürfnis nach Sicherheit, Verstandenwerden und Beruhigung: danach, den inneren Sturm neben jemandem oder auch allein aushalten zu können, ohne davon überschwemmt zu werden und ohne sich schämen zu müssen.
 
-Auf der einen Seite der inneren Spannung steht „Ich möchte fühlen“, denn ein Gefühl ist Information und Verbindung. Auf der anderen Seite steht „Ich halte das nicht aus“ oder „Das darf nicht sein“. Wer lange dem Letzteren gefolgt ist, schneidet sich oft von den eigenen Gefühlen ab, um funktionsfähig zu bleiben; dann erreichen ihn die Gefühle aber nicht mehr, und auch seine Bedürfnisse werden undeutlich.
+Auf der einen Seite der inneren Spannung steht „ich möchte fühlen“, denn ein Gefühl ist Information und Verbindung. Auf der anderen Seite steht „ich halte es nicht aus“ oder „ich darf nicht“. Wer lange Letzterem folgte, schneidet sich oft von seinen Gefühlen ab, um funktionsfähig zu bleiben; dadurch erreichen ihn die Gefühle aber nicht mehr, und auch seine Bedürfnisse werden undeutlich.
 
 Ein weiterer Konflikt verläuft zwischen Selbstkontrolle und Selbstannahme: „Ich muss mich zusammenreißen“ und „Es tut weh, und das ist in Ordnung“. Bleibt die erste Stimme allein, kämpft sie gegen das Gefühl. Spricht nur die zweite, kann man sich im Gefühl verlieren.
 
@@ -69,13 +69,13 @@ Je nach Bereich unterschiedliche Sätze:
 - „Bevor ich nachdenken konnte, hatte ich es schon gesagt.“
 - „Besser, ich denke gar nicht daran.“
 
-Der letzte Satz, „Besser, ich denke nicht daran“, funktioniert kurzfristig oft, deshalb bleibt er bestehen. Langfristig löst Vermeidung das Problem nicht, sie verzögert nur das Verstehen des Gefühls. Nach dem Überblick von Chawla und Ostafin kann das Vermeiden schmerzhafter Erfahrungen (Erfahrungsvermeidung) bei mehreren psychischen Störungen eine Rolle spielen, wobei die Autor:innen sagen, dass der Begriff noch genauer definiert und gemessen werden muss.
+Der letzte Satz, „besser nicht daran denken“, funktioniert kurzfristig oft, deshalb bleibt er. Langfristig löst die Vermeidung das Problem nicht, sie verzögert nur das Verstehen des Gefühls. [kutatás] Laut dem Überblick von Chawla und Ostafin kann das Vermeiden schmerzhafter Erfahrungen (Erfahrungsvermeidung) bei mehreren psychischen Störungen eine Rolle spielen, wobei die Autoren sagen, dass der Begriff noch genauer definiert und gemessen werden muss.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
 Die Schwierigkeit tritt meist in den Vordergrund, wenn mehrere Dinge zusammenkommen: eine angespannte Situation (Streit, Frist, Ablehnung, schlechte Nachricht), ein körperlicher Zustand (Schlafmangel, Hunger, Krankheit, Alkohol, Schmerz) und wenig Reserven. Alltägliche Anspannung kippt dann eine Fähigkeit, die in einer ruhigen Woche gut funktioniert.
 
-[modell] Wenn dich ein Gefühl überflutet, kommt nach der Schematherapie die Antwort aus drei Grundreaktionen, und alle drei halten die Welle weiter am Laufen.
+[magyarázat] Als Vergleich können wir die drei Bewältigungsstile der Schematherapie heranziehen (Unterwerfung, Vermeidung, Überkompensation). Sie beziehen sich ursprünglich auf Schemata, nicht auf die Emotionsregulation, und veranschaulichen hier nur: Wenn dich ein Gefühl überflutet, rutscht die Reaktion oft in eine davon, und alle drei können die Welle länger halten.
 
 **Erdulden.** Du fügst dich der Herrschaft des Gefühls: Du denkst, es ist eben so, man muss warten, bis es vorbeigeht. Der Kreislauf: Die Überzeugung „Ich kann nur darin versinken“ verringert die Zahl der Schritte, die du suchst, und so bestätigt sich die Überzeugung selbst.
 
@@ -83,7 +83,7 @@ Die Schwierigkeit tritt meist in den Vordergrund, wenn mehrere Dinge zusammenkom
 
 **Überkompensieren.** Du stellst dich über das Gefühl: mit Kraft, Wut, Disziplin oder perfekter Leistung. Von außen fest, innen angespannt, und der Druck bricht früher oder später woanders aus.
 
-Nach der Arbeit von Oliva und Kolleg:innen, die acht Studien auswertet, vermittelte bei der Borderline-Persönlichkeitsstörung das Grübeln über Wut den Zusammenhang zwischen Emotionsregulationsstörung und Neigung zu Aggression. In der Meta-Analyse von Kovács und Kolleg:innen erwies sich das Grübeln auch bei der Major Depression und der bipolaren Störung als bedeutsamer Prozess. Es handelt sich um klinische Stichproben, aber das Bild ist dennoch eindeutig: Die Schwierigkeit bleibt oft über den Kreislauf aus Grübeln und Vermeidung bestehen.
+[kutatás] Laut dem Überblick von Oliva und Kollegen vermittelte bei der Borderline-Persönlichkeitsstörung das Grübeln über Wut den Zusammenhang zwischen Emotionsdysregulation und der Neigung zu Aggression. In der Metaanalyse von Kovács und Kollegen erwies sich das Grübeln sowohl bei Major Depression als auch bei bipolarer Störung als bedeutsamer Prozess. [magyarázat] Es handelt sich um klinische Stichproben; das zeigt also nur, dass Grübeln und Vermeidung dabei eine Rolle spielen können, dass die Schwierigkeit bestehen bleibt; auf die Allgemeinbevölkerung lässt sich daraus nicht schließen.
 
 ## Lebensbereiche
 
@@ -93,7 +93,7 @@ Nach der Arbeit von Oliva und Kolleg:innen, die acht Studien auswertet, vermitte
 
 **Familie.** Im Elternhaus kehren die alten Reflexe innerhalb von Minuten zurück. Viele bemerken hier zum ersten Mal, dass sie in ihrer eigenen Stimme die Sätze eines Elternteils hören.
 
-**Arbeit.** Aussagen wie „Ich kann schlecht arbeiten, wenn ich aufgewühlt bin“ werden hier teuer: Aufschieben, Fehler, Wut in einer E-Mail, die du später bereust. In der Untersuchung von Hallion und Kolleg:innen ging die Beeinträchtigung des zielgerichteten Handelns im aufgewühlten Zustand mit einem schwächeren Ansprechen auf die Behandlung einher, was darauf hindeutet, dass es sich lohnen kann, diesem Bereich gesondert Aufmerksamkeit zu schenken.
+**Arbeit.** Aussagen wie „Ich kann schlecht arbeiten, wenn ich aufgewühlt bin“ werden hier teuer: Aufschieben, Fehler, Ärger in einer E-Mail, die du später bereust. [kutatás] Hallion und Kollegen fanden bei behandlungssuchenden Erwachsenen, dass die gestörte zielgerichtete Handlungsfähigkeit im aufgewühlten Zustand (die Subskala Ziele) mit einem schwächeren Behandlungserfolg einherging (Hallion et al., 2018). [magyarázat] Das deutet darauf hin, dass es sich lohnen kann, auf diesen Bereich gesondert zu achten.
 
 **Gesundheit und Gewohnheiten.** Schlafmangel, Essen und Alkohol können zu Mitteln der Regulation werden. Das ist kein Charakterfehler, sondern eine schnelle, aber teure Beruhigung.
 
@@ -113,7 +113,9 @@ Nach der Arbeit von Oliva und Kolleg:innen, die acht Studien auswertet, vermitte
 
 **Depression und Angst.** Der DERS-Wert steigt oft zusammen mit gedrückter Stimmung oder Angst (siehe oben die Daten von Sloan et al.). Ob die Schwierigkeit deren Ursache oder Folge ist, entscheidet der Fragebogen nicht. Wenn du seit Wochen niedergeschlagen, freudlos oder ängstlich bist, ist die Abklärung Sache einer Fachperson.
 
-**Scham.** Nach der Meta-Analyse von Kim und Kolleg:innen, die 108 Studien zusammenfasst, hing Scham stärker mit depressiven Symptomen zusammen (r = 0,43) als Schuld (r = 0,28). Der Akzeptanzbereich der DERS fragt nur, ob es dir peinlich ist, ob du dich schämst oder Schuld empfindest wegen deiner Gefühle, deckt also nur einen Ausschnitt der Scham ab.
+**ADHS, Autismus, traumanahe Schwierigkeiten.** [kutatás] Laut der oben zitierten Metaanalyse zeigte die Schwierigkeit der Emotionsregulation in vielen Störungsgruppen einen großen Unterschied zu gesunden Kontrollen (Sloan et al., 2026). [magyarázat] Gerade deshalb verrät ein hoher DERS-Wert allein nicht, ob dahinter eine Aufmerksamkeitsstörung, Autismus, traumatische Erfahrungen, eine Stimmungsstörung oder andere Schwierigkeiten stehen oder keine davon; die Skala unterscheidet das nicht. Wenn die Schwierigkeit seit der Kindheit besteht oder ein solcher Hintergrund bei dir infrage kommt, kann die Klärung mit einer Fachperson erfolgen.
+
+**Scham.** [kutatás] Laut der Metaanalyse von Kim und Kollegen, die 108 Studien zusammenfasst, hing Scham stärker mit depressiven Symptomen zusammen (r = 0,43) als Schuld (r = 0,28). Der Akzeptanzbereich des DERS fragt nur, ob du wegen deiner Gefühle verlegen wirst, dich schämst oder Schuld empfindest, deckt also nur einen Ausschnitt der Scham ab.
 
 **Persönlichkeitsmerkmal (Neurotizismus).** Die emotionale Labilität der Big Five ist eine dauerhafte Neigung. Die DERS dagegen schaut darauf, was du mit dem machst, was du gerade fühlst.
 
@@ -121,19 +123,21 @@ Nach der Arbeit von Oliva und Kolleg:innen, die acht Studien auswertet, vermitte
 
 Die drei Bereiche sind nur der Leserahmen dieser Seite: Bei 2,5 und 3,5 wechselt der Durchschnitt. Ein aus einer Fachzeitschrift übernommener Grenzwert steht nicht dahinter, an ungarischen Stichproben wurden sie nicht geprüft.
 
-**Wenig Schwierigkeiten (unter 45).** Die meisten Aussagen treffen für dich selten oder nur manchmal zu. Wahrscheinlich bemerkst du deine Gefühle meist, gibst ihnen Namen und kannst auch aufgewühlt arbeiten. Trotzdem ist es möglich, dass du die Schwierigkeit nicht bemerkst oder nicht zugibst, besonders wenn der Wert auch auf der Subskala Emotionale Aufmerksamkeit niedrig ist.
+**Wenig Schwierigkeit (unter 45).** Die meisten Aussagen treffen selten oder nur manchmal auf dich zu. Wahrscheinlich bemerkst du deine Gefühle meist, gibst ihnen Namen und kannst auch aufgewühlt arbeiten. Bei einer Selbstbeurteilungsskala ist es auch möglich, dass du die Schwierigkeit nicht bemerkst oder nicht zugibst; das lohnt sich vor allem dann zu bedenken, wenn auch der Wert der emotionalen Wahrnehmung niedrig ist.
 
 **Mäßige Schwierigkeiten (45–62).** Ein Teil der Aussagen trifft zeitweise zu. Das ist der übliche Bereich, in dem sich die Frage stellt, wo deine Regulation am häufigsten hängen bleibt: beim Wahrnehmen, beim Annehmen oder beim Handeln. Hier ist der Vergleich der Subskalen am nützlichsten.
 
-**Deutliche Schwierigkeiten (über 63).** Die meisten Aussagen treffen oft auf dich zu, manchmal fast immer. Auf eine Krankheit weist das noch nicht hin, aber es lohnt sich durchzugehen, welcher Bereich die meiste Energie frisst und wer an deiner Seite stehen kann. Wenn Gefühle regelmäßig deine Arbeit oder deine Beziehungen lähmen oder auch der Gedanke aufkommt, dir selbst etwas anzutun, such dir jemanden, der sich damit auskennt. Bei den behandlungssuchenden Personen von Hallion und Kolleg:innen sagte eine zu Beginn stärkere Emotionsregulationsstörung ein besseres KVT-Ergebnis voraus; daraus ist vorsichtig nur zu sehen, dass ein hoher Wert keine Hoffnungslosigkeit bedeutet.
+**Erhebliche Schwierigkeit (über 63).** Die meisten Aussagen treffen oft, manchmal fast immer auf dich zu. Auf eine Krankheit deutet das noch nicht hin, aber es lohnt sich durchzugehen, welcher Bereich die meiste Energie frisst und wer dir zur Seite stehen kann. Wenn die Gefühle deine Arbeit oder Beziehungen regelmäßig lähmen oder auch Gedanken an Selbstverletzung auftauchen, suche jemanden, der sich damit auskennt. [kutatás] Hallion und Kollegen fanden bei behandlungssuchenden Erwachsenen, dass eine schwerere allgemeine Emotionsdysregulation bei Aufnahme ein besseres kognitiv-verhaltenstherapeutisches Ergebnis vorhersagte (die gestörte zielgerichtete Handlungsfähigkeit dagegen ein schwächeres; siehe unter Arbeit). [magyarázat] Daraus lässt sich vorsichtig nur ablesen, dass ein hoher Wert keine Hoffnungslosigkeit bedeutet; die beiden Ergebnisse widersprechen sich nicht, da jeweils ein anderes Maß dahintersteht (der allgemeine Faktor beziehungsweise eine Subskala).
 
 Der Gesamtwert ist eine einzige Zahl. Es lohnt sich zu schauen, welcher Bereich ihn nach oben zieht und ob zwei oder drei der sechs Bereiche höher sind oder der Anstieg gleichmäßig ist.
 
+**Wann weicht das Bild der Subskalen vom Gesamtwert ab?** In einer Subskala aus drei Aussagen bewegt schon eine einzige Antwort viel, deshalb bedeuten kleine Unterschiede zwischen den Subskalen nichts. Zwei Fälle verdienen eine gesonderte Lesart. Der eine: Der Gesamtwert ist mittel, ein einzelner Bereich aber sticht heraus; hier ist die Frage eher, welche Aussagen ihn hochtreiben. Der andere ist die emotionale Wahrnehmung: Ihre drei Aussagen sind umgekehrt, deshalb kann ein hoher Wert auch daher kommen, dass du bei Aussagen wie „Ich achte darauf, wie ich mich fühle“ „fast nie“ angekreuzt hast. Es lohnt sich, auch auf Aussagenebene zu schauen, wo du hoch geantwortet hast und ob eine missverstandene, umgekehrte Aussage dahintersteckt. Auch die Antwort auf eine einzelne Aussage kann von der Stimmung des Moments abhängen; das Muster ist deshalb verlässlicher, wenn du zu zwei oder drei Zeitpunkten ausfüllst, als bei einmaligem Ausfüllen.
+
 ## Kurzer Überblick über die sechs Bereiche
 
-Die sechs Subskalen werden in eigenen Kapiteln ausgeführt, hier steht nur die kurze Landkarte. Jede liegt zwischen 3 und 15.
+Die sechs Subskalen werden in eigenen Kapiteln ausgeführt; hier steht nur eine kurze Übersicht. Jede liegt zwischen 3 und 15. Drei Aussagen in einer Subskala sind wenig, lies sie also als Muster, nicht als eigenständige Messwerte.
 
-**Eingeschränkte Strategien.** Die Überzeugung, dass man aufgewühlt nichts tun kann, dass der Zustand dauerhaft ist und nur schlimmer werden kann. Bei einem hohen Wert bekommt das Gefühl nicht einen einzigen Schritt, sondern ein Warten.
+**Begrenzte Strategien.** Der Glaube, dass man im aufgewühlten Zustand nichts tun kann, dass der Zustand dauerhaft ist und sich nicht ändern lässt. Bei einem hohen Wert bekommt das Gefühl keinen Schritt, sondern ein Abwarten.
 
 **Nichtakzeptanz von Gefühlen.** Scham, Schuld oder Verlegenheit darüber, dass du überhaupt so fühlst. Die zweite Schicht ist Schmerz auf den ersten.
 
@@ -145,7 +149,7 @@ Die sechs Subskalen werden in eigenen Kapiteln ausgeführt, hier steht nur die k
 
 **Mangel an emotionaler Klarheit.** Es ist schwer zu unterscheiden und zu benennen, was du fühlst: Bist du nervös, wütend oder traurig.
 
-Die Zusammenfassung auf der Seite hebt die höchste Subskala als „Hauptengpass“ hervor. Das ist ein einfacher Vergleich, kein Achsenwert: Bei gleicher Summe wird der erste Treffer zum Hauptengpass.
+Die Zusammenfassung der Oberfläche hebt die höchste Subskala als „Hauptstolperstelle“ hervor. Das ist ein einfacher Vergleich, kein Achsenwert, und er veranschaulicht nur: Bei gleicher Summe wird der erste Treffer zur Hauptstelle, und die Subskala emotionale Wahrnehmung ist die schwächste Messung.
 
 ## Fälle
 
@@ -223,7 +227,7 @@ Satzpaare: zuerst das, was unter dem Einfluss der Schwierigkeit leicht herausrut
 
 ## Übungen
 
-Ich schlage vier Experimente vor, aber sie ersetzen keine Therapie. Wenn dabei Panik aufkommt, sie dich für Tage herunterziehen oder ein selbstverletzender Gedanke auftaucht, brich ab und sprich mit einem vertrauten Menschen oder einer Fachperson.
+Fünf Versuche werden vorgeschlagen, sie ersetzen aber keine Therapie. Wenn dabei Panik aufkommt, du dich tagelang niedergeschlagen fühlst oder ein selbstverletzender Gedanke auftaucht, brich ab und sprich mit einer vertrauten Person oder einer Fachperson.
 
 ### 1. Gefühlsnotiz dreimal am Tag
 
@@ -245,9 +249,9 @@ Wenn du den Gedanken „So sollte ich nicht fühlen“ bemerkst, stelle ihm zur 
 
 *Ziel:* Impulse im Zaum halten. *Dauer:* drei Wochen.
 
-Wenn du einen starken Impuls spürst (eine scharfe Nachricht, Einkaufen, Trinken, eine Tür zuschlagen), stelle auf deinem Handy zehn Minuten ein und bewege dich in der Zwischenzeit oder atme langsam. Danach entscheide, ob du es tust.
+Wenn du einen starken Drang spürst (eine scharfe Nachricht, Einkaufen, Türenschlagen, ein weiteres Glas oder Naschen), stelle auf dem Handy zehn Minuten ein und bewege dich oder atme währenddessen langsam. Danach entscheide, ob du es tust.
 
-*Pass auf:* Wenn der Impuls selbstverletzend oder gefährlich ist, such Gesellschaft; unter der Nummer 116-123 (Ungarn) der Lelki Elsősegély kannst du jederzeit mit jemandem sprechen, und wenn die Gefahr unmittelbar ist, ruf die 112 an. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+*Vorsicht:* Wenn Trinken oder Essanfälle häufig sind und schwer aufzuhören ist oder du regelmäßig größere Mengen konsumierst, verlass dich nicht auf das Zehn-Minuten-Warten: Sprich mit einer Fachperson (ein plötzliches Absetzen von Alkohol kann Entzugserscheinungen auslösen). Wenn der Drang selbstverletzend oder gefährlich ist, such Gesellschaft; unter der Nummer 116-123 des Lelki Elsősegély (seelische Erste Hilfe) kannst du jederzeit mit jemandem sprechen, und bei unmittelbarer Gefahr ruf die 112.
 
 ### 4. Drei mögliche Schritte
 
@@ -256,6 +260,14 @@ Wenn du einen starken Impuls spürst (eine scharfe Nachricht, Einkaufen, Trinken
 Schreibe eine Liste mit drei bis fünf Schritten, die dir bisher geholfen haben (Spaziergang, Dusche, jemanden anrufen, langsam atmen). Wenn du aufgewühlt bist, wähle einen aus und beobachte, was sich verändert.
 
 *Pass auf:* Die Liste ist kein Pflichtprogramm. Wenn keiner der Schritte hilft, ist das nicht deine Schuld, sondern ein Zeichen, dass es sich lohnt, Hilfe zu suchen.
+
+### 5. Das Abklingen der Welle beobachten
+
+*Ziel:* die Erfahrung, dass die Welle des Gefühls steigt und dann abklingt. *Zeit:* zwei Wochen, täglich einige Minuten.
+
+Wenn ein Gefühl mittlerer Stärke kommt, das nicht gefährlich ist, benenne es in einem Satz („Enge in der Brust, wahrscheinlich Angst“), dann dehne das Ausatmen länger als das Einatmen: zum Beispiel vier ein, sechs bis acht aus, und beim Ausatmen lass die Schultern sinken. Achte dabei darauf, wo im Körper das Gefühl am deutlichsten spürbar ist, und bewerte alle halbe bis ganze Minute von 1 bis 10, wie stark es ist. Das Ziel ist nicht, dass das Gefühl verschwindet, sondern dass du siehst, wie sich seine Stärke verändert.
+
+*Vorsicht:* Wenn dir vom langsamen Atmen schwindlig wird, deine Angst wächst oder eine frühere Erfahrung auftaucht, brich ab, sieh dich im Zimmer um und sprich, wenn das häufig geschieht, mit einer Fachperson; in einem sehr heftigen, unerträglichen Zustand ist der Lelki Elsősegély Telefonszolgálat (Telefonseelsorge) unter 116-123 erreichbar, bei unmittelbarer Gefahr die 112.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

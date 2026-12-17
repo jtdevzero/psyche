@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Három tételen át a „Bölcsesség / perspektíva” erősséget a saját leírásodon keresztül nézi: kérnek-e tőled tanácsot nagy kérdésekben, látod-e az összefüggéseket, és szoktál-e a tapasztalataidból tanulságot kihozni. Fordított tétel nincs. Ötfokú skálán válaszolsz (nem, inkább nem, néha, gyakran, nagyon), és a három válasz összege adja a számot.
+Három tételen át a „Bölcsesség / perspektíva” erősséget a saját leírásodon keresztül nézi. A tételek: „Az emberek gyakran kérnek tőlem tanácsot fontos kérdésekben.”; „Képes vagyok a nagy összefüggéseket látni.”; „A tapasztalataimból értékes tanulságokat vonok le.” Fordított tétel nincs. Ötfokú skálán válaszolsz (nem, inkább nem, néha, gyakran, nagyon), és a három válasz összege adja a számot.
 
-Az alkalmazásban futó változat rövidített, helyi, modell-alapú tételkészlet: a VIA-IS hivatalos eszközzel való egyezést nem állítom, a magyar szöveg validációját nem találtam. A nagy mintákon végzett faktorelemzések a hivatalos, hosszabb kérdőívre vonatkoznak. McGrath (2014) 458 998 amerikai felnőtt válaszain az eredeti hat erényt nem erősítette meg egyértelműen, öt tényezős második szintű megoldást talált, Ng és mtsai (2017) pedig 447 573 fős mintán hat erényt és egy általános pozitivitás-tényezőt írtak le. Három tétel mellett ezek az eredmények csak távoli háttérként használhatók.
+Az alkalmazásban futó változat rövidített, helyi, modell-alapú tételkészlet: a VIA-IS hivatalos, huszonnégy erősséget mérő eszközével való egyezést nem állítom, a magyar szöveg validációját nem találtam. A nagy mintákon végzett faktorelemzések a hivatalos, hosszabb kérdőívre vonatkoznak. McGrath (2014) 458 998 amerikai felnőtt válaszain az eredeti hat erényt nem erősítette meg egyértelműen, öt tényezős második szintű megoldást talált, Ng és mtsai (2017) pedig 447 573 fős mintán hat erényt és egy általános pozitivitás-tényezőt írtak le. Három tétel mellett ezek az eredmények csak távoli háttérként használhatók.
 
 Az eredmény nem mutatja meg, hogy a tanácsaid jók-e, hogy mások valóban bölcsnek tartanak-e, vagy hogy nehéz helyzetben hogyan gondolkodsz. Glück (2018) áttekintése szerint a bölcsességet önbevalló kérdőívekkel és nyitott, teljesítményalapú feladatokkal is mérik, mindkettőnek vannak gyengeségei; a tételek itt az előbbi csoportba tartoznak. Az erősségek nem rangsorolják az embert, és nem diagnózist adnak.
 
@@ -70,25 +70,29 @@ Fenntartó kör: a segítő szerep elismerést hoz, az elismerés megerősíti a
 
 ## Életterületek
 
-**Párkapcsolat.** Párod ráérzés nélkül is megkaphatja a „megmondom, mit kéne” hangot; a jó hallgatás gyakran többet ér a megoldásnál.
+**Párkapcsolat.** Párod akkor is megkaphatja a „megmondom, mit kéne” hangot, ha csak meghallgatásra vágyik; a jó hallgatás gyakran többet ér a megoldásnál.
 
 **Barátság.** Gyakran te vagy a bizalmas, aki mindent tud, de nem biztos, hogy téged is kérdeznek.
 
-**Család.** A felnövő gyerekeknek a nyugodt, kérdező szülő biztonságot ad; a mindentudó hang viszont eltávolít.
+**Család.** A felnövő gyerekeknek a nyugodt, kérdező szülő biztonságot ad; a mindentudó hang viszont eltávolít. Serdülő gyereknél a „megmondom, mit tegyél” gyakran falba ütközik; egy kérdés („te hogyan látod?”) többször nyit ajtót.
 
-**Munka.** Értékes a közvetítés és a hosszú távú gondolkodás, de a döntésképtelenség vagy a túlzott mérlegelés lassít.
+**Munka.** Értékes a közvetítés és a hosszú távú gondolkodás, de a döntésképtelenség vagy a túlzott mérlegelés lassít. Vezetőként az számít, hogy a nagy kép mellett a csapat tagjainak nézőpontját is megkérdezed, mielőtt döntesz.
 
 ## Erősségek és vakfoltok
 
-*Erősségek:* tágabb kép, érett mérlegelés, nyugodt jelenlét válság közben, a tapasztalatok átadása.
+[modell] *Erősségek:* ha a perspektíva valóban erősséged, ez megjelenhet tágabb képben, mérlegelésben, nyugodt jelenlétben válság közben és a tapasztalatok átadásában.
 
-*Vakfoltok:* a saját ügyek elhomályosulása, a szerepbe zártság, a mások helyetti gondolkodás, a türelmetlenség a gyorsabb döntéshozókkal.
+[modell] *Vakfoltok:* a saját ügyek elhomályosulása, a szerepbe zártság, a mások helyetti gondolkodás, a türelmetlenség a gyorsabb döntéshozókkal.
 
 ## Megkülönböztetés
 
 **Ítélőképesség (via.judgment).** Az az elemzést, érvek mérlegelését méri; a perspektíva a nagy kép és az átadható tanulság.
 
 **Tanulás szeretete.** A tudás szerzése nem azonos a tudás életbe ültetésével.
+
+**Bölcsesség mint teljesítmény és mint önbevallás.** Az önbevalló kérdőív azt rögzíti, milyennek látod magad; a teljesítményalapú mérések (nyitott, helyzetalapú feladatok, ahogy Glück áttekintése leírja) azt, hogyan gondolkodsz egy konkrét helyzetben. A két pontszám nem azonos konstruktumot mér, ezért nem hasonlítható össze.
+
+**Perspektíva és önegyüttérzés (scs.CH).** A „közös emberi vonás” az a tapasztalat, hogy a nehézség másokkal is megesik. A perspektíva ehhez hasonlóan kiemel a szűk nézőből, de a tárgya nem a saját fájdalom, hanem az ügy nagy képe.
 
 **Kimerült segítő.** Ha azért adsz tanácsot, mert nem tudsz nemet mondani, az inkább a határokról szól.
 
@@ -114,7 +118,7 @@ Gábor a brigádban az, akihez mindenki fordul, ha vita van. Otthon viszont a fe
 
 [példa] A munkahelyi tekintély nem működik a családban, ahol az érzelmek is beszélnek.
 
-> „Mit kérdeznél a brigádvezetőtől, ha ő mesélné ezt?”
+> „Mit kérdeznél egy beosztottadtól, ha ő mesélné ugyanezt a lányáról?”
 > „Hogy mit szeretne a lány valójában.”
 > „És te megkérdezted?”
 > „Nem. Javasoltam valamit.”
@@ -196,10 +200,14 @@ Válassz egy döntést, amin töprengsz, és írd meg a tanácsot, amit mástól
 
 *Vigyázz:* ha nagyon lehangoló, beszéld meg valakivel.
 
+## Mikor érdemes segítséget kérni?
+
+A perspektíva erősség, de nem pótolja a segítséget. Keress fel pszichológust vagy háziorvost, ha hetek óta lehangolt vagy kimerült vagy, ha mások ügyeitől tartósan érzéketlen távolságot érzel, vagy ha a saját döntéseidben egyedül maradsz, és ez megterhel. Ha azt érzed, terhére vagy másoknak, vagy a halál vagy az önsértés gondolata foglalkoztat, ne maradj egyedül ezzel: a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható, közvetlen veszélyben pedig a 112.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet a VIA-modell szerkezeti vizsgálataira (McGrath, 2014; Ng és mtsai, 2017), a bölcsesség mérésének áttekintésére (Glück, 2018) és Grossmann kutatócsoportjának én-távolító kísérleteire (2014, 2017, 2021) épül. A 3D-WS-12 (Thomas és mtsai, 2017) 1546 felnőtt adatain készült tizenkét tételes bölcsességskála, ezt a helyi változat nem használja.
 
-[magyarázat] A bölcs érvelésről szóló kísérletek hosszabb, más eszközzel mért helyzetekre vonatkoznak, nem a három tételes önértékelésre, ezért a kettő között csak óvatos kapcsolat húzható. A túlzott távolságtartásról és a segítő szerep árnyoldalairól szóló részek [modell] jellegűek, kutatási forrás nélkül.
+[magyarázat] A bölcs érvelésről szóló kísérletek hosszabb, más eszközzel mért helyzetekre vonatkoznak, nem a három tételes önértékelésre, ezért a kettő között csak óvatos kapcsolat húzható. A túlzott távolságtartásról és a segítő szerep árnyoldalairól szóló részek modell jellegűek, kutatási forrás nélkül.
 
-Három kérdésből egy ember jelleme nem olvasható ki. A magyar változat validálását nem találtam, a sávhatárok az app saját döntései, és szakember a fejezetet nem látta. Ha egyedül hozott döntések, hosszan tartó lehangoltság vagy a mások ügyeitől való érzéketlen távolság terhel, pszichológus tud segíteni. Ha egy éjszaka elviselhetetlenné válik, a Lelki Elsősegély 116-123-as száma hívható, közvetlen veszélyben a 112.
+Három kérdésből egy ember jelleme nem olvasható ki. A magyar változat validálását nem találtam, a sávhatárok az app saját döntései, és szakember a fejezetet nem látta. A segítségkérésről lásd a „Mikor érdemes segítséget kérni?” szakaszt.

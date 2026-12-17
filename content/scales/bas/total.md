@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A BAS-2 azt kérdezi, mennyire tisztelet és gondoskodás jellemzi a viszonyodat a testedhez, nem azt, hogy a tükör előtt szépnek látod-e magad. Tíz állításra felelsz, a végeredmény egy 1 és 5 közötti átlag. A magasabb szám elfogadóbb, megbecsülőbb viszonyt jelent.
 
-A szám pillanatnyi állapotot ír le: hetek alatt változhat, és nem mond ítéletet sem a külsődről, sem rólad.
+A szám a mostani viszonyodat írja le a testedhez. Az egy mérésből nem derül ki, mennyire állandó: életesemények (szülés, betegség, a kor múlása) elmozdíthatják, és ítéletet sem mond a külsődről, sem rólad.
 
 [kérdés] Melyik helyzetben érzed legközelebb magad a testedhez?
 
@@ -24,7 +24,7 @@ A szám pillanatnyi állapotot ír le: hetek alatt változhat, és nem mond ít�
 
 A tíz tétel a test tiszteletéről, a vele való jó viszonyról, a szükségletei iránti figyelemről, a szeretetről és a kényelemről szól („Tisztelem a testemet”, „Figyelek a testem szükségleteire”). Ötfokú gyakorisági skálán felelsz, a „soha”-tól a „mindig”-ig; fordított tétel nincs, az eredmény az átlag.
 
-A skála Tylka és Wood-Barcalow 2015-ös közleményéből származik, amely a korábbi tizenhárom tételes változatot finomította: tíz tétel maradt, öt az eredetiből. Három vizsgálatban 820 nőt és 767 férfit mértek, az egydimenziós szerkezet nőknél és férfiaknál egyaránt tartotta magát. Rövidebb, két- és háromtételes változata is létezik (Tylka és mtsai, 2022). Az eredetit 65 országban és 40 nyelven is vizsgálták mérési egyenértékűség szempontjából (Swami és mtsai, 2023).
+A skála Tylka és Wood-Barcalow 2015-ös közleményéből származik, amely a korábbi tizenhárom tételes változatot finomította: tíz tétel maradt, öt az eredetiből. Három vizsgálatban 820 nőt és 767 férfit mértek, az egydimenziós szerkezet nőknél és férfiaknál egyaránt tartotta magát. Rövidebb, két- és háromtételes változata is létezik (Tylka és mtsai, 2022). A BAS-2-t 65 országban és 40 nyelven is vizsgálták mérési egyenértékűség szempontjából (Swami és mtsai, 2023). A rövid változatokról: a háromtételes elméleti alapon, a kéttételes statisztikai módszerrel készült, a két közleményben szereplő öt vizsgálat összesen 3114 résztvevőt fogott át (Tylka és mtsai, 2022). Itt a teljes, tíztételes változat szerepel.
 
 Az itteni magyar mondatok saját fordítások, magyar validációs tanulmányt nem találtam hozzájuk. A hármas és négyes körüli vágás is csak az oldal kényelmi eszköze.
 
@@ -106,17 +106,19 @@ Rosszabbul érezheted magad a testedben fürdőruhában, fényképen, orvosi viz
 
 **Testképzavar.** A pontszám nem diagnosztikus, tartós szenvedésnél szakember tud segíteni.
 
+**Súlyalapú megbélyegzés, betegség, fogyatékosság.** [magyarázat] A megbecsülés nem „szépségélmény”, és nem azt jelenti, hogy tetszel magadnak. Aki mindennap megbélyegző megjegyzésekkel, hozzáférhetetlen terekkel vagy a testét hibásnak mutató orvosi nyelvvel találkozik, annak a tíz állításra adott válasza nemcsak a belső viszonyáról szól, hanem arról is, mit kap a környezetétől. Krónikus betegségben vagy fogyatékossággal élve a megbecsülés gyakran ezt jelenti: tiszteled, amit a tested elbír, és igényled, amire szüksége van, a hibakeresés helyett. A tested sokfélesége nem kivétel a skálán, csak a skála ezt a változatosságot nem mutatja meg.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 Három sávot rajzoltam a hármas és négyes átlag köré, ezek ennek az oldalnak a megoldásai, nem tanulmányból valók.
 
-**Kritikus (3 alatt).** Az állítások többsége ritkán vagy csak néha igaz. A testedhez fűződő viszony most inkább feszült vagy távolságtartó. Ez nem jelent betegséget.
+**Feszült, távolságtartó (3 alatt).** Az állítások többsége ritkán vagy csak néha igaz. A testedhez fűződő viszony most inkább feszült vagy távolságtartó. Ez nem jelent betegséget.
 
 **Vegyes (3–4 között).** Egyes napokon vagy helyzetekben tiszteled a testedet, máskor nehezebben megy. Nézd meg, melyik válaszod húzza le az átlagot.
 
 **Elfogadó (4 vagy fölötte).** A megbecsülő viszony gyakran jellemző rád. Figyelj arra is, hogy a testi jelzéseket ilyenkor se hanyagold el.
 
-Az átlag nem érték: csak annyit mutat, hogyan látod ezt most.
+Az átlag nem érték: a mostani viszonyodat mutatja, nem azt, hogy ez így is marad.
 
 ## Esetek
 
@@ -126,7 +128,7 @@ Dóra, Gábor és Ilona kitalált alakok, a véletlen egyezésen túl senkire se
 
 Dóra szülés után hét hónappal alig néz tükörbe. Úgy érzi, a teste „elromlott”, és kerüli a közös fürdést a párjával.
 
-[példa] Dóránál a testmegbecsülés alacsony, de a mögötte lévő szükséglet a hála és a biztonság: a test szült, tart, mozog.
+[példa] Dóránál a testmegbecsülés alacsony, de a mögötte lévő szükséglet az elfogadottság és a biztonság: a test szült, tart, mozog.
 
 A védőnő megkérdezi:
 
@@ -136,9 +138,9 @@ A védőnő megkérdezi:
 
 Dóra két hétig naponta egyszer leírja, mire volt jó aznap a teste.
 
-Mire figyelj? A hangsúly a külsőről a működésre tolódott, a testkép lassan oldódott.
+Mire figyelj? A hangsúly a külsőről a működésre tolódott, a testkép lassan oldódott. Ha a szülés utáni hónapokban a lehangoltság nem enyhül, a testképen túl más dolgok is nehezednek rád (alvás, kimerültség, a baba körüli aggodalom), érdemes szólnod a védőnőnek vagy a háziorvosnak is; ez nem gyengeség, a szülés utáni időszakban gyakori, és kezelhető.
 
-[kérdés] Mit tud a tested, amiért hálás lehetnél?
+[kérdés] Mit tud a tested, amit érdemes észrevenned?
 
 ### Gábor, 52 éves, tanár
 
@@ -173,7 +175,7 @@ Ilona napi tíz perces sétát vállal, és feljegyzi, mi ment jobban a tegnapin
 
 Mire figyelj? Ez a testkép a változásra adott válasz is: nem hiba, hanem folyamat.
 
-[kérdés] Melyik változást a testedben hagyod, hogy gyászolhasd?
+[kérdés] Melyik változás miatt van szükséged gyászra?
 
 **Közös szál.** Dóra a test működésében, Gábor a testi jelzések meghallásában, Ilona a türelemben talált kapaszkodót.
 

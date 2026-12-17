@@ -25,7 +25,7 @@ Bereiche haben wir nur zur leichteren Orientierung eingezogen (um 2, 3 und 4); s
 
 ## Wie es funktioniert {d}
 
-Nach der Theorie entsteht Frustration dort, wo die Aufgabe deine Ressourcen ständig übersteigt, die Rückmeldung demütigend ist oder der Maßstab unberechenbar. Der Zweifel bezieht sich zuerst auf die jeweilige Situation („das klappt gerade nicht“) und kann sich dann auf die Person selbst verallgemeinern („ich klappe nicht“).
+[modell] Nach der Theorie entsteht Frustration dort, wo die Aufgabe deine Ressourcen ständig übersteigt, die Rückmeldung demütigend ist oder der Maßstab unberechenbar. Der Zweifel bezieht sich zuerst auf die jeweilige Situation („das klappt gerade nicht“) und kann sich dann auf die Person selbst verallgemeinern („ich klappe nicht“).
 
 Huyghebaert-Zouaghi und Kolleginnen und Kollegen (2024) untersuchten an zwei Schülerinnen- und Schülerstichproben (Oberschule und Hochschule), ob die Nichterfüllung der Bedürfnisse über Erfüllung und Frustration hinaus Burnout und die Absicht, die Schule zu verlassen, erklärt, und nach ihren Ergebnissen ist das der Fall. Das ist eine im schulischen Umfeld durchgeführte Querschnittsuntersuchung; auf dich bezieht sie sich nicht unmittelbar. Sie zeigt aber gut, dass anhaltender Zweifel auch die Ausdauer betreffen kann.
 
@@ -45,7 +45,7 @@ Die vier Items verraten die Ursache nicht. Das Folgende sind Möglichkeiten.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter der Frustration steht das Bedürfnis, wirksam sein zu können, ohne dass ein Urteil mitschwingt. Der innere Konflikt: Eine Stimme sagt „versuch es noch einmal“, die andere „du vermasselst es sowieso“. Dabei ist die Vorsicht auch ein Schutz: Wer es nicht versucht, scheitert nicht. Der Preis ist, dass auch die Erfahrung ausbleibt.
+[magyarázat] Hinter der Frustration steht das Bedürfnis, wirksam sein zu können, ohne dass ein Urteil mitschwingt. Der innere Konflikt: Eine Stimme sagt „versuch es noch einmal“, die andere „du vermasselst es sowieso“. Dabei ist die Vorsicht auch ein Schutz: Wer es nicht versucht, scheitert nicht. Der Preis ist, dass auch die Erfahrung ausbleibt.
 
 ## Typische automatische Gedanken
 
@@ -75,7 +75,7 @@ Der Kreis lässt sich dort unterbrechen, wo du den Fehler als Information behand
 
 ## Stärken und blinde Flecken
 
-*Stärken.* Die Frustration ist ein Signal: Es ist dir wichtig, deine Arbeit gut zu machen, und dich interessiert die Qualität. *Blinde Flecken.* Wenn das Gefühl anhält, engt es langsam ein, was du dich auszuprobieren traust, und es erschwert auch, um Hilfe zu bitten, obwohl gerade das helfen könnte.
+[magyarázat] *Stärken.* Die Frustration ist ein Signal: Es ist dir wichtig, deine Arbeit gut zu machen, und dich interessiert die Qualität. *Blinde Flecken.* Wenn das Gefühl anhält, engt es langsam ein, was du dich auszuprobieren traust, und es erschwert auch, um Hilfe zu bitten, obwohl gerade das helfen könnte.
 
 ## Abgrenzung
 
@@ -84,6 +84,8 @@ Der Kreis lässt sich dort unterbrechen, wo du den Fehler als Information behand
 **Kompetenz-Frustration und Perfektionismus.** In der APS-R ähnelt ihr die Diskrepanz (saps.D), aber die Frage ist eine andere: Dort ist die Lücke zwischen Erwartung und Leistung der Gegenstand.
 
 **Kompetenz-Frustration und Depression.** Das Gefühl des Scheiterns kann auch Teil gedrückter Stimmung sein, aber die Skala ist kein diagnostisches Instrument.
+
+**Kompetenz-Erfüllung (CS) und Kompetenz-Frustration (CF) zusammen.** Die beiden sind nicht die Enden einer einzigen Achse: CS und CF können beide hoch sein. Du bist zum Beispiel stolz auf das, was du kannst, und trotzdem schmerzt dich jeder Fehler, oder du fühlst dich in einem Teil deiner Arbeit wirksam und ringst in einem anderen mit Zweifeln. Bei hoher CS und niedriger CF ist Kompetenz meist eine Stütze für dich; bei niedriger CS und hoher CF ist die ungünstige Kombination am wahrscheinlichsten, und es lohnt sich, die Ursachen der Unsicherheit genauer anzusehen. Sind beide niedrig, ist dir der Bereich vielleicht einfach nicht wichtig. Diese Lesart ist eine Orientierung, keine Einordnung.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 

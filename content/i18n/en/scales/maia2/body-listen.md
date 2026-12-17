@@ -17,9 +17,11 @@ title: Body listening (MAIA-2)
 
 The three items describe an active habit: you turn toward the bodily signal and make use of it. The first concerns the emotional state, the second examining the body while upset, the third the direction of action. There are no reversed items, and no distraction or worry items.
 
-It does not measure whether the message of the body is right. In the second study of Dunn and colleagues (2010), better interoceptive ability helped advantageous decision-making when the preceding bodily signal also pointed toward the advantageous option, and impaired it when it was misleading. A high average therefore does not guarantee a good decision.
+It does not measure whether the message of the body is right. In the second study of Dunn and colleagues (2010), better interoceptive ability helped advantageous decision-making when the preceding bodily signal also pointed toward the advantageous option, and impaired it when it was misleading. An important difference: their first study used heartbeat tracking, a performance-based accuracy measure, whereas the MAIA-2 measures a self-reported habit. A high average therefore does not guarantee accurate sensing, and accurate sensing does not guarantee a good decision (for the distinction see Garfinkel et al., 2015, in the Telling it apart section).
 
-The Hungarian text of the questionnaire is a local translation, and I did not find a validation of the Hungarian version. The English original was tested on 1090 visitors of a London museum (Mehling et al., 2018).
+The Hungarian text of the questionnaire is a local translation, and I did not find a validation of the Hungarian version. The 37-item, eight-domain MAIA-2 was tested on 1090 visitors of the Science Museum in London (Mehling et al., 2018).
+
+[példa] The three items in the local translation are questions 32–34: "I pay attention to what information my body gives me about my emotional state." · "When I am upset, I take time to examine how my body feels." · "I listen to my body to help me decide what to do." Body listening is one of the eight MAIA-2 domains; the others (for example trusting or attention regulation) get their own values, so this average does not judge bodily awareness as a whole.
 
 It is not a diagnosis, it does not measure an emotional problem, and a medical examination cannot be replaced by interpreting a bodily symptom. However well you listen to your body, a new or persistent complaint calls for a check-up.
 
@@ -27,11 +29,11 @@ It is not a diagnosis, it does not measure an emotional problem, and a medical e
 
 The steps of the habit: a signal arrives, your attention stops, you ask ("what is this telling me?"), and you draw an answer that you take into account in your decision.
 
-[kutatás] In the first study by Dunn and colleagues (2010), more accurate heartbeat tracking meant a stronger link between pulse and the arousal rating of a picture. In the second study, improving bodily sensing helped or hindered the decision, depending on whether the preceding bodily signals supported the advantageous or the disadvantageous choice.
+[kutatás] In the first study by Dunn and colleagues (2010), more accurate heartbeat tracking meant a stronger link between the pulse reaction and the arousal rating of emotional pictures (not their positive–negative rating). In the second study, improving bodily sensing helped or hindered the decision, depending on whether the preceding bodily signals supported the advantageous or the disadvantageous choice.
 
 [magyarázat] So the body is not an infallible signalling system. Alongside the information you always need other information: facts, experience, the opinions of others.
 
-[kutatás] Schuman-Olivier and colleagues (2024) found, in 274 primary care patients, that mindfulness training helped the start of health behaviour through the joint increase of body listening and body trusting; the effect was moderated by the severity of depression.
+[kutatás] Schuman-Olivier and colleagues (2024) found, in 274 primary care patients, that the joint measure of body listening and body trusting ("interoceptive appreciation") mediated the effect of mindfulness training on starting a health behaviour plan. Without depression (n = 76) body listening, with moderate-to-severe depression (n = 132) body trusting partly mediated it.
 
 [magyarázat] A bodily signal can therefore give momentum to action. This is a group average; it does not say what would happen with you, and it does not claim that listening alone is enough.
 
@@ -43,7 +45,9 @@ Three items do not reveal why you listen to your body this much or this little. 
 
 [modell] The second: professional or hobby influence: sport, dance, music, nursing, crafts build on the signals of the body.
 
-[magyarázat] The third: experience. Someone who once "felt" a decision in the right direction trusts it more easily next time; someone who once got it wrong is more cautious. The fourth is a negative experience connected to the body (illness, pain), which can make listening uncomfortable.
+[modell] The third: experience. Someone who once "felt" a decision in the right direction trusts it more easily next time; someone who once got it wrong is more cautious.
+
+[modell] The fourth is a negative experience connected to the body (illness, pain), which can make listening uncomfortable.
 
 ## Unmet needs and inner conflict
 
@@ -59,7 +63,7 @@ The inner conflict: the voice of "reasonable" and the voice of "I feel it" stand
 - "I don't have time to examine what I feel."
 - "If I listen to it, I'll become vulnerable."
 
-These can also mean caution. The trouble is when the bodily signal is always left out, or when it always gets a decisive role on its own.
+[magyarázat] These can also mean caution. The trouble is when the bodily signal is always left out, or when it always gets a decisive role on its own.
 
 ## Triggering situations and maintaining loops
 
@@ -87,7 +91,7 @@ It comes into play mostly before or after decisions (work, relationship, moving 
 
 *Blind spots of a high average:* you may consider the bodily signal infallible; a bodily signal caused by anxiety can also seem like a "message".
 
-*Strengths of a low average:* you rely on facts and arguments, and are less exposed to the ups and downs of mood.
+*Strengths of a low average:* you may rely more on facts and arguments; whether this also protects you from the ups and downs of mood, the scale does not show.
 
 *Blind spots of a low average:* you may miss the early warning; exhaustion is noticed late.
 
@@ -103,13 +107,13 @@ It comes into play mostly before or after decisions (work, relationship, moving 
 
 ## Low, medium and high score {d}
 
-The score is the average of the three answers. The boundaries around 2.5 and 3.5 follow the application's internal division; there is no clinical or national basis for them.
+The score is the average of the three answers, between 0 and 5. The application's result view uses five bands one unit wide (they are the application's own reading divisions, with no clinical or national norm behind them); the in-depth reading splits the 0–5 range into three equal parts. The two divisions are not identical, so do not treat a value near a boundary as sharp.
 
-**Lower average.** You rarely ask your body. This can be a lifestyle too, but the signals of tiredness can easily escape your attention.
+**Very low (0–<1) and low (1–<2).** You rarely or only occasionally ask your body. This can be a lifestyle too, but the signals of tiredness can easily escape your attention.
 
-**Middle value.** In some situations you listen to your body, in others you do not; it is worth finding out in which situations.
+**Medium (2–<3).** In some situations you listen to your body, in others you do not; it is worth finding out in which situations.
 
-**High (above 3.5).** You regularly use the signals of the body. If every signal arouses worry, it is worth talking it over with a professional.
+**High (3–<4) and very high (4–5).** You regularly use the signals of the body. If every signal arouses worry, it is worth talking it over with a professional.
 
 ## Cases
 
@@ -156,7 +160,7 @@ Nóra reads every bodily signal as a meaning, and is constantly tense because of
 
 ## Exercises
 
-If the attention turned to the body makes you feel overwhelmed, or panic comes, stop.
+If the attention turned to the body makes you feel overwhelmed, or panic comes, stop. Be especially careful if you have had traumatic experiences, an eating disorder or health anxiety: bodily attention can then increase anxiety, so shorten the exercises or leave them out, and talk with a professional (psychologist, psychotherapist) about what helps.
 
 ### 1. Three breaths before a decision
 
@@ -196,6 +200,6 @@ If the bodily signals lastingly arouse anxiety, or every sensation seems like a 
 
 ## Literature and limitations {d}
 
-[kutatás] Foundations: bodily precursor signals and intuitive decision-making (Dunn 2010, two studies); body listening, body trusting and the initiation of action (Schuman-Olivier 2024); the co-occurrence of depression severity and lower body listening (Dunne 2021, cross-sectional); separation of accuracy and self-estimation (Garfinkel 2015); development of the questionnaire (Mehling 2012, 2018).
+[kutatás] Foundations: bodily precursor signals and intuitive decision-making (Dunn 2010, two studies); body listening, body trusting and the initiation of action (Schuman-Olivier 2024); the co-occurrence of depression severity and lower body listening in moderate-to-severe depression, which after correction for multiple comparisons remained only for body trusting (Dunne 2021, 281 patients, cross-sectional); separation of accuracy and self-estimation (Garfinkel 2015); development of the questionnaire (Mehling 2012, 2018).
 
 Limitations: three items are a very narrow sample, the translation is not validated, we set up the bands ourselves, and nothing here is a diagnosis. Have anything that changes lastingly in your body checked by a doctor. If the situation is unbearable, call 116-123 (Hungary) or 112.

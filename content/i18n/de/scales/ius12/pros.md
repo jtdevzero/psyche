@@ -15,9 +15,11 @@ title: Prospektive Angst (IUS-12, vorausschauende Seite)
 
 ## Was die Skala misst und was nicht {d}
 
-Die sieben Items fragen, wie sehr dich unerwartete Ereignisse stören, wie sehr dich unvollständige Information frustriert und wie stark du das Bedürfnis spürst, alles im Voraus zu überblicken und zu organisieren. Carleton und Kolleginnen und Kollegen beschrieben die beiden Faktoren der Kurzfassung als ängstliche und vermeidende Komponenten der Unsicherheitsintoleranz; spätere Veröffentlichungen verwenden die Bezeichnungen prospektiv und inhibitorisch, Ersteres mit sieben, Letzteres mit fünf Items (Feng 2022, Vadivel 2022).
+Die sieben Items fragen, wie sehr dich unerwartete Ereignisse stören, wie sehr dich unvollständige Information frustriert und wie stark du das Bedürfnis spürst, alles im Voraus zu überblicken und zu organisieren. Carleton und Kolleg:innen (2007) beschrieben die beiden Faktoren der Kurzfassung als ängstliche und vermeidende Komponenten; spätere Veröffentlichungen (etwa McEvoy und Mahoney 2012) verwenden die Bezeichnungen prospektiv und inhibitorisch, Ersteres mit sieben, Letzteres mit fünf Items (Feng 2022).
 
-Dieser Teilwert weist nicht auf eine Angststörung hin und ist nicht die Stärke deiner augenblicklichen Sorge. Die Skala beschreibt eine stabile Haltung, keinen augenblicklichen Zustand. Es gibt eine ungarischsprachige psychometrische Veröffentlichung (Bakos und Koós 2024): Ihre explorative Analyse fand die zwei Faktoren, die konfirmatorische bestätigte sie aber nicht. Der Text hier ist eine davon unabhängige lokale Übersetzung. Wir ziehen keine Bänder, da wir keinen veröffentlichten Grenzwert verwendet haben.
+Kurz die sieben Items: Unerwartetes bringt dich aus der Fassung; fehlende Information stört dich; man muss vorausschauen, um Überraschungen zu vermeiden; eine Kleinigkeit kann alles verderben; du willst wissen, was die Zukunft bringt; du erträgst Überraschungen schlecht; und alles sollte im Voraus organisiert sein. Deine Antwort zeigt deine Haltung, nicht, ob die Ereignisse tatsächlich schlecht ausgehen.
+
+Dieser Teilwert weist nicht auf eine Angststörung hin und ist nicht die Stärke deiner augenblicklichen Sorge. Die Skala beschreibt eine stabile Haltung, keinen augenblicklichen Zustand. Es gibt eine ungarischsprachige psychometrische Veröffentlichung (Bakos und Koós 2024, N = 1747): Ihre explorative Analyse fand dieselben zwei Faktoren, die konfirmatorische bestätigte die Zwei-Faktoren-Struktur aber nicht. Der Text hier ist eine davon unabhängige lokale Übersetzung. Wir ziehen keine Bänder, da wir keinen veröffentlichten Grenzwert verwendet haben.
 
 ## Wie es funktioniert {d}
 
@@ -57,7 +59,7 @@ Auslöser: Reisen, Organisation von Feiertagen, bevorstehende Präsentationen, e
 
 [modell] Die drei Antworten der Schematherapie können auf dieser Seite so aussehen:
 
-**Unterwerfung.** Du machst alles nach Plan, und es ist unangenehm, wenn etwas davon abweicht.
+**Unterwerfung.** Du nimmst hin, dass Ungewissheit unerträglich ist, und richtest dein Leben danach aus: Du verzichtest auf Dinge mit offenem Ausgang oder überlässt die Entscheidung anderen.
 
 **Vermeidung.** Du übernimmst nichts, dessen Ausgang offen ist.
 
@@ -83,11 +85,15 @@ Aufrechterhaltender Kreislauf: vorausschauendes Sorgen, Planen, vorübergehende 
 
 ## Abgrenzungen
 
-**Prospektive und inhibitorische Seite.** Die prospektive Seite handelt vom vorausschauenden Sorgen, die inhibitorische vom Erstarren wegen Verunsicherung. Der IUS-12 vergibt dafür getrennte Punkte, und in der Forschung hingen sie mit unterschiedlichen Symptomen zusammen.
+**Prospektive und inhibitorische Seite.** Die prospektive Seite handelt vom vorausschauenden Sorgen, die inhibitorische vom Erstarren wegen Verunsicherung. Der IUS-12 vergibt dafür getrennte Punkte. In der Stichprobe Behandlungssuchender von McEvoy und Mahoney (2012) hing die prospektive Seite mit Sorgen und Zwangssymptomen zusammen, die inhibitorische mit sozialer Angst, Panik und Depression.
 
 **Prospektive Angst und Sorgen.** Sorgen sind eine konkrete Gedankenkette (PSWQ), die prospektive Seite ist die Haltung dahinter.
 
 **Prospektive Angst und augenblickliche Furcht.** Augenblickliche Furcht reagiert auf die gegenwärtige Situation, die prospektive auf das noch nicht Geschehene.
+
+**Unsicherheitsintoleranz und Perfektionismus.** Perfektionismus handelt von Fehlerlosigkeit: „Es darf kein Fehler passieren.“ Die prospektive Seite handelt vom Nichtwissen: „Ich weiß nicht, was kommt.“ Beides kann sich verflechten, etwa wenn schon die Möglichkeit eines Fehlers als eine Form von Ungewissheit erlebt wird, aber es ist nicht dasselbe. Ist die Stimme „Ich muss fehlerlos sein“ lauter, ist diese Skala nicht der beste Ausgangspunkt.
+
+**Wann ist es mehr als Vorausdenken?** Hält die Sorge lange an, lässt sich schwer abstellen und kommen Muskelspannung, schlechter Schlaf oder Konzentrationsprobleme dazu, lohnt es sich, auch den GAD-7 (gad7.total) und den Sorgen messenden PSWQ (pswq.total) auszufüllen und das Ergebnis mit einer Fachperson zu besprechen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -117,8 +123,6 @@ Ihr Mann meldet sich zu Wort:
 
 Lilla lässt einen Tag im Programm frei. Rückblickend sagt sie, das sei der Lieblingstag der Reise gewesen.
 
-Die Lehre: Im Plan gelassener freier Raum lässt sich ausprobieren.
-
 [kérdés] Was wäre, wenn du einen deiner Tage ohne Plan ließest?
 
 ### Márk, 24, Student
@@ -134,8 +138,6 @@ Sein Freund sagt:
 > „Den letzten haben wir auch verpasst.“
 
 Seitdem sieht Márk gelegentlich vorher im Fahrplan nach.
-
-Die Lehre: Auch ein niedriger Wert kann etwas mehr Vorbereitung verlangen.
 
 [kérdés] In welchem Bereich wäre es gut, ein wenig mehr vorauszudenken?
 
@@ -164,6 +166,8 @@ Lege eine feste Zeit fest; schreibe den wahrscheinlichsten Ausgang und einen Ers
 
 *Hinweis:* Kommt eine neue Sorge, notiere sie für den nächsten Tag.
 
+[példa] Ausgefüllt: „Umzug am Samstag. Am wahrscheinlichsten: Der Transporter kommt eine Stunde zu spät. Ersatz: Ich trage den wichtigsten Karton raus und trinke inzwischen einen Kaffee.“ Am nächsten Tag: „Der Transporter kam eine halbe Stunde zu spät, die Reihenfolge der Kartons spielte keine Rolle.“ Schreibst du das zwei Wochen lang auf, siehst du, wie oft der schlimmste Ausgang der wahrscheinlichste war.
+
 ### 2. Ein leeres Zeitfenster
 
 *Ziel:* Zeit ohne Plan ausprobieren. *Dauer:* eine Stunde pro Woche.
@@ -186,6 +190,6 @@ Wenn das vorausschauende Sorgen dich seit Monaten belastet und dein Schlaf, dein
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Zitierte Arbeiten: die Entstehung der Kurzskala (Carleton 2007), der Vergleich der Gruppen (Carleton 2012), die vermittelnde Rolle (McEvoy 2012), der Überblick über die Modelle (Carleton 2016; Shihata 2016), die Untersuchung der ungarischen Fassung (Bakos 2024).
+[kutatás] Zitierte Arbeiten: die Entstehung der Kurzskala (Carleton 2007), der Vergleich der Gruppen (Carleton 2012), die vermittelnde Rolle und die Beziehung der Subskalen (McEvoy und Mahoney 2012), der Überblick über die Modelle (Carleton 2016; Shihata 2016), die Untersuchung der ungarischen Fassung (Bakos 2024).
 
 Grenze: korrelative Daten, ausländische Stichproben, eine ungeprüfte lokale Übersetzung; die Zahl bedeutet keine Diagnose.

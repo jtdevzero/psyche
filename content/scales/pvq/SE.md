@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A hozzá tartozó két mondat egy-egy embert ír le. Az egyiknek fontos, hogy biztonságos környezetben éljen, és kerüli, ami veszélyeztetné. A másik azt várja az államtól, hogy minden fenyegetéssel szemben garantálja a polgárok biztonságát. Hatfokú skálán adod meg a hasonlóságot; a pontszámot a saját 21 tételes átlagodhoz viszonyítja a program (nulla az átlagos jelentőség, pozitív szám a nálad fontosabb).
 
-A helyi változat fordítása nem hivatalos, a magyar validációját nem találtam. Fontos, hogy a második tétel társadalmi-politikai jellegű: valaki a saját otthonát védené szigorúan, az állam szerepéről mégis másképp gondolkodhat. Ilyenkor a két válasz eltér, és az átlag elfedi ezt.
+A helyi változat fordítása nem hivatalos. Az ESS emberi értékek skálájának hivatalos magyar fordítása létezhet, a mi tételszövegünk ettől eltérhet; ezt itt nem tudtam összevetni, és a magyar validációt sem találtam. Fontos, hogy a második tétel társadalmi-politikai jellegű: valaki a saját otthonát védené szigorúan, az állam szerepéről mégis másképp gondolkodhat. Ilyenkor a két válasz eltér, és az átlag elfedi ezt.
 
 Szorongásról, tényleges óvatosságról vagy politikai hovatartozásról a pontszám semmit sem állít. Két válaszból áll össze, ezért inkább hangulatkép, mint mérés. A sáv elválasztói (±0,5) saját megegyezés.
 
@@ -32,9 +32,11 @@ Szorongásról, tényleges óvatosságról vagy politikai hovatartozásról a po
 
 [modell] Az elmélet szerint a biztonság a valódi vagy vélt fenyegetés elkerülése, az alapszükségletek (étel, otthon, védettség) fenntartása felől tekint az életre. A kör szerint a konformitás és a hagyomány szomszédja: mindhárom rendet és megőrzést kínál. Szemben a stimuláció és az önirányítás áll, az újat és a függetlenséget keresve.
 
+[magyarázat] A kör szomszédai és szembenállói együtt olvasva adnak képet: ha a biztonság mellett a hagyomány és a konformitás is magas, a megőrzés egységes irányt ad; ha mellette a stimuláció vagy az önirányítás is magas, a kettő húzása feszültséget kelthet, és érdemes megnézned, melyik helyzetben melyik nyer. Egyetlen érték soha nem írja le az embert.
+
 [kutatás] Schwartz és munkatársai 2012-es tanulmánya, amely tíz országban 6059 emberre épült, azt találta, hogy az értékek köralakú motivációs rendet alkotnak, és a finomított modellben a biztonság további alértékekre válik szét. Ez magyarázhatja, hogy a két tételed ellentétes irányba is mutathat.
 
-[kutatás] Fischer és Boer 2015-ös, 14 országra és 9935 főre épülő metaanalízisében a személyiségvonások és az értékek összefüggése lazább volt ott, ahol erősebb a pénzügyi, ökológiai vagy társadalmi fenyegetés. A veszélyérzet így nemcsak az embert formálja, hanem azt is, hogyan függ össze nála érték és személyiség.
+[kutatás] Fischer és Boer 2015-ös, 14 országra és 9935 főre épülő metaanalízisében a személyiségvonások és az értékek összefüggése gyengébb volt ott, ahol nagyobb a pénzügyi, ökológiai vagy társadalmi fenyegetés (országszintű mutatók), és erősebb ott, ahol kisebb. Ez nem az egyén veszélyérzetéről szól, hanem a környezetről.
 
 ## Honnan alakulhat ki {d}
 
@@ -44,7 +46,7 @@ A pontszámból nem látszik, miért épp ekkora lett nálad a biztonság súlya
 
 [modell] A második a történelmi és gazdasági helyzet, amelyben felnőttél. A harmadik a temperamentum: van, aki érzékenyebb a változásra és a kockázatra. A negyedik a felnőttkori felelősség: gyerek, lakáshitel, idős szülő mellett a biztonság természetesen előtérbe kerülhet.
 
-[kutatás] Rendőrjelöltekkel, egyetemistákkal és Lengyelországból Nagy-Britanniába költözőkkel végzett követéses munkák szerint (Bardi és mtsai, 2014) az értékek már a kezdetkor illettek az új helyzethez, és csak a nagy változásnál, a költözésnél alakultak át érdemben. Életszakaszonként tehát a biztonság súlya is elmozdulhat.
+[kutatás] Rendőrjelöltekkel, egyetemistákkal (pszichológia és üzleti szak) és Lengyelországból Nagy-Britanniába költözőkkel végzett három követéses vizsgálat szerint (Bardi és mtsai, 2014) az értékek már a kezdetkor illettek az új helyzethez, és az értékek átalakulása a legnagyobb életváltozásnál, a költözésnél volt a legjellemzőbb. [magyarázat] Nagy életváltozás után tehát a biztonság súlya is elmozdulhat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -52,9 +54,9 @@ A biztonságigény mögött gyakran a megbízható alap szükséglete áll: tudn
 
 A belső konfliktus gyakran az új iránti vágy és a biztos között feszül. „Szeretném kipróbálni, de mi lesz, ha rosszul sül el?” A két hang mindkettője értékes: az egyik védi, amit felépítettél, a másik tágítja a világodat. A feladat nem az egyik elnémítása, hanem a kettő egyeztetése.
 
-## Hogyan hangzik a hang a testben és a nyelvben
+## Hogyan szólal meg a testben és a nyelvben
 
-A biztonság hangja előrelátó és feltételes: „mi van, ha”, „inkább ne”, „biztos, ami biztos”. A testben megjelenhet feszesség a vállban, ellenőrző pillantás, megnyugvás a rend láttán. Ha a kérés aggodalomba fordul, a mondatok általánosak: „semmi sem biztos”, „nem lehet megbízni senkiben”.
+[példa] A biztonság hangja előrelátó és feltételes: „mi van, ha”, „inkább ne”, „biztos, ami biztos”. A testben megjelenhet feszesség a vállban, ellenőrző pillantás, megnyugvás a rend láttán. Ha az óvatosság aggodalomba fordul, a mondatok általánosak: „semmi sem biztos”, „nem lehet megbízni senkiben”.
 
 ## Tipikus automatikus gondolatok
 
@@ -82,13 +84,13 @@ A fenntartó kör egyik formája az ellenőrzés: rövid távon megnyugtat, hoss
 
 **Pénz és otthon.** Itt az érték gyakran kézzelfogható: tartalék, biztosítás, rend.
 
-**Egészség.** A prevenció (szűrés, tartalék gyógyszer) a biztonság józan megnyilvánulása; a folyamatos ellenőrzés viszont kimeríthet.
+**Egészség.** A prevenció (szűrés, tartalék gyógyszer) a biztonság józan megnyilvánulása; a folyamatos ellenőrzés viszont kimeríthet. Józan óvatosság az, ha a veszély valós és megfelel az intézkedés nagyságának (zár, biztosítás, orvosi szűrés). Tartós fenyegetettség-érzésről akkor érdemes gondolkodni, ha a veszély kicsi vagy bizonytalan, az aggodalom mégis napokig tart, és kiszorít más dolgokat.
 
 ## Erősségek és vakfoltok
 
 *Erősségek.* A biztonságot fontosnak tartó ember általában előrelátó, megbízható, védelmező. Ő az, aki tudja, hol a tartalék kulcs.
 
-*Vakfoltok.* A túlzott megőrzés megakaszthatja a fejlődést, és a kockázat elkerülése néha nagyobb kárt okoz, mint maga a kockázat. A másik végletben az alacsony biztonságérték mellett könnyebb belesodródni olyan helyzetekbe, amelyekre nem vagy felkészülve.
+*Vakfoltok.* [magyarázat] A túlzott megőrzés megakaszthatja a fejlődést, és a kockázat elkerülése néha nagyobb kárt okoz, mint maga a kockázat. A másik végletben az alacsony biztonságérték mellett előfordulhat, hogy könnyebb belesodródni olyan helyzetekbe, amelyekre nem vagy felkészülve.
 
 ## Megkülönböztetés
 
@@ -100,7 +102,9 @@ A fenntartó kör egyik formája az ellenőrzés: rövid távon megnyugtat, hoss
 
 **Biztonság és hatalom.** A hatalom befolyásolni akar, a biztonság óvni. Mindkettő a kontroll felé húzhat, de más hajtóerőből.
 
-[kutatás] Hatvan vizsgálat összegzéséből (Parks-Leduc és mtsai, 2015) az látszik, hogy érték és vonás kapcsolata többnyire csak közepes erejű, ezért a magas biztonságérték nem azonos az érzelmi ingadozással. Egy nagyobb áttekintés azt is jelzi, hogy a pontszámokat érdemes a saját átlaghoz igazítani.
+[magyarázat] **A két tétel külön.** Az egyik a személyes biztonságról szól (a saját környezeted), a másik a társadalmiról (az állam szerepe). Ha az első magas, a második alacsony, a személyes védettséget fontosnak tartod, de az államtól nem várod; fordítva a közösségi garanciák fontosabbak, mint a saját környezeted rendezettsége. A két szám külön is mond valamit, az átlag nem.
+
+[kutatás] Hatvan vizsgálat összegzése (Parks-Leduc és mtsai, 2015) szerint érték és vonás kapcsolata következetes, de nem általában nagy, vagyis a kettő külön konstrukció; az érzelmi alapú vonások kevésbé függnek össze az értékekkel, ezért a magas biztonságérték nem azonos az érzelmi ingadozással. Ugyanez az áttekintés azt javasolja, hogy érdemes a személyes skálahasználati hajlamot kiszűrni, ezért igazítja a program a pontszámot a saját átlagodhoz.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -131,7 +135,7 @@ A barátnője megkérdezi:
 > „És az mit jelentett volna?”
 > „Hogy… hazajövök. Ennyi.”
 
-Nóra felírja a kockázatait és a tartalékait, majd a következő ajánlatnál már az utóbbi alapján dönt.
+Nóra felírja a kockázatait és a tartalékait, majd a következő ajánlatnál már a tartalékai alapján dönt.
 
 Mit érdemes megfigyelni? A veszélyt nem tagadta, hanem méretezte.
 
@@ -174,6 +178,14 @@ Vasárnapi ebéd után a lánya szólal meg:
 Mit érdemes megfigyelni? A biztonság értéke és a szorongás elkülönült kérdés.
 
 [kérdés] Mennyi hírt, információt bírsz el úgy, hogy az biztonságot ad, és nem elvesz?
+
+### Bence, 24 éves, grafikus
+
+[példa] Bence biztonságértéke alacsony: a szabadúszó munkát és a költözéseket izgalomnak éli meg, tartalékot alig képez. Egy hónapban kiesik egy nagy megrendelés.
+
+Bence nem lesz hirtelen óvatos, de félrerak egy három havi minimumot, és a kockázatvállalást meghagyja ott, ahol kárt nem okoz. Az alacsony érték így nem hiba, hanem olyan erősség, amely mellé érdemes biztonsági hálót tenni.
+
+[kérdés] Hol segít a kockázatvállalásod, és hol kellene mellé hálót tenned?
 
 **Összekötő gondolat.** Nóra arányokat rajzolt a kockázatnak, Péter helyet adott a rugalmasságnak, Ágnes orvosnál keresett választ az éjszakai nyugtalanságra.
 
@@ -228,6 +240,6 @@ Határozz meg napi két időpontot a hírekre, és este ne nézz.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Amit itt leírtam, a fentebb megnevezett vizsgálatokra támaszkodik. A kultúrák közötti értékkutatás tágabb képét Sagiv és Schwartz (2022) összegzése mutatja.
+[kutatás] Amit itt leírtam, a következő vizsgálatokra támaszkodik: Schwartz és mtsai (2012, a körmodell), Fischer és Boer (2015, személyiség és érték, fenyegetettség), Parks-Leduc és mtsai (2015, vonás és érték, skálahasználat), Bardi és mtsai (2014, értékváltozás életváltáskor). A kultúrák közötti értékkutatás tágabb képét Sagiv és Schwartz (2022) áttekintése adja, amely a kapcsolatot az értékek és a személyiség, a jóllét és a viselkedés között is tárgyalja.
 
 Két, helyben fordított tétel adja a pontszámot. Hazai validálásról nem tudok, szakmai átnézés még nem történt, és a magas biztonságérték nem utal betegségre.

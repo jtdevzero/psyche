@@ -69,6 +69,8 @@ Aufrechterhaltender Kreislauf: Du bemerkst die Ungleichheit, du sprichst es an, 
 
 **Familie.** Ungleichheit unter Geschwistern, Erbe und Pflegeaufgaben sind das Feld der emotionalen Gerechtigkeit.
 
+**Privileg und Benachteiligung.** [magyarázat] Ungerechtigkeit ist nicht immer persönlich: Sie kann institutionell, materiell oder sozial bedingt sein. Für jemanden, der das erlebt, ist „Kränkungsneigung“ keine zutreffende Beschreibung, denn die Kränkung kann real sein. Wer von einem Vorteil aus startet, sieht oft weniger, dass eine gleiche Regel nicht gleiche Chancen bedeutet. Die Skala mit drei Aussagen kann das nicht zeigen.
+
 **Arbeit.** Löhne, Benotung, Beförderungen: Hier ist die Verantwortung der Entscheidenden am größten, aber auch die Bemerkungen der Kolleginnen und Kollegen zählen.
 
 ## Stärken und blinde Flecken
@@ -81,7 +83,11 @@ Aufrechterhaltender Kreislauf: Du bemerkst die Ungleichheit, du sprichst es an, 
 
 **Teamarbeit (via.teamwork).** Teamarbeit bindet dich an deine eigene Gruppe, die Fairness gilt dagegen auch für Fremde.
 
-**Ehrlichkeit (via.honesty).** Wer immer die Wahrheit sagt, kann dennoch mit unausgesprochenen Ausnahmen behandeln; die beiden Stärken sind nicht identisch.
+**Ehrlichkeit (via.honesty).** Ehrlichkeit fragt, ob du die Wahrheit sagst; Fairness fragt, ob du Menschen gleich und angemessen behandelst. Wer immer die Wahrheit sagt, tut vielleicht manchen einen Gefallen und anderen nicht: Die beiden Stärken sind nicht identisch.
+
+**Gleichheit, Billigkeit, Bedarf.** Drei verschiedene Prinzipien, die im Ausdruck „derselbe Maßstab“ Unterschiedliches bedeuten. Das Gleichheitsprinzip gibt allen gleich viel. Das Billigkeitsprinzip teilt im Verhältnis zum Beitrag auf (wer mehr geleistet hat, bekommt mehr). Das Bedarfsprinzip gibt dort mehr, wo der Mangel größer ist. In derselben Situation können die drei unterschiedliche Aufteilungen ergeben, und keine davon ist „die“ gerechte: Die Frage ist, welche du wählst und ob du es dem anderen sagst. Das ist eine redaktionelle Einordnung.
+
+**Verteilungs-, Verfahrens- und zwischenmenschliche Gerechtigkeit.** [kutatás] In der Forschung zur Organisationsgerechtigkeit wies Colquitt (2001) in zwei Studien am Arbeitsplatz vier getrennte Dimensionen nach: Verteilungs-, Verfahrens-, zwischenmenschliche und Informationsgerechtigkeit. Verteilungsgerechtigkeit betrifft, wer was bekommt; Verfahrensgerechtigkeit, wie entschieden wurde; zwischenmenschliche, wie du bei der Entscheidung behandelt wurdest; Informationsgerechtigkeit, ob du eine Erklärung erhalten hast. Diese Skala mit drei Aussagen steht vor allem der ersten nahe.
 
 **Kränkbarkeit.** Wenn das Erleben von Ungerechtigkeit dauerhaft Bitterkeit und Rachewünsche erzeugt, ist das keine Stärke, sondern ein Schmerz, an dem zu arbeiten sich lohnt.
 

@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-16",
  "networkRan": true,
- "total": 714,
- "verified": 714,
+ "total": 742,
+ "verified": 742,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -11580,6 +11580,24 @@
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2024)."
   },
+  "carlson1993": {
+   "label": "Carlson és mtsai · Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study",
+   "type": "Többközpontú validációs vizsgálat (1051 fő)",
+   "ref": "8317572",
+   "kind": "pubmed",
+   "storedYear": 1993,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study.",
+    "firstAuthor": "Carlson EB",
+    "year": "1993",
+    "journal": "Am J Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1993)."
+  },
   "bernstein1986": {
    "label": "Bernstein és Putnam · Development, reliability, and validity of a dissociation scale",
    "type": "Eszközfejlesztési vizsgálat",
@@ -12770,6 +12788,490 @@
    },
    "titleOverlap": 0.85,
    "detail": "A PMC-rekord címe egyezik."
+  },
+  "meyer1990": {
+   "label": "Meyer és mtsai · Development and validation of the Penn State Worry Questionnaire",
+   "type": "Az eredeti közlemény (PSWQ)",
+   "ref": "2076086",
+   "kind": "pubmed",
+   "storedYear": 1990,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Development and validation of the Penn State Worry Questionnaire.",
+    "firstAuthor": "Meyer TJ",
+    "year": "1990",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1990)."
+  },
+  "brown1992": {
+   "label": "Brown és mtsai · Psychometric properties of the Penn State Worry Questionnaire in a clinical anxiety disorders sample",
+   "type": "Pszichometriai vizsgálat (436 szorongásos beteg)",
+   "ref": "1540110",
+   "kind": "pubmed",
+   "storedYear": 1992,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric properties of the Penn State Worry Questionnaire in a clinical anxiety disorders sample.",
+    "firstAuthor": "Brown TA",
+    "year": "1992",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1992)."
+  },
+  "brosschot2006": {
+   "label": "Brosschot és mtsai · The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health",
+   "type": "Áttekintés",
+   "ref": "16439263",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health.",
+    "firstAuthor": "Brosschot JF",
+    "year": "2006",
+    "journal": "J Psychosom Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "hirsch2012": {
+   "label": "Hirsch és Mathews · A cognitive model of pathological worry",
+   "type": "Elméleti modell",
+   "ref": "22863541",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A cognitive model of pathological worry.",
+    "firstAuthor": "Hirsch CR",
+    "year": "2012",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "behar2009": {
+   "label": "Behar és mtsai · Current theoretical models of generalized anxiety disorder (GAD): conceptual review and treatment implications",
+   "type": "Áttekintés",
+   "ref": "19700258",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Current theoretical models of generalized anxiety disorder (GAD): conceptual review and treatment implications.",
+    "firstAuthor": "Behar E",
+    "year": "2009",
+    "journal": "J Anxiety Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "bani2023": {
+   "label": "Bani Issa és mtsai · Evaluation of the effectiveness of sleep hygiene education and FITBIT devices on quality of sleep and psychological worry: a pilot quasi-experimental study among first-year college students",
+   "type": "Nyílt hozzáférésű közlemény (a PSWQ tételei és pontozása)",
+   "ref": "37680271",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Evaluation of the effectiveness of sleep hygiene education and FITBIT devices on quality of sleep and psychological worry: a pilot quasi-experimental study among first-year college students.",
+    "firstAuthor": "Bani Issa W",
+    "year": "2023",
+    "journal": "Front Public Health"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.86,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "nolenhoeksema1991": {
+   "label": "Nolen-Hoeksema · Responses to depression and their effects on the duration of depressive episodes",
+   "type": "Elméleti és kísérleti áttekintés",
+   "ref": "1757671",
+   "kind": "pubmed",
+   "storedYear": 1991,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Responses to depression and their effects on the duration of depressive episodes.",
+    "firstAuthor": "Nolen-Hoeksema S",
+    "year": "1991",
+    "journal": "J Abnorm Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1991)."
+  },
+  "ehring2011": {
+   "label": "Ehring és mtsai · The Perseverative Thinking Questionnaire (PTQ): validation of a content-independent measure of repetitive negative thinking",
+   "type": "Pszichometriai vizsgálat",
+   "ref": "21315886",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Perseverative Thinking Questionnaire (PTQ): validation of a content-independent measure of repetitive negative thinking.",
+    "firstAuthor": "Ehring T",
+    "year": "2011",
+    "journal": "J Behav Ther Exp Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "sutterlin2012": {
+   "label": "Sütterlin és mtsai · Rumination and age: some things get better",
+   "type": "Nyílt hozzáférésű közlemény (az RRS 10 tétele)",
+   "ref": "22500227",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Rumination and age: some things get better.",
+    "firstAuthor": "Sütterlin S",
+    "year": "2012",
+    "journal": "J Aging Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "whitmer2012": {
+   "label": "Whitmer és Gotlib · Depressive rumination and the C957T polymorphism of the DRD2 gene",
+   "type": "Nyílt hozzáférésű közlemény (a töprengés 5 tétele)",
+   "ref": "22864973",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Depressive rumination and the C957T polymorphism of the DRD2 gene.",
+    "firstAuthor": "Whitmer AJ",
+    "year": "2012",
+    "journal": "Cogn Affect Behav Neurosci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "lee2014": {
+   "label": "Lee és Kim · Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale",
+   "type": "Pszichometriai vizsgálat (koreai RRS)",
+   "ref": "24605125",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale.",
+    "firstAuthor": "Lee S",
+    "year": "2014",
+    "journal": "Psychiatry Investig"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "espinosa2022": {
+   "label": "Espinosa és mtsai · Repetitive Negative Thinking Processes Account for Gender Differences in Depression and Anxiety During Adolescence",
+   "type": "Nyílt hozzáférésű közlemény (a töprengés tételeinek számozása)",
+   "ref": "35251444",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Repetitive Negative Thinking Processes Account for Gender Differences in Depression and Anxiety During Adolescence.",
+    "firstAuthor": "Espinosa F",
+    "year": "2022",
+    "journal": "Int J Cogn Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "carleton2007ius": {
+   "label": "Carleton és mtsai · Fearing the unknown: a short version of the Intolerance of Uncertainty Scale",
+   "type": "Az eredeti közlemény (IUS-12)",
+   "ref": "16647833",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Fearing the unknown: a short version of the Intolerance of Uncertainty Scale.",
+    "firstAuthor": "Carleton RN",
+    "year": "2007",
+    "journal": "J Anxiety Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "buhr2002": {
+   "label": "Buhr és Dugas · The Intolerance of Uncertainty Scale: psychometric properties of the English version",
+   "type": "Pszichometriai vizsgálat",
+   "ref": "12186356",
+   "kind": "pubmed",
+   "storedYear": 2002,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Intolerance of Uncertainty Scale: psychometric properties of the English version.",
+    "firstAuthor": "Buhr K",
+    "year": "2002",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
+  },
+  "dugas1998": {
+   "label": "Dugas és mtsai · Generalized anxiety disorder: a preliminary test of a conceptual model",
+   "type": "Esetkontroll vizsgálat",
+   "ref": "9613027",
+   "kind": "pubmed",
+   "storedYear": 1998,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Generalized anxiety disorder: a preliminary test of a conceptual model.",
+    "firstAuthor": "Dugas MJ",
+    "year": "1998",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1998)."
+  },
+  "carleton2012": {
+   "label": "Carleton és mtsai · Increasingly certain about uncertainty: Intolerance of uncertainty across anxiety and depression",
+   "type": "Pszichometriai vizsgálat (klinikai és közösségi minták)",
+   "ref": "22366534",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Increasingly certain about uncertainty: Intolerance of uncertainty across anxiety and depression.",
+    "firstAuthor": "Carleton RN",
+    "year": "2012",
+    "journal": "J Anxiety Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "carleton2016": {
+   "label": "Carleton · Into the unknown: A review and synthesis of contemporary models involving uncertainty",
+   "type": "Áttekintés",
+   "ref": "26945765",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Into the unknown: A review and synthesis of contemporary models involving uncertainty.",
+    "firstAuthor": "Carleton RN",
+    "year": "2016",
+    "journal": "J Anxiety Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "mcevoy2012": {
+   "label": "McEvoy és Mahoney · To be sure, to be sure: intolerance of uncertainty mediates symptoms of various anxiety disorders and depression",
+   "type": "Mediációs vizsgálat (328 fő)",
+   "ref": "22697442",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "To be sure, to be sure: intolerance of uncertainty mediates symptoms of various anxiety disorders and depression.",
+    "firstAuthor": "McEvoy PM",
+    "year": "2012",
+    "journal": "Behav Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "bakos2024": {
+   "label": "Bakos és Koós · Psychometric properties of the Hungarian version of the Intolerance of Uncertainty Scale - Short Version (IUS-12)",
+   "type": "Magyar pszichometriai vizsgálat (IUS-12)",
+   "ref": "38603549",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "[Psychometric properties of the Hungarian version of the Intolerance of Uncertainty Scale - Short Version (IUS-12)].",
+    "firstAuthor": "Bakos A",
+    "year": "2024",
+    "journal": "Neuropsychopharmacol Hung"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "feng2022": {
+   "label": "Feng és mtsai · The relations between different components of intolerance of uncertainty and symptoms of depression during the COVID-19 pandemic: A network analysis",
+   "type": "Nyílt hozzáférésű közlemény (az IUS-12 tételei)",
+   "ref": "36311506",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The relations between different components of intolerance of uncertainty and symptoms of depression during the COVID-19 pandemic: A network analysis.",
+    "firstAuthor": "Feng T",
+    "year": "2022",
+    "journal": "Front Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "vadivel2022": {
+   "label": "Vadivel és mtsai · Intolerance of Uncertainty Scale-12: Psychometric Properties of This Construct Among Iranian Undergraduate Students",
+   "type": "Nyílt hozzáférésű közlemény (az IUS-12 tételei és validitása)",
+   "ref": "35756321",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Intolerance of Uncertainty Scale-12: Psychometric Properties of This Construct Among Iranian Undergraduate Students.",
+    "firstAuthor": "Vadivel B",
+    "year": "2022",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "broos2024": {
+   "label": "Broos és mtsai · Trait and situation-specific intolerance of uncertainty predict affective symptoms during the COVID-19 pandemic",
+   "type": "Nyílt hozzáférésű közlemény (az IUS-12 alskálái és pontozása)",
+   "ref": "38350541",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Trait and situation-specific intolerance of uncertainty predict affective symptoms during the COVID-19 pandemic.",
+    "firstAuthor": "Broos HC",
+    "year": "2024",
+    "journal": "J Affect Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "fraley2011rs": {
+   "label": "Fraley és mtsai · The Experiences in Close Relationships-Relationship Structures questionnaire: a method for assessing attachment orientations across relationships",
+   "type": "Az eredeti közlemény (ECR-RS)",
+   "ref": "21443364",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Experiences in Close Relationships-Relationship Structures questionnaire: a method for assessing attachment orientations across relationships.",
+    "firstAuthor": "Fraley RC",
+    "year": "2011",
+    "journal": "Psychol Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "feddern2014": {
+   "label": "Feddern Donbaek és Elklit · A validation of the Experiences in Close Relationships-Relationship Structures scale (ECR-RS) in adolescents",
+   "type": "Pszichometriai vizsgálat (serdülők)",
+   "ref": "24215182",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A validation of the Experiences in Close Relationships-Relationship Structures scale (ECR-RS) in adolescents.",
+    "firstAuthor": "Feddern Donbaek D",
+    "year": "2014",
+    "journal": "Attach Hum Dev"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.75,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "maghfira2023": {
+   "label": "Maghfira és mtsai · The Indonesian Young-Adult Attachment (IYAA): An audio-video dataset for behavioral young-adult attachment assessment",
+   "type": "Nyílt hozzáférésű közlemény (az ECR-RS tételei és pontozása)",
+   "ref": "37780464",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Indonesian Young-Adult Attachment (IYAA): An audio-video dataset for behavioral young-adult attachment assessment.",
+    "firstAuthor": "Maghfira TN",
+    "year": "2023",
+    "journal": "Data Brief"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "azayem2024": {
+   "label": "Azayem és mtsai · Beyond the filter: Impact of popularity on the mental health of social media influencers",
+   "type": "Nyílt hozzáférésű közlemény (az ECR-RS skálája)",
+   "ref": "39465224",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Beyond the filter: Impact of popularity on the mental health of social media influencers.",
+    "firstAuthor": "Azayem AK",
+    "year": "2024",
+    "journal": "Digit Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "treynor2003": {
+   "label": "Treynor és mtsai · Rumination reconsidered: a psychometric analysis",
+   "type": "Az eredeti közlemény (RRS-10)",
+   "ref": "https://doi.org/10.1023/A:1023910315561",
+   "kind": "doi",
+   "storedYear": 2003,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Rumination Reconsidered: A Psychometric Analysis",
+    "firstAuthor": "Treynor",
+    "year": 2003
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
   }
  }
 }

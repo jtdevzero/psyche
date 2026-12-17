@@ -24,7 +24,9 @@ A szám nem diagnózis, a férfiasságodról sem állít semmit, és azt sem jel
 
 A SIS1 tizenöt állításból áll, négyfokú skálán (1 „nagyon nem”, 4 „nagyon igen”), fordított tétel nélkül. A tételek egy része a kudarctól való félelmet fogalmazza meg („ha attól tartok, hogy nem leszek elég jó”), más része a figyelmet és a megítéltetést érinti („ha észreveszem, hogy figyelnek”), és olyan tényezőket is, mint a fáradtság, a stressz vagy a partner elégedetlensége. Az átlag 1 és 4 közé esik.
 
-Ez az alskála egy 2002-es fejlesztésből ered: a kutatócsoport három férfimintát elemzett (összesen mintegy 1180 főt), és a válaszokból három egységet kapott, köztük a kudarcfélelemből fakadó gátlást, amelyet SIS1 néven ismerünk. Amit itt olvasol, az házilag fordított szöveg: egyetlen tételét sem vetették össze az angollal, és magyar vizsgálat sincs róla. Az eredmény a kudarctól való félelmet méri, a tényleges testi működést nem.
+Ez az alskála egy 2002-es fejlesztésből ered: a kutatócsoport három férfimintát elemzett (408, 459 és 313 főt), és a válaszokból három egységet kapott, köztük a kudarcfélelemből fakadó gátlást, amelyet SIS1 néven ismerünk. Amit itt olvasol, az házilag fordított szöveg: egyetlen tételét sem vetették össze az angollal, és magyar vizsgálat sincs róla. A tételek számát a közölt skálával nem tudtam egyeztetni: itt alskálánként 15, összesen 45 tétel van, a közlemények alskálánkénti tételszáma ettől eltérhet. Az eredmény a kudarctól való félelmet méri, a tényleges testi működést nem.
+
+A skála férfi változat. Női olvasóknak és más nemű olvasóknak külön, rájuk írt változatok készülnek; ezeket az app nem tartalmazza, és a részleteiket itt nem tudtam ellenőrizni. Ha a tételek erekcióra utalnak és rád nem igazak, az eredményt ne magadra vetítsd: használd inkább a Gyakorlatok kérdéseit és a beszélgetést.
 
 [kutatás] A lengyel adaptációban az eredeti 45 tételből 32 alkotta a legjobb illeszkedésű változatot. Nowosielski és mtsai 498 férfinál azt találták, hogy a SIS1 az életkorral csak kis mértékben járt együtt, az általános viselkedéses gátlással viszont mérsékelten.
 
@@ -36,7 +38,7 @@ Ez az alskála egy 2002-es fejlesztésből ered: a kutatócsoport három férfim
 
 Barlow klasszikus tanulmánya a szorongás és a figyelemzavar (kognitív interferencia) szerepét emeli ki a szexuális nehézségek hátterében. A kör egyszerű: a kudarctól való félelem a figyelmet az ingerekről a „vizsgázó” énre, a saját testi reakció ellenőrzésére tereli, ez rontja a testi választ, és ez a következő alkalommal igazolja a félelmet.
 
-[kutatás] A laboratóriumi kísérletben, ahol 40 férfi nézett erotikus filmeket különféle feladatterhelés mellett, a magas és az alacsony SIS1 csoport között nem látszott különbség a válaszban (Janssen és mtsai 2002b). Louizos és munkatársai pszichogén erekciós zavar miatt kezelt férfiaknál a súlyosabban érintett csoportban magasabb SIS1-et és alacsonyabb SES-t találtak, de a skálák az egyéni kimenetelt alig jósolták.
+[modell] A kognitív interferencia modellje szerint (Barlow, 1986; ennek csak a címét ellenőriztem, ezért részleteit nem tulajdonítom neki) a szorongás a figyelmet az ingerekről a „vizsgázó” énre, a saját testi reakció ellenőrzésére tereli. A kör egyszerű: a kudarctól való félelem rontja a testi választ, és ez a következő alkalommal igazolja a félelmet.
 
 [magyarázat] Ezek a mintázatok jelzik, hogy a teljesítményszorongás gyakran jelen van a nehézségek mellett, de a skálapontszámból nem következik, mi fog történni, és a laboratóriumi helyzet sem azonos a valódi együttléttel.
 
@@ -71,19 +73,19 @@ Az utolsó gondolat azonnal könnyít, és épp ezért tartja magát. Közben me
 
 A SIS1 jellemzően új partnernél, hosszabb szünet után, korábbi kudarc emléke mellett, fáradtságnál, alkoholnál, vagy ha a partner elégedetlenségét érzékeled, lép előtérbe.
 
-[modell] A fenntartó kör három lépcsős. Először jön az előzetes aggodalom („és ha nem megy?”). Aztán a megfigyelő állás: a figyelem a saját testi reakcióra szűkül. Végül a következmény: ha a test valóban lassabban reagál, az „igazolja” a félelmet, és a következő alkalom még feszesebb lesz. Ez a kör a legtöbb helyzetben megszakítható, ha a figyelem a saját teljesítményről visszatér az érzetekre és a partnerre.
+[modell] A fenntartó kör három lépcsős. Először jön az előzetes aggodalom („és ha nem megy?”). Aztán a megfigyelő állás: a figyelem a saját testi reakcióra szűkül. Végül a következmény: ha a test valóban lassabban reagál, az „igazolja” a félelmet, és a következő alkalom még feszesebb lesz. Ez a kör sokaknál enyhíthető, ha a figyelem a saját teljesítményről visszatér az érzetekre és a partnerre.
 
-Bancroft és Janssen elméleti jóslata szerint a magas SIS1-es egyének inkább gyógyszeres, a magas SIS2-esek pszichológiai kezelésre válaszolnak. Ez elmélet, nem bizonyított iránymutatás; az egyéni terv az orvosé és a terapeutáé.
+[modell] Bancroft és Janssen (2000) elméleti jóslata szerint a magas SIS1-es egyének inkább gyógyszeres, a magas SIS2-esek inkább pszichológiai kezelésre válaszolnának. Ez elmélet, nem bizonyított iránymutatás; az egyéni terv az orvosé és a terapeutáé, és gyógyszert soha ne hagyj el vagy kezdj el önállóan.
 
 ## Életterületek
 
-**Párkapcsolat.** A partner reakciója kulcsfontosságú. Egy megértő válasz csökkenti, egy sértett vagy kritikus növeli a feszültséget. Gyakran a kimondatlanság fenntartja a kört.
+**Párkapcsolat.** A partner reakciója kulcsfontosságú. Egy megértő válasz csökkenti, egy sértett vagy kritikus növeli a feszültséget. Gyakran a kimondatlanság fenntartja a kört. A partnered szemszögéből is érdemes nézni: ő a visszahúzódást könnyen személyes elutasításnak olvashatja. Segíthet hibáztatás nélküli mondat: „Ez nem rólad szól, izgulok, és jól esne, ha lassan haladnánk.”
 
 **Új kapcsolat.** Az ismeretlen partner és az „első alkalom” nyomása kiélezi a teljesítményfélelmet.
 
 **Munka és stressz.** A kimerültség és a hajsza csökkenti a tartalékot, és a gátlás könnyebben lép be.
 
-**Testi egészség és szokások.** Alkohol, alvás, dohányzás, gyógyszerek és betegségek is hatnak. Ha a nehézség tartósan jelen van, orvosi kivizsgálás kell, mert nem biztos, hogy pusztán lelki oka van.
+**Testi egészség és szokások.** Alkohol, alvás, dohányzás, gyógyszerek és betegségek is hatnak. Ha a nehézség tartósan jelen van, orvosi kivizsgálás kell, mert nem biztos, hogy pusztán lelki oka van. Orvosi kivizsgálást indokolhat a szív- és érrendszeri vagy anyagcsere-betegség, a hormonális ok, az alváshiány, a rendszeres nagyobb alkoholfogyasztás és egyes gyógyszerek mellékhatása is. Gyógyszert ne hagyj el önállóan: a mellékhatásról az orvossal beszélj.
 
 ## Erősségek és vakfoltok
 
@@ -109,13 +111,13 @@ A három tartomány csak a felület olvasási segítsége, az átlagból számol
 
 **Közepes átlag.** Egy-egy helyzetben, például új partnerrel, fáradtan vagy feszültség alatt előbukkan, de nem határoz meg mindent. A leggyakoribb sáv, és teljesen természetes.
 
-**Magasabb átlag.** A „mi lesz, ha nem megy” gondolat gyakran fékez. Ez nem akarat kérdése és nem a férfiasság hiánya, hanem egy érzékeny hajlam, amely gyakorlással, nyíltabb beszélgetéssel és szükség esetén szakember segítségével jól kezelhető. Ha az aggodalom hosszan tart és elkerülésbe vezet, érdemes szakemberhez fordulni.
+**Magasabb átlag.** A „mi lesz, ha nem megy” gondolat gyakran fékez. Ez nem akarat kérdése és nem a férfiasság hiánya, hanem egy érzékeny hajlam, amely sokaknál gyakorlással, nyíltabb beszélgetéssel és szükség esetén szakember segítségével enyhíthető. Ha az aggodalom hosszan tart és elkerülésbe vezet, érdemes szakemberhez fordulni.
 
 Nézd meg együtt a SES és a SIS2 értékével is: a magasabb SIS1 mellé alacsonyabb SES is társulhat, ami más kiindulást jelent, mint a magas SIS1 erős izgalmi hajlammal.
 
 ## A három skála együtt (SES, SIS1, SIS2)
 
-A kérdőív három külön értéket ad. A SES a beindulás könnyűségét, a SIS1 a kudarcfélelemből jövő fékezést, a SIS2 a külső kockázatoktól való visszahúzódást írja le. Nem lehet őket egy számmá összegezni: a SIS1 jelentése attól is függ, mekkora a beindulási hajlamod, és mennyire érzékenyen reagálsz a külső körülményekre.
+A kérdőív három külön értéket ad. A SES a beindulás könnyűségét, a SIS1 a kudarcfélelemből jövő fékezést, a SIS2 a külső kockázatoktól való visszahúzódást írja le. Nem lehet őket egy számmá összegezni: a SIS1 jelentése attól is függ, mekkora a beindulási hajlamod, és mennyire érzékenyen reagálsz a külső körülményekre. Néhány óvatos olvasat: magas SES és alacsony SIS1 mellett a beindulás könnyű, a fék ritka; magas SES és magas SIS1 mellett erős a vágy, de a kudarcfélelem is, ez feszültséget adhat; alacsony SES és magas SIS1 mellett a beindulás is nehezebb, és a félelem is erős, itt a lassú, nyomásmentes közelség segít leginkább. Ezek leíró példák, nem prognózisok.
 
 ## Esetek
 
@@ -123,7 +125,7 @@ Bence, Gábor és Zoltán költött szereplők, valós személyekről nem szóln
 
 ### Bence, 24 éves, egyetemista
 
-Bence egy kudarcos első alkalom óta fél, hogy megismétlődik. Új lánynál már az együttlét előtt szorong, és inkább kitalál egy kifogást.
+Bence egy kudarcos első alkalom óta fél, hogy megismétlődik. Új partnernél már az együttlét előtt szorong, és inkább kitalál egy kifogást.
 
 [példa] Bencénél a teljesítményfélelem és a kerülés tartja fenn a kört. Az elsőre emlékezés az elvárást emelte.
 
@@ -131,7 +133,7 @@ Bence egy kudarcos első alkalom óta fél, hogy megismétlődik. Új lánynál 
 > „Hogy jól éreznénk magunkat.”
 > „Mondd el neki, hogy izgulsz.”
 
-Bence a következő alkalommal őszintén mondja meg, hogy ideges. A lány megnyugtatja, és lassabban haladnak.
+Bence a következő alkalommal őszintén megmondja, hogy ideges. A partnere megnyugtatja, és lassabban haladnak.
 
 Mi látszik ebből? Az őszinteség levett a vállairól egy terhet, a lassabb tempó pedig teret adott.
 
@@ -139,14 +141,14 @@ Mi látszik ebből? Az őszinteség levett a vállairól egy terhet, a lassabb t
 
 ### Gábor, 39 éves, értékesítési vezető
 
-Gábor stresszes időszakban egyre ritkábban kezdeményez. Úgy érzi, a felesége csalódik. A férfi csendben marad, a feszültség nő.
+Gábor stresszes időszakban egyre ritkábban kezdeményez. Úgy érzi, a partnere csalódik. Gábor csendben marad, a feszültség nő.
 
 [példa] Gábornál a munkahelyi kimerültség és a teljesítménygondolat összekapcsolódik. Az elkerülés a kapcsolati távolságot is növeli.
 
 > „Nem a te hibád, nekem van nehéz időszakom.”
 > „Szeretném, ha nem kellene bizonyítanod, csak együtt lennénk.”
 
-Gábor és a felesége megegyeznek, hogy egy hétig nincs „cél”, csak közelség. Gábor közben háziorvoshoz is elmegy egy általános kivizsgálásra.
+Gábor és a partnere megegyeznek, hogy egy hétig nincs „cél”, csak közelség. Gábor közben háziorvoshoz is elmegy egy általános kivizsgálásra.
 
 Mi látszik ebből? A teljesítménynyomás oldódása és a testi ellenőrzés együtt segített.
 
@@ -161,7 +163,7 @@ Zoltán az utóbbi években lassabban reagál. Szégyelli, nem beszél róla, é
 > „Régóta zavar, de nem mertem szóba hozni.”
 > „Sokan érkeznek ezzel, és van mit tenni.”
 
-Az orvos kivizsgálja, és szexuálterapeutát is javasol. Zoltán a feleségével együtt elmegy az első alkalomra.
+Az orvos kivizsgálja, és szükség esetén szakembert is ajánl. Zoltán a párjával együtt elmegy az első alkalomra.
 
 Mi látszik ebből? Már az első beszélgetés csökkentette a magányt.
 

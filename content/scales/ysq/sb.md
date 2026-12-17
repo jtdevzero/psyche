@@ -5,7 +5,7 @@ instrument: ysq
 tier: A
 status: mintafejezet
 review: nincs
-sources: [schema, origins81, bruysters2023, ryan2026, zeng2026, tariq2021]
+sources: [origins81, bruysters2023, ryan2026, zeng2026, tariq2021]
 related: [ysq.ei, ysq.ss, ysq.di, ysq.em]
 updated: 2026-12-14
 ---
@@ -18,13 +18,13 @@ updated: 2026-12-14
 
 Az eredmény azt jelzi, mennyire van jelen benned az a belső tiltás, hogy a „nem” kimondható. Nem azt méri, milyen kedves vagy; az engedékenység önmagában erény lehet, és csak ott válik sémává, ahol már nem érzed szabadnak a döntést.
 
-[magyarázat] Az elfojtott igény és harag nem tűnik el: gyakran fáradtságban, testi panaszokban, váratlan kitörésben vagy csendes visszavonulásban bukkan fel.
+[modell] A modell szerint az elfojtott igény és harag nem biztos, hogy eltűnik: előfordul, hogy fáradtságban, váratlan kitörésben vagy csendes visszavonulásban bukkan fel. Ez feltevés, nem mindenkire érvényes szabály.
 
 [kérdés] Melyik kapcsolatban mondasz leggyakrabban igent, amikor nemet gondolsz, és mitől félsz, ha kimondanád?
 
 ## Mit mér a skála, és mit nem {d}
 
-A tételek arra rákérdeznek, mennyire mások akarata dönt a napjaidról, ellent mersz-e mondani, és a békéért mennyit adsz fel az óhajaidból vagy a dühödből. Az eredmény a hatfokú válaszok átlaga. Elméleti kerete Young sématerápiája; a magyar szöveg helyi fordítás, az eredeti tételekkel nem vetettük össze soronként.
+A tételek arra rákérdeznek, mennyire mások akarata dönt a napjaidról, ellent mersz-e mondani, és a békéért mennyit adsz fel az óhajaidból vagy a dühödből. A szakasz tíz tételből áll, az eredmény a hatfokú válaszok átlaga. Elméleti kerete Young sématerápiája; a magyar szöveg helyi fordítás, az eredeti tételekkel soronként nem vetették össze.
 
 Ez nem függő személyiségzavar-szűrő, és nem is annak mérése, hogy bántalmaznak-e. Nem derül ki belőle, hogy a környezeted tényleg nyomasztó-e, és nem minősíti az alkalmazkodó természetedet. A belső tapasztalatot rögzíti, amely egy valóban kemény kapcsolatban átmenetileg meg is emelkedhet, anélkül hogy ez állandó vonásod lenne.
 
@@ -46,7 +46,9 @@ Hogy ez a minta honnan jött, a pontszám nem mondja meg. Alább több lehetség
 
 [kutatás] Egy 2026-os, háromszintű metaanalízis 36 vizsgálat (192 hatásméret, összesen 29 815 gyermek és serdülő) adataiból azt találta, hogy a szülői pszichológiai kontroll és a szociális szorongás pozitívan függ össze. Az összefüggés erősebb volt az anyai kontrollnál, és a hatást a kultúra, a kontroll típusa és a közlés éve is módosította: a szeretet visszavonása és a tekintély érvényesítése erősebben járt együtt a szorongással, mint a bűntudatkeltés. Ugyanez a kutatás szerint az összefüggés az idők során erősödni látszik. Ez korrelációs adat, és nem jelenti, hogy a szülői kontroll okozza a szorongást.
 
-[magyarázat] Egy másik 2026-os, 231 vizsgálatot összegző metaanalízis az intruzív nevelés (pszichológiai kontroll, túlvédés, „helikopter” szülőség, az önállóság támogatásának hiánya) és a fiatalok belső tüneteinek összefüggését találta pozitívnak (r = 0,24). A pszichológiai kontrollal erősebb volt, mint a helikopter-szülőséggel. A nagy heterogenitás miatt az eredmény egyéni esetekre nem alkalmazható.
+[kutatás] Egy másik 2026-os, 231 vizsgálatot összegző metaanalízis az intruzív nevelés (pszichológiai kontroll, túlvédés, „helikopter” szülőség, az önállóság támogatásának hiánya) és a fiatalok belső tüneteinek összefüggését találta pozitívnak (r = 0,24). A pszichológiai kontrollal erősebb volt, mint a helikopter-szülőséggel. A nagy heterogenitás miatt az eredmény egyéni esetekre nem alkalmazható.
+
+[kutatás] Egy 2021-es áttekintés és metaanalízis (Pilkington és mtsai, 33 vizsgálat) a gyermekkori nehéz élmények és a sémák kapcsolatát összegezte: az érzelmi elhanyagolással a sémák kis és nagy, az érzelmi bántalmazással kis és közepes, a fizikai elhanyagolással, fizikai és szexuális bántalmazással kis összefüggést mutattak. Ez a nagy áttekintés nem a Leigázottságra külön vonatkozik, és a 33 vizsgálatból csak egy volt hosszmetszeti, tehát az összefüggés nem bizonyít okságot.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -62,7 +64,7 @@ A belső konfliktus abban áll, hogy az alkalmazkodás békét hoz, az elfojtott
 
 ## Hogyan néz ki az elfojtott akarat a testben
 
-Az állandó alkalmazkodás testi nyomot hagyhat: fáradtság, fej- és hátfájás, gyomorfeszülés, összeszorított állkapocs, alvászavar. Sokan úgy érzik, hogy a testük „nemet mond” helyettük: kimerülnek, megbetegszenek, vagy nem tudnak elmenni egy eseményre.
+[modell] Az állandó feszültség és alkalmazkodás kapcsolatba hozható testi tünetekkel: fáradtság, fej- és hátfájás, gyomorfeszülés, összeszorított állkapocs, alvászavar. Ez lehetséges összefüggés, nem bizonyított ok: ugyanezeknek a panaszoknak számos testi és lelki oka lehet. Előfordul, hogy valaki úgy érzi, a teste „nemet mond” helyette: kimerül, megbetegszik, vagy nem tud elmenni egy eseményre.
 
 Ha a panasz hosszan tart vagy erős, először orvos nézze meg: a lelki magyarázat mellett a testi ok még nincs kizárva.
 
@@ -84,7 +86,7 @@ A „nem akarok problémát okozni” különösen jellemző: a kapcsolat béké
 
 Leginkább akkor lép működésbe, ha valaki határozottan kér vagy követel valamit, ha tekintélyszemély (főnök, szülő, orvos) van jelen, ha a másik haragos, ingerült vagy sértődött, és ha a döntésed következménye a kapcsolat elvesztése is lehet. Fáradtságban és nyomás alatt erősebb.
 
-[modell] A sémára háromféle válaszmód ismert.
+[modell] A sématerápia modellje háromféle válaszmódot különít el; ez elméleti keret, nem mérési eredmény.
 
 **Behódolás.** Átengeded a döntést, és követed a másik akaratát. Kívülről együttműködőnek látszol, belül viszont fokozódik a feszültség.
 
@@ -128,11 +130,15 @@ A fenntartó kör: az alkalmazkodás békét ad, de felgyűlik az elfojtott igé
 
 **Bántalmazó kapcsolat.** Ha a másik megfélemlít, fenyeget vagy erőszakos, az engedés biztonsági stratégia, nem séma. Ilyenkor szakmai és biztonsági segítség kell, és a változtatás előtt a biztonságod az első.
 
+[modell] **Megfelelő Behódoló mód és Dühös gyermek mód.** A sématerápia módmodelljében a Megfelelő Behódoló mód az a belső állapot, amelyben a leigázottság sémája szerint viselkedsz: engedsz, hallgatsz, igazodsz. A Dühös gyermek mód a lenyelt harag és az el nem ismert igény oldala, amely időnként váratlanul tör elő. A kettő gyakran váltakozik: hosszú engedés után kitörés, aztán bűntudat és újabb engedés. Ez elméleti leírás, nem a kérdőív eredménye.
+
 **Depresszió vagy szorongás.** Ha a kedvetlenség, az érdektelenség vagy a szorongás hetek óta tart, az kezelhető állapot jele is lehet; ilyenkor szakember véleménye segít.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az eredményt a tételek átlaga adja (1–6). Hogy hol húzódnak a sávok, azt a felület döntötte el; ez nem külső mérce.
+Az eredményt a tételek átlaga adja (1–6). A sávhatárokat a felület helyi megállapodásként használja; ez nem külső mérce.
+
+A felület az átlag mellett kiegészítő mutatót is számol: az 5–6-os válaszok számát és arányát a szakasz tíz tételéből. Ez nem határérték és nem diagnózis; azt mutatja, hány tételnél jelölted a „nagyon jellemző” végpont közeli értékeket. Ha például tízből hét tételnél adtál 5-öst vagy 6-ost, az más kép, mint ha ugyanazt az átlagot két nagyon magas és nyolc közepes válasz adja.
 
 **Alacsony.** Többnyire ki tudod mondani, mit szeretnél, és el tudod viselni az ellenkezést. Ez nem jelenti, hogy sosem alkalmazkodsz: a választás a tiéd.
 
@@ -156,11 +162,13 @@ A „nem” kimondása nem egyetlen lépés. Fokozatokban gyakorolható, kicsi t
 
 **Az ötödik fokozat: a nem fenntartása.** A másik újra kérhet, nyomást gyakorolhat. Ilyenkor a „értem, de a döntésem ugyanaz” mondat elég.
 
-Az egyes fokozatok után a bűntudat természetes, és nem jelzi, hogy rosszat tettél. Az idő előrehaladtával, ismétléssel enyhül.
+Az egyes fokozatok után a bűntudat természetes, és nem jelzi, hogy rosszat tettél. Sokaknál az idővel, ismétléssel enyhül.
 
 ## Harag és igény: a rejtett üzenet
 
-A leigázottság egyik legnehezebb része az elfojtott harag. Sokan úgy tartják, hogy a harag veszélyes vagy rossz. Valójában információ: valami fontos számodra sérült. A haragot nem kell kiabálással kifejezni; sokszor egy nyugodt, világos mondat is elég.
+A leigázottság egyik legnehezebb része az elfojtott harag. Sokan úgy tartják, hogy a harag veszélyes vagy rossz.
+
+[modell] Egy lehetséges értelmezés szerint a harag információ: valami fontos számodra sérült. A haragot nem kell kiabálással kifejezni; sokszor egy nyugodt, világos mondat is elég.
 
 **A harag mögötti igény.** Mi volt fontos, amit nem kaptál meg? Tisztelet, idő, pihenés, beleszólás, elismerés? Ha ezt megnevezed, a harag kevésbé tölti el a testedet.
 
@@ -180,21 +188,21 @@ A változás ritkán csak belső munka: a környezet is hozzászokott a régi mi
 
 **Számíts hullámzásra.** Lesz nap, amikor ismét automatikusan igent mondasz. Ez nem kudarc, hanem a minta megszokott húzása; a következő helyzetben újra próbálkozhatsz.
 
-**Védd a biztonságodat.** Ha a másik a határhúzásra fenyegetéssel vagy erőszakkal reagál, ne egyedül birkózz meg a helyzettel. Ilyenkor a bizalmas személy, szakember vagy segélyvonal segítsége fontosabb, mint a minta megváltoztatása.
+**Védd a biztonságodat.** Ha a másik a határhúzásra fenyegetéssel vagy erőszakkal reagál, ne egyedül birkózz meg a helyzettel. Ilyenkor a bizalmas személy, szakember vagy segélyvonal segítsége fontosabb, mint a minta megváltoztatása. Lelki támaszért a Lelki Elsősegély Telefonszolgálat (116-123) hívható, közvetlen veszélyben a 112.
 
-**Mikor érdemes szakembert keresni?** Ha az alkalmazkodás tartós szorongással, kedvetlenséggel, alvászavarral vagy a saját igények teljes elvesztésével jár, érdemes pszichológussal vagy sématerápiában jártas szakemberrel beszélni. A beszélgetés nem azt jelenti, hogy „baj van veled”: a minta ismerős, jól kutatott, és kis lépésekben, biztonságos keretben változtatható. A terápiás kapcsolat maga is gyakorlóterep: itt először kipróbálhatod, hogy kimondhatsz egy eltérő véleményt, és a kapcsolat megmarad.
+**Mikor érdemes szakembert keresni?** Ha az alkalmazkodás tartós szorongással, kedvetlenséggel, alvászavarral vagy a saját igények teljes elvesztésével jár, érdemes pszichológussal vagy sématerápiában jártas szakemberrel beszélni. A beszélgetés nem azt jelenti, hogy „baj van veled”: a minta ismerős, és sok ember számára kis lépésekben, biztonságos keretben változtatható. A terápiás kapcsolat maga is gyakorlóterep: itt először kipróbálhatod, hogy kimondhatsz egy eltérő véleményt, és a kapcsolat megmarad.
 
 **Mi számít kis lépésnek?** Egy étteremválasztás, egy rövid „most nem érek rá”, egy kimondott „ez nekem nem tetszik”. A kis lépések azért fontosak, mert ezekből szerzel olyan tapasztalatot, amely a félelem jóslatát felülírhatja.
 
 ## Esetek
 
-Nóra, Gábor és Ilka kitalált emberek, nincs mögöttük valódi személy. Három elképzelhető ív a sok közül; a tiéd egészen másképp is alakulhat.
+Nóra, Károly, Ilka és Bianka kitalált emberek, nincs mögöttük valódi személy. Négy elképzelhető ív a sok közül; a tiéd egészen másképp is alakulhat.
 
 ### Nóra, 33 éves, adminisztrátor
 
-Nóra a főnökénél nem tud nemet mondani. Rendszeresen túlórázik, mert „nincs más, aki megcsinálja”. A hétvégi programját is lemondja, ha a főnök üzenetet küld. A barátai szerint olyan, mintha mindig a főnök telefonját figyelné. Nóra közben egyre fáradtabb, és egyre többször van migrénes.
+Nóra a főnökénél nem tud nemet mondani. Rendszeresen túlórázik, mert „nincs más, aki megcsinálja”. A hétvégi programját is lemondja, ha a főnök üzenetet küld. A barátai szerint olyan, mintha mindig a főnök telefonját figyelné. Nóra közben egyre fáradtabb, és egyre többször fáj a feje.
 
-[példa] Nórában a séma a másik igényét helyezi előtérbe. A fejfájás és a fáradtság rejtett jelzés, hogy a rendszer túlterhelt.
+[példa] Nórában a séma a másik igényét helyezi előtérbe. A fejfájás és a fáradtság egyik lehetséges összefüggése a tartós túlterheltség lehet, de ezt orvosnak is érdemes megnéznie, mert más oka is lehet.
 
 Egy barátnője megkérdezi:
 
@@ -208,11 +216,11 @@ Mit érdemes megfigyelni? A félelem előzte meg a tapasztalatot. A kis, udvaria
 
 [kérdés] Mit gondolsz, mi történne valójában, ha a legkisebb kérést visszautasítanád, és honnan tudod?
 
-### Gábor, 40 éves, szakács
+### Károly, 40 éves, szakács
 
-Gábor a párjával él, aki határozott és szervező típus. A lakberendezést, a nyaralást és a pénzügyeket is a párja dönti el, Gábor pedig mindig rábólint. Néha egy-egy váratlan, éles megjegyzést tesz, amit aztán meg is bán. A párja azt mondja, Gábor „kiszámíthatatlan”, Gábor viszont úgy érzi, hogy „sosem kérdezik meg”.
+Károly a párjával él, aki határozott és szervező típus. A lakberendezést, a nyaralást és a pénzügyeket is a párja dönti el, Károly pedig mindig rábólint. Néha egy-egy váratlan, éles megjegyzést tesz, amit aztán meg is bán. A párja azt mondja, Károly „kiszámíthatatlan”, Károly viszont úgy érzi, hogy „sosem kérdezik meg”.
 
-[példa] Gábor a döntés átadásával kerüli a konfliktust, a felgyülemlett harag viszont alkalmanként váratlanul tör ki. A párja a kitörést látja, a mögötte lévő hallgatást nem.
+[példa] Károly a döntés átadásával kerüli a konfliktust, a felgyülemlett harag viszont alkalmanként váratlanul tör ki. A párja a kitörést látja, a mögötte lévő hallgatást nem.
 
 A párja egy beszélgetés közben azt mondja:
 
@@ -220,7 +228,7 @@ A párja egy beszélgetés közben azt mondja:
 > „Nem tudom. Nem szoktam.”
 > „Próbáld meg egy kis dologban. Például, hova menjünk vacsorázni.”
 
-Gábor azt mondja: „Inkább a kis étterem a sarkon.” A párja elmosolyodik, és oda mennek. Gábor megdöbben, milyen könnyű volt. Egy hónapig így gyakorol: minden héten egy dologban ő dönt.
+Károly azt mondja: „Inkább a kis étterem a sarkon.” A párja elmosolyodik, és oda mennek. Károly megdöbben, milyen könnyű volt. Egy hónapig így gyakorol: minden héten egy dologban ő dönt.
 
 Mit érdemes megfigyelni? A páros közös szándéka és a kis tét tette lehetővé a gyakorlást. A kapcsolat nem veszélyeztetett, ha a másik fél nyitott.
 
@@ -230,7 +238,7 @@ Mit érdemes megfigyelni? A páros közös szándéka és a kis tét tette lehet
 
 Ilka a férjével élt negyven évig. A férje elhunyt, és Ilka most a lányai tanácsait követi minden kérdésben: hova költözzön, mit vegyen, mikor utazzon. Sok mindent szeretne, de nem tudja megmondani, mit. Néha azon kapja magát, hogy a lánya mondatait ismétli.
 
-[példa] Ilkánál a séma az egész életét átszőtte, ezért a saját akarat megtalálása nehéz. A gyász tovább bonyolítja: a támasz elveszett, és az új irányt senki nem adja meg.
+[példa] Ilkánál úgy tűnik, hogy a minta az élete nagy részében jelen volt, ezért a saját akarat megtalálása nehéz. A gyász tovább bonyolítja: a támasz elveszett, és az új irányt senki nem adja meg.
 
 A gyászcsoport vezetője egy alkalommal megkérdezi:
 
@@ -244,7 +252,19 @@ Figyeld meg: Ilkánál a saját akarat nem nagy elhatározással, hanem apró j�
 
 [kérdés] Mi az, ami az elmúlt héten kifejezetten jólesett, és ezt kinek mondtad el?
 
-**Mit mutat a három történet együtt?** Nóra félelemből, Gábor békevágyból, Ilka beidegződésből hagyta magát. Egyiküknél sem hősies kiállás hozta a változást, hanem egy apró, hangosan kimondott "ezt szeretném", és mindegyikük mellett akadt valaki, aki végighallgatta.
+### Bianka, 36 éves, anya és barát
+
+Bianka a barátnőjének sosem mond nemet: ha az átkéri magához a gyerekeit, amikor Biankának dolga lenne, igent mond. A saját anyjával is így van: vasárnap ebédre megy, pedig szívesebben pihenne. A gyereke óvodai csoportjában a szülői tanács mindig rá bízza a szervezést.
+
+[példa] Bianka esetében a minta nem a munkahelyén vagy a párkapcsolatában, hanem a barátságban és a szülői közegben jelenik meg. Egyik lehetséges olvasat, hogy a „jó barát” és a „jó anya” szerep nála az engedést jelenti.
+
+Egy ismerőse egyszer megjegyzi: „Te mindenkinek segítesz, de neked ki segít?” Bianka elgondolkodik, és a következő héten először mondja azt a barátnőjének: „Most nem tudom vállalni, de pénteken szívesen.” A barátnő nem sértődik meg, csak megkérdezi, mikor lenne jó.
+
+Mit érdemes megfigyelni? A félelem a barátság elvesztésétől volt, de a barátság a kis nemet is elbírta.
+
+[kérdés] Melyik baráti vagy családi kérésnél mondanál leginkább igent, pedig nemet gondolsz?
+
+**Mit mutat a négy történet együtt?** Nóra félelemből, Károly békevágyból, Ilka megszokásból, Bianka a „jó barát” szerep miatt alkalmazkodott. Egyiküknél sem hősies kiállás hozta a változást, hanem egy apró, hangosan kimondott "ezt szeretném", és mindegyikük mellett akadt valaki, aki végighallgatta.
 
 ## Kommunikációs példák
 
@@ -294,6 +314,6 @@ Idézz fel egy helyzetet, amelyben csendben dühös voltál. Írd le, mi volt fo
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet négy áttekintésre épül: a túlvédő nevelés és a korai sémák kapcsolatáról (16 cikk), az intruzív nevelés és a fiatalok tüneteinek összefüggéséről (231 vizsgálat), a szülői pszichológiai kontroll és a szociális szorongás kapcsolatáról (36 vizsgálat) és a korai sémák és a depresszió összefüggéséről (24 vizsgálat). Mindegyik csoportszintű, nagyrészt keresztmetszeti vagy visszaemlékezésen alapuló adat, és az okok irányát nem döntik el.
+[kutatás] A fejezet öt áttekintésre épül: a gyermekkori nehéz élmények és a sémák kapcsolatáról (33 vizsgálat), a túlvédő nevelés és a korai sémák kapcsolatáról (16 cikk), az intruzív nevelés és a fiatalok tüneteinek összefüggéséről (231 vizsgálat), a szülői pszichológiai kontroll és a szociális szorongás kapcsolatáról (36 vizsgálat) és a korai sémák és a depresszió összefüggéséről (24 vizsgálat). Mindegyik csoportszintű, nagyrészt keresztmetszeti vagy visszaemlékezésen alapuló adat, és az okok irányát nem döntik el.
 
 A fejezetet szakember még nem olvasta át, és nem eszköz diagnózishoz. Ha a félelem megbénít, ha valaki bánt vagy fenyeget, vagy a visszafojtott érzések mellé reménytelenség és önsértő gondolat társul, fordulj háziorvoshoz, pszichológushoz vagy egy bizalmas emberhez. A Lelki Elsősegély Telefonszolgálat 116-123 éjjel-nappal elérhető; azonnali veszélyben hívd a 112-t.

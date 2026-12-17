@@ -39,6 +39,12 @@ Aus dem Ergebnis geht nicht hervor, was dieses Bedürfnis in dir geformt hat. Wi
 
 [modell] Der dritte ist das Temperament: Manche Menschen ertragen die Missbilligung anderer schwerer. Der vierte ist ein späteres Erlebnis: eine Scham, ein Ausschluss oder auch ein gut funktionierender Arbeitsplatz mit klaren Regeln.
 
+## Alter, Kultur und Konformität
+
+[modell] Die Rangfolge der Werte kann sich je nach Kultur und Lebensabschnitt unterscheiden, deshalb lohnt es sich, deinen eigenen Wert auch auf dein Umfeld (Familie, Arbeitsplatz, Land, Alter) zu beziehen. Die Übersicht von Sagiv und Schwartz (2022) behandelt die kulturübergreifende Struktur sowie Ursprung, Stabilität oder Wandel von Wertprioritäten im Zeitverlauf. Der Abstract nennt nicht, was speziell für Konformität gilt, daher wird hier kein konkreter Alters- oder Kulturunterschied behauptet. Der Wert ist an deine eigene Wertrangfolge angepasst (am Mittel der 21 Items zentriert), er zeigt also, wo die Konformität unter deinen Werten steht, nicht, wie regelkonform du im Vergleich zu anderen bist.
+
+[kérdés] In welchem Umfeld wirkt Regeltreue selbstverständlich, und in welchem fällt sie auf?
+
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
 Hinter Konformität steht oft das Bedürfnis dazuzugehören und geachtet zu werden: Wenn ich die Regeln einhalte, kann ich mir meines Platzes sicher sein. Wenn dieses Bedürfnis früher bedroht war, kann die Anpassung zu einer Schutzhaltung geworden sein.
@@ -48,6 +54,8 @@ Der innere Streit lautet meist so: „Wie sehr bin ich ich selbst, und wie viel 
 ## Wie sich die Stimme im Körper und in der Sprache anhört
 
 Die Sprache der Konformität ist die der Pflicht und der Richtigkeit: „so gehört sich das“, „das kann ich nicht tun“, „was würden die sagen“. Im Körper: eine zurückhaltende Haltung, mäßige Lautstärke, den eigenen Platz im Raum finden. Wird die Stimme angespannt, werden die Sätze starr: „man darf nicht“, „immer“.
+
+[modell] Das ist keine Beschreibung des Körpers, nur ein mögliches Bild: Bei jemandem, der Konformität betont, kann es sein, dass die Sätze mit mäßiger Lautstärke und vorsichtiger Formulierung kommen; körperliche Zeichen unterscheiden sich von Mensch zu Mensch stark, und daraus lässt sich nichts ableiten. Wenn die Stimme angespannt wird, werden die Sätze starr: „man darf nicht“, „immer“.
 
 ## Typische automatische Gedanken
 
@@ -84,6 +92,8 @@ Der wiederkehrende Kreislauf: Anpassung wird wohlwollend aufgenommen, also setzt
 [kutatás] Watanabe und Kolleg:innen (2020) untersuchten bei japanischen und amerikanischen Erwachsenen den Zusammenhang zwischen Werten in der Jugend und heutigem Wohlbefinden, und in der amerikanischen Stichprobe ging ein Wert der Art „vermeiden, Ärger zu verursachen“ mit schwächerer psychischer Gesundheit einher. Es sind Querschnittsdaten aus einem Fragebogen, und die Items sind nicht die des PVQ, lies es also mit Vorsicht.
 
 ## Abgrenzung
+
+**Konformität und gefährliche Anpassung.** Regeltreue wird dort gefährlich, wo Gruppendruck oder ein missbräuchliches Umfeld das Sagen hat: Wenn hinter „alle machen es so“ Einschüchterung, Zwang, Demütigung oder das Verletzen anderer steht, ist Regelbefolgung keine Tugend. Wenn du dich in einer Beziehung, Gruppe oder am Arbeitsplatz anpasst, weil du die Folgen fürchtest, ist das nicht der vom PVQ gemessene Wert, sondern eine Sicherheitsfrage. Wende dich an eine vertraute Person oder an eine Fachperson; bei unmittelbarer Gefahr ruf die 112 an, in einer emotionalen Krise die 116-123.
 
 **Konformität und Tradition.** Tradition bewahrt die alten Bräuche einer Kultur und einer Familie; Konformität richtet sich nach den Erwartungen des gegenwärtigen Umfelds.
 

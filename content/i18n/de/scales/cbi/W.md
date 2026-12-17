@@ -11,15 +11,15 @@ title: Arbeitsbezogene Erschöpfung (Burnout)
 
 [magyarázat] Zusammen mit der Subskala zur persönlichen Erschöpfung gelesen, zeigt sich, ob sich die Erschöpfung auf dein ganzes Leben erstreckt oder vor allem an der Arbeit haftet. Beides verlangt Unterschiedliches: Bei dem einen lohnt sich der Blick auf das Arbeitsumfeld, bei dem anderen auf den Rhythmus deines ganzen Lebens.
 
-Wenn der Druck nur unter der Woche da ist, deutet das darauf hin, dass die Situation bei der Arbeit der Hauptfaktor ist.
+[magyarázat] Wenn der Druck nur an Werktagen auftritt, kann das darauf hindeuten, dass die Situation am Arbeitsplatz der Hauptfaktor ist.
 
-[kérdés] Wenn das Wochenende vorbeigeht, hängt deine Anspannung dann mit der Arbeit zusammen oder mit etwas anderem?
+[kérdés] Wenn dir am Sonntagabend der Magen zugeschnürt ist: Hängt das mit der Arbeit zusammen oder mit etwas anderem?
 
 ## Was die Skala misst und was nicht {d}
 
 Die sieben Aussagen: ob deine Arbeit emotional erschöpfend ist, ob du dich durch sie ausgebrannt fühlst, ob sie dich frustriert, ob du am Ende des Arbeitstags zermürbt bist, ob du morgens erschöpft bist, wenn du an den nächsten Arbeitstag denkst, ob jede Arbeitsstunde anstrengend ist und ob in deiner Freizeit noch Energie für Familie und Freunde bleibt. Die letzte ist umgekehrt gepolt, also gibt viel Energie einen niedrigen Wert. Die ersten drei Aussagen fragen nach dem Ausmaß (in sehr geringem Maß – in sehr hohem Maß), die übrigen nach der Häufigkeit.
 
-Die Subskala wurde von den Forschenden der dänischen PUMA-Studie entwickelt (Borritz u. a., 2006), an 2391 Menschen, die im Bereich der Humandienstleistungen arbeiten. „Arbeit" ist hier weit zu verstehen: Auch selbstständige Tätigkeit, Lernen oder deine Haupttätigkeit zählen dazu. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, und die Bereichsgrenzen um 50 und 75 sind eine lokale Übereinkunft.
+Das CBI wurde von Kristensen et al. (2005) beschrieben und in der dänischen PUMA-Studie an 2391 Menschen im Humandienstleistungssektor eingesetzt (Borritz et al., 2006). „Arbeit" ist hier weit gefasst: Auch unternehmerische Tätigkeit, Studium oder deine Haupttätigkeit zählen dazu. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, und die Bandgrenzen um 50 und 75 sind eine lokale Vereinbarung.
 
 Diese Skala sagt nicht, ob du wegen deiner Arbeit oder aus einem anderen Grund müde bist, sondern nur, dass du es der Arbeit zuschreibst. Sie ist keine Diagnose und ersetzt keine arbeitsmedizinische oder ärztliche Untersuchung.
 
@@ -29,7 +29,7 @@ Diese Skala sagt nicht, ob du wegen deiner Arbeit oder aus einem anderen Grund m
 
 [kutatás] Nach der Untersuchung von Demerouti u. a. (2001) mit 374 Personen in drei Berufsgruppen hingen Arbeitsanforderungen vor allem mit Erschöpfung zusammen und fehlende Ressourcen mit innerem Rückzug (Disengagement), und dieses Muster war in den Humandienstleistungen, in der Industrie und im Transportwesen ähnlich.
 
-[kutatás] In der PUMA-Erhebung (Borritz u. a., 2006) erreichte die arbeitsbezogene Erschöpfung die höchsten Werte bei Hebammen und Pflegekräften in der häuslichen Pflege und war bei Führungskräften und Büroassistent:innen niedrig. Wer im obersten Viertel lag, meldete durchschnittlich 13,9 Krankheitstage, wer im untersten lag, 6,0.
+[kutatás] In der PUMA-Erhebung (Borritz et al., 2006) zeigten Hebammen und häusliche Pflegekräfte sowohl bei arbeitsbezogenem als auch bei klientenbezogenem Burnout hohe Werte, Führungskräfte und Büroassistenten bei beiden niedrige. Das arbeitsbezogene Burnout hing am stärksten mit der Arbeitszufriedenheit (r = −0,51) und den quantitativen Anforderungen (r = 0,48) zusammen. Wer im obersten Viertel des arbeitsbezogenen Burnouts lag, war durchschnittlich 13,9 Tage krankgeschrieben, wer im untersten Viertel lag, 6,0 Tage.
 
 [magyarázat] Die Ergebnisse sind Gruppendurchschnitte. Sie handeln nicht von deinem Arbeitsplatz, zeigen aber, dass Erschöpfung mit der Art und Organisation der Arbeit zusammenhängen kann.
 
@@ -39,13 +39,13 @@ Aus dem Fragebogen geht die Ursache nicht hervor, und mehrere Faktoren können z
 
 [modell] Mögliche Wege: anhaltende Überlastung und Termindruck; unberechenbare Dienstpläne, Nacht- und Schichtarbeit; Rollenkonflikt; wenig Eigenständigkeit; als ungerecht empfundene Anerkennung; emotionale Arbeit (Kundschaft, Patient:innen, Schüler:innen); das Verschwimmen der Grenze zwischen Freizeit und Arbeit; fehlende Unterstützung am Arbeitsplatz. Auch individuelle Faktoren können eine Rolle spielen: Du kannst schwer Nein sagen, bist Perfektionistin oder Perfektionist, oder die Lasten zu Hause lassen dir keine Reserve.
 
-[kutatás] Montgomery u. a. (2021) fanden bei 928 amerikanischen Pflegekräften, dass die innere Zuverlässigkeit der Subskala zur arbeitsbezogenen Erschöpfung 0,89 betrug und das Maß mäßig bis stark mit dem Arbeitsumfeld, der Arbeitszufriedenheit und der Kündigungsabsicht zusammenhing, in der erwarteten Richtung.
+[kutatás] Montgomery et al. (2021) fanden bei 928 Pflegekräften aus Krankenhäusern in Alabama, dass die interne Reliabilität (Cronbachs α) der Subskala für arbeitsbezogenes Burnout 0,89 betrug und das CBI mäßig bis stark mit dem allgemeinen Arbeitsumfeld, der Arbeitszufriedenheit und der Kündigungsabsicht zusammenhing, in der erwarteten Richtung. Das beruht auf einer einzigen amerikanischen Pflegestichprobe.
 
 [magyarázat] Die Frage ist also, welcher Faktor bei dir wirkt: die Menge, die Unberechenbarkeit, die Beziehungen oder der fehlende Sinn.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Häufig fehlende Bedürfnisse: Kontrolle und Mitsprache, Anerkennung, Fairness, Sinn, Erholung. Der innere Konflikt liegt oft zwischen Loyalität und Selbstschutz: Du willst das Team nicht im Stich lassen, aber deine eigene Energie reicht nicht mehr aus.
+[modell] Häufig fehlende Bedürfnisse können sein: Kontrolle und Mitsprache, Anerkennung, Fairness, Sinn, Erholung. Der innere Konflikt kann oft zwischen Loyalität und Selbstschutz liegen: Du willst das Team nicht im Stich lassen, aber deine eigene Energie reicht nicht mehr.
 
 ## Typische automatische Gedanken
 
@@ -92,6 +92,10 @@ Aufrechterhaltender Kreislauf: Müde Aufmerksamkeit erzeugt Fehler, Fehler erzeu
 
 **Persönliche Erschöpfung.** Wenn du in deinem ganzen Leben erschöpft bist, wird auch die persönliche Subskala hoch sein. Siehe cbi.P.
 
+## Die beiden Subskalen zusammen
+
+[magyarázat] Ist der arbeitsbezogene Wert hoch und der persönliche niedriger, haftet die Erschöpfung vor allem an der Arbeit, und dort lohnt sich Veränderung: Arbeitsmenge, Einteilung, Unterstützung. Ist der persönliche Wert hoch und der arbeitsbezogene niedriger, kommt die Müdigkeit nicht vorrangig von der Arbeit: Schlaf, körperlicher Zustand, Belastungen zu Hause und Stimmung können ebenfalls eine Rolle spielen. Sind beide hoch, hat sich die Erschöpfung auf alle Lebensbereiche ausgeweitet; dann reicht es nicht, nur über die Arbeitssituation nachzudenken, und es lohnt sich, sie auch mit einer Fachperson durchzugehen. Sind beide niedrig, zeigt diese Messung derzeit keine deutliche Erschöpfung. Das sind vier vereinfachte Bilder, keine Diagnose, und die Bänder sind lokale Einteilungen.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Bereiche sind lokale Einteilungen dieser Seite, keine fachlichen Grenzen.
@@ -102,7 +106,7 @@ Die Bereiche sind lokale Einteilungen dieser Seite, keine fachlichen Grenzen.
 
 **Hoch (75 oder mehr).** Die Arbeit erschöpft dich fast durchgehend. Sprich mit jemandem, und mach dir klar, was sich an deinem Arbeitsplatz ändern lässt.
 
-[kutatás] Die Schwellen für Burnout unterscheiden sich je nach Studie stark. Rotenstein u. a. (2018) sichteten 182 Studien und fanden mindestens 142 verschiedene Burnout-Definitionen, die Häufigkeit streute zwischen 0 und 80,5 %. Aiello u. a. (2022) fanden bei 915 italienischen Ärzt:innen in der 19-Item-Fassung des CBI den Wert 69/90 in ihrer eigenen Stichprobe als optimal. Das bestätigt unseren Bereich nicht.
+[kutatás] Die Schwellenwerte für Burnout unterscheiden sich zwischen den Studien stark. Rotenstein et al. (2018) werteten 182 Studien aus und fanden mindestens 142 verschiedene Burnout-Definitionen; die Häufigkeit streute zwischen 0 und 80,5 %. Aiello et al. (2022) fanden bei 915 italienischen Ärztinnen und Ärzten, gemessen am PHQ-8, am GAD-7 und an einer Selbstwirksamkeitsskala, für das CBI in ihrer eigenen Stichprobe einen Wert von 69/90 als optimal. Das Abstract nennt nicht, auf welche Subskala sich das bezieht, daher lässt es sich nicht auf diese Subskala übertragen und bestätigt auch unsere Bänder nicht.
 
 ## Fallbeispiele
 
@@ -201,12 +205,12 @@ Schreib drei frühe Anzeichen auf, bei denen du schon langsamer werden musst, un
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Es lohnt sich, dich an eine Hausärztin oder einen Hausarzt, an eine arbeitsmedizinische Fachperson oder an eine Psychologin oder einen Psychologen zu wenden, wenn deine arbeitsbezogene Erschöpfung seit Wochen besteht, sich dein Schlaf, dein Appetit oder deine Stimmung verschlechtern, du wegen der Arbeit körperliche Symptome hast oder du nicht einmal mehr die täglichen Aufgaben bewältigst. Wenn der Gedanke an Selbstverletzung oder daran, das Leben aufzugeben, auftaucht, sag sofort jemandem Bescheid. Der Lelki Elsősegély Telefonszolgálat (Telefonseelsorge) ist unter 116-123 (Ungarn) erreichbar, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wende dich an deine Hausärztin bzw. deinen Hausarzt, eine arbeitsmedizinische Fachperson oder eine Psychologin bzw. einen Psychologen, wenn deine arbeitsbezogene Erschöpfung seit Wochen besteht, sich dein Schlaf, Appetit oder deine Stimmung verschlechtert, du wegen der Arbeit körperliche Beschwerden hast oder schon die täglichen Aufgaben nicht mehr bewältigst. Der Hausarzt kann auch zur Arbeitsmedizin und zur Frage der Krankschreibung (Arbeitsunfähigkeit) weiterhelfen. Wenn Gedanken an Selbstverletzung oder daran, das Leben aufzugeben, auftauchen, sprich sofort mit jemandem. Die ungarische Telefonseelsorge Lelki Elsősegély Telefonszolgálat ist unter 116-123 erreichbar, bei unmittelbarer Gefahr unter 112.
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Ich habe mich auf sechs Quellen gestützt. Der Ursprung der Subskala und die Zusammenhänge der arbeitsbezogenen Erschöpfung: Borritz u. a. (2006). Das Anforderungs-Ressourcen-Modell: Demerouti u. a. (2001). Die Psychometrie des CBI: Montgomery u. a. (2021), Aiello u. a. (2022). Unterschiede bei Messung und Grenzwerten von Burnout: Rotenstein u. a. (2018). Die Folgen von Burnout: In der Übersicht prospektiver Studien von Salvagioni u. a. (2017) sagte Burnout unter anderem Schlafstörungen, depressive Symptome und Fehlzeiten bei der Arbeit voraus.
+[kutatás] Ich habe mich auf sieben Quellen gestützt. Die Beschreibung des CBI: Kristensen et al. (2005). Die Zusammenhänge des arbeitsbezogenen Burnouts und die Unterschiede zwischen Gruppen: Borritz et al. (2006). Das Anforderungs-Ressourcen-Modell: Demerouti et al. (2001). Die Psychometrie des CBI: Montgomery et al. (2021), Aiello et al. (2022). Unterschiede bei Messung und Schwellenwerten von Burnout: Rotenstein et al. (2018). Die Folgen von Burnout: In der Übersicht prospektiver Studien von Salvagioni et al. (2017) sagte Burnout unter anderem Schlafstörungen, depressive Symptome und Fehlzeiten voraus.
 
 [magyarázat] Der größte Teil der Forschung betrifft Beschäftigte im Gesundheits- und Sozialwesen, beschreibt Zusammenhänge auf Gruppenebene und sagt nicht, was für dich zutrifft.
 
-Hinzu kommt: Du liest ein Bild aus sieben Aussagen heraus, eine Validierung der ungarischen Fassung habe ich nicht gefunden, und die Bereiche sind lokal. Eine Fachperson hat das Kapitel nicht gelesen. Es ist keine Diagnose und ersetzt keine Untersuchung.
+Du liest aus sieben Items ein Bild heraus, eine Validierung der ungarischen Fassung habe ich nicht gefunden, und die Bänder sind lokal. Keine Fachperson hat das Kapitel durchgesehen. Es ist keine Diagnose und ersetzt keine Untersuchung.

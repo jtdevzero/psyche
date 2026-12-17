@@ -21,7 +21,7 @@ The scale does not tell you that distraction is "bad". In the short term distrac
 
 ## How it works {d}
 
-An unpleasant signal feels like a threat, and distraction gives immediate relief: it bothers you less while the screen, food, work or a task occupies you. The relief is a reward, so the habit gets stronger.
+[modell] An unpleasant signal feels like a threat, and distraction gives immediate relief: it bothers you less while the screen, food, work or a task occupies you. The relief is a reward, so the habit gets stronger.
 
 [modell] The price of the loop is that meanwhile the information of the signal is not put to use. The signal from the back, head or stomach can be an early warning of tiredness, lack of sleep or overload; if you suppress it, it returns later at a higher volume.
 
@@ -37,9 +37,11 @@ Why distraction is typical for you cannot be seen from the questionnaire. Severa
 
 [kutatás] According to the consensus map on mental health, attentional, cognitive and emotional processes play separate roles in interoception (Khalsa et al., 2018), so several causes may stand behind distraction too.
 
+[magyarázat] The lists above, not the consensus review, give you pointers to your own reasons: several causes may stand behind distraction, and they may reinforce one another.
+
 ## Unmet needs and inner conflict
 
-Behind distraction there is often the need for effectiveness and control: you want to function, not collapse. The conflict is stretched between two true sentences: "right now I can't do anything else" and "my body would also have something to say". Many people lack the permission to see rest as work too.
+[magyarázat] Behind distraction there is often the need for effectiveness and control: you want to function, not collapse. The conflict is stretched between two true sentences: "right now I can't do anything else" and "my body would also have something to say". Many people lack the permission to see rest as work too.
 
 ## Typical automatic thoughts
 
@@ -59,11 +61,13 @@ It shows up mostly in deadline work, on-call duty, next to a small child, in spo
 
 ## Strengths and blind spots
 
-*Strength:* with a low distraction value, presence and early self-protection; with a high tendency to distract, the ability to function under stress and task focus. *Blind spot:* distraction can cut off information, and good performance can hide exhaustion. The feeling of "nothing is wrong with me" can be real, but it can also be the result of suppression.
+[magyarázat] *Strength:* with a low distraction value, presence and early self-protection; with a high tendency to distract, the ability to function under stress and task focus. *Blind spot:* distraction can cut off information, and good performance can hide exhaustion. The feeling of "nothing is wrong with me" can be real, but it can also be the result of suppression.
 
 ## Distinctions
 
 **Distraction and rest.** Rest is a conscious decision, distraction is an automatic flight from the signal; the difference is whether you feel better or worse afterwards. **Distraction and emotional avoidance.** Emotional avoidance is measured by other parts of the DERS scales (see ders.nonacc). **Distraction and insensitivity.** Someone who feels less does not necessarily distract themselves; the Noticing subscale helps separate the two. **Distraction and attention disorder.** Focus slipping is not the same as deliberately turning away from the signal.
+
+**Not-Distracting and Not-Worrying together (maia2.not-worry).** The two subscales ask about different things: one asks whether you turn your attention away from an unpleasant signal, the other whether it frightens or worries you. High Not-Distracting and high Not-Worrying: you stay calmly with the signal, the most favorable combination. High Not-Distracting, low Not-Worrying: you attend to the signal but worry while doing so, so the attention may bring tension rather than orientation. Low Not-Distracting, high Not-Worrying: you distract yourself but are not afraid of the signal; avoiding attention may be your main way of coping. Both low: distraction and worry go together, and support from a doctor or psychologist may be especially useful. This four-way reading is a guide, not a classification.
 
 ## Low, medium and high score {d}
 
@@ -97,7 +101,9 @@ On the night shift Anikó is so tired that she pushes every signal aside with co
 > "What happens if you look at it for half a minute?"
 > "Maybe I'll burst into tears."
 
-[modell] Here distraction is protection: during the shift her attention is with the patients. The question is whether after the shift there is room for her own signals.
+[példa] Here distraction is protection: during the shift her attention is with the patients. The question is whether after the shift there is room for her own signals.
+
+[kérdés] When, at the end of the day, could you take five minutes to just check what your body is signalling?
 
 ### Tamás, 19, university student
 
@@ -107,7 +113,9 @@ During the exam period Tamás distracts himself with games and energy drinks whe
 > "And the night before the exam?"
 > "Worse. My stomach tightens."
 
-[magyarázat] Tamás's distraction works for a few minutes, but the accumulating tension returns at the worst time. A school counsellor can help him get other options as well before exams.
+[példa] Tamás's distraction works for a few minutes, but the accumulating tension returns at the worst time. A school counsellor can help him get other options as well before exams.
+
+[kérdés] What would you do if, at the first tightening of the stomach, you did not keep playing but spent a minute checking what it wants to signal?
 
 **What the three cases have in common.** Gábor distracts himself because of performance, Anikó because of caring, Tamás because of tension. Distraction serves three different needs.
 

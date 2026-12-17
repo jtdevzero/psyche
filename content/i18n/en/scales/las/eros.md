@@ -5,9 +5,9 @@ title: Eros (passionate love style)
 
 ## In brief {r}
 
-[példa] They have known each other for a month, and by the second evening Bence already catches himself replaying every sentence the girl said. During dinner together it felt as if they had known each other for a long time. The physical attraction is strong too, and she is exactly the way he once imagined his partner.
+[példa] They met a month ago, and on the second evening Bence catches himself replaying every sentence of his new acquaintance in his head. During dinner together it felt as if they had known each other for a long time. The physical attraction is strong too, and the other person is exactly what he once imagined his partner to be.
 
-[modell] According to the theory of love styles, Eros is the variant of love built on strong attraction and fast emotional connection. In our version, four statements measure it: physical "chemistry", the feeling of being "made for each other", mutual understanding, and the partner matching your external ideal. If your result is high, there is a lot of flame in your current relationship; it does not tell you, however, whether this relationship is good or bad.
+[modell] According to the theory of love styles, Eros is the variant of love built on strong attraction and fast emotional connection. In this version four statements measure it: physical "chemistry", the feeling of being "made for each other", mutual understanding, and the partner matching your outer ideal. If your result is high, there is a lot of blazing in your current relationship; it does not tell you, however, whether this relationship is good or bad.
 
 [kérdés] When did you last feel such strong harmony with another person that it seemed almost self-evident?
 
@@ -15,17 +15,17 @@ title: Eros (passionate love style)
 
 The Eros score on this site is the average of four items, ranging between an answer of 1 (not at all) and 5 (completely). There is no reversed item among them, so a higher answer always means an experience that emphasizes passionate, physical-emotional harmony. The items refer to your current (or most recent, or imagined) relationship, not to "love in general".
 
-[kutatás] The background of the instrument is the Love Attitudes Scale; about its short versions, a Taiwanese publication reports that Hendrick, Hendrick and Dicke presented a 24-item form (4 per subtype) and an 18-item form (3 per subtype), and that among 460 Taiwanese respondents the author found a structure similar to the original study (Huang, 1999).
+[kutatás] The background of the instrument is the Love Attitudes Scale; a Taiwanese paper reports on its short versions that Hendrick, Hendrick and Dicke presented a 24-item (4 per subtype) and an 18-item (3 per subtype) short form, while the author, in Taiwan, with 460 university students, independently developed his own 18-item form, and his too behaved remarkably similarly (Huang, 1999).
 
-[magyarázat] That is, the short form also worked in another culture. I did not find a validation of the Hungarian version, though: we translated the text ourselves, nobody compared it item by item with the English original, and there is no reference data for it.
+[magyarázat] That is, the short form also worked in another culture. Validation of the Hungarian version, however, is not established; the text is the platform's own translation, nobody has compared it item by item with the English original, and there is no reference data for it.
 
-With so few questions, a single answer can move the average by a whole point, so do not brood over the tenths. The result does not reveal how in love you are, whether the relationship will last, or what the other person feels. It is no good as a diagnosis, nor as an assessment of your relationship. We drew the band boundaries ourselves; there is no published value behind them.
+With so few questions a single answer can move the average by a whole point, so do not dwell on tenths. The result does not reveal how much in love you are, whether the relationship will last, or what the other person feels. It is no good as a diagnosis, nor as an evaluation of your relationship. The band limits are the platform's own divisions; no published value stands behind them.
 
 ## How it works {d}
 
-Love styles are not types you have to be sorted into, but six emphases that mix with one another. With Eros, attention goes to how much the other "fits": the gaze, the touch, the sense that you understand what they think. In this mood the experience of the relationship is intense, the other becomes important, and conversation easily stretches long.
+Love styles are not types you have to be sorted into, but six emphases that mix with one another. [modell] With Eros the attention is directed at how much the other "fits": the gaze, the touch, the sense that you understand what they think. In this mood the experience of the relationship is intense, the other becomes important, and a conversation can easily stretch long.
 
-The cycle is often built like this: attraction gives a strong emotional signal, you step closer in response to the signal, the approach is answered, and this further intensifies the attraction. In the body this can appear as a fast heartbeat, warmth, restless joy. In behavior you spend more time together, pay more attention, plan less in advance.
+[magyarázat] The loop may often be built like this: attraction gives a strong emotional signal, you step closer in response to the signal, the approach is reciprocated, and this may further intensify the attraction. In the body this may appear as a fast heartbeat, warmth, restless joy. In behavior you spend more time together, pay more attention, plan less ahead. This is a general description, not a measured process.
 
 [kutatás] According to a British replication referring to an American study, university students who said they were currently in love showed higher Eros and Agape scores and a lower Ludus score (Erwin, 1999).
 
@@ -33,7 +33,7 @@ The cycle is often built like this: attraction gives a strong emotional signal, 
 
 [magyarázat] Together the two reinforce the everyday experience that strong emotional involvement is both joy and vulnerability. A cross-sectional study, however, does not decide whether Eros causes the later pain.
 
-Important: Eros is not the same as idealization. The questionnaire measures your own perception, not the partner's actual qualities.
+Eros is not the same as idealization: the questionnaire measures your own perception, not the partner's actual qualities.
 
 ## Where it may come from {d}
 
@@ -42,6 +42,8 @@ Several paths can lead here, none of them certain. [modell] One is experience: s
 [kutatás] In a sample of 439 people aged 15 to 89, the differences between love types were explained by both age and life satisfaction; the predictive power of life satisfaction was greater than that of age (Clemente et al., 2020).
 
 [magyarázat] This does not mean that Eros fades with the years, or that the satisfied are more passionate: style and quality of life can simply move together.
+
+[kutatás] According to the review by Acevedo and Aron, love can remain in a long relationship too, with intensity, commitment and sexual interest, without the obsession typical of the early stage; this kind of love was associated with marital satisfaction and well-being. In a meta-analysis summarizing 25 studies, romantic love without obsession was strongly related to relationship satisfaction in both long and short relationships, whereas obsession was negatively related in long relationships and positively in short ones (Acevedo and Aron, 2009). [magyarázat] What can be seen from this is that the transition from a blazing beginning to a calmer form is not necessarily the loss of love: passion can transform. The questionnaire says nothing about this, because it measures at a single point in time.
 
 ## Unmet needs and inner conflict
 
@@ -67,7 +69,7 @@ Behind Eros there can be a need for recognition and involvement: for someone to 
 
 **Work.** A new love takes attention away, but can also give energy. If work is pushed into the background for a long time, it is worth saying so out loud.
 
-**Friendship.** Friendships sometimes run thin in the first months. A simple "I'm still here" message counts for a lot.
+**Friendship.** In the first months there may be less time for friendships. A simple "I'm still here" message counts for a lot.
 
 **Health.** Love can affect sleep and appetite. If this is to an excessive, worrying degree, it is worth telling a doctor.
 
@@ -85,19 +87,23 @@ Behind Eros there can be a need for recognition and involvement: for someone to 
 
 **Eros and attachment anxiety.** The ECR subscale measuring fear of abandonment (ecr.anx) and Eros ask different questions: one asks about fear, the other about the strength of attraction.
 
-**Eros and infatuation (limerence).** The latter can be one-sided, while the Eros items are about an existing relationship.
+**Eros and romantic infatuation (limerence).** Limerence is often described as a one-sided state revolving around an image of the other; the questionnaire does not measure this, and we cite no source for it here. The Eros items are about an existing relationship.
+
+**When it is not "just passion".** If the very fast, seemingly perfect match is accompanied on the other's side by urgency, jealousy, isolation from your friends, control or the pressure of "I can't live without you", it is no longer merely strong attraction. Passion cannot compel, and cannot make it obligatory for you to share everything, not to meet others or not to say no. If this feels familiar, do not stay alone with it: according to the "When is it worth seeking help?" section below, talk to a professional or to someone you trust.
 
 ## Low, medium and high score {d}
 
 The bands below are only this site's own groupings, not norms. What you see is the average of four answers in the range 1–5.
 
-**Very low and low (below 2 or 2–3).** In your relationship this style is little emphasized, or lives more quietly. This can be a sign of a long, calm relationship, it can be that another style is the main one, and it can also be that you have no partner now, which made it hard to answer.
+**Very low (under 2) and low (2–2.99).** In your relationship this style is little emphasized, or lives more quietly. This may be a sign of a long, calm relationship, another style may be the main one, and it is also possible that you currently have no partner, which made it hard to answer.
 
-**Medium (3–4).** Attraction and harmony are present, at times stronger, at times quieter. This is the typical range of most longer relationships, but nothing follows from it.
+**Moderate (3–3.99, "moderate" on the interface).** Attraction and harmony are present, sometimes more strongly, sometimes more quietly. Since there is no norm, nothing follows from this.
 
-**High or very high (above 4).** Your relationship is strongly permeated by physical-emotional attraction and the experience of harmony. This is neither better nor worse, it only shows where the emphasis is now. It is worth asking yourself from time to time what keeps the relationship going alongside the intensity.
+**High (4 or more, "strong" on the interface).** Your relationship is strongly permeated by physical-emotional attraction and the experience of harmony. This is neither better nor worse, it only shows where the emphasis is now. It is worth asking yourself from time to time what keeps the relationship going besides the intensity.
 
 No band rates either you or your relationship.
+
+**If you have no partner now.** The items may refer to a current, the most recent or an imagined relationship. If you answered about an imagined relationship, the result shows your wishes and ideas more than experience; it is worth filling in the same questionnaire thinking of a real relationship too, and comparing the two. **Mixing of styles.** Alongside a strong Eros, the Agape or Mania value can also be high; the three separate chapters together give the picture, and the styles do not exclude one another. If Eros and Mania are both high, it is worth looking at how much worry and possessiveness is in the Mania.
 
 ## Cases
 
@@ -119,7 +125,7 @@ That evening Bence writes a message to the basketball team, and the next day he 
 
 ### Rita, 44, kindergarten teacher
 
-Rita has lived with her husband for twelve years. Recently, after a trip together, she felt that for a long time she had not looked at her husband the way she did then. It was both good and frightening.
+Rita has lived with her partner for twelve years. Recently, after a trip together, she felt that she had not looked at her partner like that for a long time. This was both good and frightening.
 
 [példa] In Rita's case Eros has not disappeared, it was hidden beneath everyday life. The question is how to give it room.
 
@@ -127,7 +133,7 @@ Rita has lived with her husband for twelve years. Recently, after a trip togethe
 > "What was like it?"
 > "The way you looked at me on the mountaintop. I missed that."
 
-Rita's husband is surprised, then asks that they go on a hike again on Saturday. It is not a declaration of love, just a small piece of planning together.
+Rita's partner is surprised, then asks that they go on a trip again on Saturday. It is not a declaration of love, just a small shared plan.
 
 [kérdés] When did you last see your partner in a new light?
 
@@ -198,6 +204,6 @@ Strong attraction is not a problem in itself. You should turn to a professional 
 
 ## Literature and limits {d}
 
-[kutatás] What I built on: the shortened scale (Huang, 1999), the difference between in-love and not-in-love groups (Erwin, 1999), the emotions of breakups (Hammock and Richardson, 2011), married and single people (Benfante et al., 2024), the role of age and satisfaction (Clemente et al., 2020), the attachment-theory starting point (Hazan and Shaver, 1987), the lower passionate-love value that Bingöl and colleagues (2023) found in patients with depression in remission, and Neto's (2002) study, in which the colors assigned to the styles did not confirm Lee's original color analogy.
+[kutatás] The chapter builds on these: the shortened scale (Huang, 1999), the difference between groups in love and not in love (Erwin, 1999), emotions at breakup (Hammock and Richardson, 2011), married people and singles (Benfante et al., 2024), the role of age and satisfaction (Clemente et al., 2020), the attachment-theory starting point (Hazan and Shaver, 1987), the lower passionate-love value found by Bingöl and colleagues (2023) in patients with depression in remission, and Neto's (2002) study, in which the colors assigned to the styles did not confirm Lee's original color analogy.
 
-The cited numbers are averages of university students and voluntary online respondents, so they do not decide the question of cause and effect, and do not automatically apply to you. I found no Hungarian validation; the text is our own translation, the bands are arbitrary, and it has not undergone expert review. A love style is not a personality type and not a verdict: with another partner you might answer differently. If the topic weighs on you for long, or you are thinking about self-harm, seek a doctor or a psychologist, call 116-123 (Hungary), and in immediate danger 112.
+The samples of the cited studies differ (university students, adults aged 15–89, an online sample of 1,101, patients with depression in remission and healthy controls), and they are cross-sectional, so they do not settle the question of cause and effect, and do not automatically apply to you. Validation in Hungarian is not established; the text is the platform's own translation, the bands are arbitrary, and it has not undergone professional review. We have no measurements of our own on how the mood of love develops over time. A love style is not a personality type and not a verdict: with another partner you might answer differently. If the topic weighs on you for long, or you think of self-harm, seek a doctor or psychologist, call 116-123, and in immediate danger 112.

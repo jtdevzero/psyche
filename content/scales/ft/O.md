@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 A skála nem tételenkénti Likert-értékelés. Tizenkét hétköznapi helyzetet kapsz (újévi fogadalom, határidő, saját cél, orvosi javaslat, új szoftver és így tovább), és mindegyiknél négy válaszlehetőség közül egyet választasz. Minden válasz egy-egy tendenciához tartozik, a sorrendjük helyzetenként forog. A Kötelességtudó pontszám azt számolja, hányszor választottad a hozzá tartozó mondatot. Így a négy tendencia pontja együtt tizenkettőt ad ki, és ami az egyik felé billen, az a többitől „vesz el”.
 
-[kutatás] A keretrendszer egyetlen szakirodalmi tanulmánya, amelyet PubMed-en találtam, egy 2017-es közlemény: gyermekgyógyászati és klinikai pszichológiai szerzők, köztük a modell megalkotója, azt vetik fel, hogy a külső és belső elvárásokra adott válasz segíthet megérteni a kezelési terv betartását, és kutatásra szólítanak fel (Kirk és mtsai, 2017).
+[kutatás] Az általam áttekintett szakirodalomban a keretrendszerhez egyetlen tudományos közlemény kapcsolódik: egy 2017-es cikk, amelynek szerzői gyermekgyógyászati, dietetikai és klinikai egészségpszichológiai szakemberek, valamint a modell megalkotója, Gretchen Rubin (független szerző). Azt vetik fel, hogy a külső és belső elvárásokra adott válasz segíthet megérteni a kezelési terv betartását, és kutatásra szólítanak fel (Kirk és mtsai, 2017).
 
-[magyarázat] Ez felhívás, nem bizonyíték: az absztrakt szerint a modellt még tesztelni kell. A kérdőív saját, 12 helyzetes változat, nem a hivatalos kvíz; pszichometriai validációját nem találtam, a magyar változatét sem.
+[magyarázat] Ez felhívás, nem bizonyíték: az absztrakt szerint a modellt még tesztelni kell. A kérdőív saját, 12 helyzetes változat, nem a hivatalos kvíz; pszichometriai validációja nem ismert, a magyar változaté sem.
 
 A skála nem mondja meg, hogy „tényleg” Kötelességtudó vagy-e, mert a kényszerválasztás az adott helyzetben legközelebbi mondatot emeli ki. Nem méri a lelkiismeretességet, a kiégést vagy a szorongást, és nem dönti el, miért nem tartod be a terveid. Egy-egy pont különbség nem jelent biztos eltérést.
 
@@ -38,7 +38,7 @@ Egy lehetséges kör: másnak teljesít, így megerősítést kap, ezért még t
 
 [magyarázat] Ez árnyalja a képet: a külső nyomás elindíthat, de tartósan az segít, ha a cél a sajátoddá válik. A Kötelességtudó mintánál ezért nem az a feladat, hogy kemény legyél magadhoz, hanem hogy a saját célod mellé külső kapaszkodót és valódi saját okot is találj.
 
-[kutatás] Egy meta-analízis 28 kísérletet vett számba, amelyben klinikai vagy tünetekkel jellemzett mintákban a „ha-akkor” tervek (konkrét helyhez, időhöz kötött szándékok) nagy hatást mutattak a célok teljesítésére (Toli és mtsai, 2016).
+[kutatás] Egy metaanalízis 29 kísérletet vett számba; egy kiugróan nagy hatás kihagyása után a megmaradt 28 kísérletben (N = 1636), klinikai vagy tünetekkel jellemzett mintákban a „ha-akkor” tervek (konkrét helyhez, időhöz kötött szándékok) nagy hatást mutattak a célok teljesítésére (d+ = 0,99). A szerzők további vizsgálatokat tartanak szükségesnek, mert a lelki problémák körét még nem fedték le teljesen (Toli és mtsai, 2016).
 
 ## Honnan alakulhat ki {d}
 
@@ -46,11 +46,11 @@ Egyetlen eredet sincs, és semmi nem biztos. [modell] Az egyik útvonal a nevel�
 
 [magyarázat] Ezek lehetséges magyarázatok, és mindegyik vagy akár egyik sem ráillhet rád. A kérdőív eredetet nem mutat.
 
-[kutatás] Idősebb felnőttek fizikai aktivitását vizsgáló áttekintésben 18 közlemény közül 16 számolt be javulásról vagy előnyről, ha társak vettek részt; a fizikai teljesítményre vonatkozó eredmény viszont nem volt egyértelmű (Burton és mtsai, 2018).
+[magyarázat] Itt nem az eredetről szólnak a kutatások: a Kötelességtudó mintára nincs ismert, jól körülírt eredetvizsgálat, ezért a fejezet a külső kapaszkodó hatásáról a Gyakorlatok szakaszban ír.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Mögötte sokszor az elfogadottság és az elismerés vágya áll, meg az a kényelmes önkép, hogy aki számíthat rád, az megbecsül. Konfliktus akkor lesz belőle, ha a saját kívánságod és a másoknak tett ígéret ugyanarra az órára esik. Előfordul az is, hogy nem a lelkesedés, hanem a nemet mondás nehézsége visz sok vállalásba.
+Mögötte sokszor az elfogadottság és az elismerés vágya áll, meg az a megnyugtató önkép, hogy aki számíthat rád, az megbecsül. Konfliktus akkor lesz belőle, ha a saját kívánságod és a másoknak tett ígéret ugyanarra az órára esik. Előfordul az is, hogy nem a lelkesedés, hanem a nemet mondás nehézsége visz sok vállalásba.
 
 ## Tipikus automatikus gondolatok
 
@@ -91,6 +91,8 @@ Mögötte sokszor az elfogadottság és az elismerés vágya áll, meg az a kén
 **Kötelességtudó és Lázadó.** A Lázadó mindkét irányú elvárásnak ellenáll; te a külsőnek nem (ft.R).
 
 **Kötelességtudó és lelkiismeretesség.** A lelkiismeretesség a Big Five egyik tág vonása; a Kötelességtudó minta azt írja le, honnan jön a hajtóerő (bf.C).
+
+**Kötelességtudó minta és kiégés.** A minta a motiváció irányát írja le, a kiégés pedig a kimerülés állapotát. Aki sokat vállal másoknak, kiégéshez közeledhet, de sokan évekig jól bírják. Ha a vállalások a pihenésed és az egészséged rovására mennek, a kiégési kérdőív (cbi) pontosabb képet ad arról, mennyire merültél ki. Ha a kimerülés után a korábbi igenek hirtelen nemmé fordulnak, az nem „lázadás”, inkább a kimerülés jele lehet: egy ideig mindenre igent mondtál, aztán már nem bírod. Ilona esete ezt mutatja.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -163,7 +165,9 @@ Lehetséges mondatok, nem előírások.
 
 ## Gyakorlatok
 
-Négy próba; ha bármelyik nyomaszt, hagyd abba, és mondd el valakinek, mi történt.
+Öt próba; ha bármelyik nyomaszt, hagyd abba, és mondd el valakinek, mi történt.
+
+[kutatás] A társ vagy felelős hasznáról szól Burton és munkatársai (2018) áttekintése, amely idősebb felnőttek testmozgását vizsgálta: 18 közlemény közül 16 számolt be javulásról vagy előnyről, ha társak vettek részt, a fizikai teljesítményre vonatkozó eredmény viszont nem volt egyértelmű. Nem a Kötelességtudó mintáról szól, de azt mutatja, hogy a társ segíthet a kitartásban.
 
 ### 1. Felelős kiválasztása
 
@@ -197,12 +201,20 @@ Utasíts vissza egy apró kérést, és nézd meg, mi történik valójában.
 
 *Vigyázz:* kezdd olyan helyzettel, ahol a tét kicsi.
 
+### 5. Külső kapaszkodó nélkül
+
+*Cél:* a saját célhoz akkor is támaszt építeni, ha nincs kire számítanod. *Idő:* egy hét.
+
+Tedd a célodat naptárba konkrét időponttal, és kérj emlékeztetőt a telefonodtól. Ha nincs ember, akinek beszámolsz, írd le egy sorban, mit csináltál, és tedd egy mappába. A héten egyszer nézd át a sorokat.
+
+*Vigyázz:* az emlékeztető ne legyen büntető hangú: ha kimaradt egy nap, tedd át a következőre.
+
 ## Mikor érdemes segítséget kérni?
 
 Ha hónapok óta kifacsartnak érzed magad, a neheztelés és a bűntudat állandó társad, és a saját életedre alig marad erő, keress fel háziorvost vagy pszichológust. Ha eszedbe jut, hogy ártasz magadnak, hívd a 116-123-at: a Lelki Elsősegély ingyenes. Azonnali veszélynél a 112-n kérj segítséget.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A keretrendszer tudományos nyoma egyetlen, kutatásra hívó 2017-es közlemény a terápiás együttműködésről (Kirk és mtsai, 2017; társszerzője a modell megalkotója). A motivációs háttérhez az önmeghatározás-elméleti metaanalízis (Ng és mtsai, 2012), a ha-akkor tervek metaanalízise (Toli és mtsai, 2016) és az idősek mozgására vonatkozó áttekintés (Burton és mtsai, 2018) szolgál; ezek nem a Kötelességtudó típusról szólnak.
+[kutatás] A keretrendszer tudományos nyoma egyetlen, kutatásra hívó 2017-es közlemény a terápiás együttműködésről (Kirk és mtsai, 2017; társszerzője a modell megalkotója). A motivációs háttérhez az önmeghatározás-elméleti metaanalízis (Ng és mtsai, 2012), a ha-akkor tervek metaanalízise (Toli és mtsai, 2016) és az idősek mozgására vonatkozó áttekintés (Burton és mtsai, 2018) szolgál; ezek nem a Kötelességtudó típusról szólnak, és a Burton-áttekintés a Gyakorlatok között szerepel.
 
-Négy tendenciát nem mér pszichometriai teszt, és ez nem típusbesorolás. Hazai validációról nem találtam adatot; a szöveg szakmai szemle nélkül készült, a határokat kézzel húztuk. Egy hosszú hét vagy kedvezőtlen időszak is elbillentheti a számot. Ha a téma tartósan nyomaszt, szakember segíthet; a 116-123 Lelki Elsősegély bármikor hívható, közvetlen veszélyben pedig a 112.
+Négy tendenciát nem mér pszichometriai teszt, és ez nem típusbesorolás. Hazai validációról nincs ismert adat; a szöveg szakmai szemle nélkül készült, a határokat kézzel húztuk. Egy hosszú hét vagy kedvezőtlen időszak is elbillentheti a számot. Ha a téma tartósan nyomaszt, szakember segíthet; a 116-123 Lelki Elsősegély bármikor hívható, közvetlen veszélyben pedig a 112.

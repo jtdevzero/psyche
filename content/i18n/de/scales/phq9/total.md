@@ -17,7 +17,9 @@ title: Niedergedrückte Stimmung (PHQ-9-Gesamtwert)
 
 Die neun Items folgen den neun Symptomen einer depressiven Episode, die Antworten lauten „überhaupt nicht“ (0), „an einzelnen Tagen“ (1), „an mehr als der Hälfte der Tage“ (2) und „beinahe jeden Tag“ (3). Das letzte, neunte Item fragt nach Gedanken an den Tod und nach Gedanken an Selbstverletzung. Außerdem klärt am Ende eine nicht gewertete Frage, wie sehr die Beschwerden den Alltag erschwert haben.
 
-Das Instrument ist aus der Veröffentlichung von Kroenke, Spitzer und Williams aus dem Jahr 2001 bekannt. Es wurde im Wesentlichen an 6000 Patientinnen und Patienten in Hausarzt- und gynäkologischen Praxen untersucht; an einer Teilstichprobe von 580 Personen wurde es mit dem Interview einer unabhängigen Fachperson verglichen. Ein Gesamtwert von 10 oder mehr zeigte eine Major Depression mit 88 % Sensitivität und 88 % Spezifität an, und die Autoren bezeichneten 5, 10, 15 und 20 Punkte als leichte, mittlere, mittelschwere und schwere Symptomstufe.
+Das Instrument ist aus der Veröffentlichung von Kroenke, Spitzer und Williams aus dem Jahr 2001 bekannt.
+
+[kutatás] In der Studie von Kroenke und Kollegen (2001) füllten 6000 Patientinnen und Patienten aus Hausarzt- und gynäkologischen Praxen den Fragebogen aus; an einer Teilstichprobe von 580 Personen wurde er mit dem Interview einer unabhängigen Fachperson verglichen. Ein Gesamtwert von 10 oder mehr zeigte eine Major Depression mit 88 % Sensitivität und 88 % Spezifität an, und die Werte 5, 10, 15 und 20 wurden als leichte, mittlere, mittelschwere und schwere Symptomstufe bezeichnet.
 
 Der hiesige Fragensatz ist ein lokal ins Ungarische übertragener Text; eine ungarische Validierungsstudie dazu habe ich nicht gefunden. Die Stufen 5/10/15/20 stammen aus der englischsprachigen Originalveröffentlichung, für die ungarische Fassung wurden sie nicht bestätigt. Der PHQ-9 sagt nicht, ob du depressiv bist: Für eine Diagnose braucht es das Interview einer Fachperson, und der Fragebogen trennt auch andere seelische und körperliche Zustände nicht ab.
 
@@ -27,9 +29,11 @@ Der hiesige Fragensatz ist ein lokal ins Ungarische übertragener Text; eine ung
 
 [modell] Die Symptome niedergedrückter Stimmung hängen miteinander zusammen. Weniger Freude verstärkt den Rückzug, der Rückzug verringert die guten Erlebnisse, und wenig Schlaf verschlechtert auch Stimmung und Aufmerksamkeit. Bis du es merkst, zeigt sich die Schwierigkeit schon in mehreren Bereichen.
 
-Eine typische Rolle spielt das Grübeln: Dieselbe traurige, selbstkritische Gedankenkette dreht sich im Kreis, und währenddessen kommt nichts voran. Die Metaanalyse von Kovács und Kollegen beschreibt das Grübeln als einen bedeutenden Prozess bei der Major Depression und der bipolaren Störung. Auch die Scham gehört hierher: In der Zusammenfassung von 108 Studien durch Kim und Kollegen war der Zusammenhang zwischen Scham und depressiven Symptomen (r = 0,43) stärker als der der Schuld (r = 0,28).
+Eine typische Rolle spielt das Grübeln: Dieselbe traurige, selbstkritische Gedankenkette dreht sich im Kreis, und währenddessen kommt nichts voran. Auch Scham kann hier eine Rolle spielen.
 
-[kutatás] Nach einer Studie von Teasdale und Kollegen aus dem Jahr 2002 hing metakognitives Bewusstsein, also dass du deine Gedanken als Gedanken siehst und nicht als Tatsachen, mit der Vorbeugung eines Rückfalls zusammen. Die Metaanalyse von Kuyken und Kollegen untersuchte die achtsamkeitsbasierte kognitive Therapie bei der Vorbeugung depressiver Rückfälle.
+[kutatás] Laut der Metaanalyse von Kovács und Kollegen (2020) ist das Grübeln ein bedeutsamer Prozess sowohl bei der Major Depression als auch bei der bipolaren Störung. In der Zusammenfassung von 108 Studien durch Kim und Kollegen (2011) war der Zusammenhang zwischen Scham und depressiven Symptomen (r = 0,43) stärker als der der Schuld (r = 0,28).
+
+[kutatás] Nach einer Studie von Teasdale und Kollegen (2002) hing metakognitives Bewusstsein, also dass du deine Gedanken als Gedanken siehst und nicht als Tatsachen, mit der Vorbeugung eines Rückfalls zusammen. Laut der Metaanalyse von Kuyken und Kollegen (2016) hatten Menschen mit wiederkehrender Depression, die eine achtsamkeitsbasierte kognitive Therapie erhielten, ein geringeres Rückfallrisiko (Hazard Ratio 0,69) als jene, die diese Therapie nicht erhielten.
 
 [magyarázat] Das sind Ergebnisse auf Gruppenebene. Für sich genommen sagen sie nicht, was bei dir die Stimmung aufrechterhält, aber sie zeigen, wohin es sich zu schauen lohnt: auf den Schlaf, den Rückzug und die Gedankenkreise.
 
@@ -92,6 +96,8 @@ Häufige Auslöser: ein Verlust, der Verlust der Arbeit oder Überlastung, eine 
 
 **Angst.** Sie treten oft zusammen auf. Der GAD-7 ist ein eigener Fragebogen für Angst.
 
+**Bipolare Störung.** Der PHQ-9 unterscheidet die depressive Phase einer bipolaren Störung nicht von einer unipolaren Depression. Gab es in deinem Leben einmal eine ungewöhnlich gehobene Phase (viel Energie trotz wenig Schlaf, rasende Gedanken, überschießendes Geldausgeben), sag das auf jeden Fall dem Arzt oder der Ärztin: Die Behandlung kann dann eine andere sein. Ein Antidepressivum sollte nur ein Arzt beginnen oder absetzen, nicht du allein, denn abruptes Absetzen kann Entzugssymptome und die Rückkehr der Symptome verursachen.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die folgenden Bereiche stammen aus der Veröffentlichung von Kroenke und Kollegen aus dem Jahr 2001, die ungarische Übersetzung ist nicht validiert. Es ist keine Diagnose.
@@ -106,7 +112,13 @@ Die folgenden Bereiche stammen aus der Veröffentlichung von Kroenke und Kollege
 
 **20 und mehr: schwere Symptome.** Diese Symptomstufe verdient so bald wie möglich ein fachliches Gespräch; in Ruhe, aber schieb es nicht auf.
 
-Wenn du bei Frage 9 etwas anderes als „überhaupt nicht“ angekreuzt hast oder wenn dein Gesamtwert mindestens 20 beträgt, erscheint neben dem Fragebogenergebnis Unterstützung. Eine bei Item 9 angekreuzte Antwort bedeutet nicht, dass du in Gefahr bist, aber sie muss ernst genommen werden: Anhand von Daten von 84 418 ambulanten Patientinnen und Patienten fanden Simon und Kollegen, dass die Antwort auf Item 9 das Risiko eines Suizidversuchs innerhalb eines Jahres anzeigte; Rossom und Kollegen erhielten an den Daten von 297 290 Patientinnen und Patienten ein ähnliches Ergebnis. Das ist ein Zusammenhang auf Gruppenebene, keine Vorhersage über dich.
+**Die zehnte Frage.** Die nicht gewertete Frage am Ende des Fragebogens zeigt, wie sehr die Symptome deine Arbeit, deine Aufgaben zu Hause oder deine Beziehungen erschwert haben („überhaupt nicht“, „etwas“, „sehr“, „äußerst“). Sie gehört nicht zur Summe, sagt aber viel: Hinter zwei gleichen Werten können sehr unterschiedliche Alltage stehen. Haben die Symptome dein Leben „sehr“ oder „äußerst“ erschwert, ist das auch bei niedriger Summe ein Grund, darüber zu sprechen. Bei „überhaupt nicht“ heißt das nicht, dass nichts zu bemerken wäre, sondern nur, dass dein Alltag vorerst funktioniert.
+
+Wenn du bei Frage 9 etwas anderes als „überhaupt nicht“ angekreuzt hast oder wenn dein Gesamtwert mindestens 20 beträgt, erscheint neben dem Fragebogenergebnis Unterstützung. Eine bei Item 9 angekreuzte Antwort bedeutet nicht, dass du in Gefahr bist, aber sie muss ernst genommen werden.
+
+[kutatás] Anhand von Daten von 84 418 ambulanten Patientinnen und Patienten fanden Simon und Kollegen (2013), dass die Antwort auf Item 9 das Risiko eines Suizidversuchs innerhalb eines Jahres anzeigte; Rossom und Kollegen (2017) fanden an Daten von 297 290 ambulanten Patientinnen und Patienten, dass tägliche Gedanken das Risiko sowohl für Suizidversuche als auch für den Tod erhöhten.
+
+[magyarázat] Das ist ein Zusammenhang auf Gruppenebene, keine Vorhersage über dich.
 
 ## Fallbeispiele
 

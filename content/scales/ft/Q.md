@@ -22,7 +22,9 @@ updated: 2026-12-15
 
 Tizenkét hétköznapi helyzetet kapsz (fogadalom, határidő, saját cél, „így szokás” mondat, új szoftver, életmódjavaslat, megszegett megállapodás), mindegyikhez négy válasszal. Azt jelölöd, ami általában történik veled. A válaszok a négy tendenciát képviselik, és helyzetenként más sorrendben állnak. A Kérdező pontszám a hozzá tartozó válaszok száma, 0 és 12 között.
 
-Ez házi kérdőív, nem Rubin kvíze. Hazai validációt nem találtam, a modell pszichometriai vizsgálatáról sem tudok. Egyetlen ellenőrizhető említésem Kirk és munkatársainak 2017-es cikke: kutatásra hív, nem közöl mért eredményt.
+Ez az oldal saját kérdőíve, nem Rubin kvíze. Hazai validáció nem ismert, és a modell pszichometriai vizsgálata sem szerepel a fejezet forrásai között. Az egyetlen ellenőrzött forrás Kirk és munkatársainak 2017-es cikke: kutatásra hív, nem közöl mért eredményt.
+
+A pontozásnak a Kérdezőn kívül két további kimenete is van, amelyet az eredménynézet mutat: a külső elvárás pontja a Megfelelő és a Kötelességtudó válaszok száma együtt, a belső elvárásé a Megfelelő és a Kérdező válaszoké. Ezek a modell két tengelyének helyi, durva közelítései: a Kérdező mindkét tengelyen a „csak ha értem az okát” választ képviseli, ezért a külső és a belső szám együtt olvasva többet mond, mint külön-külön.
 
 Mivel kényszerválasztásról van szó, a négy tendencia együtt mozog: ha a Kérdező magas, valamelyik másik alacsonyabb. A szám nem mutatja, mennyire gondolkodsz kritikusan, mennyire vagy kíváncsi, és mikor csúszik a kérdezés halogatásba. A sávok helyi megegyezések.
 
@@ -52,7 +54,9 @@ A belső konfliktus két ponton feszül. Az egyik: „értenem kell, mielőtt d�
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A Kérdező hangja gyakran kérdő mondatokban szól: „miért?”, „mi az alapja?”, „van erre adat?”, „ez tényleg a legjobb?”. A testben koncentrált, kissé előre dőlő figyelem, szűkülő szem, elmélyülés kísérheti, és belső nyugtalanság, ha valaki „csak mert így kell” választ ad.
+A Kérdező hangja gyakran kérdő mondatokban szól: „miért?”, „mi az alapja?”, „van erre adat?”, „ez tényleg a legjobb?”.
+
+[példa] A testben előfordulhat, hogy koncentrált, kissé előre dőlő figyelem, elmélyülés kíséri, és belső nyugtalanság, ha valaki „csak mert így kell” választ ad. Ez szemléltető kép, nem mérhető jel, és nálad másként is jelentkezhet.
 
 Alacsony súlynál a nyelv sima és engedelmes: „rendben”, „gondolom, így jó”. Ez lehet nyugodt bizalom, de a saját kételyek lenyelése is.
 
@@ -95,9 +99,13 @@ A fenntartó kör egyik formája: a kutatás rövid távon megnyugtat, ezért to
 
 **Kérdező és kíváncsiság.** A kíváncsiság az újdonság vonzása, a Kérdező minta az elvárások indoklásának követelése. Átfedés lehet, de nem azonos.
 
-**Kérdező és szkepticizmus.** A szkeptikus az állításokat, a Kérdező az elvárásokat kérdőjelezi meg; kapcsolatukat ellenőrzött forrásban nem találtam.
+**Kérdező és szkepticizmus.** A szkeptikus az állításokat, a Kérdező az elvárásokat kérdőjelezi meg; kapcsolatukról a fejezet forrásai között nincs ellenőrzött vizsgálat.
 
 **Kérdező és Lázadó.** A Lázadó azért ellenáll, mert megmondják neki, a Kérdező azért, mert nem látja az okot. Ha az ok meggyőző, a Kérdező szívesen megteszi.
+
+[modell] **Kérdező és Megfelelő.** A Megfelelő a külső és a belső elvárást egyaránt teljesíti, mert az elvárás ténye elég neki; a Kérdezőnek az indoklás is kell. A hétköznapokban a kettő sokszor ugyanúgy néz ki, a különbség ott látszik, ahol a szabály értelmetlennek tűnik: a Megfelelő inkább betartja, a Kérdező inkább rákérdez.
+
+[modell] **Kérdező és Kötelességtudó.** A Kötelességtudó a külső elvárásnak könnyebben tesz eleget, mint a saját magának tett ígéretnek, ezért neki a külső elszámoltatás segít. A Kérdezőnek a megértett ok: ha a saját cél indoka meggyőző, a belső elvárást is megtartja.
 
 **Reakcióstílus és tett.** A magas szám nem azt mondja, hogy minden szabálynál indoklást követelsz, az alacsony pedig nem azt, hogy sosem teszed.
 
@@ -115,7 +123,7 @@ Egyik sáv sem előnyösebb: a döntéseidet segíti-e a kérdezés, az a kérd�
 
 ## Esetek
 
-Márta, Gábor és Lilla kitalált szereplők; a Kérdező minta három különböző megjelenését mutatják.
+Márta, Bálint és Lilla kitalált szereplők; a Kérdező minta három különböző megjelenését mutatják.
 
 ### Márta, 41 éves, gyógyszerész
 
@@ -136,9 +144,9 @@ Mi látszik? A kérdezés vége lehet egy kísérlet.
 
 [kérdés] Melyik döntésednél vársz még adatra, pedig lehet, hogy már elég?
 
-### Gábor, 27 éves, szoftverfejlesztő
+### Bálint, 27 éves, szoftverfejlesztő
 
-Gábor csapatában új ügyintézési folyamatot vezetnek be. Gábor három kérdést tesz fel a bevezetési értekezleten, és a vezető sóhajt. Gábor úgy érzi, nem hallgatják meg.
+Bálint csapatában új ügyintézési folyamatot vezetnek be. Bálint három kérdést tesz fel a bevezetési értekezleten, és a vezető sóhajt. Bálint úgy érzi, nem hallgatják meg.
 
 [példa] A kérdések valóban fontosak, de a közegre nincs ráhangolva.
 
@@ -148,7 +156,7 @@ A kollégája később azt mondja:
 > „Én csak értem akarom.”
 > „Mondd inkább így: segíts megérteni.”
 
-Gábor ezt kipróbálja, és a válaszok kimerítőbbek lesznek.
+Bálint ezt kipróbálja, és a válaszok kimerítőbbek lesznek.
 
 Mit érdemes elvinni belőle? A kérdés tartalma és hangja két külön dolog.
 
@@ -172,7 +180,7 @@ Mire jó ez? Az indoklás sokszor a legolcsóbb támogatás.
 
 [kérdés] Melyik elvárás mellé hiányzik most az indoklás?
 
-**Összegzés.** Márta kísérletet indított, Gábor a hangján változtatott, Lilla indoklást kért. A kérdezést egyikük sem adta fel, csak a következményét kezelte.
+**Összegzés.** Márta kísérletet indított, Bálint a hangján változtatott, Lilla indoklást kért. A kérdezést egyikük sem adta fel, csak a következményét kezelte.
 
 ## Kommunikációs példák
 
@@ -226,4 +234,4 @@ Ha a döntésképtelenség vagy a gondolati körözés tartósan nyomaszt; ha a 
 
 [kutatás] Hivatkozásként egyedül Kirk és munkatársai 2017-es, a kezeléshez való ragaszkodásról szóló közleménye szerepel, amely Rubin modelljét ismerteti. Kutatási felhívás, eredményközlés nincs benne; a Kérdező leírása innen Rubin modelljére és saját magyarázatra épül.
 
-Végezetül, ami nem derül ki: a kérdőív saját munka, tizenkét helyzetes, magyar hitelesítés nélkül; a sávokat mi húztuk; szakmai szemle nem volt. Azt írja le, hogyan szoktál reagálni az elvárásokra, nem azt, hogy ki vagy.
+Végezetül, ami nem derül ki: a kérdőív az oldal saját, tizenkét helyzetes változata, magyar hitelesítés nélkül; a sávok helyi megegyezések; szakmai szemle nem volt. Azt írja le, hogyan szoktál reagálni az elvárásokra, nem azt, hogy ki vagy.

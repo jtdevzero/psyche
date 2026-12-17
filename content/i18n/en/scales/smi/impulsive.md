@@ -27,7 +27,7 @@ What the score does not show: it does not measure hyperactivity, attention disor
 
 The functioning of the Impulsive Child can often be described in a cycle of four steps. First some inner tension appears: boredom, anxiety, an insult, a painful silence. Second, attention narrows, and the goal becomes one thing: ending the tension, preferably now. Third, the action happens (a purchase, a message, eating, walking out of a meeting, one more episode, one more glass). Fourth, a brief relief follows, then regret or shame, which brings new tension. This is what makes the cycle self-sustaining: regret is uncomfortable, and the discomfort calls up the same step.
 
-[példa] Réka is working on an assignment after midnight. At half past eleven she is already opening the third news site, because the planned paragraph feels hard. An hour later she opens a new tab and orders something that will arrive the next day. Part of the assignment is done too, but so are the tiredness and the shame. The mode starts from the difficulty, not from laziness.
+[példa] Timea is working on an assignment after midnight. At half past eleven she is already opening the third news site, because the planned paragraph feels hard. An hour later she opens a new tab and orders something that will arrive the next day. Part of the assignment is done too, but so are the tiredness and the shame. The mode starts from the difficulty, not from laziness.
 
 [kutatás] The 2008 review by Cyders and Smith describes two related traits of "urgency": a person is prone to rash, poorly thought-out action when in a strong positive or negative emotional state. According to the authors, these traits are distinct from other tendencies toward rash action, and play a separate role in problematic behaviors such as alcohol use, binge eating, drug use and risky sexual behavior.
 
@@ -46,6 +46,8 @@ A short questionnaire cannot show why you so often end up in this particular sta
 [modell] According to mode theory, the Impulsive Child can be stronger if in the childhood environment the meeting of needs was unpredictable, or if boundaries were held either too loosely or too harshly. According to one pathway, the child does not learn to wait, because every wish is fulfilled, or because none is, and then the "now" is the only certain moment. Another pathway is that the rules were arbitrary, and rebellion or unpredictable concession became part of the pattern. A third: the child was simply born with a lively, emotionally strong temperament that was hard to adapt to. These are conditional pathways, and they can also occur together.
 
 [kutatás] The modes were tried early on in clinical groups. In 2005, Arntz and colleagues found four modes characteristic of the borderline group, including the Angry/Impulsive Child. In a smaller sample (16-16-16 people) in 2005, Lobbestael and colleagues found the same four modes in the borderline and the antisocial group, and both groups reported significantly more early abuse than non-patients.
+
+[magyarázat] It is important that in the literature this is a single merged "Angry/Impulsive Child" mode for the borderline group, while on this page the Angry Child and the Impulsive Child are separate modes. Results about clinical samples therefore do not describe the same construct and cannot be generalised to this self-reflective mode.
 
 [magyarázat] These are correlational results from small clinical samples. They do not say that the impulsive state comes from abuse, and it does not follow from them that if you often rush, you would have such a history. Such a pattern signals a possible connection, it does not prove the path.
 
@@ -99,6 +101,8 @@ The overcompensating strictness is especially common: the mode of the Punitive P
 
 **Health and habits.** Eating, alcohol, screen time. This area overlaps with the Detached Self-Soother mode. If alcohol use or substance use is worrying, the AUDIT questionnaire available on the platform can help, and, if needed, a professional.
 
+**Risky areas.** Impulsivity is most harmful with gambling (online betting, slot machines, crypto trading), fast driving and sudden risky decisions, because the consequence is quick and hard to reverse. If in these areas you repeatedly could not keep to what you had decided, or debt, secrecy or danger comes with it, see your GP or an addiction care service; we do not describe methods here, but asking for help is nothing to be ashamed of.
+
 **Friendship.** Spontaneous plans, canceling arranged meetings at the last minute. Impulsivity is endearing here (you are the engine of the group), but it can also be exhausting.
 
 ## Strengths and blind spots
@@ -135,13 +139,13 @@ The result is about the recent period. After a difficult half year has ended, th
 
 ## Cases
 
-Dóra, Gergő and Margit are invented characters. They show three possible situations, and yours may be entirely different.
+Kamilla, Gergő, Margit and Ottó are invented characters. They show four possible situations; yours can be quite different.
 
-### Dóra, 24, university student
+### Kamilla, 24, university student
 
-In the middle of exam season, at three in the morning, Dóra browses clothes and puts into the basket the ones she "deserves". Over the following days the clothes arrive, but the study material does not shrink. Meanwhile her account feels it too. Her friend asks why she doesn't cry or shout instead, if the exam weighs on her so much. Dóra laughs, then goes quiet.
+In the middle of exam season, at three in the morning, Kamilla browses clothes and puts into the basket the ones she "deserves". Over the following days the clothes arrive, but the study material does not shrink. Meanwhile her account feels it too. Her friend asks why she doesn't cry or shout instead, if the exam weighs on her so much. Kamilla laughs, then goes quiet.
 
-[példa] In Dóra's case the Impulsive Child is escaping exam anxiety. The shopping is not about enjoyment, but about the tension disappearing for ten minutes. Later shame comes, and the shame leads back to the basket.
+[példa] In Kamilla's case the Impulsive Child is escaping exam anxiety. The shopping is not about enjoyment, but about the tension disappearing for ten minutes. Later shame comes, and the shame leads back to the basket.
 
 Her friend asks the next day:
 
@@ -150,9 +154,9 @@ Her friend asks the next day:
 > "And did the dress help?"
 > "For ten minutes."
 
-Dóra introduces a rule: after midnight she puts things in the basket but does not pay, and looks at it again the next evening. In the first week she buys three of the nine items. The tension stays, too, but she can already give it a name before she clicks.
+Kamilla introduces a rule: after midnight she puts things in the basket but does not pay, and looks at it again the next evening. In the first week she buys three of the nine items. The tension stays, too, but she can already give it a name before she clicks.
 
-What is worth noticing? Dóra did not strengthen her willpower, but separated the decision and the opportunity in time.
+What is worth noticing? Kamilla did not strengthen her willpower, but separated the decision and the opportunity in time.
 
 [kérdés] What would the tension that started the search say, instead of the item in the basket?
 
@@ -194,7 +198,21 @@ What is worth noticing? The secrecy was the biggest fuel. When she said it, the 
 
 [kérdés] Who is the one person you would tell about what you are doing lately, when the evening is hard?
 
-**What do the three stories show together?** Dóra separated the desire from the decision, Gergő put a pause before the yes, Margit said out loud what had been a secret. For all three, a feeling stood behind the mode, and the change came when the feeling was called by its name.
+### Ottó, 29, warehouse worker
+
+After his shift Ottó bets on his phone. At first he started with small stakes, now most of his monthly pay goes on it, and before payday he borrows. When he loses, he immediately bets again to "win it back". He tells his friends everything is fine, but his partner has asked several times where the money goes.
+
+[példa] In Ottó's case the impulsive state grows stronger around loss and shame: the "I have to make it right now" brings the next bet. We described this case so that the Impulsive Child is not linked only to shopping or hurrying: with gambling the consequence is serious and quick.
+
+> "The money isn't the biggest problem. It's that you don't tell me."
+> "I didn't want to scare you."
+> "Now I'm more scared."
+
+As a first step Ottó calls his GP, who refers him to an addiction care service. For now he only manages to keep the first appointment; he has not decided about the others.
+
+[kérdés] If a habit of yours causes financial harm, whom would you tell first?
+
+**What do the four stories show together?** Kamilla separated the desire from the decision, Gergő put a pause before the yes, Margit said out loud what had been a secret, and Ottó got as far as the first request for help. Behind the mode there was a feeling in each of them, and alongside change, relapse appeared too.
 
 ## Communication examples
 
@@ -215,6 +233,8 @@ Four exercises to try. If your desires are connected to self-harm or dangerous s
 *Goal:* inserting a pause between desire and action. *Time:* two weeks, once a day.
 
 When you feel a strong desire for something immediate (shopping, a message, eating), write down what you want, and set ten minutes. After ten minutes, decide again. Note whether the feeling has changed. You do not have to forbid yourself anything: the aim is the pause, not renunciation.
+
+[kutatás] The technique of "urge surfing" is based on trying not to suppress the urge but to observe it like a wave that rises, and letting it pass. In Bowen and Marlatt's (2009) experiment with 123 university student smokers, a short, attention-based instruction did not noticeably reduce the strength of the urge, but over seven days of follow-up the group smoked fewer cigarettes; this suggests the technique may rather change the response to the urge. This is a preliminary result in a single smoking context, not evidence for shopping or other habits. Try to spend the ten minutes with attention: where do you feel the pull in your body, does it grow, or does it quieten.
 
 *Be careful:* if the desire pulls in a dangerous or self-harming direction, do not wait alone: the Lelki Elsősegély (Mental First Aid) line is 116-123 (Hungary), and in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU).
 

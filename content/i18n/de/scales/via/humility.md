@@ -25,11 +25,15 @@ Der Fragebogen ist nicht das offizielle VIA-IS, sondern eine kurze lokale Fassun
 
 Die Skala sagt nicht, woher deine Demut kommt, wie andere dich sehen und ob deine Zurückhaltung aufrichtig oder eine Abwehr ist. Sie untersucht weder Scham noch Hemmungen noch tiefere Verletzungen des Selbstwerts.
 
+[magyarázat] Die Bedeutung von Demut unterscheidet sich nach Kultur und Religion. In manchen Gemeinschaften bedeutet Demut stilles Verhalten im Hintergrund, anderswo das offene Eingestehen von Fehlern oder Respekt gegenüber der Gemeinschaft. Auch die Rollenerwartungen an Frauen beeinflussen, was als „demütig“ gilt: Wo von Frauen Zurückhaltung erwartet wird, ist der Rückzug in den Hintergrund nicht unbedingt Demut, sondern kann Anpassung sein. In der Studie von Bai und Kollegen (2017) trat das Erleben des „kleinen Selbst“ in kollektivistischen wie individualistischen Kulturen auf, unterschied sich aber in Ausmaß und Inhalt. Es lohnt sich also, deinen Wert in deinem eigenen Umfeld nach deinen eigenen Werten zu lesen.
+
 ## Wie es funktioniert {d}
 
 [modell] Die Demut setzt sich aus mehreren kleinen Beobachtungen zusammen. Die eine ist, dass du genau siehst, was du weißt und was nicht. Die andere, dass du neben deinen Ergebnissen auch Glück, Umfeld und den Beitrag anderer bemerkst. Die dritte, dass deine eigene Wichtigkeit neben anderen nicht den ganzen Raum ausfüllt.
 
 Davis und Kollegen (2011) beschrieben relationale Demut als Persönlichkeitsurteil, das auch andere über dich bilden können. In ihrem Modell gibt es drei Subskalen: globale Demut, Überlegenheit (deren Fehlen) und ein zutreffendes Bild von dir selbst. In den fünf Studien ging Demut mit Empathie, Vergebung und anderen Tugenden einher und lieferte neben der Dimension Ehrlichkeit–Bescheidenheit des HEXACO eigene Information.
+
+[kutatás] Intellektuelle Demut, also die Anerkennung, dass deine Überzeugungen falsch sein können, ist ein verwandtes, aber anderes Konzept als die drei Items. In den vier Studien von Leary und Kollegen (2017) waren intellektuell Demütigere offener, neugieriger, ertrugen Unsicherheit besser, waren weniger dogmatisch und empfänglicher für die Stärke von Argumenten. Die Studie untersuchte nicht den Ursprung der Demut und beruhte nicht auf dieser kurzen Skala.
 
 [magyarázat] Daraus folgt, dass Demut eher ein Beziehungsbegriff ist als ein inneres Gefühl: In der Beziehung zeigt sich, ob du zuhören, fragen, bitten und danken kannst. Deshalb kann ein stiller, zurückgezogener Mensch nicht demütig sein, und ein redseliger, selbstsicherer Mensch kann es sein.
 
@@ -37,7 +41,7 @@ Davis und Kollegen (2011) beschrieben relationale Demut als Persönlichkeitsurte
 
 Bei dieser Skala lässt sich der Ursprung nicht ablesen, und mehrere Wege sind denkbar.
 
-[kutatás] Intellektuelle Demut, also die Anerkennung, dass deine Überzeugungen auch falsch sein können, wurde in vier Studien untersucht (Leary u. a., 2017). Intellektuell Demütigere sind offener, neugieriger, ertragen Unsicherheit besser und sind weniger dogmatisch, außerdem empfänglicher für die Stärke von Argumenten.
+[magyarázat] Eine auf diese drei Items gerichtete Studie zum Ursprung kennen wir nicht. Die folgenden Möglichkeiten sind Annahmen, keine gemessenen Ursachen.
 
 [modell] Ein möglicher Weg ist, dass du als Kind bei Erwachsenen gesehen hast, dass man einen Fehler nicht verstecken muss. Ein anderer ist, dass du Fehler machen durftest, ohne dafür grausam bestraft zu werden. Der dritte Weg ist die Erfahrung: Ein Scheitern, eine Krankheit oder die Zugehörigkeit zu einer größeren Gemeinschaft kann die Aufmerksamkeit auf die eigenen Grenzen lenken.
 

@@ -17,15 +17,15 @@ title: Hedonismus (Schwartz-Werte)
 
 Die Skala enthält zwei Aussagen. Die eine besagt, dass es der Person wichtig ist, sich wohlzufühlen, und dass sie sich gern verwöhnt. Die andere besagt, dass sie jede Gelegenheit ergreift, sich gut zu amüsieren, und Dinge tut, die ihr Freude machen. Auf einer sechsstufigen Skala gibst du an, wie sehr dir das Porträt ähnelt; ein umgekehrtes Item gibt es nicht.
 
-Vom Durchschnitt des Hedonismus-Paares wird dein Gesamtdurchschnitt abgezogen; so entsteht eine Zahl zwischen −3 und +3, neben dem rohen Durchschnitt. Wer bei allem hoch ankreuzt, bei dem stellt die Differenz die wahre Reihenfolge wieder her; darauf weist auch die Metaanalyse hin (Parks-Leduc et al., 2015).
+Vom Durchschnitt des Hedonismus-Paares wird dein Gesamtdurchschnitt abgezogen; so ergibt sich typischerweise eine Zahl zwischen −3 und +3 (die Skala könnte auch extremere Werte liefern, die Anzeige zeigt diesen Bereich), neben dem Rohdurchschnitt. Wer alles hoch bewertet, dem gibt die Differenz die wahre Reihenfolge zurück; auch die Metaanalyse von Parks-Leduc und Kollegen (2015) legt nahe, bei Werten um individuelle Skalennutzung zu korrigieren.
 
-Dein Glück misst die Zahl nicht, ebenso wenig, auf welchem Weg du zur Freude gelangst oder ob das gut für dich ist. Aus zwei Aussagen geht nicht hervor, ob du an Essen, Ruhe oder Gesellschaft denkst. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, Normwerte gibt es nicht.
+Dein Glück misst die Zahl nicht, auch nicht, auf welchem Weg du zur Freude kommst oder ob das gut für dich ist. Aus zwei Aussagen ist nicht ersichtlich, ob du an Essen, Ruhe oder Gesellschaft denkst. Eine eigene Validierung der ungarischen Fassung ist uns nicht bekannt, und es gibt keine Norm: Auf die ungarischen Daten des European Social Survey stützen wir uns hier nicht, vergleiche die Zahl also nur mit dir selbst.
 
 ## Wie es funktioniert {d}
 
-[modell] Auf der Seite der Offenheit steht der Hedonismus im Kreis neben der Stimulation und berührt auch die Werte der Selbststärkung (Leistung). Ihm gegenüber liegen Konformität, Tradition und Selbsttranszendenz. Das bedeutet, dass die Waage zwischen dem Genuss der Gegenwart und einem längerfristigen oder auf andere gerichteten Ziel zeitweise angespannt sein kann.
+[modell] Im Wertekreis liegt der Hedonismus an der Grenze zwischen Offenheit für Wandel und Selbststärkung (Macht, Leistung), neben der Stimulation. Gegenüber stehen die Werte der Bewahrung (Konformität, Tradition, Sicherheit) und teilweise die Selbsttranszendenz (Wohlwollen, Universalismus). Die Waage zwischen dem Genuss der Gegenwart und einem langfristigen oder auf andere gerichteten Ziel kann deshalb zeitweise angespannt sein.
 
-[kutatás] In den Untersuchungen von Bardi und Schwartz (2003) hing Hedonismus mäßig mit dem Verhalten zusammen, das ihn ausdrückt. Das heißt, der Wert zeigt sich in gewissem Maß in deinen Tagen, aber nicht eindeutig.
+[kutatás] In den Untersuchungen von Bardi und Schwartz (2003) hing der Hedonismus mäßig mit den Verhaltensweisen zusammen, die ihn ausdrücken. Das heißt, der Wert zeigt sich einigermaßen in deinen Tagen, aber nicht eindeutig.
 
 [magyarázat] Der Zusammenhang ist teilweise deshalb locker, weil der Ausdruck von Genuss von den Normen des Umfelds geformt wird.
 
@@ -35,7 +35,7 @@ Dein Glück misst die Zahl nicht, ebenso wenig, auf welchem Weg du zur Freude ge
 
 Warum ist dir Freude wichtig? Darauf antwortet keine einzelne Zahl; es kann mehrere Antworten geben.
 
-[kutatás] Nach der Zusammenfassung von Sagiv und Schwartz (2022) wird der Ursprung von Werten gemeinsam von Kultur, Lebenslage und Persönlichkeit geformt. In der Metaanalyse von Parks-Leduc et al. (2015) erklärten Eigenschaften die Werte nur mäßig, Hedonismus ist also keine bloße Veranlagung.
+[kutatás] Laut der Zusammenfassung von Sagiv und Schwartz (2022) formen Kultur, Lebenslage und Persönlichkeit gemeinsam die Werte. In der Metaanalyse von Parks-Leduc und Kollegen (2015) war der Zusammenhang zwischen Persönlichkeitsmerkmalen und Werten nicht allgemein groß, Hedonismus ist also keine bloße Veranlagung.
 
 [modell] Ein Weg ist das Umfeld: Wo Freude ein natürlicher Teil des Lebens war, fällt es leichter, ohne Schuldgefühl zu genießen. Ein anderer ist der Mangel: Wer lange im Verzicht gelebt hat, sucht später womöglich stärker nach Genuss. Ein dritter ist Stress: In einer belastenden Zeit kann das Verlangen nach Belohnung zunehmen.
 
@@ -76,7 +76,7 @@ Aufrechterhaltender Kreislauf: Stress weckt Verlangen, der Genuss lindert vorüb
 
 *Stärken:* der Genuss des Augenblicks, Fürsorge für dich selbst, Heiterkeit, Verbundenheit, die Fähigkeit zur Erholung.
 
-*Blinde Flecken:* Aufschieberei, das Zurückdrängen künftiger Folgen, Genuss als Flucht, die Empörung des Umfelds.
+*Blinde Flecken:* Aufschieben, das Zurückdrängen künftiger Folgen, Freudesuche als Flucht und deren Folge: die Empörung oder Distanzierung des Umfelds.
 
 ## Abgrenzung
 
@@ -100,7 +100,7 @@ Die Bereiche sind von uns selbst gebaute Rahmen; kein Forschungsgrenzwert steht 
 
 ## Fallbeispiele
 
-Panna, Gábor und Edit sind erfundene Personen; was sie erleben, dient nur der Veranschaulichung.
+Panna, Gábor und Ervin sind erfundene Personen; was sie erleben, dient nur der Veranschaulichung.
 
 ### Panna, 31, Bäckerin
 
@@ -132,18 +132,18 @@ Gábor tauscht die teuren Unternehmungen gegen günstigere gemeinsame aus und be
 
 [kérdés] Welche deiner Freuden gibt dir am meisten für am wenigsten Geld?
 
-### Edit, 58, Krankenpflegerin
+### Ervin, 58, Krankenpfleger
 
-Edit hat ihr ganzes Leben lang andere versorgt, und doch sticht im PVQ der Hedonismus hervor. Es verwirrt sie, dass sie sich so sehr nach eigener Freude sehnt.
+Ervin hat sein ganzes Leben lang andere versorgt, und doch sticht im PVQ der Hedonismus hervor. Es verwirrt ihn, wie sehr er sich nach eigener Freude sehnt.
 
-[példa] Bei Edit kann sich das Bedürfnis nach eigener Freude unter der Rolle als Pflegende versteckt haben.
+[példa] Bei Ervin kann sich das Bedürfnis nach eigener Freude unter der Rolle als Pfleger verborgen haben.
 
 > „Wann hast du zuletzt etwas nur für dich getan?“
 > „Ich weiß es gar nicht. Vor Jahren.“
 > „Was hast du dabei gefühlt?“
 > „Dass es angenehm war, und ich bekam ein schlechtes Gewissen.“
 
-Edit bucht einmal pro Woche eine Massage und lernt, das schlechte Gewissen als höflichen Gast zu behandeln.
+Ervin bucht einmal pro Woche eine Massage und lernt, das schlechte Gewissen als höflichen Gast zu behandeln.
 
 [kérdés] Was würdest du für dich tun, wenn du dich nicht rechtfertigen müsstest?
 
@@ -192,7 +192,7 @@ Lade jemanden zu einem gemeinsamen Genuss ein und frag, was sie oder er mag.
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Die Beschreibung des Wertekreises beruht auf der Arbeit von Schwartz et al. (2012). Mit einer anderen Messmethode (Forced Choice, drei Untersuchungen) bestätigten auch Lee et al. (2019) die Struktur. Bei italienischen Oberschülern fanden Vecchione und Schwartz (2022) den Hedonismus negativ mit den Noten verbunden.
+[kutatás] Die Beschreibung des Wertekreises beruht auf der Arbeit von Schwartz und Kollegen (2012). Mit einer anderen Messmethode (Best-Worst-Skalierung, drei Studien) stützten auch Lee und Kollegen (2019) die Struktur der verfeinerten Werttheorie. In zwei Studien an italienischen Gymnasiasten fanden Vecchione und Schwartz (2022) Hedonismus und Stimulation negativ mit den Noten zusammenhängend.
 
 [magyarázat] Das ist ein Gruppendurchschnitt, kein Urteil über den Genuss.
 

@@ -5,7 +5,7 @@ title: Suche nach Sinn (MLQ)
 
 ## Kurz gesagt {r}
 
-[példa] Am Tag nach deinem vierzigsten Geburtstag sitzt du im Zug und scrollst nicht durch deine To-do-Liste, sondern denkst darüber nach: Soll das alles gewesen sein? Dein Leben ist nicht schlecht, trotzdem weißt du nicht, ob es das ist, was du willst. Abends blätterst du in Büchern, sprichst mit jemandem darüber, was deinen Großeltern Sinn gegeben hat, und denkst auch an einen Kurs.
+[példa] Am Tag nach deinem vierzigsten Geburtstag sitzt du im Zug und scrollst nicht durch deine To-do-Liste, sondern fragst dich: „Soll das alles sein?" Dein Leben ist nicht schlecht, trotzdem weißt du nicht, ob es das ist, was du willst. Abends blätterst du in Büchern, sprichst mit jemandem darüber, was deinen Großeltern Sinn gab, und denkst an einen Kurs.
 
 [modell] Die zweite Subskala des MLQ fragt, wie aktiv du nach Sinn und Ziel deines Lebens suchst. Du antwortest auf fünf Aussagen auf einer Skala von 1 bis 7, die Summe kann zwischen 5 und 35 liegen; eine höhere Zahl bedeutet intensiveres Suchen. Das ist noch keine Unzufriedenheit, und es ist auch kein Beweis dafür, dass dein Leben von nichts getragen wird.
 
@@ -17,15 +17,19 @@ title: Suche nach Sinn (MLQ)
 
 Die fünf Aussagen der Subskala Suche fragen mit anderen Worten fast dasselbe: „Ich suche immer nach dem Ziel meines Lebens“, „Ich suche nach dem Sinn meines Lebens“, „Ich suche etwas, wodurch sich mein Leben sinnvoll anfühlt“. Eine umgekehrt gepolte Aussage gibt es hier nicht. Die Antworten laufen zwischen „völlig unzutreffend“ und „völlig zutreffend“, die Mitte ist „kann ich nicht entscheiden“.
 
-Die Skala beschreibt, wie sehr dich die Frage beschäftigt, nicht, ob du auf dem richtigen Weg bist. Ein niedriger Wert kann Verschiedenes anzeigen: Du hast gefunden, was du gesucht hast; die Frage interessiert dich nicht; oder du hast die Suche aufgegeben. Die App ordnet das Ergebnis auch in Viertel ein (Vorhandensein und Suche zusammen), wobei ein Wert über 24 „hoch“ ist; diese Grenze ist eine lokale Vereinbarung, kein validiertes Band, und durch keine Quelle gestützt.
+Die Skala beschreibt, wie sehr dich die Frage beschäftigt, nicht, ob du auf dem richtigen Weg bist. Ein niedriger Wert kann Verschiedenes bedeuten: Du hast gefunden, was du gesucht hast; die Frage interessiert dich nicht; oder du hast die Suche aufgegeben. Die Anwendung ordnet das Ergebnis auch in Quadranten (Präsenz und Suche zusammen), wobei ein Wert über 24 als „hoch" gilt; diese Grenze ist eine lokale Vereinbarung, kein validiertes Band. Die Quelle der Grenze, etwa die Auswertungsanleitung des Autors, konnte ich nicht prüfen, deshalb berufe ich mich nicht darauf.
 
-Die ursprüngliche Struktur des MLQ bestätigten Naghiyaee und Kolleginnen und Kollegen auch bei 301 Menschen mit lebensbedrohlicher Erkrankung. Die ungarische Übersetzung des Textes ist lokal und wurde an keiner ungarischen Stichprobe untersucht; der Wert ist keine Diagnose und lässt sich nur vorsichtig mit anderen Maßen vergleichen. Der Fragebogen geht nicht auf religiösen Glauben, Berufung oder Zukunftspläne ein, deshalb lässt sich auch dazu nichts aus ihm ablesen.
+Die ursprüngliche zweifaktorielle Struktur des MLQ bestätigten Naghiyaee und Kollegen auch bei 301 iranischen Patientinnen und Patienten mit lebensbedrohlicher Krankheit (Krebs, multiple Sklerose). Die ungarische Übersetzung des Textes ist lokal und wurde an keiner ungarischen Stichprobe geprüft, der Wert ist keine Diagnose, und mit anderen Messwerten lässt er sich nur vorsichtig vergleichen. Der Fragebogen geht nicht auf religiösen Glauben, Berufung oder Zukunftspläne ein, daher lassen sich diese ebenfalls nicht daraus ablesen.
+
+[modell] Präsenz (mlq.P) und Suche ergeben zusammen vier Quadranten. Das sind vereinfachte Bilder; die Anwendung nennt Werte über 24 hoch (eine lokale Grenze), und sie bietet keine Diagnose, sondern einen Gesprächsanstoß.
+
+**Präsenz hoch, Suche hoch.** Du spürst, dass dein Leben sinnvoll ist, und suchst dennoch weiter: Das kann Vertiefung, Offenheit sein. **Präsenz hoch, Suche niedrig.** Du empfindest dein Leben als sinnvoll und suchst gerade nicht: ein ruhiger, stabiler Zustand, der manchmal auch mit Starrheit einhergehen kann. **Präsenz niedrig, Suche hoch.** Du hast es noch nicht gefunden und suchst aktiv: Das kann konstruktiv sein, aber auch unruhig und schmerzhaft, besonders wenn es lange dauert. **Präsenz niedrig, Suche niedrig.** Du empfindest dein Leben nicht als sinnvoll und suchst auch nicht: Das kann Erschöpfung, Aufgeben oder Vermeidung sein, und es lohnt sich, auf deine Stimmung zu schauen (phq9.total) und mit jemandem zu sprechen.
 
 ## Wie es funktioniert {d}
 
 [modell] Die Suche verschärft sich, wenn etwas die gewohnte Ordnung stört: ein Wechsel der Lebensphase, ein Verlust, Leere nach einem Erfolg, eine neue Rolle oder einfach das Gefühl „und jetzt?“. Dann sind die gewohnten Antworten nicht mehr überzeugend genug, und man beginnt zu suchen.
 
-[kutatás] Negru-Subtirica und Kolleginnen und Kollegen begleiteten 1062 Jugendliche zu drei Zeitpunkten über ein Schuljahr. Sie fanden, dass die Sinnsuche eine doppelte Natur hat: Sie wurde sowohl durch breites als auch durch grüblerisches Erkunden genährt und sagte jeden Erkundungsprozess voraus. Li und Kolleginnen und Kollegen fanden bei chinesischen und italienischen Jugendlichen, dass die Suche mit höherer Belastung einherging und das Vorhandensein mit niedrigerer, vermittelt über die Selbstkontrolle. Die chinesischen Jugendlichen suchten mehr als die italienischen.
+[kutatás] Negru-Subtirica und Kollegen begleiteten 1062 Jugendliche zu drei Zeitpunkten über ein Schuljahr. Nach ihrer Einschätzung hat die Sinnsuche eine doppelte Natur: Sowohl breite als auch grüblerische Exploration hielten sie aufrecht, und sie sagte alle Explorationsprozesse positiv voraus. Li und Kollegen fanden bei 270 chinesischen und 279 italienischen Jugendlichen, dass die Suche mit höherem Distress einherging und die Präsenz mit niedrigerem, vermittelt über Selbstkontrolle, und dass die chinesischen Jugendlichen mehr suchten als die italienischen.
 
 [magyarázat] Das heißt, die Richtung und die Stimmung der Suche zählen, nicht nur, ob es sie gibt. Breites, neugieriges Erkunden und kreisendes Grübeln können auf derselben Skala sogar denselben Wert ergeben. Auch die Kultur kann zum Niveau beitragen: Aus einer Stichprobe folgt nicht, wie viel du suchen „solltest“.
 
@@ -33,15 +37,17 @@ Die ursprüngliche Struktur des MLQ bestätigten Naghiyaee und Kolleginnen und K
 
 Der Fragebogen verrät nicht, warum du suchst. Es gibt mehrere Wege, und sie können auch zusammenwirken.
 
-[modell] Der erste ist entwicklungsbedingt: In der Jugend und im jungen Erwachsenenalter gehört die Suche selbstverständlich zur Identitätsbildung. Der zweite ist situationsbedingt: Verlust, Krankheit, Scheitern oder der Verlust einer Rolle, die früher Sinn gab (Arbeit, Kind, Beziehung). Der dritte betrifft die Persönlichkeit: Offenere, neugierigere, nachdenklichere Menschen neigen eher zum Suchen (hier knüpft bf.O an). Der vierte ist der Mangel: Wenn das Vorhandensein niedrig ist, kann die Suche ein Tasten in Richtung einer Lösung sein.
+[modell] Der erste ist der entwicklungsbezogene: In der Jugend und im jungen Erwachsenenalter gehört die Suche selbstverständlich zur Identitätsbildung. Der zweite ist der situative: Verlust, Krankheit, Scheitern oder der Verlust einer Rolle, die früher Sinn gab (Arbeit, Kinder, Beziehung). Der dritte ist der persönlichkeitsbezogene: Offenere, neugierigere, grüblerischere Menschen neigen eher zum Suchen (hier ist bf.O relevant). Der vierte ist der Mangel: Ist die Präsenz niedrig, kann die Suche ein Tasten in Richtung Lösung sein.
 
-[kutatás] Parks theoretischer Überblick behandelt Anstrengungen der Sinnstiftung (meaning-making efforts) getrennt vom Ergebnis, und nach der untersuchten Literatur ist auch die Qualität der Anstrengungen nicht nebensächlich. Naghiyaee und Kolleginnen und Kollegen fanden in einer Patientenstichprobe einen positiven Zusammenhang zwischen den beiden Subskalen, anders als frühere Untersuchungen; Qiu und Kolleginnen und Kollegen fanden bei Kindern um 11 Jahre einen positiven Zusammenhang zwischen Suche und Vorhandensein.
+[kutatás] Parks theoretische Übersicht behandelt die sinnstiftenden Bemühungen (meaning-making efforts) getrennt vom Ergebnis, und nach der untersuchten Literatur ist auch die Qualität der Bemühungen nicht nebensächlich. Naghiyaee und Kollegen fanden bei Patientinnen und Patienten mit lebensbedrohlicher Krankheit einen positiven Zusammenhang zwischen den beiden Subskalen, im Gegensatz zu früheren Studien; Qiu und Kollegen fanden bei 478 Kindern und Jugendlichen (Durchschnittsalter 11,3 Jahre), dass Suche und Präsenz positiv zusammenhingen.
 
 [magyarázat] Deshalb sollte die Suche nicht als Beweis für einen Mangel gelten. Gleichzeitig ist ihr Verhältnis nicht konstant: Es hängt von Alter, Situation und Kultur ab.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-In der Suche können sich mehrere Bedürfnisse verbergen: Identität, Zugehörigkeit, Bedeutsamkeit und Freiheit. Wer wenig Halt bekam, erkundet oft mehr; wen viele Wahlmöglichkeiten erwarteten, den lähmt gerade die Fülle.
+In der Suche können mehrere Bedürfnisse stecken: Identität, Zugehörigkeit, Bedeutsamkeit und Freiheit.
+
+[modell] Es kann sein, dass jemand, der wenig Halt bekam, stärker sucht, und es kann auch sein, dass jemanden, der von vielen Möglichkeiten umgeben ist, die Fülle lähmt. Das ist eine allgemeine Vorstellung, keine bewiesene Regel, und auch die Forschung zur Überfülle an Auswahl ist nicht eindeutig.
 
 Der innere Konflikt spannt sich zwischen „bleiben“ und „aufbrechen“: zwischen dem Sicheren, aber Leeren und dem Sinnvollen, aber Unsicheren. Manchmal auch zwischen „ich müsste es längst wissen“ und „ich habe es immer noch nicht gefunden“.
 
@@ -67,6 +73,10 @@ Eine Suchphase kann der Tod eines Großelternteils, der Auszug des Kindes, das A
 
 **Glaube und Weltanschauung.** Viele suchen hier: zwischen Kirchen, Philosophien, Gemeinschaften.
 
+**Alter und Kultur.** Die Forschung in diesem Kapitel betrifft Jugendliche und Patienten; zur Suche im Erwachsenen- und im hohen Alter führe ich keine an.
+
+[magyarázat] Es kann sein, dass die Suche im jungen Erwachsenenalter ausgeprägter ist, in der Lebensmitte mit Fragen der Veränderung wächst und im Alter im Rückblick erscheint; das ist kein Forschungsergebnis, sondern eine Frage, die du dir stellen kannst. Auch die Kultur prägt, wie selbstverständlich Suchen ist: In der chinesischen und italienischen Stichprobe von Li et al. unterschied sich das Ausmaß der Suche.
+
 **Freundschaft.** Die Suche kann zu neuen Menschen führen, aber alte Freunde verstehen die Veränderung manchmal nicht.
 
 ## Stärken und blinde Flecken
@@ -81,7 +91,7 @@ Eine Suchphase kann der Tod eines Großelternteils, der Auszug des Kindes, das A
 
 ## Abgrenzung
 
-**Vorhandensein (mlq.P).** Das Vorhandensein sagt, wie sinnvoll du dein Leben empfindest, die Suche, wie sehr du erkundest. Beide zusammen zeigen am meisten.
+**Präsenz (mlq.P).** Die Präsenz sagt, wie sinnvoll du dein Leben empfindest, die Suche, wie sehr du suchst. Beides zusammen zeigt am meisten.
 
 **Neugier.** Neugier ist allgemeine Offenheit, die Suche richtet sich konkret auf den Sinn deines Lebens.
 
@@ -93,7 +103,7 @@ Eine Suchphase kann der Tod eines Großelternteils, der Auszug des Kindes, das A
 
 Die folgenden Bänder sind nur lokale Vereinbarungen (das „hoch“ ist der Schnitt der Oberfläche über 24), Normen stehen nicht dahinter.
 
-**Niedriger (5–17).** Du suchst im Moment wenig nach deinem Ziel. Das kann Ruhe, Desinteresse oder Erschöpfung bedeuten; die Subskala Vorhandensein hilft, das zu unterscheiden.
+**Niedriger (5–17).** Du suchst gerade wenig nach deinem Ziel. Das kann Beruhigung, Desinteresse oder Erschöpfung bedeuten; die Subskala Präsenz hilft zu unterscheiden.
 
 **Mittel (18–24).** Die Suche ist mäßig und tritt zeitweise hervor. Häufig in sich wandelnden Lebensphasen.
 
@@ -115,7 +125,7 @@ Sein Mentor fragt:
 > „Nichts, ich weiß noch nicht, was ich will.“
 > „Wie wäre es, wenn du dir eine Woche lang anschaust, was ein Übersetzer macht?“
 
-Dani begleitet eine Woche lang einen Bekannten. Er kommt nach Hause und sagt, das sei nicht sein Weg, aber Chemie könnte es sein. Die Unsicherheit ist nicht verschwunden, nur seine Frage wurde konkreter.
+Dani begleitet eine Bekannte eine Woche lang. Er kommt nach Hause mit der Erkenntnis, dass das nicht sein Weg ist: Die Übersetzerin sitzt den ganzen Tag allein über dem Text, ihn zieht dagegen das Experimentieren an. Deshalb meldet er sich in der folgenden Woche zu einem Besuch in einem Chemielabor an. Die Unsicherheit ist nicht verschwunden, nur seine Frage ist konkreter geworden.
 
 [kérdés] Welche Möglichkeit könntest du dir nächste Woche ansehen, ausprobieren?
 
@@ -189,7 +199,7 @@ Frage jemanden, der älter oder erfahrener ist als du, was ihm in seinem Leben R
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn das Grübeln immer quälender wird, sich dein Schlaf und dein Appetit verändern, dir die täglichen Aufgaben entgleiten oder du fühlst, dass das Leben sinnlos ist und du aufhören möchtest, bleib nicht allein damit. Ein Hausarzt bzw. eine Hausärztin, ein Psychologe bzw. eine Psychologin oder die Hotline für seelische Erste Hilfe 116-123 (Ungarn) sind jeweils ein guter Anfang; bei unmittelbarer Gefahr ist die 112 der erste Anruf. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn das Grübeln immer quälender wird, sich dein Schlaf und Appetit verändern, dir die täglichen Aufgaben entgleiten oder du das Gefühl hast, das Leben sei sinnlos, und du nicht mehr leben möchtest oder an Selbstverletzung denkst, bleib nicht allein damit. Deine Hausärztin bzw. dein Hausarzt, eine Psychologin bzw. ein Psychologe oder die ungarische Telefonseelsorge Lelki Elsősegély Telefonszolgálat (116-123) sind ein guter Anfang; bei unmittelbarer Gefahr ist die 112 der erste Anruf.
 
 ## Literatur und Grenzen {d}
 

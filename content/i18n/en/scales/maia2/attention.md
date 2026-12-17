@@ -95,7 +95,9 @@ Before a stage performance Szabolcs attends to his breathing, it is routine. On 
 > "What is the difference?"
 > "At home there is nothing at stake."
 
-[modell] In Szabolcs's case the skill is there, it is tied to the situation. Everyday practice can be a transfer of the already familiar method.
+[példa] In Szabolcs's case the skill is there, it is tied to the situation. Everyday practice can be a transfer of the already familiar method.
+
+[kérdés] Which everyday situation would you carry over what you already know from the stage?
 
 ### Pál, 63, retired postman
 
@@ -105,7 +107,9 @@ Pál does exercises because of knee pain. When he feels pain, he tenses his whol
 > "Have you tried sensing your whole body?"
 > "So that the pain is just one part of many?"
 
-[magyarázat] Item 21 of the scale asks about this skill. Pál's physiotherapist recommended practising it, alongside a medical examination of the persistent knee pain.
+[példa] Item 21 of the scale asks about this skill. Pál's physiotherapist recommended practising it, alongside a medical examination of the persistent knee pain.
+
+[kérdés] What would you feel if, besides the aching part, you also looked for one neutral spot in your body?
 
 **What the three cases have in common.** Vera finds it hard to direct attention because of lack of time, Szabolcs because of dependence on the situation, Pál because of pain; the skill can be practised in all three.
 

@@ -17,7 +17,7 @@ title: Security
 
 The two sentences belonging to it each describe a person. One finds it important to live in a safe environment, and avoids whatever would endanger it. The other expects the state to guarantee citizens' security against every threat. You give the similarity on a six-step scale; the program relates the score to your own 21-item average (zero is average importance, a positive number is more important to you).
 
-The translation of the local version is unofficial, and I found no Hungarian validation. It is important that the second item is of a social and political nature: someone may protect their own home strictly and still think differently about the role of the state. In such a case the two answers differ, and the average hides this.
+The translation of the local version is unofficial. An official Hungarian translation of the ESS human values scale may exist, and our item wording may differ from it; I could not compare them here, and I found no Hungarian validation either. It is important that the second item is of a social and political nature: someone may protect their own home strictly and still think differently about the role of the state. In such a case the two answers differ, and the average hides this.
 
 About anxiety, actual caution or political affiliation the score states nothing. It is put together from two answers, so it is more a mood picture than a measurement. The separators of the band (±0.5) are our own convention.
 
@@ -25,9 +25,11 @@ About anxiety, actual caution or political affiliation the score states nothing.
 
 [modell] According to the theory, security looks at life from the side of avoiding real or perceived threat and maintaining basic needs (food, home, safety). On the circle it is a neighbor of conformity and tradition: all three offer order and conservation. Opposite stand stimulation and self-direction, seeking the new and independence.
 
+[magyarázat] The neighbors and opposites on the circle give a picture when read together: if tradition and conformity are also high alongside security, conservation gives a uniform direction; if stimulation or self-direction are also high, the pull between the two may create tension, and it is worth seeing which one wins in which situation. A single value never describes a person.
+
 [kutatás] The 2012 study by Schwartz and colleagues, based on 6059 people in ten countries, found that values form a circular motivational order, and in the refined model security splits into further sub-values. This may explain why your two items can also point in opposite directions.
 
-[kutatás] In the 2015 meta-analysis by Fischer and Boer, based on 14 countries and 9935 people, the link between personality traits and values was looser where financial, ecological or social threat is stronger. So the sense of danger shapes not only the person but also how value and personality are related in them.
+[kutatás] In the 2015 meta-analysis by Fischer and Boer, based on 14 countries and 9935 people, the link between personality traits and values was weaker where financial, ecological or social threat (country-level indicators) was greater, and stronger where it was smaller. This is not about the individual's sense of danger but about the environment.
 
 ## Where it may come from {d}
 
@@ -37,7 +39,7 @@ The score doesn't show why the weight of security became just this size in you. 
 
 [modell] The second is the historical and economic situation you grew up in. The third is temperament: some people are more sensitive to change and risk. The fourth is adult responsibility: with a child, a mortgage, an elderly parent, security can naturally come to the fore.
 
-[kutatás] According to longitudinal studies with police recruits, university students and people moving from Poland to Britain (Bardi et al., 2014), values already fit the new situation at the start, and only changed substantially with the big change, the move. So across life stages the weight of security can shift too.
+[kutatás] In three longitudinal studies with police recruits, university students (psychology and business) and people moving from Poland to Britain (Bardi et al., 2014), values already fit the new situation at the start, and value change was most evident with the biggest life change, the move. [magyarázat] So after a major life change the weight of security can shift too.
 
 ## Unmet needs and inner conflict
 
@@ -47,7 +49,7 @@ The inner conflict is often a tension between the desire for the new and for the
 
 ## What the voice sounds like in the body and in language
 
-The voice of security is forward-looking and conditional: "what if", "better not", "better safe than sorry". In the body there can be tightness in the shoulders, a checking glance, relief at the sight of order. When the request turns into worry, the sentences become general: "nothing is certain", "you can't trust anyone".
+[példa] The voice of security is forward-looking and conditional: "what if", "better not", "better safe than sorry". In the body there can be tightness in the shoulders, a checking glance, relief at the sight of order. When caution turns into worry, the sentences become general: "nothing is certain", "you can't trust anyone".
 
 ## Typical automatic thoughts
 
@@ -75,13 +77,13 @@ One form of the maintaining cycle is checking: it reassures in the short term, i
 
 **Money and home.** Here the value is often tangible: reserves, insurance, order.
 
-**Health.** Prevention (screening, a spare supply of medication) is a sensible expression of security; constant checking, on the other hand, can exhaust you.
+**Health.** Prevention (screening, a spare supply of medication) is a sensible expression of security; constant checking, on the other hand, can exhaust you. Sensible caution is when the danger is real and the measure matches its size (a lock, insurance, a medical screening). A sense of lasting threat is worth considering when the danger is small or uncertain, yet the worry lasts for days and crowds out other things.
 
 ## Strengths and blind spots
 
 *Strengths.* A person who finds security important is generally forward-looking, reliable, protective. They are the one who knows where the spare key is.
 
-*Blind spots.* Excessive conservation can stall development, and avoiding risk sometimes does more harm than the risk itself. At the other extreme, with a low value of security it is easier to drift into situations you are not prepared for.
+*Blind spots.* [magyarázat] Excessive conservation can stall development, and avoiding risk sometimes does more harm than the risk itself. At the other extreme, with a low value of security it may happen that it is easier to drift into situations you are not prepared for.
 
 ## Telling it apart
 
@@ -93,7 +95,9 @@ One form of the maintaining cycle is checking: it reassures in the short term, i
 
 **Security and power.** Power wants to influence, security wants to protect. Both may pull toward control, but from a different driving force.
 
-[kutatás] From the summary of sixty studies (Parks-Leduc et al., 2015) it appears that the link between value and trait is mostly only of moderate strength, so a high value of security is not the same as emotional instability. A larger overview also indicates that scores are worth adjusting to your own average.
+[magyarázat] **The two items separately.** One is about personal security (your own environment), the other about societal security (the role of the state). If the first is high and the second low, you find personal safety important but do not expect it from the state; the other way round, communal guarantees matter more than the orderliness of your own surroundings. The two numbers say something separately, the mean does not.
+
+[kutatás] According to a summary of sixty studies (Parks-Leduc et al., 2015), the link between values and traits is consistent but not generally large, that is, the two are distinct constructs; emotionally based traits are less strongly related to values, so a high value of security is not the same as emotional instability. The same review advises controlling for personal scale-use tendencies, which is why the program adjusts the score to your own mean.
 
 ## Low, medium and high score {d}
 
@@ -124,7 +128,7 @@ Her friend asks:
 > "And what would that have meant?"
 > "That... I'd come home. That's all."
 
-Nóra writes down her risks and her reserves, and at the next offer she already decides on the basis of the latter.
+Nóra writes down her risks and her reserves, and at the next offer she decides based on her reserves.
 
 What is worth noticing? She didn't deny the danger but sized it.
 
@@ -167,6 +171,14 @@ After Sunday lunch her daughter speaks up:
 What is worth noticing? The value of security and anxiety are separate questions.
 
 [kérdés] How much news, how much information can you take so that it gives you security and doesn't take it away?
+
+### Bence, 24, graphic designer
+
+[példa] Bence's value of security is low: he experiences freelance work and moving around as excitement and builds hardly any reserves. In one month a large order falls through.
+
+Bence does not suddenly become cautious, but he sets aside a three-month minimum and keeps the risk-taking where it does no harm. A low value is thus not a fault but a strength that deserves a safety net.
+
+[kérdés] Where does your risk-taking help, and where would you need to put a net beside it?
 
 **Connecting thought.** Nóra drew proportions for the risk, Péter gave room to flexibility, Ágnes sought an answer to her nighttime restlessness at the doctor's.
 
@@ -221,6 +233,6 @@ In itself, that security matters a lot to you is not a problem. Turn to a profes
 
 ## Literature and limitations {d}
 
-[kutatás] What I have described here relies on the studies named above. The wider picture of cross-cultural value research is shown by the summary of Sagiv and Schwartz (2022).
+[kutatás] What I have described here rests on these studies: Schwartz et al. (2012, the circular model), Fischer and Boer (2015, personality and values, threat), Parks-Leduc et al. (2015, traits and values, scale use), Bardi et al. (2014, value change at life transitions). A broader picture of cross-cultural value research is given by the review of Sagiv and Schwartz (2022), which also discusses links between values and personality, well-being and behavior.
 
 Two locally translated items give the score. I know of no Hungarian validation, no professional review has taken place yet, and a high value of security does not point to illness.

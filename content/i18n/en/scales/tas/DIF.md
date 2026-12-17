@@ -74,11 +74,11 @@ The DIF difficulty mainly shows up in dense, fast situations: during a conflict,
 
 **Physical health.** Because bodily and emotional signals get mixed up, you often turn to a doctor, which is justified. It matters that the examination really rules out or finds the physical causes.
 
-**Friendship.** The "fine" you give to the question "how are you?" is often not avoidance, you just have no better word.
-
 ## Strengths and blind spots
 
-*Strengths.* Someone who has difficulty identifying feelings is often calmer during mood swings, and does not let emotion sweep them away. Many people are good at focusing on concrete tasks.
+*Strengths.* You may be good at focusing on concrete tasks, and look calm from the outside even if you do not know what is going on inside. We do not know whether difficulty identifying feelings protects against emotional swings.
+
+[kutatás] The 2022 meta-analysis by Seah and Coifman found, across 17 studies, that more precise differentiation of negative emotions went weakly (r = −0.15) with less problematic regulatory behaviour. This is a related but not identical concept to DIF.
 
 *Blind spots.* Because of the haze, you notice late when something is too much. The second: it is not easy to read other people's feelings either if your own are hard to read. The third: the tension behind a high value can be mistaken for alexithymia, although it may be temporary.
 

@@ -15,17 +15,21 @@ title: Bindungsvermeidung je Beziehung (ECR-RS)
 
 ## Was die Skala misst und was nicht {d}
 
-Vermeidung beschreibt das Unbehagen bei Nähe und beim Sich-Verlassen auf einen anderen Menschen. Von den sechs Items sind vier umgekehrt: Dort bedeutet höhere Zustimmung weniger Vermeidung. Die Auswertung und die Reihenfolge der Items habe ich in frei zugänglichen Veröffentlichungen geprüft (Maghfira 2023, Azayem 2024); den ursprünglichen Fragebogen beschrieben Fraley und Kollegen 2011.
+Vermeidung beschreibt das Unbehagen bei Nähe und beim Sich-auf-andere-Verlassen. Von den sechs Items sind vier umgekehrt: Dort bedeutet höhere Zustimmung weniger Vermeidung. Die Beschreibung der Skala und der Auswertung beruht auf der Originalveröffentlichung: Der ECR-RS wurde 2011 von Fraley und Kollegen beschrieben. Die ungarische Fassung ist eine lokale Übersetzung davon. Der Wortlaut der Items und die Reihenfolge der umgekehrten Items sind die eigene Einstellung der Plattform, gestützt auf diese Veröffentlichung.
 
-Die Idee des ECR-RS ist, dass das Bindungsmodell je nach Beziehung verschieden sein kann. Ausgehend von den Antworten von mehr als einundzwanzigtausend Online-Teilnehmenden fanden die Autoren die Werte zuverlässig. In einer kleineren Stichprobe (388 Personen) sagte die Messung je Beziehung die meisten Ergebnisse genauer voraus als die allgemeine Messung der Bindung.
+Die Idee des ECR-RS ist, dass das Bindungsmodell je nach Beziehung unterschiedlich sein kann. [kutatás] Ausgehend von den Antworten von mehr als einundzwanzigtausend Online-Teilnehmenden fanden die Autoren die Werte zuverlässig. In einer kleineren Stichprobe (388 Personen) sagten beziehungsspezifische Messungen Beziehungs- und individuelle Ergebnisse im Allgemeinen besser voraus als breitere, allgemeine Bindungsmessungen; Persönlichkeitsmerkmale sagten dagegen die allgemeinen Messungen besser voraus. Laut der Veröffentlichung sagte die Größe des Unterschieds zwischen den vier Beziehungen für sich genommen (unabhängig vom durchschnittlichen Sicherheitsniveau) keine psychischen Ergebnisse voraus.
 
-Vermeidung ist nicht gleich Kälte und keine Schwäche. Sie zeigt nicht, ob der andere gut ist oder nicht, und auch nicht, was du wirklich fühlst. Eine Diagnose steht nicht dahinter. Der ungarische Text ist eine lokale Übersetzung, und eine validierte ungarische Fassung des ECR-RS habe ich nicht gefunden. Auch Wertebänder ziehen wir nicht: Wir haben keinen veröffentlichten Grenzwert verwendet.
+Vermeidung ist nicht gleich Kälte und keine Schwäche. Sie zeigt nicht, ob der andere gut ist oder nicht, und auch nicht, was du wirklich fühlst. Eine Diagnose steht nicht dahinter. Der ungarische Text ist eine lokale Übersetzung, und eine validierte ungarische Fassung des ECR-RS habe ich nicht gefunden. Wir ziehen auch keine Wertbereiche: Wir haben keinen veröffentlichten Grenzwert verwendet.
+
+Auch die Logik des Ausfüllens ist wichtig: Wenn eine der Personen nicht mehr lebt oder du nie jemanden in dieser Rolle hattest, denke an die Person, die dieser Rolle am nächsten steht. Wenn die Beziehung verletzend, unsicher oder bedrohlich war, kann hohe Vermeidung auch eine schützende, sinnvolle Anpassung sein, kein Fehler und keine „schlechte Eigenschaft“. Dann lautet die Frage nicht, wie du näherkommen könntest, sondern was du gebraucht hast und was du jetzt brauchst. Wenn dich das Ausfüllen aufwühlt, höre auf und sprich mit einer vertrauten Person oder einer Fachperson.
 
 ## Wie es funktioniert {d}
 
-[modell] Der Kern der vermeidenden Richtung ist, dass Nähe und Abhängigkeit unangenehm oder riskant sind. Entsprechend besteht die Lösung darin, Selbstständigkeit zu betonen, Gefühle zurückzuhalten und Schwierigkeiten allein zu bewältigen. Nach der Arbeit von Hazan und Shaver zur Bindung im Erwachsenenalter zeigen sich Bindungsstile in erwachsenen Beziehungen auch in Unterschieden darin, wie Liebe erlebt wird.
+[modell] Der Kern der vermeidenden Richtung ist, dass Nähe und Abhängigkeit unangenehm oder riskant sind. Entsprechend besteht die Lösung darin, Selbstständigkeit zu betonen, Gefühle zurückzuhalten und Schwierigkeiten allein zu bewältigen.
 
-[kutatás] Bei Jugendlichen (15-18 Jahre, n = 1999) erhielten Feddern Donbaek und Elklit sowohl für die Eltern- als auch für die Beste-Freund-Beziehung zwei zusammenhängende Dimensionen und hielten dies für eine akzeptable Struktur. Nach der Analyse von Fraley, Waller und Brennan können die Auswertungsmethoden verbreiteter Bindungsskalen (Mitteln, Summieren) verzerren, weil die Items nicht gleich informativ sind.
+[kutatás] Nach zwei Fragebogenstudien von Hazan und Shaver (1987) unterschieden sich die drei Bindungsstile (sicher, vermeidend, ängstlich-ambivalent) auch vorhersagbar darin, wie Erwachsene romantische Liebe erlebten, und der Stil hing auch mit den Kindheitsbeziehungen zu den Eltern zusammen. Nach dem Überblick von Mikulincer und Shaver (2012) ist Bindungsunsicherheit ein wesentlicher Beitrag zu psychischen Störungen, und die Stärkung der Sicherheit kann die Besserung fördern. Nach der Zusammenfassung von Simpson und Rholes („Adult Attachment, Stress, and Romantic Relationships“) gehen Vermeidung und Angst in stressigen Situationen mit unterschiedlichen Mustern der Emotionsregulation einher. Das sind Ergebnisse auf Gruppenebene, nicht spezifisch für den ECR-RS.
+
+[kutatás] Bei Jugendlichen (15-18 Jahre, n = 1999) erhielten Feddern Donbaek und Elklit sowohl für die Eltern- als auch für die Beste-Freund-Beziehung zwei zusammenhängende Dimensionen und hielten dies für eine akzeptable Struktur. Nach der Analyse von Fraley, Waller und Brennan (2000) können die Auswertungsmethoden verbreiteter Bindungsskalen (Mitteln, Summieren) verzerren, weil die Items nicht gleich informativ sind.
 
 [magyarázat] Die Zahlen sind also Anhaltspunkte, keine Urteile.
 
@@ -41,7 +45,7 @@ Zur Herkunft der Vermeidung gibt der Fragebogen keine Antwort.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Dahinter steht oft das Bedürfnis nach Selbstbestimmung und nach Schutz vor Enttäuschung, neben dem Wunsch nach Nähe.
+[modell] Dahinter steht oft das Bedürfnis nach Selbstbestimmung und nach Schutz vor Enttäuschung, neben dem Wunsch nach Nähe.
 
 Die eine Stimme sagt: „Ich hänge von niemandem ab.“ Die andere fügt leise hinzu: „Es wäre gut, wenn jemand wüsste, was in mir vorgeht.“
 
@@ -72,7 +76,7 @@ Der aufrechterhaltende Kreislauf: Schwierigkeit, Rückzug, kurze Erleichterung, 
 
 ## Lebensbereiche
 
-**Mutter, Vater.** In der Elternbeziehung kann Vermeidung höflicher oberflächlicher Kontakt oder ein gemiedenes Thema sein. Das bedeutet keinen Mangel an Liebe.
+[modell] **Mutter, Vater.** In der Elternbeziehung kann Vermeidung höflicher oberflächlicher Kontakt oder ein gemiedenes Thema sein. Das bedeutet keinen Mangel an Liebe.
 
 **Partnerschaft.** Dein Partner hat oft das Gefühl, deine Tür sei verschlossen. Zugleich kann Distanz für dich Schutz bedeuten.
 
@@ -165,7 +169,7 @@ Ein kurzes Gespräch, in dem sich jemand doch öffnet:
 
 ## Übungen
 
-Drei Versuche, ergänzend. Wenn dich beim Üben Angst überkommt oder du an Selbstverletzung denkst, leg den Stift weg und suche jemanden, dem du vertraust.
+Vier Versuche, ergänzend. Wenn dich beim Üben Angst überkommt oder du an Selbstverletzung denkst, leg den Stift weg und suche jemanden, dem du vertraust.
 
 ### 1. Ein Satz
 
@@ -190,6 +194,14 @@ Bitte jemanden um eine Kleinigkeit (einen Rat, einen Gefallen) und beobachte, wa
 Schreibe auf, wann der Drang zum Rückzug kam, was ihn auslöste und was du getan hast.
 
 *Achte darauf:* beobachten, nicht urteilen.
+
+### 4. Beziehungslandkarte
+
+*Ziel:* sehen, in welcher Beziehung es leichter oder schwerer ist und warum. *Dauer:* ein Mal, 15 Minuten.
+
+Zeichne die vier Beziehungen auf (Mutter, Vater, Partner, Freund) und schreibe zu jeder, in welcher es dir leicht und in welcher schwer fällt, dich zu öffnen. Schreibe dazu, was hilft (zum Beispiel die Reaktion des anderen, der Einsatz, die Vergangenheit) und was es erschwert. Schau, was die Unterschiede darüber sagen, was du brauchst.
+
+*Achte darauf:* Du musst das Ergebnis nicht verändern; es genügt, wenn du es bemerkst. Wenn bei einer Beziehung schmerzhafte Erinnerungen hochkommen, halte dort an.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

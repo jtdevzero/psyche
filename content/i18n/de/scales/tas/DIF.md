@@ -74,11 +74,11 @@ Die DIF-Schwierigkeit tritt vor allem in dichten, schnellen Situationen auf: mit
 
 **Körperliche Gesundheit.** Weil sich körperliche und emotionale Signale vermischen, gehst du oft zum Arzt, was auch berechtigt ist. Wichtig ist, dass die Untersuchung die körperlichen Ursachen wirklich ausschließt oder findet.
 
-**Freundschaft.** Das „gut“ auf die Frage „wie geht’s?“ ist oft kein Ausweichen, sondern du hast einfach kein besseres Wort.
-
 ## Stärken und blinde Flecken
 
-*Stärken.* Wer Gefühle schwer identifiziert, ist bei Stimmungsschwankungen oft ruhiger und lässt sich vom Gefühl nicht mitreißen. Viele können sich gut auf konkrete Aufgaben konzentrieren.
+*Stärken.* Vielleicht kannst du dich gut auf konkrete Aufgaben konzentrieren und wirkst von außen ruhig, auch wenn du innen nicht weißt, was los ist. Ob schwierige Identifikation vor emotionalen Schwankungen schützt, wissen wir nicht.
+
+[kutatás] Die Metaanalyse von Seah und Coifman (2022) fand in 17 Studien, dass eine genauere Unterscheidung negativer Gefühle schwach (r = −0,15) mit weniger problematischem Regulationsverhalten einherging. Das ist ein verwandter, aber nicht identischer Begriff wie DIF.
 
 *Blinde Flecken.* Wegen des Nebels bemerkst du spät, wenn etwas zu viel ist. Der zweite: Auch die Gefühle anderer sind nicht leicht zu lesen, wenn die eigenen schwerfallen. Der dritte: Die Anspannung hinter einem hohen Wert kann für Alexithymie gehalten werden, obwohl sie auch vorübergehend sein kann.
 

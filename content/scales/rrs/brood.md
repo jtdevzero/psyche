@@ -24,11 +24,11 @@ updated: 2026-12-16
 
 ## Mit mér a skála, és mit nem {d}
 
-A töprengés az RRS-10 másik alskálája. 2003-ban Treynor, Gonzalez és Nolen-Hoeksema a ruminatív válaszstílus-skála tételeiből két alskálát különítettek el: a töprengést (brooding) és a reflektálást (reflection). A rövidített, tíztételes változat a kutatásokban az eredeti skála és a depressziós tünetek tartalmi átfedésének problémájára is válasz volt (Lee 2014). A tételek ellenőrzött szövegét és számozását nyílt hozzáférésű közleményekben találtam meg (Sütterlin 2012, Whitmer 2012, Espinosa 2022).
+A töprengés az RRS-10 másik alskálája. 2003-ban Treynor, Gonzalez és Nolen-Hoeksema a ruminatív válaszstílus-skála tételeiből két alskálát különítettek el: a töprengést (brooding) és a reflektálást (reflection). A tíztételes változatot a depressziós tünetekkel átfedő tételek elhagyásával alakították ki (Treynor és mtsai, 2003); koreai fordítását 79 depressziós betegen vizsgálták (Lee és Kim, 2014). A tételek szövegét és számozását nyílt hozzáférésű közleményekben ellenőriztük (Sütterlin 2012, Whitmer 2012, Espinosa 2022).
 
 A töprengés öt állítása („Mivel érdemeltem ezt ki?”, „Miért reagálok mindig így?”, egy közelmúltbeli helyzet átgondolása azzal, hogy bárcsak jobban alakult volna, „Miért vannak olyan problémáim, amilyenek másoknak nincsenek?”, „Miért nem tudom jobban kezelni a dolgokat?”) a helyzeted és a kívánt állapot közötti távolságra irányuló, kérdező és önértékelő gondolkodást ír le. Sütterlin és munkatársai 300, 15 és 87 év közötti személy mintáján megerősítették, hogy a ruminatív válaszstílus-kérdőív két összetevőre bontható, a töprengésre és a reflektív elmélkedésre; az életkorral a rumináció csökkent, az életelégedettség pedig a töprengéssel függött össze.
 
-A skála azt méri, hogyan szoktál reagálni a rossz hangulatodra. Azt nem árulja el, mennyire vagy lehangolt, és a PHQ-9-et nem pótolja. Nem mér olyan időszakot, amikor nem voltál rosszkedvű, és nem állapít meg diagnózist. A tételek magyar szövege helyi fordítás, hitelesített magyar változatot nem találtam. Határpontot nem közlünk, forrásból átvett érték híján.
+A skála azt méri, hogyan szoktál reagálni a rossz hangulatodra. Azt nem árulja el, mennyire vagy lehangolt, és a PHQ-9-et nem pótolja. Nem mér olyan időszakot, amikor nem voltál rosszkedvű, és nem állapít meg diagnózist. A tételek magyar szövege helyi fordítás, hitelesített magyar változatot nem találtunk. Határpontot nem közlünk, forrásból átvett érték híján.
 
 ## Hogyan működik {d}
 
@@ -36,7 +36,7 @@ A skála azt méri, hogyan szoktál reagálni a rossz hangulatodra. Azt nem áru
 
 [kutatás] Nolen-Hoeksema 1991-es elmélete szerint a rossz hangulat tüneteire, okaira és következményeire koncentráló választ adók depressziós időszaka tovább tarthat, mint azoké, akik elterelik a figyelmüket vagy cselekszenek, mert a töprengés torzítja a gondolkodást és gátolja a gyakorlati cselekvést és a problémamegoldást. Az elmélet későbbi áttekintése szerint a rumináció fokozhatja a depressziót, a negatív gondolkodást, rontja a problémamegoldást és a társas támogatást, viszont a kutatások szerint inkább a kezdetet jósolja, mint az időtartamot.
 
-[kutatás] Aldao és munkatársai 114 vizsgálat 241 hatásméretét összevonva azt találták, hogy a rumináció és a pszichés tünetek (szorongás, depresszió, evési és szerhasználati zavarok) között nagy hatásméretű összefüggés volt, nagyobb, mint a többi vizsgált stratégiánál.
+[kutatás] Aldao és munkatársai 114 vizsgálat 241 hatásméretét összevonva azt találták, hogy a rumináció és a pszichés tünetek (szorongás, depresszió, evési és szerhasználati zavarok) között nagy hatásméretű összefüggés volt; a másik öt vizsgált stratégiánál az összefüggés közepes–nagy vagy kisebb volt.
 
 [magyarázat] Mindez csoportszintű. Nem következik belőle, hogy minden töprengés árt, vagy hogy te egy adott helyzetben rosszul csinálod.
 
@@ -50,7 +50,7 @@ Nem tudható meg a kérdőívből, honnan jön a töprengésre való hajlamod. T
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A töprengés hátterében sokszor a megértés és az igazságérzet igénye van: tudni szeretnéd, miért történt, hogy legközelebb elkerülhesd.
+[modell] A töprengés hátterében lehet a megértés és az igazságérzet igénye: tudni szeretnéd, miért történt, hogy legközelebb elkerülhesd.
 
 Az egyik hang azt súgja: „ha rájövök az okára, megkönnyebbülök”. A másik: „ezerszer átgondoltam, és nem lett jobb”. E kettő között könnyű elakadni.
 
@@ -107,17 +107,19 @@ A fenntartó kör ez: rossz hangulat, ismétlődő kérdések, a hangulat nem ja
 
 **Töprengés és önegyüttérzés.** Az önegyüttérzés azt jelenti, milyen hangon beszélsz magaddal baj idején; a töprengés ellenpólusa lehet.
 
+**Töprengés és reflektálás együtt.** Az alkalmazás mindkét pontszámot megadja, érdemes együtt olvasni őket. *Magas töprengés, magas reflektálás:* sokat gondolkodsz a rossz hangulaton, és közben utána is nézel, mit lehetne kezdeni vele; a töprengés itt is lehet teher, de a reflektálás jelezheti, hogy keresed a kiutat. *Magas töprengés, alacsony reflektálás:* az ismétlődő kérdések mellett kevés a célzott utánagondolás; ilyenkor a „miért” helyett a konkrét kérdések segíthetnek (lásd a gyakorlatokat). *Alacsony töprengés, magas reflektálás:* inkább célzott gondolkodás, kevés önmarcangolás. *Mindkettő alacsony:* ritkán gondolkodsz hosszan a rossz hangulatodon. Sütterlin és mtsai (2012) mindkét összetevő létezését megerősítették, de a pontszámok kombinációinak értelmezése itt nem kutatási eredmény, csak olvasási segítség, és nem diagnosztikus.
+
 ## Alacsony, közepes és magas pontszám {d}
 
-Sávokat nem húzunk, mert határértéket nem vettünk át publikációból. Az alábbiak leíró támpontok, nem rangsor és nem kórjelzés.
+Nincs közölt határérték; az alábbi sávok csak tájékozódók, nem rangsor és nem kórjelzés.
 
 **Alacsony tartomány (5–9 körül).** Rossz hangulatban ritkán ragadsz „miért velem?” típusú kérdésekbe. Ez gyakran jó jel, de előfordulhat, hogy inkább elterelődsz, és az érzések kimaradnak.
 
 **Középső tartomány (10–14 körül).** Időnként előfordul, hogy a töprengés elhúzódik. Érdemes megfigyelni, mikor.
 
-**Magas tartomány (15–20 körül).** Rossz hangulatban gyakran töprengsz, és ez valószínűleg megterhel. Ha ez hetek óta fennáll, és a mindennapokat zavarja, érdemes beszélned valakivel. Az okot a kérdőív nem tárja fel.
+**Magas tartomány (15–20 körül).** Rossz hangulatban gyakran töprengsz, és ez megterhelő lehet. Ha ez hetek óta fennáll, és a mindennapokat zavarja, érdemes beszélned valakivel. Az okot a kérdőív nem tárja fel.
 
-A számok a ponttartomány szerinti tájékozódási közelítések, nem publikált határértékek.
+
 
 ## Esetek
 
@@ -143,7 +145,7 @@ Mi látszik ebből? A kérdések konkretizálása segíthet, de nem szünteti me
 
 ### Tibor, 52 éves, tanár
 
-Tibor válása óta esténként végigjátssza a vitáit. Pontszáma közepes, de este magas.
+Tibor válása óta esténként végigjátssza a vitáit. Pontszáma közepes, de saját bevallása szerint este a töprengés erősebb, mint amit a szám mutat.
 
 [példa] Tibornál a töprengés magány mellett erősödik: nincs, akinek elmondhatná.
 
@@ -176,7 +178,7 @@ Egy beszélgetés, amelyben a töprengés kimondódik:
 
 ## Gyakorlatok
 
-Három rövid próba; a szakember helyét nem veszik át. Ha elsötétülnek a gondolataid, vagy önbántó gondolat támad, hagyd abba, és fordulj valakihez.
+Négy rövid próba; a szakember helyét nem veszik át. Ha elsötétülnek a gondolataid, vagy önbántó gondolat támad, hagyd abba, és fordulj valakihez.
 
 ### 1. Kérdés cseréje
 
@@ -194,7 +196,15 @@ Rossz hangulatban válassz egy kis teendőt (séta, zuhany, üzenet), és csiná
 
 *Figyelj rá:* ne a hangulaton mérd, sikerült-e. Már a megtett lépés számít.
 
-### 3. Megosztás
+### 3. Konkrétan, nem általában
+
+*Cél:* a töprengés elvont szintjéről a konkrétra váltani. *Idő:* egy hét, esténként.
+
+Amikor a „miért vagyok ilyen?” kérdés jön, írd le, mi történt pontosan: mikor, hol, ki mit mondott, és mi az első kicsi lépés. Watkins (2008) áttekintése szerint a gondolkodás elvont vagy konkrét szintje is befolyásolja, hogy az ismétlődő gondolat segít-e vagy árt.
+
+*Figyelj rá:* ez nem terápia, hanem kísérlet; ha nem enyhül, beszélj szakemberrel.
+
+### 4. Megosztás
 
 *Cél:* a gondolatkört kívülálló elé vinni. *Idő:* hetente egyszer.
 
@@ -204,10 +214,12 @@ Mondd el valakinek, mi jár a fejedben, és hallgasd meg a meglátását.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a töprengés és a rossz hangulat hetek óta tart, az alvásod, az érdeklődésed vagy a munkád is megsínyli, forduljál családorvoshoz, pszichológushoz vagy pszichiáterhez. Ha az jut eszedbe, hogy már nem szeretnél élni, vagy bántani akarod magad, ne maradj magadra: a Lelki Elsősegély Telefonszolgálat (116-123) ingyenes és folyamatosan elérhető, közvetlen veszélyben pedig hívd a 112-t.
+Ha a töprengés és a rossz hangulat hetek óta tart, az alvásod, az érdeklődésed vagy a munkád is megsínyli, fordulj családorvoshoz, pszichológushoz vagy pszichiáterhez. Ha az jut eszedbe, hogy már nem szeretnél élni, vagy bántani akarod magad, ne maradj magadra: a Lelki Elsősegély Telefonszolgálat (116-123) ingyenes és folyamatosan elérhető, közvetlen veszélyben pedig hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
+[kutatás] Nemek közti különbség: 159 serdülő vizsgálatában a lányok több töprengést és aggódást jeleztek, és ez magyarázta a depressziós és szorongásos tünetek nemek közti különbségét (Espinosa és mtsai, 2022). Ez csoportszintű, serdülőkre vonatkozó eredmény, felnőttekre és egyénekre nem általánosítható.
+
 [kutatás] Források: az RRS-10 eredeti közleménye (Treynor 2003), a válaszstílus-elmélet (Nolen-Hoeksema 1991), annak áttekintése (Nolen-Hoeksema 2008), a stratégiák metaanalízise (Aldao 2010), az ismétlődő gondolkodás konstruktív és konstruktívtalan formái (Watkins 2008), az alskálák és tételek szerkezete nyílt hozzáférésű közleményekben (Sütterlin 2012, Whitmer 2012, Lee 2014, Espinosa 2022).
 
-Korlát, hogy a tételek két alskálába rendezése nem minden közleményben azonos: egy koreai, depressziós betegeken végzett vizsgálatban a rövidített skála két faktorra bomlott, és a töprengés faktor szorosabban függött össze a depresszióval, a szorongással és az aggódással (Lee 2014). A hivatkozott munkák többnyire angol vagy más nyelvű mintán készültek, a magyar tételek saját fordítások, validálás nélkül. A pontszám nem kórjelzés, szakmai átnézés nem volt.
+Korlát, hogy a tételek két alskálába rendezése nem minden közleményben azonos: egy koreai, 79 depressziós beteggel végzett vizsgálatban a rövidített skála két faktorra bomlott (Lee és Kim, 2014). A hivatkozott munkák többnyire angol vagy más nyelvű mintán készültek, a magyar tételek saját fordítások, validálás nélkül. A pontszám nem kórjelzés, szakmai átnézés nem volt.

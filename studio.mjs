@@ -257,7 +257,7 @@ export function studio50({view,id,main,state,save,esc,C,notice,route}){
  const link=(hash,title)=>'<a class="readChip" href="#'+esc(hash)+'">'+esc(title)+'</a>'
  const testsFor=list=>[...new Set(list||[])].filter(k=>Object.hasOwn(C,k)).map(k=>link('info/'+k,C[k].n)).join(' ')
  const fold=(title,body)=>'<details class="chapter"><summary>'+esc(title)+'</summary>'+body+'</details>'
- const tabs={patterns:'Mintázatok',books:'Könyvtár',paths:'Olvasási utak',partners:'Párban',training:'Önbizalom',focus:'Fókusz'}
+ const tabs={patterns:'Mintázatok',books:'Könyvajánló',paths:'Olvasási utak',partners:'Páros összevetés',training:'Önbizalom',focus:'Fókusz'}
  const open=(title,desc,body)=>{main.innerHTML='<nav class="tabs50">'+Object.entries(tabs).map(([k,v])=>'<a href="#'+k+'" aria-current="'+(view===k?'page':'false')+'">'+v+'</a>').join('')+'</nav><section class="pane studio50"><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p>'+body+'</section>'}
  const prefs=state.studio||{books:[],steps:[],ladder:[],focus:[]}
  const commit=()=>{state.studio=prefs;save()}

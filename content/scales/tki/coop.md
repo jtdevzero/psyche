@@ -5,7 +5,7 @@ instrument: tki
 tier: B
 status: mintafejezet
 review: nincs
-sources: [delak2022, kulesa2023, kuang2025, emran2020, brown2013]
+sources: [delak2022, kuang2025, emran2020, brown2013]
 related: [tki.assert, tki.coll, tki.acc, tki.comp, tki.avoid, tki.compr, obgy.HA, ysq.ss, ysq.us, bf.A]
 updated: 2026-12-15
 ---
@@ -24,11 +24,13 @@ updated: 2026-12-15
 
 Külön tétele nincs: négy mód öt-öt állításának átlagából számolódik. A képlet: (együttműködő + alkalmazkodó) / 2 − (versengő + elkerülő) / 2. A kompromisszumkereső mód kimarad. Amennyiben ugyanazt a pontszámot adod minden módra, az index nulla.
 
-Vegyük észre, hogy a két előjelet a következő módok hordozzák: az együttműködő és az alkalmazkodó mód a másik felé fordulást, a versengő és az elkerülő a másiktól való elfordulást jelenti. Az elkerülő itt a „nincs ügyem veled” oldalra kerül, bár nem ellenséges, a versengő pedig azért, mert a saját győzelmet hajszolja. Ebből az következik, hogy az index nem tesz különbséget a lelkes együttgondolkodó és a mindent megengedő között: mindkettő pozitív értéket hozhat. Az [önérvényesítés-index](tki.assert) mellé téve szétválik a két eset, mert az együttműködő mód ott is, itt is nyer, az alkalmazkodó mód viszont az előbbinél levon, az utóbbinál hozzáad.
+A pozitív előjelet az együttműködő és az alkalmazkodó mód adja: ezek a másik felé fordulást jelentik; a negatív előjelet a versengő és az elkerülő hordozza, ezek a másiktól való elfordulást. Az elkerülő itt a „nincs ügyem veled” oldalra kerül, bár nem ellenséges, a versengő pedig azért, mert a saját győzelmet hajszolja. Ebből az következik, hogy az index nem tesz különbséget a lelkes együttgondolkodó és a mindent megengedő között: mindkettő pozitív értéket hozhat. Az [önérvényesítés-index](tki.assert) mellé téve szétválik a két eset, mert az együttműködő mód ott is, itt is nyer, az alkalmazkodó mód viszont az előbbinél levon, az utóbbinál hozzáad.
 
-Két számtani tény a képletből: a két index összege a szimpla együttműködő mínusz elkerülő érték, a különbségük pedig az alkalmazkodó mínusz versengő érték. A hivatalos eszköz védett és kényszerválasztós, az ilyen eredmény nem vethető össze a helyi Likert-változattal, amelynek magyar validálását nem találtam. A kényszerválasztás ipszativitási gondjait Brown és Maydeu-Olivares (2013) tárgyalja.
+Két számtani tény a képletből: a két index összege a szimpla együttműködő mínusz elkerülő érték, a különbségük pedig az alkalmazkodó mínusz versengő érték. A hivatalos eszköz védett és kényszerválasztós, az ilyen eredmény nem vethető össze a helyi Likert-változattal, amelynek magyar validálását nem találtunk. A kényszerválasztás ipszativitási gondjait Brown és Maydeu-Olivares (2013) tárgyalja.
 
 Az index nem mutatja, őszinte-e az együttműködésed, és azt sem, hogy a másik fél mit él át. Nem helyettesíti a konkrét helyzet vizsgálatát.
+
+Egy számolt példa. Anna módátlagai: együttműködő 4, alkalmazkodó 3, versengő 2, elkerülő 1; az index (4 + 3) / 2 − (2 + 1) / 2 = 3,5 − 1,5 = +2. Béla átlagai: együttműködő 2, alkalmazkodó 2, versengő 4, elkerülő 3; az index (2 + 2) / 2 − (4 + 3) / 2 = 2 − 3,5 = −1,5. Anna a másik felé, Béla a saját ügye és a távolságtartás felé billen, de a módátlagokból többet látsz, mint az egy számból.
 
 ## Hogyan működik {d}
 
@@ -50,9 +52,9 @@ Egy nézeteltérésben ez a tengely azt dönti el, hogy a másik érdekét teher
 
 [magyarázat] Negatív oldalon a versengés és az elkerülés ugyanabból a környezetből is jöhet: ahol a másik oldalra figyelés kockázatos volt, vagy ahol a vita csak nyerni/veszíteni kimenetelű volt. A kérdőívből ez nem derül ki, és az útvonalak keveredhetnek.
 
-[kutatás] Emran és mtsai (2020) narratív áttekintése azt rendszerezi, hogyan vizsgálták az elmúlt harminc évben a kapcsolat kedvéért elhallgatott énrészeket pszichiátriai kórképekkel összefüggésben.
+[kutatás] Emran és mtsai (2020) narratív áttekintése főként nőkre vonatkozó, a „self elhallgatása” elméletre épülő vizsgálatokat rendszerez: azt, hogyan függ össze a kapcsolat kedvéért elhallgatott énrész a depresszióval, az evészavarral és a premenstruációs diszfóriás zavarral. Más csoportokra az eredmény nem általánosítható.
 
-[magyarázat] A keret a kapcsolat elsőbbségének árát vizsgálja. Hogy a te magas együttműködésed ide tartozik-e, az nem derül ki, és a jelenség nem okoz betegséget.
+[magyarázat] A keret a kapcsolat elsőbbségének árát vizsgálja. Hogy a te magas együttműködésed ide tartozik-e, az ebből nem derül ki. Az összefüggés nem bizonyít okságot, és ez a kérdőív nem jelez betegséget.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -69,7 +71,7 @@ A magas indexnél a kapcsolódás és a harmónia szükséglete áll előtérben
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Az együttműködés a tét, a kapcsolat jellege és a bizalom szintjén múlik. Ismerős, bizalmi viszonyban könnyebb, hierarchiában vagy hosszú sértődésnél nehezebb. Fenntartó körök: a pozitív oldalon a közös megoldás bizalmat épít, ami újabb együttműködést tesz lehetővé. A negatív oldalon a távolságtartás megvéd a csalódástól, de elmarad a visszajelzés, amely a bizalmat építené.
+Az együttműködés azon is múlik, mekkora a tét, milyen a kapcsolat jellege és mennyi a bizalom. Ismerős, bizalmi viszonyban könnyebb, hierarchiában vagy hosszú sértődésnél nehezebb. A szerep is számít: szülő és gyerek, főnök és beosztott között a beszélgetés nem egyenrangú, ezért a másik érdekének kérdezése más súlyú. A kulturális elvárás is hat: van, ahol az ellenvetés tiszteletlenségnek számít, ezért az együttműködés mögött engedelmesség is állhat. Nem mindig derül ki kívülről, hogy valaki szívesen alkalmazkodik, vagy nincs választása. Fenntartó körök: a pozitív oldalon a közös megoldás bizalmat épít, ami újabb együttműködést tesz lehetővé. A negatív oldalon a távolságtartás megvéd a csalódástól, de elmarad a visszajelzés, amely a bizalmat építené.
 
 ## Életterületek
 
@@ -87,7 +89,7 @@ Az együttműködés a tét, a kapcsolat jellege és a bizalom szintjén múlik.
 
 A mínusz egy és a plusz egy vágópont csak ennek az oldalnak a megállapodása.
 
-**Alacsony (−1 alatt).** Vitában inkább a saját igényedre vagy a távolságtartásra támaszkodsz. Ez lehet józan, ha sokszor kihasználtak, és lehet gátja a közös megoldásnak.
+**Alacsony (−1 alatt).** Vitában inkább a saját igényedre vagy a távolságtartásra támaszkodsz. Ez lehet józan, ha sokszor kihasználtak, és lehet gátja a közös megoldásnak. Az alacsony index észszerű is lehet: ha biztonsági helyzetről van szó, ha a másik fél bántó vagy kontrolláló, vagy ha az érdekek valóban ütköznek, a távolságtartás vagy a kiállás védelem, nem hiba.
 
 **Közepes (−1 és +1 között).** A másik felé fordulás és a saját ügy egyensúlyban vannak, vagy mind a négy mód hasonló szinten működik. A részletek a módok pontszámaiban láthatók.
 
@@ -134,10 +136,13 @@ Dávid indexe negatív: vita esetén vagy visszavonul, vagy keményen érvel. A 
 - Kíváncsian: „Mi a legfontosabb ebben neked?”
 - Közös keretben: „Nézzük meg, mi az, amit mindketten el akarunk érni.”
 - Saját határral: „Ebben szívesen segítek, de ezt a részét nem vállalom.”
+- Az alkalmazkodó pólusnál, a saját igény kimondására: „Mit szeretnék én ebből? Azt, hogy…”
+- Az alkalmazkodó pólusnál, kéréssel: „Ebben most engedek, de legközelebb szeretném, ha az én javaslatommal kezdenénk.”
+- Az elkerülő pólusnál, szünetet kérve: „Most nem tudok jól beszélni erről. Fél óra múlva visszajövök, és folytatjuk.”
 
 ## Gyakorlatok
 
-Ezek apró kísérletek. Ha valamelyik erős haragot vagy szorongást indít, álljatok meg: tedd le a gyakorlatot, és beszélj meg valakivel.
+Ezek apró kísérletek. Ha valamelyik erős haragot vagy szorongást indít, állj meg: tedd le a gyakorlatot, és beszélj meg valakivel. Ha a másik fél bántalmazó vagy kontrolláló, vagy a megfelelés neked biztonsági kockázat, ne ezekkel kezdd: előbb keress szakembert vagy bizalmas embert; veszélyben 112.
 
 ### 1. A másik érdeke
 
@@ -153,7 +158,7 @@ Ezek apró kísérletek. Ha valamelyik erős haragot vagy szorongást indít, á
 
 ### 4. Szünet a vita előtt
 
-*Cél:* a reflex lassítása. *Idő:* egy lélegzetvétel. Mielőtt válaszolsz, vegyél két mély levegőt. *Vigyázz:* ne légy elutasító.
+*Cél:* a reflex lassítása. *Idő:* egy lélegzetvétel. Mielőtt válaszolsz, vegyél két mély levegőt. *Vigyázz:* ne légy elutasító. A szünet nem menekülés: mondd meg, hogy visszatérsz.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -161,6 +166,6 @@ Szakember segíthet, ha a mások felé fordulás közben már magadról is megfe
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A forrásokból az absztraktot olvastam végig: Delak és Širok (2022) a módok gyakoriságához, Kuang és mtsai (2025) a mások kedvében járáshoz, Emran és mtsai (2020) az elhallgatás-elmélethez, Brown és Maydeu-Olivares (2013) a kényszerválasztásos pontozás torzításaihoz szolgált. Egyik sem bizonyítja, hogy az együttműködés mit okoz.
+[kutatás] A forrásokból az absztraktot néztük át: Delak és Širok (2022) a módok gyakoriságához, Kuang és mtsai (2025) a mások kedvében járáshoz, Emran és mtsai (2020) az elhallgatás-elmélethez, Brown és Maydeu-Olivares (2013) a kényszerválasztásos pontozás torzításaihoz szolgált. Egyik sem bizonyítja, hogy az együttműködés mit okoz.
 
-Az index képlet, nem önálló mérés, és helyi tételekre épül, a hivatalos TKI-re nem; magyar validálását nem találtam. A vágópontokat mi húztuk, a fejezetet szakértő nem nézte át, diagnózis nem következik belőle.
+Az index képlet, nem önálló mérés, és helyi tételekre épül, a hivatalos TKI-re nem; magyar validálását nem találtunk. A vágópontokat mi húztuk, a fejezetet szakértő nem nézte át, diagnózis nem következik belőle.

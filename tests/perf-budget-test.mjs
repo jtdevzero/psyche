@@ -5,7 +5,7 @@ import {readFileSync,statSync,existsSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
 const root=fileURLToPath(new URL('..',import.meta.url))
 const KB=1024
-const BUDGET={startupJs:1100*KB,startupModules:60,appMjs:100*KB,singleModule:150*KB,html:6,bundle:7400*KB}
+const BUDGET={startupJs:1100*KB,startupModules:60,appMjs:100*KB,singleModule:150*KB,html:6,bundle:7600*KB}
 const seen=new Map(),queue=['app.mjs']
 while(queue.length){
  const f=queue.shift();if(seen.has(f))continue

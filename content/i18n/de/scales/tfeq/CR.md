@@ -15,15 +15,19 @@ title: Kognitive Restriktion
 
 ## Was die Skala misst, und was nicht {d}
 
-Von den sechs Items sind drei Aussagen: absichtlich kleine Portionen nehmen, sich beim Essen zurückhalten, bestimmte Speisen wegen der Gewichtszunahme meiden. Drei sind Fragen: wie oft du es vermeidest, verlockende Speisen zu Hause vorrätig zu halten, wie wahrscheinlich es ist, dass du absichtlich weniger isst, als du möchtest, und welche Note du dir auf einer achtstufigen Skala „wie sehr hältst du dich zurück“ geben würdest. Die letzten acht Antworten werden auf vier Punkte umgerechnet. Ein umgekehrt gepoltes Item gibt es nicht. Die Summe beträgt 6–24, der umgerechnete Wert 0–100.
+Die sechs Items teilen sich in zwei Gruppen. Die ersten drei sind Aussagen mit vierstufiger Antwort „trifft zu – trifft nicht zu": Du nimmst absichtlich kleine Portionen, um dein Gewicht zu kontrollieren, du hältst dich beim Essen bewusst zurück, um nicht zuzunehmen, und du isst bestimmte Speisen nicht, weil sie dick machen. Die zweiten drei sind Fragen: wie oft du es vermeidest, verlockende Speisen zu Hause vorrätig zu halten, wie wahrscheinlich es ist, dass du absichtlich weniger isst, als du möchtest, und welche Note du dir auf einer achtstufigen Skala „wie sehr hältst du dich zurück" geben würdest. Die letzten acht Antworten werden auf vier Punkte umgerechnet. Ein umgekehrt gepoltes Item gibt es nicht. Die Summe beträgt 6–24, der umgerechnete Wert 0–100.
 
-Die Skala wurde von Karlsson und Kollegen (2000) aus dem längeren Originalfragebogen in die Kurzversion mit achtzehn Items übernommen. In ihren schwedischen Daten (4377 Erwachsene mit Adipositas) war die Restriktion der stabilste Faktor, während die Struktur der anderen beiden Skalen unsicherer war. Der ungarische Text ist eine lokale Übersetzung, ohne Validierung und ohne Normstichprobe.
+Diese sechs Items trennen flexible und starre Kontrolle nicht. Aus dem Wert geht also nicht hervor, ob sich deine Regeln der Situation anpassen oder Alles-oder-nichts-Regeln sind: Dazu müsste man über die Items hinaus sehen, wie du dich verhältst, nachdem du eine Regel gebrochen hast. In der Forschung wurde dieser Unterschied untersucht, indem man die Restriktion zusammen mit der anderen Skala (unkontrolliertes Essen) und in einer Laborsituation betrachtete (Westenhoefer et al., 1994). Eine hohe Zahl kann also ruhige, flexible Planung ebenso sein wie belastende Starrheit; die Skala unterscheidet die beiden nicht.
+
+Die Skala wurde von Karlsson und Kollegen (2000) aus dem längeren Originalfragebogen in die Kurzversion mit achtzehn Items übernommen. In ihren schwedischen Daten (4377 Erwachsene mittleren Alters mit Adipositas) ließ sich der Restriktionsfaktor durchgehend reproduzieren, während die Struktur des unkontrollierten Essens schwach war. Der ungarische Text ist eine lokale Übersetzung, ohne Validierung und ohne Normstichprobe.
 
 Die Skala fragt nach der Absicht, nicht nach der tatsächlich gegessenen Menge. Der Kommentar von Jansen (2025) betont, dass per Selbstauskunft gemessene Restriktion nicht unbedingt die tatsächliche Kalorieneinschränkung widerspiegelt. Die Skala kann nicht sagen, ob dein Regelsystem gesund oder gestört ist, und eignet sich nicht zum Screening auf Essstörungen. Die Bereiche haben wir selbst gezogen; ein klinischer Grenzwert steht nicht dahinter.
 
 ## Wie es funktioniert {d}
 
-Restriktion ist ein inneres Regelbuch, das vor, während und nach dem Essen präsent sein kann. Teil davon sind das Planen (was bestelle ich, was koche ich), das Beobachten (wie viel habe ich schon gegessen) und das Urteilen (war ich brav). Das Regelbuch verringert die Unsicherheit und gibt ein Gefühl von Kontrolle.
+Restriktion ist ein inneres Regelbuch, das vor, während und nach dem Essen präsent sein kann. Teil davon sind das Planen (was bestelle ich, was koche ich), das Beobachten (wie viel habe ich schon gegessen) und das Urteilen (war ich brav).
+
+[modell] Eine mögliche Lesart ist, dass das Regelbuch die Unsicherheit verringert und ein Gefühl von Kontrolle gibt; das ist eine Deutung, kein gemessenes Ergebnis.
 
 [kutatás] Westenhoefer und Kollegen (1994) untersuchten 133 normalgewichtige junge Frauen. Wer sein Essen flexibel, situationsabhängig steuerte, aß nach einem vorherigen Milchshake weniger Eis; wer starre Kontrolle übte, aß dagegen gleich viel, das vorherige Essen verringerte also ihre Aufnahme nicht.
 
@@ -82,13 +86,15 @@ Typische Situationen: Restaurant, Familienessen, Fest, Reise, Wochenende, der Mo
 
 **Partnerschaft.** Gemeinsame Mahlzeiten verlangen Kompromisse; Regeln können gemeinsame Abende erschweren.
 
-**Familie.** Kindern geht die Art, wie du über Essen sprichst, als Beispiel voran; die Etiketten „gut“ und „schlecht“ können überspringen.
+**Familie.** Kindern geht die Art, wie du über Essen sprichst, als Beispiel voran; die Etiketten „gut“ und „schlecht“ können überspringen. Bei Schwangerschaft, Stillzeit, einem heranwachsenden Kind oder einem älteren Elternteil werden die Regeln ums Essen leicht zu einem gemeinsamen Thema, und dann hilft ein ruhiger, sachlicher Ton mehr als das Wiederholen der Regel.
 
 **Arbeit.** Firmenessen, Geburtstagskuchen, ein langer Tag: Der Plan kann schnell Spannung auslösen.
 
 **Freundschaft.** Die meisten gemeinsamen Unternehmungen drehen sich ums Essen, und wegen der Regeln kannst du dich zurückziehen.
 
 **Gesundheit.** Bei ärztlichen Ernährungsempfehlungen ist die Regel begründet, aber die Angst kann trotzdem aufkommen; dann lohnt es sich, gemeinsam mit der Ärztin oder einem Ernährungsberater nachzudenken.
+
+**Sport und ärztlich verordnete Diät.** Wer wettkampfmäßig Sport treibt oder wegen Diabetes, Zöliakie oder einer anderen Krankheit eine Diät einhält, bei dem kann eine hohe Zahl auch notwendige Aufmerksamkeit bedeuten und nicht unbedingt Starrheit. Dann ist neben der Zahl wichtiger, was du erlebst: ob du den Rahmen ruhig einhalten kannst oder ob eine Ausnahme Schuldgefühle auslöst, selbst wenn der Arzt sie erlauben würde. Über die Ernährung entscheidet immer die behandelnde Ärztin oder der Ernährungsberater, nicht der Punktwert.
 
 ## Stärken und blinde Flecken
 

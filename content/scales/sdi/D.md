@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A kolléganőd nevet a megbeszélésen, és egy pillanatra megjelenik valami: kíváncsiság, vonzódás, talán egy futó kép. Este otthon a partnered mellett ülsz, és azon tűnődsz, hová lett az, ami korábban magától jött. Vagy éppen fordítva: gyakran gondolsz a közelségre, de a másiknak ritkábban van kedve.
 
-[modell] Az SDI-2 partneri, más szóval dyadikus vágy skálája azt méri, mennyit foglalkoztat és mennyire erős benned a vágy valaki más felé, vagyis nem egyedül átélt szexuális élmény iránt. A felületen nyolc tétel tartozik hozzá, hét gyakoriság- és egy intenzitás-kérdés, 0–8 értékkel, az összeg 0–64.
+[modell] Az SDI-2 partneri, más szóval dyadikus vágy skálája azt méri, mennyit foglalkoztat és mennyire erős benned a szexuális vágy valaki más felé, vagyis nem egyedül átélt szexuális élmény iránt. A felületi címke „partneri vágy”, de a nyolc tételből négy vonzó idegenekre kérdez, ezért pontosabb olvasat: szexuális vonzódás és vágy (partneri és általános). A felületen nyolc tétel tartozik hozzá, hét gyakoriság- és egy intenzitás-kérdés, 0–8 értékkel, az összeg 0–64.
 
 [magyarázat] A vágy nem kapcsoló, hanem változó erejű állapot, amelyet az életszakasz, a kapcsolat és a nap eseményei is formálnak. A szám egy hónap pillanatképe, nem jellemvonás.
 
@@ -24,23 +24,25 @@ updated: 2026-12-15
 
 A nyolc tétel az elmúlt hónapra kérdez. Hét közülük gyakoriságot mér a „nincs” és a „naponta többször” között kilenc lépésben: milyen gyakran szerettél volna közös szexuális aktivitásba kezdeni, volt-e vágyad vonzó személy láttán vagy vele beszélgetve, fantáziáltál-e kapcsolati szexuális helyzetekről, érzel-e vágyat a kezdeményezésre. Egy tétel a vágy erősségét kérdezi egy vonzó személlyel való első találkozáskor. A pontszám az összeg (0–64), és a sávok a skála ötödeit követik: legfeljebb 12 nagyon alacsony, 13–25 alacsony, 26–38 közepes, 39–51 magas, 52 fölött nagyon magas.
 
-A mérőeszköz alapja Spector, Carey és Steinberg 1996-os kérdőíve, amely kétféle vágyat különít el: partneri és egyedüli vágyat (Spector és mtsai, 1996). A felületi változat tételei és válaszskálái helyiek, nem tudom igazolni, hogy a publikált 13–14 tételes SDI-2 pontos magyar megfelelői, és magyar validációt nem találtam. A normák és a hivatalos pontszámok ezért nem alkalmazhatók.
+A mérőeszköz alapja Spector, Carey és Steinberg 1996-os kérdőíve, amely kétféle vágyat különít el: partneri és egyedüli vágyat (Spector és mtsai, 1996). A felületi változat tételei és válaszskálái helyiek, nem igazolt, hogy a publikált SDI-2 pontos magyar megfelelői, és magyar validációt nem ismerünk. A normák és a hivatalos pontszámok ezért nem alkalmazhatók.
 
-A skála nem mondja meg, hogy a vágyad kinek szól, mennyire vagy elégedett, és nem tudja, mennyire kell, hogy legyen. Azt sem, hogy a vágytalanság mögött fáradtság, gyógyszer, depresszió, kapcsolati ok vagy egyszerűen más szexuális alkat áll-e. Az alacsony szám nem hiba, a magas nem erény. Mivel a nyolc tétel közül négy a vonzó idegenekre vonatkozik, a pontszámot nem érdemes a párod iránti vágyként olvasni.
+A skála nem mondja meg, hogy a vágyad kinek szól, mennyire vagy elégedett, és nem tudja, mennyire kell, hogy legyen. Azt sem, hogy a vágytalanság mögött fáradtság, gyógyszer, depresszió, kapcsolati ok vagy egyszerűen más szexuális alkat áll-e. Az alacsony szám nem hiba, a magas nem erény. Mivel a nyolc tétel közül négy a vonzó idegenekre vonatkozik, a pontszámot nem érdemes a párod iránti vágyként olvasni; a „partneri vágy” címke ebben a fejezetben a kérdőív felületi neve, nem pontos leírás.
+
+Az alacsony pont azt sem jelenti, hogy valami hiányzik: van, akinél az alkat vagy a szexuális orientáció (például az aszexualitás) eleve alacsony vágyat jelent, és ez nem hiba; a skála ezt nem választja szét a többi októl. Ami számít, az az, hogy te hogyan élsz vele.
 
 ## Hogyan működik {d}
 
-[kutatás] Spector és munkatársai több mintán, egymást követő mintákon, összesen több száz férfival és nővel dolgozva azt találták, hogy a vágykérdőív egyetlen tényezőbe nem rendeződött, a két dimenzió, a partneri és az egyedüli azonban jól elkülönült. A belső megbízhatóság a partneri vágynál 0,86, az egyedülinél 0,96 volt (Spector és mtsai, 1996).
+[kutatás] Spector és munkatársai az első vizsgálatban azt találták, hogy a kérdőív több tényezős, de egyik faktormegoldás sem illeszkedett jól; a módosított változatban, 249 nő és 131 férfi adatain a két dimenzió, a partneri és az egyedüli vágy kirajzolódott. A belső megbízhatóság (Cronbach-alfa) a partneri vágynál 0,86, az egyedülinél 0,96 volt (Spector és mtsai, 1996).
 
 [kutatás] Moyano és munkatársai két, összesen több mint négyezer fős spanyol mintán azt találták, hogy a vágy három tényezőre bomlik: a párra irányuló partneri vágyra, az általában vonzó személy iránti partneri vágyra és az egyedüli vágyra. Nemi különbség csak az utóbbi vonzó személy iránti vágynál volt, ott a férfiak értek el magasabb pontot (Moyano és mtsai, 2017). Callea és Rossi 389 fős olasz mintán a kétdimenziós szerkezetet támasztotta alá (Callea és Rossi, 2021).
 
 [magyarázat] A szakirodalom tehát nem egységes abban, hogy két vagy három tényezőre bontsuk a vágyat. A mi nyolc tételünk keveri a pár iránti és az általános vonzódást, ezért a pontszám inkább szexuális érdeklődést, mint a kapcsolat iránti vágyat jelez.
 
-Hétköznapi szinten a vágy több dologból táplálkozik. Kell hozzá biztonság és nyugalom, kell hozzá, hogy a test ne legyen kimerült, és kell valamilyen ingerlés vagy figyelem, ami arra irányul, amit vonzónak találsz. Ha a hétköznapokban a feladatok, a gyerekek vagy a stressz mindent betöltenek, a vágy gyakran háttérbe szorul. Ha a kapcsolatban feszültség vagy kimondatlan sérelem van, szintén.
+[modell] Hétköznapi szinten a vágy több dologból táplálkozhat: ez általános értelmezés, nem a fenti vizsgálatok eredménye. Kell hozzá biztonság és nyugalom, kell hozzá, hogy a test ne legyen kimerült, és kell valamilyen ingerlés vagy figyelem, ami arra irányul, amit vonzónak találsz. Ha a hétköznapokban a feladatok, a gyerekek vagy a stressz mindent betöltenek, a vágy gyakran háttérbe szorul. Ha a kapcsolatban feszültség vagy kimondatlan sérelem van, szintén.
 
 [kutatás] Davies és munkatársai 72 randevúzó heteroszexuális párnál azt találták, hogy a vágykülönbség és a kapcsolati alkalmazkodás közötti összefüggést mindkét nemnél a szexuális elégedettség közvetítette (Davies és mtsai, 1999).
 
-[magyarázat] Ez egy kis, randevúzó párokból álló minta eredménye, hosszú kapcsolatokra nem vonatkoztatható közvetlenül. Annyit sugall, hogy a vágykülönbség fájdalmát nem a különbség magában okozza, hanem az, hogy hogyan hat a közös szexuális élményre.
+[magyarázat] Ez egy kis, randevúzó párokból álló minta eredménye, hosszú kapcsolatokra nem vonatkoztatható közvetlenül. Annyit sugall, hogy a vágykülönbség és a kapcsolati elégedettség kapcsolatát a szexuális elégedettség közvetítheti: nem a különbség magában számít, hanem az, hogyan hat a közös szexuális élményre.
 
 ## Honnan alakulhat ki {d}
 
@@ -48,7 +50,7 @@ Egyetlen útvonalat nem lehet rád mondani, és a kérdőív sem ad rá választ
 
 [modell] Biológiai és egészségi tényezők: alvás, hormonszint, gyógyszerek, betegség, életkor, fáradtság. Ezek kivizsgálhatók, és sokszor kezelhetők. Pszichés tényezők: lehangoltság, szorongás, stressz, testkép, szégyen. Kapcsolati tényezők: bizalom, harag, kimondatlan igények, újdonság hiánya, életszakasz (kisgyerek, költözés).
 
-[magyarázat] Tanult és kulturális tényezők: mit tanultál a szexualitásról, az igényeidről, arról, kinek szabad vágyakoznia. Ezek közt lehet gyerekkori vagy korai felnőttkori tapasztalat is, de erről a kérdőívből semmi nem következik, és a vágy mértéke nem bizonyítéka semmilyen múltbeli eseménynek. Alkati különbségek is léteznek: van, akinek a vágy spontán érkezik, van, akinél reakcióként, érintésre vagy hangulatra jelenik meg.
+[magyarázat] Hormonális és élethelyzeti tényezők lehetnek például a szülés utáni időszak, a szoptatás, a menopauza, a hormonális fogamzásgátlók és egyes gyógyszerek (például az SSRI-k); ha gyanítod, hogy egy szered hat a vágyra, beszéld meg az orvosoddal, és a gyógyszert soha ne hagyd el vagy cseréld le saját döntésből. Tanult és kulturális tényezők: mit tanultál a szexualitásról, az igényeidről, arról, kinek szabad vágyakoznia. Ezek közt lehet gyerekkori vagy korai felnőttkori tapasztalat is, de erről a kérdőívből semmi nem következik, és a vágy mértéke nem bizonyítéka semmilyen múltbeli eseménynek. Alkati különbségek is léteznek: van, akinek a vágy spontán érkezik, van, akinél reakcióként, érintésre vagy hangulatra jelenik meg (ez a Basson-féle válaszkész vágy modell; forrást itt nem vettünk át, ezért értelmezésként olvasd, nem mért tényként).
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -71,11 +73,11 @@ A vágyat többnyire az újdonság, a figyelem, a nyugodt idő és a testi köze
 
 ## Életterületek
 
-**Párkapcsolat.** A vágykülönbség jellemző, és önmagában nem baj, ha beszéltek róla. **Munka.** Hosszú távon a kimerülés a vágy egyik leggyakoribb elnyomója. **Egészség.** Gyógyszerek, fájdalom, hormonális változások a vágyra is hatnak, ezt érdemes orvossal megbeszélni. **Egyedülállóként.** A vágy attól még létezik, a kérdések egy része viszont nehezen értelmezhető, ha nincs aktuális partner.
+**Párkapcsolat.** A vágykülönbség jellemző, és önmagában nem baj, ha beszéltek róla. **Munka.** Sokaknál a tartós kimerülés visszafoghatja a vágyat; ez tapasztalati megfigyelés, nem a fenti vizsgálatok eredménye. **Egészség.** Gyógyszerek, fájdalom, hormonális változások a vágyra is hatnak, ezt érdemes orvossal megbeszélni. **Egyedülállóként.** A vágy attól még létezik, a kérdések egy része viszont nehezen értelmezhető, ha nincs aktuális partner.
 
 ## Erősségek és vakfoltok
 
-*Erősség:* a vágyról való nyílt gondolkodás, ha magas a pontszám, jelezheti az életkedvet és a kapcsolódási hajlamot. Ha alacsony, a tudatosság már erősség. *Vakfolt:* a vágy gyakorisága nem azonos a kapcsolati minőséggel, és a vonzódás nem helyettesíti a beleegyezést és a partner igényeit.
+*Erősség:* a vágyról való nyílt gondolkodás; a pontszám önmagában nem mond az életkedvről. Ha alacsony, a tudatosság már erősség. *Vakfolt:* a vágy gyakorisága nem azonos a kapcsolati minőséggel, és a vonzódás nem helyettesíti a beleegyezést és a partner igényeit.
 
 ## Megkülönböztetés
 
@@ -85,9 +87,9 @@ A vágyat többnyire az újdonság, a figyelem, a nyugodt idő és a testi köze
 
 A határokat (12, 25, 38, 51) a lehetséges összeg ötödeiből számoltuk, nem normákból és nem klinikai küszöbökből, és kívánatos tartomány sincs.
 
-**Nagyon alacsony és alacsony (25 pont vagy kevesebb).** Az elmúlt hónapban ritkán vagy gyengén éreztél partneri vágyat. Ennek lehet testi, lelki, kapcsolati oka, de lehet természetes alkat vagy életszakasz is. Ha tartósan zavar, vagy ha hirtelen változott, érdemes orvossal, pszichológussal vagy szexuálterapeutával beszélni.
+**Nagyon alacsony és alacsony (25 pont vagy kevesebb).** Az elmúlt hónapban ritkán vagy gyengén éreztél szexuális vágyat. Ennek lehet testi, lelki, kapcsolati oka, de lehet természetes alkat vagy életszakasz is. Ha tartósan zavar, vagy ha hirtelen változott, érdemes orvossal, pszichológussal vagy szexuálterapeutával beszélni.
 
-**Közepes (26–38).** A vágy jelen van, de nem tölti ki a gondolataidat. Sok ember él itt, de a skála ezt nem állítja.
+**Közepes (26–38).** A vágy jelen van, de nem tölti ki a gondolataidat. A skála nem ad összehasonlítási alapot, ezért nem mondja meg, mennyire gyakori ez a tartomány.
 
 **Magas és nagyon magas (39 fölött).** Gyakori és erős a vágy. Ez önmagában nem probléma. Ha viszont kényszeresnek, elnyomhatatlannak érzed, a döntéseidet vagy a kapcsolataidat sodorja, érdemes szakemberrel átbeszélni.
 
@@ -97,13 +99,13 @@ Gábor, Eszter és Béla fiktív szereplők; három eltérő nehézséget mutatn
 
 ### Gábor, 33 éves, építésvezető
 
-Gábor naponta gondol a közelségre, de a felesége este mindig fáradt. A kérdőívben magas pontot adott magának, és ezt kínosnak találja.
+Gábor naponta gondol a közelségre, de a párja este mindig fáradt. A kérdőívben magas pontot adott magának, és ezt kínosnak találja.
 
 > „Nem tudom, miért van mindig ez a különbség köztünk.”
 > „Mit szeretnél tőle, amit most nem kapsz?”
 > „Hogy ne kelljen mindig én kérjem.”
 
-[példa] Gábor rájön, hogy a vágy mellett az is hiányzik, hogy kívánják. Elkezdi fesztelenebbül mondani a feleségének, hogy miben látja szépnek, nem csak az ágy előtt.
+[példa] Gábor rájön, hogy a vágy mellett az is hiányzik, hogy kívánják. Elkezdi fesztelenebbül mondani a párjának, hogy miben látja szépnek, nem csak az ágy előtt.
 
 ### Eszter, 45 éves, könyvelő
 
@@ -113,17 +115,17 @@ Eszter a hosszú munkahetek és a lánya érettségije közben alig érzett vág
 > „Mikor kezdődött?”
 > „Talán amikor megváltozott a gyógyszerem.”
 
-[példa] Eszter beszél a háziorvosával, és kiderül, hogy a gyógyszer lehet a ludas. Ők ketten másik készítményre térnek át, és a vágy fokozatosan visszatér.
+[példa] Eszter beszél a háziorvosával, és megbeszélik a lehetőségeket; a gyógyszert Eszter nem hagyja el magától, a döntés az orvossal közös. A vágy csökkenésének több oka is lehet (a gyógyszer, a fáradtság, a lánya érettségije), ezért a háziorvos vizsgálja, mi áll mögötte, és idővel javul.
 
 ### Béla, 29 éves, grafikus
 
 Béla párkapcsolatban él, és a pontszáma közepes. Néha szexuális érdeklődést érez mások iránt, de nem akar szakítani, és ettől bűntudata van.
 
-> „Ha elképzelem egy másik nő arcát, már hűtlen vagyok?”
+> „Ha elképzelem valaki más arcát, már hűtlen vagyok?”
 > „Mit mond erről a saját értékrended?”
-> „Hogy a tett számít, nem a gondolat.”
+> „Nekem a tett számít, nem a gondolat.”
 
-[példa] Béla megérti, hogy a vonzódás pillanatnyi érzés, a kapcsolat viszont döntések sorozata. A bűntudat enyhül, és több kapcsolati igényét tudja megfogalmazni.
+[példa] Béla megérti, hogy a vonzódás pillanatnyi érzés, a kapcsolat viszont döntések sorozata. Ez az ő értékrendje; a partnerének lehet más, ezért érdemes közösen is kimondani, mi számít hűtlenségnek. A bűntudat lassan enyhül.
 
 [kérdés] Ha a vágyad nem lehetne mérce a kapcsolatodban, mit tartanál még fontosnak benne?
 
@@ -143,7 +145,7 @@ Négy próba, nem kötelező menet. Ha valamelyiktől szégyellni vagy félni ke
 
 ### 2. Közelség nyomás nélkül
 
-*Cél:* az érintést elválasztani a teljesítménytől. *Idő:* heti két alkalom. Egyeztessetek tíz perc érintésre úgy, hogy a szex nincs elvárva. Ha nincs partnered, saját testi nyugalmat is gyakorolhatsz.
+*Cél:* az érintést elválasztani a teljesítménytől. *Idő:* heti két alkalom. Egyeztessetek tíz perc érintésre úgy, hogy a szex nincs elvárva. Ha nincs partnered, saját testi nyugalmat is gyakorolhatsz. *Vigyázz:* ha az érintés kellemetlen emléket, szégyent vagy félelmet hoz, vagy ha bármilyen kényszer van a háttérben, azonnal hagyd abba, és beszélj szakemberrel.
 
 ### 3. Mi hiányzik valójában?
 
@@ -159,6 +161,6 @@ Beszélj orvossal vagy szakemberrel, ha a vágyad hirtelen kiesett vagy kénysze
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet négy cikkre épül, és a négy absztraktot végigolvastam: a kérdőív megalkotására (Spector és mtsai, 1996), a háromtényezős felosztásra (Moyano és mtsai, 2017), az olasz ellenőrzésre (Callea és Rossi, 2021) és a vágykülönbségek kapcsolati hatására (Davies és mtsai, 1999).
+[kutatás] A fejezet négy cikkre épül, és a négy közlemény absztraktjára támaszkodunk: a kérdőív megalkotására (Spector és mtsai, 1996), a háromtényezős felosztásra (Moyano és mtsai, 2017), az olasz ellenőrzésre (Callea és Rossi, 2021) és a vágykülönbségek kapcsolati hatására (Davies és mtsai, 1999).
 
-A kérdőív, amelyet kitöltöttél, helyi fordítás és összeállítás, nem tekintem a hivatalos SDI-2-vel azonosnak. A tartományokat házilag húztuk meg, szakember nem ellenőrizte, kórisme nem épülhet rá.
+A kérdőív, amelyet kitöltöttél, helyi fordítás és összeállítás, nem tekintjük a hivatalos SDI-2-vel azonosnak. A tartományokat házilag húztuk meg, szakember nem ellenőrizte, diagnózis nem épülhet rá.

@@ -2,14 +2,13 @@
 id: des.ABS
 title: Absorption
 ---
-
 ## In brief {r}
 
 [példa] You open an episode of a series "just for one episode", and when you look up it is dark outside, the tea has gone cold, and your phone shows three messages. Or on the bus you get lost in a thought and ride one stop past your own.
 
 [modell] The absorption subscale of the DES-II is the average of nine statements. It asks what percentage of the time you get so absorbed in a film, a thought or a fantasy that your surroundings fade. The value between 0 and 100 shows how often you get absorbed, not what the absorption is like.
 
-[magyarázat] Of the three DES subscales this is the least worrying: many people know it as a natural companion of concentration and imagination. A high value alone does not mean a disorder, and it is often a sign of a rich inner world.
+[magyarázat] Of the three DES subscales, this is the one most often regarded as everyday: many people know it as a natural part of concentration and imagination. A high value does not in itself mean a disorder and is often harmless, even a sign of a rich inner world. Not every item is like that, however: a few (vivid re-living, mixing up memory and dream, a familiar place seeming strange) ask about something different from being absorbed in a film.
 
 An important difference is whether you feel fresher or more tired after being absorbed, and whether you can come out of it on your own.
 
@@ -19,15 +18,17 @@ An important difference is whether you feel fresher or more tired after being ab
 
 It consists of nine statements: attention drifting away during a conversation, vivid recall, uncertainty between a memory and a dream, getting lost in a film or a fantasy, lost time while staring, talking to yourself as if to another person, and difficult things going "by themselves". You mark in steps of ten, between 0 and 100%, how much of the time it is true. The subscale is the average of the nine answers.
 
-The DES-II was developed by Carlson and Putnam. The platform labels an average below 15 as low and above 30 as high; these are local conventions, not published clinical cut-offs. I found no validation of the Hungarian version, and the instrument is not diagnostic.
+The DES-II was developed by Carlson and Putnam. There is no published cut-off for the absorption subscale; the bands below 15, 15–29 and from 30 are an orientation, local grouping. We did not find a validation of the Hungarian version, and the instrument is not diagnostic.
 
-It cannot see whether your absorption is pleasure or escape, and it says nothing about your past. An afternoon spent with a good book scores just like a helpless blanking out.
+Items 14, 15 and 16 are worth pausing at: they ask about vivid re-living, the uncertain border between memory and dream, and the strangeness of a familiar place, which is more than just absorption. The absorption average is part of the overall DES-II average, but the full picture emerges together with the amnesia and depersonalization subscales.
+
+It cannot see whether your absorption is joy or escape, and it says nothing about your past.
 
 ## How it works {d}
 
 [modell] Attention works like a narrow spotlight: when it shines on something, the rest goes into the background. In absorption this light is especially strong and lasting, and signals from the outside world (your name, a sound, the passing of time) get through less.
 
-[kutatás] In the two-week diary study by Soffer-Dudek (2017), filled in daily by university students, absorption showed an independent association with obsessive-compulsive symptoms, and on the days when it was stronger, stress and obsessive-compulsive symptoms were also higher. According to the temporal analysis, absorption preceded the rise in obsessive-compulsive symptoms. The author therefore raises the possibility that it cannot always be regarded as a "harmless" phenomenon.
+[kutatás] In Soffer-Dudek's (2017) study, 184 undergraduates completed questionnaires and 78 of them also kept a diary for 14 days; absorption showed an independent association with obsessive-compulsive symptoms, and on days when it was stronger, stress and obsessive-compulsive symptoms were also higher. The time-lag analysis showed that absorption tended to precede increases in obsessive-compulsive symptoms. The author urges studies on clinical samples to decide whether absorption can be regarded as "non-pathological".
 
 [magyarázat] So absorption can be rewarding, but in a stressful period it can also become an escape route. Which of the two happens depends on the situation and the person.
 
@@ -37,7 +38,7 @@ The questionnaire does not show the origin, and several explanations can hold at
 
 [modell] Possible routes: a natural tendency toward imagination and deep attention; a childhood built on creative or solitary play; emotional overload, when absorption calms you; tiredness and lack of sleep, when attention more easily "drops out"; neurodivergent attention.
 
-[kutatás] In the study by Giesbrecht et al. (2007) of about a thousand university students and clinical groups, the taxon score of the DES was less strongly associated with absorption and fantasy proneness than the original DES, and it was shown that reports of childhood abuse do not explain it exclusively either. Perona-Garcelán et al. (2014), in a sample of 318 people, found a positive association of childhood trauma, absorption and depersonalization, and a negative association with mindfulness.
+[kutatás] In the study of Giesbrecht et al. (2007), with 930 undergraduates and five smaller, partly clinical groups, the DES "taxon" score was related to absorption and fantasy immersion to a lesser extent than the original DES. In every group except healthy adults a considerable proportion of people were classified into the taxon, so the authors doubt that the taxon reliably indicates pathological dissociation; the score was also not exclusively related to reports of childhood sexual abuse. In a sample of 318 healthy people, Perona-Garcelán et al. (2014) found a positive relationship between childhood trauma and absorption and depersonalization, and a negative relationship between mindfulness and absorption and depersonalization.
 
 [magyarázat] These are group-level associations. None of them claims that your absorptions come from some childhood event.
 
@@ -90,6 +91,8 @@ Maintaining cycle: stress leads to absorption, the lost time causes guilt and un
 
 **Amnesia subscale.** Here the memory gap does not come from a lack of attention but from an actual lack of memory. See des.AMN.
 
+**Maladaptive daydreaming.** If daydreaming takes up hours a day, is hard to stop, and school, work or social tasks suffer, the literature calls it "maladaptive daydreaming". In a study of 447 people, the scores of a 14-item scale were related to dissociative absorption, obsessive thoughts and attention problems, and less so to psychotic symptoms (Somer et al., 2016). This is measured by a separate questionnaire, not the DES, and that does not diagnose either. Ilona's case comes close to it, but a single case says nothing about the condition. **When does it shift into another experience?** If you also feel distanced from your body or from the world (you see yourself from outside, the surroundings seem unreal), that is not absorption but depersonalization or derealization; in that case the des.DPD chapter and a professional can help.
+
 ## Low, medium and high scores {d}
 
 The bands below are only this site's local groupings for the average.
@@ -100,7 +103,7 @@ The bands below are only this site's local groupings for the average.
 
 **High (30 or more).** Absorption is typical for a significant part of the time. It is not a disorder by itself, but it is worth looking at whether it is pleasant and whether it causes trouble in everyday life.
 
-[kutatás] In the summary by Lyssenko et al. (2018), the DES average was above 15 in most psychiatric groups, so this number cannot tell who has difficulties.
+[kutatás] In the pooled analysis of Lyssenko et al. (2018), the DES mean was above 15 in most psychiatric groups (the lowest was in bipolar disorders, 14.8), so 15 is not suitable as a diagnostic cut-off.
 
 ## Cases
 
@@ -189,7 +192,15 @@ After every longer absorption, write one sentence about what you were escaping f
 
 *Be careful:* do not criticize, only observe.
 
-### 4. A rest for attention
+### 4. Safety check before driving
+
+*Goal:* preventing attention lapses when you drive or operate machinery. *Time:* before every longer trip.
+
+Sleep enough, plan a break at least every two hours, and if your attention "floats away", stop in a safe place, air out, and move for a few minutes. Do not rely on coffee or the radio.
+
+*Be careful:* if lapses on the road happen repeatedly, or you do not remember the stretch you drove, do not get behind the wheel again until you have talked to a doctor.
+
+### 5. Rest for attention
 
 *Goal:* restoring tired attention. *Time:* one week.
 

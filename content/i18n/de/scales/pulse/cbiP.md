@@ -17,6 +17,8 @@ title: Erschöpfung im Monatsbild (CBI persönlich, Kurzform)
 
 Der Erschöpfungsblock der Monatsbefragung übernimmt den persönlichen Teil aus dem Copenhagen Burnout Inventory: sechs Fragen, jeweils mit fünf Antworten zwischen „nie“ und „immer“, und du erhältst den auf eine Dezimalstelle gerundeten Durchschnitt. Das Instrument entstand im Umfeld der dänischen PUMA-Studie (Borritz et al. 2006, 2391 Teilnehmende). Eine ungarische Validierungsarbeit habe ich nicht gefunden.
 
+Die sechs Fragen: Fühlst du dich müde, körperlich erschöpft, emotional erschöpft, denkst du „Ich halte das nicht mehr aus“, fühlst du dich ausgelaugt, fühlst du dich schwach und krankheitsanfällig. Bei jeder wählst du eine von fünf Antworten: nie oder fast nie (0), selten (25), manchmal (50), oft (75), immer (100). Die Monatszahl ist der Durchschnitt der sechs Antworten zwischen 0 und 100; je höher, desto häufiger wird Erschöpfung empfunden.
+
 Die Skala ertastet, wie anhaltend die Erschöpfung ist, nicht ihre Ursache. Hinter Müdigkeit kann Überlastung stehen, Schlafmangel, Krankheit, Trauer oder gedrückte Stimmung. Im Monatsbild steht neben der Zahl keine Diagnose und kein klinischer Grenzwert.
 
 ## Wie es funktioniert {d}
@@ -97,15 +99,15 @@ Die folgenden drei Bereiche helfen nur beim Lesen der Zahl; weder ein fachlicher
 
 Die drei Figuren sind erfunden und an keine wirkliche Person gebunden; deine Situation kann anders verlaufen.
 
-### Dóra, 38, Krankenpflegerin im Krankenhaus
+### Szabina, 38, Krankenpflegerin im Krankenhaus
 
-Dóra füllt die Befragung jeden Monat aus. In den letzten drei Monaten stieg ihre Erschöpfung auf 40, 52, dann 64, seit die Station weniger Personal hat.
+Szabina füllt die Befragung jeden Monat aus. In den letzten drei Monaten stieg ihre Erschöpfung auf 40, 52, dann 64, seit die Station weniger Personal hat.
 
 > „Wann hattest du zuletzt zwei freie Tage hintereinander?“
 > „Seit Monaten nicht. Mir macht das auch nichts, ich würde sowieso nur schlafen.“
 > „Diese Zahl ist nicht deine Schwäche, sondern zeigt, dass die Belastung hoch ist.“
 
-Dóra spricht mit ihrer Vorgesetzten über den Dienstplan und bittet um einen freien Tag in dieser Woche.
+Szabina spricht mit ihrer Vorgesetzten über den Dienstplan und bittet um einen freien Tag in dieser Woche.
 
 [példa] Der Monatsverlauf, nicht die einzelne Zahl, hat das Gespräch getragen.
 

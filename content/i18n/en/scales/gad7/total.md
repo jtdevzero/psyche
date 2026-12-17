@@ -15,9 +15,11 @@ title: Anxiety (GAD-7 total score)
 
 ## What the scale measures, and what it does not {d}
 
-Each of the seven items has four possible answers: not at all, several days, more than half the days, nearly every day (0–3 points). The total score is 0–21. This site uses the bands 0–4, 5–9, 10–14 and 15–21, which Spitzer and colleagues proposed for reading severity; these cut-offs come from the original English publication and are not validated for the local Hungarian translation.
+The seven items: you feel nervous, anxious or on edge; you cannot stop or control worrying; you worry too much about different things; you have trouble relaxing; you are so restless that it is hard to sit still; you become easily annoyed or irritable; you feel afraid as if something awful might happen. Each has four possible answers: not at all, several days, more than half the days, nearly every day (0–3 points). The total score is 0–21. This site uses the bands 0–4, 5–9, 10–14 and 15–21, which Spitzer and colleagues proposed for reading severity; these cut-offs come from the original English publication and are not validated for the local Hungarian translation.
 
-Spitzer and colleagues used the responses of 2,740 adults and 965 telephone interviews: the GAD-7 showed good reliability, and at one cut-off it reached 89% sensitivity and 82% specificity. The Cochrane review (48 studies, 19,228 people) showed, at the cut-off of 10, a sensitivity of 0.64 and a specificity of 0.91 for generalised anxiety; for any anxiety disorder the sensitivity was 0.48. In other words, the scale misses some anxiety conditions, and false alarms also occur.
+Spitzer and colleagues used the responses of 2,740 adult primary care patients and 965 telephone interviews: the GAD-7 showed good reliability, and at one cut-off it reached 89% sensitivity and 82% specificity. The Cochrane review (48 studies, 19,228 people) showed, at the cut-off of 10, a sensitivity of 0.64 and a specificity of 0.91 for generalised anxiety; for any anxiety disorder the sensitivity was 0.48. In other words, the scale misses some anxiety conditions, and false alarms also occur.
+
+The GAD-7 and the PHQ-9 (low mood), as well as the GAD-2 (the first two items of the GAD-7), do not measure the same thing: they are different constructs, so their scores cannot be compared. The GAD-2 is a shortened screening version of the GAD-7, not a separate scale alongside the longer one.
 
 ## How it works {d}
 
@@ -25,13 +27,13 @@ Spitzer and colleagues used the responses of 2,740 adults and 965 telephone inte
 
 [kutatás] According to the attentional control theory of Eysenck and colleagues, anxiety impairs the efficient direction of attention; Hofmann and colleagues highlight the role of emotion regulation difficulties in mood and anxiety disorders.
 
-[magyarázat] Worry often feels like an "attempt at a solution", which is why it stays: for a short time it gives you the feeling that you have done something. Meanwhile it keeps the tension going.
+[modell] Worry often feels like an "attempt at a solution", which is why it stays: for a short time it can give you the feeling that you have done something. Meanwhile it often keeps the tension going.
 
 ## Where it can come from {d}
 
 The origin cannot be read from a single score. Temperament, a longer stressful period, lack of sleep, caffeine, physical illness, medication effects, uncertainty in your life situation, or having learned early on that you must stay alert may all come into question.
 
-[kutatás] The meta-analysis by Kotov and colleagues linked the broad personality traits with anxiety, depressive and substance use disorders. In a primary care sample (965 patients), Kroenke and colleagues found at least one anxiety disorder in 19.5% of those examined, and 41% of them were not receiving treatment.
+[kutatás] The meta-analysis by Kotov and colleagues linked the broad personality traits with anxiety, depressive and substance use disorders. In a primary care sample (965 patients), Kroenke and colleagues found at least one anxiety disorder in 19.5% of those examined, and 41% of those with an anxiety disorder were not currently receiving treatment.
 
 [magyarázat] These are group-level data. Behind your anxiety there may be your current stage of life, an old experience, or both; the symptoms alone prove neither.
 
@@ -47,7 +49,7 @@ Beneath tense worry there is often a longing for safety, a predictable world and
 - "It can't be right to be this calm, there must be something I'm not seeing."
 - "I can't stop thinking."
 
-Worry creates an illusion of control: you feel that if you repeat the bad scenario long enough, you will prevent it. Meanwhile it maintains the symptoms.
+[modell] Worry often creates an illusion of control: it seems that if you repeat the bad scenario long enough, you will prevent it. Meanwhile it seems to maintain the symptoms.
 
 ## Triggering situations and maintaining cycles
 
@@ -65,11 +67,11 @@ Anxiety spikes at times of unexpected news, a new task, a decision, illness, fin
 
 **Body.** Muscle tension, stomach complaints, rapid heartbeat, sleep problems.
 
-**Habits.** Coffee, alcohol and nicotine may ease things temporarily but can make them worse in the long run.
+**Habits.** Alcohol and nicotine may ease things temporarily, while coffee can rather increase tension; in the long run all three can make things worse.
 
 ## Strengths and blind spots
 
-*Strength.* Anxious attention is often careful, forward-looking and responsible. If you do not try to cover everything, good preparation is valuable.
+*Strength.* Anxious attention is often careful, forward-looking and responsible. If you do not try to cover everything in advance, good preparation is valuable.
 
 *Blind spot.* The GAD-7 measures how often you worry, not what the worry is about. It does not see panic attacks, social anxiety, compulsions or traumatic memories, and it does not separate the causes of the worry. Anxiety and low mood often go together, and the questionnaire does not decide that.
 
@@ -77,7 +79,7 @@ Anxiety spikes at times of unexpected news, a new task, a decision, illness, fin
 
 **Anxiety and fear.** Fear responds to a danger that is present, anxiety to an imagined one.
 
-**Anxiety and stress.** The outcome of stress is strain, that of anxiety is prediction. The two can also occur together.
+**Anxiety and stress.** Stress is a response to the strain you are under now; anxiety is preparing for a feared harm. The two can also occur together.
 
 **Anxiety and low mood.** The symptoms partly overlap (sleep, concentration, tiredness). If joylessness or hopelessness is in the foreground, the assessment is a job for a professional.
 
@@ -95,7 +97,7 @@ The band cut-offs (5, 10, 15) come from the original publication, are not valida
 
 **10–14: moderate.** The symptoms are frequent. A score of 10 is the one the literature uses most as a screening cut-off; this is not a diagnosis, but it is worth talking to a family doctor or a psychologist.
 
-**15–21: severe symptom frequency.** The symptoms are present on most days. This is also not a diagnosis, but it is worth asking for professional help, especially if sleep, work or relationships are suffering. If panic, helplessness or desperate thoughts come, do not stay alone.
+**15–21: severe symptom frequency.** The symptoms are present on most days. This is also not a diagnosis, but it is worth asking for professional help, especially if sleep, work or relationships are suffering. If panic, helplessness or desperate thoughts come, do not stay alone: you can call the 116-123 Lelki Elsősegély (Mental First Aid) telephone service, and in immediate danger 112.
 
 ## Cases
 
@@ -106,11 +108,7 @@ Eszter, Károly and Lili are fictional characters; their stories are only exampl
 Eszter's score is 12. Before the year-end close she is not sleeping, her shoulders pulled up.
 
 > "When did this start?"
-> "Two months ago, when my manager said there would be a reorganisation."
-> "And what do you do when the thoughts come?"
-> "I go through the whole thing again from the start."
-> "And afterwards?"
-> "It doesn't get better, only more tiring."
+> "Two months ago, when my manager said there would be a reorganisation. Since then I go through the whole thing again from the start, but it doesn't get better, only more tiring."
 
 Eszter writes her worries in a notebook in the evening, and the next morning sorts out which ones are real.
 
@@ -125,7 +123,7 @@ Károly's score is 17, and he feels a tightness in his heart. His family doctor 
 > "It's not usually like this. It's just that something bad always happens, as if I knew."
 > "Before the examination there's no way to know what is causing it, so let's look at the physical causes too."
 
-The examination is negative; after that he goes to a psychologist.
+The examination is negative; after that he goes to a psychologist. The tightness cannot wait in the case of acute chest pain or shortness of breath: such a symptom needs immediate medical care, and 112 can be called.
 
 [példa] Because of the physical symptoms of anxiety, a physical check-up matters too.
 
@@ -148,7 +146,7 @@ Lili puts the walk in her calendar, and two weeks later she goes with a friend.
 ## Communication examples
 
 - Instead of "I'm fine, just tired": "Lately I've been very tense, and I can't stop worrying."
-- Say this to yourself instead of "Don't worry": "Right now I'm afraid, and this fear is understandable."
+- Instead of "Don't worry", say this to yourself: "Right now I'm afraid, and this fear is understandable."
 - Instead of avoiding: "I'll see what the smallest step would be."
 
 ## Exercises
@@ -173,7 +171,7 @@ Four small experiments against tension, which you can try even without professio
 
 ## When is it worth seeking help?
 
-If the symptoms have lasted for weeks, the total is 10 or more, or your sleep, work and relationships are getting worse, see your family doctor or a psychologist. If hopelessness, thoughts of harming yourself or a wish to die come along with the anxiety, or a panic attack hits you, ask for help today: you can call the 116-123 (Hungary) Lelki Elsősegély (Mental First Aid) number, and in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+In case of chest pain, shortness of breath or a feeling of near-fainting, do not wait: immediate medical care is needed, call 112. If the symptoms have lasted for weeks, the total is 10 or more, or your sleep, work and relationships are getting worse, see your family doctor or a psychologist. If hopelessness, thoughts of harming yourself or a wish to die come along with the anxiety, or a panic attack hits you, ask for help today: you can call the 116-123 (Hungary) Lelki Elsősegély (Mental First Aid) number, and in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## References and limitations {d}
 

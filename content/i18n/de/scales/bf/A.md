@@ -19,7 +19,9 @@ Die Zahl misst nicht deinen moralischen Wert: Auch ein verträglicher Mensch kan
 
 Die Items dieser Domäne betreffen sechs Bereiche, jeweils zwei pro Bereich: Vertrauen, Aufrichtigkeit, Altruismus, Kooperation, Bescheidenheit und Mitgefühl. Die Summe der Antworten von 1 bis 5 liegt zwischen 12 und 60.
 
-Sie folgt dem Aufbau des IPIP, ist aber kurz und nicht dasselbe wie der offizielle NEO-Itemsatz. Die ungarischen Sätze wurden nicht geprüft, daher sind die Bereichsgrenzen 22–30–42–50 nur Festlegungen, die sich aus dem Umfang der Skala ergeben: Sie verraten dir nicht, wo du im Vergleich zu anderen stehst.
+Sie folgt dem Aufbau des IPIP, ist aber kurz und nicht dasselbe wie der offizielle NEO-Itemsatz. Die ungarischen Sätze wurden nicht geprüft, daher sind die Bandgrenzen der Oberfläche nur Konventionen, die sich aus der Größe der Skala ergeben: Sie sagen nicht, wo du im Vergleich zu anderen stehst. Die Oberfläche verwendet fünf Bänder: 12–22 sehr niedrig, 23–30 niedrig, 31–42 mittel, 43–50 hoch, 51–60 sehr hoch. Der Abschnitt „Niedriger, mittlerer und hoher Wert“ fasst diese zu drei breiteren Bändern zusammen.
+
+Die Hälfte der Items formuliert das Fehlen von Verträglichkeit; beim Summieren werden sie umgepolt. Umgepolt sind zum Beispiel „Ich bin misstrauisch gegenüber den Absichten anderer“, „Ich mag Konflikte, wenn es sein muss“, „Die Probleme anderer interessieren mich nicht“ und „Ich fühle mich besser als andere“. Bei einem solchen Item zählt also „trifft überhaupt nicht zu“ für die Verträglichkeit, nicht dagegen. Wenn du die Summe liest, such nicht Item für Item nach „richtigen“ und „falschen“ Antworten: Der Wert zeigt, wohin die Items zusammen ziehen. Einzelne Items ergeben kein verlässliches Bild, und auch die Summe ist nur ein Anhaltspunkt.
 
 Die Skala misst nicht, ob du andere tatsächlich gut behandelst. Eine Selbstauskunft spiegelt wider, wie du dich siehst, und das ist ein heikles Feld, weil die meisten sich gern verträglicher sehen würden. Der Wert sagt nichts über die Eignung für helfende Berufe aus und urteilt nicht über deinen moralischen Wert. Auch eine konfliktreiche Zeit kann den Wert vorübergehend senken.
 
@@ -34,6 +36,10 @@ Die beiden Strategien zahlen sich in unterschiedlichen Situationen aus. Vertraue
 [kutatás] Thielmann und Kollegen (2020) analysierten auf der Grundlage von 770 Studien und 3523 Effektstärken, wie gut Persönlichkeitsmerkmale prosoziales Verhalten in experimentellen Wirtschaftsspielen vorhersagen. Die Korrelationen bewegten sich zwischen −0,18 und 0,26, und die meisten bedeutsamen Zusammenhänge waren an situative Möglichkeiten gebunden, zum Beispiel an die Möglichkeit der Ausnutzung. Nach Ansicht der Autoren können sowohl breite als auch enge Merkmale das Verhalten erklären.
 
 [magyarázat] Demnach hängt die Wirkung der Merkmale von der Situation ab: Derselbe Mensch verhält sich anders, wenn es leichter ist, den anderen auszunutzen. Die Korrelationen sind mäßig, ein Merkmal sagt also nicht voraus, was du in einer bestimmten Situation tun wirst.
+
+[kutatás] Anglim und Kollegen (2020) untersuchten in einer Metaanalyse (462 Zusammenhänge, 334 567 Personen), wie die Big Five mit Wohlbefinden zusammenhängen. Die Zusammenfassung hebt Neurotizismus, Extraversion und Gewissenhaftigkeit als wichtigste Merkmalskorrelate des Wohlbefindens hervor; zur Verträglichkeit trifft das Abstract keine gesonderte Aussage.
+
+[magyarázat] Aus deinem Verträglichkeitswert folgt also nicht, dass es dir seelisch besser oder schlechter geht. Wenn dich dein Wohlbefinden interessiert, betrachte es zusammen mit anderen Fragebögen und deiner eigenen Erfahrung.
 
 Verträglichkeit ist auch kontextabhängig: Jemand ist in der Familie sehr nachgiebig, bei der Arbeit aber bestimmt. Schau dir neben dem Durchschnitt an, in welcher Beziehung du dich anders verhältst.
 
@@ -101,11 +107,19 @@ Verträglichkeit wird in sozialen Situationen aktiviert, besonders im Konflikt, 
 
 **Arbeit.** Verträglichkeit unterstützt Zusammenarbeit, Teamarbeit und Kundenbeziehungen. Bei Verhandlungen, beim Setzen von Grenzen und in einem wettbewerbsorientierten Umfeld kann auch ein niedrigerer Wert ein Vorteil sein.
 
-**Lernen.** Die Metaanalyse zur Studienleistung (Poropat, 2009) fand Verträglichkeit, Gewissenhaftigkeit und Offenheit in signifikantem Zusammenhang mit der Leistung; die Rolle der Verträglichkeit führt das Abstract nicht näher aus, deshalb deute es vorsichtig.
+**Lernen.**
+
+[kutatás] Nach der Metaanalyse von Poropat (2009) hing die schulische und akademische Leistung signifikant mit Verträglichkeit, Gewissenhaftigkeit und Offenheit zusammen; der Zusammenhang mit der Gewissenhaftigkeit war weitgehend unabhängig von der Intelligenz.
+
+[magyarázat] Das ist ein Zusammenhang auf Gruppenebene: Über einen einzelnen Lernweg sagt er nichts.
 
 **Freundschaft.** Menschen mit hoher Verträglichkeit knüpfen im Allgemeinen leicht Kontakte, Menschen mit niedrigem Wert pflegen weniger, aber ehrliche Freundschaften.
 
 **Öffentliches Leben.** Vertrauen und Mitgefühl zeigen sich auch in Gemeinschaftsangelegenheiten: Ehrenamt, Hilfeleistung. Ein niedriger Wert ist beim kritischen Denken und beim Hinterfragen von Autoritäten ein Vorteil.
+
+[magyarázat] Was als verträglich gilt, hängt auch vom Umfeld ab. Auf einer Familienfeier kann höfliches Nicken guter Ton sein, in einer Arbeitsbesprechung kann dasselbe wie Ausweichen wirken. Der offene Widerspruch eines neuen Kollegen ist in einem Team ein nützlicher Beitrag, in einem anderen eine Beleidigung. Dasselbe gilt für kulturelle Herkunft und Generationen: Ein klares „Nein“ ist in einer Familie Ehrlichkeit, in einer anderen Respektlosigkeit. Ein Teil deines Werts kann also auch von den Normen deines Umfelds geprägt sein, und deine Antworten hängen davon ab, an welches Umfeld du beim Ausfüllen denkst.
+
+[kérdés] In welchem Umfeld (Familie, Arbeit, Freundeskreis) wird Verträglichkeit am meisten von dir erwartet, und wie sehr bist du dort du selbst?
 
 ## Stärken und blinde Flecken
 
@@ -125,7 +139,9 @@ Verträglichkeit wird in sozialen Situationen aktiviert, besonders im Konflikt, 
 
 **Naivität und Vertrauen.** Vertrauen kann eine bewusste, abgewogene Entscheidung sein, Naivität dagegen heißt, die Zeichen zu übersehen. Der Fragebogen trennt die beiden nicht.
 
-**Antisoziales Funktionieren.** Ein sehr niedriger Wert ist nicht dasselbe wie antisoziales Verhalten. In einer Metaanalyse von 2010 mit 175 Studien (Kotov und Kollegen) hing Verträglichkeit, ebenso wie Offenheit, größtenteils nicht mit den analysierten Diagnosen zusammen, die Substanzgebrauchsstörung ging dagegen mit niedriger Verträglichkeit und erhöhter Enthemmung einher. Das sind Daten auf Gruppenebene, kein Diagnoseinstrument.
+**Niedriger Wert und klinische Zustände.** Ein sehr niedriger Wert ist nicht dasselbe wie antisoziales Verhalten.
+
+[kutatás] Die Metaanalyse von Kotov und Kollegen (2010) mit 175 Studien untersuchte Angst-, depressive und Substanzgebrauchsstörungen, nicht antisoziales Verhalten. Verträglichkeit und Offenheit hingen mit diesen Diagnosen weitgehend nicht zusammen, während die Substanzgebrauchsstörung mit einem weniger verträglichen und stärker enthemmten Profil einherging. Das sind Daten auf Gruppenebene, kein Diagnoseinstrument.
 
 **Rolle.** Eine berufliche Rolle (Kundenservice, Pflege) verlangt ein verträglicheres Verhalten, als du von Natur aus zeigen würdest. Gefühlte und gezeigte Verträglichkeit sind nicht dasselbe.
 

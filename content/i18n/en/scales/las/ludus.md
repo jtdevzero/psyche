@@ -2,7 +2,6 @@
 id: las.ludus
 title: Ludus (playful love style)
 ---
-
 ## In brief {r}
 
 [példa] At thirty-five, Dani says that love is a game to him. He likes flirting, does not like to be "cornered", and there is a part of his life that his partner does not know. He is not a liar, he says, he just does not think everything has to be shared.
@@ -17,7 +16,7 @@ The number on the scale shows an emphasis, not a character, and the same person 
 
 The Ludus score on this site is the average of four items on a scale from 1 to 5, with no reversed items. The statements are literally about these: what my partner doesn't know about me doesn't hurt them; I had to keep my other relationships secret; my partner would be upset about some things I have done with others; I enjoy the "love game" with my partner and with others too.
 
-[kutatás] The items come from a shortened version of the Love Attitudes Scale; according to a Taiwanese publication, Hendrick, Hendrick and Dicke presented a 24-item version (four items per subtype) and an 18-item version, and in the Taiwanese sample of 460 a similar structure emerged (Huang, 1999).
+[kutatás] The items come from a short form of the Love Attitudes Scale. Hendrick, Hendrick and Dicke produced two short forms: a 24-item one (four items per style) and an 18-item one (three each). Independently of them, Huang (1999) developed an 18-item form with 460 Taiwanese students, and the structure turned out similar.
 
 [magyarázat] It is a known framework, but I did not manage to find a Hungarian-language validation, and the text running on the site is our own translation without reference values.
 
@@ -43,9 +42,7 @@ Several explanations may come into question, and it is also possible that none o
 
 [kutatás] In a Guatemalan village sample (81 people), men scored significantly higher on Ludus than women (Parra et al., 1998). According to an Italian sample (1101 people), men were more ludic and more agapic (Benfante et al., 2024).
 
-[magyarázat] The gender difference varies in size from study to study, and we do not know how much of it is socialization and how much is a peculiarity of measurement. At the individual level it means nothing.
-
-[kutatás] Williams and Schill found, in 79 men and 79 women, that women characterized by self-defeating personality traits described their style of loving as more playful and less romantically involved (Williams and Schill, 1994).
+[magyarázat] The gender difference means nothing at the individual level. The structure of the scale turned out similar to the American one among Taiwanese students (Huang, 1999); how acceptable a ludic style is can differ from culture to culture.
 
 ## Unmet needs and inner conflict
 
@@ -73,11 +70,13 @@ Behind Ludus there is often keeping independence and avoiding vulnerability. It 
 
 **Friendship.** Ludus is rarely a topic among friends, but half-spoken things can wear down trust there too.
 
+**If your partner is the ludic one.** If this concerns you: the "just a game" may cause you insecurity, jealousy or hurt, while the other is not playing out of ill will. You do not have to decide whether they are bad. Say specifically what hurts (for example "when you hide something, I don't know what to expect"), ask what they think about openness, and agree on shared rules. If that does not work, or your trust is lasting damaged, you can go through it together in couples or individual therapy.
+
 **Health.** If playing in relationships involves risky behavior (for example unprotected sex), it is also a health matter: it is worth talking about with a professional.
 
 ## Strengths and blind spots
 
-*Strengths.* A playful attitude can bring lightness, humor and flexibility, and can protect against clingy dependence. Someone who loves this way rarely holds on convulsively, and bears a breakup easily.
+*Strengths.* A playful attitude can bring lightness, humor and flexibility, and can protect against clingy dependence. [magyarázat] Someone who loves this way often holds on less convulsively and may bear a breakup more easily; Hammock and Richardson (2011) found positive feelings at breakup, but this is not true for everyone.
 
 *Blind spots.* Secrecy consumes trust if the partner expects something else. Keeping distance can isolate, and the other's feelings are easily belittled by the "game".
 
@@ -89,7 +88,9 @@ Behind Ludus there is often keeping independence and avoiding vulnerability. It 
 
 **Ludus and open relationships.** Agreed openness known to everyone differs from secrecy. The scale's items also ask about secrecy, so it is not identical to the open, jointly chosen form.
 
-**Ludus and personality disorder.** A high score is not a diagnosis.
+**Ludus and manipulativeness.** The Ludus items are about secrecy and play, not about deliberately exploiting others. The traits of the Dark Triad (narcissism, Machiavellianism, psychopathy) can be measured with a separate instrument; in a survey of 1101 people, married and cohabiting participants scored lower than singles on all three Dark Triad measures and on Ludus too (Benfante et al., 2024). This is an average difference between relationship statuses, and it does not mean that a ludic person is manipulative. According to Williams and Schill (1994), people with self-defeating characteristics were less securely attached; in that study the playful love style went with this in only one gender, so it cannot be generalised. A high Ludus score is not a diagnosis, nor a character flaw.
+
+**Agreed openness and secrecy.** If partners jointly and openly choose a freer relationship, the concept of a "secret" is different: nothing is hidden. The boundary is whether everyone knows about it and has agreed. The Ludus items ask about concealing, so an open agreement does not mean a high score, whereas a concealed one does.
 
 ## Low, medium and high score {d}
 
@@ -97,7 +98,7 @@ The band boundaries are this site's own decisions; they do not rely on a researc
 
 **Very low or low (below 3).** Playfulness, a secret area and free movement hardly characterize your relationship now. The reason can be a need for transparency, but also fear of secrets.
 
-**Medium (3–4).** Some items are true of you, some are not. Many people have something they keep to themselves, and that is fine.
+**Medium (3–4).** Some items are true for you, some are not.
 
 **High or very high (above 4).** It may be that the relationship holds you little, or that there are many areas you do not share. This is not a moral judgment. It is worth thinking through what your partner thinks about this, and how shared this idea is.
 

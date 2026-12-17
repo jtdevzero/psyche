@@ -23,11 +23,13 @@ Was sie nicht sieht: wie du in den Augen deiner Freunde wirklich bist, wie viel 
 
 [modell] Auf dem Wertekreis steht Wohlwollen auf der Seite der Selbsttranszendenz, als Nachbar des Universalismus. Ihm gegenüber liegt die Selbststärkung: Macht und Leistung. Wo viel Zeit und Energie in den eigenen Erfolg gehen, bleibt weniger für andere, deshalb ziehen die beiden Richtungen oft gegeneinander, obwohl sie in einem Leben Platz haben.
 
-[kutatás] An einer polnischen Stichprobe (N = 10.439) fanden Cieciuch und Schwartz, dass sich der Kreis der zehn Werte bestätigen lässt und dass Wohlwollen und Universalismus auf der Karte den Platz tauschen können, die beiden Nachbarn also nahe beieinanderstehen. In der feineren Aufschlüsselung mit 15 Werten blieb Wohlwollen als ein einziger Wert bestehen.
+[kutatás] An einer polnischen Stichprobe (N = 10.439) fanden Cieciuch und Schwartz, dass sich der Kreis der zehn Werte bestätigen lässt, auch wenn in dieser Stichprobe Wohlwollen und Universalismus auf der Karte die Plätze tauschten. In der feineren Analyse mit 15 Werten teilte sich der Universalismus in zwei Teile (Schutz der Umwelt und gesellschaftliche Besorgnis), während Wohlwollen ein einziger Wert blieb.
 
-[kutatás] Die Zehn-Länder-Untersuchung von Schwartz und Kolleginnen und Kollegen aus dem Jahr 2012 schlug eine Verfeinerung der Theorie vor: Dort lässt sich Wohlwollen bereits in die Teile Verlässlichkeit und Fürsorge aufteilen. Unsere zwei Items trennen das nicht: Das eine fragt eher nach Fürsorge, das andere nach Treue.
+[kutatás] Die Zehn-Länder-Untersuchung von Schwartz und Kolleginnen und Kollegen aus dem Jahr 2012 schlug eine Verfeinerung der Theorie vor: Statt zehn Werten unterschieden sie 19, und in diesem System teilt sich Wohlwollen in zwei Teile, Fürsorge und Verlässlichkeit. Unsere zwei Items trennen das nicht: Das eine fragt eher nach Fürsorge, das andere nach Treue.
 
-[kutatás] Nach drei Untersuchungen von Bardi und Schwartz bewegt sich der Zusammenhang zwischen Werten und Verhalten zwischen schwach und mittel und hängt von der Art des Wertes ab. Wer sich als wohlwollend beschreibt, hilft nicht unbedingt in jeder Situation.
+[kutatás] Nach drei Untersuchungen von Bardi und Schwartz hängt der Zusammenhang zwischen Werten und Verhalten von der Art des Wertes ab: Stimulation und Tradition zeigten sich stark im passenden Verhalten, mehrere andere Werte mittel, Wohlwollen nur geringfügig. Wer sich als wohlwollend beschreibt, hilft nicht unbedingt in jeder Situation.
+
+[modell] Die zehn Werte des Wertekreises folgen in dieser Reihenfolge aufeinander: Selbstbestimmung, Stimulation, Hedonismus, Leistung, Macht, Sicherheit, Konformität, Tradition, Wohlwollen, Universalismus, dann wieder Selbstbestimmung. Benachbarte Werte sind verwandt, gegenüberliegende können einander widersprechen: Wohlwollen und Universalismus (Selbsttranszendenz) stehen Macht und Leistung (Selbststärkung) gegenüber.
 
 ## Woher es kommen kann {d}
 
@@ -37,7 +39,7 @@ Es folgen drei mögliche Erklärungen. Keine davon ist für dich bewiesen, sie k
 
 [modell] Die zweite: Not und Rolle. Wenn du früh auf ein Geschwister, einen Elternteil oder die Stimmung im Haus aufpassen musstest, kann sich das Helfen auch als Pflicht festgesetzt haben. Die dritte: Kultur und Gemeinschaft, in der Treue und gegenseitige Hilfe eine Grundanforderung sind.
 
-[kutatás] Bojanowska und Kolleginnen und Kollegen verfolgten in einer polnischen Gruppe in den ersten Wochen der Pandemie die Werte (N = 215) und sahen, dass die Bedeutung von Fürsorge und Universalismus zunahm. Werte können sich also in einer Krise verschieben, sie sind keine festgelegten Eigenschaften.
+[kutatás] Bojanowska und Kolleginnen und Kollegen verfolgten in einer polnischen Gruppe in den ersten Wochen der Pandemie die Werte (N = 215) und sahen, dass die Bedeutung von Fürsorge und Universalismus zunahm (im untersuchten Zeitraum auch die von Selbstbestimmung, Sicherheit, Konformität und Demut, während die des Hedonismus sank). Werte können sich also in einer Krise verschieben, sie sind keine festgelegten Eigenschaften.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -47,9 +49,7 @@ Innere Spannung kann an zwei Stellen auftreten: „Ich muss helfen“ und „ich
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Die Stimme des Wohlwollens ist meist weich und aufmerksam: „in Ordnung, wir lösen das“, „was brauchst du?“, „mach dir keine Sorgen“. Im Körper können dazu das Vorbeugen beim Zuhören, schnelles Reagieren und eine ruhige, offene Haltung der Hände gehören.
-
-Bei Erschöpfung verändert sich die Stimme: „wieder bleibt es an mir hängen“, „niemand fragt, wie es mir geht“. Dann kann die Enge in der Brust oder in der Schulter signalisieren, dass auch Sprache und Körper eine Grenze verlangen.
+[példa] Die Stimme des Wohlwollens ist oft weich und aufmerksam: „in Ordnung, wir kriegen das hin“, „was brauchst du?“. Bei Erschöpfung kann sich die Stimme verändern: „wieder bleibt es an mir hängen“, „niemand fragt, wie es mir geht“. Vielleicht zeigt dann auch die Enge in Brust oder Schulter an, dass die Grenze erreicht ist; das ist individuell, nicht allgemein.
 
 ## Typische automatische Gedanken
 
@@ -68,7 +68,7 @@ In ihnen steckt Wahrheit, aber der Gedanke verzerrt sich dort, wo die Fürsorge 
 
 Eine Form des aufrechterhaltenden Kreislaufs: Du gibst viel, andere stellen sich darauf ein, du erschöpfst dich, und die Bitte bleibt aus, weil du „nicht belasten willst“. Die andere: Das Ausbleiben von Gegenseitigkeit kränkt, aber du sprichst es nicht aus, sodass der Ärger zu stiller Bitterkeit werden kann.
 
-[kutatás] Anhand von ESS-Daten (neun Wellen) fand Nezlek, dass Wohlwollen mit Lebenszufriedenheit und Glück zusammenhängt, während das beim Universalismus nicht so war. Das ist eine Querschnittserhebung, sie beweist also keine Ursache.
+[kutatás] Anhand von ESS-Daten (neun Wellen) fand Nezlek, dass Wohlwollen positiv mit Lebenszufriedenheit und Glück zusammenhängt, Universalismus dagegen negativ. Das ist eine Querschnittserhebung, sie beweist also keine Ursache.
 
 ## Lebensbereiche
 
@@ -78,11 +78,13 @@ Eine Form des aufrechterhaltenden Kreislaufs: Du gibst viel, andere stellen sich
 
 **Arbeit.** In helfenden Berufen ist der Wert ein Schatz, birgt aber das Risiko des Ausbrennens, wenn es keinen Rahmen dafür gibt.
 
+**Freundschaft.** Wohlwollen zeigt sich hier als Treue und Verfügbarkeit. Es hilft, wenn die Freundschaft gegenseitig ist: Du kannst bitten, und der andere kann geben; wenn die Fürsorge lange nur von einer Seite kommt, beginnt die Beziehung zu verschleißen.
+
 **Gesundheit.** Wer auf andere achtet, bemerkt die eigenen Signale später: Schlaf, Mahlzeiten, ärztliche Untersuchungen bleiben aus.
 
 ## Stärken und blinde Flecken
 
-*Stärken.* Ein verlässlicher Freund, ein aufmerksamer Zuhörer, jemand, an den man sich leicht wenden kann. Gemeinschaften ruhen oft auf ihm.
+*Stärken.* Wenn dir Wohlwollen wichtig ist, kann sich das oft in Verlässlichkeit, aufmerksamem Zuhören und leichter Erreichbarkeit zeigen. Zwei Aussagen belegen allerdings nicht, dass du tatsächlich so bist.
 
 *Blinde Flecken.* Helfen kann manchmal auch Steuerung sein: Wenn du zu wissen glaubst, was für den anderen gut ist, achtest du weniger darauf, worum er bittet. Der andere blinde Fleck ist, die eigenen Bedürfnisse in den Hintergrund zu schieben.
 
@@ -96,17 +98,21 @@ Eine Form des aufrechterhaltenden Kreislaufs: Du gibst viel, andere stellen sich
 
 **Bindungsangst.** Die Skala ecr.anx misst die Angst vor dem Verlassenwerden, Wohlwollen dagegen die Wichtigkeit der Fürsorge. Sie können zusammen vorkommen, stellen aber andere Fragen.
 
+**Tradition und Sicherheit.** Tradition ist die Bindung an die Bräuche der Gemeinschaft, Sicherheit die an Stabilität; Wohlwollen richtet sich auf das Wohlergehen des anderen. Dieselbe Entscheidung (zum Beispiel nach Hause zur Familie zu fahren) kann aus mehreren Werten entspringen.
+
+**Empathie und hilfreiches Verhalten.** Der Wert misst die Wichtigkeit, die Empathie das Mitfühlen, das hilfreiche Verhalten die Tat. Das sind andere Konstrukte (zum Beispiel bf.A, ecr.anx), ihre Werte lassen sich nicht vergleichen.
+
 **Wert und Charakter.** Aus einem hohen Ergebnis folgt keine Selbstlosigkeit, aus einem niedrigen keine Kälte; sichtbar ist nur die Rangfolge der Wichtigkeit.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Vom Mittelwert deiner zwei Antworten ziehen wir den Mittelwert deines gesamten Ausfüllens ab. Die Ränder der Bänder hat die Oberfläche festgelegt.
 
-**Niedrig (unter −0,5).** Wohlwollen steht auf einer weiter hinten liegenden Ebene deiner Rangfolge. Es kann sein, dass andere Werte, zum Beispiel Unabhängigkeit oder Leistung, bei dir weiter vorn stehen oder dass du Nähe vorsichtig handhabst. Es lohnt sich zu schauen, mit wem du dich stärker verbinden möchtest.
+**Niedrig (unter −0,5).** Wohlwollen hat weniger Gewicht als deine anderen Werte. Es kann sein, dass andere Werte, zum Beispiel Unabhängigkeit oder Leistung, bei dir weiter vorn stehen oder dass du Nähe vorsichtig handhabst. Es lohnt sich zu schauen, mit wem du dich stärker verbinden möchtest.
 
 **Mittel (zwischen −0,5 und +0,5).** Hier tragen Helfen und Treue ungefähr das Gewicht der übrigen Werte, und die Situationen verstärken sie mal, mal rücken sie sie in den Hintergrund.
 
-**Hoch (über +0,5).** Wohlwollen steht an einer herausgehobenen Stelle. Das ist weder Tugend noch Last: Es lohnt sich darauf zu achten, ob in der Fürsorge auch Platz für dich ist.
+**Hoch (über +0,5).** Wohlwollen steht an einer herausgehobenen Stelle. Es lohnt sich darauf zu achten, ob in der Fürsorge auch Platz für dich ist.
 
 Die Frage ist nicht der Name des Bandes, sondern ob das Gewicht zu deinem Leben passt.
 
@@ -118,7 +124,7 @@ Die drei Figuren sind erfunden, keine echten Personen.
 
 Dóra springt in jeder Schicht für andere ein und organisiert auch zu Hause alles. Ihre Freunde mögen sie, aber ihren Geburtstag haben nur zwei mit ihr gefeiert. Immer öfter fühlt sie sich ausgehöhlt.
 
-[példa] Dórás Wohlwollen ist hoch, aber das Bitten fällt ihr schwerer als das Geben. Die Erschöpfung zeigt, dass die Grenze fehlt.
+[példa] Dórás Wohlwollen ist hoch, aber das Bitten fällt ihr schwerer als das Geben. Die Erschöpfung kann zeigen, dass die Grenze fehlt.
 
 Eine Kollegin fragt sie:
 
@@ -126,7 +132,7 @@ Eine Kollegin fragt sie:
 > „Ich erinnere mich nicht.“
 > „Worum würdest du bitten, wenn sicher wäre, dass niemand verletzt wird?“
 
-Dóra bittet für die kommende Woche um ein freies Wochenende, und sie bekommt es.
+Dóra bittet um ein freies Wochenende, und sie bekommt es.
 
 Achte darauf: Die Bitte schwächt die Fürsorge nicht, sondern erhält sie auf längere Sicht.
 
@@ -136,7 +142,7 @@ Achte darauf: Die Bitte schwächt die Fürsorge nicht, sondern erhält sie auf l
 
 Gábor sagt, er sei nicht der Typ, der sich mit den Gefühlen anderer befasst. Seine Freunde kennt er aber seit Jahrzehnten und hilft jedem beim Umzug, wenn es sein muss. Freundschaft lebt bei ihm in Taten, nicht in Gesprächen.
 
-[példa] Gábors Wohlwollen ist im Wert mittel, aber seine Taten gehen tiefer. Die zwei Items der Skala fragen nach Helfen und Treue, und in Letzterem ist er stark.
+[példa] Gábors Wohlwollen ist im Wert mittel, seine Taten zeigen sich aber nicht in den zwei Aussagen. Die Skala fragt nach Helfen und Treue, und in Letzterem ist er stark.
 
 Seine Partnerin bemerkt:
 
@@ -216,10 +222,10 @@ Stell dir deinen Freund an deiner Stelle in derselben Zwangslage vor und schreib
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Dass dir das Wohlergehen anderer wichtig ist, ist kein Problem. Sprich mit einer Fachperson, wenn du wegen der vielen Fürsorge seit Monaten müde oder gedrückt bist, wenn sich dein Magen vor dem Neinsagen zusammenzieht oder wenn in deiner Beziehung Einschüchterung oder Drohung vorkommt. Wenn die seelische Last unerträglich wird, erwartet dich unter der 116-123 (Ungarn) der Lelki Elsősegély Telefonszolgálat (Telefondienst für Seelische Erste Hilfe); bei Lebensgefahr wähle die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Auch dein Hausarzt, eine Psychologin oder ein Psychotherapeut kann helfen.
+Es ist kein Problem, wenn dir das Wohlergehen anderer wichtig ist. Sprich mit einer Fachperson, wenn du wegen der vielen Fürsorge seit Monaten müde oder gedrückt bist, wenn sich dein Magen vor dem Neinsagen zusammenzieht oder wenn in deiner Beziehung Einschüchterung oder Drohung vorkommt. Wenn die seelische Last unerträglich wird, erwartet dich unter der 116-123 (Ungarn) der Lelki Elsősegély Telefonszolgálat (Telefondienst für Seelische Erste Hilfe); bei Lebensgefahr wähle die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Auch dein Hausarzt, eine Psychologin oder ein Psychotherapeut kann helfen.
 
 ## Literatur und Grenzen {d}
 
 [kutatás] Die behandelte Literatur: Cieciuch und Schwartz 2012, Bardi und Schwartz 2003, Boer und Fischer 2013, Nezlek 2023, Bojanowska und Kolleginnen und Kollegen 2021; als Rahmen Schwartz und Kolleginnen und Kollegen 2012.
 
-Was weiß die Zahl also? Lediglich, um wie viel du bei zwei übertragenen Aussagen mehr oder weniger als deinen eigenen Durchschnitt angekreuzt hast. Eine ungarische Validierung habe ich nicht gefunden, die Bandgrenzen haben wir gesetzt, und keine Fachperson hat den Text gesehen. Sie zeigt Wichtigkeit, keine Tugend, und deine künftigen Taten folgen nicht aus ihr.
+Die Zahl zeigt lediglich, um wie viel du bei zwei übertragenen Aussagen mehr oder weniger als deinen eigenen Durchschnitt angekreuzt hast. Eine ungarische Validierung habe ich nicht gefunden, die Bandgrenzen haben wir gesetzt, und keine Fachperson hat den Text gesehen. Sie zeigt Wichtigkeit, keine Tugend, und deine künftigen Taten folgen nicht aus ihr.

@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A megbeszélésen úgy érzed, felállnál, a beszélgetésben beleszólsz a másik mondatába, a csendes estén pedig nem tudsz lelazulni. Ezek a hétköznapi apróságok a B rész kérdései: nem a gyors szűrő, hanem a kiegészítő, részletesebb kép.
 
-[modell] A B rész az ASRS v1.1 7–18. kérdése: öt figyelmi és hét mozgásos-impulzív tétel. A platform azt számolja, hány tételnél jelöltél „gyakran” vagy „nagyon gyakran” választ, így az eredmény 0 és 12 között van. Szűrő kiegészítése, nem diagnózis; a magyar változatot nem validáltuk.
+[modell] A B rész az ASRS v1.1 7–18. kérdése: öt figyelmi és hét mozgásos-impulzív tétel. A platform azt számolja, hány tételnél jelöltél „gyakran” vagy „nagyon gyakran” választ, így az eredmény 0 és 12 között van. Szűrő kiegészítése, nem diagnózis; a magyar változat nem validált.
 
 [kérdés] A tizenkét tétel közül melyik az, amelyiknél mások szerint is gyakran előfordul veled ugyanez?
 
@@ -22,29 +22,27 @@ updated: 2026-12-15
 
 A B rész tételei: unalmas munkán elkövetett hibák, a figyelem fenntartása ismétlődő munkán, a hozzád intézett beszéd követése, a tárgyak elrakása és megtalálása, a külső zaj és mozgás zavaró hatása, majd a felállás ülős helyzetben, a nyugtalanság, a lazítás nehézsége, a sok beszéd, mások mondatának befejezése, a sorra várás nehézsége és a félbeszakítás. Ötfokú gyakorisági skála van, soha és nagyon gyakran között, az elmúlt hat hónapra.
 
-[kutatás] A hatos szűrő (A rész) választott tételei jobban egyeztek a klinikai besorolással, mint a teljes tizennyolc együtt (Kessler és mtsai, 2005). Ez azt jelenti, hogy a B rész a kérdőív további tartalmát adja, nem pedig a szűrési döntés alapját.
+[kutatás] A hatos szűrő (A rész) választott tételei jobban egyeztek a klinikai besorolással, mint a teljes tizennyolc együtt (Kessler és mtsai, 2005). Vagyis a B rész a kérdőív további tartalmát adja, nem pedig a szűrési döntés alapját.
 
-A „gyakran” vagy ennél erősebb válaszok megszámolása a platform saját mutatója, nem közölt küszöb; a magyar változat ellenőrzését nem találtam. Arról nem szól, hol jelentkezik a gond, és interjút nem pótol.
+A „gyakran” vagy ennél erősebb válaszok megszámolása a platform saját mutatója, nem közölt küszöb; a magyar változat ellenőrzését nem találtuk meg. A skála azt sem mondja meg, hol jelentkezik a nehézség, és interjút nem pótol.
 
 ## Hogyan működik {d}
 
-A B rész tételei finomabb helyzeteket írnak le, mint az A rész: nem az elvont nehézséget, hanem a konkrét viselkedést kérdezik. Ezért az eredmény gyakran árnyaltabb: lehet, hogy a figyelmi tételekben jelzel sokat, a mozgásos-impulzívakban kevesebbet, vagy fordítva.
+A B rész konkrét viselkedést kérdez, nem elvont nehézséget. Ezért az eredmény árnyaltabb: lehet, hogy a figyelmi tételekben jelzel sokat, a mozgásos-impulzívakban kevesebbet, vagy fordítva.
 
-[modell] Felnőttkorban a mozgásos nyugtalanság gyakran nem szaladgálásként, hanem a lelazulás nehézségeként és sok beszédként jelenhet meg; ezt itt forrás nélküli feltevésként írom. Ezért a nyugtalansági, beszélgetési tételek is a képhez tartoznak, nem csak a figyelmiek.
+[magyarázat] Felnőttkorban a mozgásos nyugtalanság nemcsak szaladgálásként látszik: megjelenhet belső feszültségként, a lelazulás nehézségeként és sok beszédként is. Ez olvasási segítség, nem egy adott vizsgálat eredménye. Ezért a nyugtalansági és beszélgetési tételek is a képhez tartoznak, nem csak a figyelmiek.
 
 [magyarázat] A darabszám egyszerűen összeadja, hány helyzetben lépted át a „gyakran” szintet; két ember ugyanazt a számot egészen más tételekkel is elérheti. Az asrs.inatt és az asrs.hyper fejezetek a két csoportot külön tárgyalják.
 
 ## Honnan alakulhat ki {d}
 
-A B rész tételein jelzett gyakori nehézség több útról alakulhat ki, és a kérdőív nem választ közöttük.
+[kutatás] Az európai konszenzus szerint az ADHD a gyermekkor egyik leggyakoribb pszichiátriai állapota, és gyakran felnőttkorban is megmarad; a felnőttkori felismerés ugyanakkor sok országban elmarad (Kooij és mtsai, 2019). A nemzetközi állásfoglalás 208 jól alátámasztott állítást gyűjt össze, a tévhitek és a megbélyegzés csökkentésére (Faraone és mtsai, 2021).
 
-[kutatás] A nemzetközi állásfoglalás szerint az ADHD lényegi kérdéseiről sok állítás erős bizonyítékú (Faraone és mtsai, 2021); az európai változat a felnőttkori felismerés hiányát hangsúlyozza (Kooij és mtsai, 2019).
-
-[magyarázat] Egy másik út a jelenlegi élethelyzet: állandó feszültség, kevés alvás, túl sok vállalás vagy lehangoltság mind felerősítheti a nyugtalanságot, a közbeszólást és az elterelődést. Harmadik út a testi háttér. Ezek nem zárják ki egymást.
+[magyarázat] A kérdőívből nem derül ki, hogy a nehézség gyerekkorod óta jelen van-e, vagy később jelent meg; ezt interjú tisztázza. Egy másik út a jelenlegi élethelyzet: állandó feszültség, kevés alvás, túl sok vállalás vagy lehangoltság mind felerősítheti a nyugtalanságot, a közbeszólást és az elterelődést. Harmadik út a testi háttér. Ezek nem zárják ki egymást.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A háttérben gyakori a figyelem és a kapcsolódás szükséglete: szeretnél részese lenni a beszélgetésnek, ezért szólsz bele, és közben szeretnéd, hogy meghallgassanak is. A konfliktus az, hogy a lendület másokat zavarhat.
+[magyarázat] A háttérben lehet a figyelem és a kapcsolódás szükséglete: szeretnél részese lenni a beszélgetésnek, ezért szólsz bele, és közben szeretnéd, hogy meghallgassanak is. A konfliktus az, hogy a lendület másokat zavarhat.
 
 ## Tipikus automatikus gondolatok
 
@@ -68,13 +66,13 @@ A magas darabszám mögött gyakran ott van az élénkség, a szóbeli könnyeds
 
 ## Megkülönböztetés
 
-**B rész és A rész.** Az A rész a gyors szűrő, a B részt ne tekintsd külön „második eredménynek”. **Nyugtalanság és szorongás.** A feszültségből eredő nyugtalanság más okot jelez. **Sok beszéd és izgatott, jókedvű időszak.** Ha szokatlanul erős, napokig tartó lendület kíséri alvásigény csökkenésével, azt orvossal érdemes megbeszélni. **ADHD és más állapotok.** Ezt részletes interjú dönti el (Kooij és mtsai, 2019).
+**B rész és A rész.** Az A rész a gyors szűrő, a B részt ne tekintsd külön „második eredménynek”. **Nyugtalanság és szorongás.** A feszültségből eredő nyugtalanság más okot jelez. **Sok beszéd és izgatott, jókedvű időszak.** Ha szokatlanul erős, napokig tartó lendület kíséri alvásigény csökkenésével, azt orvossal érdemes megbeszélni. **ADHD és más állapotok.** Ezt részletes interjú dönti el (Kooij és mtsai, 2019). **Alváshiány, szorongás, hangulati nehézség.** Ezek ADHD-hoz hasonló képet adhatnak: kevés alvás mellett nehezebb a figyelem, szorongásnál a nyugtalanság, lehangoltságnál a koncentráció. Ha ilyesmi is jelen van, mondd el a vizsgálaton, mert a kép így másként olvasható. **Gyógyszer.** Hogy kell-e gyógyszer, azt kizárólag orvos dönti el vizsgálat után; a kérdőív eredménye erről semmit nem mond.
 
 ## Alacsony, közepes és magas pontszám {d}
 
 A darabszám legfeljebb 12 lehet. A 0–3, 4–7 és 8–12 tartomány a platform saját beosztása, kutatásból nem származik, és a magyar változatot nem ellenőriztük.
 
-**0–3 gyakori tétel.** Néhány helyzetben tapasztalsz nehézséget. **4–7 gyakori tétel.** Több helyzetben is rendszeres; érdemes feljegyezni, melyik területen. **8–12 gyakori tétel.** A nehézségek széleskörűek; szakemberrel érdemes átnézni, különösen ha az A rész is jelez. A szám egy pillanatkép az elmúlt hat hónapról.
+**0–3 gyakori tétel.** Néhány helyzetben van nehézséged. **4–7 gyakori tétel.** Több helyzetben rendszeres; jegyezd fel, hol. **8–12 gyakori tétel.** A nehézségek széles körűek; szakemberrel érdemes átnézni, különösen ha az A rész is jelez. Az A és a B részt együtt olvasd: ha az A rész szűrője jelez (a hat tételből legalább négy jelzett), és a B részben is sok a gyakori tétel, az inkább megerősíti, hogy érdemes szakemberrel átnézni, de nem dönt. Ha csak az egyik jelez, érdemes megnézni, melyik tételek okozzák. A szám pillanatkép az elmúlt hat hónapról.
 
 ## Esetek
 
@@ -91,7 +89,7 @@ Vilma a B részen kilenc tételt jelölt, és a barátai nevetnek, hogy mindig �
 
 ### Gyula, 49 éves, építésvezető
 
-Gyula alacsony darabszámot kapott (két tétel), de a felesége szerint „sosem hallgat meg”. A kérdőív nem a figyelmet, hanem a gyakoriságot mérte.
+Gyula alacsony darabszámot kapott (két tétel), de a felesége szerint „sosem hallgat meg”. A kérdőív nem a figyelmedet méri, hanem azt, hogy te milyen gyakorinak észleled a nehézségeket.
 
 [modell] A számot a saját megélésed adja, a külső nézőpont más lehet. Mindkettő információ.
 

@@ -39,6 +39,12 @@ Auslösende Situation: ein Konflikt, eine Kritik, ein Entscheidungszwang, ein m�
 
 [magyarázat] Die Lehre für uns ist, dass du für Weisheit dich nicht herunterkühlen musst. Das zweite Item des Fragebogens, das Benennen des Gefühls, passt besser zu diesem Bild als „ich bin diszipliniert ruhig“. Das ist unsere Deutung, die Autoren haben nicht in der Sprache der Modi formuliert.
 
+Unter den Aussagen ist das Mitgefühl mit dir selbst ein eigener Strang.
+
+[kutatás] Nach dem Überblick von Neff (2023) hat Selbstmitgefühl drei Elemente (Freundlichkeit sich selbst gegenüber, Erkennen der gemeinsamen Menschlichkeit, achtsame Gegenwärtigkeit), und auch der Rückgang der Gegenpole (Selbstverurteilung, Isolation, Überidentifikation) gehört dazu. In der Metaanalyse von MacBeth und Gumley (2012), die 20 Stichproben aus 14 Studien zusammenfasste, bestand ein großer negativer Zusammenhang zwischen Selbstmitgefühl und psychischen Symptomen (r = −0,54). Nach der Metaanalyse von Kirby und Kollegen (2017) mit 21 randomisierten Studien (1285 Teilnehmende) steigerten mitgefühlsbasierte Interventionen das Selbstmitgefühl (d = 0,70) und senkten Depression (d = 0,64) und Angst (d = 0,49).
+
+[magyarázat] Das ist ein querschnittlicher und experimenteller Hintergrund, keine Bestätigung unserer fünf Aussagen, aber er zeigt, dass die Aussage „ich bin mit mir mitfühlend“ nicht nebensächlich ist: Neben dem Verlangsamen und Benennen lässt sich auch dies üben.
+
 ## Woher er kommen kann und wie er wachsen kann {d}
 
 Aus fünf Sätzen ist nicht zu erkennen, wie sich dieser Zustand bei dir gebildet hat, und auch nicht, warum er in bestimmten Situationen schwer zu erreichen ist. Die vier denkbaren Richtungen können auch zusammen auftreten, und von keiner wissen wir, dass sie auf dich zutrifft.
@@ -100,6 +106,8 @@ Der umgekehrte Kreislauf zur Aufrechterhaltung des weisen Zustands: Nach einer g
 
 ## Lebensbereiche
 
+[kérdés] Was bedeutet es für dich, weise zu sein: Ruhe, Ehrlichkeit, Erfahrung oder Aufmerksamkeit für andere? Diese Frage kann auch vom Umfeld und von der Familie abhängen, deshalb gibt es keine einzige richtige Antwort. Der in diesem Kapitel beschriebene Zustand ist eine mögliche Deutung, keine allgemeine Definition.
+
 **Partnerschaft.** Der weise Zustand geht hier statt ums Streiten um die Verbindung: Du kannst sagen, dass du gekränkt warst, ohne anzugreifen, und du kannst fragen, was der andere gebraucht hat. Schwierig ist, dass es gerade mit dem nächsten Menschen am schwersten ist: Auch die stärksten Bindungsgefühle melden sich hier.
 
 **Familie.** In der Herkunftsfamilie kehren alte Rollen leicht zurück, und wir können auch in Situationen zu kleinen Kindern werden, in denen wir bei der Arbeit längst Erwachsene sind. Es lohnt sich zu beobachten, wo du länger weise bleiben kannst und wo du schon in der ersten Minute zurückrutschst.
@@ -123,6 +131,12 @@ Die Aufgabe des Modus ist also nicht, dass du immer gelassen bist, sondern dass 
 ## Abgrenzung
 
 **Weiser und Gesunder Erwachsener.** Der Gesunde-Erwachsenen-Modus ist der anerkannte Pol des schematherapeutischen Modussystems: der erwachsene Teil, der sorgt, Grenzen zieht und Bedürfnisse erfüllt. Unsere Ergänzung des Weisen Erwachsenen hebt davon eine engere, reflektierende Seite hervor, das Verlangsamen, das Benennen der Gefühle und die wertegeleitete Entscheidung. Die beiden Skalen können sich überschneiden und auch gemeinsam hoch sein, aber der weise Modus ersetzt den gesunden nicht.
+
+**Zusammen gelesen.** Wenn du auf beiden Skalen hoch bist, kannst du wahrscheinlich oft den Zustand erreichen, der verlangsamt und nach deinen Werten entscheidet, und auch der fürsorgliche Erwachsene, der Grenzen zieht, ist da. Ist der Weise Erwachsene hoch, der Gesunde Erwachsene aber niedrig, lohnt es sich zu prüfen, ob die verständnisvolle Rolle etwas überdeckt: zum Beispiel dass du deine eigenen Bedürfnisse weniger verteidigst. Ist es umgekehrt, ist die gesunde Seite stark, aber in schwierigen Momenten fällt dir das Verlangsamen schwerer: Dort kann das Üben der „Lücke“ helfen. Sind beide niedrig, kann das auch ein Zeichen von Erschöpfung sein, nicht unbedingt eines dauerhaften Zustands.
+
+[kutatás] Nach Daten von 494 wegen einer Borderline-Persönlichkeitsstörung behandelten Patientinnen und Patienten spielten in der Studie von Yakın und Kollegen (2026) der Gesunde-Erwachsenen- und der Verletzliche-Kind-Modus während der Behandlung eine zentrale Rolle; in der Studie von Bamelis und Kollegen (2014) mit 323 Patientinnen und Patienten mit Persönlichkeitsstörungen waren drei Jahre nach Behandlungsbeginn in der Schematherapiegruppe mehr Menschen von der Persönlichkeitsstörung genesen als bei der üblichen Behandlung.
+
+[magyarázat] Das sind klinische Stichproben und gelten nicht direkt für dein Ergebnis, aber sie zeigen, dass der gesunde Erwachsenenanteil einer der Schlüssel zur Veränderung ist.
 
 **Weiser und Distanzierter Beschützer.** Von außen können sie sich ähneln: Beide wirken gelassen. Der Unterschied liegt im Verhältnis zu den Gefühlen. Der Distanzierte Beschützer schaltet das Gefühl ab oder entfernt es, der weise Zustand fühlt und benennt es. Wenn du hinter deiner Ruhe Leere oder Gefühllosigkeit findest, ist das keine Weisheit.
 
@@ -148,31 +162,31 @@ Der Wert ist kein Maß für Charakter oder Wert. Nutze die Zahl am besten als Er
 
 ## Fallbeispiele
 
-Réka, Zsolt und Eszter sind fiktive Figuren. Sie zeigen drei verschiedene Zugänge zum weisen Zustand; dein Weg muss keinem von ihnen ähneln.
+Gergő, Zsuzsa, Eszter und Mária sind fiktive Figuren. Sie zeigen vier verschiedene Zugänge zum weisen Zustand; dein Weg muss keinem von ihnen ähneln.
 
-### Réka, 33, Notfallsanitäterin
+### Gergő, 33, Notfallsanitäter
 
-Réka gilt bei ihren Kollegen als ruhig, weil sie im Notfall diejenige ist, die die Schritte laut aufzählt. Zu Hause dagegen verteidigt sie sich mit ihrem Partner sofort, wenn jemand eine Bemerkung über den Haushalt macht, und wird lauter, als sie möchte. Sie schämt sich, dass ihr „berufliches Ich“ nicht mit ihr nach Hause kommt.
+Gergő gilt bei seinen Kollegen als ruhig, weil er im Notfall derjenige ist, der die Schritte laut aufzählt. Zu Hause dagegen verteidigt er sich sofort, wenn seine Partnerin eine Bemerkung über den Haushalt macht, und wird lauter, als er möchte. Er schämt sich, dass sein „berufliches Ich“ nicht mit ihm nach Hause kommt.
 
-[példa] Bei Réka ist der weise Zustand an die Situation gebunden: Der Rollenrahmen und das eingeübte Protokoll tragen sie. Zu Hause gibt es kein Protokoll, und die Gefühle der Nähe sind stärker.
+[példa] Bei Gergő ist der weise Zustand an die Situation gebunden: Der Rollenrahmen und das eingeübte Protokoll tragen ihn. Zu Hause gibt es kein Protokoll, und die Gefühle der Nähe sind stärker.
 
-Eines Abends fragt ihr Partner:
+Eines Abends fragt seine Partnerin:
 
 > „Was würdest du tun, wenn ein Kollege dir diesen Streit erzählen würde?“
 > „Ich würde ihm sagen, er soll zehn Minuten warten und dann sagen, was ihn gekränkt hat.“
 > „Das solltest du ausprobieren.“
 
-Réka vereinbart mit sich ein kurzes Zeichen: Wenn sie merkt, dass ihre Stimme lauter wird, geht sie hinaus, um Wasser zu trinken. Beim ersten Mal vergisst sie es, beim dritten funktioniert es schon.
+Gergő vereinbart mit sich ein kurzes Zeichen: Wenn er merkt, dass seine Stimme lauter wird, geht er hinaus, um Wasser zu trinken. Beim ersten Mal vergisst er es, beim dritten funktioniert es schon.
 
-Was lohnt sich zu beobachten? Réka hat zu Hause nicht die Fähigkeit verloren, sondern den Rahmen. Die Lösung ist nicht mehr Selbstdisziplin, sondern ein kleiner, geplanter Rahmen.
+Was lohnt sich zu beobachten? Gergő hat zu Hause nicht die Fähigkeit verloren, sondern den Rahmen. Die Lösung ist nicht mehr Selbstdisziplin, sondern ein kleiner, geplanter Rahmen.
 
 [kérdés] Wo kannst du schon jetzt weise handeln, und was hält dort den Rahmen?
 
-### Zsolt, 52, Bauleiter
+### Zsuzsa, 52, Bauleiterin
 
-Zsolt hat seit Jahren gelernt, dass eine Führungskraft ruhig bleiben muss. Wenn er wütend ist, zieht er sich in sein Büro zurück und schweigt. Nach Aussage seiner Frau spürt man wochenlang, wenn ihn etwas belastet, aber er sagt nichts. Zsolt sagt: „Ich brülle wenigstens nicht herum.“
+Zsuzsa hat seit Jahren gelernt, dass eine Führungskraft ruhig bleiben muss. Wenn sie wütend ist, zieht sie sich in ihr Büro zurück und schweigt. Nach Aussage ihres Mannes spürt man wochenlang, wenn sie etwas belastet, aber sie sagt nichts. Zsuzsa sagt: „Ich brülle wenigstens nicht herum.“
 
-[példa] Bei Zsolt ist das Verlangsamen da, aber das Benennen des Gefühls fehlt. Die Gelassenheit beruht auf Unterdrückung, und das Symptom ist das lange, angespannte Schweigen.
+[példa] Bei Zsuzsa ist das Verlangsamen da, aber das Benennen des Gefühls fehlt. Ihre Gelassenheit beruht auf Unterdrückung, und das Symptom ist das lange, angespannte Schweigen.
 
 Ein Kollege, mit dem er seit Langem zusammenarbeitet, ruft ihm zu:
 
@@ -180,9 +194,9 @@ Ein Kollege, mit dem er seit Langem zusammenarbeitet, ruft ihm zu:
 > „Nichts.“
 > „Gut. Aber mir scheint, dass du wütend bist, nicht ruhig.“
 
-Zsolt schweigt lange. Am Abend sagt er seiner Frau: „Gestern war ich wütend auf den Subunternehmer, und das bin ich immer noch. Ich will nicht streiten, ich wollte es nur sagen.“ Seine Frau nimmt still seine Hand.
+Zsuzsa schweigt lange. Am Abend sagt sie ihrem Mann: „Gestern war ich wütend auf den Subunternehmer, und das bin ich immer noch. Ich will nicht streiten, ich wollte es nur sagen.“ Ihr Mann nimmt still ihre Hand.
 
-Was lohnt sich zu beobachten? Ruhe und Schweigen sind nicht dasselbe. Für Zsolt war der erste Schritt, auszusprechen, dass er wütend ist, was noch keinen Ausbruch bedeutet.
+Was lohnt sich zu beobachten? Ruhe und Schweigen sind nicht dasselbe. Für Zsuzsa war der erste Schritt, auszusprechen, dass sie wütend ist, was noch keinen Ausbruch bedeutet.
 
 [kérdés] Wann hast du zuletzt laut ausgesprochen, was du fühlst, nicht nur, was du denkst?
 
@@ -204,7 +218,25 @@ Was lohnt sich zu beobachten? Abstand zu schaffen ist keine Kälte, sondern ein 
 
 [kérdés] In wessen Situation siehst du klarer als in deiner eigenen, und was würdest du ihm oder ihr vorschlagen?
 
-**Was zeigen die drei Geschichten zusammen?** Réka fand den Rahmen, Zsolt das Aussprechen des Gefühls, Eszter den Abstand. Die drei Wege sind nicht gleich, und keiner führt zur vollkommenen Weisheit: Alle weisen darauf hin, dass der weise Zustand eine Frage der Verbindung ist, nicht der kalten Analyse.
+### Mária, 45, Pflegende
+
+Mária pflegt ihre alte Mutter und arbeitet außerdem. Seit Monaten schläft sie kaum, und die weise Stimme, die sie früher kannte, scheint verstummt zu sein. Im Fragebogen erreichte sie einen niedrigen Wert und deutet das so: „Irgendetwas in mir ist kaputtgegangen.“
+
+[példa] Bei Mária fehlt der weise Zustand nicht dauerhaft: Erschöpfung und die Belastung durch die Pflege zehren ihn auf. Die Skala kann das nicht unterscheiden, deshalb sagt die Zahl hier mehr über die Situation als über sie.
+
+> „Wann hast du zuletzt einmal einen Tag durchgeschlafen?“
+> „Ich erinnere mich nicht.“
+> „Dann ist dir vielleicht nicht die Weisheit ausgegangen, sondern die Kraft.“
+
+Als ersten Schritt ruft Mária ein Geschwister an, das einmal pro Woche einen Abend übernimmt, und schläft zwei Nächte durch. Danach kann sie den Satz „erst eine Pause, dann reden wir“ zurückholen.
+
+Was lohnt sich zu beobachten? Der weise Zustand ist keine Frage der Willenskraft. Sind die körperlichen und emotionalen Reserven leer, braucht es zuerst Ruhe und Unterstützung. Bessert sich das seit Wochen nicht oder ist deine Stimmung anhaltend gedrückt, suche eine Hausärztin oder einen Psychologen auf.
+
+[kérdés] Wann hast du zuletzt wirklich ausgeruht eine Entscheidung getroffen?
+
+Der letzte Fall warnt in die andere Richtung: Auch die weise Rolle kann Vermeidung sein. Wer eine Auseinandersetzung mit einem schnellen „Ich verstehe ihn“ beendet, um sich nicht mit der eigenen Wut befassen zu müssen, hat nicht verlangsamt, sondern ist ausgewichen. Der Unterschied: Nach dem Verlangsamen kehrst du zum Thema zurück, bei der Vermeidung nicht.
+
+**Was zeigen die vier Geschichten zusammen?** Gergő fand den Rahmen, Zsuzsa das Aussprechen des Gefühls, Eszter den Abstand und Mária Ruhe und Halt. Die vier Wege sind nicht gleich, und keiner führt zur vollkommenen Weisheit: Alle weisen darauf hin, dass der weise Zustand eine Frage der Verbindung ist, nicht der kalten Analyse.
 
 ## Kommunikationsbeispiele
 

@@ -15,7 +15,11 @@ assert.deepEqual(crisisKinds('audit',{total:19}),[])
 assert.deepEqual(crisisKinds('audit',{total:20}),['substance'])
 assert.deepEqual(crisisKinds('audit',{total:40}),['substance'])
 // más kérdőív nem váltja ki
-for(const id of Object.keys(tests).filter(x=>x!=='phq9'&&x!=='audit'))assert.deepEqual(crisisKinds(id,{total:99,safety:false}),[],id)
+// DES-II átlag ≥ 30 (Carlson és mtsai 1993, PMID 8317572; szűrési jelzés, nem diagnózis)
+assert.deepEqual(crisisKinds('des',{total:29.9}),[])
+assert.deepEqual(crisisKinds('des',{total:30}),['dissociation'])
+assert.deepEqual(crisisKinds('des',{total:100}),['dissociation'])
+for(const id of Object.keys(tests).filter(x=>x!=='phq9'&&x!=='audit'&&x!=='des'))assert.deepEqual(crisisKinds(id,{total:99,safety:false}),[],id)
 // valódi kiértékelő kimenetek
 const full=tests.phq9.evaluate(val('phq9',3)),top=tests.phq9.evaluate(val('phq9',0))
 assert.deepEqual(crisisKindsOfRow({id:'phq9',d:full.d}),['severe-mood'])

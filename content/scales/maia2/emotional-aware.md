@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Egy átlagos szerdán a buszmegállóban észreveszed, hogy összeszorult a gyomrod, pedig nem történt semmi. Aztán eszedbe jut, hogy délután találkozol azzal a kollégával, akivel a múlt héten összevesztél. A test előbb tudta, mint te.
 
-[modell] A MAIA-2 érzelmi tudatosság területe öt állítással azt kérdezi, mennyire kötöd össze a testi változásokat az érzelmekkel: a haraggal, a jó élmények utáni elengedéssel, a könnyű légzéssel, az örömmel és azzal, hogy ha az életedben valami nincs rendben, az a testedben is megjelenik. Minden állítást 0-tól (soha) 5-ig (mindig) jelölsz, a terület átlaga tehát 0 és 5 között mozog.
+[modell] A MAIA-2 érzelmi tudatosság területe öt állítással azt kérdezi, mennyire kötöd össze a testi változásokat az érzelmekkel: a haraggal, a békés élmények utáni testi változással, a szabad légzéssel, az örömmel és azzal, hogy ha az életedben valami nincs rendben, az a testedben is megjelenik. Minden állítást 0-tól (soha) 5-ig (mindig) jelölsz, a terület átlaga tehát 0 és 5 között mozog.
 
 [magyarázat] Itt nem az a kérdés, hogy sokat érzel-e, hanem hogy a test jelzéseit érzelemként is el tudod-e olvasni. Van, akinek az érzés előbb fejben, van, akinek előbb a mellkasban vagy a gyomorban jelenik meg.
 
@@ -22,11 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Az öt tétel egy irányba néz: arra, hogy a testi változást érzelmi változásként is felismered-e. Három állítás kellemetlen vagy erős helyzetre vonatkozik (harag, „valami nincs rendben”), kettő a jó állapotokra (béke, öröm, szabad légzés). Ezért a terület nemcsak a szorongató jelzéseket veszi számba. Nem fordított tételű: magasabb átlag mindig több testi-érzelmi összekapcsolást jelent.
+Az öt tétel egy irányba néz: arra, hogy a testi változást érzelmi változásként is felismered-e. Az öt tétel: a testem változása harag közben; ha valami nincs rendben az életemben, azt a testemben érzem; a testem másképp érződik egy békés élmény után; a légzésem szabaddá és könnyeddé válik, amikor jól érzem magam; a testem változása öröm közben. Két állítás kellemetlen vagy feszült helyzetre vonatkozik (harag, „valami nincs rendben”), három a jó állapotokra (béke, szabad légzés, öröm). Ezért a terület nemcsak a szorongató jelzéseket veszi számba. Nem fordított tételű: magasabb átlag mindig több testi-érzelmi összekapcsolást jelent.
 
 Ez önjellemzés, nem teszt. Garfinkel és mtsai (2015) 80 fős vizsgálata szerint a szívdobbanás pontos észlelése, az erről szóló önbecslés és a kettő egyezésének megítélése három külön dimenzió, amelyek csak részben fedik egymást. Az itt kapott szám tehát azt mutatja, mennyire hiszed magadról, hogy összekötöd a testet az érzelmekkel, nem azt, hogy ez objektíven mennyire sikerül.
 
-A magyar szöveg helyi fordítás, validációját nem találtam. Az eredeti MAIA-2 mérőeszközt Mehling és mtsai (2018) fejlesztették, 1090 múzeumlátogatón tesztelve, a nyolcfaktoros szerkezet megerősítésével. Ez a háttér az angol változatra vonatkozik.
+A magyar szöveg helyi fordítás, validációját nem találtam. Az eredeti MAIA-2 mérőeszközt Mehling és mtsai (2018) fejlesztették tovább az első változatból, londoni múzeumlátogatók (N = 1090) adatain, és a 37 tételes eszköz nyolcfaktoros szerkezetét megerősítették. Ez a háttér az angol változatra vonatkozik.
 
 Nem diagnosztikai eszköz, nem mér alexitímiát, hangulatzavart vagy testi betegséget. Aki hétköznapi tünetet (szívdobogás, mellkasi szorítás, tartós hasi panasz) érzelmi jelzésként olvas, ugyanúgy magasra kerülhet, mint az, akinek valóban helytálló az olvasata. A tartós vagy új testi tünet mindig orvosi kivizsgálást érdemel.
 
@@ -38,9 +38,9 @@ A folyamat négy lépésből áll: egy esemény testi változást vált ki, a v�
 
 [magyarázat] A laboratóriumi eredmény szerint a belső jelzések érzékelése hangosabbá teheti az érzelmet. A hétköznapjaidról és a kérdőíves önjellemzésről ebből még semmi sem következik.
 
-[kutatás] Shah és mtsai (2016) két kísérlete szerint a szívdobbanás-észlelés gyengesége az alexitímiához (az érzések azonosításának nehézségéhez) kapcsolódott, az autizmushoz nem, ha az alexitímiát figyelembe vették.
+[kutatás] Shah és mtsai (2016) két kísérlete szerint a testi jelek pontos érzékelésének gyengesége az alexitímiához (az érzések azonosításának nehézségéhez) kapcsolódott, az autizmushoz nem.
 
-[magyarázat] Az érzelmi tudatosság tehát nem egyszerűen „érzékenység”, hanem fordítás: a test üzenetéből szavakat kell csinálni. Ha a fordítás akad, a jelzés megvan, csak nincs neve.
+[modell] Egy lehetséges értelmezés: az érzelmi tudatosság nem egyszerűen „érzékenység”, hanem fordítás: a test üzenetéből szavakat kell csinálni. Ha a fordítás akad, a jelzés megvan, csak nincs neve. Ez modell, a fenti kísérletek nem ezt bizonyítják.
 
 ## Honnan alakulhat ki {d}
 
@@ -50,7 +50,7 @@ Hogy nálad miért olyan az összekötés, amilyen, azt öt tétel nem tudja meg
 
 [modell] A másik a figyelem iránya: aki gyerekkorától teljesítményre, mozgásra vagy mások igényeire figyelt, kevesebb gyakorlatot kapott a belső jelzésekben.
 
-[magyarázat] A harmadik a temperamentum és a testi adottság: aki erősen érez, könnyebben tanulja meg a kapcsolatot, de aki nehezen érzékeli a belső jelzéseket, annak ez több tudatos gyakorlást kíván. A tágabb élmény, például egy hosszú betegség, sport vagy meditáció is átalakíthatja a viszonyt.
+[modell] A harmadik a temperamentum és a testi adottság: lehet, hogy aki erősen érez, könnyebben tanulja meg a kapcsolatot, aki pedig nehezen érzékeli a belső jelzéseket, annak ez több tudatos gyakorlást kíván. A tágabb élmény, például egy hosszú betegség, sport vagy meditáció is átalakíthatja a viszonyt.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -78,9 +78,9 @@ Leggyakrabban konfliktus, várakozás, értékelés vagy váratlan jó hír hozz
 
 **Párkapcsolat:** a testi feszülés előbb jelezheti a haragot vagy a sértődést, mint ahogy kimondod, és ez segíthet a korai szólásban.
 
-**Család:** szülőként a gyereked testi jelzéseit is könnyebben értelmezed, ha a sajátodéit ismered.
+**Család:** szülőként előfordulhat, hogy a gyereked testi jelzéseit is könnyebben értelmezed, ha a sajátodéit ismered (ez feltevés).
 
-**Munka:** a tartós feszültség vagy a hétfő reggeli gyomorszorítás jelezheti, mi nem stimmel a munkahelyeden.
+**Munka:** a tartós feszültség vagy a hétfő reggeli gyomorszorítás lehet munkahelyi nehézség jele is, de ha a panasz tartós, előbb az orvosi okokat érdemes kizárni.
 
 **Tanulás:** vizsgahelyzetben a légzés és a gyomor jelzései erősödhetnek; ha érzelemként olvasod, csökkenhet a megrémülés.
 
@@ -107,6 +107,8 @@ Leggyakrabban konfliktus, várakozás, értékelés vagy váratlan jó hír hozz
 **Érzelmi tudatosság és szorongásos testérzékenység.** Aki a testi jelzések miatt riasztóan aggódik, az a MAIA-2 „nem-aggódás” területén tér el, nem itt.
 
 **Pontosság és önbecslés.** A szívdobbanás-észlelés teljesítménye és az önbecslés külön dimenzió (Garfinkel és mtsai, 2015).
+
+**Érzelmi tudatosság, Észrevevés és Testbizalom együtt.** [modell] A három terület (maia2.noticing, maia2.trusting és ez) együtt árnyaltabb képet ad. Magas Észrevevés és alacsony Testbizalom: sok jelet észreveszel, de gyanúsnak vagy fenyegetőnek érzed őket, ami kimerítő lehet. Magas Észrevevés és magas Érzelmi tudatosság: a jelekből gyakran érzelmi szavak lesznek. Alacsony Észrevevés és magas Érzelmi tudatosság: ritkábban veszed észre a jeleket, de ha igen, könnyen kapcsolod az élethelyzetedhez. Alacsony Testbizalom és alacsony Érzelmi tudatosság: a jelzés kapcsolat nélkül marad. [kutatás] A Dunne-kutatás (2021) adataiban a testbizalom volt az a terület, amelynek kapcsolata a depressziós tünetek súlyosságával a többszörös összehasonlításra végzett korrekció után is megmaradt; ez keresztmetszeti adat, ok-okozatot nem mutat. Ha tartós lehangoltság is kísér, szakemberrel érdemes beszélni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -193,7 +195,7 @@ Amikor bosszús vagy, kérdezd meg: mi az első dolog a testemben? Írd fel egy 
 
 *Cél:* szókincs építése. *Idő:* négy hét.
 
-Este írd le: „A testemben ma ... érzetet vettem észre, ... érzelemhez köthető.”
+Este írd le két mondatban: „Ma a testemben ezt vettem észre: … Ehhez talán ez az érzelem tartozhat: …”
 
 *Vigyázz:* a magyarázat feltevés, nem tény.
 
@@ -203,6 +205,6 @@ Ha egy testi jelzés új, erős vagy hetek óta tart, először háziorvosnál k
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Amire építettem: Dunn 2010 (a szívverés érzékelése és az izgalmi élmény), Shah 2016 (alexitímia és szívdobbanás-észlelés), Garfinkel 2015 (három elkülönülő interoceptív dimenzió), Khalsa 2018 (a terület konszenzusos térképe), Mehling 2018 és 2012 (a kérdőív szerkezete). Dunne 2021: 281 alapellátási betegnél a közepes vagy súlyos depresszió alacsonyabb érzelmi tudatossággal járt együtt; ok-okozati irányra nem lehet következtetni.
+[kutatás] Amire építettem: Dunn 2010 (a szívverés érzékelése és az izgalmi élmény), Shah 2016 (alexitímia és a testi jelek pontos érzékelése), Garfinkel 2015 (három elkülönülő interoceptív dimenzió), Khalsa 2018 (a terület konszenzusos térképe), Mehling 2018 és 2012 (a kérdőív szerkezete). Dunne 2021: 281 alapellátási betegnél a közepes vagy súlyos depresszió a korrekció előtt alacsonyabb érzelmi tudatossággal is együtt járt, a többszörös összehasonlításra végzett korrekció után azonban csak a testbizalom kapcsolata maradt szignifikáns; ok-okozati irányra nem lehet következtetni.
 
 Korlátok: a fordítás helyi, öt tétel kevés a finom következtetésekhez, a sávok nem külső mércék, és az eredmény nem diagnózis. Testi tünet okát csak orvos tisztázhatja. Ha nagyon elakadtál, a 116-123-as Lelki Elsősegély Telefonszolgálat segít, közvetlen veszélynél 112.

@@ -15,9 +15,13 @@ title: Hyperactivity and impulsivity
 
 Of the eighteen questions of the ASRS v1.1, the platform assigns nine here: questions 5, 6, 12, 13, 14, 15, 16, 17 and 18. Of these, questions 5 and 6 also appear in the first, six-item part of the screener. There are no reverse-scored items; a higher answer always means more frequent.
 
-[kutatás] The six-item screener performed better in a community sample than the full eighteen-item total (Kessler et al., 2005), and in another sample, from a health insurer, it also showed strong agreement with clinical diagnosis (Kessler et al., 2007). In a Swedish population study, however, the six-item screener was unidimensional, and the hyperactivity and impulsivity items fitted less well than the attention items (Lundin et al., 2019). That is, this page is the "softer" half of the questionnaire.
+[kutatás] In a community sample of 154 people, the six-item screener agreed better with blind clinical classification than the full eighteen-item total: its sensitivity was 68.7% and its specificity 99.5% (for the eighteen-item version, 56.3% and 98.3%; Kessler et al., 2005). In a sample of 668 health-plan members, the four-category version of the screener agreed strongly with clinicians' diagnoses (AUC = 0.90; Kessler et al., 2007). In a Swedish population study, however, the six-item screener was unidimensional, and the hyperactivity and impulsivity items fitted less well than the attention items (Lundin et al., 2019).
+
+[magyarázat] High specificity with moderate sensitivity means the screener can miss many people who do have ADHD, so a low number rules nothing out. The hyperactivity–impulsivity items are the less well-fitting part even of the six-item screener, and the nine items added up here have not been checked separately.
 
 Our translation is not validated, and there is no published cut-off for the sum of the nine items. The total shows how frequent restlessness and impulsive reactions are for you; it does not show how long this has been present or what causes it, and it does not give a diagnosis.
+
+[magyarázat] In adulthood, hyperactivity often stays inside: you do not run around, but you cannot stop in your thoughts, and even rest feels like a task. From the outside this is barely visible, so it can happen that for a long time nobody thinks of it, and neither do you. Before attaching any label to restlessness, a medical work-up also looks at sleep, the thyroid and the medicines you take.
 
 ## How it works {d}
 
@@ -66,6 +70,14 @@ With a high value, common strengths are energy, enthusiasm, quick reaction, an e
 
 **Restlessness and anxiety.** In anxiety, tension is fed by worry; in hyperactivity, the need for movement is there even when nothing worries you. **Restlessness and mood state.** If for days you have unusually much energy, hardly sleep and don't feel tired, this may point to another background; in that case it is worth turning to a professional. **Impulsivity and emotional reactivity.** A meta-analysis combining 13 studies found stronger difficulties with emotion regulation in adults with ADHD (Beheshti et al., 2020); the two areas can overlap, so it is worth looking at them separately (see ders.impulse).
 
+[modell] **Impulsivity and strong emotion.** Impulsive action also has an emotion-driven form: under strong positive or negative feelings you act in haste (Cyders and Smith, 2008). This scale does not separate whether impatience or the urgency of emotion is driving you.
+
+[kutatás] **Restlessness and substance use.** In a sample of 1,870 Chinese university students (ASRS-v1.1, cross-sectional), hyperactivity-impulsivity was associated with smoking and drinking, and this association was partly mediated by anxiety and low mood (Tong et al., 2016).
+
+[magyarázat] The direction cannot be read from data measured at a single time point; it does suggest, however, that if you soothe restlessness with cigarettes, drink or late-night entertainment, it is worth looking at anxiety and mood as well.
+
+**Medical background.** Little sleep, too much caffeine, an overactive thyroid and the side effects of some medicines can also cause inner agitation; a doctor can rule these out.
+
 ## Low, medium and high score {d}
 
 Nine items, 0–36 points in total. The bands are a round division made around item-mean values of roughly 1.5 and 2.5; we did not take them from research.
@@ -89,7 +101,7 @@ Zoltán likes being with people, but in meetings he often cuts into sentences. H
 
 Dorottya is on the move all day: work, school, shopping. In the evenings she can't sit down, because "there's always something that should be done". According to her husband, she never rests.
 
-[modell] The racing here is not necessarily a symptom: the load and the expectations themselves drive it.
+[magyarázat] The racing here is not necessarily a symptom: the load and the expectations themselves drive it.
 
 > "When was the last time you had an evening when you did nothing?"
 > "I don't know. Somehow it's uncomfortable."

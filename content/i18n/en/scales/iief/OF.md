@@ -19,17 +19,21 @@ title: Orgasmic function
 
 The two items ask about ejaculation and orgasm, respectively, during sexual stimulation or intercourse. The wording "orgasm with or without ejaculation" indicates that the two do not always coincide. The response options run from 0 points for "did not try" to 5 points for "almost always"; there are no reverse-scored items.
 
-What it does not include: how much time passed from stimulation to the end, whether you felt you had a say in the timing, whether it hurt, whether it bothered you, and what the other person thought of it. These are exactly what would decide whether an experience becomes a lasting complaint. The guidelines base their definitions not on frequency but on the lack of control and the psychological burden it brings (Shindel et al. 2022).
+What it does not include: how much time passed from stimulation to the end, whether you felt you had a say in the timing, whether it hurt, whether it bothered you, and what the other person thought of it. These are exactly what would decide whether an experience becomes a lasting complaint. The AUA/SMSNA guideline describes premature ejaculation as ejaculation before or shortly after penetration, with a lack of a sense of control and psychological distress; delayed ejaculation as difficulty reaching a sexual climax, also with distress (Shindel et al. 2022). So it is not frequency alone that counts, but also what you go through.
 
 Since there are only two items, even one bad month or one missed occasion shifts the sum strongly. The interface reads the ranges as a percentage of the sum (80, 60, 40, 20 percent); this is a local convention, not a published cut-off. I did not find a validation of the Hungarian version.
+
+If there was no sexual occasion in the past four weeks, the answer "did not try" gives 0 points. This does not mean a functional problem: the score then reflects the lack of opportunity. With two items, one missed month shifts the total a lot, so rather think back over a longer period, or wait for a month that had an occasion.
+
+The two questions are written in the language of intercourse, of sex involving penetration. If your sexuality looks different (no partner, no penetration, a same-sex partner), the items may not cover your experience. This is the frame of the scale, not your fault.
 
 ## How it works {d}
 
 [modell] Orgasm is a bodily reflex and an experience of attention at the same time. Ejaculation is a neural and muscular process that the level of arousal, tension, and the mood of the situation all modify. Regulating attention matters because someone who is constantly watching for the next step finds it harder to follow their own arousal.
 
-Two opposite directions are known. In one, the climax comes too soon, and the person concerned feels unable to regulate it. In the other, it comes barely or only after a long time, perhaps only in certain situations. The AUA/SMSNA guideline regards these as a disorder only if, alongside the lack of control, the unpleasant feeling is also lasting (Shindel et al. 2022); the guideline also stresses that psychological, behavioral, and drug options exist, and that the clinician's task is to evaluate and inform.
+Two opposite directions are known. In one, the climax comes too soon, and the person concerned feels unable to regulate it. In the other, it comes barely or only after a long time, perhaps only in certain situations. According to the AUA/SMSNA guideline, premature ejaculation means ejaculation before or shortly after penetration, without a sense of control, with psychological distress. For delayed ejaculation, the difficulty of reaching a sexual climax and the related distress are the core (Shindel et al. 2022). The guideline stresses that psychological, behavioural and drug options exist, but none of the drugs is approved for this in the United States and their use is off-label; the clinician's task is the workup, information and shared decision-making.
 
-[kutatás] According to the review by Pyke (2020), performance anxiety is an important component of early ejaculation. Since the treatment sections of the publication are largely hypothetical, do not draw practical conclusions from it.
+[kutatás] According to the review by Pyke (2020), sexual performance anxiety affects 9–25% of men and contributes to premature ejaculation and psychogenic erectile problems. The author finds no treatment well proven: cognitive behavioural therapy and mindfulness are recommended, but controlled studies are lacking, so do not draw practical conclusions from it.
 
 [magyarázat] If attention around orgasm turns into compulsive scoring, it can maintain the difficulty, but this is a general possibility, not a statement about your case.
 
@@ -38,6 +42,10 @@ Two opposite directions are known. In one, the climax comes too soon, and the pe
 A single explanation does not fit behind the two questions, and the questionnaire cannot tell them apart.
 
 [modell] The physical factors: medication side effects (for example, some antidepressants), a neurological or prostate-related condition, hormonal change, diabetes. A doctor has to look at these.
+
+[kutatás] With antidepressants, sexual dysfunction is a common side effect and varies greatly by drug: according to one meta-analysis it appeared in 25.8–80.3% of patients for some drugs, while for others (for example bupropion, mirtazapine) it did not differ from placebo (Serretti and Chiesa, 2009). Only your doctor can judge whether the medication causes it for you; do not stop it on your own.
+
+[magyarázat] Alcohol, lack of sleep and lasting stress also come up when functioning around orgasm changes. I give no separate source for these here: list them in a medical conversation, so that not just one cause is considered.
 
 [modell] The psychological factors: anxiety, tension, hurried or hidden sexual experiences, the learned pattern of "I have to finish quickly," or the opposite, constant self-monitoring that suppresses arousal.
 
@@ -91,7 +99,7 @@ Attention to the other person's signals and willingness to change can be a stren
 
 ## Cases
 
-Dávid, Ervin, and Pál are made-up people, not real men.
+Dávid, Ervin, Pál and Ákos are made-up people, not real men.
 
 ### Dávid, 26, nurse
 
@@ -139,6 +147,23 @@ His wife remarks:
 They begin to discover what feels good now.
 
 [kérdés] What has changed, and what is still good today?
+
+### Ákos, 33, librarian
+
+Ákos lives with his partner, Gábor. For months he has found it hard to reach orgasm, and when he does, it takes long, much attention and tiredness. His score on the scale is low, but it is not the number that bothers him; it is that the other already asks why it is not good for him.
+
+[példa] In Ákos's case the score points to a rarer climax, but the psychological burden comes not from the number but from the unspoken tension. The penetration-centred language of the scale also does not describe exactly his occasions.
+
+Gábor once says:
+
+> "I don't want you to get somewhere. I want to know if it is good for you."
+> "It is. I just keep watching when it will be over."
+
+That evening Ákos tells him that he works a lot, sleeps little, and finds it hard to keep his attention on his body. He goes through his medications with his doctor, and they agree what is worth checking.
+
+What to watch for? The help here is not to "extract" the orgasm, but to let the unspoken pressure ease and to have someone check the physical causes.
+
+[kérdés] If the question were not "do you get there", but what feels good, what would you answer?
 
 ## Communication examples
 

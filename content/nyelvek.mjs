@@ -101,7 +101,7 @@ const PAIRS = [
   {n:7, a:{c:'M',t:'Számomra a konkrét jóvátétel — egy tett — a bocsánatkérés lényege.'}, b:{c:'P',t:'Számomra az "nem fog újra megtörténni" ígéret — és a betartása — a bocsánatkérés lényege.'}},
   {n:8, a:{c:'F',t:'Akkor tudom lezárni, ha a partnerem konkrétan kéri, hogy bocsássak meg.'}, b:{c:'R',t:'Akkor tudom lezárni, ha érzem, hogy tényleg sajnálja.'}},
   {n:9, a:{c:'A',t:'A felelősség-elhárítás ("igen, de te is...") nálam megsemmisíti a bocsánatkérést.'}, b:{c:'M',t:'A gyakorlati jóvátétel hiánya ("csak sajnálom, de nem csinálok semmit") nálam megsemmisíti a bocsánatkérést.'}},
-  {n:10, a:{c:'P',t:'A ismétlődés — ha újra megcsinálja — nálam megsemmisíti a bocsánatkérést.'}, b:{c:'F',t:'A "kérlek, bocsáss meg" hiánya nálam megsemmisíti a bocsánatkérést.'}},
+  {n:10, a:{c:'P',t:'Az ismétlődés — ha újra megcsinálja — nálam megsemmisíti a bocsánatkérést.'}, b:{c:'F',t:'A "kérlek, bocsáss meg" hiánya nálam megsemmisíti a bocsánatkérést.'}},
   {n:11, a:{c:'R',t:'Az érzelmi őszinteség — a "látom, mit tettem veled" — kulcs.'}, b:{c:'A',t:'A tulajdonosság — az "én voltam a hibás, nem a körülmény" — kulcs.'}},
   {n:12, a:{c:'M',t:'A cselekvő javítás — "mit tegyek?" — kulcs.'}, b:{c:'F',t:'A tényleges kérés — "megbocsátasz?" — kulcs.'}},
   {n:13, a:{c:'P',t:'A rendszer-szintű változás — "megnézem, mit tanulok belőle" — kulcs.'}, b:{c:'R',t:'A puszta megbánás-kifejezés — "annyira sajnálom" — kulcs.'}},

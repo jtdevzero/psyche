@@ -19,11 +19,13 @@ Die ursprüngliche Perceived Stress Scale (Cohen et al., 1983) untersuchte nicht
 
 Die lokale ungarische Fassung haben wir nicht validiert. Hamvai et al. (2021) untersuchten an einer ungarischen Stichprobe die pandemiespezifische PSS-PAN, aber das ist ein anderes Instrument, und dort ergab sich ein einziger Faktor; das bestätigt unsere Übersetzung nicht. Die Subskala besteht aus sechs Items, deshalb verschiebt schon eine Antwort die Summe stark.
 
+[magyarázat] Es lohnt sich, das Gefühl der Hilflosigkeit zusammen mit dem Mangel an Bewältigungszuversicht (der anderen Subskala, pss.E) zu lesen. Ist dein Hilflosigkeitswert hoch, der Mangel an Zuversicht aber niedrig, kann das heißen, dass du die Lage fast für unbewältigbar hältst, dir selbst aber trotzdem vertraust: Dann kann es helfen, die äußere Last zu verringern. Sind beide hoch, ist neben der Last auch das Vertrauen in die eigene Kraft erschüttert. Ist nur der Mangel an Zuversicht hoch, geht es eher um Selbstsicherheit und Erfahrung als um die aktuelle Belastung. Das sind Lesehinweise, keine validierten Typen.
+
 Man sieht ihr nicht an, wie groß die tatsächliche Last ist, und auch nicht, ob deine Hilflosigkeit aus der Lage stammt (zum Beispiel aus langer Krankenpflege oder finanzieller Enge) oder ob eher schlechte Stimmung sie dunkel färbt. Depression und Angst misst sie nicht, eine Bezeichnung gibt sie nicht.
 
 ## Wie es funktioniert {d}
 
-Der Kreislauf beginnt selten mit einem großen Ereignis. Oft addieren sich Kleinigkeiten, und deine Aufmerksamkeit richtet sich darauf, was nicht klappt. Die Bewertung: „Das habe ich nicht im Griff.“ Darauf folgt das Gefühl (Nervosität, Wut, Druck auf der Brust), dann das Verhalten: Du hetzt, schiebst auf oder sagst zu allem Ja, damit du wenigstens etwas tust. Das Hasten erzeugt weitere Verzögerung, die Verzögerung den nächsten Beleg.
+[modell] Der Kreislauf beginnt selten mit einem großen Ereignis. Oft addieren sich Kleinigkeiten, und deine Aufmerksamkeit richtet sich darauf, was nicht klappt. Die Bewertung: „Das habe ich nicht im Griff.“ Darauf folgt das Gefühl (Nervosität, Wut, Druck auf der Brust), dann das Verhalten: Du hetzt, schiebst auf oder sagst zu allem Ja, damit du wenigstens etwas tust. Das Hasten erzeugt weitere Verzögerung, die Verzögerung den nächsten Beleg.
 
 [kutatás] Nach der Zusammenfassung der tierexperimentellen Forschung ist Passivität die Standardreaktion auf anhaltende, unkontrollierbare Belastung, nicht erlernt; die Wahrnehmung von Kontrolle kann diese Passivität über präfrontale Areale bremsen (Maier und Seligman, 2016).
 

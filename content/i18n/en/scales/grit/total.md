@@ -103,6 +103,8 @@ Consistency of interest is shaken by boredom, new opportunities and slow progres
 
 **Compulsive drive.** Between perseverance and being unable to stop there is a boundary, which the scale does not draw.
 
+**Letting go and giving up.** The opposite of perseverance is not always giving up: consciously saying goodbye to an unattainable goal can also be effort. In three studies by Wrosch et al. (2003), the ability to disengage from a goal and to re-engage in a new one could go along with better well-being, and the two could reinforce each other. This does not say you should give something up, only that weighing it can be part of perseverance.
+
 ## Low, medium and high scores {d}
 
 The three ranges are this site's convenience division; there is no population norm behind them.
@@ -182,7 +184,7 @@ What should you watch for? Perseverance needs nourishment.
 
 ## Exercises
 
-Four small ideas to try. If the tension rises, your mood sinks, or you think of harming yourself, stop the exercise and talk to someone.
+Five small ideas to try. If the tension rises, your mood sinks, or you think of harming yourself, stop the exercise and talk to someone.
 
 ### 1. The three-month trial
 
@@ -215,6 +217,14 @@ After a failure, write one sentence: what I learned, what I will try next time.
 Plan the breaks in advance in a long project.
 
 *Be careful:* a break is not a failure.
+
+### 5. Exit criteria in advance
+
+*Goal:* planning the letting go before stubbornness decides. *Time:* 15 minutes, then a review every quarter.
+
+Choose a longer goal into which you have put a lot of effort. Write down in advance what sign would make you say that it is no longer yours: what cost, how much time, or what change in values. Ask yourself: if I started today, would I begin? Set a date to review it again.
+
+*Be careful:* letting go is not giving up. If the decision hurts a lot or affects your health or money, talk it over with someone.
 
 ## When is it worth seeking help?
 

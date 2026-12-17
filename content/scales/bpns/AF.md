@@ -5,7 +5,7 @@ instrument: bpns
 tier: B
 status: mintafejezet
 review: nincs
-sources: [pietrek2022, heissel2023, jozefacka2026, needs]
+sources: [pietrek2022, heissel2023, jozefacka2026, needs, chen2015]
 related: [bpns.AS, bpns.RF, bpns.CF, ysq.us, ysq.em, ysq.as, smi.compliant, smi.demanding, smi.punitive, ders.nonacc]
 updated: 2026-12-15
 ---
@@ -26,13 +26,15 @@ A négy tétel mind a kényszer és az elnyomás élményére vonatkozik, nem ar
 
 Fontos, hogy a skála nem azt mondja meg, hogy tényleg kényszerítenek-e. Az élmény lehet pontos, de lehet torz is: aki régi elvárásokat hord magában, érezhet kényszert akkor is, amikor a környezet már rég elengedte. Mi sem azt vizsgáljuk, hogy kinek van igaza.
 
-Négy állítás kevés: egyetlen sűrű hét is megemeli az átlagot. A három sáv (2,5 alatt, 2,5–3,4, 3,5-től) saját megegyezésünk, publikált érték nem áll mögötte. A magyar változat validációját nem találtam.
+Négy állítás kevés: egyetlen sűrű hét is megemeli az átlagot. A három sáv (2,5 alatt, 2,5–3,49, 3,5-től) saját megegyezésünk, publikált érték nem áll mögötte. A magyar változat validációját nem találtam. Az eredeti skálát Chen és mtsai (2015) írták le négy kultúra adatain; a közlemény szövegét itt nem tudtuk megnyitni, ezért a részleteit nem idézzük, és a „validált” jelzést csak az eredeti változatra értjük, a helyi fordításra nem.
+
+[példa] A négy tétel a helyi fordításban: „A legtöbb dologról, amit csinálok, úgy érzem, hogy »muszáj«.” · „Úgy érzem, sok olyan dologra kényszerítenek, amit magamtól nem választanék.” · „Nyomást érzek, hogy túl sok mindent csináljak.” · „A mindennapjaim kötelességek láncolatának tűnnek.” A kielégülést (AS) négy másik tétel méri, ez külön skála. A kettőt külön olvasd: lehet magas az AS és magas az AF is, például ha a munkádat szabadon alakíthatod, de a vállalt feladatok súlya alatt mégis nyomást érzel. Ilyenkor az egyik érték nem írja felül a másikat.
 
 ## Hogyan működik {d}
 
-A kör ismerős lehet. Valami kötelesség lesz belőle, mert külső szabály, jutalom, szégyen vagy félelem hajtja, és nem az a kérdés, mit akarsz. A tevékenység nem feltétlenül nehezebb, mégis nehezebb viselni. A kikapcsolás is gyakran kötelezővé válik („pihenni kell”), így még a szünet is feladatnak tűnik.
+[modell] A kör ismerős lehet. Valami kötelesség lesz belőle, mert külső szabály, jutalom, szégyen vagy félelem hajtja, és nem az a kérdés, mit akarsz. A tevékenység nem feltétlenül nehezebb, mégis nehezebb viselni. A kikapcsolás is gyakran kötelezővé válik („pihenni kell”), így még a szünet is feladatnak tűnik.
 
-A válasz többféle lehet: engedelmesség (megcsinálod, de belül elégedetlen vagy), lázadás (szándékosan ellenállsz), vagy elmosódás (elhalasztod, elveszíted a fonalat). Mindháromnak megvan a maga költsége, és mindháromból kialakulhat olyan körforgás, ahol az ellenállás is kényszernek hat.
+[magyarázat] A válasz többféle lehet: engedelmesség (megcsinálod, de belül elégedetlen vagy), lázadás (szándékosan ellenállsz), vagy elmosódás (elhalasztod, elveszíted a fonalat). Mindháromnak megvan a maga költsége, és mindháromból kialakulhat olyan körforgás, ahol az ellenállás is kényszernek hat.
 
 [kutatás] Pietrek és munkatársai (2022) 115 depressziós és 201 nem depressziós felnőttet vetettek össze az alapszükségletek szerint. A depressziós résztvevők mindhárom területen több frusztrációt és kevesebb kielégülést írtak le. A kapcsolódásnál és a kompetenciánál a frusztráció oldalán volt nagyobb az eltérés; az autonómiáról az összefoglaló külön nem szól.
 
@@ -47,6 +49,8 @@ A válasz többféle lehet: engedelmesség (megcsinálod, de belül elégedetlen
 A kérdőívből nem tudható, hogy nálad miért erős vagy gyenge ez a nyomás. A következők lehetőségek, egyiket sem állítjuk biztosra.
 
 [modell] Az egyik útvonal a szigorú vagy ellenőrző környezet: ahol sok volt a szabály, kevés a magyarázat, és a hibát büntették, ott könnyen kialakulhat, hogy minden kérés parancsnak hat. Ez lehetett otthon, iskolában, edzőteremben vagy később a munkahelyen.
+
+[kutatás] Slemp és mtsai (2024) metaanalízisében 4561 hatásmérték szerepelt: azokban a környezetekben, ahol mások támogatták a három lelki szükségletet, erősen magasabb volt a kielégülés és erősen alacsonyabb a frusztráció. Ez összefüggés, nem mondja meg, hogy nálad mi alakította a nyomást.
 
 [modell] A második az internalizált elvárás: a külső szabály belsővé válik („kellene”, „nem engedhetem meg”), és hiába tűnik el a kényszerítő személy, a nyomás megmarad.
 
@@ -86,23 +90,25 @@ A kimenekülés is körré válhat: ha az ellenállás vagy a halogatás ismétl
 
 **Tanulás.** Tananyag, amelynek nem látod értelmét, és amely miatt elszáradhat az érdeklődés.
 
-**Egészség.** Kényszerként megélt diéta vagy edzésterv gyakran hamar abbamarad.
+**Egészség.** Lehet, hogy a kényszerként megélt diéta vagy edzésterv hamarabb abbamarad, mint az, amelyet te választottál; ezt a skála nem bizonyítja, csak kérdésként érdemes feltenni.
 
 ## Erősségek és vakfoltok
 
-*Magas pontszám erősségei.* Hamar észreveszed a rád tett nyomást, és ez fedezhet fel határokat. Sokszor megbízható, lelkiismeretes ember vagy.
+[magyarázat] A következők feltevések; a skála nem méri őket, ezért vesd össze a saját tapasztalatoddal.
+
+*Magas pontszám erősségei.* Hamar észreveszed a rád tett nyomást, és ez segíthet a határaid kijelölésében.
 
 *Magas pontszám vakfoltjai.* A feszültség általánosíthat: olyan helyzeteket is kényszernek vélsz, amelyek nem azok. Az ellenállás pedig néha a saját érdekeid ellen dolgozik.
 
 *Alacsony pontszám erősségei.* Rugalmasan kezeled az elvárásokat, a feladatok nem nyomasztanak.
 
-*Alacsony pontszám vakfoltjai.* A lassan gyűlő terhet későn veheted észre, vagy szigorú mércével jelölsz.
+*Alacsony pontszám vakfoltjai.* A lassan gyűlő terhet későn veheted észre, vagy szigorúan ítéled meg magad, és kevesebb nyomást ismersz el, mint amennyit valójában érzel.
 
 ## Megkülönböztetés
 
 **Frusztráció és terhelés.** A terhelés a teendők mennyisége. A frusztráció az, hogy mennyire élsz meg kényszert. Valaki sokat dolgozhat és szabadnak érezheti magát; más keveset dolgozik és kényszerben él.
 
-**Frusztráció és kielégületlenség.** A kielégülés hiánya (alacsony AS) mást jelent, mint a magas AF: az egyik az, hogy nincs elég jó, a másik az, hogy van, ami nyom. Józefacka és mtsai (2026) vegyes mintázatokat találtak.
+**Frusztráció és kielégületlenség.** A kielégülés hiánya (alacsony AS) mást jelent, mint a magas AF: az alacsony AS azt jelzi, hogy kevés a választás élménye, a magas AF pedig azt, hogy valami közben nyomást gyakorol rád. Józefacka és mtsai (2026) 383 felnőtt kérdőíves adatából öt profilt írtak le; köztük vegyes is volt, például magas kapcsolódási kielégülés mellett autonómia- és kompetencia-frusztrációval. Ez amellett szól, hogy két önálló dimenzióról van szó.
 
 **Frusztráció és lázadás.** A lázadás az ellenállás viselkedése, a frusztráció az élmény. Lázadhat valaki frusztráció nélkül is, és fordítva.
 
@@ -114,7 +120,7 @@ Az átlag a négy válaszból jön, a határok szintén helyiek, orvosi érték 
 
 **Alacsony (2,5 alatt).** Ritkán érzed, hogy kényszerből élsz. Szabad lehet a beosztásod, de az is, hogy kevés elvárás nehezedik rád.
 
-**Közepes (2,5–3,4).** Van, ahol szorít, van, ahol nem. Érdemes végigmenni rajta, hol melyik.
+**Közepes (2,5–3,49).** Van, ahol szorít, van, ahol nem. Érdemes végigmenni rajta, hol melyik.
 
 **Magas (3,5-től).** Gyakran vagy erősen nyomás alatt érzed magad. Ez nem diagnózis, de érdemes megnézni, mi változtatható és mi nem. Ha tartós, és kimerülés, alvászavar vagy kedvtelenség is társul, beszélj szakemberrel.
 
@@ -132,8 +138,8 @@ Dóra a kórházban sokszor vállal plusz műszakot, mert „nem tudja otthagyni
 
 Az osztályvezetővel beszélgetve ezt mondja:
 
-> „Nem azt mondom, hogy nem akarok segíteni. Csak soha nem kérdezik meg, hogy tudok-e.”
-> „Megkérdezzem most?”
+> Dóra: „Nem azt mondom, hogy nem akarok segíteni. Csak soha nem kérdezik meg, hogy tudok-e.”
+> Osztályvezető: „Akkor most megkérdezem: tudsz-e vállalni még egy hétvégét?”
 
 Mire érdemes figyelni: a nyomás egy része nem a műszakból, hanem a ki nem mondott elvárásból fakadt.
 
@@ -180,7 +186,7 @@ Mire érdemes figyelni: Ilonánál nem a látásmódot kell változtatni, hanem 
 
 ## Gyakorlatok
 
-Négy önálló próba. Ha erős feszültséget vagy elárasztottságot keltenek, hagyd abba, és fordulj valakihez.
+Öt önálló próba. Ha erős feszültséget vagy elárasztottságot keltenek, hagyd abba, és fordulj valakihez.
 
 ### 1. „Muszáj”-napló
 
@@ -214,12 +220,20 @@ Tarts egy órát, amely semmiért nem kötelező.
 
 *Vigyázz:* ha ez is kötelességgé válik, vedd észre.
 
+### 5. Kötelességből választás
+
+*Célja:* egy megmaradó kötelesség értelmének megkeresése. *Mennyi idő:* egy hét, naponta két perc.
+
+Válassz egy kötelességet, amelyet nem tudsz elhagyni, és írd le, milyen érték áll mögötte (például gondoskodás, megbízhatóság, biztonság). Fogalmazd át: „Ezt azért csinálom, mert fontos nekem, hogy…”. Utána kérdezd meg: mit tudok ebből a saját módomon, ritmusomban vagy sorrendemben csinálni?
+
+*Vigyázz:* ha nem találsz mögötte értéket, az is információ; ne erőltess rá jelentést.
+
 ## Mikor érdemes segítséget kérni?
 
 Hogy nyomás alatt élsz, még nem baj, hanem jel. Ha viszont hetek óta ki vagy merülve, rosszul alszol, vagy már semmi nem esik jól, érdemes háziorvost vagy pszichológust felkeresned. Ha az egész elviselhetetlennek tűnik, vagy önsértés jár a fejedben, a Lelki Elsősegély Telefonszolgálat a 116-123-on várja a hívásodat, közvetlen veszélynél pedig tárcsázd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Amire támaszkodtunk: a frusztráció és a depresszió kapcsolatának két vizsgálata (Pietrek és mtsai, 2022; Heissel és mtsai, 2023), a kielégülés és frusztráció vegyes profiljai (Józefacka és mtsai, 2026) és a környezeti támogatás metaanalízise (Slemp és mtsai, 2024). Az eredeti skálát bemutató Chen és mtsai (2015) közleményt PubMedben nem találtam, így nem hivatkozom rá.
+[kutatás] Amire támaszkodtunk: a frusztráció és a depresszió kapcsolatának két vizsgálata (Pietrek és mtsai, 2022; Heissel és mtsai, 2023), a kielégülés és frusztráció vegyes profiljai (Józefacka és mtsai, 2026) és a környezeti támogatás metaanalízise (Slemp és mtsai, 2024). Az eredeti skálát Chen és mtsai (2015) mutatták be; a közlemény a PubMedben nem szerepel, a Crossref-rekord a szerzőket és a címet igazolja, a tartalmát nem olvastuk, ezért számot nem idézünk belőle.
 
 Mit nem tudunk: helyi fordítással dolgozunk, magyar validáció és hazai norma nélkül. Négy állítás, saját sávok. A felhasznált vizsgálatok többnyire egy időpontban mértek, így az irány nyitott. Nem diagnózis. Ha a nyomás tartósan megmarad, kérj szakmai segítséget.

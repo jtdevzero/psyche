@@ -57,7 +57,7 @@ Wie sich jemand zu seinem eigenen Schmerz verhält, kann sich auf mehreren Wegen
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Wenn diese Subskala bei dir niedrig ist, steht dahinter oft das Bedürfnis nach Sicherheit und Berechenbarkeit: Wenn der Schmerz so nahe kommt, dass du ihm einen Namen gibst, kann sich das wie Kontrollverlust anfühlen. Ablenkung ist dann Schutz, keine Nachlässigkeit. Bei anderen Menschen gilt das Gegenteil: Das Fehlen einer achtsamen Beziehung zum Schmerz wird vom Wunsch getrieben, verstanden zu werden, das heißt, sie breiten den Schmerz aus, damit jemand davon Notiz nimmt.
+[magyarázat] Wenn diese Subskala bei dir niedrig ist, steht dahinter oft das Bedürfnis nach Sicherheit und Berechenbarkeit: Wenn der Schmerz so nahe kommt, dass du ihm einen Namen gibst, kann sich das wie Kontrollverlust anfühlen. Ablenkung ist dann Schutz, keine Nachlässigkeit. Bei anderen Menschen gilt das Gegenteil: Das Fehlen einer achtsamen Beziehung zum Schmerz wird vom Wunsch getrieben, verstanden zu werden, das heißt, sie breiten den Schmerz aus, damit jemand davon Notiz nimmt.
 
 Der innere Konflikt spannt sich oft zwischen zwei Sätzen. Der eine: „Ich will es nicht fühlen." Der andere: „Wenn ich es nicht fühle, kann ich nichts damit anfangen." Beides stimmt, und beides ist vertretbar. Der hohe Bereich der Skala löst diese Spannung, hebt sie aber nicht auf: Es tut weiterhin weh, nur füllt der Schmerz nicht den ganzen inneren Raum aus.
 
@@ -79,9 +79,9 @@ Wenn du viele der letzten drei wiedererkennst, ist das kein Fehler; es kann dara
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
-Achtsamkeit entscheidet sich in den Situationen, in denen der Schmerz plötzlich kommt: direkte Kritik, Scheitern an einem öffentlichen Ort, ein Beziehungskonflikt, eine Gesundheitsnachricht, ein unerwarteter Verlust. In solchen Momenten bleibt keine Zeit, sich vorzubereiten, deshalb setzt sich das Verhalten durch, das du am häufigsten nutzt.
+[modell] Achtsamkeit entscheidet sich in den Situationen, in denen der Schmerz plötzlich kommt: direkte Kritik, Scheitern an einem öffentlichen Ort, ein Beziehungskonflikt, eine Gesundheitsnachricht, ein unerwarteter Verlust. In solchen Momenten bleibt keine Zeit, sich vorzubereiten, deshalb setzt sich das Verhalten durch, das du am häufigsten nutzt.
 
-Die aufrechterhaltenden Kreisläufe lassen sich in zwei Gruppen teilen. Der erste ist der Kreislauf der Ablenkung: Etwas Unangenehmes geschieht, du wendest die Aufmerksamkeit ab, die Anspannung sinkt vorübergehend, also machst du es beim nächsten Mal genauso. Die Folge ist, dass das Gefühl keinen Raum bekommt und oft später, an unerwarteter Stelle, unverhältnismäßig zurückkehrt.
+[modell] Die aufrechterhaltenden Kreisläufe lassen sich in zwei Gruppen teilen. Der erste ist der Kreislauf der Ablenkung: Etwas Unangenehmes geschieht, du wendest die Aufmerksamkeit ab, die Anspannung sinkt vorübergehend, also machst du es beim nächsten Mal genauso. Die Folge ist, dass das Gefühl keinen Raum bekommt und oft später, an unerwarteter Stelle, unverhältnismäßig zurückkehrt.
 
 Der zweite ist der Kreislauf der Fixierung: Etwas tut weh, deine Aufmerksamkeit bleibt am Schmerz kleben, und jeder folgende Gedanke verstärkt den vorherigen. Hier führt das Wort „Gegenwärtigkeit" in die Irre, denn das ist kein Bemerken, sondern Versinken. Diesen zweiten Kreislauf verfolgt die Subskala OI, und die beiden Kreisläufe können sich mischen: Jemand lenkt tagsüber ab und versinkt nachts.
 
@@ -91,7 +91,7 @@ Eine dritte, häufige Möglichkeit ist die Falle der „richtigen Technik". Wer 
 
 ## Lebensbereiche
 
-Achtsamkeit ist in jedem Bereich dieselbe Bewegung, aber die Situationen verlangen Unterschiedliches, deshalb lohnt es sich, sie einzeln durchzugehen.
+[magyarázat] Achtsamkeit ist in jedem Bereich dieselbe Bewegung, aber die Situationen verlangen Unterschiedliches, deshalb lohnt es sich, sie einzeln durchzugehen.
 
 **Partnerschaft.** Im Streit kommen die körperlichen Zeichen schneller als die Argumente. Wer weiß „gerade steigt in mir die Wut", kann um eine Pause bitten, bevor er etwas sagt, das er später bereut. Wer es nicht weiß, spricht leichter im Namen der Wut. Dasselbe gilt umgekehrt: Auch Schweigen kann eine Reaktion auf Schmerz sein, und dein Partner versteht das nicht unbedingt.
 
@@ -105,7 +105,7 @@ Achtsamkeit ist in jedem Bereich dieselbe Bewegung, aber die Situationen verlang
 
 ## Stärken und blinde Flecken
 
-Die Stärke des höheren Bereichs ist, dass in schmerzhaften Situationen Wahlraum geblieben ist. Du bemerkst schneller, wenn eine Reaktion von dir überzogen ist, und findest häufiger den Moment, in dem sie sich noch anpassen lässt. Solche Menschen sind oft auch für andere stabilere Stützen, weil sie sich nicht mit der Stimmung mitreißen lassen.
+[magyarázat] Die Stärke des höheren Bereichs ist, dass in schmerzhaften Situationen Wahlraum geblieben ist. Du bemerkst schneller, wenn eine Reaktion von dir überzogen ist, und findest häufiger den Moment, in dem sie sich noch anpassen lässt. Solche Menschen sind oft auch für andere stabilere Stützen, weil sie sich nicht mit der Stimmung mitreißen lassen.
 
 Der blinde Fleck liegt dagegen gerade in der Routine. Wer sich oft, gut und schnell „ausgleicht", kann lernen, die Phase zu überspringen, in der das Gefühl noch roh ist. Die Ausgeglichenheit ist dann schon eine Dämpfungsstrategie, und das äußere Umfeld lobt sie oft („wie ruhig du bist") und verstärkt sie so weiter.
 

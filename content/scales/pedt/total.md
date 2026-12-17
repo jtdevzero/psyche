@@ -26,11 +26,13 @@ A kérdőív öt kérdése a következő: nehéz-e késleltetned a magömlést, 
 
 Az eredeti eszközt Symonds és munkatársai fejlesztették: kilenc elemből indultak, és három csoporton (292 klinikailag diagnosztizált, 309 saját bevallás szerint érintett és 701 érintetlen férfi) végzett elemzés után maradt meg az öt, egydimenziós tétel. A kontrollt, a gyakoriságot, a kis ingerre bekövetkező reakciót, a distresszt és a kapcsolati nehézséget fedik le. Egy külön, 102 fős vizsgálatban a kérdőív és a klinikus értékelése közötti egyezés nagyon magas volt (kappa 0,80), és két hét múlva ismételve is jó eredményt adott. A török fordítás vizsgálata 94 érintett és 88 kontroll férfi bevonásával az öttételes változatot támogatta.
 
-Egy összpontszámból három dolog hiányzik: az idő (nem derül ki, hány percről van szó), a típus (életre szóló vagy később jelentkező), és az ok (testi, lelki vagy kapcsolati). Orvosi vagy szexuálterápiás beszélgetést nem helyettesít. A magyar szöveg saját fordításunk; magyar validációját nem találtam, tételenként nem vetettük össze az angol eredetivel. A kérdőív a partnerrel töltött együttlétre vonatkozik, nem az önkielégítésre.
+Egy összpontszámból három dolog hiányzik: az idő (nem derül ki, hány percről van szó), a típus (életre szóló vagy később jelentkező), és az ok (testi, lelki vagy kapcsolati). Orvosi vagy szexuálterápiás beszélgetést nem helyettesít. A magyar szöveg saját fordítás; magyar validációját nem találtam, tételenként nem vetettem össze az angol eredetivel. A kérdőív a partnerrel töltött együttlétre vonatkozik, nem az önkielégítésre.
+
+A PEDT és az ejakulációs késleltetési idő (IELT, a behatolástól a magömlésig eltelt idő) két külön dolog. A kérdőív nem kérdez perceket, a szakmai definíciók viszont számot is megneveznek: a nemzetközi bizottság szerint az élethosszig tartó formánál körülbelül egy perc, a később kialakultnál nagyjából három perc vagy kevesebb a jellemző (ISSM, 2014). A török fordítás vizsgálatában a PEDT és a stopperrel vagy önbecsléssel mért idő között közepes kapcsolat volt (rho = 0,44, 35 férfinál), tehát a pontszám nem helyettesíti az időmérést, és az idő sem a pontszámot (Serefoglu és mtsai, 2009). Az sem biztos, hogy a percek számítanak neked: a definíciókban a kontroll hiánya és a lelki terhelés ugyanúgy szerepel.
 
 ## Hogyan működik {d}
 
-[modell] A szexuális válasz két rendszer együttműködése: az egyik felgyorsít, a másik fékez. A feszültség, a figyelés és a teljesítményre irányuló gondolatok a fékezés működését gyakran megzavarják. Aki azon töri a fejét, „most hogy bírjam ki”, az a testi jelekre kevésbé figyel, éppen a következő lépés előtt, és a magömlés közeledtét későn érzékeli.
+[modell] A szexuális válasz két rendszer együttműködése: az egyik felgyorsít, a másik fékez. A feszültség, a figyelés és a teljesítményre irányuló gondolatok a fékezés működését gyakran megzavarják. Aki azon töri a fejét, „most hogy bírjam ki”, az a testi jelekre kevésbé figyel, éppen a következő lépés előtt, és a magömlés közeledtét nehezebben érzékelheti.
 
 Ez a kör sokaknál így fut. Egy korábbi alkalom gyorsabban végződött, mint ahogy szerettél volna. Az új alkalom előtt feszültebb vagy. A feszültség és a figyelés tovább csökkenti az érzékelést, a magömlés ismét gyors, és a következő előtt még nagyobb a teher. Az egész végén a gondolat: „velem van valami”, amelytől a következő alkalom még nehezebb.
 
@@ -44,11 +46,13 @@ Rosen és Althof tizenegy megfigyeléses vizsgálatot áttekintve azt találta, 
 
 Hogy nálad mi áll a háttérben, azt öt kérdés nem fedi fel. Több szál futhat egyszerre, és ezek nem zárják ki egymást.
 
-[modell] Az első a testi: az idegrendszer érzékenysége, hormonális vagy pajzsmirigybetegség, prosztatagyulladás, vagy bizonyos gyógyszerek és szerek hatása. Ezekre egy orvos tud rákérdezni. A második a tanulási: aki fiatalon gyorsan, rejtve, félve tanult meg szexuális izgalmat átélni, annak a teste az ilyen tempóhoz szokhatott. A harmadik a lelki: teljesítményszorongás, stressz, lehangoltság, párkapcsolati feszültség. A negyedik a kapcsolati: kimondatlan elvárások, a beszélgetés hiánya, a partner reakciója.
+[modell] Az első a testi: az idegrendszer érzékenysége, hormonális vagy pajzsmirigybetegség, prosztatagyulladás, vagy bizonyos gyógyszerek és szerek hatása. Ezekre egy orvos tud rákérdezni. A második a tanulási, de erről itt nincs forrásom, ezért csak feltevésként olvasd: egy elképzelés szerint a korábbi, sietős vagy feszült helyzetek ráhangolhatják a figyelmet és a testet egy gyors tempóra. A harmadik a lelki: teljesítményszorongás, stressz, lehangoltság, párkapcsolati feszültség. A negyedik a kapcsolati: kimondatlan elvárások, a beszélgetés hiánya, a partner reakciója.
 
-[kutatás] A Cooper és munkatársai által áttekintett tíz kontrollált vizsgálatban (521 résztvevő) a viselkedéses technikák (megállítás-újraindítás, szorítás, érzékszervi fókusz, kismedencei fenékizom-gyakorlat) egy része valóban lerövidítette a késleltetési időt a várólistához képest, de a bizonyítékok minősége bizonytalan volt, és a pszichoterápiás megközelítést csak egyetlen vizsgálat vizsgálta.
+[kutatás] Cooper és munkatársai tíz véletlen besorolású vizsgálatot (521 résztvevő) tekintettek át. A négy várólistás összehasonlításból kettőben a viselkedéses technikák (szorítás, megállítás-újraindítás, érzékszervi fókusz) 7–9 perccel megnövelték az ejakulációs késleltetési időt; a másik kettőben (webes érzékszervi fókusz, ingerlőeszköz) a kezelés után nem volt különbség. Összességében a bizonyíték korlátozott, a torzítás kockázata bizonytalan volt, és a pszichoterápiás megközelítést csak egyetlen vizsgálat tartalmazta.
 
 [magyarázat] A viselkedéses gyakorlatok tehát segíthetnek, és a hatás változó. Nem biztos, hogy a nehézség „a fejedben” van, és az sem, hogy kizárólag testi. A tartós vagy új keletű panasz orvosi kivizsgálást és szakmai beszélgetést érdemel.
+
+Orvosi lehetőségek is léteznek. Az AUA/SMSNA irányelv szerint pszichológiai, viselkedéses és gyógyszeres megközelítések is szóba jönnek, de az Egyesült Államokban egyik gyógyszer sincs a korai magömlésre jóváhagyva, használatuk off-label (Shindel és mtsai, 2022). Cooper és munkatársai szerint a viselkedéses technika és a gyógyszer együtt jobb eredményt adhat, mint a gyógyszer egyedül, ez azonban kicsi, fél-egy perces különbség volt. Hogy neked mi jöhet szóba, azt orvossal vagy szexuálterapeutával érdemes megbeszélned, saját döntéssel, a mellékhatások ismeretében.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -70,7 +74,7 @@ Ilyen mondatok szoktak megjelenni a kérdések körül:
 - „Nem vagyok igazi férfi.”
 - „Erről nem lehet beszélni.”
 
-Az utolsó mondat, az „erről nem lehet beszélni”, a legerősebben fenntartó. Rosen és Althof áttekintése szerint a férfiak sokszor húzódoznak az orvostól, és gyakran a partner támogatása viszi el őket segítséghez. A szégyen tehát nem az időzítést tartja fenn, hanem azt, hogy nem kérsz segítséget.
+Az utolsó mondat, az „erről nem lehet beszélni”, a legerősebben fenntartó. Rosen és Althof áttekintése szerint a férfiak sokszor húzódoznak az orvostól, és gyakran a partner támogatása viszi el őket segítséghez. A szégyen így hozzájárulhat ahhoz, hogy nem kérsz segítséget.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -98,7 +102,7 @@ Az ilyen körök fenntartói a rejtegetés, a találgatás és az, hogy az együ
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki aggódik a partnere örömén, az figyel a másikra. Ez a törődés, ha szorongás helyett nyílt beszélgetésbe fordul, nagy előny a kapcsolatban. Az a férfi, aki ki tudja mondani a nehézségét, ritkán marad vele egyedül.
+*Erősségek.* Aki aggódik a partnere örömén, az figyel a másikra. Ez a törődés, ha szorongás helyett nyílt beszélgetésbe fordul, nagy előny a kapcsolatban. Aki ki tudja mondani a nehézségét, nagyobb eséllyel talál segítséget.
 
 *Vakfoltok.* A kérdőív egyoldalú: a partner élményét nem méri. Lehet, hogy számodra nagy teher az, ami a másiknak alig számít, és lehet, hogy fordítva. A skála nem mutatja azt sem, hogy a magömlés után mi következik: az együttlét lehet teljes és kellemes akkor is, ha gyors volt.
 
@@ -128,7 +132,7 @@ Az összpontszám mellett érdemes az egyes tételeket is megnézni: két ugyano
 
 ## Esetek
 
-Dávid, Tamás és Bálint kitalált szereplők, nincs mögöttük valódi személy. A helyzetük eltérő, a te utad más lehet.
+Dávid, Tamás, Bálint és Kristóf kitalált szereplők, nincs mögöttük valódi személy. A helyzetük eltérő, a te utad más lehet.
 
 ### Dávid, 27 éves, informatikus
 
@@ -184,7 +188,25 @@ Mi látszik ebből? A figyelem áttevődött a másikról a saját érzékelésr
 
 [kérdés] Mit éreznél, ha egyszer nem kellene mérned, hogy a másik elégedett-e?
 
-**Összegzés.** Dávid szóba hozta, Tamás megvizsgáltatta, Bálint levette magáról a vizsgakényszert: három külön ajtó ugyanahhoz a célhoz, hogy a téma ne maradjon titok.
+### Kristóf, 29 éves, grafikus
+
+Kristóf a férfi párjával, Mátéval él. A PEDT-pontszáma magas, de szerinte a gond nem az idő, hanem hogy az együttlétek „mindig a végkifejlet körül forognak”. Máté azt mondja, őt nem zavarja, de Kristóf ezt nem hiszi el.
+
+[példa] Kristófnál a skála partnerre és behatolásra szabott nyelve nem fedi pontosan a tapasztalatát, a feszültség mégis valódi. A partner nézőpontja itt a kulcs: a „nem az idő számít” mondat kibontásra vár.
+
+Máté egy este így fogalmaz:
+
+> „Nekem az a jó, amikor melletted vagyok. Az, hogy mikor lesz vége, nem érdekel.”
+> „Én mégis azt számolom.”
+> „Akkor számoljuk meg közösen, mi esik jól, ne az időt.”
+
+Készítenek egy listát arról, mi tetszik mindkettőjüknek. Kristóf azt mondja, a lista után kevesebbet gondolt az órára.
+
+Mi látszik ebből? A partner megnyugtatása nem mindig elég: a saját mérce, az „idő” helyett az együttlét egészére vonatkozó kérdések segíthetnek.
+
+[kérdés] Ha a partnered azt mondaná, hogy nem az idő számít, mit változtatna ez a figyelmeden?
+
+**Összegzés.** Dávid szóba hozta, Tamás megvizsgáltatta, Bálint levette magáról a vizsgakényszert, Kristóf a partnerével közösen újrafogalmazta a mércét: négy külön ajtó ugyanahhoz a célhoz, hogy a téma ne maradjon titok.
 
 ## Kommunikációs példák
 
@@ -211,7 +233,7 @@ Négy kis kísérlet következik. Orvosi vagy terápiás segítséget nem pótol
 
 *Cél:* az érzékelés erősítése. *Idő:* három hét.
 
-Egyedül, nyugodt percekben figyeld meg, hogyan változik az izgalom. Nem a cél a lényeg, hanem a megfigyelés.
+Önállóan, nyugodt percekben, saját tempódban figyeld meg, hogyan változik az izgalom (ez önkielégítéssel is járhat, de lehet egyszerű testfigyelő gyakorlat is, ha így kényelmesebb). Nem a cél a lényeg, hanem a megfigyelés.
 
 *Vigyázz:* ha a figyelés szorongást kelt, szakítsd meg, és kapcsolj át a környezetedre.
 
@@ -239,4 +261,6 @@ Ha a nehézség hónapok óta tart, hirtelen kezdődött, fájdalommal, vérzés
 
 [kutatás] Források: az eszköz fejlesztése és validációja (Symonds 2007, 2007b; Serefoglu 2009), a definíció (Serefoglu 2014), a következmények (Rosen és Althof 2008), a kezelési lehetőségek áttekintése (Cooper 2015), a szexuális és általános jóllét összefüggése (Vasconcelos 2024). Mind csoportszintű.
 
-A hivatkozott munkák egy része klinikai vagy önként jelentkezett mintán készült, többnyire férfi–nő párkapcsolatban élő, heteroszexuális résztvevőkkel, így az eredmények nem biztos, hogy rád is érvényesek. Cooper és munkatársai szerint a viselkedéses módszerek bizonyítékai bizonytalan minőségűek. A PEDT eredetileg klinikai vizsgálati beválogatásra készült, nem egyéni önismeretre. Az itteni szöveg helyi fordítás; magyar validációját nem találtam, a pontozási sávok pedig a fejlesztők mintájából erednek. Szakember nem lektorálta, és az eredmény nem diagnózis, nem ítélet.
+A kutatás nagy része a PEDT-t és a korai magömlést vizsgálja; a szexuális egészség és a jóllét összefüggéséről Vasconcelos és mtsai (2024) 63 vizsgálatot áttekintő összefoglalója szerint szinte minden vizsgálatban erős kapcsolat látszott a pozitív szexuális egészségi mutatók, valamint az alacsonyabb depresszió és szorongás, a nagyobb életminőség és életelégedettség között, azonos és vegyes nemű párokban is. Ez összefüggés, nem ok.
+
+A hivatkozott munkák egy része klinikai vagy önként jelentkezett mintán készült, többnyire férfi–nő párkapcsolatban élő, heteroszexuális résztvevőkkel, így az eredmények nem biztos, hogy rád is érvényesek. Cooper és munkatársai szerint a viselkedéses módszerek bizonyítékai korlátozottak és bizonytalan minőségűek. A PEDT eredetileg klinikai vizsgálati beválogatásra készült, nem egyéni önismeretre. Az itteni szöveg helyi fordítás; magyar validációját nem találtam, a pontozási sávok pedig a fejlesztők mintájából erednek. Szakember nem lektorálta, és az eredmény nem diagnózis, nem ítélet.

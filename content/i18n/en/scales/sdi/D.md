@@ -7,7 +7,7 @@ title: Partnered (Dyadic) Desire (SDI-2)
 
 [példa] Your colleague laughs in the meeting, and for a moment something appears: curiosity, attraction, perhaps a fleeting image. In the evening at home you sit next to your partner and wonder where what used to come by itself has gone. Or the other way around: you often think about closeness, but the other person less often feels like it.
 
-[modell] The partnered, in other words dyadic, desire scale of the SDI-2 measures how much you are preoccupied with, and how strong your desire is toward, someone else, that is, toward a sexual experience that is not lived through alone. On the interface it has eight items, seven frequency questions and one intensity question, valued 0–8, and the total is 0–64.
+[modell] The dyadic (partnered) desire scale of the SDI-2 measures how much you think about and how strong the sexual desire is in you toward someone else, that is, toward a sexual experience not lived alone. The label on the interface is "partnered desire", but four of the eight items ask about attractive strangers, so a more accurate reading is: sexual attraction and desire (partnered and general). The interface has eight items, seven frequency and one intensity question, with values 0–8, the sum 0–64.
 
 [magyarázat] Desire is not a switch but a state of varying strength, shaped by your life stage, your relationship and the events of the day. The number is a snapshot of one month, not a character trait.
 
@@ -17,23 +17,25 @@ title: Partnered (Dyadic) Desire (SDI-2)
 
 The eight items ask about the past month. Seven of them measure frequency, between "none" and "several times a day", in nine steps: how often you wanted to begin a shared sexual activity, whether you felt desire when seeing or talking to an attractive person, whether you fantasized about sexual situations in a relationship, whether you feel desire to initiate. One item asks about the strength of desire when first meeting an attractive person. The score is the total (0–64), and the bands follow fifths of the scale: up to 12 very low, 13–25 low, 26–38 medium, 39–51 high, above 52 very high.
 
-The instrument is based on the 1996 questionnaire of Spector, Carey and Steinberg, which distinguishes two kinds of desire: partnered and solitary desire (Spector et al., 1996). The items and response scales of the interface version are local; I cannot confirm that they are exact Hungarian equivalents of the published 13–14-item SDI-2, and I found no Hungarian validation. Norms and official scores therefore cannot be applied.
+The instrument is based on the 1996 questionnaire of Spector, Carey and Steinberg, which distinguishes two kinds of desire: dyadic and solitary desire (Spector et al., 1996). The items and response scales of the interface version are local; it is not established that they are exact Hungarian equivalents of the published SDI-2, and we know of no Hungarian validation. Norms and official scores therefore do not apply.
 
-The scale does not tell you whom your desire is directed at, how satisfied you are, or how much you should have. Nor does it tell you whether behind a lack of desire there is tiredness, medication, depression, a relationship reason or simply a different sexual makeup. A low number is not a fault, a high one is not a virtue. Because four of the eight items refer to attractive strangers, it is not worth reading the score as desire for your partner.
+The scale does not tell you whom your desire is directed at, how satisfied you are, or how much desire you should have. Nor whether fatigue, medication, depression, a relationship cause or simply a different sexual makeup lies behind a lack of desire. A low number is not a flaw, a high one is not a virtue. Since four of the eight items concern attractive strangers, the score should not be read as desire for your partner; in this chapter the label "partnered desire" is the questionnaire's interface name, not an exact description.
+
+A low score also does not mean that something is missing: for some people constitution or sexual orientation (for example asexuality) means low desire from the start, and that is not a flaw; the scale does not separate this from other causes. What matters is how you live with it.
 
 ## How it works {d}
 
-[kutatás] Working with several samples, successive samples, in total several hundred men and women, Spector and colleagues found that the desire questionnaire did not arrange itself into a single factor, but the two dimensions, partnered and solitary, separated well. Internal reliability was 0.86 for partnered desire and 0.96 for solitary desire (Spector et al., 1996).
+[kutatás] In their first study, Spector and colleagues found that the questionnaire was multifactorial, but none of the factor solutions fit well; in the modified version, on data from 249 women and 131 men, the two dimensions, dyadic and solitary desire, emerged. Internal reliability (Cronbach's alpha) was 0.86 for dyadic and 0.96 for solitary desire (Spector et al., 1996).
 
 [kutatás] Moyano and colleagues, in two Spanish samples totaling more than four thousand people, found that desire breaks down into three factors: partnered desire directed at the partner, partnered desire toward an attractive person in general, and solitary desire. A gender difference appeared only in the latter, desire toward an attractive person, where men scored higher (Moyano et al., 2017). Callea and Rossi supported the two-dimensional structure in an Italian sample of 389 (Callea and Rossi, 2021).
 
 [magyarázat] The literature is therefore not unanimous on whether desire should be divided into two or three factors. Our eight items mix desire for the partner and general attraction, so the score indicates sexual interest rather than desire for the relationship.
 
-On an everyday level, desire is fed by several things. It needs safety and calm, it needs the body not to be exhausted, and it needs some stimulation or attention directed at what you find attractive. If tasks, children or stress fill everything in daily life, desire often recedes into the background. If there is tension or an unspoken grievance in the relationship, the same is true.
+[modell] At an everyday level desire may be fed by several things: this is a general interpretation, not a result of the studies above. It needs safety and calm, it needs the body not to be exhausted, and it needs some stimulation or attention directed at what you find attractive. If tasks, children or stress fill everything in daily life, desire is often pushed into the background. The same holds if there is tension or unspoken grievance in the relationship.
 
 [kutatás] Davies and colleagues found among 72 dating heterosexual couples that the association between desire discrepancy and relationship adjustment was mediated by sexual satisfaction in both genders (Davies et al., 1999).
 
-[magyarázat] This is the result of a small sample of dating couples and cannot be applied directly to long relationships. It suggests that the pain of desire discrepancy is not caused by the difference itself, but by how it affects the shared sexual experience.
+[magyarázat] This is the result of a small sample of dating couples and cannot be applied directly to long relationships. It suggests that sexual satisfaction may mediate the link between desire discrepancy and relationship satisfaction: it is not the difference in itself that matters, but how it affects the shared sexual experience.
 
 ## Where it can come from {d}
 
@@ -41,7 +43,7 @@ No single path can be assigned to you, and the questionnaire does not answer it.
 
 [modell] Biological and health factors: sleep, hormone levels, medications, illness, age, tiredness. These can be investigated, and often treated. Psychological factors: low mood, anxiety, stress, body image, shame. Relationship factors: trust, anger, unspoken needs, lack of novelty, life stage (small child, moving house).
 
-[magyarázat] Learned and cultural factors: what you learned about sexuality, about your needs, about who is allowed to desire. Among these there may be childhood or early adult experience, but nothing follows about that from this questionnaire, and the level of desire is not evidence of any past event. Constitutional differences also exist: for some people desire arrives spontaneously, for others it appears as a response, to touch or to mood.
+[magyarázat] Hormonal and life-situation factors can be, for example, the period after childbirth, breastfeeding, menopause, hormonal contraceptives and certain medications (for example SSRIs); if you suspect that a substance affects your desire, discuss it with your doctor, and never stop or switch a medication on your own decision. Learned and cultural factors: what you learned about sexuality, your needs, who is allowed to desire. These may include childhood or early adult experiences, but nothing follows about that from the questionnaire, and the level of desire is not evidence of any past event. Constitutional differences also exist: for some, desire arrives spontaneously, for others as a response, to touch or mood (this is the Basson responsive-desire model; we have not taken a source for it here, so read it as an interpretation, not a measured fact).
 
 ## Unmet needs and inner conflict
 
@@ -64,11 +66,11 @@ Desire is mostly brought out by novelty, attention, calm time and physical close
 
 ## Areas of life
 
-**Romantic relationship.** Desire discrepancy is typical, and in itself it is not a problem if you talk about it. **Work.** In the long run, exhaustion is one of the most common suppressors of desire. **Health.** Medications, pain and hormonal changes affect desire too; it is worth discussing this with a doctor. **Being single.** Desire exists all the same, but some of the questions are hard to interpret if there is no current partner.
+**Relationship.** A difference in desire is typical, and in itself not a problem if you talk about it. **Work.** For many people lasting exhaustion can dampen desire; this is an observation from experience, not a result of the studies above. **Health.** Medications, pain and hormonal changes also affect desire; it is worth discussing with a doctor. **Single.** Desire exists all the same, but some of the questions are hard to interpret if there is no current partner.
 
 ## Strengths and blind spots
 
-*Strength:* open thinking about desire, if the score is high, can indicate zest for life and a tendency to connect. If it is low, awareness is already a strength. *Blind spot:* the frequency of desire is not the same as relationship quality, and attraction does not replace consent and the partner's needs.
+*Strength:* open thinking about desire; the score in itself says nothing about zest for life. If it is low, awareness is already a strength. *Blind spot:* the frequency of desire is not the same as the quality of the relationship, and attraction does not replace consent and the partner's needs.
 
 ## Distinctions
 
@@ -78,9 +80,9 @@ Desire is mostly brought out by novelty, attention, calm time and physical close
 
 The limits (12, 25, 38, 51) were calculated from fifths of the possible total, not from norms and not from clinical thresholds, and there is no desirable range either.
 
-**Very low and low (25 points or fewer).** In the past month you rarely or only weakly felt partnered desire. This can have a physical, psychological or relationship reason, but it can also be a natural makeup or life stage. If it bothers you lastingly, or if it changed suddenly, it is worth talking to a doctor, psychologist or sex therapist.
+**Very low and low (25 points or less).** In the past month you rarely or only weakly felt sexual desire. It may have physical, psychological or relational causes, but it may also be natural constitution or a life stage. If it bothers you for a long time, or if it changed suddenly, it is worth talking to a doctor, psychologist or sex therapist.
 
-**Medium (26–38).** Desire is present, but it does not fill your thoughts. Many people live here, but the scale does not claim this.
+**Medium (26–38).** Desire is present, but does not fill your thoughts. The scale gives no basis for comparison, so it does not say how common this range is.
 
 **High and very high (above 39).** Desire is frequent and strong. In itself this is not a problem. If, however, you experience it as compulsive, as irrepressible, or it sweeps along your decisions or relationships, it is worth talking over with a professional.
 
@@ -90,13 +92,13 @@ Gábor, Eszter and Béla are fictional characters; they show three different dif
 
 ### Gábor, 33, site manager
 
-Gábor thinks about closeness every day, but his wife is always tired in the evening. In the questionnaire he gave himself a high score, and he finds this embarrassing.
+Gábor thinks about closeness every day, but his partner is always tired in the evening. He gave himself a high score on the questionnaire, and finds this embarrassing.
 
 > "I don't know why there is always this difference between us."
 > "What would you like from her that you don't get now?"
 > "For me not to always be the one who has to ask."
 
-[példa] Gábor realizes that besides desire, what is also missing is being desired. He begins to tell his wife more freely what he finds beautiful in her, not only before bed.
+[példa] Gábor realizes that besides desire, what is also missing is being desired. He starts to tell his partner more freely what he finds beautiful in them, not only before bed.
 
 ### Eszter, 45, accountant
 
@@ -106,17 +108,17 @@ Between long work weeks and her daughter's final exams, Eszter has hardly felt d
 > "When did it start?"
 > "Maybe when my medication changed."
 
-[példa] Eszter talks to her family doctor, and it turns out that the medication may be to blame. The two of them switch to another preparation, and desire gradually returns.
+[példa] Eszter talks to her family doctor, and they discuss the options; Eszter does not stop the medication on her own, the decision is made together with the doctor. A decrease in desire can have several causes (the medication, fatigue, her daughter's final exams), so the doctor looks into what lies behind it, and it improves in time.
 
 ### Béla, 29, graphic designer
 
 Béla is in a relationship, and his score is medium. Sometimes he feels sexual interest toward others, but he does not want to break up, and he feels guilty about it.
 
-> "If I imagine another woman's face, am I already unfaithful?"
-> "What does your own value system say about it?"
-> "That the deed counts, not the thought."
+> "If I imagine someone else's face, am I already unfaithful?"
+> "What does your own value system say about that?"
+> "For me it's the deed that counts, not the thought."
 
-[példa] Béla understands that attraction is a momentary feeling, whereas a relationship is a series of decisions. The guilt eases, and he can put more of his relationship needs into words.
+[példa] Béla understands that attraction is a momentary feeling, while a relationship is a series of decisions. This is his value system; his partner may have a different one, so it is worth saying together what counts as unfaithfulness. The guilt eases slowly.
 
 [kérdés] If your desire could not be a yardstick in your relationship, what else would you consider important in it?
 
@@ -136,7 +138,7 @@ Four trials, not a compulsory course. If any of them makes you start to feel ash
 
 ### 2. Closeness without pressure
 
-*Goal:* to separate touch from performance. *Time:* twice a week. Agree on ten minutes of touch such that sex is not expected. If you have no partner, you can also practice your own bodily calm.
+*Aim:* to separate touch from performance. *Time:* twice a week. Agree on ten minutes of touch with no expectation of sex. If you have no partner, you can also practice your own bodily calm. *Careful:* if the touch brings unpleasant memories, shame or fear, or if there is any coercion in the background, stop immediately and talk to a professional.
 
 ### 3. What is actually missing?
 
@@ -152,6 +154,6 @@ Talk to a doctor or a professional if your desire has suddenly dropped out or be
 
 ## Literature and limitations {d}
 
-[kutatás] The chapter rests on four articles, and I read all four abstracts through: on the construction of the questionnaire (Spector et al., 1996), on the three-factor division (Moyano et al., 2017), on the Italian check (Callea and Rossi, 2021) and on the relational effect of desire discrepancies (Davies et al., 1999).
+[kutatás] The chapter rests on four papers, and we rely on the abstracts of the four papers: the creation of the questionnaire (Spector et al., 1996), the three-factor division (Moyano et al., 2017), the Italian check (Callea and Rossi, 2021) and the relational effects of desire discrepancies (Davies et al., 1999).
 
-The questionnaire you filled in is a local translation and compilation, and I do not consider it identical to the official SDI-2. The ranges were drawn in-house, no professional checked them, and no diagnosis can be built on them.
+The questionnaire you filled in is a local translation and compilation; we do not regard it as identical to the official SDI-2. The ranges were drawn by us at home, no professional checked them, and no diagnosis can be built on them.

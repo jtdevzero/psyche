@@ -19,7 +19,7 @@ The PSWQ was developed by Meyer, Miller, Metzger and Borkovec; according to the 
 
 Brown, Antony and Barlow later found the questionnaire unidimensional in a sample of 436 patients with anxiety disorders and 32 healthy controls, and found that it separated the generalised anxiety group from the other anxiety disorders and from obsessive-compulsive disorder as well. These papers describe the properties of the scale, not you.
 
-The PSWQ examines a habit of thinking: how general worrying is and how hard it is to put aside. It does not measure the intensity of momentary anxiety or physical symptoms, and it is not a diagnostic tool. The items and the scoring have been checked against an open-access source: the paper by Bani Issa and colleagues gives the sixteen statements, the 1–5 scale, items 1, 3, 8, 10 and 11 as reverse-scored, and the 16–80 point range. I found no validated Hungarian version; the items here are our own translations. For this reason we give no cut-off, since no published cut-off value was adopted.
+The PSWQ examines a habit of thinking: how general worry is and how hard it is to set aside. It does not measure the intensity of momentary anxiety or physical symptoms, and it is not a diagnostic tool. The items and the scoring are verified from an open-access source: the paper by Bani Issa and colleagues gives the sixteen statements, the 1–5 scale, items 1, 3, 8, 10 and 11 as reversed, and the 16–80 score range. That paper is a sleep-hygiene pilot study that used the PSWQ as an outcome variable; the original source of the scale is the 1990 paper by Meyer and colleagues, which is the one to regard as the primary reference. No validated Hungarian version is known, and the items here are our own translations. There is therefore no cut-off value, because no published cut-off was adopted.
 
 ## How it works {d}
 
@@ -62,7 +62,7 @@ The sentence "if I don't worry, I'm irresponsible" can matter a great deal: if y
 
 Common triggers: deadlines, unexpected news, waiting for a result, the hours before decisions, uncertainty about health, money or children.
 
-[modell] In the language of schema therapy, three kinds of response can be distinguished.
+[modell] A possible model, borrowed from the coping responses of schema therapy and not tested for worry, distinguishes three kinds of response.
 
 **Surrender.** You take it as "this is just how I am", and the worries lead. Part of the day is spent with the worries.
 
@@ -102,7 +102,7 @@ The cycle often closes like this: worry, a little relief from planning or checki
 
 ## Low, medium and high score {d}
 
-We draw no bands, because no published cut-off was adopted. The description below is orientation, not a population ranking.
+There is no band, because no published cut-off was adopted. The description below is for orientation, not a population ranking.
 
 **Lower value.** You find most of the sixteen statements less characteristic. This generally indicates that worry is rarer or easier to let go, but it can also mean avoidance if important things are left undone in the meantime.
 
@@ -110,7 +110,7 @@ We draw no bands, because no published cut-off was adopted. The description belo
 
 **Higher value.** Worry is frequent, takes over, and is hard to stop. If this impedes daily life or is lasting, it is worth talking to a professional. Neither a diagnosis nor a cause can be read from the score.
 
-The reverse-scored items can also be looked at separately: if your score is high there, meaning you find it hard to let go of concerns, that indicates a different pattern from being high on items similar to "I worry all the time".
+The five reversed items (1, 3, 8, 10, 11) are already counted into the total in reversed form by the site, so there is no point reading anything out of them one by one: in the raw answer, a high value on these means precisely the absence of worry, and items 1, 3 and 10 are not even about letting go of troubles. Interpret the score as a whole.
 
 ## Cases
 
@@ -134,11 +134,11 @@ What this shows is that ranking and a set time can lift some of the load.
 
 [kérdés] Which item on your evening list truly cannot wait until morning?
 
-### Gábor, 58, machine fitter
+### Kálmán, 58, machine fitter
 
-Gábor's score is low. He says he doesn't tend to worry, and his family says that this is why it is hard to get him to the doctor.
+Kálmán's score is low. He says he doesn't tend to worry, and his family says that this is why it is hard to get him to the doctor.
 
-[példa] Behind Gábor's low score there may be avoidance too: not worrying is here one form of postponement.
+[példa] Behind Kálmán's low score there may be avoidance too: not worrying is here one form of postponement.
 
 His daughter says:
 
@@ -146,7 +146,7 @@ His daughter says:
 > "It'll pass, why worry."
 > "You don't need to worry. You need to book an appointment."
 
-Gábor finally goes to his GP. Afterwards he puts it this way: it was not worry that was missing, but a step.
+Kálmán finally goes to his GP. Afterwards he puts it this way: it was not worry that was missing, but a step.
 
 What this shows is that a low number is not always calm: the problem may be left out.
 
@@ -195,12 +195,20 @@ Note what you feared, and later what happened. See in how many cases the alarm t
 
 *Careful:* if reality was harder than you expected, do not use that to judge how "justified" your worrying was.
 
+## What can help?
+
+[kutatás] Behar and colleagues' review compares five theoretical models of worry and generalized anxiety, and for each discusses the corresponding evidence-based interventions. According to them, the models share an emphasis on avoiding inner experiences (thoughts, feelings).
+
+[magyarázat] In everyday terms this means that besides worry time, you can work from several directions: practicing tolerating uncertainty (in small steps, accepting the "I don't know for sure" feeling), observing how you think about worrying, or acceptance-based work that does not fight the thoughts. Cognitive behavioral therapy and acceptance and commitment therapy (ACT) also use such directions; which one suits you is best chosen with a professional. A meta-analysis of mindfulness-based therapies (Khoury et al. 2013, 209 studies) found them effective especially for reducing anxiety, depression and stress, although this result concerns anxiety and mood complaints in general, not worry specifically.
+
+This is not a diagnosis and not a treatment recommendation: if worry has lasted for months or gets in the way of your daily life, the next section helps you decide when it is worth turning to a professional.
+
 ## When is it worth seeking help?
 
-If worry has lasted for months, disturbs your sleep, your work or your relationships, and you cannot manage it alone, talk to your GP or ask for an appointment with a psychologist or psychiatrist. If hopelessness or a thought of harming yourself also appears, do not wait: the Hungarian Lelki Elsősegély Telefonszolgálat (mental first aid line) at 116-123 can be called free of charge, day and night, and in immediate danger call 112.
+Professionals usually look at three things: how long the worry has lasted (months, not a few weeks), how much it is present for most of the day, and how much it interferes with sleep, work, relationships or your physical state (for example persistent tension, fatigue). If worry has lasted for months, disrupts your sleep, work or relationships, and you cannot cope with it alone, it is worth turning to a family doctor, psychologist or psychiatrist. If hopelessness or a self-harming thought also appears, do not wait: the Lelki Elsősegély Telefonszolgálat (116-123) can be called free of charge, around the clock, and in immediate danger of life, 112.
 
 ## Literature and limitations {d}
 
 [kutatás] Sources: the development of the questionnaire (Meyer 1990), its psychometric study in a clinical sample (Brown 1992), the items and scoring in an open-access paper (Bani Issa 2023), the effect of worry on the stress response (Brosschot 2006), the cognitive model (Hirsch 2012), theoretical models of generalised anxiety (Behar 2009), and the measurement of content-independent repetitive negative thinking (Ehring 2011).
 
-Most of the cited studies are in English, on student or patient samples, show group-level patterns, and some of the models are still disputed. The Hungarian items are our own translation, not validated; the number is not a diagnosis and not a forecast. No professional has reviewed it.
+Most of the works cited are in English, based on student or patient samples, describe group-level patterns, and some of the models are disputed. The Hungarian items are our own translations, without validation; the number is not a diagnosis and not a prediction. No expert has reviewed it.

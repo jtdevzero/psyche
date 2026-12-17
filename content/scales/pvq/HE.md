@@ -24,15 +24,15 @@ updated: 2026-12-15
 
 A skála kettő állítást tartalmaz. Az egyik szerint fontos az illetőnek, hogy jól érezze magát, szereti kényeztetni magát. A másik szerint minden alkalmat megragad, hogy jól szórakozzon, és olyat csinál, ami örömet okoz. Hatfokú skálán jelölöd, mennyire hasonlít rád a portré; fordított tétel nincs.
 
-A hedonizmus-páros átlagából levonódik a teljes átlagod; így −3 és +3 közti szám lesz, a nyers átlag mellett. Aki mindenre magas pontot ad, annak a különbség visszaadja a valódi sorrendet; erre a metaanalízis is figyelmeztet (Parks-Leduc és mtsai, 2015).
+A hedonizmus-páros átlagából levonódik a teljes átlagod; így jellemzően −3 és +3 közé eső szám lesz (a skála ennél szélsőségesebb értéket is adhatna, a megjelenítés ezt a tartományt mutatja), a nyers átlag mellett. Aki mindenre magas pontot ad, annak a különbség visszaadja a valódi sorrendet; Parks-Leduc és mtsai (2015) metaanalízise is azt javasolja, hogy az értékeknél érdemes az egyéni skálahasználatra korrigálni.
 
-Boldogságodat a szám nem méri, és azt sem, milyen úton jutsz örömhöz, vagy hogy ez jó-e neked. Két állításból nem látszik, ételre, pihenésre vagy társaságra gondolsz-e. A magyar változat validációját nem találtam, norma nincs.
+Boldogságodat a szám nem méri, és azt sem, milyen úton jutsz örömhöz, vagy hogy ez jó-e neked. Két állításból nem látszik, ételre, pihenésre vagy társaságra gondolsz-e. A magyar változat külön validációját nem ismerjük, és norma nincs: a European Social Survey magyar adataira itt nem támaszkodunk, ezért a számot csak önmagadhoz hasonlítsd.
 
 ## Hogyan működik {d}
 
-[modell] A kör nyitottság oldalán a hedonizmus a stimuláció mellett áll, és érintkezik az önmegvalósítás értékeivel (a teljesítménnyel) is. Szemben vele a konformitás, a hagyomány és az önmeghaladás áll. Ez azt jelenti, hogy a jelen élvezetének és a hosszabb távú vagy mások felé irányuló célnak a mérlege időnként feszülhet.
+[modell] Az értékkörben a hedonizmus az újdonságnyitottság és az önérvényesítés (hatalom, teljesítmény) határán áll, a stimuláció mellett. Vele szemben a megőrzés értékei (konformitás, hagyomány, biztonság) állnak, és részben az önmeghaladás (jóindulat, univerzalizmus) is. A jelen élvezetének és a hosszabb távú vagy mások felé irányuló célnak a mérlege így időnként feszülhet.
 
-[kutatás] Bardi és Schwartz (2003) vizsgálataiban a hedonizmus közepesen kapcsolódott az őt kifejező viselkedésekhez. Ez azt jelenti, hogy az érték valamennyire látszik a napokon, de nem egyértelműen.
+[kutatás] Bardi és Schwartz (2003) vizsgálataiban a hedonizmus közepesen kapcsolódott az őt kifejező viselkedésekhez. Vagyis az érték valamennyire látszik a napokon, de nem egyértelműen.
 
 [magyarázat] A kapcsolat részben azért laza, mert az élvezet kifejezését a környezet normái formálják.
 
@@ -42,7 +42,7 @@ Boldogságodat a szám nem méri, és azt sem, milyen úton jutsz örömhöz, va
 
 Miért fontos neked az öröm? Erre egyetlen szám nem felel; több válasz is lehet.
 
-[kutatás] Az értékek eredetét Sagiv és Schwartz (2022) összefoglalója szerint a kultúra, az élethelyzet és a személyiség együtt alakítja. Parks-Leduc és mtsai (2015) metaanalízisében a vonások csak mérsékelten magyarázták az értékeket, így a hedonizmus nem puszta alkat.
+[kutatás] Az értékek eredetét Sagiv és Schwartz (2022) összefoglalója szerint a kultúra, az élethelyzet és a személyiség együtt alakítja. Parks-Leduc és mtsai (2015) metaanalízisében a személyiségvonások és az értékek kapcsolata nem volt általában nagy, így a hedonizmus nem puszta alkat.
 
 [modell] Egy útvonal a környezet: ahol az öröm természetes része volt az életnek, könnyebb bűntudat nélkül élvezni. Egy másik a hiány: aki sokáig lemondásban élt, később erősebben keresheti az élvezetet. Harmadik a stressz: a megterhelő időszakban a jutalom iránti vágy felerősödhet.
 
@@ -83,7 +83,7 @@ Fenntartó kör: a stressz vágyat kelt, az élvezet átmenetileg enyhít, a kel
 
 *Erősségek:* a pillanat élvezete, gondoskodás önmagadról, a derű, a kapcsolódás, a pihenés tudása.
 
-*Vakfoltok:* a halogatás, a jövőbeli következmények háttérbe szorítása, az örömszerzés mint menekülés, a környezet felháborodása.
+*Vakfoltok:* a halogatás, a jövőbeli következmények háttérbe szorítása, az örömszerzés mint menekülés, és ennek következménye: a környezet felháborodása vagy eltávolodása.
 
 ## Megkülönböztetés
 
@@ -107,7 +107,7 @@ A sávok magunk készítette keretek, kutatási határérték nincs mögöttük.
 
 ## Esetek
 
-Panna, Gábor és Edit kitalált személyek; amit átélnek, csak illusztráció.
+Panna, Gábor és Ervin kitalált személyek; amit átélnek, csak illusztráció.
 
 ### Panna, 31 éves, pék
 
@@ -139,18 +139,18 @@ Gábor olcsóbb közös programokra cseréli a drágákat, a nevetést megtartva
 
 [kérdés] Melyik örömödből kapod a legtöbbet a legkevesebb áron?
 
-### Edit, 58 éves, ápoló
+### Ervin, 58 éves, ápoló
 
-Edit egész életében másokat gondozott, a PVQ-ben mégis kiemelkedő a hedonizmus. Zavarba ejti, hogy ennyire kívánja a saját örömét.
+Ervin egész életében másokat gondozott, a PVQ-ben mégis kiemelkedő a hedonizmus. Zavarba ejti, hogy ennyire kívánja a saját örömét.
 
-[példa] Editnél a saját öröm iránti igény a gondozói szerep alatt húzódhatott meg.
+[példa] Ervinnél a saját öröm iránti igény a gondozói szerep alatt húzódhatott meg.
 
 > „Mikor volt utoljára, hogy csak magadnak csináltál valamit?”
 > „Nem is tudom. Évekkel ezelőtt.”
 > „Mit éreztél közben?”
 > „Hogy kellemes, és bűntudatom lett.”
 
-Edit hetente egyszer foglal egy masszázst, és megtanulja a bűntudatot udvarias vendégként kezelni.
+Ervin hetente egyszer foglal egy masszázst, és megtanulja a bűntudatot udvarias vendégként kezelni.
 
 [kérdés] Mit tennél magadért, ha nem kellene magyarázkodnod?
 
@@ -199,7 +199,7 @@ Hívj valakit egy közös élvezetre, és kérdezd meg, mit szeret.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az értékkör leírása Schwartz és mtsai (2012) munkáján nyugszik. Más mérési módszerrel (kényszerválasztás, három vizsgálat) Lee és mtsai (2019) is megerősítették a szerkezetet. Olasz középiskolásoknál Vecchione és Schwartz (2022) a hedonizmust az osztályzatokkal negatívan összefüggőnek találta.
+[kutatás] Az értékkör leírása Schwartz és mtsai (2012) munkáján nyugszik. Más mérési módszerrel (legjobb–legrosszabb skálázás, három vizsgálat) Lee és mtsai (2019) is támogatták a finomított értékelmélet szerkezetét. Két vizsgálatban, olasz középiskolásoknál Vecchione és Schwartz (2022) a hedonizmust és a stimulációt az osztályzatokkal negatívan összefüggőnek találta.
 
 [magyarázat] Ez csoportátlag, nem ítélet az élvezetről.
 

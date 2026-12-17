@@ -27,9 +27,11 @@ Was die Zahl festhält, ist dein Geschmack gegenüber einer erhaltenen Entschuld
 
 [modell] In der Beschreibung von Chapman und Thomas ist für den, der die Sprache der Wiedergutmachung spricht, der Beweis, dass der andere bereit ist, sich zu mühen, etwas zu opfern, etwas zu tun. Das Wort ist für sich leicht, die Tat kostspielig, und deshalb glaubhaft.
 
-Der Ablauf sieht meist so aus: Etwas wird beschädigt (Vertrauen, ein Gegenstand, Zeit, Geld, eine Möglichkeit). Du fühlst Wut, Erschöpfung oder Ungerechtigkeit und beobachtest, was der andere tut. Wenn er etwas tut, lässt es nach; wenn er nur redet, bleibt die Anspannung. Im Verhalten kann das eine Frage sein („und was wirst du tun?“) oder Schweigen. Die Folge ist, dass eine mündliche Entschuldigung leicht leer wirkt.
+[magyarázat] Der Ablauf sieht oft so aus: Etwas wird beschädigt (Vertrauen, ein Gegenstand, Zeit, Geld, eine Gelegenheit). Du spürst Ärger, Erschöpfung oder Ungerechtigkeit und beobachtest, was der andere tut. Wenn er etwas tut, lässt es vielleicht nach; wenn er nur redet, bleibt die Spannung womöglich bestehen. Von außen kann das eine Frage sein („und was wirst du tun?“) oder Schweigen. Dann wirkt eine bloß mündliche Entschuldigung leicht leer.
 
-[kutatás] Komiya und Kollegen fanden in ihrer Studie, dass Entschädigung die Vergebung bei ersetzbaren Verlusten förderte, bei nicht ersetzbaren (zum Beispiel einem erlebten Ereignis oder einem Gegenstand mit besonderer Bindung) aber nicht. Der Erklärung zufolge hing die Wirkung davon ab, ob das Opfer das Gefühl hatte, der Verlust sei angemessen ausgeglichen worden. Dem Titel nach untersuchten Witvliet und Kollegen die Psychophysiologie von Entschuldigung und Wiedergutmachung bei der Vergebung, nach „rechenschaftspflichtigen“ Reaktionen wie der Wiederherstellung der Beziehung.
+[kutatás] Komiya und Kolleginnen und Kollegen fanden in ihrer Studie, dass Entschädigung die Vergebung bei ersetzbaren Verlusten förderte, bei nicht ersetzbaren (zum Beispiel einem erlebten Ereignis oder einem Gegenstand mit besonderer Bindung) dagegen nicht. Der Erklärung nach hing die Wirkung davon ab, ob das Opfer den Verlust als ausreichend ausgeglichen empfand. Dem Titel der Arbeit von Witvliet und Kolleginnen und Kollegen zufolge untersuchten sie die körperlichen (psychophysiologischen) Wirkungen von Entschuldigung und Wiedergutmachung bei der Vergebung; den Volltext der Arbeit haben wir nicht durchgesehen, deshalb berichten wir ihre Ergebnisse nicht.
+
+[kutatás] Die Metaanalyse von Fehr und Kolleginnen und Kollegen fasste die Daten von 26.006 Teilnehmenden aus 175 Studien zu den Zusammenhängen der Vergebung zusammen. Zwischen Entschuldigung und Vergebung fanden sie einen mittelstarken Zusammenhang (r = 0,42): Wer eine Entschuldigung erhielt, vergab im Durchschnitt eher. Das heißt nicht, dass die Entschuldigung die Vergebung verursacht, und es gilt nicht für Wiedergutmachung im Besonderen, sondern für Entschuldigungen allgemein. Unter den ausgewerteten Studien gab es solche, in denen auf eine beschriebene Situation oder eine Erinnerung geantwortet wurde; die Zahl sagt also wenig über deine eigene Lage.
 
 [magyarázat] Wiedergutmachung ist also kein Zauberwort: Wo der Verlust nicht ersetzbar ist, genügt die Tat allein vielleicht nicht. In solchen Fällen spielen auch das Wort, die Anerkennung und die Zeit eine Rolle.
 
@@ -53,7 +55,7 @@ Der innere Widerspruch: „Ich sollte nichts fordern, denn die Beziehung ist meh
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Fehlende Wiedergutmachung kann sich im Körper durch Ungeduld, Unruhe und das Gefühl zeigen, dass es „nicht abgeschlossen“ ist. Die Sätze: „Und was wirst du tun?“, „wie wird das wieder in Ordnung kommen?“, „Worte gibt es, Taten nicht“. Die authentische Version: „Ich mache es“, „ich zahle“, „sag mir, was du brauchst“.
+[magyarázat] Fehlende Wiedergutmachung kann sich im Körper als Ungeduld, Unruhe, als Gefühl von „nicht abgeschlossen“ zeigen. Dann sind Sätze häufig wie: „Und was wirst du tun?“, „Wie wird das wieder gut?“, „Es gibt Worte, aber keine Taten.“ Die glaubwürdige Variante: „Ich mache es“, „Ich bezahle“, „Sag mir, was du brauchst.“
 
 ## Typische automatische Gedanken
 

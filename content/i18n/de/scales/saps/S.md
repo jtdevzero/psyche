@@ -27,7 +27,9 @@ Die Profilgrenzen (hoher Maßstab 20 und darüber) sind Orientierungsgrenzen der
 
 Ein hoher Maßstab gibt für sich Ziel, Richtung und Anstrengung. Die Frage ist, was geschieht, wenn Maßstab und Wirklichkeit auseinanderliegen. Stoeber und Otto (2006) untersuchten in ihrer Übersicht zwei mögliche Zugänge: den dimensionalen (Trennung von Streben und Sorge) und den gruppenbasierten (gesunde und ungesunde Perfektionisten). Nach ihren Ergebnissen kann das auf sich selbst gerichtete Streben mit positiven Merkmalen einhergehen, sofern der Mensch sich nicht übermäßig um Fehler und die Bewertung durch andere sorgt.
 
-Rice und Mitarbeiter (2014) fanden ein Dreiklassenmodell: Nicht-Perfektionisten, adaptive und maladaptive Perfektionisten. In der adaptiven Gruppe geht der hohe Maßstab mit niedrigerer Diskrepanz einher.
+Bei der Entwicklung des SAPS stützten Rice und Mitarbeitende (2014) neben den zwei Faktoren ein Dreiklassenmodell: Die Klassen nannten sie Nicht-Perfektionisten sowie adaptive und maladaptive Perfektionisten. Das steht in der SAPS-Arbeit; die drei Klassen folgen der Tradition der zugrunde liegenden Forschung (APS-R).
+
+[kutatás] Nakano (2009) untersuchte die japanische Fassung der Skala bei Studierenden (249 und 206 Personen): In der Gruppe der adaptiven Perfektionisten (hohe Standards und Ordnung, geringe Diskrepanz) waren Selbstwirksamkeit höher und Depression niedriger als bei maladaptiven Perfektionisten und sogar bei Nicht-Perfektionisten. Das ist dieselbe Richtung des Musters wie in westlichen Stichproben; der Autor diskutiert auch den Einfluss der japanischen Kultur. Es ist eine kleinere Studie unter Studierenden.
 
 [magyarázat] Der alltägliche Kern davon: Der Maßstab ist wie ein Kompass, und die Diskrepanz ist das, was du mit der Entfernung zum Ziel anfängst. Derselbe hohe Maßstab kann inspirierend oder bedrückend sein.
 
@@ -61,17 +63,19 @@ Die ersten beiden Gedanken sind die natürliche Stimme eines hohen Maßstabs; de
 
 [modell] Der Maßstab tritt gewöhnlich in Situationen auf, in denen deine Leistung sichtbar ist, du eine neue Rolle bekommst oder dir etwas wichtig ist. Der günstige Kreislauf: Du setzt dir ein Ziel, strengst dich an, erreichst es oder kommst nahe heran, und auch der Fortschritt selbst macht Freude. Der ungünstige Kreislauf: Der Maßstab rutscht immer höher, jedes erreichte Ziel wird „selbstverständlich", und das nächste bringt größere Anspannung mit sich.
 
-Nach der Burnout-Metaanalyse von Hill und Curran (2016) hatte das perfektionistische Streben einen kleinen negativen oder nicht signifikanten Zusammenhang mit dem Burnout, die Sorgenseite dagegen einen mittleren bis großen positiven. Daraus ist ersichtlich, dass der Maßstab für sich nicht die Ursache des Burnouts ist, die begleitende Sorge dagegen wichtig.
+[kutatás] Nach der Burnout-Metaanalyse von Hill und Curran (2016) hatte das perfektionistische Streben einen kleinen negativen oder nicht signifikanten Zusammenhang mit dem Burnout, die Sorgenseite dagegen einen mittleren bis großen positiven. Daraus ist ersichtlich, dass der Maßstab für sich nicht die Ursache des Burnouts ist, die begleitende Sorge dagegen wichtig.
 
 ## Lebensbereiche
 
 **Arbeit und Lernen.** Hier oft am deutlichsten: Gewissenhaftigkeit, Qualität, übernommene Aufgaben.
 
-**Partnerschaft und Familie.** Wenn sich der Maßstab auch auf andere überträgt, kann Spannung entstehen; wenn du ein aufgeräumtes Zuhause möchtest, dein Partner oder deine Partnerin aber etwas anderes, muss verhandelt werden.
+**Partnerschaft und Familie.** Wenn du ein aufgeräumtes Zuhause möchtest, dein Partner aber etwas anderes, muss verhandelt werden. Der SAPS misst nur die Erwartung an dich selbst; ob du auch von anderen Perfektion erwartest, misst er nicht.
 
 **Freundschaft und Freizeit.** Wo die Entwicklung selbst Freude macht, zum Beispiel an einem Instrument oder im Sport, passt ein hoher Maßstab besonders gut hin.
 
 **Gesundheit.** Das Ziel konsequenter Bewegung oder Ernährung kann gut sein, aber wenn es starr ist, erzeugt es leicht ein Misserfolgserlebnis.
+
+**Aufschieben und Misserfolgsvermeidung.** Ein Zeichen der nicht adaptiven Seite kann es sein, wenn du wegen des Maßstabs etwas nicht beginnst, weil es nicht gut genug sein könnte, oder eine neue Aufgabe wegen des Fehlerrisikos meidest. Dann treibt dich der hohe Maßstab nicht an, sondern bremst dich.
 
 ## Stärken und blinde Flecken
 
@@ -82,6 +86,8 @@ Nach der Burnout-Metaanalyse von Hill und Curran (2016) hatte das perfektionisti
 **Hoher Maßstab und Diskrepanz.** Ersterer ist die Erwartung, letztere die Unzufriedenheit. Es sind unabhängige Dimensionen; die eine kann ohne die andere hoch sein.
 
 **Hoher Maßstab und Gewissenhaftigkeit.** Die Gewissenhaftigkeit der Big Five ist ein breiterer Zug (Ordentlichkeit, Ausdauer), der Maßstab kann eine enge Schicht davon sein.
+
+**Auf sich selbst, auf andere und auf das soziale Umfeld gerichteter Perfektionismus.** Hewitt und Flett (1991) beschrieben drei Dimensionen: selbstbezogenen, anderen gegenüber gerichteten und sozial vorgeschriebenen Perfektionismus. Die Teilskala Hohe Maßstäbe des SAPS bezieht sich auf die erste; den auf andere gerichteten oder vom Umfeld erwarteten Perfektionismus misst sie nicht.
 
 **Hoher Maßstab und Modus des fordernden Elternteils.** Die innere Elternstimme der Schematherapie (smi.demanding) übt Druck aus, der Maßstab kann dagegen auch deine eigene Wahl sein.
 
@@ -157,11 +163,15 @@ Vier Versuche. Wenn deine Anspannung oder dein Selbsturteil davon wächst, brich
 
 Zähle deine Aufgaben auf und schreibe zu jeder: hervorragend, gut oder genug.
 
+*Achtung:* Nutze die Kategorie „genug“ nicht, um dich zu bestrafen; wenn die Liste Angst auslöst, kürze sie auf drei Punkte.
+
 ### 2. Freude und Angst
 
 *Ziel:* die Motivation erkennen. *Zeit:* zwei Wochen.
 
 Notiere, wann dich Freude antreibt und wann Sorge.
+
+*Achtung:* Die Notiz ist Beobachtung, kein Urteil; wenn jede Zeile „Sorge“ lautet, ist das ein Signal, kein Fehler, sondern Information.
 
 ### 3. Ruhe ist Teil des Plans
 
@@ -169,15 +179,25 @@ Notiere, wann dich Freude antreibt und wann Sorge.
 
 Plane Ruhe ein, genauso wie die Aufgabe.
 
+*Achtung:* Ruhe soll nicht zur nächsten zu erledigenden Aufgabe werden; wenn sie Schuldgefühle weckt, beginne mit zehn Minuten.
+
 ### 4. Ein Gut-genug-Experiment
 
 *Ziel:* das „gut genug" ausprobieren. *Zeit:* eine Woche.
 
 Wähle eine kleine Aufgabe und lass sie absichtlich bei 80 Prozent.
 
+*Achtung:* Wähle nichts, bei dem Sicherheit oder Gesundheit auf dem Spiel stehen, und auch keine Prüfung und keine Arbeitsfrist.
+
 ## Wann lohnt es sich, Hilfe zu suchen?
 
 Wenn du wegen des hohen Maßstabs dauerhaft erschöpft bist, Beziehungen meidest, sich deine Stimmung oder dein Essverhalten verändert hat oder selbstverletzende Gedanken auftauchen, sprich mit einer Fachperson. Bei Gefahr die 112; für seelischen Halt die 116-123 (Ungarn). Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+
+## Perfektionismus und seelische Schwierigkeiten {d}
+
+[kutatás] Die Forschung betrachtet Perfektionismus als breiten Prozess, der bei mehreren Arten von Störungen eine Rolle spielt. Die Metaanalyse von Limburg und Mitarbeitenden (2017) analysierte 2047 Effektstärken aus 284 Studien, und beide Dimensionen (Streben und Sorgen) hingen mit mehreren Arten seelischer Schwierigkeiten zusammen. Callaghan und Mitarbeitende (2024) werteten 416 Studien (113 118 Teilnehmende) aus: Sorgenbezogener Perfektionismus zeigte einen mittleren Zusammenhang mit Symptomen von Angst, Zwang und Depression (gepoolt r = 0,38–0,43), strebensbezogener einen kleinen (r = 0,10–0,21), außer bei sozialer Angst, wo kein Zusammenhang bestand.
+
+[magyarázat] Das ist ein Bild auf Gruppenebene, überwiegend querschnittlich; es zeigt nicht die Richtung der Ursachen und ist keine Diagnose. Es bedeutet, dass ein hoher Maßstab nicht immer „harmlos“ ist, besonders neben Sorge und Diskrepanz.
 
 ## Literatur und Grenzen {d}
 

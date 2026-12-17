@@ -37,7 +37,11 @@ Was sie nicht zeigt: dein tatsächliches Risikoverhalten, deine Empfindlichkeit 
 
 [kutatás] Der Überblick über die Quellen von Werten (Sagiv und Schwartz, 2022) nennt Kultur, Lebensverhältnisse und Persönlichkeit und für das Erwachsenenalter eine relative Beständigkeit. Die Metaanalyse (Parks-Leduc et al., 2015; 60 Untersuchungen) fand zwischen Werten und den fünf Eigenschaften keinen großen Zusammenhang.
 
-[kutatás] Bardi et al. (2014) sahen in drei Längsschnittuntersuchungen, dass die Werte der Menschen schon zu Beginn des Lebensabschnittswechsels zum neuen Umfeld passen und eine stärkere Wirkung der Veränderung nur bei einem großen Umbruch zu erkennen ist.
+[kutatás] In drei Längsschnittstudien (Polizeianwärter, Psychologie- und Wirtschaftsstudierende, Umziehende von Polen nach Großbritannien) sahen Bardi und Kollegen (2014), dass die Werte der Menschen schon zu Beginn des neuen Lebensabschnitts zum neuen Umfeld passten (Selbstselektion), der Sozialisationseffekt dagegen stärker war, wenn der Übergang mehr Lebensbereiche betraf, etwa bei der Migration.
+
+[kutatás] Nach den vier Längsschnittstudien von Bardi und Kollegen (2009) war der Wertewandel umso größer, je größer die Wirkung von Lebensereignissen war; das Alter sagte den Wandel unter Berücksichtigung der Lebensereignisse nur geringfügig voraus.
+
+[magyarázat] Dein Stimulationswert gilt also nicht unbedingt für das ganze Leben: Größere Lebenswenden (Umzug, Kind, neue Arbeit) können ihn verschieben. Dieses Kapitel behauptet nicht, wie sich Stimulation mit dem Alter oder zwischen Kulturen verändert: Die Übersicht von Sagiv und Schwartz (2022) behandelt Ähnlichkeiten zwischen Kulturen und die Stabilität von Werten, doch die Einzelheiten konnten wir anhand des Abstracts nicht überprüfen.
 
 [modell] Ein möglicher Weg ist ein lebhaftes Temperament, dem ein reizarmes Umfeld schwerfällt. Ein anderer ist die Kindheit: Wo Neugier erlaubt war und Ausprobieren selbstverständlich, wurde das Neue als sicher gelernt. Ein dritter: Wo das Leben unberechenbar war, kann das Suchen nach Aufregung eine Art vertrautes Terrain sein.
 
@@ -74,6 +78,8 @@ Aufrechterhaltender Kreislauf: Langeweile erzeugt Unruhe, das Neue löst sie auf
 
 **Arbeit.** Funktioniert gut in einem abwechslungsreichen, sich rasch ändernden Aufgabenbereich, schwerer in sich wiederholenden, langen Abläufen.
 
+**Gesundheit, Schlaf, Substanzen.** Die Suche nach Neuem kann auch die körperliche Gesundheit berühren: Späte Nächte, aufgeschobener Schlaf, das Ausprobieren von Alkohol oder anderen Substanzen, gefährliche Sportarten oder Glücksspiel können leichte, aber kostspielige Quellen der Aufregung sein. Die Skala sagt dir nicht, ob das bei dir so ist; merkst du, dass du für den Kick deinen Schlaf, deine Gesundheit oder dein Geld riskierst, lohnt es sich, ehrlich hinzuschauen, und du kannst auch Hilfe suchen.
+
 ## Stärken und blinde Flecken
 
 *Stärken:* Energie, Initiative, Anpassung an Veränderung, Aushalten von Ungewissheit.
@@ -88,7 +94,9 @@ Aufrechterhaltender Kreislauf: Langeweile erzeugt Unruhe, das Neue löst sie auf
 
 **Extraversion (bf.E).** Gesellschaftliche Lebhaftigkeit und der Wert Stimulation können sich unterscheiden: Jemand kann introvertiert und neuheitssuchend sein.
 
-**Aufmerksamkeitsaussetzer.** Wenn Unruhe und Reizsuche alles behindern, kann das eine andere Quelle haben, und es lohnt sich, es mit einer Ärztin oder einem Psychologen zu besprechen.
+**Sensation Seeking und Offenheit (bf.O).** Sensation Seeking ist ein Merkmal der Suche nach intensiven Reizen und Erlebnissen, die Big-Five-Offenheit (bf.O) beschreibt Neugier und Aufgeschlossenheit für neue Ideen. Das sind getrennte Konstrukte mit unterschiedlichen Instrumenten; der Wert des Stimulationswerts lässt sich mit ihnen nicht direkt vergleichen, auch wenn sie inhaltlich nah beieinander liegen.
+
+**Aufmerksamkeitsprobleme oder Unruhe.** Wenn Unruhe und Reizsuche alles behindern (zum Beispiel kannst du dich nicht lange konzentrieren oder verlierst ständig den Faden), kann das eine andere Ursache haben, und es lohnt sich, es mit einem Arzt oder einer Psychologin zu besprechen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -191,6 +199,10 @@ Wähle eine alltägliche Sache und halte sie bewusst unverändert.
 Lade jemanden zu einer Tätigkeit ein, die für dich neu ist.
 
 *Achte darauf:* Berücksichtige, was der andere verträgt.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Bringt dich die Jagd nach Aufregung in Gefahr, zum Beispiel durch Substanzgebrauch, Glücksspiel, gefährliche Sportarten oder leichtsinnige finanzielle Entscheidungen, und kannst du nicht aufhören, oder leiden Schlaf, Arbeit oder Beziehungen darunter, sprich mit einem Hausarzt oder einer Psychologin. Geht das Gefühl, dass nichts aufregend genug ist, mit anhaltender Niedergeschlagenheit oder Leere einher, ist das ebenfalls ein guter Grund für ein Gespräch. Bei selbstverletzenden Gedanken kannst du jederzeit die Hilfsnummer 116-123 (Lelki Elsősegély, Ungarn) anrufen, bei unmittelbarer Gefahr die 112.
 
 ## Literatur und Grenzen {d}
 

@@ -15,9 +15,9 @@ title: Weisheit / Perspektive
 
 ## Was die Skala misst und was nicht {d}
 
-Mit drei Items betrachtet sie die Stärke „Weisheit / Perspektive“ über deine eigene Beschreibung: ob man dich bei großen Fragen um Rat bittet, ob du die Zusammenhänge siehst und ob du aus deinen Erfahrungen gewöhnlich Lehren ziehst. Ein umgepoltes Item gibt es nicht. Du antwortest auf einer fünfstufigen Skala (nein, eher nicht, manchmal, oft, sehr), und die Summe der drei Antworten ergibt die Zahl.
+Mit drei Items betrachtet sie die Stärke „Weisheit / Perspektive“ über deine eigene Beschreibung. Die Items: „Die Menschen bitten mich oft um Rat in wichtigen Fragen.“; „Ich bin fähig, die großen Zusammenhänge zu sehen.“; „Aus meinen Erfahrungen ziehe ich wertvolle Lehren.“ Ein umgepoltes Item gibt es nicht. Du antwortest auf einer fünfstufigen Skala (nein, eher nicht, manchmal, oft, sehr), und die Summe der drei Antworten ergibt die Zahl.
 
-Die in der App laufende Version ist ein gekürzter, lokaler, modellbasierter Itemsatz: Eine Übereinstimmung mit dem offiziellen Instrument VIA-IS behaupte ich nicht, eine Validierung des ungarischen Textes habe ich nicht gefunden. Die Faktorenanalysen an großen Stichproben beziehen sich auf den offiziellen, längeren Fragebogen. McGrath (2014) bestätigte an den Antworten von 458 998 amerikanischen Erwachsenen die ursprünglichen sechs Tugenden nicht eindeutig, sondern fand eine fünffaktorielle Lösung zweiter Ordnung, Ng und Kollegen (2017) beschrieben an einer Stichprobe von 447 573 Personen sechs Tugenden und einen allgemeinen Positivitätsfaktor. Bei drei Items sind diese Ergebnisse nur als ferner Hintergrund brauchbar.
+Die in der App laufende Version ist ein gekürzter, lokaler, modellbasierter Itemsatz: Eine Übereinstimmung mit dem offiziellen, vierundzwanzig Stärken messenden Instrument VIA-IS behaupte ich nicht, eine Validierung des ungarischen Textes habe ich nicht gefunden. Die Faktorenanalysen an großen Stichproben beziehen sich auf den offiziellen, längeren Fragebogen. McGrath (2014) bestätigte an den Antworten von 458 998 amerikanischen Erwachsenen die ursprünglichen sechs Tugenden nicht eindeutig, sondern fand eine fünffaktorielle Lösung zweiter Ordnung, Ng und Kollegen (2017) beschrieben an einer Stichprobe von 447 573 Personen sechs Tugenden und einen allgemeinen Positivitätsfaktor. Bei drei Items sind diese Ergebnisse nur als ferner Hintergrund brauchbar.
 
 Das Ergebnis zeigt nicht, ob deine Ratschläge gut sind, ob andere dich wirklich für weise halten oder wie du in einer schwierigen Lage denkst. Nach der Übersicht von Glück (2018) wird Weisheit sowohl mit Selbstauskunftsfragebögen als auch mit offenen, leistungsbasierten Aufgaben gemessen, beide haben Schwächen; die Items hier gehören zur ersten Gruppe. Stärken ordnen einen Menschen nicht in eine Rangfolge ein, und sie ergeben keine Diagnose.
 
@@ -63,25 +63,29 @@ Aufrechterhaltender Kreislauf: Die helfende Rolle bringt Anerkennung, die Anerke
 
 ## Lebensbereiche
 
-**Partnerschaft.** Dein Partner oder deine Partnerin kann den Ton „Ich sag dir, was du tun solltest“ auch ohne dein Zutun zu hören bekommen; gutes Zuhören ist oft mehr wert als eine Lösung.
+**Partnerschaft.** Dein Partner oder deine Partnerin bekommt vielleicht auch dann den Ton „Ich sag dir, was du tun solltest“ zu hören, wenn er oder sie nur zugehört haben möchte; gutes Zuhören ist oft mehr wert als eine Lösung.
 
 **Freundschaft.** Oft bist du die Vertrauensperson, die alles weiß, aber man fragt vielleicht nicht nach dir.
 
-**Familie.** Für heranwachsende Kinder gibt ein ruhiges, fragendes Elternteil Sicherheit; die allwissende Stimme dagegen schafft Abstand.
+**Familie.** Für heranwachsende Kinder gibt ein ruhiges, fragendes Elternteil Sicherheit; die allwissende Stimme dagegen schafft Abstand. Bei einem Teenager stößt „Ich sag dir, was du tun sollst“ oft auf eine Wand; eine Frage („Wie siehst du das?“) öffnet häufiger die Tür.
 
-**Arbeit.** Vermittlung und langfristiges Denken sind wertvoll, doch Entscheidungsunfähigkeit oder zu langes Abwägen bremst.
+**Arbeit.** Vermittlung und langfristiges Denken sind wertvoll, doch Entscheidungsunfähigkeit oder zu langes Abwägen bremst. Als Führungskraft zählt, dass du neben dem großen Bild auch die Sichtweise deiner Teammitglieder erfragst, bevor du entscheidest.
 
 ## Stärken und blinde Flecken
 
-*Stärken:* ein weiteres Bild, reifes Abwägen, ruhige Präsenz in der Krise, Weitergabe von Erfahrung.
+[modell] *Stärken:* Wenn Perspektive wirklich deine Stärke ist, kann sie sich in einem weiteren Bild, im Abwägen, in ruhiger Präsenz in der Krise und in der Weitergabe von Erfahrung zeigen.
 
-*Blinde Flecken:* das Verdunkeln der eigenen Angelegenheiten, in der Rolle gefangen sein, an Stelle anderer denken, Ungeduld mit schnelleren Entscheidern.
+[modell] *Blinde Flecken:* das Verdunkeln der eigenen Angelegenheiten, in der Rolle gefangen sein, an Stelle anderer denken, Ungeduld mit schnelleren Entscheidern.
 
 ## Abgrenzung
 
 **Urteilsvermögen (via.judgment).** Das misst Analyse und Abwägen von Argumenten; Perspektive ist das große Ganze und die weitergebbare Lehre.
 
 **Liebe zum Lernen.** Wissen zu erwerben ist nicht dasselbe, wie Wissen im Leben umzusetzen.
+
+**Weisheit als Leistung und als Selbstauskunft.** Ein Selbstauskunfts-Fragebogen erfasst, wie du dich siehst; leistungsbasierte Messungen (offene, situationsbasierte Aufgaben, wie sie der Überblick von Glück beschreibt), wie du in einer konkreten Situation denkst. Die beiden Werte messen nicht dasselbe Konstrukt und lassen sich deshalb nicht vergleichen.
+
+**Perspektive und Selbstmitgefühl (scs.CH).** Das „allgemein Menschliche“ ist die Erfahrung, dass Schwierigkeiten auch anderen widerfahren. Perspektive hebt ähnlich aus der engen Sicht heraus, ihr Gegenstand ist aber nicht der eigene Schmerz, sondern das große Bild der Sache.
 
 **Erschöpfte Helferin oder erschöpfter Helfer.** Wenn du Rat gibst, weil du nicht Nein sagen kannst, geht es eher um Grenzen.
 
@@ -107,7 +111,7 @@ In der Truppe ist Gábor derjenige, an den sich alle wenden, wenn es Streit gibt
 
 [példa] Autorität bei der Arbeit funktioniert in der Familie nicht, wo auch Gefühle sprechen.
 
-> „Was würdest du den Truppführer fragen, wenn er dir das erzählen würde?“
+> „Was würdest du einen Untergebenen fragen, wenn er dir dasselbe über seine Tochter erzählen würde?“
 > „Was das Mädchen eigentlich will.“
 > „Und hast du sie gefragt?“
 > „Nein. Ich habe etwas vorgeschlagen.“
@@ -189,10 +193,14 @@ Wähl eine Entscheidung, über der du grübelst, und schreib den Rat auf, den du
 
 *Achte darauf:* Wenn es sehr niederdrückend ist, besprich es mit jemandem.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Perspektive ist eine Stärke, ersetzt aber keine Hilfe. Such eine Psychologin oder einen Psychologen oder deinen Hausarzt auf, wenn du seit Wochen gedrückt oder erschöpft bist, wenn du anhaltend eine gefühllose Distanz zu den Angelegenheiten anderer spürst oder wenn du mit deinen eigenen Entscheidungen allein bleibst und das dich belastet. Wenn du das Gefühl hast, anderen zur Last zu fallen, oder Gedanken an Tod oder Selbstverletzung im Kopf hast, bleib damit nicht allein: Der Telefondienst Lelki Elsősegély (Seelische Erste Hilfe) unter 116-123 ist rund um die Uhr erreichbar, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf Strukturuntersuchungen des VIA-Modells (McGrath, 2014; Ng und Kollegen, 2017), die Übersicht über die Messung von Weisheit (Glück, 2018) und die selbstdistanzierenden Experimente von Grossmanns Forschungsgruppe (2014, 2017, 2021). Die 3D-WS-12 (Thomas und Kollegen, 2017) ist eine Weisheitsskala mit zwölf Items, die auf Daten von 1546 Erwachsenen erstellt wurde; die lokale Version verwendet sie nicht.
 
-[magyarázat] Die Experimente zum weisen Urteilen beziehen sich auf längere, mit anderen Instrumenten gemessene Situationen, nicht auf die Selbsteinschätzung mit drei Items, deshalb lässt sich zwischen beiden nur ein vorsichtiger Zusammenhang herstellen. Die Abschnitte über übermäßige Distanz und die Schattenseiten der helfenden Rolle sind vom Charakter [modell], ohne Forschungsquelle.
+[magyarázat] Die Experimente zum weisen Urteilen beziehen sich auf längere, mit anderen Instrumenten gemessene Situationen, nicht auf die Selbsteinschätzung mit drei Items, deshalb lässt sich zwischen beiden nur ein vorsichtiger Zusammenhang herstellen. Die Abschnitte über übermäßige Distanz und die Schattenseiten der helfenden Rolle sind modellhafter Natur, ohne Forschungsquelle.
 
-Aus drei Fragen lässt sich der Charakter eines Menschen nicht ablesen. Eine Validierung der ungarischen Version habe ich nicht gefunden, die Bereichsgrenzen sind eigene Entscheidungen der App, und keine Fachperson hat das Kapitel gesehen. Wenn dich allein getroffene Entscheidungen, eine lang anhaltende gedrückte Stimmung oder eine gefühllose Distanz zu den Angelegenheiten anderer belasten, kann eine Psychologin oder ein Psychologe helfen. Wenn eine Nacht unerträglich wird, kann die Nummer der Lelki Elsősegély (seelische Erste Hilfe) 116-123 (Ungarn) angerufen werden, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Aus drei Fragen lässt sich der Charakter eines Menschen nicht ablesen. Eine Validierung der ungarischen Version habe ich nicht gefunden, die Bereichsgrenzen sind eigene Entscheidungen der App, und keine Fachperson hat das Kapitel gesehen. Zur Hilfesuche siehe den Abschnitt „Wann lohnt es sich, Hilfe zu suchen?“.

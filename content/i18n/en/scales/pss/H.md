@@ -19,11 +19,13 @@ The original Perceived Stress Scale (Cohen et al., 1983) did not examine the num
 
 We have not validated the local Hungarian version. Hamvai et al. (2021) studied the pandemic-specific PSS-PAN on a Hungarian sample, but that is a different instrument, and there a single factor emerged; this does not confirm our translation. The subscale consists of six items, so even one answer moves the sum a great deal.
 
+[magyarázat] It is worth reading helplessness together with the lack of coping confidence (the other subscale, pss.E). If your helplessness score is high but the lack-of-confidence score is low, you may find the situation almost unmanageable yet still trust yourself: reducing the external load may help. If both are high, your trust in your own strength has also been shaken alongside the load. If only the lack of confidence is high, it is more about self-assurance and experience than about the current load. These are reading suggestions, not validated types.
+
 It does not show the size of the real burden, nor whether your helplessness stems from the situation (for example from long-term caregiving for someone ill, or financial pressure), or whether low mood is rather painting it dark. It does not measure depression or anxiety, and gives no label.
 
 ## How it works {d}
 
-The loop rarely starts with a big event. Often small things add up, and your attention locks onto what is not working. The appraisal: "I can't keep this in hand." This is followed by the feeling (nervousness, anger, pressure in the chest), then the behavior: you rush, you postpone, or you say yes to everything so that you are at least doing something. Rushing breeds further slippage, and slippage the next piece of evidence.
+[modell] The loop rarely starts with a big event. Often small things add up, and your attention locks onto what is not working. The appraisal: "I can't keep this in hand." This is followed by the feeling (nervousness, anger, pressure in the chest), then the behavior: you rush, you postpone, or you say yes to everything so that you are at least doing something. Rushing breeds further slippage, and slippage the next piece of evidence.
 
 [kutatás] According to the summary of the animal-experimental research, passivity is the default reaction to lasting, uncontrollable strain, not a learned one; the perception of control can curb this passivity through the prefrontal areas (Maier and Seligman, 2016).
 

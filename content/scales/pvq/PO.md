@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 Két rövid portré szól erről az értékről. Az egyikben valaki vagyonra vágyik, sok pénzt és drága tárgyakat szeretne. A másikban valakinek az a fontos, hogy tiszteljék, és hogy a többiek tegyék, amit mond. Mindkettőre 1-től 6-ig jelzed, mennyire ismersz magadra; az eredmény a saját átlagodhoz mért különbség.
 
-Ez a változat nem a hivatalos hazai kiadás: a European Social Survey 21 tételes formájának helyi fordítása. Hogy létezik-e hozzá hazai validáció, azt nem találtam meg, normatáblát pedig nem ismerek. Két tétel egy értékre keveset ad; egyetlen válasz átírása is érezhetően elmozdítja a számot, ezért iránynak tekintsd.
+Ez a változat nem a hivatalos hazai kiadás: a European Social Survey 21 tételes formájának helyi fordítása. Hazai validációs közleményt nem találtam, normatáblát pedig nem ismerek. Két tétel egy értékre keveset ad; egyetlen válasz átírása is érezhetően elmozdítja a számot, ezért iránynak tekintsd.
 
 Ami kívül esik a skálán: hogy hétköznapi tetteidben mennyire hajszolod a rangot, hogyan látnak mások, alkalmas vagy-e vezetőnek, és hogy a befolyás mellett mennyire foglalkoztat a többiek sorsa. A lenti három tartomány határa (−0,5, illetve +0,5) házi megegyezés, nem közölt érték.
 
@@ -30,11 +30,11 @@ Ami kívül esik a skálán: hogy hétköznapi tetteidben mennyire hajszolod a r
 
 [modell] Schwartz elmélete szerint az értékek kör mentén rendeződnek: a szomszédos értékek motivációja összefér, a szemközti értékeké feszül. A hatalom a teljesítménnyel együtt az önérvényesítés csoportját alkotja, vagyis a saját státusz és siker irányába húz. Szemben vele az önmeghaladás áll: a jóindulat és az univerzalizmus, amelyek mások és a világ jólléte felé fordulnak. Aki a hatalomnak sok súlyt ad, annak gyakran valamivel nehezebb a másikat is nagyra tartani, de a kettő nem kizárja egymást.
 
-[kutatás] Tíz országból, tizenöt mintából, összesen 6059 emberről gyűjtöttek adatot Schwartz és munkatársai (2012), és azt kapták, hogy az értékek folytonos kört rajzolnak, amelyen az eredeti tíz helyett tizenkilenc érték különíthető el. A hatalom itt részekre bomlik, és a részek külön-külön más külső változókhoz kötődnek.
+[kutatás] Tíz országból, tizenöt mintából, összesen 6059 emberről gyűjtöttek adatot Schwartz és munkatársai (2012), és azt kapták, hogy az értékek folytonos kört rajzolnak, amelyen az eredeti tíz helyett tizenkilenc érték különíthető el, és mindegyik egyedi módon függ össze külső változókkal.
 
 [magyarázat] A két tétel eltérő irányba mutat: az egyik a vagyon, a másik a tisztelet és a befolyás felé. Ha az egyiknél magasat, a másiknál alacsonyat jelölsz, az árnyaltabb kép, mint az átlag.
 
-[kutatás] Bardi és Schwartz 2003-ban azt találta, hogy a hatalom értéke mérsékelten jelzi előre a hozzá illő mindennapi viselkedést, szemben a hagyománnyal, amely erősen. Az értékek tehát motiválnak, de a viselkedést a normák is formálják: sokan nem teszik, amit fontosnak tartanak, mert nem illik.
+[kutatás] Bardi és Schwartz 2003-ban azt találta, hogy a hatalom értéke mérsékelten kapcsolódott a hozzá illő mindennapi viselkedéshez (a hedonizmus, az univerzalizmus és az önirányítás is), a stimuláció és a hagyomány értéke viszont erősen. A szerzők szerint az értékek motiválnak, de a viselkedést a normák részben elfedik.
 
 ## Honnan alakulhat ki {d}
 
@@ -44,17 +44,17 @@ Honnan ered nálad a rang, a befolyás vagy a pénz súlya? Négy gondolatmenet 
 
 [modell] A második a kultúra és a szakma, a harmadik a temperamentum: van, aki természetesen keresi a vezetői szerepet.
 
-[kutatás] Bardi és munkatársai 2014-es három követéses vizsgálata szerint az emberek értékei a választott életszakaszokhoz már a kezdetekkor illeszkednek, és a változás inkább nagy életváltozásoknál, például költözésnél jelent meg. Az értékek tehát nem fixek, de nem is ingadoznak hetente.
+[kutatás] Bardi és munkatársai 2014-es három követéses vizsgálata szerint az emberek értékei a választott életszakaszokhoz már a kezdetekkor illeszkednek, és az értékek változása a legnagyobb életváltozásnál, a Lengyelországból Nagy-Britanniába költözésnél (migráció) volt a legjellemzőbb. Az értékek tehát nem fixek, de nem is ingadoznak hetente.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
 A hatalom mögött sokszor az áll, hogy az ember biztonságra, ráhatásra és elismerésre vágyik. Akit a kiszolgáltatottság megsebzett, annak a döntési jog védőfal lehet; akinek mindig mások döntöttek, annak a saját szó pótolhatatlan.
 
-A belső feszültség két helyen jelentkezik. Egyfelől: „akarom, hogy meghallgassanak”, másfelől: „nem akarok olyan lenni, aki másokon uralkodik”. A hatalomtól való idegenkedés és a vágy egyszerre létezhet. Ez nem hiba, hanem két érték ütközése, amit érdemes végiggondolni, nem elfojtani.
+A belső feszültség két helyen jelentkezik. Egyfelől: „akarom, hogy meghallgassanak”, másfelől: „nem akarok olyan lenni, aki másokon uralkodik”. A hatalomtól való idegenkedés és a vágy egyszerre létezhet; ez két érték ütközése, nem hiba.
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-Ez az érték a mindennapokban gyakran szervezői nyelven szólal meg: „kézben kell tartani”, „nekem kell eldönteni”, „ne legyen rajtam kívül”. A testben egy kiegyenesedő tartás, gyorsabb tempó, határozottabb hang kísérheti. Ha a hatalom vágya frusztrálódik, a nyelv élesebb lehet: „megint nem hallgatnak rám.”
+Ez az érték a mindennapokban gyakran szervezői nyelven szólal meg: „kézben kell tartani”, „nekem kell eldönteni”, „ne legyen rajtam kívül”. Van, akinél a testtartás vagy a hang is változik, másoknál nem érzékelhető semmi; ez egyéni. Ha a hatalom vágya frusztrálódik, a nyelv élesebb lehet: „megint nem hallgatnak rám.”
 
 Alacsony súlynál halkabb a hang: „mindegy, mit döntenek”. Ez lehet közöny, de tudatos elengedés is.
 
@@ -75,21 +75,21 @@ Kis igazságmag mindegyikben van; a gond ott kezdődik, ahol a befolyás lesz az
 
 A fenntartó kör egyik formája: a kontrollra való törekvés rövid távon rendet teremt, de másokat visszahúz, ezért kevesebb visszajelzést kapsz, és még inkább magadra vagy utalva. A másik forma a visszavonulás: aki fél a hatalomtól, nem szól, ezért mások döntenek helyette, és ez erősíti a kiszolgáltatottságot.
 
-[kutatás] Schwartz és munkatársai 2000-es, hét mintára (N = 1441) épülő tanulmánya szerint a hatalom és hedonizmus értékeit előtérbe helyezők több aggodalmat jeleztek a saját életükről, és kevesebbet a társadalomról, mint az önmeghaladást előtérbe helyezők. Az értékek tehát befolyásolják, mire figyelünk.
+[kutatás] Schwartz és munkatársai 2000-es, hét mintára (N = 1441) épülő tanulmánya szerint a hatalom és hedonizmus értékeit előtérbe helyezők több aggodalmat jeleztek a saját életükről, és kevesebbet a társadalomról, mint az önmeghaladást előtérbe helyezők. A szerzők szerint az értékek befolyásolhatják, mire figyelünk, de a vizsgálat az együttjárást mérte.
 
 ## Életterületek
 
 **Párkapcsolat.** A döntési jog megoszlása a kapcsolat egyik csendes témája: ki mondja meg, hová megyünk, mire költünk. Ha a hatalom értéke magas, vigyázni érdemes, hogy a kezdeményezés ne váljon kontrollá. Ha fenyegetést, megfélemlítést vagy erőszakot tapasztalsz a kapcsolatban, az nem értékkülönbség, hanem veszély: keress segítséget.
 
-**Család.** A szülői szerep határokat és tekintélyt kíván, de a gyereknek is szüksége van saját szóra. Idősödő szülők mellett a ki dönt kérdés érzékeny.
+**Család.** A szülői szerep határokat és tekintélyt kíván, de a gyereknek is szüksége van saját szóra.
 
 **Munka.** Vezetés, tárgyalás, vállalkozás: itt közvetlenül használható az érték; vakfolt, ha a csapat elnémul.
 
-**Egészség.** Aki mindent kézben tart, a kontrollvesztést (betegség, öregedés) nehezebben viseli.
+**Egészség.** Ha a biztonságod a kontrollra épül, a kontrollvesztés (betegség, öregedés) nehezebb lehet.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki vállalja a befolyást, gyakran hajlandó dönteni, felelősséget vállalni, szervezni. A pénz iránti érték a gondoskodásban is hasznos: a stabil anyagi alap védelmet ad.
+*Erősségek.* Aki vállalja a befolyást, gyakran hajlandó dönteni, felelősséget vállalni, szervezni.
 
 *Vakfoltok.* A kontrollra törekvés túlterhelhet, és mások kezdeményezését elfojthatja. A hatalom túlzott szerepe mellett kevésbé látszik a másik szükséglete, a visszahúzódó hozzáállás mellett pedig a saját igény vész el.
 
@@ -103,9 +103,11 @@ A fenntartó kör egyik formája: a kontrollra való törekvés rövid távon re
 
 **Pontszám és tett.** A magas érték nem teszi zsarnokká az embert: a tetteket a normák, a helyzet és a tapasztalat is formálja, nem csak az érték.
 
+**A hatalom két arca.** A két tétel nem ugyanazt kérdezi: az egyik a vagyonra, a másik a tiszteletre és arra irányul, hogy mások azt tegyék, amit mondasz. Valaki lehet gazdagságra vágyó, de nem akar irányítani, vagy fordítva. A finomított elmélet (Schwartz és mtsai 2012) tíz helyett tizenkilenc értéket különít el; a PVQ-21 ezt két tételből nem tudja megkülönböztetni.
+
 ## Alacsony, közepes és magas pontszám {d}
 
-Hogyan olvasd: vedd a két hatalom-tételed átlagát, vond ki belőle a mind a 21 tételre vett átlagodat. A három tartomány határa házi megegyezés.
+Hogyan olvasd: vedd a két hatalom-tételed átlagát, vond ki belőle a mind a 21 tételre vett átlagodat. Például ha a hatalom-tételekre 3 és 4 a válaszod (átlag 3,5), a 21 tételre vett átlagod pedig 4,2, akkor az érték −0,7: a hatalom nálad most a többi érték alatt van. Ha a saját átlagod 3,0, ugyanez a 3,5 már +0,5: a hatalom fontosságát a többi értékedhez mérjük, nem a válaszadási szokásodhoz. A három tartomány határa házi megegyezés.
 
 **Alacsony (−0,5 alatt).** Nálad a rang és a vagyon szerényebb szerepet kap. Gyakran jelent nyugalmat a státusszal szemben, néha viszont azt, hogy a saját szavad nem kerül elő.
 
@@ -113,11 +115,9 @@ Hogyan olvasd: vedd a két hatalom-tételed átlagát, vond ki belőle a mind a 
 
 **Magas (+0,5 fölött).** Te a rangot és a ráhatást a fontosak közé sorolod. Ez nem baj; azt érdemes végiggondolni, kinek mennyit bírnak el a kapcsolataid abból, amit te vállalsz.
 
-Nem valamelyik tartomány a jó: az ér valamit, ha az érték illik az életedhez.
-
 ## Esetek
 
-Réka, Tamás és Margit nem létező emberek; három helyzet arra, milyen sokféle lehet a hatalom iránti érték.
+Réka, Ferenc és Margit nem létező emberek; három helyzet arra, milyen sokféle lehet a hatalom iránti érték.
 
 ### Réka, 34 éves, startup-alapító
 
@@ -134,15 +134,13 @@ A barátnője megkérdezi:
 
 Réka kiválaszt egy területet, amelyet átad, és két hétig csak a végén kérdez rá az eredményre.
 
-Mit érdemes megfigyelni? A hatalmat nem elengedte, hanem megosztotta.
-
 [kérdés] Melyik döntést tartod magadnál, pedig nem kellene?
 
-### Tamás, 52 éves, villanyszerelő
+### Ferenc, 52 éves, villanyszerelő
 
-Tamás sosem akart főnök lenni. A kisvállalkozásnál mégis ő van a csapat élén, és a megrendelő gyakran lealacsonyítóan beszél vele. Tamás nem szól, hazamegy, és otthon hallgat.
+Ferenc sosem akart főnök lenni. A kisvállalkozásnál mégis ő van a csapat élén, és a megrendelő gyakran lealacsonyítóan beszél vele. Ferenc nem szól, hazamegy, és otthon hallgat.
 
-[példa] Tamás hatalom-értéke alacsony, de a tisztelet szükséglete megvan, csak nincs kimondva. A hallgatás védi a békét, de elmarad az, amire szüksége volna: határ.
+[példa] Ferenc hatalom-értéke alacsony, de a tisztelet szükséglete megvan, csak nincs kimondva. A hallgatás védi a békét, de elmarad az, amire szüksége volna: határ.
 
 Vacsora közben a felesége kérdez:
 
@@ -151,9 +149,7 @@ Vacsora közben a felesége kérdez:
 > „Miért nem mondod?”
 > „Mert nem akarok kioktatni senkit.”
 
-Tamás megfogalmaz egy rövid, tárgyilagos mondatot, és a következő alkalommal kimondja.
-
-Mit érdemes megfigyelni? A határ nem hatalmi vágy, hanem önbecsülés.
+Ferenc megfogalmaz egy rövid, tárgyilagos mondatot, és a következő alkalommal kimondja.
 
 [kérdés] Hol marad el a szavad, mert félsz, hogy túl nagynak hatsz?
 
@@ -171,15 +167,11 @@ Egy volt kolléganője megkérdezi:
 
 Margit önkéntes mentorprogramba kezd, ahol tanácsot ad, de nem dönt.
 
-Mit érdemes megfigyelni? A hatalom értéke átalakulhat befolyássá, mentorálássá.
-
 [kérdés] Milyen új formában élhetnéd meg azt, amit a hatalom kapcsán igazán szeretsz?
-
-**A szál, ami összeköt.** Réka megosztotta a döntést, Tamás kimondta, ahol határa van, Margit új formát talált a befolyásának.
 
 ## Kommunikációs példák
 
-Hangpróbák; változtass rajtuk, amíg a saját hangodon szólnak.
+Hangpróbák; igazítsd a saját hangodhoz.
 
 - Átadáskor, ehelyett: „Majd én megcsinálom.” Próbáld így: „Ezt te viszed, az eredményt pénteken megnézzük.”
 - Határhúzásnál, ehelyett: „Hagyjanak békén.” Próbáld így: „Ebben a kérdésben nekem is szavam van.”
@@ -225,8 +217,10 @@ Válassz egy kis, kockázatmentes döntést, amelyet átadsz. Ne szólj bele, cs
 
 Az, hogy fontos a rang vagy a pénz, nem baj. Érdemes szakmai segítséget kérni, ha a kontrollvágy vagy a kiszolgáltatottság érzése miatt tartósan romlanak a kapcsolataid, ha te vagy más kényszert, megfélemlítést él át, ha az elismerés hiánya hónapok óta nyomaszt. A lelki krízisekre is gondolva: a 116-123 a Lelki Elsősegély vonala, a 112 pedig a közvetlen veszélyé. Háziorvos, pszichológus, pszichoterapeuta is fordulási pont lehet.
 
+Kontrolláló vagy bántalmazó kapcsolatra utalhat, ha a másik rendszeresen ellenőrzi, merre jársz és kivel beszélsz, a pénzedhez nem férsz hozzá, megaláz mások előtt, fenyeget, vagy félsz, hogy a véleményed kimondása bajt hoz. Ez nem „értékkülönbség”, és nem a te hibád. Közvetlen veszélyben hívd a 112-t; a 116-123-on beszélgetést kezdhetsz, és megkérdezheted, hová fordulhatsz tovább. Egy megbízható ember tudjon róla.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Forrásmegjegyzés: a 19 értékes finomított modell Schwartz és mtsai 2012-es közleményéből, az érték és hétköznapi viselkedés viszonya Bardi és Schwartz 2003-as munkájából, az aggodalmakkal való összefüggés a 2000-es Worries and values tanulmányból, az életszakaszos stabilitás Bardi és mtsai 2014-es követéséből, az áttekintő keret Sagiv és Schwartz 2022-es cikkéből származik.
 
-Kérlek, olvasd úgy ezt a szöveget, mint egy gondolatindítót: két tétel, helyi fordítás, házi sávok, szakmai lektorálás nélkül. Nem diagnózis, nem jóslat.
+Gondolatindítónak szánt szöveg: két tétel, helyi fordítás, házi sávok, szakmai lektorálás nélkül. Nem diagnózis, nem jóslat.

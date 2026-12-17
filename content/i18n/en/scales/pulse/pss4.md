@@ -15,15 +15,15 @@ title: Perceived stress in the monthly snapshot (PSS-4)
 
 The four items: how much you felt unable to control the important things in your life; how confident you were that you could handle your personal problems (reversed); how much things went your way (reversed); how much difficulties piled up so high that they seemed insurmountable. Answers: never, almost never, sometimes, fairly often, very often.
 
-[kutatás] According to Cohen et al. (1983), the PSS is a global measure of how someone perceives their life situations as stressful. In a Norwegian adult ADHD sample (423 people), the two-factor model of the four-item version fit well, and the authors consider it usable as a short measure (Pedersen et al., 2026).
+[kutatás] According to Cohen et al. (1983), the PSS is a global measure of how someone perceives their life situations as stressful. In a Norwegian adult ADHD sample (423 people), the two-factor model of the four-item version fit well, and the authors consider it usable as a short measure in this group (Pedersen et al., 2026); this does not extend to the general population.
 
 What you get is the perception, not the number of events, and not the cause either. I did not find a check of the Hungarian translation.
 
 ## How it works {d}
 
-The four items look from two directions: they ask about the lack of control and the lack of coping. The two reversed items measure how much you trust that a solution exists, and their sum is counted in reverse.
+The four items look from two directions: they ask about the lack of control and the lack of coping. The two reversed items (the second and the third) measure your trust in coping and the feeling that things are going your way; their value is counted in reverse.
 
-[modell] Here, stress perception is the ratio of demands to perceived resources: if the load grows but there is something that gives support, the number stays lower. This is the theoretical background of the scale, not a measured causal relationship.
+[modell] A common reading of stress perception is the relation of demands to perceived resources: if the load grows but there is something that gives support, the number may stay lower. This is a general framework, not the PSS-4's own definition, and we cite no separate source for it; it does not measure causation.
 
 [magyarázat] Because the scale is short, it is sensitive to the mood of the moment; monthly repetition is therefore more useful than a one-off value.
 
@@ -63,11 +63,15 @@ A low number often goes with flexibility and a supportive environment. The blind
 
 **Stress and anxiety.** Stress is a response to a demand; anxiety can persist for a long time even without a demand. **Stress and exhaustion.** Exhaustion (CBI) is the depletion of physical and mental energy, stress is the feeling of pressure. **Stress and low mood.** If hopelessness comes along with the number, the PHQ-9 and a professional can help.
 
+**The other numbers of the monthly picture.** Besides stress, the monthly survey also shows well-being (WHO-5), exhaustion (CBI), sleep and loneliness. If only stress is high while well-being and sleep are fine, it may be temporary pressure. If well-being is low together with stress, or exhaustion and sleep problems are flagged too, turn to the detailed questionnaires (pss.total, who5, cbi), and if it stays that way, to a professional.
+
 ## Low, medium and high scores {d}
 
 The total is 0-16. The three bands are the platform's local division, not a cut-off taken from a source, and the Hungarian version is unchecked.
 
 **Low (0-5).** Over the past month you mostly felt in control. **Medium (6-10).** A mixed month. **High (11-16).** Over the past month you often felt overloaded; it is worth looking at your sleep and exhaustion numbers too, and if it lasts, talking to a professional.
+
+[magyarázat] How big a shift counts? With four items, a swing of one or two points fits within the effect of the mood of the moment, so do not treat it as change (this is our own consideration, not a published threshold). If the value moves in the same direction over several months, or you change band while your sleep or exhaustion number also changes, it is worth looking into what happened.
 
 ## Cases
 
@@ -75,10 +79,10 @@ The following three people are fictional; their situation is one possible readin
 
 ### Tibor, 38, father of two
 
-Tibor's stress value is 12, and this month was caused by the children's illness and the peak period at work. He sees the cause himself.
+Tibor's stress value is 12, and this month was caused by the children's illness and the peak period at work. He sees the cause himself. His wife talks to him:
 
-> "Thinking isn't the problem, there's just no time."
-> "What could you hand over, even if only for two weeks?"
+> Tibor: "I know what I should do, there's just no time for it."
+> His wife: "What could you hand over, even if only for two weeks?"
 
 [példa] Tibor asks his grandmother for two afternoons a week. The number next month is 8.
 
@@ -86,10 +90,10 @@ Tibor's stress value is 12, and this month was caused by the children's illness 
 
 Since last year Orsolya has been getting numbers between 4 and 6, but her confidence is low on the reversed items: "I'll manage," but she doesn't believe it.
 
-[modell] Even with a low total, one item may be weaker; the number does not replace looking at the items.
+> Orsolya: "My number is low, yet it weighs on me."
+> Questioner: "What did you pick for the second item?"
 
-> "My number is low, yet it weighs on me."
-> "What did you pick for the second item?"
+[modell] Even with a low total, one item may be weaker; the number does not replace looking at the items.
 
 [kérdés] Which of the four items was the hardest, and why?
 
@@ -100,7 +104,7 @@ Béla got a 14. His sleep is bad, his money is uncertain, and his relationships 
 > "I just want to get it done, and then I'll rest."
 > "And what if you wear out in the meantime?"
 
-[példa] Béla writes down his sleep and stress numbers, and commits to keeping one weekend free. If it hasn't improved in two months, he will turn to a professional.
+[példa] Béla writes down his sleep and stress numbers, and commits to keeping one weekend free. If it has not improved within a few weeks, or if hopelessness appears, he will turn to a professional.
 
 ## Communication examples
 
@@ -131,7 +135,7 @@ Short tasks; if they add pressure instead, drop them.
 
 ## When is it worth asking for help?
 
-If the high number stays for a longer time, and meanwhile your sleep, appetite or relationships get worse, it is worth seeing a family doctor or a psychologist. In case of hopelessness or thoughts of self-harm, the Lelki Elsősegély helpline (116-123 (Hungary)) is available immediately, and in immediate danger call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+If the high number stays for more than a few weeks, and meanwhile your sleep, appetite or relationships get worse, it is worth seeing a family doctor or a psychologist. In case of hopelessness or thoughts of self-harm, the Lelki Elsősegély helpline (116-123 (Hungary)) is available immediately, and in immediate danger call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## Sources and limits {d}
 

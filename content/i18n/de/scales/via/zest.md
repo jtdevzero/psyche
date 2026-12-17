@@ -39,7 +39,13 @@ Aus dem Punktwert ist nicht zu erkennen, warum dein Schwung so ist, wie er ist. 
 
 [magyarázat] All das sind Annahmen. Hinter einem niedrigen Wert kann auch einfach Erschöpfung stehen, die nicht Teil deines Charakters ist.
 
-[kutatás] Cebolla und Mitarbeitende (2025) fanden in einer Zusammenfassung von einundzwanzig Übersichtsarbeiten die stärkste experimentelle Evidenz für die Förderung von Freundlichkeit, Humor, Hoffnung, Perspektive und Dankbarkeit. Begeisterung gehört nicht zu diesen fünf, und nach Ansicht der Autoren gibt es für die meisten der 24 Stärken noch zu wenige verlässliche RCTs. Das heißt nicht, dass sich Begeisterung nicht fördern lässt, nur dass noch nicht bekannt ist, welche Übung sie am besten trifft.
+[kutatás] Die zusammenfassende Übersicht von Cebolla und Kollegen (2025) erfasste 162 randomisierte Studien (33.032 Teilnehmende, 15 Stärken) und fand, dass die beste Evidenz für die Förderung von Freundlichkeit, Humor, Hoffnung, Perspektive und Dankbarkeit vorliegt. Laut den Autoren reicht die Evidenz für die meisten der 24 Stärken noch nicht aus.
+
+[magyarázat] Begeisterung gehört nicht zu den fünf am besten belegten. Das heißt nicht, dass sie sich nicht fördern lässt, nur dass noch nicht bekannt ist, welche Übung sie am besten anspricht.
+
+[kutatás] In einer Online-Studie mit sechs zufällig zugeteilten Gruppen erprobten Seligman und Kollegen (2005) fünf angenommene Glücksübungen und eine Kontrollaufgabe: Drei der Übungen steigerten das Glück dauerhaft und verringerten depressive Symptome. Das Abstract sagt nicht, welche drei das waren, und die Studie zielte nicht auf Begeisterung.
+
+[magyarázat] Wir behaupten hier daher nicht, dass sich Begeisterung durch eine bestimmte Übung nachweislich stärken lässt; die Übungen unten sind Möglichkeiten zum Ausprobieren, keine belegten Behandlungen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -73,6 +79,8 @@ Aufrechterhaltender Kreislauf: Das Antreiben führt zu Erschöpfung, die Erschö
 
 **Arbeit.** Begeisterung hilft in einer Rolle, ersetzt aber nicht den Rahmen: Pausen, berechenbare Belastung, Anerkennung.
 
+**Gesundheit und Körper.** Das Energieniveau wird auch von Schlaf, Bewegung, chronischen Krankheiten und Medikamenten geprägt; bei anhaltend geringem Antrieb soll daher auch der Körper zu Wort kommen: sprich mit einer Ärztin. Laut der Übersicht von Yan und Chan (2020) können stärkenbasierte Interventionen bei chronisch Kranken Selbstwert und Selbstwirksamkeit verbessert und Depression verringert haben; die Zahl der Studien ist jedoch gering (acht, 692 Patienten) und sie unterscheiden sich, lies das daher vorsichtig.
+
 ## Stärken und blinde Flecken
 
 *Stärken:* Initiative, ansteckende gute Laune, schnelles Wiederaufstehen, Engagement, andere mit Energie anstecken.
@@ -84,6 +92,8 @@ Aufrechterhaltender Kreislauf: Das Antreiben führt zu Erschöpfung, die Erschö
 **Extraversion (bf.E).** bf.E misst die allgemeine Neigung zu sozialer Aktivität und positiven Emotionen. Die Begeisterung ist enger gefasst: Sie fragt nach Lebenslust und Hingabe an Tätigkeiten, in jedem sozialen Umfeld.
 
 **Hoffnung und Dankbarkeit (via.hope).** Hoffnung baut auf die Zukunft, Begeisterung auf die gegenwärtige Energie.
+
+**Begeisterung und Burnout.** Begeisterung ist das Gefühl von Energie und Freude; Burnout geht mit Erschöpfung, Zynismus und schwindendem Wirksamkeitsgefühl einher. Wer auf einen Burnout zusteuert, kann noch lange begeistert wirken, während die Kraft schwindet; die drei Items sehen das nicht.
 
 **Hypomaner oder überdrehter Zustand.** Wenn die hohe Energie tagelang anhält, bei wenig Schlaf auftritt, das Aktivitätsniveau ungewöhnlich ansteigt und auch andere es bemerken, ist das eine andere Frage, und das kann eine Fachperson aus dem Gesundheitswesen beurteilen.
 

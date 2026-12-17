@@ -27,7 +27,7 @@ The bands (1–2, 2.5–3.5, 4–5) come from Neff's cut-offs for the full scale
 
 ## How it works {d}
 
-The over-identification loop is a fast-spinning process of three steps. The first step is the event: a failure, a criticism, a rejection. The second is the inner reaction: a strong feeling (shame, helplessness, anger) that immediately condenses into a single sentence: "I'm not good enough." The third is narrowing: this sentence does not enter as a feeling but as a fact, and your attention measures every incoming piece of information against it.
+[modell] In Neff's model, the over-identification loop is a fast-spinning process of three steps. The first step is the event: a failure, a criticism, a rejection. The second is the inner reaction: a strong feeling (shame, helplessness, anger) that immediately condenses into a single sentence: "I'm not good enough." The third is narrowing: this sentence does not enter as a feeling but as a fact, and your attention measures every incoming piece of information against it.
 
 As attention narrows, the character of your thoughts changes too. Distance is lost ("this is how I feel") and identity takes its place ("this is who I am"). The sentences become more general ("always", "never", "nobody"), and the future gets pulled into the picture ("this will never change"). Meanwhile the body stays tense, which feeds the thoughts further.
 
@@ -128,7 +128,11 @@ The blind spot of a low score is quick closure. Someone who rarely over-identifi
 
 **Lack of decentering.** According to Fresco et al. (2007), decentering is observing thoughts and feelings as passing events rather than as true reflections of the self. Over-identification is the opposite of this, but it is not the same as a low score on the Experiences Questionnaire, because the two questionnaires consist of different items.
 
-**Mindfulness (MI).** The two subscales are not two ends of one axis, although Neff's model conceives of them that way. Both can be high if the person filling in the questionnaire thinks of their intention on one item and of their actual experience on the other.
+**Mindfulness (MI).** The two subscales are not two ends of one axis, although Neff's model conceives of them that way.
+
+[magyarázat] It may happen that both are high, for example if the person filling in the questionnaire thinks of their intention on one item and of their actual experience on the other. This is not a proven explanation, only one possible cause.
+
+Read together, four fields can be imagined; these are possible readings, not types. *High over-identification, low mindfulness:* the pain often swallows you, and it is hard to look at it from outside; in that case the exercises toward taking distance are worth trying. *High over-identification, high mindfulness:* the two items captured different things, or it alternates by situation; it is worth observing when which one prevails. *Low over-identification, high mindfulness:* you can mostly see the pain without being absorbed in it. *Low over-identification, low mindfulness:* you are rarely absorbed, but the contact with your feelings is less conscious; this can be an easygoing nature, but also avoidance. Each is made of only two items, so do not build a final picture on it.
 
 ## Low, medium and high score {d}
 

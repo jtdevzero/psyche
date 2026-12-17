@@ -37,6 +37,8 @@ One possible chain: a problem or dispute arises (triggering situation), the thou
 
 The ten sentences don't tell us about our background; several paths can exist at once.
 
+[magyarázat] Temperament, that is, innate disposition, may also play a role, and so may your current circumstances: a stressful period, a new role or a competitive workplace can temporarily strengthen the fact-based, decisive style, so the score also reflects the present situation.
+
 [modell] It may be that even as a small child you were more interested in "how does it work?" than in "what does it feel?" It may be that in your family facts and performance counted, and saying emotions out loud counted less. It may be that you work in a professional environment where precision and competition are rewarded, and this strengthened the trait. It may also be a defense: someone who felt vulnerable learned that analysis is safer than direct emotion.
 
 [kutatás] Most of the data on the relationship between testosterone and empathy concern fetal hormone levels. Chapman and colleagues found, in 193 children (aged 6–8), that fetal testosterone measured in the amniotic fluid correlated negatively with the child version of the Empathy Quotient and with the "Reading the Mind in the Eyes" test. This doesn't apply to adult or daily testosterone levels, and the questionnaire doesn't measure that either.
@@ -45,13 +47,15 @@ The ten sentences don't tell us about our background; several paths can exist at
 
 ## Unmet needs and inner conflict
 
-Behind the Director traits there is often a wish for independence, competence and recognition. The inner opposition typically sounds like this: "let me be precise and efficient" versus "let me be close and warm." Choosing one can come at the expense of the other.
+[magyarázat] Behind the Director traits there is often a wish for independence, competence and recognition. The inner opposition typically sounds like this: "let me be precise and efficient" versus "let me be close and warm." Choosing one can come at the expense of the other.
 
 Another conflict: between independence and asking for help. Someone who solves everything alone finds it harder to say that they aren't coping, and so may be lonelier than they would like.
 
 ## What the voice sounds like in the body and in language
 
 Director tone: short sentences, facts, numbers, "the point is that...", "this doesn't work." In the body, compact movements, little ornament, a direct gaze; under tension the jaw and shoulders tighten. To the listener this often seems harder than you mean it.
+
+[magyarázat] In the body, brief movements, little ornament and a direct gaze may appear; under tension the jaw or shoulders may tighten, though this varies from person to person. The style may seem harder to a listener than you intend it.
 
 ## Typical automatic thoughts
 
@@ -65,7 +69,7 @@ The first two signal clarity; the last two may also contain a message to the oth
 
 ## Triggering situations and maintaining loops
 
-The Director traits grow stronger when there is a competitive situation, a deadline, an error or uncertain leadership, and a fast, clearly justified decision is needed. Emotional pressure, a long search for consensus and uncertain rules tend to bring impatience.
+[magyarázat] The Director traits grow stronger when there is a competitive situation, a deadline, an error or uncertain leadership, and a fast, clearly justified decision is needed. Emotional pressure, a long search for consensus and uncertain rules tend to bring impatience.
 
 [modell] The loop: factual speech brings quick results, so it gets reinforced; meanwhile the other person withdraws or gets defensive, and the next time you see this as an "emotional burden," which brings an even more factual tone. The relationship drifts apart, the task goes well.
 
@@ -77,7 +81,7 @@ The Director traits grow stronger when there is a competitive situation, a deadl
 
 **Family.** A parent's decisiveness can be useful, but a child's emotional world may ask for more time.
 
-**Work.** Engineering, legal, financial, research and management roles: here logic and directness are valued. Conflict can arise when team members look for connection rather than a solution.
+[magyarázat] **Work.** Engineering, legal, financial, research and management roles: here logic and directness are valued. Conflict can arise when team members look for connection rather than a solution.
 
 **Health and body.** Performance- and competition-type exercise may appeal; it is worth watching that you don't regard tiredness and pain as weakness.
 
@@ -90,6 +94,8 @@ The Director traits grow stronger when there is a competitive situation, a deadl
 ## Telling it apart
 
 **Director trait and emotional suppression.** Someone who relies on facts can still feel a great deal; for someone who suppresses, however, the feeling doesn't reach awareness. The TAS-20 (alexithymia) asks about this separately.
+
+**Directing traits and the other three dimensions.** Everyone has all four trait groups to some degree: besides the Directing one there are the Exploring (fti.exp), Building (fti.bld) and Negotiating (fti.neg) ones. Your profile is the combination, not a single number. High Directing together with high Negotiating can mean, for example, that you are both fact-minded and inclined towards closeness; with high Directing and low Negotiating the harder tone may be more noticeable. These readings are sketches and do not rest on a validated item set.
 
 **Director trait and antisocial traits.** Decisiveness is not the same as disregarding others. The questionnaire doesn't measure a lack of empathy.
 

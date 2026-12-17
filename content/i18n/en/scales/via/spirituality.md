@@ -17,9 +17,11 @@ title: Spirituality
 
 Spirituality consists of three statements, each of which you rate on yourself from 1 to 5, with no reversed item. The set is the VIA-72's own shortened version; I do not consider it identical to the official one, and I found no Hungarian validation of it.
 
+[magyarázat] With three items, a high or low score may not mean the same at a young and at an older age, nor across cultures: where community or religious life is a natural framework, the experience of "something greater than me" is different from where it is a private matter. This scale does not measure community and religious life: it does not know whether you attend anywhere or whether you have a community close to you. In grief, illness or at a change of life stage, the same number may also indicate something different.
+
 The three items ask more about purpose, meaning and connection than about religious practice or belief. The third ("something larger than me") can be God, nature, community, humanity, art or something that cannot be named. That is why the scale is not an assessment of faith: it does not show what you believe, where you belong, or whether you practice anything.
 
-It does not measure religiosity, and it does not decide who is how "spiritual". With three answers, one point counts for a lot, and a hair's breadth of difference means nothing. The bands were drawn here only by us, they are not a norm.
+It does not measure religiosity, and it does not decide who is how "spiritual". With three items, one point can tip the band, so the exact number is not important. We drew the bands ourselves here; they are not a norm.
 
 ## How it works {d}
 
@@ -39,9 +41,9 @@ The questionnaire does not show what shaped it in your case. I list four possibl
 
 [magyarázat] One path is family or community tradition: holidays, rituals, stories. Another is personal experience: a "larger" moment lived through in nature, in music, in grief, at a birth, in illness. A third is a questioning temperament: someone who explores the questions of meaning finds their way there intellectually. A fourth is connection: teachers, friends, communities.
 
-[magyarázat] With a low score there are also several paths: a rational outlook, a bad experience with tradition, or simply other strengths being in the foreground. This is not a lack.
+[magyarázat] With a low score there are also several routes: a rational outlook, a bad experience with tradition, or simply other strengths of yours being in the foreground. This is not a deficit.
 
-[kutatás] According to the review by Park (2010), after stressful life situations people try to find meaning in what happened, and the success of this process is related to adjustment.
+[kutatás] According to Park's (2010) review, after stressful life events people try to find meaning in what happened, and the quality of meaning-making may matter at least as much as its quantity; according to the author, empirical research still lags behind the theories.
 
 ## Unmet needs and inner conflict
 
@@ -64,7 +66,7 @@ The fourth and fifth sentences can distort: spirituality is not a moral ranking.
 
 [modell] Spiritual sensitivity often grows stronger in loss, illness, birth, big decisions, in nature, at holidays and in silence. It can weaken in rush, exhaustion, and when the connection with the community is damaged.
 
-The building loop: practice – calm – experience of meaning – more practice. The withdrawing loop: doubt – silence – loneliness – even more doubt. "Spiritual bypassing" is also possible: appealing to a greater meaning, you do not deal with the concrete pain [modell].
+[modell] The building cycle: practice – calm – experience of meaning – more practice. The withdrawing cycle: doubt – silence – loneliness – even more doubt. "Spiritual bypassing" is also possible: you refer to a greater meaning and do not deal with the concrete pain.
 
 ## Areas of life
 
@@ -76,13 +78,13 @@ The building loop: practice – calm – experience of meaning – more practice
 
 **Friendship.** Deep conversations enrich friendships.
 
-**Health.** In serious illness, spirituality can give support; Balboni and colleagues (2022) reviewed the topic. It does not replace treatment.
+**Health.** In serious illness spirituality can give support: Balboni and colleagues (2022), in their JAMA review based on 371 articles on serious illness, recommended by expert consensus that spiritual care should be part of patient care. It does not replace treatment.
 
 ## Strengths and blind spots
 
-*Strengths.* Someone who brings this often bears uncertainty more calmly, and finds meaning in hardship.
+[magyarázat] *Strengths.* Whoever brings this may bear uncertainty more calmly and find meaning in hardship. At group level, religiosity/spirituality was associated with less anxiety and more experience of meaning (Coelho-Júnior et al. 2022), but that does not mean it is so for you.
 
-*Blind spots.* The sense of a larger purpose can sometimes also carry you away from everyday responsibility; and pressure from the community can cause anxiety. This is [modell].
+[modell] *Blind spots.* The sense of a greater purpose can sometimes carry you away from everyday responsibility; and community pressure can cause anxiety.
 
 ## Telling it apart from similar things
 
@@ -94,13 +96,15 @@ The building loop: practice – calm – experience of meaning – more practice
 
 **Spirituality and dogmatism.** The strength does not mean that you have to judge other people's faith.
 
+**Religious and spiritual struggle.** Spirituality is not a support for everyone. For some, faith, community or tradition causes guilt, shame, fear or a feeling of exclusion, or faith is shaken after a loss ("where was God?"). Research calls this religious/spiritual struggle. Cowden et al. (2022), studying 302 American adults living with chronic illness at three time points, found that struggle and psychological distress reinforced each other. This does not mean that faith is bad, nor that you should do away with it: it indicates that doubt, anger or pressure can be a serious emotional burden, which you can talk about with a psychologist, and also with a spiritual advisor if you feel safe with them. If you are hurt, intimidated or coerced in the community, that is not a question of faith but of safety: ask for outside help.
+
 **Spiritual experience and symptom.** Behind unusual experiences (voices, strong certainties) there can also be a medical cause; the score is not a diagnosis.
 
 ## Low, medium and high score {d}
 
 The total is between 3 and 15; the bands are only local conventions.
 
-**3–6.** The sense of a larger context is little characteristic of you, or you would describe it in other words. This is not a lack.
+**3–6.** The sense of a larger connection is not very characteristic of you, or you would describe it in other words; this does not in itself mean a deficit.
 
 **7–10.** The experience of meaning and connection appears from time to time, but is not central.
 
@@ -171,7 +175,7 @@ What is worth observing? Faith and grief can live together.
 
 ## Exercises
 
-Four possibilities. If the topic brings up strong anxiety, guilt or grief, take a break, and talk it over with someone.
+Five options. If the topic brings up strong anxiety, guilt or grief, take a break and talk it over with someone.
 
 ### 1. List of meaning
 
@@ -197,7 +201,15 @@ Write about what is larger than you, and how you meet it.
 
 *Be careful:* do not try to word it perfectly.
 
-### 4. A conversation
+### 4. A place for a memory
+
+*Aim:* holding loss and connection together, even without faith. *Time:* twenty minutes.
+
+Think of a person or place you have lost. Choose an object, a song or a place that ties you to them, and spend a few minutes with it. Write down what of them has stayed with me.
+
+*Take care:* if the pain would overwhelm you, stop, and seek a close person or grief support; grief does not have to be resolved.
+
+### 5. A conversation
 
 *Goal:* sharing. *Time:* one conversation.
 
@@ -211,8 +223,8 @@ If the loss of meaning comes with lasting emptiness, if your religious-community
 
 ## Literature and limits {d}
 
-[kutatás] Sources: religious practice and life satisfaction (Berthold and Ruch, 2014, 20,538 people), religiosity/spirituality and mental health in older adults (Coelho-Júnior and colleagues, 2022, 102 studies), spirituality-integrated psychotherapy (Captari and colleagues, 2018, 97 studies), the role of spirituality in serious illness (Balboni and colleagues, 2022) and the review of meaning-making (Park, 2010).
+[kutatás] Sources: religious practice and life satisfaction (Berthold and Ruch, 2014, 20,538 people), religiosity/spirituality and mental health in older adults (Coelho-Júnior et al., 2022, 102 studies), spirituality-integrated psychotherapy (Captari et al., 2018, 97 studies), the role of spirituality in serious illness (Balboni et al., 2022), religious/spiritual struggle (Cowden et al., 2022) and the review of meaning-making (Park, 2010).
 
 [magyarázat] The results are at group level, mostly correlational, and not neutral from a religious point of view: many studies concern religious practice, not the local scale.
 
-In closing: a three-item, local, religiously neutral questionnaire, without a norm and without peer review; neither a diagnosis, nor an assessment of your faith.
+A three-item, local, religiously neutral questionnaire, without norms or expert review; neither a diagnosis nor an evaluation of your faith.

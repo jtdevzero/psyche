@@ -19,6 +19,8 @@ title: Initiative und Risikobereitschaft (Praktisches Selbstvertrauen)
 
 Weil ein Item umgekehrt ist, hängt der Wert zum Teil auch von der Richtung der anderen drei ab: Ein gehemmter, sich aber am Ende doch etwas trauender Mensch und ein Mensch, der immer „Ja“ sagt, können eine ähnliche Zahl erhalten. Die Skala ist eine lokale Entwicklung, nicht validiert, Normdaten und eine Validierung der ungarischen Fassung sind nicht bekannt; das Ergebnis eignet sich, um deine eigene Veränderung zu verfolgen, nicht für den Vergleich mit anderen oder mit Standards.
 
+Die vier Items fragen nach vier verschiedenen Dingen: einem unsicheren Wagnis, dem Kennenlernen von Menschen, der Bewerbung vor der vollen Bereitschaft und verpassten Gelegenheiten. Ist dein Durchschnitt niedrig, sieh nach, welche Antwort ihn herunterzieht. Beim umgekehrten Item zählt „trifft voll auf mich zu“ (5) nur 1 Punkt, sodass auch eine ehrliche Antwort über das Auslassen den Durchschnitt senkt.
+
 Sie kann nicht wissen, ob sich das Risiko gelohnt hätte: Wer ein schlechtes Geschäft ablehnt, entscheidet gut, der Fragebogen sieht aber dasselbe wie bei einem Menschen, der aus Angst fernbleibt. Impulsivität, Reizsuche oder finanzielle Unternehmungslust misst sie ebenfalls nicht. Die Bandgrenzen um 2,8 und 3,8 sind hausinterne Vereinbarungen.
 
 ## Wie es funktioniert {d}
@@ -79,6 +81,12 @@ Typische Situationen: eine Bewerbung, eine interne Ausschreibung, ein Redebeitra
 **Introversion und fehlende Initiative.** Wer gern allein ist, ist nicht unbedingt gehemmt. Die Frage ist, ob deine Wahl frei ist.
 
 **Impulsivität.** Auch bei einem hohen Wert folgt nicht, dass du voreilig entscheidest; Mut und Unbesonnenheit sind verschiedene Dinge.
+
+**Angst vor Bewertung.** Wenn dich vor allem bremst, was andere sagen könnten, ist die Angst vor negativer Bewertung (bfne.total) eine eigene Skala, die direkt danach fragt. Die beiden Bereiche können sich überschneiden, messen aber nicht dasselbe.
+
+**Kleiner und großer Einsatz.** „Wage mehr“ gilt für kleine, umkehrbare Versuche (eine Frage, eine Bewerbung). Bei finanziellen, gesundheitlichen oder rechtlichen Entscheidungen ist das Risiko real, und Vorsicht ist keine Hemmung.
+
+**Perfektionismus.** Das Aufschieben nach dem Motto „wenn ich alles weiß“ kann auch mit Perfektionismus zusammenhängen. Nach einer Metaanalyse von 284 Studien von Limburg u. a. (2017) hingen beide Hauptdimensionen des Perfektionismus mit verschiedenen psychischen Symptomen zusammen.
 
 **Soziale Angst.** Wenn das Hindernis für die Initiative eine ständige, starke Angst unter Menschen ist, lohnt sich die Abstimmung mit einer Fachperson; die Skala kann das nicht unterscheiden.
 
@@ -169,15 +177,21 @@ Wähle eine der vier Aufgaben. Wenn Panik oder starke Angst aufkommt, werde lang
 *Ziel:* den Einsatz senken. *Zeit:* drei Wochen, einmal pro Woche.
 Schreib eine Treppe immer größerer Initiativen auf und mach pro Woche eine Stufe.
 
+*Pass auf:* nimm nur kleine, umkehrbare Schritte auf.
+
 ### 2. Die 70-%-Regel
 
 *Ziel:* die „vollständige Vorbereitetheit“ loslassen. *Zeit:* ein Monat.
 Bewirb dich, wenn du dir bei etwa 70 % der Anforderungen sicher bist.
 
+*Pass auf:* Das ist eine populäre Faustregel, kein Forschungsergebnis, und sie gilt nicht für folgenschwere, unumkehrbare Situationen (Geld, Gesundheit, rechtliche Entscheidungen).
+
 ### 3. Das Tagebuch der verpassten Gelegenheiten
 
 *Ziel:* die Kosten des Aufschiebens wahrnehmen. *Zeit:* zwei Wochen.
 Notiere, was du ausgelassen hast und was du hinterher gefühlt hast.
+
+*Pass auf:* wenn die Liste Schuldgefühle weckt, reicht eine Zeile pro Woche.
 
 ### 4. Eröffnungssatz
 

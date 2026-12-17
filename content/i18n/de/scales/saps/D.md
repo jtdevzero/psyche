@@ -41,9 +41,9 @@ Woher das Gefühl „nie genug" in dir stammt, verraten die vier Aussagen nicht.
 
 [modell] Ein anderer ist der Vergleich: ein Lern- oder Arbeitsumfeld, in dem Rangfolge und Durchschnitt ständig sichtbar waren.
 
-[magyarázat] Der dritte ist das emotionale Temperament: Wer empfindlicher auf Fehler reagiert und sich schwerer vom Grübeln löst, spürt in derselben Situation einen größeren Abstand.
+[modell] Der dritte ist das emotionale Temperament: Wer empfindlicher auf Fehler reagiert und sich schwerer vom Grübeln löst, kann in derselben Situation eine größere Lücke empfinden; das ist eine Annahme, die die Skala nicht misst.
 
-[magyarázat] Der vierte ist das jetzige Umfeld: ein Arbeitsplatz, der Burnout verursacht, eine konkurrierende Gemeinschaft, soziale Medien, die immer jemanden zeigen, der „weiter gekommen" ist.
+[modell] Der vierte ist das aktuelle Umfeld: ein Arbeitsplatz, der ausbrennen lässt, eine konkurrenzbetonte Gemeinschaft, soziale Medien, die immer jemanden zeigen, der „weiter gekommen“ ist.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -87,6 +87,8 @@ Der Kreislauf funktioniert nicht nur auf der Seite der Strenge: Auch das Aufschi
 
 **Diskrepanz und Depression.** Neben ähnlichen Gedanken gibt es hier keine Diagnose, und eine Stimmungsstörung verlangt für sich eine gesonderte Abklärung.
 
+**Selbstkritik und Kontrollzwang.** Selbstkritik ist eine laute innere Bewertung deiner Leistung, nach der du dich beruhigen kannst. Zwanghaftes Kontrollieren ist ein wiederholtes, Zeit und Kraft verschlingendes Nachprüfen („stimmt es wirklich?“), das keine Ruhe lässt. Wenn du das Kontrollieren nicht beenden kannst und es deinen Tag stört, lohnt es sich, es mit einer Fachperson zu besprechen.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Grenzen sind lokale Festlegungen, der Wert ist eine Summe (4–28).
@@ -99,18 +101,18 @@ Die Grenzen sind lokale Festlegungen, der Wert ist eine Summe (4–28).
 
 ## Fallbeispiele
 
-Die drei Figuren, Dorka, Sándor und Margit, sind Kinder der Fantasie; sie veranschaulichen nur mögliche Erscheinungsformen.
+Die drei Figuren, Lujza, Sándor und Margit, sind Kinder der Fantasie; sie veranschaulichen nur mögliche Erscheinungsformen.
 
-### Dorka, 25 Jahre, Doktorandin
+### Lujza, 25 Jahre, Doktorandin
 
-Dorkas Artikel wurde angenommen, aber sie sieht darin nur die Fehler. Sie zögert jede Einreichung hinaus, weil „es noch nicht perfekt ist".
+Lujzas Artikel wurde angenommen, aber sie sieht darin nur die Fehler. Sie zögert jede Einreichung hinaus, weil „es noch nicht perfekt ist".
 
 > „Er wurde angenommen. Was fühlst du?"
 > „Dass das dritte Kapitel schwach ist."
 > „Aber er wurde angenommen."
 > „Weil sie es nicht bemerkt haben."
 
-[példa] Bei Dorka halten das Aufschieben und die Aufmerksamkeit auf das Fehlende den Kreislauf aufrecht.
+[példa] Bei Lujza halten das Aufschieben und die Aufmerksamkeit auf das Fehlende den Kreislauf aufrecht.
 
 Was lohnt sich zu beobachten? Dort, wo die Freude sein sollte, steht der Fehler.
 
@@ -144,7 +146,7 @@ Was lohnt sich zu beobachten? Die Möglichkeit der Zufriedenheit gibt es auch im
 
 [kérdés] Auf welche deiner Arbeiten bist du am meisten stolz, und wie würde jemand anderes das sehen?
 
-**Was zeigen die drei Geschichten zusammen?** Dorka schiebt auf, Sándor erschöpft sich, Margit blickt zurück: Das „nie genug" lebt bei allen dreien in anderer Form, und die Unzufriedenheit verdunkelt den Fortschritt.
+**Was zeigen die drei Geschichten zusammen?** Lujza schiebt auf, Sándor erschöpft sich, Margit blickt zurück: Das „nie genug" lebt bei allen dreien in anderer Form, und die Unzufriedenheit verdunkelt den Fortschritt.
 
 ## Kommunikationsbeispiele
 
@@ -162,11 +164,15 @@ Es folgen vier kurze Versuche. Wenn einer davon die Unzufriedenheit belastender 
 
 Schreibe nach einer fertigen Arbeit drei Dinge auf, die gelungen sind, bevor du dich den Fehlern zuwendest.
 
+*Pass auf dich auf:* Wenn dir keines einfällt, frag eine vertraute Person; erzwing nichts.
+
 ### 2. Wann ist es fertig?
 
 *Ziel:* das Abschlusskriterium im Voraus festhalten. *Zeit:* eine Woche.
 
 Schreibe vor dem Beginn auf, was das Niveau von „fertig" ist.
+
+*Pass auf dich auf:* Verschärfe das Kriterium nicht nachträglich; wenn du es doch tust, notiere, wann.
 
 ### 3. Der Maßstab einer Freundin oder eines Freundes
 
@@ -174,11 +180,15 @@ Schreibe vor dem Beginn auf, was das Niveau von „fertig" ist.
 
 Stell dir vor, wie andere dieselbe Leistung beurteilen würden, wenn ein Freund oder eine Freundin sie dir zeigte.
 
+*Pass auf dich auf:* Das Ziel ist nicht, dich strenger zu beurteilen, sondern den Unterschied zwischen den beiden Maßstäben zu bemerken.
+
 ### 4. Minuten der Zufriedenheit
 
 *Ziel:* Freude üben. *Zeit:* drei Wochen.
 
 Behalte nach einer beendeten Aufgabe zwei Minuten und tu nichts weiter, als zu bemerken, was du erreicht hast.
+
+*Pass auf dich auf:* Wenn statt Freude Angst kommt, kürze auf eine Minute oder hör auf.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

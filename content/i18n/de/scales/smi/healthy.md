@@ -29,11 +29,11 @@ Es fehlt darin, was du tatsächlich tust und was andere an dir sehen. Es handelt
 
 [magyarázat] Das ist eine kleine, gezielt ausgewählte qualitative Stichprobe und daher nicht verallgemeinerbar. Sie zeigt nur, dass sich das Funktionieren des Gesunden Erwachsenen mit konkreten Handgriffen beschreiben lässt: Er geht nah an den verletzlichen Teil heran, wägt zwischen Aussprechen und Zurückhalten ab und lässt die strenge Stimme nicht diktieren.
 
-Mehrere Forschungsrichtungen beleuchten, wie Emotionen handhabbar werden. In der bildgebenden Untersuchung von Lieberman und Kollegen schwächte sich die Amygdala-Antwort auf negative Bilder ab, wenn die Teilnehmenden die Emotion benannten, und die Aktivität des rechten ventrolateralen präfrontalen Kortex nahm zu. In der Metaanalyse von Aldao und Kollegen, die 114 Studien zusammenfasst, hing die Rumination am stärksten mit den Symptomen zusammen; Vermeidung, Problemlösen und Unterdrückung mittelstark, Neubewertung und Akzeptanz in geringerem Maß. Nach fünf Studien von Gross und John erlebten Menschen, die häufiger Neubewertung einsetzten, mehr positive und weniger negative Emotionen, Unterdrücker umgekehrt, und die Neubewertung ging mit besserem sozialem Funktionieren und Wohlbefinden einher.
+[kutatás] Mehrere Forschungsrichtungen beleuchten, wie Emotionen handhabbar werden. In der bildgebenden Untersuchung von Lieberman und Kollegen schwächte sich die Amygdala-Antwort auf negative Bilder ab, wenn die Teilnehmenden die Emotion benannten, und die Aktivität des rechten ventrolateralen präfrontalen Kortex nahm zu. In der Metaanalyse von Aldao und Kollegen, die 114 Studien zusammenfasst, hing die Rumination am stärksten mit den Symptomen zusammen; Vermeidung, Problemlösen und Unterdrückung mittelstark, Neubewertung und Akzeptanz in geringerem Maß. Nach fünf Studien von Gross und John erlebten Menschen, die häufiger Neubewertung einsetzten, mehr positive und weniger negative Emotionen, Unterdrücker umgekehrt, und die Neubewertung ging mit besserem sozialem Funktionieren und Wohlbefinden einher.
 
 [magyarázat] Das sind allgemeine Ergebnisse zur Emotionsregulation, keine direkten Untersuchungen des Modus Gesunder Erwachsener. Zusammen legen sie nahe, dass gesundes Funktionieren ein flexibles Repertoire ist: Benennen, Neubewertung, Akzeptanz, Lösen, und nicht eine einzige „richtige“ Technik.
 
-Eine ähnliche Rolle kann das Selbstmitgefühl spielen. Die Analyse von Zessin und Kollegen stützte sich auf 79 Stichproben (insgesamt 16 416 Personen), und der mittlere Zusammenhang zwischen Selbstmitgefühl und Wohlbefinden betrug r = 0,47. MacBeth und Gumley erhielten in 20 Stichproben r = −0,54 zwischen Selbstmitgefühl und Psychopathologie. In der Zusammenfassung von 21 randomisierten Studien durch Kirby und Kollegen hatten mitgefühlsbasierte Interventionen einen mittleren Effekt auf das Selbstmitgefühl (d = 0,70), auf Depression (d = 0,64) und auf das Wohlbefinden (d = 0,51). Selbstmitgefühl ist ein eigenes Konstrukt, nicht dasselbe wie diese Skala, aber die fürsorgliche innere Stimme berührt es dort.
+[kutatás] Eine ähnliche Rolle kann das Selbstmitgefühl spielen. Die Analyse von Zessin und Kollegen stützte sich auf 79 Stichproben (insgesamt 16 416 Personen), und der mittlere Zusammenhang zwischen Selbstmitgefühl und Wohlbefinden betrug r = 0,47. MacBeth und Gumley erhielten in 20 Stichproben r = −0,54 zwischen Selbstmitgefühl und Psychopathologie. In der Zusammenfassung von 21 randomisierten Studien durch Kirby und Kollegen hatten mitgefühlsbasierte Interventionen einen mittleren Effekt auf das Selbstmitgefühl (d = 0,70), auf Depression (d = 0,64) und auf das Wohlbefinden (d = 0,51). Selbstmitgefühl ist ein eigenes Konstrukt, nicht dasselbe wie diese Skala, aber die fürsorgliche innere Stimme berührt es dort.
 
 ## Woher er kommen kann und wie er sich stärken kann {d}
 
@@ -95,6 +95,8 @@ Die Bewältigungsstile erscheinen so. Unterordnung: Du sagst nichts, bittest um 
 
 **Körper und Gesundheit.** Schlaf, Essen, der Besuch beim Arzt sind der greifbarste Bereich. Wer viel übernimmt, schiebt das als Erstes auf.
 
+Auch die soziale und finanzielle Lage zählt. Wo das „Nein“ Sanktionen nach sich zieht (strenge Hierarchie, Pflegelasten, unsichere Existenz), ist das Grenzensetzen nicht bloß eine individuelle Entscheidung, und die Schwierigkeit ist nicht unbedingt dein Mangel.
+
 ## Stärken und blinde Flecken
 
 *Stärken.* Selbsterkenntnis, Selbstregulation, Respekt vor den Bedürfnissen, Flexibilität, Authentizität, Vertrauen in Beziehungen, die Fähigkeit, mit Fehlern umzugehen, schwierige Gefühle auszuhalten. Wer so funktioniert, ist auch für seine Umgebung berechenbarer.
@@ -111,6 +113,8 @@ Die Bewältigungsstile erscheinen so. Unterordnung: Du sagst nichts, bittest um 
 
 **Selbstständigkeit und Isolation.** Selbstständigkeit geht mit der Möglichkeit einher, um Hilfe zu bitten, Isolation mit dem Verzicht darauf.
 
+**Glückliches Kind, fordernde und strafende Modi.** Lies den Gesunden Erwachsenen zusammen mit den anderen Modi: Ist auch das Glückliche Kind hoch, gibt es Raum für Freude und Spiel; sind auch der Fordernde oder Strafende Elternteil hoch, kann hinter der „Fürsorge“ Strenge stecken. Es lohnt sich, die Messung nach einigen Monaten unter ähnlichen Umständen zu wiederholen; ein einzelnes Mal ist nur eine Momentaufnahme.
+
 **Unterwürfiger.** Der Unterordnende setzt keine Grenze, weil er Ablehnung fürchtet. Der Gesunde Erwachsene kann Nein sagen und weiß, dass er die Folge aushält.
 
 **Selbstmitgefühl und Selbstwert.** Das Selbstmitgefühl misst ein eigener Fragebogen, das Ergebnis ist nicht vergleichbar. Die beiden hängen zusammen, sind aber nicht identisch.
@@ -124,6 +128,14 @@ Die Oberfläche hat die Bereiche bei den Durchschnitten 2, 3, 4 und 5 gezogen. D
 **Mittel (3-4).** Er funktioniert, aber nicht in jeder Situation. Wenn du zum Beispiel bei der Arbeit die Grenze gut hältst, in der Familie aber nicht, lässt der Durchschnitt das verschwinden.
 
 **Hoch und sehr hoch (über 4).** In letzter Zeit ist es dir meist gelungen, auf dich zu achten, zu bitten und Grenzen zu halten. Prüfe, ob es auch in deinem Alltag so ist und nicht nur in deinen Kreuzen. Auch bei einem sehr hohen Durchschnitt kann es zu Erschöpfung kommen, nimm ihn daher nicht als Rechtfertigung.
+
+Einzeln gelesen sagen die fünf Items mehr als der Durchschnitt:
+
+- „Ich weiß, was ich emotional und körperlich brauche“: niedrig heißt, du nimmst deine Signale schwer wahr; hoch heißt, du kennst sie.
+- „Ich sorge gesund für mich“: niedrig heißt vernachlässigter Schlaf, Essen, Ruhe; hoch heißt funktionierende tägliche Fürsorge.
+- „Ich kann Grenzen setzen, wenn nötig“: niedrig heißt, Nein-Sagen fällt schwer; hoch heißt, du kannst die Grenze aussprechen.
+- „Ich habe realistische Erwartungen an mich“: niedrig heißt, die Messlatte kann zu hoch oder zu niedrig liegen; hoch heißt meist erreichbare Ziele.
+- „Ich bitte um Hilfe, wenn ich sie brauche“: niedrig heißt, Bitten fällt schwer; hoch heißt, du bittest bei Bedarf.
 
 Auch das Verhältnis der fünf Items sagt etwas. Wer beim Item „Ich kenne meine Bedürfnisse“ hoch, beim Item „Ich bitte um Hilfe“ aber niedrig liegt, weiß, was er braucht, traut sich aber nicht zu bitten. Wer es umgekehrt hat, bittet vielleicht, weiß aber nicht genau, worum. Beides verlangt eine andere Übung.
 
@@ -243,8 +255,8 @@ Dass es dir schwerfällt, auf dich zu achten, ist noch nicht krankhaft. Äußere
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Ich habe elf Quellen zitiert und von jeder das Abstract gelesen. Die Beschreibung des Messinstruments stammt von Lobbestael und Kollegen (2010). Den Modus Gesunder Erwachsener behandeln drei Arbeiten direkt: die Interviewstudie von Yakın und Arntz (2023), der Überblick von van Donzel und Kollegen (2026) sowie die Zusammenfassung von Videler und Kollegen (2020). Zur fürsorglichen inneren Stimme gehören Zessin (2015), MacBeth und Gumley (2012), Kirby (2017) und Neff–Germer (2013), zum Umgang mit Emotionen Lieberman (2007), Aldao (2010) und Gross–John (2003). Die meisten sind Fragebogen- oder Labordaten über Gruppen, die über die Richtung von Ursache und Wirkung nicht entscheiden.
+[kutatás] Die Beschreibung des Messinstruments stammt von Lobbestael und Kollegen (2010). Den Modus Gesunder Erwachsener behandeln drei Arbeiten direkt: die Interviewstudie von Yakın und Arntz (2023), der Überblick von van Donzel und Kollegen (2026) sowie die Zusammenfassung von Videler und Kollegen (2020). Zur fürsorglichen inneren Stimme gehören Zessin (2015), MacBeth und Gumley (2012), Kirby (2017) und Neff–Germer (2013), zum Umgang mit Emotionen Lieberman (2007), Aldao (2010) und Gross–John (2003). Die meisten sind Fragebogen- oder Labordaten über Gruppen, die über die Richtung von Ursache und Wirkung nicht entscheiden.
 
-[magyarázat] Im achtwöchigen Selbstmitgefühlsprogramm von Neff und Germer (2013) entwickelten sich 25 Teilnehmende bei Selbstmitgefühl, Achtsamkeit und Wohlbefinden stärker als die 27-köpfige Wartelisten-Kontrollgruppe, und die Veränderung war auch nach sechs Monaten und dann nach einem Jahr noch sichtbar. Die Stichprobe ist klein und bestand überwiegend aus Frauen mittleren Alters, deshalb sollte man das Ergebnis nur vorsichtig lesen.
+[kutatás] Im achtwöchigen Selbstmitgefühlsprogramm von Neff und Germer (2013) entwickelten sich 25 Teilnehmende bei Selbstmitgefühl, Achtsamkeit und Wohlbefinden stärker als die 27-köpfige Wartelisten-Kontrollgruppe, und die Veränderung war auch nach sechs Monaten und dann nach einem Jahr noch sichtbar. Die Stichprobe ist klein und bestand überwiegend aus Frauen mittleren Alters, deshalb sollte man das Ergebnis nur vorsichtig lesen.
 
 Zu den Grenzen: Für die ungarische Version mit fünf Items gibt es keine Vergleichsdaten, und eine Fachperson hat dieses Kapitel noch nicht gelesen. Der Gesunde Erwachsene ist ein Denkbegriff der Schematherapie, keine Diagnose, und er misst keine Reife. Die meisten der zitierten Untersuchungen wurden an westlichen Stichproben durchgeführt. Wenn die Erschöpfung nicht nachlässt oder du an Selbstverletzung denkst, wende dich an deinen Hausarzt oder an eine Psychologin. Der Lelki Elsősegély Telefonszolgálat ist unter 116-123 (Ungarn) rund um die Uhr kostenlos erreichbar; bei unmittelbarer Gefahr rufe die 112 an.

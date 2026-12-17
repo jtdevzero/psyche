@@ -15,15 +15,15 @@ title: Wahrgenommener Stress im Monatsbild (PSS-4)
 
 Die vier Aussagen: wie sehr du das Gefühl hattest, die wichtigen Dinge in deinem Leben nicht kontrollieren zu können; wie sicher du warst, deine persönlichen Probleme lösen zu können (umgepolt); wie sehr die Dinge nach deinen Vorstellungen liefen (umgepolt); wie sehr sich Schwierigkeiten so auftürmten, dass sie unüberwindbar schienen. Antworten: nie, fast nie, manchmal, ziemlich oft, sehr oft.
 
-[kutatás] Laut Cohen et al. (1983) ist die PSS ein globales Instrument dafür, wie jemand seine Lebenssituationen als belastend wahrnimmt. In einer norwegischen Stichprobe Erwachsener mit ADHS (423 Personen) passte das Zwei-Faktoren-Modell der Vier-Item-Fassung gut, und die Autoren halten sie für ein brauchbares Kurzinstrument (Pedersen et al., 2026).
+[kutatás] Laut Cohen et al. (1983) ist die PSS ein globales Instrument dafür, wie jemand seine Lebenssituationen als belastend wahrnimmt. In einer norwegischen Stichprobe Erwachsener mit ADHS (423 Personen) passte das Zwei-Faktoren-Modell der Vier-Item-Fassung gut, und die Autoren halten sie in dieser Gruppe für ein brauchbares Kurzinstrument (Pedersen et al., 2026); auf die Allgemeinbevölkerung lässt sich das nicht übertragen.
 
 Du erhältst die Wahrnehmung, nicht die Zahl der Ereignisse und auch nicht die Ursache. Eine Überprüfung der ungarischen Übersetzung habe ich nicht gefunden.
 
 ## Wie es funktioniert {d}
 
-Die vier Aussagen schauen aus zwei Richtungen: Sie fragen nach fehlender Kontrolle und fehlender Bewältigung. Die beiden umgepolten Aussagen messen, wie sehr du auf eine Lösung vertraust, und ihre Summe wird umgekehrt gezählt.
+Die vier Aussagen schauen aus zwei Richtungen: Sie fragen nach fehlender Kontrolle und fehlender Bewältigung. Die beiden umgepolten Aussagen (die zweite und die dritte) messen das Vertrauen in die Bewältigung und das Gefühl, dass die Dinge günstig laufen; ihr Wert wird umgekehrt gezählt.
 
-[modell] Stresswahrnehmung ist hier das Verhältnis von Anforderungen zu wahrgenommenen Ressourcen: Wächst die Belastung, aber es gibt etwas, das Halt gibt, bleibt die Zahl niedriger. Das ist der theoretische Hintergrund der Skala, keine gemessene Kausalität.
+[modell] Eine verbreitete Deutung der Stresswahrnehmung ist das Verhältnis von Anforderungen zu wahrgenommenen Ressourcen: Wächst die Belastung, aber es gibt etwas, das Halt gibt, kann die Zahl niedriger bleiben. Das ist ein allgemeiner Rahmen, keine eigene Definition der PSS-4, und wir nennen dafür keine gesonderte Quelle; Kausalität misst sie nicht.
 
 [magyarázat] Weil die Skala kurz ist, reagiert sie empfindlich auf die Stimmung des Augenblicks; die monatliche Wiederholung ist deshalb nützlicher als ein einmaliger Wert.
 
@@ -63,11 +63,15 @@ Zu einer niedrigen Zahl gehören oft Flexibilität und ein unterstützendes Umfe
 
 **Stress und Angst.** Stress ist eine Reaktion auf eine Anforderung, Angst kann lange fortbestehen, auch ohne Anforderung. **Stress und Erschöpfung.** Erschöpfung (CBI) ist das Schwinden körperlicher und seelischer Energie, Stress ist das Gefühl von Druck. **Stress und gedrückte Stimmung.** Wenn zur Zahl Hoffnungslosigkeit hinzukommt, helfen der PHQ-9 und eine Fachperson.
 
+**Die übrigen Zahlen des Monatsbilds.** Neben dem Stress zeigt die Monatsbefragung auch Wohlbefinden (WHO-5), Erschöpfung (CBI), Schlaf und Einsamkeit. Ist nur der Stress hoch, während Wohlbefinden und Schlaf in Ordnung sind, kann es sich um vorübergehenden Druck handeln. Ist zusammen mit dem Stress das Wohlbefinden niedrig oder sind auch Erschöpfung und Schlafprobleme auffällig, wende dich den ausführlichen Fragebögen zu (pss.total, who5, cbi), und wenn es so bleibt, an eine Fachperson.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Summe liegt bei 0–16. Die drei Bereiche sind die lokale Einteilung der Plattform, kein aus einer Quelle übernommener Grenzwert, und die ungarische Fassung ist ungeprüft.
 
 **Niedrig (0–5).** Im letzten Monat hast du dich meist im Griff gefühlt. **Mittel (6–10).** Ein gemischter Monat. **Hoch (11–16).** Im letzten Monat hast du dich oft überlastet gefühlt; es lohnt sich, auch die Zahlen zu Schlaf und Erschöpfung anzusehen, und wenn es anhält, mit einer Fachperson zu sprechen.
+
+[magyarázat] Wie groß muss eine Veränderung sein? Bei vier Aussagen liegt ein Ausschlag von ein bis zwei Punkten im Bereich des Einflusses der Augenblicksstimmung, werte ihn also nicht als Veränderung (das ist unsere eigene Überlegung, kein veröffentlichter Schwellenwert). Bewegt sich der Wert über mehrere Monate in dieselbe Richtung oder wechselst du das Band, und auch deine Schlaf- oder Erschöpfungszahl verändert sich, lohnt es sich nachzusehen, was geschehen ist.
 
 ## Fälle
 
@@ -75,10 +79,10 @@ Die folgenden drei Menschen sind erfunden; ihre Situation ist eine mögliche Les
 
 ### Tibor, 38, Vater von zwei Kindern
 
-Tibors Stresswert liegt bei 12, und diesen Monat haben die Krankheit der Kinder und die Hochphase bei der Arbeit verursacht. Er sieht die Ursache selbst.
+Tibors Stresswert liegt bei 12, und diesen Monat haben die Krankheit der Kinder und die Hochphase bei der Arbeit verursacht. Er sieht die Ursache selbst. Seine Frau spricht mit ihm:
 
-> „Das Nachdenken ist nicht das Problem, es ist einfach keine Zeit da.“
-> „Was könntest du abgeben, und sei es nur für zwei Wochen?“
+> Tibor: „Ich weiß, was zu tun wäre, es ist einfach keine Zeit dafür da.“
+> Seine Frau: „Was könntest du abgeben, und sei es nur für zwei Wochen?“
 
 [példa] Tibor bittet die Oma für zwei Nachmittage in der Woche. Die Zahl im nächsten Monat ist 8.
 
@@ -86,10 +90,10 @@ Tibors Stresswert liegt bei 12, und diesen Monat haben die Krankheit der Kinder 
 
 Orsolya bekommt seit letztem Jahr Zahlen zwischen 4 und 6, aber bei den umgepolten Aussagen ist ihr Vertrauen gering: „Ich schaffe das“, aber sie glaubt es nicht.
 
-[modell] Auch bei niedriger Summe kann eine der Aussagen schwächer ausfallen; die Zahl ersetzt nicht den Blick auf die einzelnen Aussagen.
+> Orsolya: „Meine Zahl ist niedrig, trotzdem belastet es mich.“
+> Fragende: „Was hast du bei der zweiten Aussage gewählt?“
 
-> „Meine Zahl ist niedrig, trotzdem belastet es mich.“
-> „Was hast du bei der zweiten Aussage gewählt?“
+[modell] Auch bei niedriger Summe kann eine der Aussagen schwächer ausfallen; die Zahl ersetzt nicht den Blick auf die einzelnen Aussagen.
 
 [kérdés] Welche der vier Aussagen war am schwersten, und warum?
 
@@ -100,7 +104,7 @@ Béla hat eine 14 bekommen. Sein Schlaf ist schlecht, sein Geld unsicher, und se
 > „Ich will es einfach schaffen, und dann ruhe ich mich aus.“
 > „Und wenn du dich in der Zwischenzeit erschöpfst?“
 
-[példa] Béla schreibt seine Schlaf- und Stresszahl auf und nimmt sich vor, ein Wochenende freizuhalten. Wenn es in zwei Monaten nicht besser ist, wendet er sich an eine Fachperson.
+[példa] Béla schreibt seine Schlaf- und Stresszahl auf und nimmt sich vor, ein Wochenende freizuhalten. Wenn es in einigen Wochen nicht besser ist oder Hoffnungslosigkeit auftritt, wendet er sich an eine Fachperson.
 
 ## Kommunikationsbeispiele
 
@@ -131,7 +135,7 @@ Kurze Aufgaben; wenn sie eher Druck machen, lass sie weg.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die hohe Zahl länger bestehen bleibt und sich währenddessen dein Schlaf, dein Appetit oder deine Beziehungen verschlechtern, lohnt sich der Gang zur Hausärztin, zum Hausarzt oder zur Psychologin. Bei Hoffnungslosigkeit oder Gedanken an Selbstverletzung ist das Lelki Elsősegély (116-123 (Ungarn)) sofort erreichbar, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn die hohe Zahl länger als einige Wochen bestehen bleibt und sich währenddessen dein Schlaf, dein Appetit oder deine Beziehungen verschlechtern, lohnt sich der Gang zur Hausärztin, zum Hausarzt oder zur Psychologin. Bei Hoffnungslosigkeit oder Gedanken an Selbstverletzung ist das Lelki Elsősegély (116-123 (Ungarn)) sofort erreichbar, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 

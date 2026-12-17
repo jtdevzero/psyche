@@ -27,9 +27,9 @@ The questionnaire asks what you consider credible when someone apologises to you
 
 [modell] Chapman and Thomas describe five "apology languages". Expressing regret is the one in which the sign of credibility is emotion: the voice, the face, the fact that the other person visibly feels the weight of it. Someone who speaks this language may find even a dry, correct sentence lacking.
 
-The sequence begins when someone hurts you. Tension, anger or sadness appears in your body, and you wait for a sign that the other person sees this too. If the sign comes, you feel relief; if it doesn't, the feeling turns toward distrust. In behaviour, this can be that you keep asking, that you ask for proof of remorse, or that you withdraw stiffly. The consequence is that the apology was apparently spoken, but you don't feel it as closed.
+[magyarázat] One possible sequence: someone hurts you, tension, anger or sadness appears in your body, and you wait for a sign that the other person sees this too. If the sign comes, you may feel relief; if it doesn't, the feeling may turn toward distrust. In behaviour, this can be that you keep asking, ask for proof of remorse, or withdraw stiffly. So it can also happen that the apology was apparently spoken, but you don't feel it as closed.
 
-[kutatás] On the role of emotion, the 2025 meta-analysis by Russell and colleagues, summarising 22 studies, found that expressing emotion in an apology generally promotes forgiveness; however, few and narrow emotions were examined, and few studies compared different perspectives. In the experiment by Beyens and colleagues, retaliatory aggression was lower against an opponent who had received an apologetic note, and female participants showed a more favourable implicit attitude toward them.
+[kutatás] On the role of emotion, the 2025 meta-analysis by Russell and colleagues, pooling 22 studies, found that expressing emotion in an apology generally promotes forgiveness; however, few studies examined a narrow range of emotions, and few compared different perspectives. In the experiment by Beyens and colleagues, retaliatory aggression was lower against an opponent who had sent an apologetic note, and women (but not men) showed a more favourable implicit attitude toward that opponent.
 
 [magyarázat] These did not study people who "speak the regret language", but the general effect of apology. The role of emotion may therefore be real, but not equally large for everyone.
 
@@ -40,8 +40,6 @@ We don't know the reason behind the score. A few assumed routes follow; they can
 [modell] One possibility is the family pattern: if voicing emotions was natural around you, an apology without emotion may feel foreign. If, on the other hand, hiding emotions was the rule, then as an adult it may be precisely sincere shakenness that you trust.
 
 [magyarázat] Another is temperament: some people read tone of voice and facial expression more sensitively. A third is the experience of earlier relationships in which the words were right but empty.
-
-[modell] The fourth is attachment experience. Someone who strongly longs for reassurance takes the other person's emotional presence to be the key to trust, and is more likely to be left without closure if they don't get it. This is not a flaw, but it can affect the pace of forgiveness.
 
 ## Unmet needs and inner conflict
 
@@ -73,15 +71,15 @@ The cycle calms down if the apologiser tries to approach with emotion and with t
 
 ## Areas of life
 
+[magyarázat] The following lines are observations and assumptions, not research results.
+
 **Relationship.** The sentence "I see that it hurts" can weigh a lot here. If the hurt keeps recurring, more is needed than that.
 
-**Family.** A child reads from a parent's voice and face earliest whether the "forgive me" is serious.
+**Family.** A child probably reads from a parent's voice and face earliest whether an "I'm sorry" is serious.
 
-**Work.** The expression of regret plays a smaller role here. A measured, matter-of-fact tone is often enough, and overdoing emotion can be awkward.
+**Work.** Here a measured, factual tone is often enough, and overdoing emotion can feel awkward.
 
-**Friendship.** A short, warm "forgive me, it hurt me that I did this to you" is often worth more than a long explanation.
-
-**Health and body.** Tension, lack of sleep and tiredness can increase sensitivity to emotional signs, so at those times you more easily find an apology lacking.
+**Health and body.** Tension, lack of sleep and fatigue can make you more sensitive to emotional cues, so at such times you may find an apology lacking more easily.
 
 ## Strengths and blind spots
 
@@ -93,11 +91,9 @@ The cycle calms down if the apologiser tries to approach with emotion and with t
 
 **Regret and taking responsibility.** "I see that it hurts" attends to the emotion, "I did it" to the deed. If the deed is not acknowledged, the emotion too can seem empty.
 
-**Regret and manipulation.** Spectacular repentance is sometimes the antechamber of further hurt. If the emotion comes repeatedly but the behaviour stays the same, it is worth working on the dynamics of the relationship.
+**Regret and manipulation.** It happens that dramatic remorse is followed by the same hurt again. If the emotion keeps coming but the behaviour stays the same, it is worth looking at the dynamics of the relationship.
 
-**Regret and shame.** Someone who feels deeply ashamed sometimes tries to ease it with an excessive apology; this is more their own pain than the other person's need.
-
-**Regret and empathy.** Compassion adjusts to the other person's feeling, regret reacts to one's own deed; the two are close, but not identical.
+**Repeated hurt.** If the pattern is hurt, a shaken apology, then hurt again, this is no longer a question of apology languages: even if the other person apologises "in your language", your safety does not increase. If you are afraid of them, or the other person controls, humiliates or threatens you, your own safety comes first rather than how credible the apology is; the section "When to seek help" is about this.
 
 ## Low, medium and high score {d}
 
@@ -117,7 +113,7 @@ The following three characters, Eszter, Lajos and Nóra, don't exist; their stor
 
 ### Eszter, 33, kindergarten teacher
 
-Eszter and her husband argued on an anniversary: her husband had forgotten to book dinner. The next day her husband apologised in three sentences and said the mistake wouldn't happen again. Eszter nevertheless stayed icy.
+Eszter's husband forgot to book the anniversary dinner. The next day he apologised in three sentences and said it would not happen again. Eszter stayed frosty anyway.
 
 [példa] Eszter heard the content, but did not feel the emotion. She wasn't expecting her husband to fall apart, only to see that this had hurt him too.
 
@@ -135,9 +131,9 @@ Notice: the emotion wasn't missing, it just wasn't visible. It took the request 
 
 ### Lajos, 63, driver
 
-Lajos fell out with his daughter, because in the speech he read at her wedding he insulted her jokingly. Since then his daughter calls less. Lajos said "I didn't mean it that way", but his daughter did not accept that.
+Lajos fell out with his daughter because in the speech he gave at her wedding he jokingly insulted her. Since then she calls less. Lajos said, "I didn't mean it that way", but she did not accept that.
 
-[példa] Lajos is a matter-of-fact man who finds it hard to talk about feelings. His daughter, however, is looking in this matter for her father to see what she went through.
+[példa] Lajos is a matter-of-fact man who finds it hard to talk about feelings. His daughter, however, is now looking for her father to see what she went through.
 
 His daughter calls him:
 
@@ -147,7 +143,7 @@ His daughter calls him:
 
 Lajos's words are simple, but they sound shaken. Two weeks later his daughter visits.
 
-Notice: sometimes a few simple sentences spoken with emotion are enough; a long explanation does not replace them.
+Sometimes a few simple sentences spoken with feeling are enough; a long explanation does not replace them.
 
 [kérdés] What is the short sentence you would say if you simply wanted to show that you are sorry?
 
@@ -163,13 +159,11 @@ In the end Nóra writes this to her:
 > "I know. I didn't write this: I'm sorry I disappointed you."
 > "Thanks. That's all it took."
 
-A few days later they book a new date. Nóra says that instead of a longer explanation, this sentence helped.
+A few days later they book a new date.
 
-Notice: Nóra put into words what was missing, and with that gave the other person guidance.
+Nóra said what was missing, and in doing so gave the other person guidance.
 
 [kérdés] Could you say what is missing from an apology when you don't find it credible?
-
-**What do the three stories show together?** Eszter asked for the emotional sign, Lajos was able to give it with few words, Nóra named what was missing. Everywhere, what helped was that it was said, not how big the emotion was.
 
 ## Communication examples
 
@@ -219,7 +213,7 @@ Tell someone close what sign you would expect in an apology, and ask what they c
 
 ## When is it worth asking for help?
 
-If one or another missing or empty apology brings back months of anger, distrust or the same argument, it is worth talking it over with a professional. The same is true if after spectacular shakenness the same hurt is repeated, or if there is threat, control or violence in the relationship. A psychologist, psychotherapist or couples therapist may come into question. In immediate danger call 112; if you only want to talk to someone, the 116-123 Emotional First Aid line (Hungary) takes calls around the clock. If you are outside Hungary, call your local emergency number (112 in the EU).
+If one or two missing or empty apologies bring back anger, distrust or the same argument that lasts for months, it is worth talking it through with a professional. The same applies if the same hurt is repeated after a dramatic show of remorse. If, however, there is threat, control or violence in the relationship, do not begin with a joint conversation: with violence and coercive control, couple therapy can be risky. In such a situation an individual professional who understands abuse (a psychologist, a psychotherapist) or a victim-support service can help, and they can also plan your safety with you. In immediate danger call 112; if you only want to talk to someone, the 116-123 Emotional First Aid line takes calls around the clock. In other cases a psychologist, psychotherapist or couple therapist may be considered.
 
 ## Literature and limitations {d}
 

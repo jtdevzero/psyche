@@ -19,13 +19,15 @@ All four items are about the experience of coercion and pressure, not about how 
 
 It matters that the scale does not tell you whether you are actually being forced. The experience can be accurate, but it can also be distorted: someone who carries old expectations inside can feel coerced even when the people around them let go of those expectations long ago. We do not examine who is right.
 
-Four statements are few: a single dense week can raise the average. The three bands (below 2.5, 2.5–3.4, 3.5 and above) are our own convention; no published value stands behind them. I did not find a validation of the Hungarian version.
+Four statements are few: a single dense week can raise the average. The three bands (below 2.5, 2.5–3.49, 3.5 and above) are our own convention; no published value stands behind them. I did not find a validation of the Hungarian version. The original scale was described by Chen and colleagues (2015) using data from four cultures; we could not open the text of that paper, so we do not quote its details, and "validated" refers only to the original version, not to the local translation.
+
+[példa] The four items in the local translation: "I feel I have to do most of the things I do." · "I feel forced to do many things I would not choose by myself." · "I feel pressure to do too many things." · "My daily life feels like a chain of duties." Satisfaction (AS) is measured by four other items and is a separate scale. Read the two separately: both AS and AF can be high, for example if you can shape your work freely but still feel pressure under the weight of what you have taken on. One value does not override the other.
 
 ## How it works {d}
 
-The loop may feel familiar. Something becomes a duty because an external rule, reward, shame or fear drives it, and the question is no longer what you want. The activity is not necessarily harder, yet it is harder to bear. Even switching off often becomes mandatory ("I have to rest"), so even a break starts to look like a task.
+[modell] The loop may feel familiar. Something becomes a duty because an external rule, reward, shame or fear drives it, and the question is no longer what you want. The activity is not necessarily harder, yet it is harder to bear. Even switching off often becomes mandatory ("I have to rest"), so even a break starts to look like a task.
 
-The response can take several forms: obedience (you do it, but you are dissatisfied inside), rebellion (you resist on purpose), or blurring (you put it off and lose the thread). Each has its own cost, and each can grow into a cycle where even the resistance feels like coercion.
+[magyarázat] The response can take several forms: obedience (you do it, but you are dissatisfied inside), rebellion (you resist on purpose), or blurring (you put it off and lose the thread). Each has its own cost, and each can grow into a cycle where even the resistance feels like coercion.
 
 [kutatás] Pietrek and colleagues (2022) compared 115 depressed and 201 non-depressed adults on basic needs. The depressed participants described more frustration and less satisfaction in all three areas. For relatedness and competence, the difference was larger on the frustration side; the summary does not say anything separate about autonomy.
 
@@ -40,6 +42,8 @@ The response can take several forms: obedience (you do it, but you are dissatisf
 The questionnaire cannot tell why this pressure is strong or weak in your case. What follows are possibilities, and none of them is claimed as certain.
 
 [modell] One route is a strict or controlling environment: where there were many rules, little explanation, and mistakes were punished, it can easily develop that every request feels like an order. This may have been at home, at school, at the gym, or later at work.
+
+[kutatás] The meta-analysis by Slemp and colleagues (2024) included 4,561 effect sizes: in environments where others supported the three basic needs, satisfaction was strongly higher and frustration strongly lower. This is an association; it does not tell you what shaped the pressure in your case.
 
 [modell] The second is an internalized expectation: the external rule becomes an inner one ("I should", "I can't allow myself"), and even if the person who imposed it disappears, the pressure stays.
 
@@ -83,13 +87,15 @@ Escape can also turn into a loop: if resistance or procrastination keeps repeati
 
 ## Strengths and blind spots
 
-*Strengths of a high score.* You notice the pressure placed on you quickly, and this can uncover boundaries. You are often a reliable, conscientious person.
+[magyarázat] What follows are hypotheses; the scale does not measure them, so compare them with your own experience.
+
+*Strengths of a high score.* You notice the pressure placed on you quickly, and this can help you set boundaries.
 
 *Blind spots of a high score.* Tension can generalize: you may take situations for coercion that are not. And resistance sometimes works against your own interests.
 
 *Strengths of a low score.* You handle expectations flexibly, and tasks do not weigh on you.
 
-*Blind spots of a low score.* You may notice a slowly accumulating burden late, or you may judge yourself by a strict standard.
+*Blind spots of a low score.* You may notice a slowly accumulating burden late, or you may judge yourself harshly and admit less pressure than you actually feel.
 
 ## Telling it apart
 
@@ -173,7 +179,7 @@ What to watch for: with Ilona it is not the way of seeing things that needs to c
 
 ## Exercises
 
-Four standalone experiments. If they bring up strong tension or a feeling of being overwhelmed, stop and turn to someone.
+Five standalone experiments. If they bring up strong tension or a feeling of being overwhelmed, stop and turn to someone.
 
 ### 1. "Have to" journal
 
@@ -206,6 +212,14 @@ For one task, answer: "I do it because...". If the reason is yours, mark it.
 Keep one hour that is not obligatory for anything.
 
 *Be careful:* if this becomes a duty too, notice it.
+
+### 5. Choosing from duty
+
+*Purpose:* finding the meaning of a duty that remains. *Time:* one week, two minutes a day.
+
+Choose a duty you cannot drop and write down which value stands behind it (for example care, reliability, safety). Rephrase: "I do this because it matters to me that..." Then ask: what can I do of this in my own way, rhythm or order?
+
+*Be careful:* if you find no value behind it, that is information too; do not force a meaning onto it.
 
 ## When is it worth seeking help?
 

@@ -11,8 +11,6 @@ title: Depersonalization and derealization
 
 [magyarázat] Brief, passing estrangement happens to many people when they are tired or tense. The score shows the frequency, not what is behind it, and it does not mean a diagnosis.
 
-If this happens now and then, it is mostly passing, and it goes away as physical tiredness or tension eases.
-
 [kérdés] In which situation does the world come apart most from your sense of reality?
 
 ## What the scale measures, and what it does not {d}
@@ -20,6 +18,8 @@ If this happens now and then, it is mostly passing, and it goes away as physical
 The platform assigns items 7, 11, 12, 13, 22 and 27 here. They ask whether you watch yourself from outside your body, whether you look like a stranger in the mirror, whether the world seems unreal, whether your body does not feel like your own, whether you do things you do not understand, as if you were someone else, and whether you hear instructing or commenting voices in your head. You mark in steps of ten, between 0 and 100%, and the subscale is the average of these.
 
 This is not a diagnostic instrument. I found no Hungarian validation, and the limits of 15 and 30 are this site's own grouping, not published clinical values. I deliberately give no taxon or clinical threshold.
+
+An important point that is easy to misread: in the literature, a value around 30 on the DES is a screening limit for the mean of the full 28-item scale. Here, however, we have a subscale of six items, whose limits of 15 and 30 are only this page's own reading aid. The two 30s do not mean the same thing, and a subscale score cannot be compared with the screening limit of the full scale.
 
 The subscale cannot tell apart a one-off estrangement caused by anxiety from a long-lasting, disturbing state, and the last item, about voices, does not always indicate dissociation. Only a personal examination can decide that.
 
@@ -31,7 +31,7 @@ The subscale cannot tell apart a one-off estrangement caused by anxiety from a l
 
 [kutatás] In a Spanish study (Perona-Garcelán et al., 2014), the capacity for mindful presence went together with lower depersonalization, and burdensome childhood experiences with higher. This is a group average, not an individual explanation.
 
-[magyarázat] So the mechanism is not a single cause but a chain: tension, estrangement, terror of the estrangement, more tension.
+[modell] So the mechanism is not a single cause but a chain: tension, estrangement, terror of the estrangement, more tension.
 
 ## Where it may come from {d}
 
@@ -200,7 +200,17 @@ Each time, note what came before: sleep, food, substances, stress, place.
 
 When the feeling comes, say to yourself: "This is estrangement. It will pass."
 
-*Be careful:* do not fight it, because that strengthens it.
+[modell] According to the theory, struggling with it and constantly watching and checking can intensify the experience; this is not proven, but naming it may be calmer than fighting it.
+
+*Be careful:* if the feeling persists or even saying the name does not ease it, do not stay alone with it.
+
+### 5. Five-four-three-two-one
+
+*What it can give:* bringing attention back to the present. *For how long:* two weeks, one or two tries a day.
+
+Name five things you see, four things you feel (for example your clothes on your skin or the ground under your feet), three you hear, two you can smell, and one you can taste. If you cannot find a taste, a slow sip of water is enough. There is no need to hurry, and it does not matter if you do not manage all of them.
+
+*Be careful:* if focusing on bodily sensations strengthens the fear, or difficult memories surface, shorten the time, look out of the window or name objects of the outside world (not body sensations), and with a history of trauma practise it with a professional.
 
 ## When is it worth asking for help?
 

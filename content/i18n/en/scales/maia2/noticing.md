@@ -15,7 +15,7 @@ title: Noticing (bodily sensations)
 
 Four self-report statements belong here: noticing where tension is, noticing discomfort, noticing comfortable body parts, and following changes in breathing. It asks about your habitual functioning over the recent period, not a momentary state.
 
-[kutatás] The MAIA-2 is an eight-scale, 37-item self-report questionnaire that Mehling and colleagues evaluated on 1090 museum visitors in London, and whose eight-factor structure was confirmed (Mehling et al., 2018). This is the international instrument; the Hungarian text used here is a local translation, and I did not find a validation of the Hungarian version.
+[kutatás] The MAIA-2 is an eight-scale, 37-item self-report questionnaire that Mehling and colleagues evaluated on 1090 museum visitors in London, and whose eight-factor structure was confirmed (Mehling et al., 2018). This is the international instrument; the Hungarian text used here is a local translation, and the Hungarian version is not validated.
 
 What Noticing measures is the frequency of sensing, as you see yourself. It does not measure accuracy: someone who thinks they notice every signal may be wrong, and so may someone who thinks they notice few. Garfinkel and colleagues separated the actual accuracy of heartbeat perception from confidence in perceiving, and these do not coincide (Garfinkel et al., 2015). The scale does not indicate illness, emotional disorder or attention deficit, and does not replace a medical examination.
 
@@ -41,7 +41,7 @@ How well you hear your body today can be fed from several sources, and the four 
 
 Behind noticing lies the need for inner orientation: you would like to know where you stand. If this is weak, your body can only speak with louder signals. If it is strong but without calm beside it, attention can easily become too much.
 
-A common contradiction: "I would like to feel myself" and "I don't have time for what I will feel". Someone who takes on a lot often stays away from their body unconsciously because the signals would demand something.
+A common contradiction: "I would like to feel myself" and "I don't have time for what I will feel". [modell] Someone who takes on a lot may keep their distance from their body because the signals would demand a pause or a change. This is a possible explanation, not a fact.
 
 ## Typical automatic thoughts
 
@@ -53,7 +53,7 @@ A common contradiction: "I would like to feel myself" and "I don't have time for
 
 ## Triggering situations and maintaining loops
 
-Noticing gets worse with long screen time, before a deadline, with lack of sleep, on call, in an argument, and anywhere external stimuli are strong. A maintaining loop: you perceive few signals, so exhaustion shows up late, the signal that comes late is stronger and therefore more frightening, and so you are even less willing to look. In the other direction: you perceive many signals, so you become anxious, the anxiety produces further signals, and attention stays on your body all the time.
+[magyarázat] Noticing can get worse with long screen time, before a deadline, with lack of sleep, on call, in an argument, and anywhere external stimuli are strong. A maintaining loop: you perceive few signals, so exhaustion shows up late, the signal that comes late is stronger and therefore more frightening, and so you are even less willing to look. In the other direction: you perceive many signals, so you become anxious, the anxiety produces further signals, and attention stays on your body all the time.
 
 ## Areas of life
 
@@ -69,9 +69,11 @@ Noticing gets worse with long screen time, before a deadline, with lack of sleep
 
 ## Low, medium and high score {d}
 
-The band limits are local agreements to ease reading; they are not published clinical cut-offs, and there is no norm data for the Hungarian version.
+The band limits are meant to ease reading; they are not published clinical cut-offs, and there is no norm data for the Hungarian version.
 
-**Low (below 2.0).** You rarely notice bodily signals, or rarely think about them. There may be few of them, or your attention may be elsewhere. **Medium (2.0–3.5).** You notice them from time to time, mainly with a stronger signal or in a quiet moment. **High (above 3.5).** You often follow bodily signals. This is an advantage if it does not go together with worry; if it does, look at the Not-Worrying result.
+The app uses five bands for this subscale (between 0–1, 1–2, 2–3, 3–4, 4–5), and the chapter follows them.
+
+**Low (below 1).** Bodily signals reach you only when they are already very strong. There can be several reasons, for example lasting overwork; it is not a flaw, and often an adaptation. **Reduced (1 to below 2).** Sometimes you notice, sometimes it slips by; the "I notice too late that I am tired or hungry" pattern is typical. **Medium (2 to below 3).** You feel the main signals, finer nuances may slip by. **Good (3 to below 4).** Active bodily attention: you quickly notice early signs of energy, tension and emotion. **High (4–5).** You often follow bodily signals. This is an advantage if it does not go together with worry; if it does, look at the Not-Worrying result.
 
 If the average of the subscale is low but you have regular bodily complaints, it is not the questionnaire but the medical examination that decides.
 
@@ -87,7 +89,7 @@ According to Dóra, everything is fine with her body until the headache arrives.
 > "When did you last check where your shoulder stands?"
 > "Never. It doesn't even occur to me."
 
-[példa] Dóra sets two beeps on her watch, and at those times she checks with closed eyes: where it tightens, where it lets go. After a month the headaches are rarer.
+[példa] Dóra sets two beeps on her watch, and at those times she checks with closed eyes: where it tightens, where it lets go. After a month Dóra feels that the headaches are rarer; whether the practice caused this, or less screen time also played a part, cannot be known.
 
 [kérdés] At what time of day would it be easiest to set up such a three-second "body check"?
 
@@ -105,7 +107,7 @@ Imre goes to the family doctor, who sends him to an orthopaedist. Here noticing 
 
 ### Eszter, 34, primary school teacher
 
-Eszter hardly escapes bodily signals: her heartbeat, stomach and throat all appear in her awareness.
+Eszter can hardly disregard bodily signals: her heartbeat, stomach and throat all appear in her awareness.
 
 > "It's as if an inner loudspeaker is always on."
 > "And what do you think at such times?"
@@ -127,6 +129,8 @@ Eszter hardly escapes bodily signals: her heartbeat, stomach and throat all appe
 ## Exercises
 
 These are small experiments, not therapy. If one of them unsettles you more than it calms you, put it down.
+
+**An important caution.** Attention to the body does not calm everyone. If you have lived through trauma, have panic attacks, strong anxiety or an eating disorder, attending to inner bodily signals can intensify unease, rumination about body image or memories. In that case choose a shorter version directed at an external point: notice where your soles touch the floor, or name five objects in the room, and only then, if it feels right, return to your body for a second or two. If even that feels bad, stop and talk to a professional before continuing.
 
 ### 1. Three body checks
 

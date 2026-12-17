@@ -65,11 +65,13 @@ The feeling of loneliness typically grows during transitions: a new place, a new
 
 **Sleep.** In older adults, loneliness and poor sleep quality go together (Deng et al. 2023, OR = 1.75); this is also discussed in the sleep chapter.
 
+**Online and digital contact.** Contact held through a screen is real support for many people, but how you use it matters. In the meta-analysis of Feng and colleagues (2026), covering 59 studies of adolescents and young adults, problematic social media use showed a moderate, consistent association with loneliness (r = 0.29), while time spent on social media showed only a small one (r = 0.07). These are associations, not causes: a lonelier person may also turn more to the screen. If digital contact helps you arrange a meeting or reach a distant person, it is useful; if it replaces everything, it is worth asking what you are missing.
+
 ## Strengths and blind spots
 
-*Strength.* Someone who knows they are lonely has already taken the first step: they sense that they long for connection. The monthly measurement also shows if the number falls back after a good period, and leaves a trace of what helped.
+[magyarázat] *Strength.* Someone who knows they are lonely has already taken the first step: they sense that they long for connection. The monthly measurement also shows if the number falls back after a good period, and leaves a trace of what helped.
 
-*Blind spot.* Three questions do not show the type of loneliness (intimate, friendship, community), and someone who is ashamed may answer more mildly.
+[magyarázat] *Blind spot.* Three questions do not show the type of loneliness (intimate, friendship, community), and someone who is ashamed may answer more mildly.
 
 ## Telling it apart
 
@@ -90,6 +92,8 @@ The sections below serve only orientation; behind them there is neither a profes
 **Medium (5-6).** The feeling of lacking something or being left out appears sometimes. Here the direction of change matters: one bad month is not yet a lasting state.
 
 **High (7-9).** The feeling of loneliness is frequent. This is not an illness, but if it stays high in the coming months, or comes with low mood, it is worth telling someone, and also talking to a professional.
+
+**Reading the monthly change.** On the 3–9 scale a single answer moves the score by 1 point, so a one-point move in a month may still be the mood of the week or the occasion. It deserves more attention if the value moves in the same direction over two or three consecutive months, or if it changes by at least 2–3 points from one month to the next. Read it from your own measurements rather than comparing it with other people's numbers. This is a local rule of thumb, not a published threshold; how the months develop says more than a single number.
 
 ## Cases
 

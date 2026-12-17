@@ -13,11 +13,15 @@ title: Attachment anxiety by relationship (ECR-RS)
 
 [kérdés] In which relationship do you feel the most uncertainty about whether you matter to the other person?
 
+The statements ask about four relationships, but not everyone has all four. Perhaps you did not know your father, someone has died, or you currently have no partner. In that case the questionnaire asks you to think of the person who comes closest to that role (for example a foster parent, grandparent, teacher or former partner). This is a good solution, but the result has to be read differently: if someone else stands in for a missing relationship, the score is about that person, not about the one who is not there. That is why in such cases the breakdown by relationship says more than the overall mean, and it is worth reading it separately.
+
 ## What the scale measures, and what it does not {d}
 
-The questionnaire is the 2011 work of Fraley, Heffernan, Vicary and Brumbaugh. Their aim was to measure attachment anxiety and avoidance in several relationships at once, because, in the researchers' view, people may form different internal models in different relationships. Based on data from more than 21,000 online respondents, the authors found the scores reliable and the structure similar to that of other instruments.
+The questionnaire is the 2011 work of Fraley, Heffernan, Vicary and Brumbaugh. Their aim was to measure attachment anxiety and avoidance in several relationships at once, because, in the researchers' view, people may form different internal models in different relationships.
 
-In a second study (N = 388), relationship-specific measures generally predicted within-person and between-person outcomes better than general attachment measures, while the more general measures predicted personality traits better. They also reported that differences between models, taken on their own and independent of the average level of security, were not related to psychological outcomes.
+[kutatás] Based on data from more than 21,000 online respondents, the authors found the scores reliable and the structure similar to that of other instruments.
+
+[kutatás] In a second study (N = 388), relationship-specific measures generally predicted within-person and between-person outcomes better than general attachment measures, while the more general measures predicted personality traits better. They also reported that differences between models, taken on their own and independent of the average level of security, were not related to psychological outcomes.
 
 The anxiety scale captures the dread of losing closeness and of rejection. It does not measure the amount of love, does not rate your relationships, and does not judge the other person; there is no diagnosis behind it. The items are local translations, and I found no Hungarian validation for this instrument (the Hungarian version of the ECR-R is a different questionnaire). We give no band limits, because we used no published cutoff.
 
@@ -27,7 +31,9 @@ The anxiety scale captures the dread of losing closeness and of rejection. It do
 
 [kutatás] According to Mikulincer and Shaver's summary, insecure attachment is a significant factor in psychological disorders, and strengthening security can support recovery. Feddern Donbaek and Elklit examined the ECR-RS among 15-18 year-old adolescents (n = 1999) in the mother-father and best-friend relationships, and found two correlated factors, anxiety and avoidance.
 
-[magyarázat] The research is at group level. About you it can only be said that the questionnaire records how you experience certain relationships today, not that it was always so, or will stay so.
+[kutatás] Fraley, Waller and Brennan (2000) analyzed four common attachment questionnaires in a sample of 1,085 people and concluded that the usual scoring (averaging or summing items) can lead to erroneous inferences, for example about the stability of attachment security. According to the review by Simpson and Rholes (2017), anxious and avoidant attachment go with different patterns of emotion regulation in threatening or stressful situations.
+
+[magyarázat] So the mean should be read with caution: the score is an indication, not a measuring tape. The research is at group level. About you it can only be said that the questionnaire records how you experience certain relationships today, not that it was always so, or will stay so.
 
 ## Where it may come from {d}
 
@@ -98,7 +104,7 @@ The maintaining loop: a signal, worry, reassurance-seeking, brief calm, then the
 
 ## Low, medium and high scores {d}
 
-We give no cut values. The mean lies between 1 and 7; what follows is only illustration.
+We give no cut values. The mean lies between 1 and 7; the three descriptions below are illustration, not bands: there is no number above or below which your mean would be "lower", "medium" or "higher".
 
 **Lower mean.** Across the four relationships you worry little that the other will leave or not care about you. This generally reflects security, but it can also mean suppressed worry.
 
@@ -106,7 +112,12 @@ We give no cut values. The mean lies between 1 and 7; what follows is only illus
 
 **Higher mean.** Fear of abandonment or indifference often appears in your relationships. If this is a burden, it is worth talking to a professional.
 
-The breakdown by relationship can help a lot: behind the mean there may be a single relationship. You see the breakdown in the header of the result; this chapter does not evaluate it separately.
+The breakdown by relationship can help a lot: behind the mean there may be a single relationship. You see the breakdown in the header of the result; this chapter does not evaluate it separately. Some common patterns, and what they say and do not say:
+
+- *High in all four relationships.* The worry is not tied to one person but to relationships in general. This does not mean something is wrong with you; rather, it is worth looking at the shared pattern.
+- *High in only one relationship.* Something in that one relationship creates uncertainty at the moment: the other person's behavior, the situation or your shared history. That relationship calls for a concrete conversation, not for self-examination.
+- *High in the partner relationship, low in the others.* A common pattern: the higher stakes with a partner can amplify the fear. The result does not say whether the partner is reliable, only how much uncertainty you experience.
+- *High in none.* It may be security, but the fear may also stay hidden (see the section on strengths and blind spots).
 
 ## Cases
 

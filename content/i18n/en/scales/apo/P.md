@@ -23,7 +23,7 @@ The idea comes from Chapman and Thomas's book, but this version is a self-reflec
 
 ## How it works {d}
 
-The logic of the remorse language is based on time. If the hurt was part of a recurring pattern, a spoken "I'm sorry" is not enough: the person who was hurt watches what happens in the following weeks. Many people never put a name to this watching; they only notice that trust slowly returns or fails to.
+[modell] The logic of the remorse language may be based on time. If the hurt was part of a recurring pattern, a spoken "I'm sorry" is not enough: the person who was hurt watches what happens in the following weeks. Many people never put a name to this watching; they only notice that trust slowly returns or fails to.
 
 The cycle you can imagine in connection with the model: hurt, apology, hope, then either repetition or change. If repetition comes, the next apology already meets suspicion, and more has to be done to earn it. If change comes, time itself becomes the evidence. Someone who speaks this language often wants to hear a concrete plan ("what will I do differently?") and has difficulty accepting a general promise.
 

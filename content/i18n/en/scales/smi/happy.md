@@ -2,7 +2,6 @@
 id: smi.happy
 title: Happy Child
 ---
-
 ## In brief {r}
 
 [példa] It is a rainy afternoon, and there is an enormous puddle in front of the bus stop. At six years old you would have jumped right in, with both feet, loudly. Now you step around it, but for a moment you smile, and something in you stirs that would love to jump. Then the bus pulls up, and the moment passes.
@@ -17,7 +16,7 @@ title: Happy Child
 
 The local version of the SMI looks at thirteen modes, with sixty-five statements in total. For the Happy Child, you rated five statements: that you feel happy, that you feel playful and spontaneous, that you enjoy even the small things, that you feel safe in the world, and that you are curious about life. For each statement you could choose from six steps between "never" and "always", and the result is the average of the five answers. Because there are only five items, shifting a single answer by one step moves the average by 0.2, so the decimals carry no meaning.
 
-The original authors, Lobbestael and colleagues, tested the 118-item short Schema Mode Inventory on a mixed sample of 863 people: they found fourteen factors, the internal reliability of the subscales ranged from 0.79 to 0.96, and construct validity was moderate. These figures refer to that long version. Your questionnaire is the five-item extract, translated locally, for which there are no norm data and no reliability figures, and the Hungarian wording of the statements has not been checked in an independent study. The measurement of positive modes is also less settled in the literature: according to the 2026 exploratory review of positive concepts in schema therapy (van Donzel and colleagues, 47 publications), these are most often measured with the SMI and the Young Positive Schema Questionnaire, while empirical evidence for positive schema therapy interventions is still lacking.
+The mode model and the original Schema Mode Inventory are linked to Young, Arntz and Atkinson (2007); the 118-item short form was studied by Lobbestael and colleagues (2010) in a sample of 863 people including non-patient and patient groups: they found fourteen factors, the internal reliability of the subscales was between 0.79 and 0.96, and construct validity was moderate. This data concerns the long version. Your questionnaire consists of five statements worded by the platform that follow the content of the Happy Child mode; which original SMI item each corresponds to has not been checked, so we do not regard it as a translation of the original scale. There is no norm data or reliability index for it. The measurement of positive modes is also less developed in the literature: according to a 2026 scoping review of positive concepts in schema therapy (van Donzel and colleagues, 47 publications), these are most often measured with the SMI and the Young Positive Schema Questionnaire, while empirical evidence for positive schema therapy interventions is still lacking.
 
 This result is not a measure of your happiness in the sense that life satisfaction or well-being questionnaires measure it. Four items cover mood, playfulness and openness, whereas "I feel safe in the world" is more about how you relate to your surroundings, and in the average the two get blended together. The average does not tell you what causes a high or low level, and it does not tell you what happened in your childhood. It does not indicate whether you are "okay", and it does not replace any assessment of mood or anxiety.
 
@@ -27,11 +26,11 @@ This result is not a measure of your happiness in the sense that life satisfacti
 
 Put more simply: a sense of safety gives play room, play creates connection and joy, and joy in turn increases the sense of safety. The cycle is rarely continuous, and a reproachful thought or a minor failure can break it.
 
-[kutatás] According to Fredrickson's theory, positive emotions broaden the range of thoughts and actions available to you in the moment, and in this way, over time, they build lasting resources: physical, intellectual, social and psychological ones. According to the author's 2001 paper, there was preliminary empirical evidence for this, but many questions remained open. The 2010 review by Garland and colleagues adds that positive emotions can strengthen coping, and that mindfulness and loving-kindness meditation can be two ways of evoking such emotions.
+[kutatás] According to Fredrickson's theory, positive emotions broaden your momentary range of thoughts and actions, and thereby build lasting resources over time: physical, intellectual, social and spiritual ones. According to Garland et al. (2010), positive emotions can strengthen coping.
 
 [kutatás] On playfulness, in the exploratory study by Farley and colleagues with 175 Australian adults, playfulness showed the strongest positive association with positive emotions, with absorption in others and in activities, with relationships, with a sense of meaning and with overall well-being. Carey and colleagues, studying 345 young Australian adults, found that playful movement is associated with more positive and fewer negative emotions, through greater enjoyment and better emotion regulation ability. They found no association, however, with self-esteem or with movement-related self-efficacy.
 
-[magyarázat] Both studies are one-time questionnaire cross-sections, so it cannot be decided whether playfulness increases well-being or whether people who feel better play more. Probably both are true. They do suggest, though, that play is not a luxury: it can also be part of emotion regulation. In Yakın and Arntz's qualitative study, with ten participants characterized by a relatively strong Healthy Adult mode, the child modes filled the adult part with spontaneity and happiness, and the adult gave them protection and care. This back-and-forth may be the most important idea about how the mode works.
+[magyarázat] Both studies are one-off questionnaire cross-sections, so it cannot be decided whether playfulness raises well-being or those who feel better play more. Probably both are true. They suggest that play is not a luxury: it may also be part of emotion regulation. The two-way effect is a possible thought about how the mode works, but it cannot be generalised from a qualitative sample of ten.
 
 ## Where it can come from, and how it can grow {d}
 
@@ -43,7 +42,7 @@ What lies behind your number, the scale cannot tell you. Several pathways are co
 
 The opposite can also be true. Play can be missing from a very loving home, where care meant work, achievement and duty. For someone else, imagination and play offered refuge alongside a hard childhood, and they kept this ability into adulthood. This is why a low value does not mean damage, and a high one does not prove that everything was good.
 
-The present is part of what strengthens the mode, too. A burnt-out year, a move, a loss or an overly packed period can fade it, while a supportive relationship, rest and a fresh start can bring it back. It does not always take a big change, either: playfulness often returns in small doses.
+The present matters too: a burnt-out year, a move or grief can dim it, and a supportive relationship and rest can bring it back. Playfulness often returns in small doses.
 
 ## Unmet needs and inner conflict
 
@@ -108,7 +107,11 @@ The coping styles can look like this here. Surrender: you play only if the other
 
 **Vulnerable Child.** The two modes are not opposites: the same person can experience both within a single day, and a high Happy Child score does not rule out a high Vulnerable Child score.
 
-**Life satisfaction and well-being.** The WHO-5 or a life satisfaction scale measures a different construct, and their scores cannot be compared with this average.
+**Life satisfaction and well-being.** The WHO-5 (who5.total) or the life satisfaction scale (swls.total) measure a different construct, and their scores cannot be compared with this average. A high Happy Child average may go along with good well-being, but this is not a rule: well-being and the mode ask different questions.
+
+**Related strengths.** Three strengths of the VIA profile are close to the mode: zest (via.zest) means energy and getting started, curiosity (via.curiosity) turning toward the new, humor (via.humor) the playful voice. They measure at the level of character traits, while the Happy Child is a momentary inner state; read together they can show whether playfulness is part of your nature or is rather tied to a given situation. Whether the two are linked in you cannot be stated from the numbers.
+
+**Happy Child and Healthy Adult.** The Healthy Adult mode (smi.healthy) provides protection, boundaries and care, the Happy Child provides play and spontaneity. In the ten-participant interview study of Yakın and Arntz (2023), the child modes filled the adult part with spontaneity and happiness, and the adult gave them protection. If the Happy Child is high but the Healthy Adult is low, play can easily turn into risk or procrastination; if the reverse, there may be little cheer beside responsible functioning. This is a reading aid, not a measured relationship.
 
 **Unusually elevated mood.** If for weeks you have unusually high energy, hardly need any sleep, and are marked by racing thoughts and risky decisions, this is no longer about the Happy Child mode. The questionnaire knows nothing about this, and in such a case it is worth talking to a doctor.
 
@@ -122,7 +125,7 @@ The band limits (2, 3, 4 and 5) were set by the interface itself, with no popula
 
 **High and very high (above 4).** You often experience joy, playfulness and curiosity. By itself this is no guarantee that everything else is fine, and it is not a mandatory state either. It is worth examining whether, alongside the cheerfulness, there is still room for difficult feelings too.
 
-The pattern of the five items also tells you a lot. Someone who marked high on most items but low on feeling safe may be playful and still stay on guard. Someone who is high on safety but low on playfulness may have joy that shows up not on the surface but more quietly. These are only guesses, which your own experience can confirm or refute.
+The pattern of the five items also matters. If you marked high on most items but low on the sense of safety, you may be playful while keeping watch; it is worth looking at that item separately, and if the lack of safety weighs on you in everyday life, to talk about it with a professional. If your answer is high on safety but low on playfulness, joy may appear more quietly. These are guesses.
 
 ## Cases
 
@@ -240,7 +243,7 @@ If playfulness rarely comes, there is nothing wrong with that. Seeking a profess
 
 ## Literature and limitations {d}
 
-[kutatás] I checked every cited publication on PubMed and read its abstract. The instrument underlying the scale was presented by Lobbestael et al. (2010). Positive schema therapy concepts and the role of child modes are discussed by van Donzel et al. (2026), Yakın and Arntz (2023), and Videler et al. (2020). On playfulness and well-being: Farley et al. (2021), Carey et al. (2026). On the role of positive emotions: Fredrickson (2001), Garland et al. (2010). On interventions: Chen et al. (2026), Bolier et al. (2013). On curiosity: Kashdan et al. (2009), Lydon-Staley et al. (2020). Most of them are cross-sectional or group-level, so they do not settle the direction of causes.
+[kutatás] The PubMed identifiers and abstracts of the cited publications were checked; the content of the web page that serves as the source of the mode descriptions (Schema Therapy Institute) is unverified. The short SMI: Lobbestael et al. (2010). Positive concepts and child modes: van Donzel et al. (2026), Yakın and Arntz (2023), Videler et al. (2020). Playfulness: Farley et al. (2021), Carey et al. (2026). Positive emotions: Fredrickson (2001), Garland et al. (2010). Interventions: Chen et al. (2026), Bolier et al. (2013). Curiosity: Kashdan et al. (2009), Lydon-Staley et al. (2020). Most are cross-sectional or group-level and do not decide the direction of causes.
 
 [magyarázat] The meta-analysis by Bolier and colleagues, based on 39 studies and 6,139 participants, found a small effect for positive psychology interventions (0.34 for subjective well-being, 0.23 for depression), and also noted signs of publication bias. This warns that practicing joy can be a useful complement, but not a miracle cure.
 

@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Egy hétfő reggel a pulton találsz egy szál virágot a kedvenc bögrédben, vagy az az édesség vár, amit egyszer, mellékesen említettél. Van, akit ez azonnal meghat, mert látja benne, hogy valaki megjegyezte őt. Másnak egy tárgy csak tárgy, és egy ölelés többet mondana.
 
-[modell] Az ajándék a modellben a szeretet megfogható jele. Az üzenet nem az ár, hanem az, hogy valaki rád gondolt, és ebből tett is valamit. A helyi kérdőívben az ajándékról, meglepetésről vagy apró figyelmességről szóló állításokat számoljuk: 0 és 12 közötti szám jön ki.
+[modell] A kérdőív mögötti szeretetnyelv-modellt Gary Chapman népszerű kapcsolati önsegítő könyve tette ismertté, nem tudományos kutatásból született keret. Az ajándék ebben a modellben a szeretet megfogható jele. Az üzenet nem az ár, hanem az, hogy valaki rád gondolt, és ebből tett is valamit. A helyi kérdőívben az ajándékról, meglepetésről vagy apró figyelmességről szóló állításokat számoljuk: 0 és 12 közötti szám jön ki.
 
 [magyarázat] A modellnek kevés empirikus támasza van, és ennek a nyelvnek külön vizsgálatát nem találtam. A kérdőív nem validált, nem azt mondja meg, mennyire vagy anyagias, hanem hogy a lehetőségek közül mennyire vonzott a kézzelfogható jel.
 
@@ -24,9 +24,9 @@ updated: 2026-12-15
 
 A kérdőív harminc kényszerválasztásos párból áll. Az ajándékhoz tizenkét állítás tartozik: meglepetés, hozott apróság, születésnapi vagy évfordulós ajándék, virág, kártya, a „gondoltál rám” érzése és a gondosan kiválasztott tárgy hosszú megőrzése. A pontszám 0 és 12 között mozog, az öt nyelvé együtt 30.
 
-Fontos tudni, hogy a skála az ajándék jelentéséről kérdez, az értékéről nem. Egyetlen tétel sem mérné, mennyi pénzt költene a társad. A tárgyakhoz fűződő viszonyodról, gyűjtési hajlamodról vagy anyagi helyzetedről sem mond semmit.
+Fontos tudni, hogy a skála az ajándék jelentéséről kérdez, az értékéről nem. Egyetlen tétel sem méri, mennyi pénzt költ a társad. A tárgyakhoz fűződő viszonyodról, gyűjtési hajlamodról vagy anyagi helyzetedről sem mond semmit.
 
-Egy alacsony eredményből nem következik, hogy az ajándék nem esik jól: a nyelvek a kényszerválasztás miatt egymás rovására erősödnek. A három tartomány a felület saját ötlete, magyar validálási adat nincs hozzá.
+Egy alacsony eredményből nem következik, hogy az ajándék nem esik jól: a nyelvek a kényszerválasztás miatt egymás rovására erősödnek. Mivel a harminc pontot el kell osztani az öt nyelv között (ipsatív pontozás), az öt szám összefügg: ha az egyik nő, valamelyik másik csökken. Ezért ne olvasd őket egymástól függetlenül; inkább azt nézd, melyik áll a másikhoz képest előrébb. A három tartomány a felület saját ötlete, magyar validálási adat nincs hozzá.
 
 ## Hogyan működik {d}
 
@@ -36,7 +36,7 @@ A modell szerint az ajándék szimbólum: azt mutatja, hogy a másik elmozdult a
 
 [magyarázat] Az ajándékok esetében ez különösen gyakorlati lehet: az, hogy te ajándékozod-e meg gyakran a társad, nem jelenti, hogy ő is ezt szeretné. Érdemes megkérdezni, nem találgatni.
 
-[kutatás] A 2025-ös, 696 fős felmérésben (Flicker és Sancier-Barbosa) a fő nyelven kapott gesztusok nem magyarázták jobban az elégedettséget, mint a többiek. Ugyanakkor Mostova és munkatársai 100 párja közül azok voltak elégedettebbek, akik úgy szerettek, ahogy a társuk kívánta (2022).
+[kutatás] Chapman elmélete szerint a kapcsolati boldogság kulcsa a társ elsődleges szeretetnyelvének „beszélése”. A 2025-ös, 696 fős felmérésben (Flicker és Sancier-Barbosa) a fő nyelven kapott gesztusok nem magyarázták jobban az elégedettséget, mint a többiek. Ugyanakkor Mostova és munkatársai 100 heteroszexuális párja közül azok voltak elégedettebbek, akik úgy szerettek, ahogy a társuk kívánta (2022).
 
 [magyarázat] A két eredmény nem mond ellent egymásnak, hanem finomít: nem biztos, hogy van egyetlen kulcsnyelv, de a társ ízlésére való ráhangolódás számít. Az ajándéknál ez azt jelenti, hogy nem a tárgy, hanem az odafigyelés mutatja meg a törődést.
 
@@ -56,7 +56,7 @@ A kérdőív nem árulja el, hogy miért vonz téged a megfogható jel. A szeret
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Az ajándék mögött a megbecsültség és az emlékezés szükséglete húzódhat: tudni, hogy valaki megjegyezte, mi fontos neked, és erre időt szánt. Ha ez hosszan elmarad, észrevétlenségérzés vagy sértődöttség alakulhat ki.
+Az ajándék mögött a megbecsültség és az emlékezés szükséglete húzódhat: tudni, hogy valaki megjegyezte, mi fontos neked, és erre időt szánt. Ha ez hosszan elmarad, az az érzés alakulhat ki, hogy nem veszik észre, vagy sértődöttség.
 
 A belső konfliktus egyik formája, hogy kínosnak találod kérni, vagy attól félsz, hogy anyagiasnak látszol. A másik, hogy a kapott ajándék örömét keveri a bűntudat vagy a viszonzási kényszer.
 
@@ -80,13 +80,13 @@ Ezek a gondolatok nem mind igazak. Akkor okoznak bajt, ha az elmaradt ajándékb
 
 **Párkapcsolat.** Az ünnepek és az apró meglepetések jelezhetik a figyelmet. Fontos, hogy a másik is értse, mit jelent neked az ajándék, és ne pénzkérdésnek érezze.
 
-**Család.** A hagyományos ajándékozás sok családban a szeretet része. A gyerekeknek és a nagyszülőknek ez nagy érzelmi jelentést kaphat.
+[modell] **Család.** A hagyományos ajándékozás sok családban a szeretet része, és a gyerekek vagy a nagyszülők számára is jelentése lehet. A kérdőív viszont csak a partnerre vonatkozó állításokat tartalmaz, ezért ez a rész csak lehetséges kiterjesztés, nem mért eredmény.
 
 **Munka.** Egy kisebb elismerő gesztus, például a kollégák közös kis ajándéka, kapcsolódást teremthet. Az üzleti ajándékokra szabályok vonatkozhatnak.
 
 **Barátság.** Egy egyszerű, gondolt rád tárgy fenntarthatja a kapcsolatot akkor is, ha ritkán találkoztok.
 
-**Önmagad felé.** Olykor az is segít, ha magadnak veszel valamit, ami szimbolikusan a törődésről szól, de ez nem helyettesíti a mások gesztusait.
+**Pénz és ünnepek.** Kevés pénz mellett az ajándék jelentése is más lehet: a gondolt-rád jelleg ilyenkor leginkább a figyelemben, nem az árban ragadható meg. Magyar ünnepi szokásoknál (karácsony, névnap, nőnap) gyakori az elvárás, hogy ajándék legyen, ami teher is lehet; érdemes előre megbeszélni, mi fér bele. Ha az ajándék miatt adósságba kerülsz, vagy a pénzkérdés újra és újra veszekedést szül, az szakmai segítség témája is lehet.
 
 ## Erősségek és vakfoltok
 
@@ -102,7 +102,7 @@ Ezek a gondolatok nem mind igazak. Akkor okoznak bajt, ha az elmaradt ajándékb
 
 **Ajándék és megvásárolt szeretet.** Ha valaki csak a tárgyakon keresztül tud szeretetet mutatni, és közben a jelenlét hiányzik, az eltérő nyelvek ütközését jelezheti, nem kudarcot.
 
-**Ajándék és kényszerítés.** Ha az ajándékot elvárják, vagy a „hála” kikényszerítésére használják, az nem szeretetnyelv.
+**Ajándék és kényszerítés.** Ha az ajándékot elvárják, vagy a „hála” kikényszerítésére használják, az nem szeretetnyelv. Jelei lehetnek: az ajándék bocsánatkérés vagy kiengesztelés után jön, mintha le lehetne zárni vele a vitát; a másik hálája feltétel, és ha elmarad, megvonás vagy sértődés követi; az ajándék elfogadása nem szabad döntés; vagy az adós érzése fokozatosan nő. Ilyenkor az ajándék kontroll vagy kompenzáció, és a „Mikor érdemes segítséget kérni?” rész szerint érdemes szakember segítségét kérni.
 
 **Gyűjtögetés.** A tárgyakhoz való erős ragaszkodás nem azonos az ajándéknyelvvel, és ha hátráltat, külön figyelmet érdemel.
 
@@ -110,9 +110,9 @@ Ezek a gondolatok nem mind igazak. Akkor okoznak bajt, ha az elmaradt ajándékb
 
 A sávok önkényesek, nem normák, nem klinikai értékek.
 
-**Ritka (0–3).** A megfogható jel ritkán nyert a párokban. Ettől még örülhetsz egy ajándéknak.
+**Ritka (0–3).** A megfogható jel ritkán nyert a kényszerválasztásos párokban. Ettől még örülhetsz egy ajándéknak.
 
-**Közepes (4–8).** Az ajándék jól eshet, de más gesztusok mellett kap jelentést. A legtöbb válaszoló ide kerül, hiszen 30 pontot kell elosztani.
+**Közepes (4–8).** Az ajándék jól eshet, de más gesztusok mellett kap jelentést. A kényszerválasztás miatt a harminc pont várhatóan szétoszlik az öt nyelv között, de ehhez nincs magyar viszonyítási adat.
 
 **Gyakori (9–12).** Az ajándékban megjelenő figyelem nálad sokszor az első. Érdemes elmondani a környezetednek, mit jelent neked, és külön megbeszélni a költségvetést, hogy az ajándék ne váljon teherré.
 
@@ -120,7 +120,7 @@ Ezek a tartományok nem rangsorolnak.
 
 ## Esetek
 
-Zsófi, Pál és Margit kitalált figurák, akikkel a lehetséges helyzeteket járjuk körbe.
+Zsófi, Pálma és Margit kitalált figurák, akikkel a lehetséges helyzeteket járjuk körbe.
 
 ### Zsófi, 29 éves, grafikus
 
@@ -136,35 +136,35 @@ A párja a következő hónapban egy kézzel írt cetlit tesz a laptopja mellé.
 
 [kérdés] Meg tudnád-e nevezni a kis gesztust, amelyik neked elég lenne?
 
-### Pál, 47 éves, vállalkozó
+### Pálma, 47 éves, vállalkozó
 
-Pál minden évfordulóra nagy ajándékot vesz, de a felesége kevésbé örül neki, mint ő várná. Pál sértődik, a felesége zavarban van.
+Pálma minden évfordulóra nagy ajándékot vesz, de a férje kevésbé örül neki, mint ő várná. Pálma sértődik, a férje zavarban van. A férje szívesen venne ajándékot is, de annál többre vágyik.
 
-[példa] Pálnál az ajándék a saját nyelve, nem feltétlenül a társáé. A tárgy nagysága kevésbé számít, mint a ráhangolódás.
+[példa] Pálmánál az ajándék a saját nyelve, nem feltétlenül a társáé. A tárgy nagysága kevésbé számít, mint a ráhangolódás.
 
 > „Mindent megveszek neked, és mégsem vagy boldog.”
-> „Nem a dolgokat hiányolom, hanem hogy leülj mellém.”
+> „Örülök neki, de arra vágyom, hogy együtt legyünk, nem a dolgokra.”
 > „Nem tudtam. Miért nem szóltál?”
 
-Pál megkérdezi, mit szeretne a felesége, és meglepődik, hogy a válasz egy közös vacsora.
+Pálma megkérdezi, mit szeretne a férje, és meglepődik, hogy a válasz egy közös vacsora. Később Pálma arról is beszél, hogy neki az ajándék a törődés kimondásának az egyetlen formája, amit tud.
 
 [kérdés] Melyik gesztust adod szívesen, és kinek szólna valójában?
 
 ### Margit, 74 éves, özvegy
 
-Margit a férje régi kabátját őrzi, és a gyerekei nem értik, miért nem adja oda. Szerinte ez nem a ruháról szól.
+Margit a férje utolsó születésnapi ajándékát, egy kötött sálat őrzi, és a gyerekei nem értik, miért nem használja. Szerinte ez nem a sálról szól.
 
-[példa] Margitnál a tárgy emlékhordozó, a gyász és az emlékezés része; nem kell megítélni.
+[példa] Margitnál a tárgy emlékhordozó, mert ez az utolsó ajándék, amelyet kapott; a gyász és az emlékezés része, nem kell megítélni. Ha a gyász hónapokig elviselhetetlenül nehéz, vagy a hétköznapokat is megnehezíti, érdemes szakember segítségét kérni.
 
-> „Anyu, nem kellene már kidobni?”
-> „Ez nem kabát. Ez ő.”
+> „Anyu, nem kellene már használni?”
+> „Ez nem sál. Ez ő.”
 > „Értem. Akkor hagyd meg.”
 
-Margit megmutat nekik egy fényképet is, amelyen a kabát látható, és mesél róla.
+Margit megmutat nekik egy fényképet is, amelyen a férje adja át a sálat, és mesél róla.
 
 [kérdés] Melyik tárgynak van emlékeztető ereje az életedben, és ki ismeri a története?
 
-**Mit mutat a három történet együtt?** Zsófinál a kimondatlan vágyat, Pálnál a ráhangolódást, Margitnál az emlékhordozó tárgyat kellett meglátni. Az ajándék csak akkor működik, ha jelentése van, és ezt ki lehet mondani.
+**Mit mutat a három történet együtt?** Zsófinál a kimondatlan vágyat, Pálmánál a ráhangolódást, Margitnál az emlékhordozó ajándékot kellett meglátni. Az ajándék csak akkor működik, ha jelentése van, és ezt ki lehet mondani.
 
 ## Kommunikációs példák
 
@@ -189,7 +189,7 @@ Négy lépés, amit kipróbálhatsz. Ha valamelyik fájdalmat hoz elő, állj me
 
 *Cél:* az ajándékozás figyelemmé alakítása. *Idő:* két hét.
 
-Amikor valami eszedbe juttat valakit, jegyezd fel. A hónap végén válassz egyet, és add oda.
+Amikor valami eszedbe juttat valakit, jegyezd fel. A két hét végén válassz egyet, és add oda.
 
 *Vigyázz:* ne köss hozzá elvárást.
 
@@ -217,4 +217,4 @@ Ha az ajándékok vagy a pénz miatt újra és újra összevesztek, ha az ajánd
 
 [kutatás] Négy vizsgálat szolgált alapul: Coy és Rodriguez (2023), Mostova és munkatársai (2022), Flicker és Sancier-Barbosa (2025) és a randomizált Chen és munkatársai (2025).
 
-Az ajándék mint külön szeretetnyelv alátámasztásáról nem találtam önálló vizsgálatot, az állítások a modell egészére vonatkoznak. A kérdőív kényszerválasztásos, saját fordítás, nem validált; nem diagnosztizál, és nem véleményezi a kapcsolatodat. Egy eredmény csak egy időszak pillanatnyi képe.
+Az ajándék mint külön szeretetnyelv alátámasztásáról nem találtam önálló vizsgálatot, az állítások a modell egészére vonatkoznak. A Mostova és munkatársai-féle vizsgálat heteroszexuális párokat vizsgált, a Chen és munkatársai-féle kínai és malajziai kínai párokat, a Flicker és Sancier-Barbosa-féle pedig főként házas, együtt élő felnőttek online mintáját; a nem heteroszexuális és más kultúrájú párokra az eredmények óvatosan vonatkoztathatók. A kérdőív kényszerválasztásos, saját fordítás, nem validált; nem diagnosztizál, és nem véleményezi a kapcsolatodat. Egy eredmény csak egy időszak pillanatnyi képe.

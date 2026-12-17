@@ -5,7 +5,7 @@ instrument: via
 tier: B
 status: mintafejezet
 review: nincs
-sources: [moffitt2011, tangney2004, watts2018, positive]
+sources: [moffitt2011, tangney2004, watts2018, positive, schwartz2002]
 related: [via.self_regulation, via.judgment, via.humility, bf.C, bf.N, ysq.us]
 updated: 2026-12-15
 ---
@@ -26,7 +26,9 @@ Három állítás tartozik ide: óvatos vagy a döntéseidben; nem mondasz és n
 
 A három állítás kétféle dolgot kever: egy tartózkodó stílust (óvatos vagyok) és két előrelátó szokást (megbánás elkerülése, következmények átgondolása). Ezért két ember, aki ugyanazt az összeget kapja, nagyon különbözően működhet: az egyik lassan dönt, mert fél, a másik azért, mert mérlegel.
 
-Ez a rövid lista nem azonos a VIA Intézet hivatalos kérdőívével. A magyar fordítás ellenőrzéséről nem tudok, a sávhatárokat pedig a felület állapította meg.
+Ez a rövid lista nem azonos a VIA Intézet hivatalos kérdőívével. A magyar fordítás ellenőrzése nem ismert, a sávhatárokat pedig a felület állapította meg.
+
+[modell] Gyakorlati jelentés: ha magas az összeg, de nem érzel szorongást, a három tétel másként is magas lehet. Nézd meg, melyik tételre adtál magasat. Ha az „óvatos vagyok” a legmagasabb, a tartózkodó stílus lehet a háttérben; ha a megbánás elkerülése vagy a következmények átgondolása, inkább előrelátó szokásokról lehet szó. Egy-két kérdéssel ellenőrizheted: tudsz-e dönteni akkor is, ha nem lehetsz biztos, és kellemetlen-e a várakozás?
 
 Nem mutatja meg, mennyi a döntési szorongás, hogy a halogatás vagy a megfontolás áll-e a háttérben, és azt sem, hogy a környezeted szerint óvatos vagy-e. Nem méri a kockázatvállalás valódi viselkedését sem.
 
@@ -34,9 +36,9 @@ Nem mutatja meg, mennyi a döntési szorongás, hogy a halogatás vagy a megfont
 
 [modell] Az óvatosság három lépésre bontható. Először megérzed, hogy egy döntés tétje nagyobb a szokásosnál. Aztán időt adsz magadnak: megkérdezel valakit, utánanézel, alszol rá egyet. Végül a mérlegelés után cselekszel, nem maradsz bent a körben.
 
-A harmadik lépés hiányában az óvatosság könnyen halogatássá válik. Az erény ott kezdődik, ahol a körültekintés a döntést szolgálja, nem pótolja.
+A harmadik lépés hiányában az óvatosság könnyen halogatássá válik. Az erény ott kezdődik, ahol a körültekintés a döntést szolgálja.
 
-[kutatás] Tangney és munkatársai (2004) két vizsgálatban a jó önkontrollt jobb tanulmányi eredménnyel, kevesebb pszichés tünettel, jobb kapcsolatokkal és kevesebb evési vagy alkoholproblémával hozták összefüggésbe; a túlkontroll hátrányára nem találtak bizonyítékot. Ez nem az óvatosság skálája, de közeli fogalmakat vizsgált.
+[kutatás] Tangney és munkatársai (2004) két vizsgálatban a jó önkontrollt jobb tanulmányi eredménnyel, kevesebb pszichés tünettel, jobb kapcsolatokkal és kevesebb falásrohammal vagy alkoholproblémával hozták összefüggésbe; a túlkontroll hátrányára utaló jelet nem találtak. Ez nem az óvatosság skálája, de közeli fogalmakat vizsgált.
 
 [magyarázat] Ezért nem esik egybe a kettő: az önkontroll a késztetésekkel bánik, az óvatosság a döntés előtti megállásról szól. Gyakran járnak együtt, de el is válhatnak.
 
@@ -44,13 +46,13 @@ A harmadik lépés hiányában az óvatosság könnyen halogatássá válik. Az 
 
 A pontszám az eredetről nem árul el semmit, és egyszerre több út is közrejátszhatott.
 
-[kutatás] Egy új-zélandi kohorszvizsgálat (Moffitt és mtsai, 2011) mintegy ezer gyermeket követett születésüktől harminckét éves korukig. Minél jobb volt valaki önkontrollja gyerekként, annál kedvezőbb képet mutatott felnőttként az egészsége, a pénzügyei és a jogkövetése; ez az intelligencia és a család társadalmi helyzete mellett is megmaradt. Egy külön, testvérpárokból álló mintában is rosszabbul járt az alacsonyabb önkontrollú testvér.
+[kutatás] Moffitt és mtsai (2011) kohorszvizsgálata mintegy ezer gyermeket követett születésüktől harminckét éves korukig. A gyerekkori önkontroll a testi egészséget, a szerfüggést, a személyes anyagi helyzetet és a bűnelkövetést jósolta egy fokozatos összefüggésben; ez az intelligencia és a társadalmi osztály mellett, valamint a kamaszkori hibáktól elkülönítve is megmaradt. Egy külön, mintegy 500 testvérpárból álló mintában is rosszabbul járt az alacsonyabb önkontrollú testvér.
 
 [magyarázat] Ebből nem következik, hogy a viselkedésed gyerekkorban eldőlt. Csoportszintű összefüggésről van szó, a te útvonalad ettől eltérhet, és az óvatosság nem azonos az önkontrollal.
 
 [modell] Lehetséges útvonal, hogy olyan környezetben nőttél fel, ahol a rossz döntésnek valódi ára volt, így megtanultad előre mérlegelni. Egy másik az, hogy egy megbánt lépés után kezdtél lassítani. Egy harmadik a mintakövetés: ha valaki, akit tiszteltél, mindent átbeszélt, ez a stílus ragadhatott rád.
 
-[kutatás] A híres cukorkateszt (marshmallow-teszt) ismétlése (Watts és mtsai, 2018) kisebb összefüggést talált a négyéves kori várakozás és a tizenöt éves kori teljesítmény között, mint az eredeti vizsgálatok, és a családi háttér ennek nagy részét magyarázta.
+[kutatás] A híres cukorkateszt (marshmallow-teszt) ismétlése (Watts és mtsai, 2018) a főiskolát nem végzett anyák gyermekeire koncentrálva kisebb összefüggést talált a négyéves kori várakozás és a tizenöt éves kori teljesítmény között, mint az eredeti vizsgálatok: a korreláció fele akkora volt, és a családi háttér, a korai kognitív képesség és az otthoni környezet kontrollálásával kétharmadával csökkent.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -71,7 +73,7 @@ A húzóerők gyakran ezek: „nem akarok hibázni” és „nem akarok lemaradn
 
 Az óvatosság leginkább a nagy döntések előtt (munkahelyváltás, költözés, nagyobb vásárlás), kapcsolati nézeteltérésekben, pénzügyi vagy egészségügyi lépéseknél jelenik meg, de a hirtelen kimondott mondat előtt is.
 
-[modell] Megküzdési minták. *Elkerülés:* a döntést újra és újra elhalasztod. *Behódolás:* másra bízod, hogy ne te felelj érte. *Túlkompenzálás:* sok információt gyűjtesz, hogy biztosan ne tévedj.
+[modell] Megküzdési minták. *Elkerülés:* a döntést újra és újra elhalasztod. *Átadás:* másra bízod, hogy ne te felelj érte (nem azonos a sématerápiás „behódolással”). *Túlkompenzálás:* sok információt gyűjtesz, hogy biztosan ne tévedj.
 
 Fenntartó kör: a halasztás átmeneti megkönnyebbülést ad, a lehetőség közben szűkül, ami miatt a következő döntés tétje még nagyobbnak látszik.
 
@@ -93,7 +95,11 @@ Fenntartó kör: a halasztás átmeneti megkönnyebbülést ad, a lehetőség k�
 
 ## Megkülönböztetés
 
-**Óvatosság és szorongás.** A szorongás a veszélyt túlbecsüli és kényelmetlen; az óvatosság nyugodtabban mérlegel. Ha a gondolkodás nem döntéshez vezet, hanem körbe-körbe, ez inkább szorongásos minta lehet.
+[modell] **Óvatosság és szorongás.** A szorongás gyakran a veszélyt túlbecsüli és kényelmetlen; az óvatosság általában nyugodtabban mérlegel. Ha a gondolkodás nem döntéshez vezet, hanem körbe-körbe, ez inkább szorongásos minta lehet.
+
+[kutatás] **Döntési stílusok: maximalizáló és megelégedő.** Schwartz és munkatársai (2002) hét mintán negatív kapcsolatot találtak a maximalizálási törekvés és a boldogság, az optimizmus, az önbecsülés és az életelégedettség között, pozitívat a depresszióval, a perfekcionizmussal és a megbánással; a maximalizálók kevésbé voltak elégedettek a fogyasztói döntéseikkel.
+
+[magyarázat] A maximalizáló a legjobbat keresi, a megelégedő az „elég jót” választja. Ez nem azonos az óvatossággal, de a hosszan mérlegelő ember egyik útja lehet. Egy „elég jó” döntés akkor nem hiba, ha a tét visszafordítható, vagy ha további információval már alig lenne jobb: ilyenkor a határidő és a választott szempontok segítenek lezárni.
 
 **Óvatosság és halogatás.** A halogató ember tudja, mit kell tennie, csak nem teszi. Az óvatos ember még mérlegeli.
 
@@ -147,7 +153,7 @@ Ildikó megbeszéli a párjával, hogy ha elfajul a vita, tíz perc szünetet k�
 
 ### Gábor, 68 éves, nyugdíjas gazdálkodó
 
-Gábor egész életében megfontolt volt, most viszont azt veszi észre, hogy a lánya meghívására sem hajlandó elutazni, mert „mi lesz, ha valami történik”. A pontszáma magas.
+Gábor egész életében megfontolt volt, most viszont azt veszi észre, hogy a lánya meghívására sem hajlandó elutazni, és ez az utóbbi hónapokban erősödött, mert „mi lesz, ha valami történik”. A pontszáma magas.
 
 [példa] Itt a mérlegelés és az aggodalom összeolvad.
 
@@ -156,7 +162,7 @@ Gábor egész életében megfontolt volt, most viszont azt veszi észre, hogy a 
 > „Akkor mit súg most az óvatosság?”
 > „Hogy ne menjek. De talán csak megszoktam.”
 
-Gábor kipróbálja egy rövid, egyéjszakás látogatással.
+Gábor kipróbálja egy rövid, egyéjszakás látogatással. Egy dolgot a háziorvosával is megbeszél: ha az óvatosság hirtelen vagy az utóbbi időben erősödött meg, egészségi, szorongásos vagy hangulati háttér is lehet, és érdemes kivizsgáltatni.
 
 [kérdés] Melyik megszokásodat érdemes újra átgondolni?
 
@@ -203,10 +209,14 @@ Hetente egyszer csinálj valami apró, visszafordítható dolgot, amit eddig hal
 
 *Vigyázz:* csak olyan lépést válassz, amelynek nincs maradandó ára.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a döntésképtelenség hetek-hónapok óta akadályoz a munkádban, a kapcsolataidban vagy az egészségügyi lépéseidben, ha a megbánástól való félelem miatt folyton újra ellenőrzöd vagy újragondolod ugyanazt, vagy ha az óvatosságod hirtelen erősödött meg, beszélj háziorvosoddal, klinikai szakpszichológussal vagy pszichoterapeutával. Ez nem diagnózis, és a pontszám sem utal erre; a segítségkérés egy beszélgetés. Ha lehangoltság, reménytelenség vagy önsértő gondolat is jelen van, hívd a Lelki Elsősegély Telefonszolgálatot a 116-123-on, közvetlen veszélyben a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet Moffitt és munkatársai (2011) hosszú követéses vizsgálatára, Tangney és munkatársai (2004) önkontroll-kutatására és Watts és munkatársai (2018) cukorkateszt-ismétlésére támaszkodik. Egyik sem az óvatosságot mérte közvetlenül, ezért a fejezet nagy része [modell] jellegű. A 2025-ös összegző áttekintés (Cebolla és mtsai) a legjobb bizonyítékot a kedvességre, humorra, reményre, perspektívára és hálára találta; az óvatosságra nem.
+[kutatás] A fejezet Moffitt és munkatársai (2011) hosszú követéses vizsgálatára, Tangney és munkatársai (2004) önkontroll-kutatására és Watts és munkatársai (2018) cukorkateszt-ismétlésére támaszkodik. Egyik sem az óvatosságot mérte közvetlenül, ezért a fejezet nagy része [modell] jellegű. Cebolla és mtsai (2025) összegző áttekintése szerint a legjobb bizonyíték a kedvesség, a humor, a remény, a perspektíva és a hála fejlesztésére van; az óvatosságot az absztrakt nem emeli ki, és a 24 erősség többségéről kevés bizonyíték van. A döntési stílusról Schwartz és mtsai (2002) szól.
 
 [magyarázat] A három állításból álló kérdőív a döntési stílust csak durván jelzi, és a pontszám függ attól, milyen döntésre gondolsz válaszolás közben.
 
-Az eredmények korlátai: a magyar szöveget nem ellenőrizte senki, a sávok házi beosztások, és az óvatosság értéke, legyen magas vagy alacsony, rólad mint emberről nem mond ítéletet. Ha a döntésképtelenség vagy a megbánástól való félelem megkeseríti a napjaidat, pszichológus vagy pszichoterapeuta tud segíteni. Ha már nem bírod, a Lelki Elsősegély Telefonszolgálat a 116-123-on hívható, közvetlen veszély esetén pedig a 112.
+Az eredmények korlátai: a magyar szöveget nem ellenőrizte szakember, a sávok házi beosztások, és az óvatosság értéke, legyen magas vagy alacsony, rólad mint emberről nem mond ítéletet. Ha a döntésképtelenség vagy a megbánástól való félelem megkeseríti a napjaidat, pszichológus vagy pszichoterapeuta tud segíteni (lásd fent a „Mikor érdemes segítséget kérni?” részt; 116-123, közvetlen veszélyben 112).

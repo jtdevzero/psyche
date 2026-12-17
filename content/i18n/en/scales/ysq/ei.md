@@ -19,6 +19,8 @@ The score shows how familiar this inner rule is to you. It does not tell you wha
 
 The questions probe how risky or difficult you find showing feelings, and how much you value sobriety, self-control and reserve. An average comes from the six-point answers. Its theoretical basis is Young's schema therapy; the Hungarian sentences are local translations, and they have not been compared item by item with the English original.
 
+Among the items, three are about fear of anger and of losing control, for example: "I worry that I will seriously hurt someone if my anger gets out of hand." If you see this sentence, it does not mean you have a violent tendency: it is part of the schema that anger seems more dangerous than it really is. But if you really are hurting or would hurt someone, do not wait: ask for help (see the section "When it is worth asking for help").
+
 The score does not claim that you have no feelings, and it is not the same as emotional numbness or alexithymia, which are different phenomena. It is not a clinical category, and it passes no verdict on the quality of your relationships. The questionnaire measures your current attitude: a difficult period or a new environment can change it.
 
 It is worth distinguishing between holding back and letting go. Holding back is not always a problem: in a meeting or in front of a stranger, moderation is reasonable. The schema becomes problematic where the same moderation works in your closest relationships too, and you can no longer decide when it would be good to do otherwise. So the question is not whether you hold yourself back, but whether you have a choice.
@@ -31,7 +33,7 @@ The schema works in two steps. First a feeling or impulse appears: you feel like
 
 [kutatás] A 2026 review summarized 29 studies (8,357 participants in total) on the flexibility of emotional expression, that is, on whether someone can, depending on the situation, amplify or hold back their visible emotional reactions. Greater flexibility was generally associated with fewer psychological symptoms and better social functioning; the association with depressive symptoms was r = −0.14, and with anxiety r = −0.13. Most of the results come from cross-sectional, non-clinical samples, the differences between studies were large, and according to the authors no firm conclusion can be drawn about causes.
 
-[magyarázat] So the essence of the schema is not that you hold yourself back, but that this holding back does not depend on the situation but has become a rule.
+[modell] So the essence of the schema is not that you hold yourself back, but that this holding back does not depend on the situation but has become a rule.
 
 ## Where it may come from {d}
 
@@ -39,11 +41,13 @@ About origin, the questionnaire says nothing. What follows is only a possible pa
 
 [modell] According to the theory, the schema may grow stronger in an environment where expressing emotion was followed by quiet or loud rejection: you were laughed at, shamed, called "dramatic," or in the family discipline and sober behavior were the value. At other times it is not punishment but the model that teaches: if the adults themselves showed no emotion, the child may conclude that this is how it naturally is. A third path is defense: someone who once experienced that emotion makes you vulnerable may have learned to hide it.
 
+[kutatás] In Pilkington et al.'s (2021) meta-analysis summarising 33 studies, schemas in adulthood showed a small-to-large association with childhood emotional neglect, a small-to-moderate association with emotional abuse, and a small association with physical neglect, physical abuse and sexual abuse; only one study was longitudinal, so this is a group-level, not a causal result. We do not single out from this the exact value for Emotional Inhibition alone.
+
 [kutatás] A 2026 meta-analysis examined 124 independent samples, and a reported history of childhood emotional abuse in adulthood was associated with difficulties in emotion regulation: with avoidant strategies (r = 0.32) and with rejecting display of emotions (r = 0.24). The effects related to suppressive efforts were generally larger. The data are correlational and partly rely on memory, so they do not prove that someone's inhibition developed because of this.
 
 [magyarázat] Not everyone who is reserved experienced abuse, and not everyone who was hurt becomes reserved. Temperament, culture and family atmosphere may all play a part. It is also possible that a silent environment simply gave no model for naming emotions.
 
-[magyarázat] The order within this section matters too. The schema often does not deal with the strong emotion, but with the consequences of showing it: it fears what people will say, what they will think, and how life in the community can go on after that. The fear of shame and of losing control is thus often a stronger factor than the feeling itself.
+[modell] The order within this section matters too. The schema often does not deal with the strong emotion, but with the consequences of showing it: it fears what people will say, what they will think, and how life in the community can go on after that. The fear of shame and of losing control is thus often a stronger factor than the feeling itself.
 
 ## Unmet needs and inner conflict
 
@@ -59,7 +63,7 @@ The inner conflict lies in the feeling pushing outward, while according to the s
 
 ## What emotional inhibition looks like in the body
 
-A held-back emotion may leave a bodily trace: a clenched jaw, a tight neck and shoulders, a narrowing of the chest, a tightening of the throat, shallow breathing. Many feel the tension in their belly, or call themselves tired and drained without knowing exactly what weighs on them.
+[modell] A held-back emotion may leave a bodily trace: a clenched jaw, a tight neck and shoulders, a narrowing of the chest, a tightening of the throat, shallow breathing. Many feel the tension in their belly, or call themselves tired and drained without knowing exactly what weighs on them.
 
 If you notice these sensations, that is not a problem: the body signals that something is happening. If you have lasting pain or heart complaints, it is always worth having them checked by a doctor too, because not every bodily symptom has a psychological origin.
 
@@ -209,24 +213,24 @@ What is worth noticing? The anger served as information, not as an attack. The e
 
 [kérdés] Where do you divert your anger by a detour, and what would be the simple, direct sentence instead?
 
-### Margit, 63, retired teacher
+### Hanna, 63, retired teacher
 
-Margit learned from her grandmother that "a decent person doesn't complain." Her children are grown, and her daughter once said to her: "Mom, I never knew whether you loved me." Margit was shaken. She had always loved them, cooked, helped, but never said it in words, because to her it was an empty word.
+Hanna learned from her grandmother that "a decent person doesn't complain." Her children are grown, and her daughter once said to her: "Mom, I never knew whether you loved me." Hanna was shaken. She had always loved them, cooked, helped, but never said it in words, because to her it was an empty word.
 
 [példa] In her case the schema rules out saying love aloud, not love itself. The acts of care are faithful, but for her daughter the missing sentence is missing.
 
-The next day Margit calls her daughter:
+The next day Hanna calls her daughter:
 
 > "The other day you said you didn't know whether I love you. I... love you. It's hard for me to say."
 > "Mom, that means a lot."
 
-The conversation is short and awkward, but since then her daughter calls more often. After each call Margit writes down on a small slip of paper one sentence that she would like to say next time.
+The conversation is short and awkward, but since then her daughter calls more often. After each call Hanna writes down on a small slip of paper one sentence that she would like to say next time.
 
 What is worth noticing? The change is not a question of age: someone over sixty can also practice relating in a new way. Acknowledging the difficulty ("it's hard for me to say") also helps the other person.
 
 [kérdés] Is there someone to whom you should have said, long ago, a sentence that you have only shown in deeds?
 
-**What do the three stories show together?** Gergely escapes into tasks, Zsófia complies and rages afterwards, Margit loves through deeds but not in words. In all three there was a real reason for the holding back, and in all three a short, honest sentence brought the turn. The change was not a sudden flood of emotions, but a small, controlled expression.
+**What do the three stories show together?** Gergely escapes into tasks, Zsófia complies and rages afterwards, Hanna loves through deeds but not in words. In all three there was a real reason for the holding back, and in all three a short, honest sentence brought the turn. The change was not a sudden flood of emotions, but a small, controlled expression.
 
 ## Communication examples
 

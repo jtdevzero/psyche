@@ -17,13 +17,15 @@ title: Common humanity
 
 The Common humanity subscale rests on two statements. One asks you to see your flaws as part of being human; the other asks whether you remind yourself that most people know the feeling of inadequacy. For both you mark how often you behave this way in a difficult situation, somewhere between "almost never" and "almost always". The value is the average of the two answers, so nine different results are possible: 1, 1.5, 2, and so on up to 5.
 
+[példa] The two items in the local translation: "I try to see my mistakes as part of the human condition." and "When I feel inadequate in some way, I try to remind myself that most people have this feeling."
+
 The questionnaire is the short, twelve-item version of the self-compassion scale. Raes and colleagues created it in 2011 on two Dutch and one English sample, and found that the total score almost completely matches that of the long scale (r ≥ 0.97), and that the six-factor structure held in the short form as well. The authors themselves noted that the short form is mainly suitable for the total score. A single subscale consists of two items, which is a very thin basis: shifting one answer by a single step moves the result by half a point, and two weeks from now the same sentence might get a different number on a different mood.
 
 The Hungarian wording of the items is our own translation, and nobody has tested it on a Hungarian sample. Use the research from abroad only as a frame; it does not support the accuracy of your own result.
 
 What does it not measure? It does not tell you how many people are around you, and it does not measure whether you actually ask for or receive help. It is not the same as empathy either: empathy is tuning in to other people's feelings, while this is placing your own difficulty among human experiences. Nor can it tell whether the thought "others struggle with this too" is genuine comfort or a shortcut sentence to avoid dealing with your own trouble. It gives no diagnosis in any form.
 
-Whether something counts as "low" or "high" was decided by this site, and on the average of two answers that does not prove much. We used the usual lines around 2.5 and 3.5, without norms.
+Whether something counts as "low" or "high" was decided by this site, and on the average of two answers that does not prove much. The introduction of the questionnaire mentions the division around 2.5 and 3.5 for the total score as "Neff's bands"; we could not verify this source here, so we treat it as a local division. For a subscale of two items nobody has published such a limit, and there are no norms.
 
 ## How it works {d}
 
@@ -113,17 +115,21 @@ All three styles block the experience that would strengthen the sense of common 
 
 ## Strengths and blind spots
 
-*Strengths of a high score.* Shame dissolves faster. It is easier to ask for help, because the request does not look like weakness. Difficult situations are less often lived as personal inadequacy, and that means more connection and less hiding.
+[magyarázat] These too are assumptions; the two items do not measure them.
+
+*Strengths of a high score.* Shame may dissolve faster. It may be easier to ask for help, because the request does not look like weakness. You may live through difficult situations less often as personal inadequacy, and that can mean more connection and less hiding.
 
 *Blind spots of a high score.* The sentence "others struggle too" can cover up your own need. Sometimes the general truth hides what is unique in the given situation and what would call for concrete action. It happens that someone uses it to explain why they did not change anything ("this is just human").
 
-*Strengths of a low score.* A strong sense of personal responsibility, great attention to your own mistakes, and often good self-knowledge about how you work. Someone who rarely soothes themselves with "it happens to everyone" does not tend to look for excuses.
+*Strengths of a low score.* Your sense of personal responsibility may be strong, your attention to your own mistakes great, and you may know well how you work. Someone who rarely soothes themselves with "it happens to everyone" does not tend to look for excuses.
 
 *Blind spots of a low score.* Mistakes become personal and easily lead to the conclusion "something is wrong with me". There is less sharing, so comparison with other people sees only the side they show outward.
 
 ## Distinctions
 
 **Common humanity and isolation.** The two are opposites, but two items are not a simple mirror image of the other two. In the 2017 meta-analysis by Muris and Petrocchi, based on 18 studies, the positive components (including common humanity) were negatively related to psychopathology and the negative ones (including isolation) positively, and the latter relationship proved stronger. In 2019, Neff and colleagues, on 20 samples with data from 11,685 people in total, argued that the six subscales and the total score can both be used. The debate is open: Muris and Otgaar in 2022 saw that continued use of the total score blurs the difference between the protective and the vulnerability-creating side. That is why it is worth looking at your [scs.IS](scs.IS) result too, not only its reverse.
+
+**Common humanity and isolation both high.** [példa] If both common humanity (CH) and the raw isolation (IS) are high, that can mean two things: comforting and isolating thoughts are present at the same time ("others struggle with this too, but I still have to get through it alone"), or one of the answers reflects a momentary mood. Do not draw far-reaching conclusions from two items each; rather observe which thought comes up on a hard day.
 
 **Common humanity and empathy.** Empathy is directed at other people's feelings. Here the point is that your own pain finds its place among human experiences.
 

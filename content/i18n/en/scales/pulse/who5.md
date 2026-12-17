@@ -67,6 +67,8 @@ Behind a high number there is often a regular routine, a supportive relationship
 
 The scale runs from 0 to 100 in steps of four. The three bands were drawn by the platform and should not be taken as clinical cut-offs; the Hungarian version has not been checked.
 
+[kutatás] Published screening cut-offs exist, but they differ by sample and by scoring: among Iranian university students (400 people) the optimal WHO-5 cut-off for screening depression was 9 points, according to the paper's scoring (Ghazisaeedi et al., 2022). These cut-offs were made for other populations and other translations, so I do not equate the platform's bands with them either; the result is not a screening result. Nor does it follow from it that you do not need help if the number looks good but you feel bad.
+
 **Low (0-35).** Over the past two weeks you rarely felt well; it is worth watching, and if it lasts, consulting a professional. **Medium (36-67).** A changeable period, part of well-being is there. **High (68-100).** The past two weeks mostly went well.
 
 ## Cases
@@ -75,7 +77,7 @@ The characters in the cases are fictional and deliberately do not resemble any r
 
 ### Erika, 44, teacher
 
-For the past three months Erika has been getting a number around 40 continuously. She works, cooks, and meanwhile her mood is "gray".
+For the past three months Erika has been getting a number around 30 continuously, which falls in the low band according to the platform. She works, cooks, and meanwhile her mood is "gray".
 
 > "I'm not sick, just tired."
 > "It's been the same number for three months. What would your doctor say to that?"
@@ -84,7 +86,7 @@ For the past three months Erika has been getting a number around 40 continuously
 
 ### Zsolt, 31, freight forwarder
 
-Zsolt's numbers jumped around: 72, 48, 70. According to the log, the low point fell in the week after his long trips.
+Zsolt's numbers jumped around: 72, 48, 70. According to the series of numbers, the low point fell in the week after his long trips.
 
 [modell] The number shows the state of a short period, so the fluctuation here follows the rhythm of the load.
 
@@ -102,6 +104,8 @@ Margit's numbers are steadily above 80, but her loneliness indicator is high. Si
 
 [példa] Margit notices that the well-being number can mask the lack, and signs up for a group walk.
 
+[kérdés] What is it that your own numbers do not show, yet you feel?
+
 ## Communication examples
 
 - To yourself: "the number is a snapshot of one month, not a verdict on me."
@@ -115,11 +119,17 @@ Small steps; if they feel like a burden, stop with them.
 
 ### 1. A monthly measuring point
 
-*Goal:* the habit of repetition. *Time:* 5 minutes a month. Always fill it in on the same day. *Be careful:* don't measure every day.
+*Goal:* the habit of repetition. *Time:* 5 minutes a month.
+
+Always fill it in on the same day.
+
+*Be careful:* don't measure every day.
 
 ### 2. Looking for the five statements
 
-*Goal:* the area that is least fulfilled. *Time:* 5 minutes. Mark which two statements were the weakest.
+*Goal:* the area that is least fulfilled. *Time:* 5 minutes.
+
+Mark which two statements were the weakest.
 
 ### 3. One small joy
 
@@ -127,7 +137,9 @@ Small steps; if they feel like a burden, stop with them.
 
 ### 4. A series of numbers for the conversation
 
-*What it's for:* following the change by eye. *How much:* 5 minutes. Note the last three values, and take them with you when you talk to a doctor or a psychologist.
+*Goal:* following the change by eye. *Time:* 5 minutes.
+
+Note the last three values, and take them with you when you talk to a doctor or a psychologist.
 
 ## When is it worth asking for help?
 

@@ -61,11 +61,11 @@ Reparatur ist dort am schwersten, wo viele Themen durcheinandergeraten (Geld, Ve
 
 **Partnerschaft.** Die Reparatur hat hier ihre sichtbarste Rolle, aber die Gewohnheiten bilden sich in den alltäglichen Kleinigkeiten.
 
-**Eltern und Kind.** Auch hier gibt es Versöhnung, und der erste Schritt ist Sache des Erwachsenen.
+**Eltern und Kind.** Auch hier gibt es Versöhnung, und den ersten Schritt zu tun, ist Sache der Erwachsenen. Zum Beispiel am Morgen nach einem lauten Abend: „Gestern war ich zu laut, es tut mir leid. Was wichtig war, besprechen wir noch.“ Daran lernt das Kind, dass man nach einem Streit zueinander zurückfinden kann.
 
-**Arbeitsplatz.** Nach einem heiklen Gespräch erfüllt ein kurzes „Sind wir okay?“ eine ähnliche Rolle.
+**Arbeitsplatz.** Nach einer heiklen Besprechung erfüllt ein kurzes „sind wir okay?“ eine ähnliche Rolle. Unter Kolleginnen und Kollegen ist ein fachlicher Satz („Da hattest du recht, ich korrigiere es“) oft die natürlichste Wiedergutmachung.
 
-**Freundschaft.** Bei Freunden bleibt die Reparatur oft aus, deshalb verblasst die Beziehung leise.
+[magyarázat] **Freundschaft.** Bei Freunden bleibt die Wiedergutmachung manchmal aus, deshalb kann die Beziehung still verblassen. Eine kurze Nachricht („Ich habe über das Gespräch nachgedacht, du fehlst mir“) reicht oft für einen Neuanfang.
 
 ## Stärken und blinde Flecken
 
@@ -73,7 +73,7 @@ Reparatur ist dort am schwersten, wo viele Themen durcheinandergeraten (Geld, Ve
 
 *Blinde Flecken höherer Reparatur.* Schnelle Versöhnung kann das eigentliche Problem verdecken; wenn immer du nachgibst, kann es keine Reparatur, sondern Anpassung sein.
 
-*Stärken niedrigerer Reparatur.* Beharrlichkeit bei der eigenen Position, langsames, gründliches Verarbeiten.
+[magyarázat] *Stärken geringerer Wiedergutmachung.* Vielleicht sind auch das Festhalten an der eigenen Position oder das langsamere Verarbeiten eine Stärke, doch das zeigt der Wert nicht.
 
 *Blinde Flecken niedrigerer Reparatur.* Lang anhaltendes Gekränktsein, Anhäufung ungeklärter Streits, Fehldeutung der Gesten des anderen.
 
@@ -124,6 +124,8 @@ Márk schweigt nach einem Streit tagelang, weil er findet, er solle nicht derjen
 > „Dann versuche ich jetzt, es zu sagen.“
 
 Márk lernt, dass er nicht alles lösen muss, es genügt, wenn er sagt: „Ich denke noch nach, aber ich bin nicht böse.“
+
+Am zweiten Tag hatte seine Freundin ihm schon einen Tee gebracht, aber Márk schob ihn wortlos beiseite. Beim nächsten Mal versuchte seine Freundin es nicht. Der Preis einer abgelehnten Wiedergutmachung ist, dass der andere sich weniger traut, sich zu nähern. Später sagte Márk es so: „Danke für den Tee. Ich kann noch nicht reden, aber es hat gutgetan.“ So ging die Geste nicht verloren, und die Grenze blieb auch.
 
 [kérdés] Was würdest du sagen, um ein Schweigen nach einem Streit zu brechen?
 

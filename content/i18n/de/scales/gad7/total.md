@@ -15,9 +15,11 @@ title: Angst (GAD-7, Gesamtwert)
 
 ## Was die Skala misst und was nicht {d}
 
-Für jede der sieben Aussagen gibt es vier Antworten: überhaupt nicht, an einzelnen Tagen, an mehr als der Hälfte der Tage, fast jeden Tag (0–3 Punkte). Der Gesamtwert beträgt 0–21. Diese Seite verwendet die Bereiche 0–4, 5–9, 10–14 und 15–21, die Spitzer und Kollegen zur Einschätzung des Schweregrads vorgeschlagen haben; diese Grenzen stammen aus der englischen Originalveröffentlichung und sind für die lokale ungarische Übersetzung nicht validiert.
+Die sieben Aussagen: Du fühlst dich nervös, ängstlich oder angespannt; du kannst das Sorgen nicht abstellen oder kontrollieren; du machst dir zu viele Sorgen über verschiedene Dinge; du kannst dich schlecht entspannen; du bist so unruhig, dass es schwerfällt, still zu sitzen; du ärgerst dich leicht oder bist gereizt; du hast Angst, dass etwas Schreckliches passieren könnte. Dafür gibt es jeweils vier Antworten: überhaupt nicht, an einzelnen Tagen, an mehr als der Hälfte der Tage, fast jeden Tag (0–3 Punkte). Der Gesamtwert beträgt 0–21. Diese Seite verwendet die Bereiche 0–4, 5–9, 10–14 und 15–21, die Spitzer und Kollegen zur Einschätzung des Schweregrads vorgeschlagen haben; diese Grenzen stammen aus der englischen Originalveröffentlichung und sind für die lokale ungarische Übersetzung nicht validiert.
 
-Spitzer und Kollegen nutzten die Angaben von 2740 Erwachsenen und 965 Telefoninterviews: Der GAD-7 zeigte eine gute Zuverlässigkeit und erreichte bei einem Trennwert 89 % Sensitivität und 82 % Spezifität. Die Cochrane-Übersichtsarbeit (48 Studien, 19 228 Personen) zeigte beim Grenzwert 10 für die generalisierte Angst eine Sensitivität von 0,64 und eine Spezifität von 0,91; für irgendeine Angststörung lag die Sensitivität bei 0,48. Die Skala übersieht also manche Angstzustände, und auch Fehlalarme kommen vor.
+Spitzer und Kollegen nutzten die Angaben von 2740 erwachsenen Patientinnen und Patienten aus der Grundversorgung und 965 Telefoninterviews: Der GAD-7 zeigte eine gute Zuverlässigkeit und erreichte bei einem Trennwert 89 % Sensitivität und 82 % Spezifität. Die Cochrane-Übersichtsarbeit (48 Studien, 19 228 Personen) zeigte beim Grenzwert 10 für die generalisierte Angst eine Sensitivität von 0,64 und eine Spezifität von 0,91; für irgendeine Angststörung lag die Sensitivität bei 0,48. Die Skala übersieht also manche Angstzustände, und auch Fehlalarme kommen vor.
+
+Der GAD-7 und der PHQ-9 (gedrückte Stimmung) sowie der GAD-2 (die ersten zwei Aussagen des GAD-7) messen nicht dasselbe: Es sind unterschiedliche Konstrukte, deshalb lassen sich ihre Werte nicht vergleichen. Der GAD-2 ist eine verkürzte Screening-Version des GAD-7, keine eigene Skala neben der längeren.
 
 ## Wie es funktioniert {d}
 
@@ -25,13 +27,13 @@ Spitzer und Kollegen nutzten die Angaben von 2740 Erwachsenen und 965 Telefonint
 
 [kutatás] Nach der Theorie der Aufmerksamkeitskontrolle von Eysenck und Kollegen beeinträchtigt Angst die effiziente Lenkung der Aufmerksamkeit; Hofmann und Kollegen heben die Rolle von Schwierigkeiten bei der Emotionsregulation bei affektiven und Angststörungen hervor.
 
-[magyarázat] Das Sorgen fühlt sich oft wie ein „Lösungsversuch“ an, und deshalb bleibt es bestehen: Für kurze Zeit gibt es dir das Gefühl, etwas getan zu haben. Währenddessen hält es die Anspannung weiter aufrecht.
+[modell] Das Sorgen fühlt sich oft wie ein „Lösungsversuch“ an, und deshalb bleibt es bestehen: Für kurze Zeit kann es dir das Gefühl geben, etwas getan zu haben. Währenddessen hält es die Anspannung oft weiter aufrecht.
 
 ## Woher es kommen kann {d}
 
 Aus einem einzelnen Wert lässt sich die Herkunft nicht ablesen. In Frage kommen Temperament, eine längere stressige Zeit, Schlafmangel, Koffein, körperliche Erkrankung, Medikamentenwirkung, Unsicherheit in der Lebenssituation oder die Erfahrung, schon früh gelernt zu haben, dass man wachsam sein muss.
 
-[kutatás] Die Metaanalyse von Kotov und Kollegen verband die großen Persönlichkeitsmerkmale mit Angst-, depressiven und Substanzgebrauchsstörungen. In einer Stichprobe aus der Grundversorgung (965 Patientinnen und Patienten) fanden Kroenke und Kollegen bei 19,5 % der Untersuchten mindestens eine Angststörung, und 41 % von ihnen erhielten keine Behandlung.
+[kutatás] Die Metaanalyse von Kotov und Kollegen verband die großen Persönlichkeitsmerkmale mit Angst-, depressiven und Substanzgebrauchsstörungen. In einer Stichprobe aus der Grundversorgung (965 Patientinnen und Patienten) fanden Kroenke und Kollegen bei 19,5 % der Untersuchten mindestens eine Angststörung, und 41 % der Menschen mit einer Angststörung erhielten derzeit keine Behandlung.
 
 [magyarázat] Das sind Daten auf Gruppenebene. Hinter deiner Angst kann deine gegenwärtige Lebensphase, eine alte Erfahrung oder beides stehen; die Symptome allein beweisen keines von beiden.
 
@@ -47,7 +49,7 @@ Unter dem angespannten Sorgen liegt oft der Wunsch nach Sicherheit, nach einer v
 - „So ruhig kann man gar nicht sein, da ist bestimmt etwas, das ich nicht sehe.“
 - „Ich kann nicht aufhören zu grübeln.“
 
-Das Sorgen erzeugt eine Kontrollillusion: Du hast das Gefühl, du verhinderst das Schlimme, wenn du das schlechte Szenario nur lange genug wiederholst. Dabei hält es die Symptome aufrecht.
+[modell] Das Sorgen erzeugt oft eine Kontrollillusion: Es scheint, als würdest du das Schlimme verhindern, wenn du das schlechte Szenario nur lange genug wiederholst. Dabei scheint es die Symptome aufrechtzuerhalten.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -65,11 +67,11 @@ Die Angst steigt bei unerwarteten Nachrichten, neuen Aufgaben, Entscheidungen, K
 
 **Körper.** Muskelanspannung, Magenbeschwerden, schneller Herzschlag, Schlafstörungen.
 
-**Gewohnheiten.** Kaffee, Alkohol und Nikotin können vorübergehend lindern, langfristig aber verschlechtern.
+**Gewohnheiten.** Alkohol und Nikotin können vorübergehend lösen, Kaffee kann die Anspannung eher verstärken; langfristig können alle drei verschlechtern.
 
 ## Stärken und blinde Flecken
 
-*Stärke.* Die ängstliche Aufmerksamkeit ist oft sorgfältig, vorausschauend und verantwortungsbewusst. Wenn du nicht alles abdecken willst, ist gute Vorbereitung wertvoll.
+*Stärke.* Die ängstliche Aufmerksamkeit ist oft sorgfältig, vorausschauend und verantwortungsbewusst. Wenn du nicht alles im Voraus abdecken willst, ist gute Vorbereitung wertvoll.
 
 *Blinder Fleck.* Der GAD-7 misst die Häufigkeit des Sorgens, nicht seinen Inhalt. Er erfasst keine Panikattacken, keine soziale Angst, keine Zwänge und keine traumatischen Erinnerungen und trennt nicht nach dem Grund des Sorgens. Angst und gedrückte Stimmung treten oft gemeinsam auf, und der Fragebogen entscheidet das nicht.
 
@@ -77,7 +79,7 @@ Die Angst steigt bei unerwarteten Nachrichten, neuen Aufgaben, Entscheidungen, K
 
 **Angst und Furcht.** Furcht antwortet auf eine gegenwärtige Gefahr, Angst auf eine vorgestellte.
 
-**Angst und Stress.** Das Ergebnis von Stress ist die Belastung, das der Angst die Vorhersage. Beides tritt auch gemeinsam auf (siehe den monatlichen Stressindikator).
+**Angst und Stress.** Stress ist die Antwort auf die gegenwärtige Belastung, Angst die Vorbereitung auf ein befürchtetes Unheil. Beides tritt auch gemeinsam auf (siehe den monatlichen Stressindikator).
 
 **Angst und gedrückte Stimmung.** Die Symptome überschneiden sich teilweise (Schlaf, Konzentration, Müdigkeit). Wenn Freudlosigkeit oder Hoffnungslosigkeit im Vordergrund stehen, ist die Abklärung Sache einer Fachperson.
 
@@ -95,7 +97,7 @@ Die Bereichsgrenzen (5, 10, 15) stammen aus der Originalveröffentlichung, sind 
 
 **10–14: mittel.** Die Symptome sind häufig. Der Wert 10 ist derjenige, den die Fachliteratur am häufigsten als Screening-Grenze verwendet; das ist keine Diagnose, aber es lohnt sich, mit einer Hausärztin oder einem Psychologen zu sprechen.
 
-**15–21: schwere Symptomhäufigkeit.** Die Symptome sind an den meisten Tagen vorhanden. Auch das ist keine Diagnose, aber es lohnt sich, fachliche Hilfe zu suchen, besonders wenn Schlaf, Arbeit oder Beziehungen leiden. Wenn Panik, Hilflosigkeit oder verzweifelte Gedanken kommen, bleib nicht allein.
+**15–21: schwere Symptomhäufigkeit.** Die Symptome sind an den meisten Tagen vorhanden. Auch das ist keine Diagnose, aber es lohnt sich, fachliche Hilfe zu suchen, besonders wenn Schlaf, Arbeit oder Beziehungen leiden. Wenn Panik, Hilflosigkeit oder verzweifelte Gedanken kommen, bleib nicht allein: Du kannst den Telefondienst Lelki Elsősegély unter 116-123 anrufen, bei unmittelbarer Gefahr die 112.
 
 ## Fallbeispiele
 
@@ -106,11 +108,7 @@ Eszter, Károly und Lili sind erfundene Figuren; ihre Geschichten sind nur Beisp
 Eszters Wert ist 12. Vor dem Jahresabschluss schläft sie nicht, die Schultern hochgezogen.
 
 > „Wann hat das angefangen?“
-> „Vor zwei Monaten, als meine Vorgesetzte sagte, dass es eine Umstrukturierung geben wird.“
-> „Und was machst du, wenn die Gedanken kommen?“
-> „Ich rechne alles noch einmal von vorn durch.“
-> „Und danach?“
-> „Es wird nicht besser, nur anstrengender.“
+> „Vor zwei Monaten, als meine Vorgesetzte sagte, dass es eine Umstrukturierung geben wird. Seitdem rechne ich alles noch einmal von vorn durch, aber es wird nicht besser, nur anstrengender.“
 
 Eszter schreibt ihre Sorgen abends in ein Notizbuch und sortiert am nächsten Morgen aus, welche davon real sind.
 
@@ -125,7 +123,7 @@ Károlys Wert ist 17, und er spürt ein Engegefühl am Herzen. Sein Hausarzt ver
 > „So ist es sonst nicht. Es passiert nur immer etwas Schlimmes, als ob ich es wüsste.“
 > „Vor der Untersuchung lässt sich nicht sagen, was die Ursache ist, deshalb schauen wir uns auch die körperlichen Ursachen an.“
 
-Die Untersuchung ist unauffällig, danach geht er zu einem Psychologen.
+Die Untersuchung ist unauffällig, danach geht er zu einem Psychologen. Bei akuten Brustschmerzen oder Atemnot darf das Engegefühl nicht warten: Ein solches Symptom braucht sofort ärztliche Hilfe, die 112 kann angerufen werden.
 
 [példa] Wegen der körperlichen Symptome der Angst ist auch die körperliche Abklärung wichtig.
 
@@ -148,7 +146,7 @@ Lili trägt den Spaziergang in den Kalender ein, und zwei Wochen später geht si
 ## Beispiele für Gespräche
 
 - Statt „Mir geht es gut, ich bin nur müde“: „In letzter Zeit bin ich sehr angespannt und kann nicht aufhören, mir Sorgen zu machen.“
-- Sag dir selbst statt „Mach dir keine Sorgen“: „Gerade habe ich Angst, und diese Angst ist verständlich.“
+- Statt „Mach dir keine Sorgen“ sag dir selbst: „Gerade habe ich Angst, und diese Angst ist verständlich.“
 - Statt zu vermeiden: „Ich schaue, was der kleinste Schritt wäre.“
 
 ## Übungen
@@ -173,7 +171,7 @@ Vier kleine Experimente gegen die Anspannung, die du auch ohne fachliche Hilfe a
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die Symptome seit Wochen bestehen, die Summe 10 oder mehr beträgt oder sich dein Schlaf, deine Arbeit und deine Beziehungen verschlechtern, such deine Hausärztin oder einen Psychologen auf. Wenn zur Angst Hoffnungslosigkeit, der Wunsch, dir selbst etwas anzutun, oder Todeswünsche kommen oder dich eine Panikattacke trifft, hol dir noch heute Hilfe: Du kannst die Nummer 116-123 (Ungarn) Lelki Elsősegély (Seelische Erste Hilfe) anrufen, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Bei Brustschmerzen, Atemnot oder dem Gefühl, gleich ohnmächtig zu werden, warte nicht: Du brauchst sofort ärztliche Hilfe, ruf die 112 an. Wenn die Symptome seit Wochen bestehen, die Summe 10 oder mehr beträgt oder sich dein Schlaf, deine Arbeit und deine Beziehungen verschlechtern, such deine Hausärztin oder einen Psychologen auf. Wenn zur Angst Hoffnungslosigkeit, der Wunsch, dir selbst etwas anzutun, oder Todeswünsche kommen oder dich eine Panikattacke trifft, hol dir noch heute Hilfe: Du kannst die Nummer 116-123 (Ungarn) Lelki Elsősegély (Seelische Erste Hilfe) anrufen, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 

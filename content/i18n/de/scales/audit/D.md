@@ -19,6 +19,8 @@ Die Skala besteht aus drei Items, die sich alle auf das letzte Jahr beziehen und
 
 Den AUDIT stellten 1993 Saunders und sein Team vor: Er ist das Produkt eines WHO-Programms in sechs Ländern, dem die Daten von 1888 Personen in der Grundversorgung zugrunde lagen. Die volle Fassung mit zehn Fragen geht Konsum, Trinkverhalten und alkoholbedingte Schäden durch. Die Zusammenfassung von Reinert und Allen aus dem Jahr 2007 bewertete zum Beispiel die Retest-Reliabilität günstig und wies darauf hin, dass die nicht englischsprachigen Fassungen noch untersucht werden müssen.
 
+Die drei Aussagen sind die Fragen 4–6 des AUDIT, der Teil, der den Abhängigkeitssymptomen am nächsten liegt. Für sich allein sagen sie nicht, wie dein Trinkmuster insgesamt aussieht: Dafür muss man auch die Menge und die Folgen sehen. Den vollständigen Zehn-Fragen-Wert zeigt nach der eigenen Zoneneinteilung dieses Repositoriums eine separate Seite (audit.total); den D-Wert liest du am besten zusammen mit ihm.
+
 Der auf der Seite laufende Text ist eine selbstgemachte Übersetzung, eine ungarische Validierung habe ich nicht gefunden. Auch für diese drei Fragen ordnen wir keinen veröffentlichten Schwellenwert zu.
 
 Die drei Items diagnostizieren nicht und sagen nicht, ob eine Abhängigkeit besteht. Sie beruhen auf Selbstauskunft, und schon eine einzelne auffällige Antwort kann bedeutsam sein. Hoch gepunktete Kontrollfragen sind dagegen Zeichen, die man ernst nehmen und mit einer Fachperson besprechen sollte.
@@ -78,6 +80,8 @@ Der aufrechterhaltende Kreislauf: Kontrollverlust, Scham, eine neue Absicht, dan
 **Freundschaft.** Freunde sind manchmal die Ersten, die die Veränderung bemerken. Wenn dich jemand anspricht, ist das Vertrauen, kein Angriff.
 
 **Gesundheit.** Schlaf, Gemüt und Körper können ebenfalls betroffen sein; ein ärztliches Gespräch kann die körperliche Sicherheit in Ordnung bringen.
+
+**Straßenverkehr und Medikamente.** Wenn das Aufhören schwerfällt, ist die Kombination aus Fahren und Alkohol besonders riskant; entscheide deshalb im Voraus, wie du nach Hause kommst, bevor du zu trinken beginnst. Bei Beruhigungs-, Schlaf- oder Schmerzmitteln kann die Wirkung von Alkohol unberechenbarer sein; frage dazu deine Ärztin oder deinen Arzt oder die Apotheke.
 
 ## Stärken und blinde Flecken
 

@@ -25,13 +25,15 @@ The three ranges (rare, medium, frequent) are an arbitrary division by the inter
 
 The essence of the model is that the same gesture does not say the same amount to everyone. If words are your main channel, spoken appreciation strengthens you, and its absence can leave otherwise caring everyday life feeling empty. According to the model, misunderstanding arises because everyone tries to love in their own language.
 
-[kutatás] In 2025, Flicker and Sancier-Barbosa tested Chapman's most important claim on a sample of 696 people, and it was not confirmed: those who received more in their partner's primary language did not become more satisfied as a result. According to the authors, words (and time together) signaled even better how loved someone feels and how satisfied they are.
+[kutatás] In 2025, Flicker and Sancier-Barbosa tested Chapman's most important claim on a sample of 696 people, and in this study it was not confirmed: those who received more in their partner's primary language did not become more satisfied or feel more loved as a result. Words of affirmation and quality time did, however, predict perceived love and relationship satisfaction better than whether someone received more in their partner's primary language.
 
-[magyarázat] This does not prove that words matter to everyone, but that the claim “everyone has one main language, and care counts only in that one” did not hold up. In this sample, words seemed to be a generally useful channel.
+[kutatás] Other studies give a mixed picture. Mostova and colleagues (2022), with 100 heterosexual couples, found that those who expressed their feelings the way their partner wished were more satisfied with their relationship and sex life; a sign of the role of empathy appeared only among men. Coy and Rodriguez (2023), with 84 couples, found that people often misjudge their partner's preferred signs of affection, and that more accurate knowledge went together with greater satisfaction. These are associations, not proof that matching the "language" causes satisfaction.
+
+[magyarázat] This does not prove that words matter to everyone. It shows that the claim "everyone has one main language, and care only counts in it" found no confirmation in one study. What may be the common core of the studies is rather that knowing your partner's preferred signs, and paying attention to them, may count more than whether you got your "primary language".
 
 [kutatás] Gable and colleagues filmed 79 dating couples while they told each other good and bad news. Two months later, the reactions to good news were related to the state of the relationship and to breakups, and more strongly than reactions to bad news.
 
-[magyarázat] So appreciation can be more than a nice extra: how your partner reacts to good news can be one indicator of the relationship. The study was small and involved young couples, so generalize cautiously.
+[magyarázat] A partner's response to good news can be one indicator of the relationship. This is related to what words of affirmation mean, but not identical: the study did not measure a "love language", it measured responses to good news. It involved small, young couples, so generalise with caution.
 
 The difference between a “kind word” and an “appreciative sentence” is specificity. “You're good” is pleasant; “I saw that you didn't raise your voice in the argument, and I valued that” may have a greater effect, because it shows that someone was paying attention.
 
@@ -111,7 +113,7 @@ None of the bands is “better”. What matters is whether the score helps the c
 
 ## Cases
 
-Marcell, Ildikó and Gyula are three fictional people; they are for illustration.
+Marcell, Ildikó, Gyula and Anita are fictional people; they are for illustration.
 
 ### Marcell, 31, courier
 
@@ -155,7 +157,19 @@ Gyula gets one afternoon a week with his grandson, and feels again that he matte
 
 [kérdés] Who could tell you that you matter, and whom would you ask?
 
-**What do the three stories show together?** With Marcell, the spoken sentence had to be found; with Ildikó, the translation between two languages; with Gyula, appreciation of a role. What they have in common is that the wish could be put into words.
+### Anita, 29, project manager
+
+At work Anita gets praise from her boss almost every day ("you're brilliant", "it wouldn't work without you"), yet she feels more and more empty. Rarely, but the same boss keeps her until the evening, and it is hard to refuse his requests.
+
+[példa] In Anita's case words show two faces: the praise feels good but is not tied to concrete observation, and almost always a request or an expectation follows. Here words serve less to affirm and more to bind.
+
+A colleague once tells her: "Yesterday I saw clearly that you rewrote the start of the client presentation, and that made it understandable." Anita remembers this for days, her boss's praise hardly at all.
+
+What to watch for? The difference between flattery and appreciation lies in concreteness, reciprocity, and whether you can freely say no after the praise.
+
+[kérdés] Whose words do you like to listen to, and where do you feel there is some demand behind the word?
+
+**What do the four stories show together?** With Marcell, the spoken sentence, with Ildikó, the translation between two languages, with Gyula, the recognition of a role, and with Anita, the difference between the genuine and the flattering word had to be found. What they share is that the wish could be said out loud, and that the word had to respect the other person's freedom.
 
 ## Communication examples
 

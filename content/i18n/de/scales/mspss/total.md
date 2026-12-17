@@ -21,9 +21,11 @@ Der Gesamtmittelwert gibt das allgemeine Niveau der wahrgenommenen Unterstützun
 
 [kutatás] Für die günstige Wirkung von Unterstützung gibt es zwei Haupterklärungen: den Haupteffekt (Unterstützung tut grundsätzlich gut) und die Stresspuffer-Theorie (sie schützt vor allem bei starker Belastung, siehe Cohen und Wills, 1985). Eine Metaanalyse zu Kindern und Jugendlichen stützte den Haupteffekt und fand den Puffereffekt vor allem bei chronisch kranken jungen Menschen (Rueger und Kollegen, 2016).
 
-[modell] In einer großen Metaanalyse hatten beziehungsreichere Menschen eine anderthalbfach höhere Überlebenschance (Holt-Lunstad, 2010), doch das bezieht sich auf breitere Maße der sozialen Einbettung, nicht auf den MSPSS.
+[kutatás] In einer großen Metaanalyse (148 Studien, 308.849 Teilnehmende) hatten Menschen mit stärkeren sozialen Beziehungen eine anderthalbfach höhere Überlebenschance (OR = 1,50; Holt-Lunstad u. a., 2010), doch das bezieht sich auf breitere Maße der sozialen Einbettung, nicht auf den MSPSS.
 
 [magyarázat] Der Gesamtmittelwert zeigt, womit du rechnest; er zeigt nicht, ob du angebotene Hilfe auch annehmen kannst.
+
+[modell] Wahrgenommene und tatsächlich erhaltene Unterstützung können auseinanderliegen: Die erste ist das Vertrauen in die Verfügbarkeit von Hilfe, die zweite das, was du wirklich bekommst, und beide gehen nicht immer zusammen. Wer viel auf andere zählt, sie aber selten bittet, kann einen Mangel erleben, obwohl das Netz da ist; wer viel erhält, es aber nicht als sicher empfindet, ebenso. Auch das Bitten um Hilfe unterscheidet sich kulturell: Mancherorts ist Unterstützung in der Familie selbstverständlich, anderswo ist das Bitten mit der Angst verbunden, zur Last zu fallen, und der Fragebogen fragt danach nicht.
 
 ## Woher es kommen kann {d}
 
@@ -56,6 +58,8 @@ Bei hohem Gesamtmittelwert ist Unterstützung eine Ressource. Der blinde Fleck: 
 ## Abgrenzung
 
 **Unterstützung und Einsamkeit.** Der UCLA-3 fragt nach fehlender Gesellschaft; der MSPSS nach dem Gefühl, dass Hilfe erreichbar ist. **Wahrgenommene und erhaltene Unterstützung.** Beide können auseinanderliegen, weil sie unterschiedliche Hintergründe haben. **Unterstützung und Bedürfnisbefriedigung.** Die Verbundenheitsskala des BPNSFS fragt, wie viel Zugehörigkeit du erlebst.
+
+**Die drei Subskalen getrennt.** Neben dem Gesamtmittelwert lohnt der Blick auf die Mittelwerte der besonderen Person (mspss.SO), der Familie (mspss.FA) und der Freunde (mspss.FR). Einige Beispiele, keine Regeln: Ist die besondere Person niedrig und sind Familie und Freunde hoch, fehlt vielleicht die engste, vertraute Beziehung, während das weitere Netz lebt. Ist die Familie niedrig und sind die Freunde hoch, kommt die Unterstützung möglicherweise aus gewählten Beziehungen. Sind die Freunde niedrig, aber besondere Person und Familie hoch, ruht deine Unterstützung auf wenigen Menschen und kann brüchig sein. Die Subskalen haben je drei Items, daher verschiebt schon eine einzelne Antwort sie spürbar.
 
 ## Niedrige, mittlere und hohe Punktzahl {d}
 

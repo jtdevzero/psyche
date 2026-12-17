@@ -17,17 +17,21 @@ title: Alcohol use (AUDIT total score)
 
 The ten items circle three topics: the frequency and amount of drinking, the signs of losing control, and the consequences of drinking, for example guilt, memory loss, injury or other people's concern. Most answers are worth 0-4 points, for the last two questions 0, 2 or 4.
 
-The AUDIT was developed in a WHO multi-country collaboration. According to Saunders and colleagues, the questions were selected on the basis of data from 1,888 people who appeared in family doctors' offices; of those found to have harmful or hazardous alcohol use, 92% had 8 or more points, and of the non-hazardous drinkers 94% had fewer than 8. According to the review by Reinert and Allen, the questionnaire works well for screening, but for recognizing hazardous drinking and, in women, harmful use, the originally proposed cutoff of 8 points should be set lower.
+The AUDIT was developed in a WHO multi-country collaboration. According to Saunders and colleagues, the questions were selected from a 150-item assessment schedule administered to 1,888 people attending primary care facilities; of those diagnosed with hazardous or harmful alcohol use, 92% had a score of 8 or more, and 94% of those with non-hazardous consumption scored below 8. According to the review by Reinert and Allen, the questionnaire works well for screening, but the originally recommended cut-point of 8 would need to be lowered for detecting hazardous drinking and for identifying dependence or (in women) harmful use.
+
+A "standard drink" in this questionnaire means about 10 grams of pure alcohol: roughly 2.5 dl of beer, 1 dl of wine or 3 cl of spirits. A large beer (5 dl) is therefore about two drinks. If you drink from glasses of many sizes, it is worth using this conversion; otherwise you can easily underestimate the amount.
+
+The ten items yield three subscales. Consumption (0–12) reflects how often you drink, the usual amount, and how often you have six or more drinks on one occasion. Loss of control (0–12) reflects difficulty stopping, things left undone because of drinking, and the morning "eye-opener". Consequences (0–16) reflects guilt, memory blackouts, injury and others' concern. Read them together with the total: the same 9 points can mean a lot of drinking without consequences, or less drinking with many difficulties, and these call for different next steps.
 
 The Hungarian text is a local translation, and I did not find a validation for it. The bands published in the WHO manual (0-7, 8-15, 16-19, above 20) are included here only with this remark. The AUDIT does not diagnose: the word "dependence" in the summary labels refers only to a possibility, and the actual determination is made by a professional in an interview.
 
 ## How it works {d}
 
-[modell] Alcohol use typically takes shape gradually. First the drinking increases or becomes more frequent, then the control of the habit loosens, then the consequences appear. The score sums up these steps, which is why it is worth looking at which part the most points come from.
+[modell] For many people, alcohol use takes shape gradually: drinking increases or becomes more frequent, control over the habit loosens, and consequences appear. Several courses are possible; for some people the consequences come before the amount. The score sums up these parts, so it is worth looking at which subscale the most points come from.
 
 A familiar cycle: tension or tiredness, drinking, temporary relief, worse sleep and mood the next day, tension again. The relief teaches the habit, and the consequence gives a reason for the next round.
 
-[kutatás] According to the experience-sampling study by Kashdan and colleagues, precisely distinguishing emotions can be a protective factor against excessive drinking. The meta-analysis by Kotov and colleagues examined the relationship between personality traits and substance use disorders.
+[kutatás] In the experience-sampling study by Kashdan and colleagues, with 106 underage social drinkers, those who experienced intense negative emotions drank less when they were better at naming their emotions. This suggests that differentiating emotions precisely may be a protective factor, but the sample is young and non-clinical, so it cannot simply be generalized to adults. The meta-analysis by Kotov and colleagues examined the link between personality traits and substance use disorders.
 
 [magyarázat] All of this is a group-level association. It does not follow from it that emotional difficulty causes drinking, or the other way around.
 
@@ -92,6 +96,8 @@ Common triggering situations: stress at work, social events, loneliness, conflic
 The bands published in the WHO manual are as follows; the Hungarian translation has not been validated, so they are only informational reading frames.
 
 **0-7: low risk.** According to the questionnaire, your pattern falls in the low-risk zone. This does not mean that the same level is safe for everyone.
+
+[magyarázat] The low zone is not a "free" zone in some situations: during pregnancy, when taking certain medications, before driving, at an older age or with an existing illness, alcohol calls for a different weighing, and the score does not show this. Your family doctor or treating physician can advise you personally; this chapter is general text and gives no quantity recommendation.
 
 **8-15: hazardous use.** It is worth thinking over your habits, looking at in which part you gained points, and if needed talking with your family doctor.
 

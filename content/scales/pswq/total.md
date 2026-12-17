@@ -5,7 +5,7 @@ instrument: pswq
 tier: C
 status: mintafejezet
 review: nincs
-sources: [meyer1990, brown1992, bani2023, brosschot2006, hirsch2012, behar2009, ehring2011]
+sources: [meyer1990, brown1992, bani2023, brosschot2006, hirsch2012, behar2009, ehring2011, khoury2013]
 related: [gad7.total, ius12.total, rrs.brood, ders.total, pss.total, bf.N]
 updated: 2026-12-16
 ---
@@ -26,7 +26,7 @@ A PSWQ-t Meyer, Miller, Metzger és Borkovec dolgozta ki; az 1990-es közlemény
 
 Brown, Antony és Barlow később 436 szorongásos beteg és 32 egészséges kontroll mintáján egydimenziósnak találta a kérdőívet, és azt, hogy a generalizált szorongásos csoportot elkülöníti a többi szorongásos zavartól, az obszesszív-kompulzív zavartól is. Ezek a közlemények a skála tulajdonságairól szólnak, nem rólad.
 
-A PSWQ egy gondolkodási szokást vizsgál: hogy az aggódás mennyire általános, és mennyire nehéz félretenni. Nem méri a pillanatnyi szorongás erősségét, a testi tüneteket, és nem diagnosztikus eszköz. A tételek és a pontozás nyílt hozzáférésű forrásból ellenőrzöttek: Bani Issa és munkatársai közleménye a tizenhat állítást, az 1–5 fokú skálát, az 1., 3., 8., 10. és 11. fordított tételt és a 16–80 ponttartományt közli. Magyar nyelvű validált változatot nem találtam, az itteni tételek saját fordítások. Értékhatárt ezért nem adunk, publikált határérték átvétele nélkül.
+A PSWQ egy gondolkodási szokást vizsgál: hogy az aggódás mennyire általános, és mennyire nehéz félretenni. Nem méri a pillanatnyi szorongás erősségét, a testi tüneteket, és nem diagnosztikus eszköz. A tételek és a pontozás nyílt hozzáférésű forrásból ellenőrzöttek: Bani Issa és munkatársai közleménye a tizenhat állítást, az 1–5 fokú skálát, az 1., 3., 8., 10. és 11. fordított tételt és a 16–80 ponttartományt közli. Ez a közlemény egy alvás-higiéniás kísérleti vizsgálat, amely a PSWQ-t eredményváltozóként használta; a skála eredeti forrása Meyer és munkatársai 1990-es cikke, ezt érdemes elsődleges hivatkozásnak tekinteni. Magyar nyelvű validált változat nem ismert, az itteni tételek saját fordítások. Értékhatár ezért nincs, mert publikált határérték átvétele nem történt.
 
 ## Hogyan működik {d}
 
@@ -69,7 +69,7 @@ A „ha nem aggódom, felelőtlen vagyok” mondat különösen sokat számítha
 
 Gyakori kiváltók: határidők, váratlan hírek, várakozás eredményre, döntések előtti órák, az egészséggel, pénzzel vagy gyerekekkel kapcsolatos bizonytalanság.
 
-[modell] A sématerápiás nyelven háromféle válasz különíthető el.
+[modell] A sématerápia megküzdési válaszaiból átvett, az aggódásra nem vizsgált, egy lehetséges modell háromféle választ különít el.
 
 **Behódolás.** Úgy fogadod, hogy „én már csak ilyen vagyok”, és az aggodalmak vezetnek. A nap egy része az aggodalmakkal telik.
 
@@ -109,7 +109,7 @@ A kör gyakran így zár: aggodalom, kis megkönnyebbülés a tervezéstől vagy
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Sávot nem húzunk, mert publikált határértéket nem vettünk át. Az alábbi leírás tájékozódás, nem népességi rangsor.
+Sáv nincs, mert publikált határérték átvétele nem történt. Az alábbi leírás tájékozódás, nem népességi rangsor.
 
 **Alacsonyabb érték.** A tizenhat állítás többségét kevésbé érzed jellemzőnek. Ez általában azt jelzi, hogy az aggodalom ritkább vagy könnyebben elengedhető, de jelenthet kerülést is, ha közben fontos dolgok elmaradnak.
 
@@ -117,7 +117,7 @@ Sávot nem húzunk, mert publikált határértéket nem vettünk át. Az alábbi
 
 **Magasabb érték.** Az aggódás gyakori, eluralkodó, és nehéz abbahagyni. Ha ez életvitelt akadályoz vagy tartós, érdemes szakemberrel beszélni. A pontszámból sem diagnózis, sem ok nem olvasható ki.
 
-A fordított tételek külön is megnézhetők: ha ott magas a pontszámod, azaz nehezen engeded el a gondokat, az más mintát jelez, mint az, hogy az „állandóan aggódom”-hoz hasonló tételeken magas.
+Az öt fordított tételt (1., 3., 8., 10., 11.) az oldal már átfordítva számolja bele az összegbe, ezért egyenként nem érdemes kiolvasnod belőlük semmit: a nyers válasznál ezeken a magas érték épp az aggódás hiányát jelenti, és az 1., 3. vagy 10. tétel nem is a gondok elengedéséről szól. A pontszámot egészként értelmezd.
 
 ## Esetek
 
@@ -141,11 +141,11 @@ Ebből az látszik, hogy a sorrend és a kijelölt időpont tehermentesíthet.
 
 [kérdés] Melyik tétel van a te estéli listádon, amely valóban nem várhat reggelig?
 
-### Gábor, 58 éves, géplakatos
+### Kálmán, 58 éves, géplakatos
 
-Gábor pontszáma alacsony. Azt mondja, hogy nem szokott aggódni, és a családja szerint ezért nehéz vele orvoshoz menni.
+Kálmán pontszáma alacsony. Azt mondja, hogy nem szokott aggódni, és a családja szerint ezért nehéz vele orvoshoz menni.
 
-[példa] Gábornál az alacsony pontszám mögött elkerülés is állhat: a nem-aggódás itt a halogatás egyik formája.
+[példa] Kálmánnál az alacsony pontszám mögött elkerülés is állhat: a nem-aggódás itt a halogatás egyik formája.
 
 A lánya mondja:
 
@@ -153,7 +153,7 @@ A lánya mondja:
 > „Majd elmúlik, minek aggódjak.”
 > „Nem aggódni kell. Időpontot kell kérni.”
 
-Gábor végül elmegy a háziorvosához. Utána úgy fogalmaz, hogy nem az aggódás hiányzott, hanem egy lépés.
+Kálmán végül elmegy a háziorvosához. Utána úgy fogalmaz, hogy nem az aggódás hiányzott, hanem egy lépés.
 
 Ebből az látszik, hogy az alacsony szám sem mindig nyugalom: a gond kimaradhat.
 
@@ -202,12 +202,20 @@ Jegyezd fel, mitől tartottál, majd később azt, mi történt. Nézd meg, hán
 
 *Vigyázz:* ha a valóság nehezebb volt, mint vártad, ne ezzel értékeld az aggódásod „jogosságát”.
 
+## Mi segíthet?
+
+[kutatás] Behar és munkatársai áttekintése öt elméleti modellt vet össze az aggódásról és a generalizált szorongásról, és mindegyikhez a hozzá tartozó, bizonyítékokon alapuló beavatkozásokat tárgyalja. A modellek közös vonása szerintük a belső élmények (gondolatok, érzések) elkerülésének hangsúlya.
+
+[magyarázat] Hétköznapi szinten ez azt jelenti, hogy az aggódási idő mellett több irányból lehet dolgozni: a bizonytalanság elviselésének gyakorlásával (kis lépésekben, a „nem tudom biztosan” érzés vállalásával), az aggódásról való gondolkodás megfigyelésével, vagy az elfogadás-alapú munkával, amely nem harcol a gondolatokkal. Ilyen irányokat a kognitív viselkedésterápia és az elfogadás- és elköteleződés-terápia (ACT) is használ; hogy neked melyik illik, szakemberrel érdemes kiválasztani. A mindfulness-alapú terápiák metaanalízise (Khoury és mtsai 2013, 209 vizsgálat) különösen a szorongás, a depresszió és a stressz csökkentésében találta őket hatásosnak, bár ez az eredmény nem az aggódásra, hanem általában a szorongásos és hangulati panaszokra vonatkozik.
+
+Ez nem diagnózis és nem kezelési javaslat: ha az aggódás hónapok óta tart, vagy a mindennapjaidat akadályozza, a következő szakasz segít eldönteni, mikor érdemes szakemberhez fordulnod.
+
 ## Mikor érdemes segítséget kérni?
 
-Ha az aggódás hónapok óta tart, megzavarja az alvásod, a munkád vagy a kapcsolataid, és egyedül nem boldogulsz vele, érdemes háziorvoshoz, pszichológushoz vagy pszichiáterhez fordulnod. Ha kilátástalanság vagy önbántó gondolat is felbukkan, ne várj: a 116-123-as Lelki Elsősegély Telefonszolgálat ingyenesen, éjjel-nappal hívható, közvetlen életveszélyben pedig a 112.
+Szakemberek általában három dolgot néznek: mióta tart az aggódás (hónapok, nem néhány hét), mennyire van jelen a napok nagy részében, és mennyire gátol az alvásban, a munkában, a kapcsolatokban vagy a testi állapotodban (például tartós feszültség, fáradtság). Ha az aggódás hónapok óta tart, megzavarja az alvásod, a munkád vagy a kapcsolataid, és egyedül nem boldogulsz vele, érdemes háziorvoshoz, pszichológushoz vagy pszichiáterhez fordulnod. Ha kilátástalanság vagy önbántó gondolat is felbukkan, ne várj: a 116-123-as Lelki Elsősegély Telefonszolgálat ingyenesen, éjjel-nappal hívható, közvetlen életveszélyben pedig a 112.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Források: a kérdőív kidolgozása (Meyer 1990), klinikai mintán végzett pszichometriai vizsgálata (Brown 1992), tételek és pontozás nyílt hozzáférésű közlésben (Bani Issa 2023), az aggódás hatása a stresszválaszra (Brosschot 2006), a kognitív modell (Hirsch 2012), a generalizált szorongás elméleti modelljei (Behar 2009), a tartalomfüggetlen ismétlődő negatív gondolkodás mérése (Ehring 2011).
 
-A hivatkozott munkák zöme angol nyelvű, diák- vagy betegmintán készült, csoportszintű mintázatot ír le, a modellek egy része pedig vitatott. A magyar tételek saját fordításban vannak, validálás nélkül; a szám nem diagnózis és nem előrejelzés. Szakmai lektorálás nem történt.
+A hivatkozott munkák zöme angol nyelvű, diák- vagy betegmintán készült, csoportszintű mintázatot ír le, a modellek egy része pedig vitatott. A magyar tételek saját fordításban vannak, validálás nélkül; a szám nem diagnózis és nem előrejelzés. Szakember nem lektorálta.

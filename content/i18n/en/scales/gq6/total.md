@@ -19,13 +19,15 @@ The questionnaire has six statements, and for each you mark on seven steps how m
 
 The instrument comes from the 2002 work of McCullough, Emmons and Tsang, consisting of four studies. According to the authors, both self-report and observer ratings were linked to positive emotions and indicators of well-being, to helping behaviour and to religiosity, and negatively to envy and a materialistic orientation. These relationships remained after filtering out extraversion, neuroticism and agreeableness. The six-item version is unidimensional; in a sample of 298 African American adults at risk of heart disease, Cousin and colleagues also confirmed acceptable internal reliability (alpha 0.73) and the one-factor structure, and gratitude went together with positive emotion and spiritual well-being, and negatively with low mood.
 
+[modell] In the usual description of gratitude, what counts is how often, how intensely and for how many things it extends. In this platform's reading, the six items touch these from different sides: the long list (2.) the span, "many kinds of people" (4.) the circle of people, the reverse item "a long time can pass before I feel grateful" (6.) frequency and threshold, and the reverse item "I don't see much to be grateful for" (3.) the narrowing of attention. This classification is not the authors'; the items give a single total, no sub-scores.
+
 The scale does not measure concrete gratitude but a longer-term readiness. It does not show what you are grateful for, nor whether it is sincere or stems from duty. It does not replace examining well-being, low mood or relationships. Six items are too few to give a nuanced picture. The questionnaire is a local translation; I did not find a validation of the Hungarian version. The site's description refers to the distribution of an American adult sample (35 or less is the lower quarter, above 39 the upper half); I did not verify this number, so treat it as orientation, not as a benchmark.
 
 ## How it works {d}
 
 [modell] Gratitude consists of two moments: you notice that you received something good, and you acknowledge that this is not entirely self-evident. The first is a matter of attention, the second of appraisal. If attention narrows to what is lacking, to the deadline or to the next task, gratitude appears less.
 
-A typical cycle works like this. If you notice that someone helped, you feel better and are more inclined to reciprocate. Reciprocating strengthens the relationship, and the relationship in turn brings even more noticeable good. The reverse cycle works similarly: emphasising what is lacking pulls you away from the other person, which brings less good, and the feeling of "I have nothing to be thankful for" grows stronger.
+[modell] One possible cycle works like this. When you notice that someone helped, you feel better and are more inclined to reciprocate. Reciprocating strengthens the relationship, and the relationship brings even more good that you can notice. The reverse cycle works similarly: emphasising what is lacking pulls you away from the other person, which brings less good, and the feeling of "I have nothing to thank anyone for" strengthens.
 
 [kutatás] In three experiments by Emmons and McCullough, participants were randomly assigned to a "gratitude list", a "hassles list" or a neutral group; in the gratitude groups well-being improved in several areas, and the effect on positive emotion was the most stable. According to the review by Wood and colleagues, gratitude is closely related to well-being however it is defined, and simple exercises for increasing gratitude are considered promising but still of limited tested value. According to the meta-analysis by Davis and colleagues, gratitude exercises showed a small effect on well-being compared with a no-treatment control (d = 0.31), the effect compared with an active comparison was small (d = 0.17), and compared with another psychological intervention there was no difference.
 
@@ -67,7 +69,7 @@ The sentence "I should be grateful, but I don't feel it" is especially important
 
 Gratitude is often pushed into the background at times of rush, exhaustion, loss, argument or comparison. Holidays, the end of hard periods, or unexpected help, by contrast, can bring it out.
 
-[modell] The three response modes of schema therapy also appear in gratitude.
+[modell] A possible reading: the three coping modes of schema therapy (surrender, avoidance, overcompensation) may also be recognisable in relation to gratitude. This is the page's own interpretation; it has not been studied for gratitude.
 
 **Surrender.** You accept that "I have nothing to be thankful for", and do not look for it. Attention directed at the lack strengthens the belief.
 
@@ -87,7 +89,9 @@ The maintaining cycle is usually the linking of "nothing is enough" and "anyone 
 
 **Work.** Recognition of colleagues and feedback are one of the foundations of the workplace atmosphere. In a period of burnout this is harder.
 
-**Health and difficult times.** In illness or loss, gratitude does not deny the pain. Grief and gratitude can exist at once, and if it does not work, that is fine.
+**Religiosity and community.** McCullough et al. (2002) found the grateful disposition related to religiousness and spirituality as well. If faith or community matters to you, gratitude may find a natural language there; if not, this is not a shortcoming.
+
+**Health and difficult times.** During illness or loss, gratitude does not deny the pain. Sorrow and gratitude can exist at the same time, and if it does not work, that is fine. In grief especially: if others try to comfort you with "be grateful that…", it can hurt; gratitude is not obligatory then either, and it does not replace grieving. If grief has left you completely paralysed for weeks, it is worth seeking help.
 
 ## Strengths and blind spots
 
@@ -113,7 +117,7 @@ The maintaining cycle is usually the linking of "nothing is enough" and "anyone 
 
 The bands (35 or less, 36–38, 39 or more) are this site's orientation aids; according to the site they are based on the distribution of an American adult sample. I did not verify the number, it has not been tried on a Hungarian sample, and there is no clinical cut-off behind it.
 
-**Less often experienced gratitude (6–35).** You find most of the six statements less true. This often indicates a burdened period, and not a character flaw. It is worth looking at what draws your attention elsewhere.
+**Gratitude experienced less often compared with the American sample (6–35).** Within the sample you fall in the lower quarter, but that does not mean you feel little: even 35 points is high agreement. If the value is still low, it often points to a loaded period, not a character flaw. It is worth looking at what draws your attention elsewhere.
 
 **Medium (36–38).** Gratitude is sometimes present, sometimes pushed into the background. This is the most common range, and a good basis for fine-tuning.
 

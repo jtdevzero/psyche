@@ -18,8 +18,8 @@ export function radar(current,old){
  const point=(i,r)=>[180+Math.sin(i*2*Math.PI/5)*r,170-Math.cos(i*2*Math.PI/5)*r]
  const shape=x=>keys.map((k,i)=>point(i,typeof x==='number'?x:(x.d[k][1]-12)*2.5)).join(' ')
  return `<section class="radar"><h3>Az öt vonásod</h3><svg viewBox="0 0 360 328" role="img" aria-label="Big Five, a középpont 12, a külső vonal 60 pont">
- ${[30,60,90,120].map(r=>`<polygon points="${shape(r)}" fill="none" stroke="currentColor" opacity=".22"/>`).join('')}
- ${keys.map((k,i)=>`<path d="M180 170L${point(i,120)}" stroke="currentColor" opacity=".28"/><text x="${point(i,146)[0]}" y="${point(i,146)[1]+5}" text-anchor="middle" fill="currentColor">${k}</text>`).join('')}
+ ${[30,60,90,120].map(r=>`<polygon points="${shape(r)}" class="rg10"/>`).join('')}
+ ${keys.map((k,i)=>`<path d="M180 170L${point(i,120)}" class="rg10"/><text x="${point(i,146)[0]}" y="${point(i,146)[1]+5}" text-anchor="middle" fill="currentColor">${k}</text>`).join('')}
  ${usable(old)?`<polygon id="oldShape" points="${shape(old)}" stroke="#b37c3a" stroke-dasharray="6 4" stroke-width="3" fill="none"/>`:''}
  <polygon points="${shape(current)}" stroke="var(--blue)" fill="var(--blue)" fill-opacity=".16" stroke-width="3"/>
  ${keys.map((k,i)=>{const [x,y]=point(i,(current.d[k][1]-12)*2.5);return `<circle cx="${x}" cy="${y}" r="5" fill="var(--blue)"/>`}).join('')}</svg>

@@ -5,7 +5,7 @@ title: Unsicherheitsintoleranz (IUS-12-Gesamtwert)
 
 ## Kurz gefasst {r}
 
-[példa] Ein medizinischer Befund ist seit zwei Tagen „in Bearbeitung“. Du weißt nicht, was drinsteht, und das Warten ist schwerer als alles, was der Befund enthalten könnte. Währenddessen tust du allerlei, um nicht daran zu denken, doch der Gedanke kommt zurück.
+[példa] Ein medizinischer Befund ist seit zwei Tagen „in Bearbeitung". Du weißt nicht, was drinstehen wird, und das Warten ist oft schwerer als der Befund selbst wäre. Zwischendurch tust du allerlei, um nicht daran zu denken, aber der Gedanke kommt zurück.
 
 [modell] Die zwölf Aussagen des IUS-12 untersuchen, wie schwer es dir fällt, wenn der Ausgang einer Sache nicht vorhersehbar ist. Zu jedem Item gibst du eine fünfstufige Antwort, der Gesamtwert reicht also von zwölf bis sechzig, und je höher er steigt, desto stärker ist die Schwierigkeit. Umgekehrt gewertete Aussagen gibt es nicht. Der Fragebogen besteht aus zwei Teilen: Der eine fragt nach der auf die Zukunft gerichteten Unruhe, der andere nach dem Erstarren wegen Ungewissheit.
 
@@ -17,15 +17,17 @@ title: Unsicherheitsintoleranz (IUS-12-Gesamtwert)
 
 Carleton und Kolleginnen und Kollegen beschreiben Unsicherheitsintoleranz als die Neigung, die Möglichkeit eines negativen Ereignisses für unannehmbar zu halten, unabhängig von der Wahrscheinlichkeit seines Eintretens. Die zwölf Items umfassende Kurzfassung wurde aus der ursprünglichen 27-Items-Skala an zwei Studierendenstichproben abgeleitet, und es wurde eine Zwei-Faktoren-Struktur gefunden.
 
-Die Summe der zwölf Aussagen beschreibt eine eigenschaftsartige Haltung zur Ungewissheit. Sie misst nicht, wie viel Sorge du gerade hast, ist kein klinisches Angstniveau und sagt nichts über eine Angststörung. Nach Wortlaut und Auswertung, wie sie in Open-Access-Veröffentlichungen geprüft wurden, ist jedes Item 1–5, die Summe 12–60 (Vadivel 2022, Feng 2022).
+Die Summe der zwölf Aussagen beschreibt eine eigenschaftsartige Haltung zur Ungewissheit. Sie misst nicht, wie viel Sorge du gerade hast, ist kein klinisches Angstniveau und sagt nichts über eine Angststörung. Nach Wortlaut und Auswertung, wie sie in Open-Access-Veröffentlichungen geprüft wurden, ist jedes Item 1–5, die Summe 12–60 (Feng 2022).
 
-Die ungarische Übersetzung ist hier eigene Arbeit. Es gibt eine ungarische Validierungsstudie (Bakos und Koós 2024, nichtklinische Stichprobe von 1747 Personen); den dort verwendeten Text habe ich nicht übernommen, ich verweise nur darauf. Diese Studie bestätigte die Zwei-Faktoren-Struktur nicht durch konfirmatorische Faktorenanalyse, die explorative Analyse fand aber dieselben zwei Faktoren, und die interne Reliabilität war ausgezeichnet. Wir nennen keinen Grenzwert: Es wurde kein veröffentlichter Wert übernommen.
+Die ungarische Übersetzung ist hier eigene Arbeit. Eine ungarische Validierungsstudie existiert (Bakos und Koós 2024, nichtklinische Stichprobe von 1747 Personen); den dort verwendeten Text habe ich nicht übernommen, ich verweise nur darauf. Diese Studie bestätigte die zweifaktorielle Struktur nicht mit konfirmatorischer Faktorenanalyse, die explorative Analyse fand jedoch dieselben zwei Faktoren, die interne Reliabilität war ausgezeichnet (α = 0,897), und die Skala zeigte einen mittleren Zusammenhang mit dem wahrgenommenen Stress (r = 0,438). Nach Angaben der Autoren ist vor dem Einsatz eine weitere Untersuchung an großer Stichprobe nötig. Einen Grenzwert geben wir nicht an: Wir haben keinen veröffentlichten Wert übernommen.
+
+[modell] Die zwölf Aussagen bestehen aus zwei Teilen. Die sieben Aussagen des prospektiven Teils fragen nach der auf die Zukunft gerichteten Unruhe: ob dich Unerwartetes stört und ob du alles im Voraus sehen musst (7–35 Punkte). Die fünf Aussagen des hemmenden Teils fragen, ob dich Unsicherheit anhält oder lähmt (5–25 Punkte). Die Gesamtpunktzahl beträgt 12–60. Hinter der gleichen Gesamtpunktzahl kann bei zwei Menschen ein anderes Bild stehen: Beim einen überwiegt das Vorausgrübeln, beim anderen das Aufschieben und Innehalten; und dazu passt ein anderer Schritt: beim ersten, der Vorbereitung Grenzen zu setzen, beim zweiten kleine, machbare Schritte. Den beiden Teilen sind eigene Kapitel gewidmet: ius12.pros und ius12.inh.
 
 ## Wie es funktioniert {d}
 
 [modell] Nach dem Modell wirkt eine ungewisse Situation als Signal: Die Aufmerksamkeit wendet sich dem möglichen schlechten Ausgang zu, das Denken nimmt eine „Was wäre, wenn“-Richtung, der Körper wird angespannter, und das Handeln verschiebt sich entweder zur Rückversicherung (Kontrollieren, Nachfragen, Überplanen) oder bleibt aus, weil auch eine Entscheidung ein Risiko ist. Nach kurzer Erleichterung kehrt die Ungewissheit zurück.
 
-[kutatás] In der frühen Studie von Dugas und Kolleginnen und Kollegen war die Unsicherheitsintoleranz der wichtigste Faktor, der Patientinnen und Patienten mit generalisierter Angst von nichtklinischen Kontrollen unterschied (24 Patienten, 20 Kontrollen). Die Stichprobe war klein, daher ist das eher ein Ausgangspunkt. McEvoy und Mahoney fanden bei 328 behandlungssuchenden Personen, dass die Unsicherheitsintoleranz den Zusammenhang zwischen Neurotizismus und mehreren Angstsymptomen sowie Depression teilweise vermittelte. Shihata und Kolleginnen und Kollegen betrachten das Konstrukt als störungsübergreifenden Risiko- und Aufrechterhaltungsfaktor.
+[kutatás] In der frühen Studie von Dugas und Kollegen spielte die Intoleranz gegenüber Unsicherheit eine Schlüsselrolle dabei, Patientinnen und Patienten mit generalisierter Angststörung von der nichtklinischen Kontrollgruppe zu unterscheiden (24 Patienten, 20 Kontrollen). Die Stichprobe war klein, daher ist das eher ein Ausgangspunkt. McEvoy und Mahoney fanden bei 328 behandlungssuchenden Personen, dass die Intoleranz gegenüber Unsicherheit den Zusammenhang zwischen Neurotizismus und mehreren Angstsymptomen sowie Depression teilweise vermittelte. Shihata und Kollegen sehen das Konstrukt als risikoerhöhenden und aufrechterhaltenden Faktor über mehrere Störungen hinweg.
 
 [magyarázat] Das ist ein Forschungszusammenhang, kein Kausalurteil über dich. Er bedeutet, dass das Verhältnis zur Ungewissheit bei vielen verschiedenen Schwierigkeiten eine Rolle spielen kann.
 
@@ -58,7 +60,7 @@ Eine weitere Spannung liegt zwischen Flexibilität und Vorhersehbarkeit: Du möc
 
 Typische Auslöser: das Warten auf ein Ergebnis, eine neue Situation, Veränderung am Arbeitsplatz, Unklarheit in der Beziehung, eine medizinische Untersuchung, eine finanzielle Entscheidung.
 
-[modell] Die Sprache der Schematherapie unterscheidet drei Reaktionen.
+[modell] Diese drei Reaktionen sind in der Sprache der Schematherapie beschrieben (Unterwerfung, Vermeidung, Überkompensation); das ist meine eigene Deutung und stammt nicht aus der IUS-12-Forschung.
 
 **Unterwerfung.** Du nimmst die Ungewissheit als unerträglich hin und lebst entsprechend: Du legst dich nicht fest, du fängst nichts an.
 
@@ -82,7 +84,7 @@ So schließt sich der Kreis: offene Situation, Unruhe, Suche nach Rückversicher
 
 *Stärken.* Wer Ungewissheit schwer erträgt, ist oft vorausschauend, umsichtig und verlässlich.
 
-*Blinde Flecken.* Erstens: Vollständige Sicherheit gibt es nicht, deshalb kann ihre Suche erschöpfen. Zweitens: Die Suche nach Rückversicherung kann den Glauben verstärken, dass Ungewissheit gefährlich ist. Drittens: Eine kleinere Zahl bedeutet nicht immer Ruhe, es kann Sorglosigkeit sein.
+*Blinde Flecken.* Erstens: Vollständige Sicherheit gibt es nicht, ihre Suche kann daher erschöpfen. Zweitens: Rückversicherung kann den Glauben verstärken, dass Unsicherheit gefährlich ist. Drittens: Eine kleinere Zahl bedeutet nicht unbedingt Ruhe; es kann sein, dass Risiken in den Hintergrund treten. Das zeigt die Skala nicht.
 
 ## Abgrenzungen
 
@@ -96,7 +98,7 @@ So schließt sich der Kreis: offene Situation, Unruhe, Suche nach Rückversicher
 
 Wir legen keinen Grenzwert fest, da es keinen veröffentlichten Grenzwert gibt. Die folgenden Zeilen sind nur Anhaltspunkte.
 
-**Niedrigerer Bereich.** Nicht zu wissen ist meist erträglich. Das kann auch Flexibilität sein, bedeutet aber manchmal, dass du Risiken weniger bemerkst.
+**Niedrigerer Bereich.** Nicht zu wissen ist meist erträglich. Das kann auch Flexibilität sein. Es kann vorkommen, dass du Risiken weniger wahrnimmst, aber dafür liefert die Skala keinen Beleg.
 
 **Mittlerer Bereich.** Es hängt von der Situation ab: Manches stört dich nicht, anderes schon. Es lohnt sich zu sehen, welches Thema den Wert anhebt.
 
@@ -108,7 +110,7 @@ Die beiden Personen unten sind erfunden; deine Umstände können andere sein.
 
 ### Réka, 29, Forscherin
 
-Réka wartet auf das Ergebnis eines Förderantrags, und das Warten ist seit drei Wochen unerträglich. Ihr IUS-12-Gesamtwert ist hoch.
+Réka wartet auf das Ergebnis eines Förderantrags, und das Warten ist seit drei Wochen unerträglich. Rékas Gesamtwert liegt im oberen Bereich der Skala, aber das ist kein Band.
 
 [példa] Bei Réka bezieht sich die Unruhe vor allem auf das Warten, nicht auf den Ausgang.
 
@@ -183,7 +185,7 @@ Zähle auf, was dich beunruhigt, und markiere dann, worauf du Einfluss hast. Bei
 
 Notiere, wie oft du um Bestätigung gebeten oder kontrolliert hast. Beobachte nur, verbiete es dir nicht.
 
-*Hinweis:* Die Zahl allein ist kein Problem; das Muster ist entscheidend.
+*Hinweis:* Die Zahl allein ist kein Problem; das Muster ist entscheidend. Wenn das Einholen von Rückversicherung oder das Kontrollieren zwanghaft ist, du also nicht aufhören kannst und es das tägliche Leben behindert (Stunden kostet, dich bei der Arbeit oder in der Beziehung blockiert), ist das keine Sache der Selbsthilfe: Es lohnt sich, eine Fachperson aufzusuchen.
 
 ## Wann ist es sinnvoll, Hilfe zu suchen?
 
@@ -191,6 +193,6 @@ Wenn die durch Ungewissheit verursachte Anspannung monatelang nicht nachlässt, 
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Die Kurzfassung der Skala (Carleton 2007), der Vergleich klinischer und nichtklinischer Stichproben (Carleton 2012), der Überblick über die theoretischen Modelle (Carleton 2016), die vermittelnde Rolle (McEvoy 2012), das Sorgenmodell (Dugas 1998), die Struktur der Originalskala (Buhr 2002), die Untersuchung der ungarischen Fassung (Bakos 2024), die Forschungsagenda zu emotionalen Störungen (Shihata 2016).
+[kutatás] Die Kurzfassung der Skala (Carleton 2007), die Übersicht der theoretischen Modelle (Carleton 2016), die vermittelnde Rolle (McEvoy 2012), das Sorgenmodell (Dugas 1998), die Struktur der Originalskala (Buhr 2002), die Studie zur ungarischen Fassung (Bakos 2024), die Forschungsagenda zu emotionalen Störungen (Shihata 2016), die frei zugängliche Prüfung von Items und Auswertung (Feng 2022).
 
 Der Großteil der Forschung entstand an englischsprachigen Stichproben, ist korrelativ, und das zugrunde liegende Modell ist umstritten. Die ungarischen Items geben wir in eigener Übersetzung wieder, der Wert ist keine Diagnose, und eine fachliche Prüfung hat nicht stattgefunden.

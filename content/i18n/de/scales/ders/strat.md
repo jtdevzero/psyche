@@ -27,7 +27,7 @@ Die Linie zwischen den Bändern (zwischen 7 und 8 sowie zwischen 10 und 11) hat 
 
 Der Kreislauf beginnt mit der Vorhersage. Wenn du aufgewühlt bist, verengt sich deine Aufmerksamkeit, und das gegenwärtige Gefühl scheint die ganze Zukunft auszufüllen. Aus „jetzt ist es schlecht“ wird schnell „es wird immer schlecht sein“. Dieser Glaube beeinflusst dann, was du versuchst. Wenn du sicher bist, dass es nicht vergeht, warum solltest du überhaupt etwas beginnen? Die Entscheidung ist nicht bewusst, eher unterbleibt der Schritt: Du rufst deinen Freund nicht an, gehst nicht spazieren, machst dich nicht an die Aufgabe.
 
-Die nächste Stufe ist die Verengung. Die häufigsten, vertrauten Antworten sind das Grübeln (du denkst immer wieder durch, warum was ist), die Vermeidung (du lässt dich lieber ablenken) und das Abwarten (du sitzt es aus). Von ihnen ist das Grübeln dasjenige, das im Wort „suhlen“ am deutlichsten wiederzuerkennen ist: Der Gedanke dreht sich im Kreis, die Stimmung ändert sich nicht, und dennoch bleibt der Eindruck, an etwas zu arbeiten.
+[modell] Die nächste Phase ist die Verengung. Die häufigsten, vertrauten Reaktionen sind Grübeln (du gehst immer wieder durch, warum was ist), Vermeidung (du lenkst dich ab) und Abwarten (du sitzt es aus). Davon ist das Grübeln das, was im Wort „Suhlen“ am ehesten wiederzuerkennen ist: Der Gedanke dreht sich im Kreis, die Stimmung ändert sich nicht, und doch bleibt der Eindruck, an etwas zu arbeiten.
 
 Das dritte Element des Kreislaufs ist die Rückkopplung. Wenn die Anspannung trotzdem abklingt (und die Zeit lässt sie meistens abklingen), rechnen wir das im Kreislauf selten ein, weil es nicht unser „Verdienst“ war. So filtert der Glaube „nichts hilft“ den Beleg heraus.
 
@@ -107,7 +107,7 @@ Der Glaube setzt am stärksten ein, wenn die Anspannung plötzlich kommt oder an
 
 **Freundschaft.** Das Gespräch mit Freunden ist unter den meisten Strategien für die meisten Menschen zugänglich, wenn der Glaube „es hat keinen Sinn, es zu erzählen“ nicht im Weg steht.
 
-**Gesundheit.** Bei Schlafstörungen, Schmerzen oder Krankheit beruht das Gefühl der Ohnmacht auf realen Faktoren. Dann ist es am wichtigsten, „ich bin, wie ich bin“ und „erreichbare Schritte“ auseinanderzuhalten.
+**Gesundheit.** Bei Schlafstörungen, Schmerzen oder Krankheit beruht das Gefühl der Hilflosigkeit auf realen Faktoren. Dann hilft es, getrennt anzuschauen, was krankheitsbedingt wirklich nicht zu ändern ist und was du mit einem kleinen Schritt ändern kannst.
 
 ## Stärken und blinde Flecken
 
@@ -115,7 +115,7 @@ Der Glaube setzt am stärksten ein, wenn die Anspannung plötzlich kommt oder an
 
 *Blinde Flecken eines hohen Werts.* Die Vorhersage nimmt die Lust am Versuchen, sodass du ihr selten eine Chance gibst, widerlegt zu werden. Um Hilfe zu bitten ist schwer, zu grübeln und zu vermeiden ist einfacher. Die Erschöpfung ist leise, und die Umgebung bemerkt lange nichts.
 
-*Stärken eines niedrigen Werts.* Du glaubst, dass sich die Anspannung bewältigen lässt, deshalb versuchst du es früher, bittest um Hilfe, und das Risiko ist kleiner, dass das Grübeln überhandnimmt.
+*Stärken eines niedrigen Werts.* [magyarázat] Wenn du glaubst, dass Anspannung bewältigbar ist, versuchst du es möglicherweise früher und holst Hilfe, sodass das Grübeln weniger wächst. Das ist eine mögliche Erklärung, kein gemessener Zusammenhang.
 
 *Blinde Flecken eines niedrigen Werts.* Wenn dein Vertrauen nicht auf Erfahrung beruht, kann der Glaube in einer unerwarteten, anhaltenden Lage (Trauer, Krankheit) schnell zusammenbrechen. Ein niedriger Wert kann auch bedeuten, dass du den Gedanken abwehrst, dass es schwer ist.
 
@@ -129,7 +129,7 @@ Der Glaube setzt am stärksten ein, wenn die Anspannung plötzlich kommt oder an
 
 **Neubewertung und Unterdrückung.** Nach Gross’ Überblick von 2002 unterscheidet sich die Wirkung der beiden Strategien: Die Neubewertung wirkt früher, die Unterdrückung auf die äußeren Zeichen. Das heißt nicht, dass die eine immer besser ist als die andere.
 
-**Flexibilität und Starrheit.** Nach Bonanno und Burton (2013) besteht der „Trugschluss der gleichförmigen Wirksamkeit“ darin, eine Strategie immer für gut oder immer für schlecht zu halten. Wichtige Elemente sind ihrer Ansicht nach die Situationssensibilität, die Verfügbarkeit vielfältiger Strategien und das Eingehen auf Rückmeldungen.
+**Flexibilität und Starrheit.** Nach Bonanno und Burton (2013) besteht der „Irrtum der einheitlichen Wirksamkeit“ darin, eine Strategie immer für gut oder immer für schlecht zu halten. Wichtig seien Kontextsensibilität, ein vielfältiges Repertoire an Strategien und die Reaktion auf Rückmeldung. [kutatás] In drei Experimenten von Sheppes et al. (2011) wählten Menschen in negativen Situationen geringer Intensität eher Neubewertung, bei hoher Intensität eher Ablenkung. Matthews et al. (2021) fanden bei der Durchsicht von 219 Studien achtzehn Faktoren, die beeinflussen, ob und wie jemand seine Emotion reguliert; und laut Aldao und Nolen-Hoeksema (2013) nutzen Menschen schon bei einer einzigen emotionalen Situation spontan mehrere Strategien.
 
 **Realistische und verzerrte Vorhersage.** Wenn du dich wirklich in einer langen, schweren Lage befindest (zum Beispiel in Trauer), kann „ich bleibe lange so“ zutreffen. Die Untersuchung der Verzerrung bedeutet nicht, die reale Schwierigkeit zu leugnen.
 
@@ -142,6 +142,8 @@ Wir betrachten den Durchschnitt der drei Antworten, eine Zahl zwischen 1 und 5. 
 **Mittel (8–10).** Es gibt Situationen, in denen du das Aufgewühltsein für aussichtslos hältst, und solche, in denen nicht. Es lohnt sich zu bemerken, welche Situation welchen Glauben auslöst und was der Unterschied zwischen ihnen ist.
 
 **Hoch (11–15).** Aufgewühlt glaubst du oft oder fast immer, dass es anhalten wird und es wenig Möglichkeiten gibt, damit umzugehen. Das ist kein Urteil und spiegelt nicht unbedingt deine tatsächlichen Möglichkeiten. Wenn die Hoffnungslosigkeit seit Monaten andauert oder dein Alltagsleben einschränkt, lohnt es sich, mit einer Fachperson zu sprechen.
+
+Dieselbe Summe kann auf mehrere Weisen entstehen. Eine 9 kann zum Beispiel 3+3+3 sein (alle drei Aussagen treffen mäßig zu), aber auch 1+3+5 oder 2+2+5: Dann zieht ein Gedanke (etwa „ich kann nur darin suhlen“) die Summe nach oben, die anderen beiden kaum. Es lohnt sich zu bemerken, welche Aussage den Wert trägt, denn auch der nächste Schritt lässt sich auf diese Überzeugung zuschneiden.
 
 Keines der Bänder ist ein Urteil. Alles hängt vom Verhältnis zwischen deinem Glauben und deiner Erfahrung ab: Kannst du kleine Versuche machen und beobachten, was daraus wird?
 

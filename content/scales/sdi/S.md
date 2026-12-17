@@ -24,19 +24,19 @@ updated: 2026-12-15
 
 A hat tétel az elmúlt hónapra kérdez: milyen gyakran szerettél volna egyedül szexuálisan aktív lenni, volt-e vágyad partner nélkül, fantáziáltál-e egyedüli szexuális aktivitásról, gondoltál-e a nap folyamán szexuális örömre, amikor senki nem volt veled, és mennyire erős a vágyad, ha egyedül vagy. A kérdések nyíltan, de nem részletezve szólnak az önkielégítésről. Válaszaid 0 és 8 közöttiek, az összeg legfeljebb 48. A felületi sáv a lehetséges összeg ötödein alapul: 9 vagy kevesebb nagyon alacsony, 10–19 alacsony, 20–28 közepes, 29–38 magas, 39 fölött nagyon magas.
 
-A kérdőív eredeti változatát Spector, Carey és Steinberg írta 1996-ban (Spector és mtsai, 1996). Amit itt kitöltesz, az saját összeállítás és fordítás: hogy pontosan egyezik-e a publikált tételekkel, nem tudom megmondani, a magyar validációt pedig nem találtam. Külföldi mintákból származó átlagokhoz ezért ne hasonlítsd.
+A kérdőív eredeti változatát Spector, Carey és Steinberg írta 1996-ban (Spector és mtsai, 1996). Amit itt kitöltesz, az saját összeállítás és fordítás: hogy a tételek száma, a válaszskálák és a pontozás pontosan egyeznek-e a publikált SDI-2-vel, tételenként nem ellenőriztük (az olasz validálásban például tizenhárom tételes változatot használtak, Callea és Rossi 2021), magyar validációt pedig nem találtam. Külföldi mintákból származó átlagokhoz és sávokhoz ezért ne hasonlítsd.
 
 Arra nem ad választ, hogy a vágyból mi lesz: cselekvés, elnyomás vagy csak egy futó érzés. Azt se látja, hogy téged zavar-e a gyakorisága, vagy beleillik-e az értékeidbe. Szokást nem minősít, kórképet nem állapít meg. Mivel mindössze hat válaszból áll össze, egyetlen válasz átbillentheti az összeget, ezért a kis különbségeket ne magyarázd.
 
 ## Hogyan működik {d}
 
-[kutatás] Spector és munkatársai faktoranalízise szerint az egyedüli vágy elkülönül a partneritől, és belső megbízhatósága 0,96 volt (Spector és mtsai, 1996). Moyano és munkatársai spanyol, több mint négyezer fős adatsorán az egyedüli vágy önálló faktor maradt, és ennél nem találtak különbséget nők és férfiak között (Moyano és mtsai, 2017). A 389 fős olasz mintán a kétdimenziós szerkezet bizonyult jónak (Callea és Rossi, 2021).
+[kutatás] Spector és munkatársai faktoranalízise szerint az egyedüli vágy elkülönül a partneritől, és belső megbízhatósága 0,96 volt (Spector és mtsai, 1996). Moyano és munkatársai két spanyol mintán (3417 és 677 fő) a partneri vágyat két részre bontva háromfaktoros szerkezetet találtak; az egyedüli vágy önálló faktor maradt, és ebben nem volt különbség nők és férfiak között (Moyano és mtsai, 2017). A 389 fős olasz mintán a kétdimenziós szerkezet bizonyult jónak (Callea és Rossi, 2021).
 
 [magyarázat] Ezek általános, nem klinikai mintákon készült eredmények. Azt jelzik, hogy a szóló vágy külön mérhető, és nem a partneri vágy mellékterméke.
 
-Hogyan működhet ez a hétköznapokban? A szóló vágyat gyakran a testi állapot, az egyedüllét, a fáradtság vagy a feszültség is formálja: van, akinél a nap végi lazításhoz tartozik, van, akinél a magány időszakában erősödik, és van, akinél stresszben elhallgat. Mindez hipotézis, a kérdőív nem dönti el, melyik igaz rád.
+[modell] A szóló vágyat gyakran a testi állapot, az egyedüllét, a fáradtság vagy a feszültség is formálja: van, akinél a nap végi lazításhoz tartozik, van, akinél a magány időszakában erősödik, és van, akinél stresszben elhallgat. Mindez hipotézis, a kérdőív nem dönti el, melyik igaz rád.
 
-A vágy és az életed közti kapcsolat kétirányú. Ha a szexuális érzéseidet szégyen kíséri, azok elnyomása növelheti a feszültséget; ha kényszeressé válnak, kárt okozhatnak a mindennapjaidnak. Ha viszont tudatosan, nyugodtan fogadod őket, az értékrendeddel összhangban, ez a rész is a testi önismeret természetes része lehet.
+[magyarázat] A vágy és az életed kapcsolata kétirányú lehet. Ha szégyen kíséri a szexuális érzéseidet, előfordulhat, hogy az elnyomásuk növeli a feszültséget; ha kényszeressé válnak, kárt okozhatnak a mindennapjaidnak. Ha nyugodtan, az értékrendeddel összhangban fogadod őket, a testi önismeret része lehetnek.
 
 ## Honnan alakulhat ki {d}
 
@@ -75,7 +75,9 @@ A szóló vágy jelenhet meg magányban, unalomban, feszültség után, éjszaka
 
 ## Megkülönböztetés
 
-**Szóló és partneri vágy.** A partneri vágyról a [sdi.D](sdi.D) szól. **Szóló vágy és vágyhiány.** Alacsony szóló vágy mellett lehet erős partneri, és fordítva. **Szóló vágy és kényszeresség.** A vágy gyakorisága nem egyenlő a kényszerességgel: az utóbbi az irányítás elvesztéséről és a káros következményekről szól, nem a számokról. **Szóló vágy és szexuális önkép.** A [ssss.PL](ssss.PL) az önképet, nem a vágyat kérdezi.
+**Szóló és partneri vágy.** A partneri vágyról a [sdi.D](sdi.D) szól. **Szóló vágy és vágyhiány.** Alacsony szóló vágy mellett lehet erős partneri, és fordítva. **A két alskála együtt.** Ha a szóló és a partneri vágy közel azonos szinten van, a vágyad nem függ erősen a helyzettől. Ha a szóló magasabb, mint a partneri, az utalhat arra, hogy a kapcsolatban kevesebb tér jut a vágynak, de lehet egyszerűen alkat is. Ha a partneri magasabb, a vágyad inkább a társas helyzetben él meg. A két érték nem egymás ellentéte (sdi.D), és egyik sem jobb a másiknál.
+
+**Szóló vágy és kényszeresség.** A vágy gyakorisága nem egyenlő a kényszerességgel: az utóbbi az irányítás elvesztéséről és a káros következményekről szól, nem a számokról. **Szóló vágy és szexuális önkép.** A [ssss.PL](ssss.PL) az önképet, nem a vágyat kérdezi.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -89,7 +91,7 @@ Az öt tartomány határa (9, 19, 28, 38 pont) házi megállapodás, nem norma �
 
 ## Esetek
 
-Kata, Sándor és Mária kitalált alakok; három különböző élethelyzetet jelenítenek meg.
+Kata, Sándor, Mária és Luca kitalált alakok; négy különböző élethelyzetet jelenítenek meg.
 
 ### Kata, 27 éves, kórházi gyógytornász
 
@@ -99,7 +101,9 @@ Kata hosszú műszakokat vállal, és a kérdőívben váratlanul magas pontszá
 > „Mire gondolsz azzal, hogy normális?”
 > „Hogy mások is hasonlót éreznek-e.”
 
-[példa] Kata megérti, hogy a vágya nem a párja elleni, hanem a ritka találkozásokból és a feszültségből is fakad. Nyugodtabban beszél erről a párjával.
+[példa] Kata megérti, hogy a vágya nem a párja elleni; a ritka találkozásokból és a feszültségből is fakadhat. Nyugodtabban beszél erről a párjával, de a feszültség nem szűnik meg egycsapásra.
+
+[kérdés] Mit tennél, ha ugyanezt a kérdést magadnak kellene feltenned?
 
 ### Sándor, 56 éves, vízvezeték-szerelő
 
@@ -109,7 +113,9 @@ Sándor özvegy, egyedül él. A skálán alacsony pontszámot kapott, és ez ny
 > „Hogy van mostanában az alvásod?”
 > „Rosszul. És nem sok minden érdekel.”
 
-[példa] Sándor a háziorvoshoz fordul, ahol lehangoltság és gyász is szóba kerül. A beszélgetés nem a vágyról szól, hanem arról, hogy Sándor mit veszített el.
+[példa] Sándor a háziorvoshoz fordul, ahol lehangoltság és gyász is szóba kerül. A beszélgetés nem a vágyról szól, hanem arról, hogy Sándor mit veszített el. Az orvos vérvételt és a gyógyszerei áttekintését is javasolja; a gyász közben tovább tart, és ez a beszélgetés csak az első lépés.
+
+[kérdés] Kinek mondhatnád el, ha egy fontos része eltűnne az életednek, és nem tudnád, miért?
 
 ### Mária, 40 éves, közösségi menedzser
 
@@ -119,15 +125,27 @@ Mária vallásos családban nőtt fel, és a szóló vágy szégyennel jár szá
 > „Mindig is úgy tanultam, hogy ez nem dolgom.”
 > „És mit gondolsz most?”
 
-[példa] Mária lassan elválasztja a szégyent a vágytól, és beszélni kezd egy lelkitárssal és egy pszichológussal arról, mi az, ami az ő értékrendjével összeegyeztethető.
+[példa] Mária lassan elválasztja a szégyent a vágytól, és beszélni kezd egy lelkésszel és egy pszichológussal arról, mi az, ami az ő értékrendjével összeegyeztethető.
 
 [kérdés] Melyik üzenetet kaptad a testedről gyerekként, amelyet felnőttként már nem vállalnál?
+
+### Luca, 23 éves, egyetemista
+
+Luca nem él párkapcsolatban, és most először tölti ki a kérdőívet. A szóló vágya közepes, a partneri alacsony, és Luca nem tudja, mit kezdjen ezzel, mert most nincs partnere. Zavarban van, hogy ez „hiányos” eredmény.
+
+> „Ha nincs kihez viszonyítanom, mit számít a másik szám?”
+> „Mit gondolsz, miről szól a szóló vágy?”
+> „Rólam. Arról, mit érzek, amikor egyedül vagyok.”
+
+[példa] Luca a skálát nem hiányként olvassa, hanem pillanatképként: most ennyi jelenik meg benne. Nem kell kapcsolatban lennie ahhoz, hogy a saját érzéseit megismerje.
+
+[kérdés] Mit jelentene, ha a számot nem a kapcsolatodhoz, hanem csak a jelenlegi helyzetedhez mérnéd?
 
 ## Kommunikációs példák
 
 - Magadnak: „A vágyam nem rossz és nem veszélyes, kíváncsian figyelem.”
 - Partnernek: „A vágyaim nem csak rólad szólnak, ettől még szeretlek.”
-- Orvosnak vagy terapeutának: „A szexuális érzéseimmel kapcsolatban zavar van bennem, és szeretnék róla nyugodtan beszélni.”
+- Orvosnak vagy terapeutának: „Bizonytalan vagyok a szexuális érzéseimmel kapcsolatban, és szeretnék róla nyugodtan beszélni.”
 
 ## Gyakorlatok
 
@@ -151,10 +169,10 @@ Négy ötlet következik. Ha bármelyik erős szégyent vált ki belőled, tedd 
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a vágy kényszeresnek, irányíthatatlannak érződik, a munkádat, kapcsolataidat, pénzedet vagy biztonságodat veszélyezteti, ha erős szégyen, lehangoltság, szorongás vagy fájdalom kíséri, vagy ha olyasmire vágysz, ami másnak ártana, szakemberhez érdemes fordulni: pszichológushoz, szexuálterapeutához, háziorvoshoz. Ha önbántó gondolatok gyötörnek, vagy úgy érzed, kicsúszik a lábad alól a talaj, a 116-123-as Lelki Elsősegély-vonalon kaphatsz támaszt, életveszélyben pedig a 112 hívható.
+Ha a vágy kényszeresnek, irányíthatatlannak érződik, a munkádat, kapcsolataidat, pénzedet vagy biztonságodat veszélyezteti, ha erős szégyen, lehangoltság, szorongás vagy fájdalom kíséri, vagy ha olyasmire vágysz, ami másnak ártana, szakemberhez érdemes fordulni: pszichológushoz, szexuálterapeutához, háziorvoshoz. A vágy változása gyógyszer mellékhatása, hormonális vagy életkori változás vagy betegség jele is lehet, ezért tartós, váratlan változásnál a háziorvosi kivizsgálás az első lépés, nem a szégyen és nem az önmagad hibáztatása. Ha önbántó gondolatok gyötörnek, vagy úgy érzed, kicsúszik a lábad alól a talaj, a 116-123-as Lelki Elsősegély-vonalon kaphatsz támaszt, életveszélyben pedig a 112 hívható.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A partneri és az egyedüli vágy megkülönböztetését Spector és mtsai (1996), a szerkezet újabb vizsgálatát Moyano és mtsai (2017), az olasz változatot Callea és Rossi (2021) írta. Az absztraktjukat végigolvastam.
+[kutatás] A partneri és az egyedüli vágy megkülönböztetését Spector és mtsai (1996), a szerkezet újabb vizsgálatát Moyano és mtsai (2017), az olasz változatot Callea és Rossi (2021) írta.
 
 A felületi kérdőív helyi változat, a hivatalos SDI-2-vel való azonosságát nem állítom. A tartományokat mi jelöltük ki. Szakmai lektorálás nem volt, kórismét ne építs rá.

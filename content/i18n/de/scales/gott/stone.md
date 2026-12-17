@@ -84,7 +84,9 @@ Auslöser können eine erhobene Stimme, eine lange Reihe von Beschwerden, ein wi
 
 **Mauern und vermeidender Konfliktmodus (tki.avoid).** Die Konfliktmodus-Skala fragt nach dem allgemeinen Verhältnis zum Streit, das Mauern nach der Reaktion während des Streits.
 
-**Mauern und Kontrolle.** Das strafende, anhaltende Schweigen, mit dem der eine den anderen „diszipliniert“, ist kein Mauern, sondern Beziehungsverletzung.
+**Mauern und Kontrolle.** Das strafende, anhaltende Schweigen, mit dem der eine den anderen „diszipliniert“, ist eher ein kontrollierendes, verletzendes Muster; es ist nicht dasselbe wie der Rückzug aus Überlastung, auch wenn es von außen ähnlich aussehen kann (im Gottman-Modell kann auch das Mauern strafend sein).
+
+**Mauern und Erstarren.** [magyarázat] Möglicherweise steckt hinter plötzlichem Verstummen, dem „Abschalten“, nicht bloß eine Streitgewohnheit: Auch belastende frühere Erfahrungen, anhaltender Stress oder eine andere Funktionsweise des Nervensystems können eine Rolle spielen. Das lässt sich aus diesen drei Items nicht sagen, und es ergibt keine Diagnose. Wenn das Erstarren auch außerhalb von Streit häufig ist oder beunruhigende Erinnerungen es begleiten, lohnt sich ein Gespräch mit einer Fachperson.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -108,7 +110,7 @@ Márks Freundin spricht laut, wenn sie aufgeregt ist. Bei Márk verklingt dann d
 > „…“
 > „Das war’s? Du lässt mich hier stehen?“
 
-Später sagt Márk: „Ich habe dich nicht stehen lassen, ich konnte nur nicht mehr. Ich bitte um zwanzig Minuten, und dann komme ich zurück.“
+[példa] Später sagt Márk: „Ich habe dich nicht stehen lassen, ich konnte nur nicht mehr. Ich bitte um zwanzig Minuten, und dann komme ich zurück.“
 
 [kérdés] Was hast du gefühlt, bevor du verstummt bist?
 
@@ -120,7 +122,7 @@ Noémi streitet mit ihrem Mann, dann geht sie ins Schlafzimmer und schließt die
 > „Ich will nicht darüber reden.“
 > „Aber wann werden wir es tun?“
 
-Noémi erkennt, dass das Schweigen bei ihr eine Gewohnheit aus der Kindheit ist: Zu Hause hat man nach Streits nie miteinander gesprochen. Sie fragt ihren Mann, was er sich wünscht: dass sie sich in drei Tagen zusammensetzen.
+[példa] Noémi fällt auf, dass das Schweigen bei ihr eine alte Gewohnheit sein könnte und es zu Hause vielleicht ähnlich war: Über Streits wurde danach nicht gesprochen. Sie fragt ihren Mann, was er sich wünscht, und sie vereinbaren, sich in drei Tagen zusammenzusetzen.
 
 [kérdés] Wann hast du angefangen, dich so zu schützen?
 
@@ -132,7 +134,7 @@ Ottó verstummt neben seiner Frau aus Angst: Wenn er etwas sagt, schreit seine F
 > „Nirgendwohin.“
 > „Lüg mich nicht an!“
 
-Ottó schweigt nicht, weil ihm der Streit schwerfällt, sondern weil er Angst hat. Das ist keine Frage einer Kommunikationsübung: In dieser Situation muss Hilfe gesucht werden.
+[példa] Ottó schweigt nicht, weil ihm der Streit schwerfällt, sondern weil er Angst hat. Das ist keine Frage einer Kommunikationsübung: In dieser Situation muss Hilfe gesucht werden. Auch Männer können von Gewalt betroffen sein, und Scham hält oft davon ab, darüber zu sprechen.
 
 [kérdés] Wann fühlst du dich in einem Gespräch sicher?
 

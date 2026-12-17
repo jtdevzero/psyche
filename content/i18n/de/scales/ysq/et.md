@@ -29,6 +29,8 @@ Der Kern des Schemas ist eine innere Waage, auf der dein eigener Anspruch schwer
 
 [kutatás] Ein Review von 2016 beschreibt psychologische Anspruchshaltung als Persönlichkeitsmerkmal, das durch ein allgemeines „Mir steht es zu“ und ein Gefühl der Besonderheit sowie durch übertriebene Erwartungen gekennzeichnet ist. Die Autoren schlagen ein dreistufiges Modell vor: Wegen der übertriebenen Erwartungen erlebt der anspruchsvolle Mensch häufig unerfüllte Erwartungen; er deutet das so, dass er Enttäuschung, eine Bedrohung des Selbst und ein Gefühl der Ungerechtigkeit erlebt, was zu Unzufriedenheit, Wut und schwankenden Gefühlen führen kann; schließlich bestätigt er nach der Verletzung das anspruchsvolle Selbstbild, und der Kreislauf beginnt von vorn. Den Autoren zufolge stützen die empirischen Daten dieses Modell vorläufig.
 
+[kutatás] Rasmussens Metaanalyse von 2016 betrifft den Zusammenhang zwischen Anspruchsdenken und Vergeltungsreaktion: Auf Grundlage von 84 unabhängigen Stichproben (N = 11 297) hing Narzissmus positiv mit provozierter Aggression zusammen (ρ = 0,25), stärker in Kinder- und Jugendstichproben (ρ = 0,36) sowie dort, wo Anspruchsdenken oder verletzlicher Narzissmus gemessen wurde (ρ = 0,29). Das betrifft nicht die Herkunft, sondern die Reaktion nach einer Kränkung; die Metaanalyse untersuchte Narzissmus, nicht direkt Youngs Schema, und es sind Daten auf Gruppenebene.
+
 [magyarázat] Dieses Modell deutet darauf hin, dass Anspruchshaltung kein bequemes Privileg ist, sondern auch eine Quelle von Leid sein kann: Unerfüllte Erwartungen bringen ständige Frustration. Das heißt nicht, dass der Schaden für das Umfeld vernachlässigt werden kann, sondern nur, dass auch der Betroffene verliert.
 
 ## Woher es kommen kann {d}
@@ -37,9 +39,7 @@ Was in deinem Leben hierher geführt hat, kann der Fragebogen nicht sagen. Mehre
 
 [modell] Der Theorie zufolge kann sich das Schema in zwei gegensätzlichen Umfeldern verstärken. Im einen wurde das Kind mit zu wenigen Grenzen erzogen: Es bekam alles, ein „Nein“ war selten, und es lernte nicht, zu warten, sich auf Gegenseitigkeit einzulassen und die Bedürfnisse anderer zu berücksichtigen. Dann erscheint die Erwartung natürlich. Im anderen erlebte das Kind Entbehrung, Demütigung oder mangelnde Aufmerksamkeit, und die Anspruchshaltung ist Kompensation: „Mir steht jetzt zu, was ich nicht bekommen habe.“ Eine dritte Möglichkeit ist, dass das Umfeld dem Kind Privilegien oder eine besondere Rolle gab (das „Wunderkind“, der „Stolz der Familie“) und Leistung oder Besonderheit zum Wert wurde.
 
-[kutatás] Eine Metaanalyse von 2016 verglich auf der Grundlage von 84 unabhängigen Stichproben (N = 11 297) Narzissmus mit provozierter Aggression. Der Zusammenhang war positiv (ρ = 0,25), aber stärker in Stichproben von Kindern und Jugendlichen (ρ = 0,36) sowie dort, wo Anspruchshaltung oder verletzlicher Narzissmus gemessen wurde (ρ = 0,29). Das deutet darauf hin, dass Anspruchshaltung und eine gereizte, vergeltende Reaktion bei einer Kränkung zusammen auftreten können.
-
-[magyarázat] Die Metaanalyse untersuchte Narzissmus, nicht unmittelbar Youngs Schema der Anspruchshaltung; beides überschneidet sich, ist aber nicht identisch. Die Daten gelten auf Gruppenebene und sagen nicht, warum sich das Muster bei einem bestimmten Menschen entwickelt.
+[magyarázat] Die Metaanalyse von Rasmussen (siehe „Wie es funktioniert“) betrifft nicht die Herkunft, sondern das, was nach einer Kränkung geschieht; auf die Frage der Herkunft gibt die Forschung keine einzige sichere Antwort.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -55,7 +55,7 @@ Der innere Konflikt besteht darin, dass das Fordern dir vorübergehend Kraft gib
 
 ## Wie Ungeduld im Körper aussieht
 
-Eine Einschränkung oder Verzögerung löst eine körperliche Reaktion aus: schneller Herzschlag, zusammengepresster Kiefer, Hitze im Gesicht, eine lauter werdende Stimme. Die Anspannung kommt plötzlich, und das Abklingen kann ebenfalls langsam sein. Schlafstörungen und Kopfschmerzen sind häufig, wenn du Kränkungen lange im Kopf wälzt.
+[magyarázat] Eine Grenze oder eine Verzögerung löst bei vielen eine körperliche Reaktion aus: schneller Herzschlag, angespannter Kiefer, Hitze im Gesicht, lauter werdende Stimme. Die Anspannung kommt plötzlich, und das Abklingen kann langsam sein. Schlafstörungen oder Kopfschmerzen können auftreten, wenn du Kränkungen lange wälzt; sie sind kein Beleg für das Schema, sie können viele andere Ursachen haben, und dafür haben wir keine Quelle.
 
 Wenn die Wutausbrüche anhalten, gefährlich sind oder auf Kosten deiner Beziehungen gehen, lohnt es sich, mit einer Fachperson zu sprechen.
 
@@ -117,6 +117,10 @@ Der aufrechterhaltende Kreislauf: Die Forderung wird erfüllt oder es folgt Gekr
 
 **Gesundes Selbstvertrauen.** Wer für sich einstehen kann, aber dem anderen zuhört und ein Nein akzeptiert, lebt nicht in diesem Schema.
 
+**Machtposition, Privileg und Kultur.** Wer in einer hohen Position arbeitet oder aus privilegiertem Hintergrund startet, bei dem kann das Gefühl „es steht mir zu“ auch anders entstehen: Das Umfeld bestätigt es wiederholt, sodass es seltener an eine Grenze stößt. Auch zählt, was die Kultur als selbstverständlich ansieht (zum Beispiel kann in einem hierarchischen Umfeld der Rang einen berechtigten Vorteil geben). Der Unterschied liegt darin, ob der Vorteil auf einer vereinbarten Regel beruht und ob die Aufmerksamkeit für den anderen erhalten bleibt. Das ist eine redaktionelle Erklärung, kein Messergebnis.
+
+**Grandioser und verletzlicher Narzissmus.** In der Forschung hat Narzissmus zwei Gesichter: das selbstsichere, überlegene (grandiose) und das empfindliche, leicht gekränkte (verletzliche). Anspruchsdenken kann mit beiden verbunden sein; laut Rasmussens (2016) Metaanalyse war der Zusammenhang mit Vergeltungsreaktionen in Studien stärker, die Anspruchsdenken oder verletzlichen Narzissmus maßen. Das bedeutet nicht, dass Anspruchsdenken und Narzissmus dasselbe sind.
+
 **Reale Benachteiligung.** Wer lange Zeit benachteiligt war, kann zu Recht Gerechtigkeit fordern; das ist kein Schema, sondern ein berechtigter Anspruch.
 
 **Narzisstische Persönlichkeitsstörung.** Das ist eine klinische Diagnose, die nur eine ausgebildete Fachperson stellen kann. Das Schema der Anspruchshaltung ist für sich genommen nicht dasselbe.
@@ -157,7 +161,7 @@ Nicht jede Forderung ist ein Schema. Einen berechtigten Anspruch hat, wer gesch�
 
 ## Was steckt hinter der Wut?
 
-Die Wut der Anspruchshaltung ist oft eine Verteidigung. Die Botschaft „Das steht dir nicht zu“ berührt eine Verletzung: die alte Angst, nicht wichtig zu sein, nicht gesehen zu werden oder nicht zu bekommen, was du brauchst.
+[magyarázat] Der Zorn des Anspruchsdenkens kann auch eine Abwehr sein. Die Botschaft „das steht dir nicht zu“ kann bei manchen die Angst berühren, nicht wichtig zu sein, nicht gesehen zu werden oder nicht zu bekommen, was du brauchst.
 
 **Wut als erste Reaktion.** Zorn ist schnell und überdeckt das tiefere Gefühl: Schmerz, Scham, Ohnmacht.
 
@@ -169,6 +173,8 @@ Die Wut der Anspruchshaltung ist oft eine Verteidigung. Die Botschaft „Das ste
 
 Wenn deine Beziehungen immer wieder an derselben Stelle haken, wenn die Wut Ausbrüche verursacht oder wenn du die Sicht anderer nur mit großer Anstrengung erkennst, lohnt es sich, dich an eine Fachperson zu wenden. Schematherapie und andere Methoden arbeiten genau an diesem Muster, in einem geschützten Rahmen. Das Gespräch bedeutet nicht, dass du ein schlechter Mensch bist, sondern dass sich das Muster verändern lässt.
 
+Wenn dein Zorn jemand anderen gefährdet oder du Angst hast, jemanden zu verletzen, bleib damit nicht allein: Geh aus der Situation heraus, ruf 116-123 an, bei unmittelbarer Gefahr 112, und suche noch am selben oder am nächsten Tag eine Fachperson.
+
 ## Wie bemerkt das Umfeld es?
 
 Anspruchshaltung nimmt oft nicht du selbst, sondern dein Umfeld zuerst wahr. Die Rückmeldungen lauten selten „Du hast eine Anspruchshaltung“; eher so: „Man muss dir immer recht geben“, „Mit dir kann man nicht diskutieren“, „Du fragst nie zurück“.
@@ -179,9 +185,13 @@ Anspruchshaltung nimmt oft nicht du selbst, sondern dein Umfeld zuerst wahr. Die
 
 **Wie können dir Nahestehende helfen?** Wenn sie klar, aber liebevoll signalisieren („Das kann ich jetzt nicht tun, aber ich bespreche es gern“), ist das die klarste Rückmeldung. Wer Grenzen konsequent hält, erweist den größten Dienst.
 
+## Als Elternteil
+
+Wenn du bei deinem Kind ein Muster siehst, das nach Anspruchsdenken aussieht (Fordern, ein Nein nicht ertragen), kann es auch zu einer Entwicklungsphase gehören. Hilfreich können konsequente, vorhersehbare Grenzen, ein liebevoller Ton und die Erfahrung kleiner Frustrationen sein, die du an der Seite des Kindes durchstehst. Es braucht kein Beschuldigen, sondern Übung: Die Schuld liegt nicht beim Kind und auch nicht bei dir. Das ist ein redaktioneller Rat, kein Forschungsergebnis. Wenn die Wut des Kindes gefährlich ist oder die Familiensituation dauerhaft feststeckt, können ein Kinderpsychologe oder eine Familienberatung helfen.
+
 ## Scham und Verletzlichkeit
 
-Hinter der Anspruchshaltung steckt oft Scham. Die Forderung ist ein Schutzschild: Wenn du groß und wichtig wirkst, musst du die Minderwertigkeit nicht spüren, die in der Tiefe lebt.
+[magyarázat] Hinter dem Anspruchsdenken kann bei manchen Scham stehen. Die Forderung ist ein Schutzschild: Wenn du groß und wichtig wirkst, kannst du die Minderwertigkeit nicht spüren, die tief im Inneren lebt.
 
 **Wie kannst du es erkennen?** Nach der Wut kommt oft ein leeres, peinliches Gefühl, oder hinter der Gekränktheit taucht der Gedanke „Ich bin nicht genug“ auf.
 

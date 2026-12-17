@@ -53,7 +53,7 @@ export function startView({state,C,latest,started,answered}){
   <ol class="route10s">${st.steps.map(s=>`<li><a href="${stepLink(s,latest)}"><b>${e10s(C[s.k].title)}</b></a> <small>kb. ${s.min} perc${s.started?' · folyamatban '+s.answered+' / '+C[s.k].count:s.done?' · kész':''}</small><br><span>${e10s(s.why)}</span></li>`).join('')}</ol>
   ${st.next?`<a class="btn" href="${stepLink(st.next,latest)}">${st.next.started?'Folytatás':'Kezdés'} · ${e10s(C[st.next.k].title)} →</a>`:`<a class="btn" href="#portrait">Saját térkép megnyitása →</a>`}</section>`
  }).join('')}
- <p><a class="tag" href="#center">Mi fér bele ma? →</a> <a class="tag" href="#paths">Olvasási utak →</a> <a class="tag" href="#why">Miért ezt ajánljuk? →</a></p></section>`
+ <p><a class="tag" href="#center">Mi fér bele ma? →</a> <a class="tag" href="#paths">Olvasási utak →</a> <a class="tag" href="#why">Miért ezt ajánljuk? →</a> <a class="tag" href="#route">14 napos útvonal →</a></p></section>`
 }
 // A témánkénti következő lépés magyarázata: ugyanaz a chooseStep fut, mint a #center nézetben, a rangot mondatba fordítva.
 export function explainSteps({list,C,state,latest,started,answered,related=()=>null,allow=false,minutes=0}){

@@ -5,7 +5,7 @@ instrument: smi
 tier: A
 status: mintafejezet
 review: nincs
-sources: [smi, mode, smith2026, cheng2013, baumeister1996, tangney1996, polman2007, dunne2018, lobbestael2005, xu2024, kjaervik2024]
+sources: [smi, mode, smith2026, cheng2013, baumeister1996, tangney1996, polman2007, dunne2018, lobbestael2005, lobbestael2010, xu2024, kjaervik2024]
 related: [smi.angry, smi.grandiose, smi.punitive, smi.vuln, smi.compliant, smi.healthy, smi.wise, ders.impulse, ysq.ds, ysq.ab]
 updated: 2026-12-15
 ---
@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A skála öt állítást tartalmaz, amelyeket 1-től („soha”) 6-ig („mindig”) értékelsz. A felület az öt válasz átlagát jelzi. Az állítások a támadó működés öt megnyilvánulását fogják meg: mások megijesztését a bántás elkerülésére, az előbbre való támadást, a bosszút, a mások félelméből eredő kontrollérzés élvezetét, és a fenyegető fellépést a konfliktusban. Több tétel hangsúlyos („élvezem”, „bosszút állok”), ezért sokan szégyellnek rajtuk magas pontot adni. Ez érthető, de a skála csak akkor mutat valamit, ha az őszinte válaszaid kerülnek bele.
+A skála öt állítást tartalmaz, amelyeket 1-től („soha”) 6-ig („mindig”) értékelsz. A felület az öt válasz átlagát jelzi. Az állítások a támadó működés öt megnyilvánulását fogják meg: mások megijesztését a bántás elkerülésére, az előbbre való támadást, a bosszút, a mások félelméből eredő kontrollérzés élvezetét, és a fenyegető fellépést a konfliktusban. Több tétel hangsúlyos („élvezem”, „bosszút állok”), ezért előfordulhat, hogy szégyelled magas pontot adni rajtuk. Ez érthető, de a skála csak akkor mutat valamit, ha az őszinte válaszaid kerülnek bele.
 
-Az öt mondat Young módlistájából készült, magyarra helyben fordított rövidítés. Létezik belőle terjedelmesebb, 118 tételes változat is, amelynek lélektani mutatóit Lobbestael és munkatársai 2010-ben 863 résztvevő válaszaiból számították ki. Azok a számok erre az öt kérdésre nem érvényesek, a magyar megfogalmazást pedig tételről tételre senki nem hasonlította az angol eredetihez.
+Az öt mondat Young, Arntz és Atkinson (2007) módlistájából készült, magyarra helyben fordított rövidítés. Létezik belőle terjedelmesebb, 118 tételes változat is, amelynek pszichometriai mutatóit Lobbestael és munkatársai 2010-ben 863 résztvevő (nem beteg, valamint I. és II. tengelyes zavarral élő) válaszaiból számították ki. Azok a számok erre az öt kérdésre nem érvényesek, a magyar megfogalmazást pedig tételről tételre senki nem hasonlította az angol eredetihez.
 
 A kérdőív nem mér agressziót és nem jelez előre erőszakos cselekvést. Nem derül ki belőle, hogy a viselkedésed szavakra, kapcsolatokra, munkahelyre vagy fizikai erőre terjed ki, és az sem, hogy szándékos vagy impulzív. Nem diagnosztizál személyiségzavart, nem helyettesíti a kockázatfelmérést, és nem dönti el, hogy valakit mások féltek-e tőled valójában. A pontszám arról a belső állapotról szól, amelyet te érzékelsz magadon, nem arról, hogy mások mit tapasztalnak.
 
@@ -32,27 +32,29 @@ Fontos az is, hogy az önbeszámoló ezen a területen különösen torzulhat: a
 
 ## Hogyan működik {d}
 
-A Támadó mód működése a külső szemlélő számára gyakran hirtelennek tűnik, belülről viszont jól követhető lépéssorozat. Elsőként érkezik a kiváltó helyzet: kritika, ellentmondás, megaláztatásnak érzett pillanat, kontrollvesztés, vagy a gyanú, hogy a másik át akar verni. A belső értelmezés ilyenkor villámgyors: „Ez támadás.” „Ha most engedek, vége.” „Előbb kell lépnem.” Az érzés dühnek vagy indulatnak tűnik, alatta azonban gyakran ott a félelem, a szégyen vagy a tehetetlenség. A testben feszülés, gyors szívverés, felvont váll, szűkebb látás jelezheti. A cselekvés: hang emelése, gúny, fenyegetés, éles személyes megjegyzés, a másik elhallgattatása vagy a helyzet fölötti irányítás megszerzése.
+[modell] A Támadó mód működése a külső szemlélő számára gyakran hirtelennek tűnik, belülről viszont követhető lépéssorozat lehet. Elsőként érkezik a kiváltó helyzet: kritika, ellentmondás, megaláztatásnak érzett pillanat, kontrollvesztés, vagy a gyanú, hogy a másik át akar verni. A belső értelmezés ilyenkor villámgyors: „Ez támadás.” „Ha most engedek, vége.” „Előbb kell lépnem.” Az érzés dühnek vagy indulatnak tűnik, alatta azonban gyakran ott a félelem, a szégyen vagy a tehetetlenség. A testben feszülés, gyors szívverés, felvont váll, szűkebb látás jelezheti. A cselekvés: hang emelése, gúny, fenyegetés, éles személyes megjegyzés, a másik elhallgattatása vagy a helyzet fölötti irányítás megszerzése.
 
-A következmény kettős. Rövid távon a feszültség lecsökken, a másik meghátrál, és mintha nyernél: ez megerősíti a módot. Hosszabb távon a kapcsolat romlik, a másik nem mondja el az igazat, mert fél, és ennek nyomán az az érzésed alakul ki, hogy senki sem őszinte hozzád. Ez táplálja az eredeti gyanút, és a kör megy tovább.
+A következmény kettős lehet. Rövid távon a feszültség lecsökken, a másik meghátrál, és mintha nyernél: ez megerősítheti a módot. Hosszabb távon a kapcsolat romolhat, a másik nem mondja el az igazat, mert fél, és ennek nyomán az az érzésed alakulhat ki, hogy senki sem őszinte hozzád. Ez táplálja az eredeti gyanút, és a kör megy tovább.
 
 [kutatás] Smith és munkatársai 2026-os metaanalízise 137 közleményt és több mint 250 ezer résztvevőt összegzett az érzelemszabályozás és az agresszió kapcsolatáról. A nem alkalmazkodó stratégiák használata r = 0,33, az érzelemszabályozási nehézségek r = 0,25 körüli összefüggést mutattak a nagyobb agresszióval, az alkalmazkodó stratégiáké kisebbet és fordított irányút. A nehézségek a reaktív agresszióval szorosabban függtek össze, mint a proaktívval. A szerzők szerint az érzelemszabályozást és az indulatkontrollt célzó beavatkozások segíthetnek az agresszió megelőzésében.
 
-[magyarázat] Eszerint a támadás mögött sokszor a szabályozatlan indulat áll, nem a hideg mérlegelés. A tervezett, számító megfélemlítés viszont más mintázat, és egy metaanalízis korrelációi az ok-okozati irányt sem döntik el.
+[magyarázat] Eszerint a támadás mögött gyakran a szabályozatlan indulat állhat, nem a hideg mérlegelés. A tervezett, számító megfélemlítés viszont más mintázat, és egy metaanalízis korrelációi az ok-okozati irányt sem döntik el.
 
 [kutatás] Polman és munkatársai 2007-es metaanalízise 51 vizsgálatot (17 965 gyermek és serdülő) vett górcső alá, és szignifikáns, de vizsgálatonként nagyon eltérő összefüggést talált a reaktív és a proaktív agresszió között. A kettőt a megfigyelés és a forma–funkció szerint elkülönítő kérdőívek tudták a legjobban megkülönböztetni.
 
 [magyarázat] A támadó viselkedés tehát vagy védekező, indulatból fakadó (reaktív), vagy eszközszerű, célvezérelt (proaktív), és a kettő keveredhet. A gyakorlatban ezt úgy fordíthatod le magadnak: a támadásod mögött inkább félelem vagy inkább haszon áll?
 
+[kutatás] Xu és munkatársai 2024-es metaanalízise (118 vizsgálat) szerint az ellenséges szándéktulajdonítás, vagyis az a hajlam, hogy a másik semleges viselkedését rosszindulatúnak olvassuk, pozitívan függött össze az agresszióval (ρ = 0,30), a reaktív agresszióval erősebben, mint a proaktívval; a bizonytalan szülő–gyermek kötődés is együtt járt a nagyobb agresszióval. Ezek együttjárások, nem okok, és nem rólad szólnak.
+
 ## Honnan alakulhat ki {d}
 
-Hogy nálad miért éppen így alakult a támadás szokása, azt öt tétel nem tudja megmondani. Négy-öt lehetséges útról lesz szó; ezek összeadódhatnak, de akár egyik sem igaz rád.
+Hogy nálad miért éppen így alakult a támadás szokása, azt öt tétel nem tudja megmondani. Négy-öt lehetséges útról lesz szó; ezek összeadódhatnak, de akár egyik sem igaz rád. A történetek feltételesek: nem tudjuk, mi történt veled.
 
 [modell] Az első lehetséges út a megtanult túlélés. Ha gyerekként olyan környezetben éltél, ahol az erősebb mindig nyert, ahol a gyengeség büntetést vagy gúnyt hozott, ott a támadás megvédhetett. Aki előbb ütött vagy kiabált, azt kevésbé bántották. A gyerek ebből azt tanulhatta, hogy a biztonság ára a félelemkeltés. Ez a megoldás akkor működött, felnőttként viszont más szabályok érvényesek.
 
 [modell] A második út a modellkövetés. Ha a felnőttek a konfliktust üvöltéssel, fenyegetéssel vagy megaláztatással oldották meg, a gyerek ezt a nyelvet tanulhatta meg, és nem is gondolta másnak. Ez sem sorsszerű: ugyanabból a környezetből sokan éppen az ellenkező irányba mozdulnak.
 
-[magyarázat] A harmadik út a szégyenvédelem. Sokan a legnagyobb dühöt akkor mutatják, amikor a legsebezhetőbbek: ha a saját értékükben vagy hozzáértésükben kételkednek, a támadás eltereli a figyelmet erről. Ilyenkor a támadás pajzs.
+[magyarázat] A harmadik út a szégyenvédelem. Előfordul, hogy valaki a legnagyobb dühöt akkor mutatja, amikor a legsebezhetőbb: ha a saját értékükben vagy hozzáértésükben kételkednek, a támadás eltereli a figyelmet erről. Ilyenkor a támadás pajzs.
 
 [kutatás] Baumeister és munkatársai 1996-os áttekintése az erőszakról és az agresszióról kimutatta, hogy az alacsony önértékelés mint fő ok nem támasztható alá. Ehelyett az erőszak gyakran akkor jelent meg, amikor a felfújt, bizonytalan vagy ingatag, magasra tartott énképet valaki vagy valami megkérdőjelezte (ők ezt „fenyegetett egoizmusnak” hívták). A közvetítő folyamat lehet, hogy a düh kifelé fordítása védi az énképet a lefelé módosítástól.
 
@@ -60,7 +62,7 @@ Hogy nálad miért éppen így alakult a támadás szokása, azt öt tétel nem 
 
 [kutatás] Tangney és munkatársai 1996-ban 302 gyerek és serdülő, 176 egyetemista és 194 felnőtt adatait vizsgálták. Minden korosztályban a szégyenre való hajlam a harag kezelésének rosszindulatú, romboló módjaival járt együtt (direkt, indirekt és áthelyezett agresszió, önmaga elleni ellenségesség), a bűntudatra való hajlam viszont konstruktív megoldásokkal: javító lépésekkel, nem ellenséges beszélgetéssel, a másik szerepének újragondolásával.
 
-[magyarázat] Ez a különbség a gyakorlatban nagyon hasznos: a „rossz vagyok” érzés a támadás felé vihet, a „rosszat tettem, jóvá akarom tenni” érzés a javítás felé. Aki rendszeresen szégyenbe esik, az nehezebben ismeri be a hibát, mert azt a megsemmisülésként éli meg.
+[magyarázat] Ez a különbség a gyakorlatban nagyon hasznos: a „rossz vagyok” érzés a támadás felé vihet, a „rosszat tettem, jóvá akarom tenni” érzés a javítás felé. Aki rendszeresen szégyenbe esik, annak nehezebb lehet beismerni a hibát, mert azt a megsemmisülésként élheti meg.
 
 [magyarázat] A negyedik út a környezet vagy a közeg jutalma: ha a munkahelyen, a baráti körben vagy a családban a hangos és kemény ember érvényesül, a stílus erősödhet. Végül ide tartozik a temperamentum is: aki gyorsabban dühödik, nehezebben nyugszik meg, vagy erősebben érzi a fenyegetést, hajlamosabb lehet a támadásra.
 
@@ -68,7 +70,7 @@ Hogy nálad miért éppen így alakult a támadás szokása, azt öt tétel nem 
 
 A támadás mögött többnyire olyan szükségletek húzódnak, amelyekről nem könnyű beszélni: a biztonság, a tisztelet, az ellenőrzés érzése, az, hogy ne alázzanak meg, hogy komolyan vegyenek. Ezeket sokan nem a kérésük, hanem a fenyegetés nyelvén tudják megfogalmazni, mert a kérést a gyengeséggel kötötték össze.
 
-A belső konfliktus két oldal között feszül. Az egyik azt mondja: „Erősnek kell lennem, különben kihasználnak.” A másik mélyebb, halkabb: „Szeretném, ha közel mernének jönni hozzám, és nem félnének tőlem.” A skála egyik tétele szerint élvezed mások félelmét, mert kontrollt ad, ugyanakkor az a félelem gátol a valódi kapcsolódásban. Ez a feloldhatatlannak tűnő kettősség sok embernél a legerősebb bent maradás oka: a kontroll ára a magány.
+A belső konfliktus két oldal között feszül. Az egyik azt mondja: „Erősnek kell lennem, különben kihasználnak.” A másik mélyebb, halkabb: „Szeretném, ha közel mernének jönni hozzám, és nem félnének tőlem.” Az egyik tétel azt kérdezi, élvezed-e mások félelmét, mert kontrollt ad; ha igen, ugyanakkor az a félelem gátol a valódi kapcsolódásban. Ez a feloldhatatlannak tűnő kettősség gyakori oka annak, hogy a minta fennmarad: a kontroll ára a magány.
 
 A belső tépelődést tetézi, hogy a tettek utáni szégyen gyakran újabb védekezést szül: „Nem vagyok olyan, csak ők provokáltak.” Ez azonnal visszaviszi a kört a kiindulópontra.
 
@@ -86,7 +88,7 @@ Ezek között vannak olyanok, amelyek részben igazak (a határok megvédése jo
 
 ## Aktiváló helyzetek és fenntartó körök {d}
 
-Tipikus kiváltók: nyilvános kritika, a hozzáértés megkérdőjelezése, a döntésből való kizárás, a kimondatlan tiszteletlenség érzete, a fenyegetőnek vagy ellenségesnek értelmezett arckifejezés, kimerültség, alváshiány, ital, tartós stressz. Különösen gyorsan lép be a mód azokban a kapcsolatokban, ahol a hierarchia egyértelmű (főnök–beosztott, szülő–gyerek), mert ott kisebb a visszaszólás kockázata.
+Tipikus kiváltók: nyilvános kritika, a hozzáértés megkérdőjelezése, a döntésből való kizárás, a kimondatlan tiszteletlenség érzete, a fenyegetőnek vagy ellenségesnek értelmezett arckifejezés, kimerültség, alváshiány, ital, tartós stressz. Alkohol, szer vagy alváshiány mellett a fékek gyengülhetnek, ezért a kiváltók kezelése (alvás, ital, tartós stressz) legalább olyan fontos, mint maga a viselkedés. [magyarázat] Lehet, hogy a mód különösen gyorsan lép be azokban a kapcsolatokban, ahol a hierarchia egyértelmű (főnök–beosztott, szülő–gyerek), mert ott kisebb lehet a visszaszólás kockázata.
 
 [modell] A három megküzdési irány itt is felismerhető.
 
@@ -100,13 +102,13 @@ Tipikus kiváltók: nyilvános kritika, a hozzáértés megkérdőjelezése, a d
 
 [magyarázat] Ez a kísérlet kis, új csoportokat vizsgált, ezért az otthoni vagy tartós kapcsolatokra nem általánosítható. Azt viszont megmutatja, hogy a félelemkeltés kapcsolati ára nem véletlen: a hatás megvan, a kedveltség viszont elmarad.
 
-[kutatás] A fogvatartott férfiakat (208 fő) vizsgáló Dunne-munka szerint három mód, a Támadó, az Impulzív gyermek és az Elszabadult gyermek mondta meg legjobban, ki lesz agresszív, ha a sémákat és a módokat együtt vizsgálták. Ez egyetlen, különleges minta, nem az átlagpopuláció.
+[kutatás] Dunne és munkatársai 208 fogvatartott férfin azt találták, hogy három mód, a Támadó (Bully and Attack), az Impulzív gyermek és a Dühös gyermek (angolul Enraged Child) szignifikánsan összefüggött az agresszióval, ha a sémákat és a módokat együtt vizsgálták. Ez egyetlen, különleges minta, nem az átlagpopuláció, és az adat önbeszámolós.
 
 ## Életterületek
 
 **Párkapcsolat.** A támadó minta itt jár a legnagyobb kárral. A partner nem mond ellent, nem oszt meg érzéseket, és lassan elhalkul, miközben te úgy látod, hogy békét tartasz. Ha a másik fél fél tőled, az a kapcsolat biztonságát veszélyezteti. Fenyegetés, megfélemlítés vagy bármilyen fizikai erő alkalmazása esetén azonnali külső segítség szükséges, nem otthoni gyakorlás.
 
-**Család.** A szülői stílus a gyerek számára mintát ad, és ha a gyerek fél, megtanul hazudni, hallgatni vagy ugyanúgy támadni. A testvérek között is kialakulhat ez a szerep.
+**Család és gyereknevelés.** A szülői stílus a gyerek számára mintát ad, és ha a gyerek fél, megtanulhat hazudni, hallgatni vagy ugyanúgy támadni. A testvérek között is kialakulhat ez a szerep. Ha a Támadó szülői stílusként jelenik meg, a gyerek biztonsága veszélybe kerülhet, ilyenkor a szülői tanácsadás vagy a pszichológiai segítség fontos lépés.
 
 **Munka.** A munkahelyen a dominancia rövid távon eredményesnek tűnhet, hosszabb távon viszont a csapat elhallgat, a hibákat elrejtik, és a jó emberek elmennek. A vezetői szerep ezt felerősíti, mert a beosztottak visszajelzése torzul.
 
@@ -114,13 +116,11 @@ Tipikus kiváltók: nyilvános kritika, a hozzáértés megkérdőjelezése, a d
 
 **Közélet és internet.** Az online térben a megfélemlítés névtelenül, következmények nélkül tűnhet könnyűnek. Ezt is a mód egyik színterének tekinthetjük.
 
-**Gyereknevelés.** Ha a Támadó szülői stílusként jelenik meg, a gyerek biztonsága veszélybe kerülhet. Ebben az esetben a szülői tanácsadás vagy pszichológiai segítség fontos lépés.
-
 ## Erősségek és vakfoltok
 
 *Erősségek.* A Támadó mód mögött gyakran valódi erő van: határozottság, ítélőképesség, kiállás a sajátjaidért és másokért, a nyomás elviselése, a vezetési képesség. A hang és az erély mellé társulhat a valódi törődés. Aki ezekkel a tulajdonságokkal gondoskodóan bánik, védelmezővé válhat, nem félelmetessé.
 
-*Vakfoltok.* Az, hogy mások mennyire félnek, könnyen elkerüli a figyelmedet, mert a hallgatást egyetértésnek érzed. A mód miatt nem kapsz őszinte visszajelzést. A kontrollt biztonságnak veszed, miközben az ár magány és bizalmatlanság. Gyakori, hogy az indulat után azonnal a másikat hibáztatod, így a felelősségvállalás elmarad.
+*Vakfoltok.* Az, hogy mások mennyire félnek, könnyen elkerüli a figyelmedet, mert a hallgatást egyetértésnek érzed. A mód miatt nem kapsz őszinte visszajelzést. Előfordulhat, hogy a kontrollt biztonságnak veszed, miközben az ár magány és bizalmatlanság. Az is megtörténhet, hogy az indulat után azonnal a másikat hibáztatod, így a felelősségvállalás elmarad.
 
 ## Megkülönböztetés
 
@@ -134,6 +134,8 @@ Tipikus kiváltók: nyilvános kritika, a hozzáértés megkérdőjelezése, a d
 
 **Erőszakos kapcsolati minta.** Ha a fenyegetés vagy az erő ismétlődő, a másik félnek félnie kell, vagy testi bántalmazás történik, az már nem egy mód, hanem a biztonságot érintő helyzet. Ilyenkor azonnal szakember és hatósági segítség szükséges.
 
+**Harag és kontrolláló kapcsolat.** Az egyszeri vagy ritka kiabálás, amely után mindketten visszatérhettek a beszélgetéshez, más, mint a hatalmi aszimmetria, amelyben az egyik fél tart a másiktól. Jelzőkérdések: Fél-e a másik attól, hogy kimondja a véleményét? Megváltoztatja-e a döntéseit, mert tart a reakciótól? Ellenőrzöd-e, kivel találkozik, mire költ, vagy elzárod-e a barátaitól? Megfenyegeted-e, hogy elhagy vagy kár éri? Ha ezek közül bármelyikre igen a válasz, nem pusztán indulatkezelésről van szó, és szakember segítsége kell, a másik fél biztonságát előtérbe helyezve.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 A sávokat (2, 3, 4, 5) az alkalmazás szerkesztői húzták meg a könnyebb olvashatóságért; normaadat vagy klinikai határérték nem áll mögöttük. Egyetlen megváltozott válasz is 0,2 ponttal tolja el az átlagot.
@@ -144,9 +146,9 @@ A sávokat (2, 3, 4, 5) az alkalmazás szerkesztői húzták meg a könnyebb olv
 
 **3 és 4 között.** A támadás már rendszeres lehetőség a nehéz konfliktusokban. A következményeket (a másik elhallgatása, a kapcsolatok hűvössége) érdemes őszintén számba venni.
 
-**4 és 5 között.** A mód gyakran irányít. A környezeted valószínűleg érzi a hatását, még akkor is, ha ezt nem mondja ki. Ilyenkor a megbízható visszajelzés és a szakmai segítség sokat adhat.
+**4 és 5 között.** A mód gyakran irányít. Érdemes megnézni, hogyan hat másokra, és megkérdezni valakit, akiben megbízol. Ilyenkor a megbízható visszajelzés és a szakmai segítség sokat adhat.
 
-**5 fölött.** A Támadó szinte állandó válaszod a fenyegetettségre. Ez nem ítélet, hanem komoly jelzés: érdemes szakemberrel dolgozni, és mérlegelni, mekkora kár éri azokat, akik közel vannak hozzád.
+**5 fölött.** A Támadó szinte állandó válaszod lehet a fenyegetettségre. Ez nem ítélet, hanem komoly jelzés: érdemes szakemberrel dolgozni, és megnézni, hogyan hat a viselkedésed azokra, akik közel vannak hozzád. Öt önbeszámolós tétel nem mutatja meg a környezeted tapasztalatát.
 
 A pontszám az elmúlt fél évet tükrözi. Munkahelyi nyomás, válás, gyász vagy alváshiány hatására kilengés előfordulhat.
 
@@ -169,7 +171,7 @@ Az egyik régebbi kollégája megkérdezi tőle:
 
 Ádám először nem szól semmit, aztán beismeri, hogy a burkoló szavai fájtak. Másnap megkérdezi a brigádot, mi segítené őket abban, hogy időben jelezzenek, ha csúszás várható.
 
-Mit érdemes megfigyelni? A felelősségvállalás nem azonnal jött, de a kérdés megnyitotta az ajtót. A mód mögött itt szégyen állt, nem hatalomvágy.
+A felelősségvállalás nem azonnal jött, de a kérdés megnyitotta az ajtót. A mód mögött itt a szégyen lehetett a hajtóerő, nem a hatalomvágy.
 
 [kérdés] Mikor éreztél utoljára olyat, hogy a másik viselkedése szégyent ébresztett benned, és támadással válaszoltál?
 
@@ -188,7 +190,7 @@ Zsuzsa gyerekpszichológushoz fordul, aki megkérdezi:
 
 Zsuzsa a következő héten kipróbál egy szabályt: ha érzi, hogy jön az indulat, azt mondja: „Most nem tudok jól beszélni, tíz percig kimegyek, aztán folytatjuk.” A harmadik alkalomkor a fia ki is jön utána, és azt mondja, hogy sajnálja.
 
-Mit érdemes megfigyelni? A szünet nem a probléma megoldása, hanem a lehetősége. Zsuzsa nem tagadta, hogy bántotta a fiát, ezért tudott bocsánatot kérni.
+A szünet nem a probléma megoldása, hanem a lehetősége. Zsuzsa nem hárította el, hogy bántotta a fiát, és ez segíthetett abban, hogy bocsánatot tudjon kérni.
 
 [kérdés] Mit szeretnél, mit érezzenek azok, akik veled élnek, amikor hazaérsz, és mi az, ami ezt jelenleg gátolja?
 
@@ -207,11 +209,11 @@ A feleségével sétálnak, és ő kérdezi:
 
 Ferenc nem válaszol azonnal, de másnap felajánlja a vejének, hogy ha szeretne, átbeszéli vele a vállalkozás számait. A vő meglepődik, de elfogadja.
 
-Mit érdemes megfigyelni? Az uralkodás mögött az a hiány állt, hogy fontos legyen valakinek. Amikor ez más úton is megvalósulhatott, a támadásra kevesebb szükség volt.
+Ferencnél az uralkodás mögött az a hiány állhatott, hogy fontos legyen valakinek. Amikor ez más úton is megvalósulhatott, a támadásra kevesebb szükség volt.
 
 [kérdés] Mi az a szerep vagy érték, amelyet elvesztettél, és amelyet ma támadással pótolsz?
 
-**Mit mutat a három történet együtt?** Ádám a szégyent, Zsuzsa a kimerültséget, Ferenc a hiányzó szerepet találta meg a támadás mögött. Mindhármuknál a változás ott kezdődött, hogy a hatást vállalták, és nem keresték a kifogást.
+**Mit mutat a három történet együtt?** Ádámnál a szégyen, Zsuzsánál a kimerültség, Ferencnél a hiányzó szerep állhatott a támadás mögött. Mindhármuknál a változás ott kezdődött, hogy a hatást vállalták, és nem keresték a kifogást.
 
 ## Kommunikációs példák
 
@@ -229,7 +231,7 @@ A négy gyakorlat azt szolgálja, hogy kevesebb kárt okozz, és jobban lásd a 
 
 ### 1. Az előre megbeszélt szünet
 
-*Cél:* a lángolás és a cselekvés közötti rés megnyitása. *Idő:* két hét, minden vitában.
+*Cél:* a lángolás és a cselekvés közötti rés megnyitása. *Idő:* két hét, minden vitában. [kutatás] Kjærvik és Bushman (2024) 154 vizsgálatot összegző metaanalízise szerint a lehiggadást segítő tevékenységek (például mély légzés, meditáció) csökkentették a haragot és az agressziót (g = −0,63), a felpörgető tevékenységek (például bokszzsák ütése, futás) összességében nem.
 
 Beszéld meg az egyik fontos emberrel, hogy ha emelkedik a hangod, szüneteltek. Használj egy rövid, előre megbeszélt mondatot („Szünetet kérek”). A szünet legalább húsz percig tart, és nem a másik elől való meneküléssel, hanem azzal, hogy utána visszatértek a témához.
 
@@ -255,7 +257,7 @@ Ha megbántottál valakit, mondd el, mit tettél (konkrétan), és hogy tudod, m
 
 *Cél:* a fenyegetettség értelmezésének rugalmasabbá tétele. *Idő:* két hét.
 
-Amikor úgy érzed, megtámadtak, írd fel három lehetséges magyarázatot, ami nem a rosszindulat. Utána döntsd el, melyiket kérdezed meg a másiktól.
+Amikor úgy érzed, megtámadtak, írj fel három lehetséges magyarázatot, ami nem a rosszindulat. Utána döntsd el, melyiket kérdezed meg a másiktól.
 
 *Vigyázz:* ha valóban fenyegetnek, a védekezésed jogos. A gyakorlat az ártalmatlan helyzetekre való, nem a veszélyesekre.
 
@@ -263,11 +265,13 @@ Amikor úgy érzed, megtámadtak, írd fel három lehetséges magyarázatot, ami
 
 Szakember segítségét akkor érdemes kérni, ha a környezeted tart tőled, ha a kiabálás vagy a fenyegetés után rendre bánat marad, ha a kapcsolataid megromlottak, ha a dühöd már a testi erő határán jár, vagy ha utána elviselhetetlen szégyen, nyomottság vagy önsértő gondolat jön. Ez nem azt jelenti, hogy veszélyes ember vagy: azt, hogy a minta tanult, ezért megváltoztatható. Kezdheted háziorvossal, pszichológussal vagy indulatkezelő csoporttal. Ha éppen most veszélyezteted valakinek a testi épségét, vagy attól félsz, hogy megteszed, a 112-t hívd.
 
-Ha viszont te vagy az, akivel így bánnak: elsőként a saját biztonságodra figyelj. Nem te okoztad, és nem kell egyedül kimozdulnod belőle. Beszélgethetsz a 116-123-as Lelki Elsősegély-vonalon (ingyenes, éjjel-nappal), közvetlen veszély esetén pedig a 112 hívható.
+Ha viszont te vagy az, akivel így bánnak: elsőként a saját biztonságodra figyelj. Nem te okoztad, és nem kell egyedül kimozdulnod belőle. Beszélgethetsz a 116-123-as Lelki Elsősegély-vonalon (ingyenes, éjjel-nappal); kapcsolati erőszak áldozataként az ingyenes Áldozatsegítő Vonal (116-006) is hívható, nőknek és gyerekeknek a NANE Egyesület segélyvonala (06 80 505 101; az ügyeleti idő változhat). Ha gyerekként vagy fiatalként élsz át ilyet, a Kék Vonal gyermek- és ifjúsági vonala a 116-111. Közvetlen veszély esetén a 112 hívható.
+
+Ha te vagy az, aki így viselkedik, és változtatni szeretnél, a háziorvosod, egy pszichológus vagy a helyi családsegítő szolgálat tud útba igazítani; érdemes rákérdezni, hol érhető el indulatkezelő vagy agressziókezelő csoport vagy egyéni terápia a környéken.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet tizenegy forrásra épül. A módkérdőív eredete Lobbestael és mtsai 2010-es közleménye, a módok klinikai vizsgálata Lobbestael és mtsai 2005-ös munkája, az agresszió előrejelzése Dunne és mtsai (2018) vizsgálata. Az érzelemszabályozás és az agresszió kapcsolatát Smith és mtsai (2026) metaanalízise, a reaktív és proaktív agresszió megkülönböztetését Polman és mtsai (2007) elemzése tárgyalja. A dominancia és a presztízs megkülönböztetése Cheng és mtsai (2013) kísérleteiből, a fenyegetett énkép és az erőszak kapcsolata Baumeister és mtsai (1996) áttekintéséből, a szégyen és a bűntudat szerepe a harag kezelésében Tangney és mtsai (1996) vizsgálatából származik. A szülő–gyermek kötődés és az ellenséges szándéktulajdonítás szerepét Xu és mtsai (2024), a haragkezelési tevékenységek hatását Kjærvik és Bushman (2024) elemezte. Ezek többsége csoportszintű és korrelációs adat, nem az egyéni utat mutatja.
+[kutatás] A módkérdőív alapja Young, Arntz és Atkinson (2007) módlistája, rövid változatának pszichometriáját Lobbestael és mtsai (2010) vizsgálták; a módok klinikai vizsgálata Lobbestael és mtsai (2005) munkája, az agresszióval való összefüggésé Dunne és mtsai (2018) vizsgálata. Az érzelemszabályozás és az agresszió kapcsolatát Smith és mtsai (2026) metaanalízise, a reaktív és proaktív agresszió megkülönböztetését Polman és mtsai (2007) elemzése tárgyalja. A dominancia és a presztízs megkülönböztetése Cheng és mtsai (2013) kísérleteiből, a fenyegetett énkép és az erőszak kapcsolata Baumeister és mtsai (1996) áttekintéséből, a szégyen és a bűntudat szerepe a harag kezelésében Tangney és mtsai (1996) vizsgálatából származik. A szülő–gyermek kötődés és az ellenséges szándéktulajdonítás szerepét Xu és mtsai (2024), a haragkezelési tevékenységek hatását Kjærvik és Bushman (2024) elemezte. Ezek többsége csoportszintű és korrelációs adat, nem az egyéni utat mutatja.
 
 Mire figyelj még: az öt mondatos magyar változat átültetése nincs hitelesítve, referenciacsoportja nincs, a sávok szerkesztői döntések, és pszichológus szakember a szöveget nem lektorálta. A saját beszámolód ezen a téren könnyen szépít vagy túlbüntet, a skála pedig cselekvést nem jósol. Diagnózist nem ad, jogi kérdésekre nem tér ki.
 

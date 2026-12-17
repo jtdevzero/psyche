@@ -16,29 +16,29 @@ updated: 2026-12-15
 
 [modell] Hat állítás tartozik ide: a testen kívüli nézőpont, az idegennek tűnő tükörkép, a valótlannak látszó környezet, a nem hozzád tartozó test, a más emberként viselkedés és a fejben hallott hangok. Mindegyiknél azt jelölöd, az idő mekkora részében igaz rád. Az átlag 0 és 100 között van.
 
-[magyarázat] Rövid, múló elidegenedés sokaknál előfordul fáradtságban vagy feszültségben. A pontszám a gyakoriságot mutatja, nem azt, hogy mi áll mögötte, és nem jelent diagnózist.
-
-Ha ez néha előfordul, többnyire múló, és a testi fáradtság vagy a feszültség enyhülésével elmúlik.
+[magyarázat] Rövid, múló elidegenedés sokaknál előfordul fáradtságban vagy feszültségben, és gyakran a fáradtság vagy a feszültség enyhülésével elmúlik. A pontszám a gyakoriságot mutatja, nem azt, hogy mi áll mögötte, és nem jelent diagnózist.
 
 [kérdés] Melyik helyzetben szakad el nálad leginkább a világ a valóságérzettől?
 
 ## Mit mér a skála, és mit nem {d}
 
-A felület a 7., 11., 12., 13., 22. és 27. tételt sorolja ide. Ezek kérdezik, hogy a testeden kívülről nézed-e magad, a tükörben idegennek látsz-e, a világ valótlannak tűnik-e, a tested nem a tiednek érződik-e, olyat teszel-e, amit nem értesz, mintha más lennél, és hallasz-e a fejedben utasító vagy kommentáló hangokat. Tízes lépésekben, 0 és 100% között jelölsz, az alskála ezek átlaga.
+A felület a 7., 11., 12., 13., 22. és 27. tételt sorolja ide. Ezek kérdezik, hogy a testeden kívülről nézed-e magad, a tükörben idegennek látsz-e, a világ valótlannak tűnik-e, a tested nem a tiednek érződik-e, olyat teszel-e, amit nem értesz, mintha más lennél, és hallasz-e a fejedben utasító vagy kommentáló hangokat. Tízes lépésekben, 0 és 100% között jelölsz, az alskála ezek átlaga. A tételek besorolása az oldal saját döntése, és a DES-II eredeti faktorbesorolásával külön nem vetettük össze.
 
-Diagnosztikai eszközről nincs szó. Magyar validálást nem találtam, a 15-ös és a 30-as határ pedig az oldal saját beosztása, nem publikált klinikai érték. Taxon- vagy klinikai küszöböt tudatosan nem adok meg.
+Diagnosztikai eszközről nincs szó. Magyar validálást nem találtam, a 15-ös és a 30-as határ pedig az oldal saját beosztása, nem publikált klinikai érték. Taxon- vagy klinikai küszöböt tudatosan nem adunk meg.
+
+Fontos félreolvasási pont: a szakirodalomban a DES-nél a 30 körüli érték a teljes, 28 tételes skála átlagára vonatkozó szűrési határként ismert. Itt viszont hat tételből álló alskáláról van szó, amelynek a 15-ös és a 30-as határa csak az oldal saját olvasási segédlete. A két 30-as szám nem ugyanazt jelenti, és az alskála pontja nem hasonlítható a teljes skála szűrési határához.
 
 Az alskála nem képes különbséget tenni az egyszeri, szorongás okozta elidegenedés és a hosszan tartó, zavaró állapot között, és az utolsó, hangokra vonatkozó tétel nem mindig disszociációt jelez. Erről csak személyes vizsgálat dönthet.
 
 ## Hogyan működik {d}
 
-[modell] Az elidegenedés a lélek egyik védekező „lekapcsolása" lehet: ha az érzelem túl erős vagy a helyzet túl sok, az érzelmi hang halkul, a világ színtelennek és távolinak tűnik. Rövid ideig ez enyhítheti a terhet, de tartósan elszakít a saját érzéseidtől, és ijesztő.
+[modell] Egyes elméletek szerint az elidegenedés a lélek egyik védekező „lekapcsolása" lehet: ha az érzelem túl erős vagy a helyzet túl sok, az érzelmi hang halkul, a világ színtelennek és távolinak tűnik. Rövid ideig ez enyhítheti a terhet, de ijesztő lehet, és ha gyakran ismétlődik, eltávolíthat a saját érzéseidtől. Ez értelmezési keret, a kutatások nem bizonyítják.
 
-[kutatás] Soffer-Dudek (2017) két hétig vezetett naplót egy 184 fős mintával, ebből 78 egyetemista végezte végig. Keresztmetszetben a deperszonalizáció-derealizáció csak a szorongással és a kényszeres tünetekkel állt önálló kapcsolatban. Azokon a napokon, amikor erősebb volt az elidegenedés, a szorongás, a lehangoltság, a kényszeres tünetek és a stressz szintje is magasabbnak mutatkozott.
+[kutatás] Soffer-Dudek (2017) egyetemistákat vizsgált: 184-en töltöttek ki általános kérdőíveket, közülük 78-an 14 napon át naplót is vezettek. Keresztmetszetben a deperszonalizáció-derealizáció csak a szorongással és a kényszeres tünetekkel állt önálló kapcsolatban. Azokon a napokon, amikor erősebb volt az elidegenedés, a szorongás, a lehangoltság, a kényszeres tünetek és a stressz szintje is magasabbnak mutatkozott.
 
-[kutatás] Egy spanyol vizsgálatban (Perona-Garcelán és mtsai, 2014) a tudatos jelenlét képessége alacsonyabb deperszonalizációval, a gyerekkori megterhelő élmények magasabbal jártak együtt. Csoportátlag, nem egyéni magyarázat.
+[kutatás] Egy spanyol vizsgálatban (Perona-Garcelán és mtsai, 2014; 318 egészséges résztvevő) a tudatos jelenlét képessége alacsonyabb deperszonalizációval, a gyerekkori megterhelő élmények magasabbal jártak együtt. Csoportátlag, nem egyéni magyarázat.
 
-[magyarázat] A hatásmechanizmus tehát nem egyetlen ok, hanem egy lánc: feszültség, elidegenedés, rémület az elidegenedéstől, újabb feszültség.
+[modell] Ebből egy lehetséges fenntartó kör rajzolható meg, de a vizsgálatok ezt nem bizonyítják: feszültség, elidegenedés, rémület az elidegenedéstől, újabb feszültség.
 
 ## Honnan alakulhat ki {d}
 
@@ -46,9 +46,9 @@ A válaszokból az ok nem derül ki, és előfordulhat, hogy több magyarázat i
 
 [modell] Lehetséges útvonalak: tartós szorongás, pánikroham, alváshiány, kimerültség; erős stresszhelyzet vagy veszteség; alkohol, kannabisz és más szerek hatása vagy elvonása; migrén, epilepszia vagy más testi ok; depresszió; nehéz élmények feldolgozatlan nyomai. Egyik sem biztos, és a legtöbb ember esetében nem vezethető vissza egyetlen eseményre.
 
-[kutatás] Yang és mtsai (2023) szisztematikus áttekintése szerint a deperszonalizáció-derealizáció zavar gyakorisága az általános népességben 0 és 1,9% között volt, azaz körülbelül 1%, a járóbeteg-mintákban 5–20%, fekvőbetegeknél 17,5–41,9%, és a legmagasabb arányokat a személyek közötti bántalmazást átélőknél találták (25–53,8%). A szerzők kiemelik, hogy ez a kapcsolat további kutatást igényel.
+[kutatás] Yang és mtsai (2022) szisztematikus áttekintése szerint a deperszonalizáció-derealizáció zavar gyakorisága az általános népességben 0 és 1,9% között volt, a szerzők összegzése szerint körülbelül 1%, a járóbeteg-mintákban 5–20%, fekvőbetegeknél 17,5–41,9%, és a legmagasabb arányokat a személyek közötti bántalmazást átélőknél találták (25–53,8%). A szerzők kiemelik, hogy ez a kapcsolat további kutatást igényel.
 
-[magyarázat] A szám azt mutatja, hogy a tartós zavar ritka, a múló élmény viszont gyakori. A bántalmazás szerepe lehetséges útvonal, nem sorsszerű magyarázat.
+[magyarázat] A szám a diagnosztizált zavarra vonatkozik, és azt mutatja, hogy a tartós zavar ritka, a múló élmény viszont gyakori (ez utóbbit más vizsgálatok jelzik). A bántalmazás szerepe lehetséges útvonal, nem sorsszerű magyarázat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -111,7 +111,7 @@ Három helyi sáv segít az átlag olvasásában.
 
 **Magas (30 vagy több).** Az elidegenedés gyakori és zavaró. Ez még nem diagnózis, de szakemberrel jó átbeszélni, főleg ha a hétköznapjaidat megnehezíti.
 
-[kutatás] A metaanalízisek (Lyssenko és mtsai, 2018; Kate és mtsai, 2020) szerint a DES átlagok csoportonként és országonként is szóródnak, ezért a közepes sáv nem ritka. A felület sávjai nem publikált küszöbök.
+[kutatás] A metaanalízisek a teljes DES átlagairól szólnak: Lyssenko és mtsai (2018) 216 vizsgálat összegzése szerint a különböző diagnosztikai csoportok átlagai nagyon eltérnek (a disszociatív zavaroknál 35 fölött, több más zavarnál 15 fölött), Kate és mtsai (2020) egyetemi mintákon országok között jelentős különbséget láttak. Ezek az adatok a teljes skálára vonatkoznak, a hat tételes alskálára és az itt használt 15-ös és 30-as sávra nem. A felület sávjai nem publikált küszöbök.
 
 ## Esetek
 
@@ -123,10 +123,10 @@ Kata kollégiumba költözött, alig alszik, és egy nagy előadás közben hirt
 
 [példa] Katánál az új környezet és az alváshiány a legvalószínűbb kiváltó, a félelem pedig erősítheti az élményt.
 
-> „Mi történt, miközben ez megtörtént?"
-> „Hajnalban zárultam be, nem ettem, és tele volt a terem."
-> „Mi lenne, ha ezt elmesélnéd az egyetemi pszichológusnak is?"
-> „Talán, ha tudom, hogy nem őrültem meg."
+> A kollégiumi szobatársa: „Mit vettél észre közvetlenül előtte?"
+> Kata: „Hajnalig fent voltam, nem ettem, és tele volt a terem."
+> A szobatársa: „Mi lenne, ha ezt elmesélnéd az egyetemi pszichológusnak is?"
+> Kata: „Talán, ha tudom, hogy nem őrültem meg."
 
 Kata alszik egy jót, és a következő hetekben kisebb lesz az élmény. Elmegy a tanácsadóra is.
 
@@ -136,13 +136,13 @@ Kata alszik egy jót, és a következő hetekben kisebb lesz az élmény. Elmegy
 
 Zoltán évek óta úgy érzi, mintha üvegfal lenne közte és a világ között, a tükörben pedig idegen néz vissza. Nem beszél róla, mert fél, hogy beteg. A munkájában jól teljesít, de örömöt nem érez.
 
-[példa] Zoltánnál a tartós elidegenedés mellett örömvesztés is van, ezért érdemes orvosi, pszichológiai kivizsgálás.
+[példa] Zoltánnál a tartós elidegenedés mellett örömvesztés is van, ezért érdemes orvosi és pszichológiai kivizsgálást kérni.
 
-> „Mióta van ez így?"
-> „Nem is tudom. Talán négy éve."
-> „Mit szólnál, ha egy szakember is megnézné?"
-> „Nem tudom, mit mondjak neki."
-> „Elég, ha leírod, amit nekem is."
+> A felesége: „Mióta van ez így?"
+> Zoltán: „Nem is tudom. Talán négy éve."
+> A felesége: „Mit szólnál, ha egy szakember is megnézné?"
+> Zoltán: „Nem tudom, mit mondjak neki."
+> A felesége: „Elég, ha leírod, amit nekem is."
 
 Zoltán időpontot foglal pszichológushoz, és az első alkalommal eljut a félelem kimondásáig.
 
@@ -154,10 +154,10 @@ Zoltán időpontot foglal pszichológushoz, és az első alkalommal eljut a fél
 
 [példa] Évánál a műszakos kimerültség, az alváshiány és az ijesztő élmények (a hang) együtt orvosi megbeszélést kívánnak.
 
-> „Hányszor történt a hang?"
-> „Kétszer, mindkétszer éjszaka, fáradtan."
-> „Mit szólnál, ha az orvosnak is elmondanád, az alvásról is?"
-> „Igen, rendben. Remélem, nem komoly."
+> A barátnője: „Hányszor történt a hang?"
+> Éva: „Kétszer, mindkétszer éjszaka, fáradtan."
+> A barátnője: „Mit szólnál, ha az orvosnak is elmondanád, az alvásról is?"
+> Éva: „Igen, rendben. Remélem, nem komoly."
 
 Éva beszél a háziorvosával, aki átnézi az alvást, a terhelést és szükség esetén továbbküldi.
 
@@ -171,7 +171,7 @@ Ezek csupán ötletek; keresd meg a magad szavait.
 - Munkahelyen: „Most nem vagyok teljesen jelen, kérlek, írd le a lényeget."
 - Barátnak: „Néha eltávolodom a világtól, ha eltűnök a beszélgetésből, ne vedd magadra."
 - Orvosnak: „Gyakran érzem úgy, hogy kívülről nézem magam, és ez zavar a mindennapokban."
-- Önmagadnak: „Az elidegenedés érzése múló állapot, nem veszélyes, és nem én vagyok."
+- Önmagadnak: „Most erős ez az érzés, de általában elmúlik. Ha tartós marad, szólok valakinek."
 
 ## Gyakorlatok
 
@@ -205,17 +205,27 @@ Minden alkalommal jegyezd fel, mi előzte meg: alvás, étkezés, szer, stressz,
 
 *Mit adhat:* a félelem csökkentése. *Mennyi időre:* egy hét.
 
-Ha jön az érzés, mondd magadban: „Ez az elidegenedés. Múlni fog."
+Ha jön az érzés, mondd magadban: „Ez az elidegenedés érzése; általában elmúlik."
 
-*Vigyázz:* ne harcolj vele, mert az erősíti.
+[modell] Az elmélet szerint a küzdés vele, a folytonos figyelés és ellenőrzés felerősítheti az élményt; ez nem bizonyított, de a megnevezés nyugtatóbb lehet, mint a harc.
+
+*Vigyázz:* ha az érzés tartós marad vagy a név kimondása sem enyhít, ne maradj vele egyedül.
+
+### 5. Öt-négy-három-kettő-egy
+
+*Mit adhat:* a figyelem visszavezetése a jelenre. *Mennyi időre:* két hét, napi egy-két próba.
+
+Nevezz meg magadban öt dolgot, amit látsz, négy dolgot, amit érzel (például a ruhát a bőrödön vagy a talajt a talpad alatt), hármat, amit hallasz, kettőt, aminek illatát érzed, és egyet, aminek az ízét. Ha ízt nem találsz, elég egy lassú korty víz. Nem kell sietni, és nem baj, ha nem megy mind.
+
+*Vigyázz:* ha a testi érzékelésre figyelés erősíti a félelmet, vagy nehéz emlékek bukkannak fel, csökkentsd az időt, nézz ki az ablakon vagy nevezd meg a külvilág tárgyait (és ne a testérzeteket), és traumás előzmény esetén szakember kíséretében gyakorold.
 
 ## Mikor érdemes segítséget kérni?
 
-Keress fel háziorvost, pszichológust vagy pszichiátert, ha az elidegenedés tartós, gyakori vagy erős, ha mellette pánik, depresszió vagy szerhasználat is jelentkezik, ha hangok utasítanak vagy bántanak, vagy ha romlik a mindennapi működésed. Ha disszociatív élmény közben önsértés vagy öngyilkosság gondolata bukkan fel, ne maradj egyedül: a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható, közvetlen veszélyben a 112, és kérj meg valakit, hogy maradjon melletted. Módszereket itt nem írunk le, csak azt szeretnénk, hogy tudd: van segítség.
+Ha az elidegenedés tartósan fennáll, első lépésként a háziorvos jó választás: ő a testi okokat (például vérszegénység, pajzsmirigy, alvászavar, gyógyszerek mellékhatása, szerhatás, migrén vagy epilepszia) át tudja nézni, majd szükség esetén pszichológushoz vagy pszichiáterhez irányít. Keress fel háziorvost, pszichológust vagy pszichiátert, ha az elidegenedés tartós, gyakori vagy erős, ha mellette pánik, depresszió vagy szerhasználat is jelentkezik, ha hangok utasítanak vagy bántanak, vagy ha romlik a mindennapi működésed. Ha disszociatív élmény közben önsértés vagy öngyilkosság gondolata bukkan fel, ne maradj egyedül: a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható, közvetlen veszélyben a 112, és kérj meg valakit, hogy maradjon melletted. Módszereket itt nem írunk le, csak azt szeretnénk, hogy tudd: van segítség.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet öt forrásra épül. Yang és mtsai (2023) 23 cikk alapján foglalták össze a deperszonalizáció-derealizáció zavar gyakoriságát. Soffer-Dudek (2017) egyetemistáknál a napi ingadozást követte. Perona-Garcelán és mtsai (2014) a mindfulness, a gyerekkori traumák és a deperszonalizáció kapcsolatát tanulmányozták. Lyssenko és mtsai (2018) a DES-átlagokat összesítették, Kate és mtsai (2020) pedig egyetemi mintákon elemezték a DES-t.
+[kutatás] A fejezet öt forrásra épül. Yang és mtsai (2022, online) 23 cikk alapján foglalták össze a deperszonalizáció-derealizáció zavar gyakoriságát. Soffer-Dudek (2017) egyetemistáknál a napi ingadozást követte. Perona-Garcelán és mtsai (2014) a mindfulness, a gyerekkori traumák és a deperszonalizáció kapcsolatát tanulmányozták. Lyssenko és mtsai (2018) a DES-átlagokat összesítették, Kate és mtsai (2020) pedig egyetemi mintákon elemezték a DES-t.
 
 [magyarázat] Ezek az eredmények csoportra vonatkoznak és kapcsolatot írnak le, nem okot. Nem tudják megmondani, hogy nálad mi az elidegenedés eredete.
 

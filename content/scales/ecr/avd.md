@@ -12,7 +12,7 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] A párod azt mondja vacsora közben: „Mostanában sokat gondolok arra, hogy mennyire jó, hogy itt vagy.” Te rábólintasz, aztán felállsz elpakolni, bár a tányérok még félig tele vannak. Később, a konyhában, furcsa nyugtalanság fog el, és hirtelen sürgős dolgod támad a munkával. Nem haragszol, nem is érzel kevesebbet. Csak a melegség egy bizonyos mértéke fölött valami bennem megszólal: elég, kell egy kis tér.
+[példa] A párod azt mondja vacsora közben: „Mostanában sokat gondolok arra, hogy mennyire jó, hogy itt vagy.” Te rábólintasz, aztán felállsz elpakolni, bár a tányérok még félig tele vannak. Később, a konyhában, furcsa nyugtalanság fog el, és hirtelen sürgős dolgod támad a munkával. Nem haragszol, nem is érzel kevesebbet. Csak a melegség egy bizonyos mértéke fölött valami megszólal benned: elég, kell egy kis tér.
 
 [modell] A kötődési elkerülés azt mutatja meg, mennyire érzed kényelmetlennek a szoros érzelmi közelséget, a másiktól való függést és a belső világod megmutatását a kapcsolataidban. Az ECR-R elkerülés-dimenziója tizennyolc állításból áll, a válaszok 1-től 7-ig mennek, az eredmény az átlag. Minél magasabb, annál inkább az önállóság és a távolság ad biztonságot, és annál kevésbé természetes a támaszkodás.
 
@@ -28,9 +28,9 @@ A tizennyolc tétel három területet fog át: a belső érzések megosztását 
 
 A pontozásnál fontos tudni, hogy a tizennyolc tételből tizenkettő fordított (a 4., 8., 16., 18., 20., 22., 24., 26., 30., 32., 34., 36.), mert a közelség kényelmét fogalmazzák meg, hat pedig egyenes (2., 6., 10., 12., 14., 28.). Ha valaki minden tételre 7-est jelölne, az elkerülésátlaga 3,0, a szorongásé viszont 6,3 volna, tehát a mindenre igent mondó válaszmód egy szorongó profilhoz hasonlít, és nem elkerülőhöz. Ez a tételszerkezetből számolható, nem klinikai megfigyelés.
 
-Néhány tétel, így a 20., a 22. és a 36., a partner viselkedését is érinti: azt kérdezik, hogy a partnered megérti-e a szükségleteidet, és segít-e, ha hozzá fordulsz. Ezért az elkerülés pontszámod részben a jelenlegi vagy a legutóbbi kapcsolatod minőségét is tükrözi, nemcsak a hajlamodat. Ha jelenleg nincs partnered, az emlékezetedre és a korábbi kapcsolataidra hagyatkozol.
+Néhány tétel, így a 22. és a 36., a partner viselkedését is érinti: azt kérdezik, hogy segít-e, ha hozzá fordulsz, és hogy megért-e téged és a szükségleteidet. Ezért az elkerülés pontszámod részben a jelenlegi vagy a legutóbbi kapcsolatod minőségét is tükrözi, nemcsak a hajlamodat. Ha jelenleg nincs partnered, az emlékezetedre és a korábbi kapcsolataidra hagyatkozol: gondolj a legutóbbi párkapcsolatodra, vagy ha még nem volt ilyen, egy nagyon közeli kapcsolatodra, de akkor a pontszám már nem a párkapcsolati mintádról szól. Ha több kapcsolatod is volt, könnyen előfordulhat, hogy más-más pontszámot kapnál attól függően, melyikre gondolsz. Ez nem hiba: a kötődési minták kapcsolatonként is eltérhetnek, és ennek vizsgálata a kutatás egyik nyitott kérdése (Fraley és Roisman, 2019).
 
-Amit a kérdőív itt kínál, azt a program katalógusa 36 tételes, saját fordítású változatként jegyzi, amelyet tétel szintjén senki nem vetett össze az eredetivel; magyar megbízhatósági mutatója és normatáblázata sincs. Eredetileg Fraley, Waller és Brennan 2000-es munkájához kötődik: a cikk absztraktja szerint négy elterjedt kötődési kérdőív pontozását vizsgálták itemválasz-elmélettel, 1085 ember válaszán (Fraley, Waller és Brennan, 2000).
+Ez a változat 36 tételes, saját fordítás; tételenként nem vetettük össze az eredetivel, magyar megbízhatósági mutatója és normatáblázata pedig nincs. Eredetileg Fraley, Waller és Brennan 2000-es munkájához kötődik: a cikk absztraktja szerint négy elterjedt kötődési kérdőív pontozását vizsgálták itemválasz-elmélettel, 1085 ember válaszán (Fraley, Waller és Brennan, 2000).
 
 A skála nem méri, hogy valóban nyitott vagy zárt vagy-e a másik felé, csak azt, ahogy ezt jelen pillanatban magadról gondolod. Nem mutatja, hogy mennyire szeretsz, és nem diagnózis. Nem azonos az introverzióval vagy a magányszeretettel sem.
 
@@ -56,7 +56,9 @@ Hogy a te elkerülésed hogyan formálódott, azt tételekből nem lehet kiolvas
 
 [magyarázat] Ezért óvatosan olvasd a saját történetedet. Ha az elkerülés magas, az nem bizonyítja, hogy a gyerekkorod hiányos volt, és az alacsony pontszám sem bizonyítja az ellenkezőjét. A felnőttkori kapcsolatok szerepe is jelentős: egy biztonságos partner vagy barát tartósan módosíthatja a helyzetet, ahogy egy bántó kapcsolat is.
 
-[kutatás] Fraley és Spieker csecsemők Strange Situation-viselkedését elemezte taxometrikus módszerrel (N = 1139), és azt találta, hogy a kötődési minták változása nagyrészt folytonos, nem kategóriális (Fraley és Spieker, 2003). Ez gyermekekre vonatkozó vizsgálat, de összhangban áll azzal, hogy a felnőtt kérdőív is két skálán, és nem „típusokban” gondolkodik.
+[kutatás] Fraley és Spieker csecsemők Strange Situation-viselkedését elemezte taxometrikus módszerrel (N = 1139), és azt találta, hogy a kötődési minták eloszlása nagyrészt folytonos, nem kategóriális (Fraley és Spieker, 2003). Ez gyermekekre vonatkozó vizsgálat, de összhangban áll azzal, hogy a felnőtt kérdőív is két skálán, és nem „típusokban” gondolkodik.
+
+[magyarázat] Mi segíthet a biztonságosabb irányba? Ennél a kérdésnél a kutatás óvatos. A kötődési stílus fiatalabb korban rugalmasabb, de felnőttként sem sorsszerű, és a hosszú követéses vizsgálatok szerint a korai tapasztalat nem határozza meg a felnőtt kimenetet (Fraley és Roisman, 2019). Mikulincer és Shaver (2012) a klinikai munkát összegezve úgy látja, hogy a biztonság erősítése segíthet a javulásban. Kapaszkodónak ez annyit jelent, hogy érdemes olyan kapcsolatokat keresned és ápolnod, ahol a nyitás kiszámíthatóan nem jár büntetéssel, és olyan kis lépéseket, amelyeket a Gyakorlatok is felkínálnak. Hogy mennyit változhatsz, és milyen gyorsan, azt egy átlag nem jósolja meg.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -64,7 +66,7 @@ Az elkerülő működés mögött is ott van a kapcsolódás szükséglete, csak
 
 A belső konfliktus a függetlenségvágy és a közelségvágy között feszül. Egyik oldalon az áll, hogy „Egyedül is boldogulok, nem akarok teher lenni”, a másikon az, hogy „Mégis jó lenne, ha valaki tudná, mi van velem”. A két hang közül általában az első szól hangosabban, a második csendben, esténként vagy beteg napokon.
 
-Egy mélyebb feszültség a sebezhetőség körül van. Aki elkerüléssel védekezik, sokszor egy olyan vágyat nyom el, amelynek a megmutatása régen fájt. Amit nem mutat meg, azt a másik nem tudja viszonozni, így a kapcsolatban a megkönnyebbülés mellett üresség is megjelenhet.
+Egy mélyebb feszültség a sebezhetőség körül van. [modell] Aki elkerüléssel védekezik, sokszor egy olyan vágyat nyom el, amelynek a megmutatása régen fájhatott. Ez elméleti feltevés: nem tudható, nálad így volt-e. Amit nem mutat meg, azt a másik nem tudja viszonozni, így a kapcsolatban a megkönnyebbülés mellett üresség is megjelenhet.
 
 ## Tipikus automatikus gondolatok
 
@@ -98,9 +100,9 @@ Az elkerülés akkor lép működésbe leginkább, amikor a közelség mélyül:
 
 **Barátság.** Egyeseknél a barátság megbízható és lojális, de a személyes dolgokról ritkán esik szó. A barátok néha csak évek után tudják meg, mi zajlik benne.
 
-**Szülői szerep.** A gyerek érzelmi igényei (öleltetés, sírás, megoldhatatlan szomorúság) különösen próbára tehetik az elkerülő szülőt, aki gyakorlati segítségben erős, érzelmi jelenlétben nehezebben.
+**Szülői szerep.** Előfordul, hogy a gyerek érzelmi igényei (öleltetés, sírás, megoldhatatlan szomorúság) próbára teszik azt a szülőt, akinek magas az elkerülése: gyakorlati segítségben erős lehet, az érzelmi jelenlét nehezebben megy. Ez tanulható, és a gyerek számára az is sokat jelent, ha utólag megnevezed, mi történt.
 
-**Munka.** A magas elkerülés a munkában sokszor előny: önálló, megbízható, ritkán panaszkodik. Hátránya, hogy a segítség kérése és a csapat érzelmi hangulatának kezelése nehezebb.
+**Munka.** Előfordul, hogy a magas elkerülés a munkában előnynek tűnik: önálló vagy, megbízható, ritkán panaszkodsz. Az ára lehet, hogy a segítség kérése és a csapat érzelmi hangulatának kezelése nehezebb.
 
 **Betegség és nehéz időszak.** Aki a függést elkerüli, betegségben vagy gyászban gyakran nehezen fogadja el a segítséget, még akkor is, ha valójában nagy szüksége lenne rá.
 
@@ -130,7 +132,7 @@ Az erősség és a vakfolt egy tőről fakad: az önállóság értékes, de akk
 
 A sávok a kérdőív saját tartományából következnek: az 1–7-es skála öt egyenlő szelete (kb. 2,2; 3,4; 4,6; 5,8). Ezek kényelmi határok. Magyar összehasonlító minta híján azt sem lehet megmondani, hol áll az átlagod más felnőttekhez képest.
 
-**Alacsony (3,4 alatt).** A másik felé való nyitás és a ráhagyatkozás általában kényelmes. Érdemes megnézni, hogy ez valódi, széles körű bizalom-e, vagy csak a mostani kapcsolatod különösen megértő (a 20., 22. és 36. tétel a partner viselkedésétől is függ).
+**Alacsony (3,4 alatt).** A másik felé való nyitás és a ráhagyatkozás általában kényelmes. Érdemes megnézni, hogy ez valódi, széles körű bizalom-e, vagy csak a mostani kapcsolatod különösen megértő (a 22. és a 36. tétel a partner viselkedésétől is függ).
 
 **Közepes (3,4 és 4,6 között).** A közelség hol jólesik, hol nyomasztó, attól függően, ki van ott, és milyen napod volt. Gyakori, hogy egy új kapcsolat vagy egy zaklatott hét ideiglenesen a távolság felé húz.
 
@@ -142,7 +144,7 @@ Az eredményoldal stílusneve viszont a 3,5-nél vált: egy 3,6-os átlag ott �
 
 ## Esetek
 
-Gergő, Éva és Tamás nem létező emberek. Három eltérő alakulást mutatnak, a te helyzeted más lehet.
+Gergő, Éva, Tamás és Lilla nem létező emberek. Négy eltérő alakulást mutatnak, a te helyzeted más lehet.
 
 ### Gergő, 34 éves, szoftverfejlesztő
 
@@ -180,7 +182,7 @@ A lánya egy hétvégén megkérdezi:
 
 Mi látszik? Éva nem lett érzelmesebb, csak egyszer megnevezte, amit érez. A lánya reakciója, hogy nem sürgette, biztonságosabbá tette a következő alkalmat.
 
-[kérdés] Kinek mondanád el, hogy mi nehéz neked mostanában, ha biztos lennél benne, hogy nem fog megoldást nyújtani?
+[kérdés] Kinek mondanád el, hogy mi nehéz neked mostanában, ha biztos lennél benne, hogy nem fog megoldást ráerőltetni?
 
 ### Tamás, 23 éves, egyetemista
 
@@ -201,7 +203,19 @@ Mi látszik? A visszahúzódás és a közelség vágya egyszerre volt igaz. A k
 
 [kérdés] Mi az a közelség-lépés, amit az utóbbi időben a legnehezebben viseltél, és mit szeretnél a másiknak mondani róla?
 
-**Mit mutat a három történet együtt?** Gergő kimondta, hogy jelen van, Éva megnevezett egy érzést, Tamás szólt a visszahúzódásról ahelyett, hogy eltűnt volna. Mindhárom lépés kicsi, és egyikük sem ígért azonnali nyitottságot: a belépő az őszinte jelzés volt, nem a hirtelen változás.
+### Lilla, 31 éves, grafikus
+
+Lilla két éve él együtt a párjával, Rékával. Ha Réka hosszan mesél a napjáról, Lilla megerősítően hümmög, de közben a telefonját nézi. A legjobb barátnőjével, Bernivel viszont hónapokig nem beszél, mert „úgysem tud segíteni”, és a baráti kapcsolat elhalványult.
+
+[példa] Lillánál az elkerülés nemcsak a párkapcsolatban jelenik meg, hanem a barátságban is. A pontszám ugyanaz lehet, a két kapcsolat dinamikája mégis más: a barátságban a távolság észrevétlenül, ünnepek és üzenetek elmaradásával nő.
+
+Réka egyszer azt mondja: „Nem kell mindig reagálnod. Elég, ha tudom, hogy hallod.” Lilla írni kezd Berninek: „Hiányzol. Nem tudom, mit mondjak, de szerettem volna szólni.”
+
+Mi látszik? Ugyanaz a minta két kapcsolatban, más-más formában. A kimondott „nem tudom, mit mondjak” mindkét helyen nyitva hagyta az ajtót.
+
+[kérdés] Melyik kapcsolatodban hagytad el a közelségtől való félelem miatt a jelzést?
+
+**Mit mutat a négy történet együtt?** Gergő kimondta, hogy jelen van, Éva megnevezett egy érzést, Tamás szólt a visszahúzódásról ahelyett, hogy eltűnt volna, Lilla jelzett egy hallgatás után. Mindhárom lépés kicsi, és egyikük sem ígért azonnali nyitottságot: a belépő az őszinte jelzés volt, nem a hirtelen változás.
 
 ## Kommunikációs példák
 
@@ -223,7 +237,7 @@ Négy kísérlet, kicsiben. Ha mellette tartósan üresnek vagy lehangoltnak ér
 
 Amikor érzed, hogy a közelség már sok, mondd ki egy rövid mondattal, és add meg, mikor térsz vissza: „Most kell egy óra, utána szívesen folytatom.” Írd fel, mi történt utána.
 
-*Figyelj arra:* a szünet nem lehet büntetés vagy fenyegetés. Ha a másik veszélyben érezné magát, ne várj.
+*Figyelj arra:* a szünet nem lehet büntetés vagy fenyegetés. Ha a visszahúzódásod a másikat fenyegetve vagy magára hagyva érzi, ne várj az óráig: mondd meg, hogy ez nem büntetés.
 
 ### 2. Egy érzés naponta
 

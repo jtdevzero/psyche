@@ -25,7 +25,7 @@ We drew the band limits ourselves (see below); they are not published clinical v
 
 ## How it works {d}
 
-The emotional eating cycle: something unpleasant comes (anxiety, bad news, an empty evening), the body signals tension, and the thing at hand that gives quick relief is eating. Taste, chewing, distraction of attention: for a few minutes the pressure really eases. This strengthens the pattern, because the brain learns that this is the answer to a bad feeling.
+[modell] The emotional eating cycle: something unpleasant comes (anxiety, bad news, an empty evening), the body signals tension, and the thing at hand that gives quick relief is eating. Taste, chewing, distraction of attention: for a few minutes the pressure really eases. This can strengthen the pattern: the relief teaches that this is the answer to a bad feeling.
 
 [kutatás] Borm and colleagues (2025) pooled the data of 42 studies and 1,745 participants in which people reported their mood in daily life, by phone prompts. Mood consistently worsened before binge-eating episodes, while the improvement after the episode showed a mixed picture.
 
@@ -104,11 +104,13 @@ Typical triggers: evening, being alone, after a long day, an argument at work, a
 
 ## Telling things apart
 
-**Emotional eating and hunger.** The body's hunger builds slowly and subsides with any food; the emotional urge is quick, and often wants a particular taste.
+**Emotional eating and hunger.** The body's hunger generally builds slowly and mostly subsides with any food; the emotional urge is often quick, and frequently wants a particular taste.
 
 **Emotional eating and uncontrolled eating.** The former asks about the cause (feeling), the latter about the sense of control; the two can overlap (tfeq.UE).
 
 **Emotional eating and restraint.** According to Arnow and colleagues (1995), the two are separate dimensions (tfeq.CR).
+
+**Emotional eating and binge episodes.** Emotional eating can be a small, almost unnoticed comfort. A binge episode is different: a very large amount of food is eaten in a short time, you feel you cannot stop, strong shame or guilt follows, and many people hide it. Another important boundary is the "breaking loose" after dieting or restraint: if you strictly limit eating for days, deprivation may also stand behind the later overeating, not only the feeling. These three patterns can mix, and a three-item scale cannot separate them. If eating comes with loss of control, secrecy or strong shame, a professional can help you find your way.
 
 **Emotional eating and eating disorder.** Three questions cannot establish this. If eating comes with secrecy, loss of control or strong shame, a professional can go further with you.
 
@@ -222,11 +224,11 @@ After eating, tell yourself: "I had a hard day, I calmed myself".
 
 ## When is it worth asking for help?
 
-Occasional comfort eating is very common. See a family doctor or a psychologist if you hide your eating, if you often feel you cannot stop, if guilt, nausea or self-punishment follow, if thoughts about weight or eating push out everything else, or if your mood has been low for months. Reviewing British qualitative studies, Chang and colleagues (2026) write that many people find it hard to recognise their own eating disorder, so an early conversation is not an exaggeration. If you feel you cannot go on, the Lelki Elsősegély number 116-123 (Hungary) will help; in immediate danger call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+Occasional comfort eating is very common. See a family doctor or a psychologist if you hide your eating, if you often feel you cannot stop, if guilt, nausea or self-punishment follow, if thoughts about weight or eating push out everything else, or if your mood has been low for months. Reviewing 14 qualitative and mixed-methods studies from the United Kingdom, Chang and colleagues (2026) list among the barriers that many people find it hard to recognise their own eating disorder, so an early conversation is not an exaggeration. If you feel you cannot go on, the Lelki Elsősegély number 116-123 (Hungary) will help; in immediate danger call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## References and limits {d}
 
-[kutatás] Cited publications: the development of the questionnaire (Karlsson 2000; Malkki-Keinänen 2024), measuring and frequency of emotional eating (Arnow 1995; de Lauzon 2004; Sze 2025), the relation of emotions and eating (Evers 2018; Borm 2025; Giddens 2023), help-seeking (Chang 2026).
+[kutatás] Cited publications: the development of the questionnaire (Karlsson et al., 2000; Malkki-Keinänen et al., 2024), measuring and frequency of emotional eating (Arnow et al., 1995; de Lauzon et al., 2004; Sze et al., 2025), the relation of emotions and eating (Evers et al., 2018; Borm et al., 2025; Giddens et al., 2023), help-seeking (Chang et al., 2026).
 
 [kutatás] Based on 38 studies and 13,662 participants, Sze and colleagues (2025) estimated the prevalence of negative emotional eating in middle-aged people at 16%. De Lauzon and colleagues (2004), in a general French sample, saw that emotional eaters consumed more snack foods.
 

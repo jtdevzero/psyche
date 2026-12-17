@@ -24,17 +24,17 @@ A pontszám pillanatnyi állapotot és érzést tükröz, nem a képességeid t�
 
 A kompetencia-frusztráció négy állításból áll: komoly kétely, hogy jól csinálod-e a dolgaidat; csalódás a saját teljesítményeidben; bizonytalanság a képességeid körül; és az, hogy a hibáid miatt kudarcnak érzed magad. Mindegyik 1–5 között értékelendő, az eredmény az átlag. A tételek mind frusztrációt fogalmaznak meg, így nincs fordított tétel; itt a magasabb átlag a kedvezőtlenebb.
 
-Ez az alskála a hatékonyságélmény megakadását írja le, ezért nem a CS tükörképe. Cordeiro és munkatársai (2016) portugál mintákon azt találták, hogy a kielégülés és a frusztráció külön-külön is megmagyarázza a jóllét és a rosszullét egy részét, Liga és munkatársai (2020) pedig 2204 olasz fiatalnál azt javasolták, hogy a két oldalt külön kezeljék. Holden és munkatársai (2025) katonai mintán megerősítették a hatfaktoros felépítést. A felületen a magyar fordítást használjuk, amelynek validációját nem találtam.
+Ez az alskála a hatékonyságélmény megakadását írja le, ezért nem a CS tükörképe. Cordeiro és munkatársai (2016) portugál mintákon azt találták, hogy a kielégülés és a frusztráció külön-külön is megmagyarázza a jóllét és a rosszullét egy részét. Liga és munkatársai (2020) 2204 olasz serdülő és fiatal felnőtt adatai alapján úgy látták, hogy az egyes szükségletek kielégülés- és frusztrációskálái külön is kezelhetők, mert egyedi hatásaik lehetnek. Holden és munkatársai (2025) 807 kanadai katonai személyen megerősítették a hatfaktoros szerkezetet. A felületen a magyar fordítást használod, amelynek validációja nem ismert: helyi fordítás, nem validált.
 
 A szám nem dönti el, hogy a kudarcérzésed megalapozott-e, és azt sem árulja el, mi húzódik meg mögötte: lehet fáradtság, lehangoltság, túl nehéz feladat vagy túl szigorú mérce. Mivel mindössze négy tételről van szó, egyetlen válasz egy egész ponttal mozdítja az átlagot, ezért a kis különbségeknek ne tulajdoníts jelentőséget.
 
-Sávokat csak a könnyebb eligazodásért húztunk be (2, 3 és 4 körül); ezek nem származnak publikált orvosi küszöbértékből.
+Sávokat csak a könnyebb eligazodásért húztunk be (2 és 4 körül); ezek nem származnak publikált orvosi küszöbértékből.
 
 ## Hogyan működik {d}
 
-Az elmélet szerint a frusztráció ott születik, ahol a feladat folyamatosan meghaladja az erőforrásaidat, a visszajelzés megalázó, vagy a mérce kiszámíthatatlan. A kétely először az adott helyzetre vonatkozik („ez most nem megy”), aztán általánosodhat magára a személyre („én nem megy”).
+[modell] Az önmeghatározás-elmélet nyelvén a kompetencia-frusztráció olyan helyzetekben erősödhet, ahol a feladat tartósan meghaladja az erőforrásaidat, a visszajelzés megalázó, vagy a mérce kiszámíthatatlan. Ezek lehetséges feltételek, a skála maga nem méri őket. A kétely először az adott helyzetre vonatkozik („ez most nem megy”), aztán általánosodhat magára a személyre („alkalmatlan vagyok”).
 
-Huyghebaert-Zouaghi és munkatársai (2024) két diákmintán (középiskolások és főiskolások) vizsgálták, hogy a szükségletek be nem teljesülése a kielégülésen és a frusztráción túl is magyarázza-e a kiégést és az iskolaelhagyási szándékot, és eredményeik szerint igen. Ez egy iskolai környezetben készült, keresztmetszeti vizsgálat; rád közvetlenül nem vonatkozik. Azt viszont jól mutatja, hogy a tartós kétely a kitartást is érintheti.
+Huyghebaert-Zouaghi és munkatársai (2024) két diákmintán (középiskolások és főiskolások) vizsgálták, hogy a szükségletek be nem teljesülése a kielégülésen és a frusztráción túl is magyarázza-e a kiégést és az iskolaelhagyási szándékot, és eredményeik szerint a be nem teljesülés külön állapotként is fontos szerepet játszott a rosszullét magyarázatában. Ez iskolai környezetben, kérdőívvel készült vizsgálat; rád közvetlenül nem vonatkozik. Azt viszont jól mutatja, hogy a tartós kétely a kitartást is érintheti.
 
 [magyarázat] A kör gyakran így zárul: bizonytalanság, óvatosság vagy halogatás, kevesebb sikerélmény, még nagyobb bizonytalanság. A frusztráció így önfenntartóvá válhat.
 
@@ -46,13 +46,13 @@ A négy tétel nem árulja el az okot. Az alábbiak lehetőségek.
 
 [modell] A másik a feladat–erőforrás aránytalanság: túl nehéz vagy túl gyorsan változó feladatok, kevés támogatás, tanulási lehetőség nélkül.
 
-[magyarázat] Harmadik lehetőség a belső mérce: ha a saját elvárásod messze meghaladja, amit az adott helyzetben reálisan el lehet érni, a csalódás szinte biztosra vehető (lásd: saps.D).
+[magyarázat] Harmadik lehetőség a belső mérce: ha a saját elvárásod messze meghaladja, amit az adott helyzetben reálisan el lehet érni, a csalódás könnyen megjelenhet (lásd: saps.D).
 
 [magyarázat] Negyedik: egy korábbi kudarc, vagy egy stresszes időszak, amely után a bizalom még nem épült újra. Ilyenkor a frusztráció átmeneti is lehet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A frusztráció mögött az a szükséglet áll, hogy hatékony lehess, és ezt ne ítélet kísérje. A belső konfliktus: egyik hang azt mondja, „próbáld újra”, a másik azt, „úgyis elrontod”. Közben az óvatosság védelem is: aki nem próbál, nem kudarcozik. Ennek ára, hogy a tapasztalat is elmarad.
+[magyarázat] A frusztráció mögött gyakran az a szükséglet állhat, hogy hatékony lehess, és ezt ne ítélet kísérje. A belső konfliktus: egyik hang azt mondja, „próbáld újra”, a másik azt, „úgyis elrontod”. Közben az óvatosság védelem is: aki nem próbál, nem kudarcozik. Ennek ára, hogy a tapasztalat is elmarad.
 
 ## Tipikus automatikus gondolatok
 
@@ -72,17 +72,17 @@ A kör megszakítható ott, ahol a hibát információnak kezeled, és a feladat
 
 ## Életterületek
 
-**Munka és tanulás.** Itt nyilvánvaló: vizsgák, értékelések, projektek. A kiégés felé vezető út is gyakran itt kezdődik.
+**Munka és tanulás.** Itt nyilvánvaló: vizsgák, értékelések, projektek. A kiégés felé vezető út is gyakran itt kezdődik. Például: egy új munkatárs a harmadik javítási kérés után már nem kérdez, inkább órákig próbálkozik egyedül; a kétely így munkaszokássá válik, és a visszajelzés is ritkábban jut el hozzá.
 
-**Párkapcsolat és család.** „Rossz partner vagyok”, „rossz szülő vagyok” gondolatok is a kompetencia területéhez tartoznak.
+**Párkapcsolat és család.** „Rossz partner vagyok”, „rossz szülő vagyok” gondolatok is a kompetencia területéhez tartoznak. Például: egy vitában félremegy egy mondat, és a hiba utáni napokban az illető inkább hallgat, mert úgy érzi, úgysem tudja jól kimondani, amit gondol. A magas pontszám itt azt jelezheti, hogy a kapcsolati hibák is a kompetenciaérzésedet érintik.
 
-**Barátság és szabadidő.** Egy hobbi vagy sport lehet a hely, ahol a hibázás ártalmatlan, vagy az, ahol a kudarc fáj.
+**Barátság és szabadidő.** Egy hobbi vagy sport lehet a hely, ahol a hibázás ártalmatlan, vagy az, ahol a kudarc fáj. Például: aki a csapatjátékban egy elhibázott passz után kiáll a következő meccsről, a hibát az egész személyére vonatkoztatja, és közben elveszíti azt a helyet, ahol a hibázás a legkevésbé veszélyes.
 
-**Egészség.** Egy sikertelen fogyókúra vagy életmódváltás után a „nem tudom megcsinálni” gondolat megerősödhet.
+**Egészség.** Egy sikertelen fogyókúra vagy életmódváltás után a „nem tudom megcsinálni” gondolat megerősödhet. Például: valaki háromszor kezdi újra a mozgást, háromszor abbahagyja, és negyedszerre már el sem indul: nem a mozgás fáj, hanem az újabb „megint nem sikerült” érzése.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* A frusztráció jelzés: fontos számodra, hogy jól csináld a dolgod, és érdekel a minőség. *Vakfoltok.* Ha az érzés tartós, lassan szűkíti, mit mersz kipróbálni, és a segítségkérést is nehezíti, pedig éppen az segíthetne.
+[magyarázat] *Erősségek.* A frusztráció jelzés: fontos számodra, hogy jól csináld a dolgod, és érdekel a minőség. *Vakfoltok.* Ha az érzés tartós, lassan szűkíti, mit mersz kipróbálni, és a segítségkérést is nehezíti, pedig éppen az segíthetne.
 
 ## Megkülönböztetés
 
@@ -91,6 +91,8 @@ A kör megszakítható ott, ahol a hibát információnak kezeled, és a feladat
 **Kompetencia-frusztráció és perfekcionizmus.** Az APS-R-ben a diszkrepancia hasonlít rá (saps.D), de más a kérdés: ott az elvárás és a teljesítmény közti hiány a tárgy.
 
 **Kompetencia-frusztráció és depresszió.** A kudarcérzés a lehangoltság része is lehet, de a skála nem diagnosztikus eszköz.
+
+**Kompetencia-kielégülés (CS) és kompetencia-frusztráció (CF) együtt.** A kettő nem egyetlen tengely két vége: lehet magas CS és közben magas CF is. Például büszke vagy arra, amihez értesz, és mégis nagyon fáj minden hiba, vagy a munkád egy részében hatékonynak érzed magad, egy másikban kétségek közt vergődsz. Magas CS és alacsony CF esetén a kompetencia többnyire támaszod; alacsony CS és magas CF esetén a legnagyobb a kedvezőtlen együttállás esélye, ilyenkor érdemes a bizonytalanság okait közelebbről megnézni. Ha mindkettő alacsony, lehet, hogy az adott terület egyszerűen nem fontos számodra. Az olvasat tájékozódás, nem besorolás.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -108,7 +110,7 @@ Réka, László és Zsuzsa kitalált szereplők, a te helyzeted más is lehet.
 
 ### Réka, 22 éves, gyakornok
 
-Réka az első munkahelyén minden e-mail előtt percekig habozik. A főnöke egyszer leszólta egy hibáért, azóta ellenőrzi mindent háromszor.
+Réka az első munkahelyén minden e-mail előtt percekig habozik. A főnöke egyszer leszólta egy hibáért, azóta mindent háromszor ellenőriz.
 
 > „Mi történt azzal a táblázattal?”
 > „Nem mertem elküldeni, mert hátha rossz.”
@@ -137,14 +139,14 @@ Mit érdemes megfigyelni? Egy kudarc és az egész személy két külön dolog, 
 
 ### Zsuzsa, 56 éves, tanár
 
-Zsuzsa új digitális eszközöket kellene használnia, de elhatárolódik: „Ezt már nem tanulom meg.”
+Zsuzsa új digitális eszközöket kellene használnia, de elzárkózik: „Ezt már nem tanulom meg.”
 
 > „Szeretnéd, hogy megmutassam?”
 > „Kínos lenne, ha kiderülne, hogy nem megy.”
 
 [példa] A tanulási helyzet kudarcfélelmet hozott.
 
-Mit érdemes megfigyelni? A bizonytalanságot Zsuzsa nem kimondta, hanem elkerülte.
+Mit érdemes megfigyelni? A bizonytalanságot Zsuzsa nem mondta ki, hanem elkerülte.
 
 [kérdés] Mit kérnél, ha nem kellene szégyellned?
 

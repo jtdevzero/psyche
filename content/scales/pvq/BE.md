@@ -30,11 +30,13 @@ Amit nem lát: milyen vagy valójában a barátaid szemében, mennyi időt és p
 
 [modell] Az értékek körén a jóindulat az önmeghaladás oldalán áll, az univerzalizmus szomszédjaként. Vele szemben az önérvényesítés található: a hatalom és a teljesítmény. Ahol sok az idő és az energia a saját sikerre, ott kevesebb jut másokra, így a két irány gyakran húz egymás ellen, bár egy életben megfér.
 
-[kutatás] Cieciuch és Schwartz lengyel mintán (N = 10 439) azt találta, hogy a tíz érték köre megerősíthető, és a jóindulat meg az univerzalizmus helyet cserélhet a térképen, tehát a két szomszéd közel áll egymáshoz. A finomabb, 15 értékes felbontásban a jóindulat egyetlen értékként maradt meg.
+[kutatás] Cieciuch és Schwartz lengyel mintán (N = 10 439) azt találta, hogy a tíz érték köre megerősíthető, bár ebben a mintában a jóindulat és az univerzalizmus a térképen felcserélte a helyét. A finomabb, 15 értékre bontott elemzésben az univerzalizmus két részre vált (környezetvédelem és társadalmi aggodalom), a jóindulat viszont egyetlen értékként maradt.
 
-[kutatás] Schwartz és munkatársai 2012-es, tíz országra kiterjedő vizsgálata az elmélet finomítását javasolta: ott a jóindulat már megbízhatóság és gondoskodás részekre bontható. A mi két tételünk ezt nem választja szét: az egyik inkább gondoskodást, a másik hűséget kérdez.
+[kutatás] Schwartz és munkatársai 2012-es, tíz országra kiterjedő vizsgálata az elmélet finomítását javasolta: tíz helyett 19 értéket különítettek el, és ebben a rendszerben a jóindulat két részre, gondoskodásra és megbízhatóságra oszlik. A mi két tételünk ezt nem választja szét: az egyik inkább gondoskodást, a másik hűséget kérdez.
 
-[kutatás] Bardi és Schwartz három vizsgálata szerint az értékek és a viselkedés kapcsolata gyenge és közepes között mozog, és az értékek típusától függ. Aki jóindulatot ír magáról, nem biztos, hogy minden helyzetben segít.
+[kutatás] Bardi és Schwartz három vizsgálata szerint az értékek és a viselkedés kapcsolata az érték típusától függ: az ingerkeresés és a hagyomány erősen, több más érték közepesen, a jóindulat viszont csak csekély mértékben jelent meg a megfelelő viselkedésben. Aki jóindulatot ír magáról, nem biztos, hogy minden helyzetben segít.
+
+[modell] Az értékkör tíz értéke ebben a sorrendben követi egymást: önirányítás, ingerkeresés, hedonizmus, teljesítmény, hatalom, biztonság, megfelelés, hagyomány, jóindulat, univerzalizmus, majd újra az önirányítás. A szomszédos értékek rokonok, a szemközti pároké ütközhet: a jóindulat és az univerzalizmus (önmeghaladás) szemben áll a hatalommal és a teljesítménnyel (önérvényesítés).
 
 ## Honnan alakulhat ki {d}
 
@@ -44,7 +46,7 @@ Három lehetséges magyarázat következik. Egyik sem bizonyított rád nézve, 
 
 [modell] A második: szükség és szerep. Ha korán kellett vigyáznod egy testvérre, szülőre vagy a hangulatra a házban, a segítés kötelességként is rögzülhetett. A harmadik: kultúra és közösség, ahol a hűség és a kölcsönös segítség alapelvárás.
 
-[kutatás] Bojanowska és munkatársai egy lengyel csoportban a járvány első heteiben követték az értékeket (N = 215), és azt látták, hogy a gondoskodás és az univerzalizmus fontossága nőtt. Az értékek tehát válságban elmozdulhatnak, nem rögzült tulajdonságok.
+[kutatás] Bojanowska és munkatársai egy lengyel csoportban a járvány első heteiben követték az értékeket (N = 215), és azt látták, hogy a gondoskodás és az univerzalizmus fontossága nőtt (a vizsgált időszakban az önirányításé, a biztonságé, a megfelelésé és az alázaté is, a hedonizmusé csökkent). Az értékek tehát válságban elmozdulhatnak, nem rögzült tulajdonságok.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -54,9 +56,7 @@ Belső feszültség két helyen jelenhet meg: „segítenem kell” és „elfá
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A jóindulat hangja többnyire puha és figyelmes: „rendben, megoldjuk”, „mi kell neked?”, „ne aggódj”. A testben a hallgatás közbeni előrehajlás, a gyors reagálás, a kezek nyugodt, nyitott helyzete tartozhat hozzá.
-
-Kimerülésnél a hang megváltozik: „megint rám marad”, „senki nem kérdezi, nekem mi van”. Ilyenkor a szorítás a mellkasban vagy a vállban jelezheti, hogy a nyelv és a test is határt kér.
+[példa] A jóindulat hangja gyakran puha és figyelmes: „rendben, megoldjuk”, „mi kell neked?”. Kimerülésnél a hang megváltozhat: „megint rám marad”, „senki nem kérdezi, nekem mi van”. Lehet, hogy ilyenkor a mellkasi vagy vállbeli szorítás is jelzi, hogy a határ elfogyott; ez egyéni, nem általános.
 
 ## Tipikus automatikus gondolatok
 
@@ -75,7 +75,7 @@ Ezekben van igazság, de a gondolat ott torzul, ahol a törődés feltétel nél
 
 A fenntartó kör egyik formája: sokat adsz, mások ráállnak, te kimerülsz, és elmarad a kérés, mert „nem akarsz terhelni”. A másik: a viszonzás elmaradása sért, de nem mondod ki, így a harag csendes keserűséggé válhat.
 
-[kutatás] Nezlek ESS-adatokon (kilenc hullám) azt találta, hogy a jóindulat összefügg az életelégedettséggel és a boldogsággal, míg az univerzalizmussal ez nem így volt. Ez keresztmetszeti, így okot nem bizonyít.
+[kutatás] Nezlek ESS-adatokon (kilenc hullám) azt találta, hogy a jóindulat pozitívan függ össze az életelégedettséggel és a boldogsággal, az univerzalizmus viszont negatívan. Ez keresztmetszeti, így okot nem bizonyít.
 
 ## Életterületek
 
@@ -85,11 +85,13 @@ A fenntartó kör egyik formája: sokat adsz, mások ráállnak, te kimerülsz, 
 
 **Munka.** Segítőszakmákban az érték kincs, de kiégés kockázatával jár, ha nincs rá keret.
 
+**Barátság.** A jóindulat itt hűségként és rendelkezésre állásként jelenik meg. Segít, ha a barátság kölcsönös: te is kérhetsz, és a másik is adhat; ha sokáig csak az egyik oldalról folyik a törődés, a kapcsolat kopni kezd.
+
 **Egészség.** Aki másokra figyel, a saját jelzéseit később veszi észre: alvás, étkezés, orvosi vizsgálat marad el.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Megbízható barát, figyelmes hallgató, akit könnyű megkeresni. A közösségek gyakran rajta állnak.
+*Erősségek.* Ha a jóindulat fontos neked, ez gyakran megbízhatóságban, figyelmes hallgatásban és könnyű megkereshetőségben jelenhet meg. Két tételből viszont nem következik, hogy valóban ilyen vagy.
 
 *Vakfoltok.* A segítés néha irányítás is lehet: ha tudni véled, mi jó a másiknak, kevésbé figyelsz arra, mit kér. A másik vakfolt a saját szükségleteid háttérbe szorítása.
 
@@ -103,17 +105,21 @@ A fenntartó kör egyik formája: sokat adsz, mások ráállnak, te kimerülsz, 
 
 **Kötődési szorongás.** Az ecr.anx-skála a magára hagyástól való félelmet méri, a jóindulat viszont a törődés fontosságát. Együtt is előfordulhatnak, de más kérdést tesznek fel.
 
+**Hagyomány és biztonság.** A hagyomány a közösség szokásaihoz, a biztonság a stabilitáshoz való ragaszkodás; a jóindulat a másik jóllétére irányul. Ugyanaz a döntés (például hazamenni a családhoz) több értékből is fakadhat.
+
+**Empátia és segítő viselkedés.** Az érték a fontosságot méri, az empátia az átérzést, a segítő viselkedés a tettet. Ezek más konstruktumok (például bf.A, ecr.anx), a pontszámaik nem hasonlíthatók össze.
+
 **Pontszám és jellem.** Magas eredményből nem következik önzetlenség, alacsonyból sem hidegség; csak a fontossági sorrend látszik.
 
 ## Alacsony, közepes és magas pontszám {d}
 
 A két válaszod átlagából kivonjuk a teljes kitöltésed átlagát. A sávok széleit a felület rögzítette.
 
-**Alacsony (−0,5 alatt).** A jóindulat a rangsorod hátsóbb szintjén áll. Lehet, hogy más értékek, például a függetlenség vagy az eredmény előrébb valók, vagy a közelséget óvatosan kezeled. Érdemes megnézni, kikkel szeretnél jobban kapcsolódni.
+**Alacsony (−0,5 alatt).** A jóindulat kisebb súlyú, mint a többi értékedé. Lehet, hogy más értékek, például a függetlenség vagy az eredmény előrébb valók, vagy a közelséget óvatosan kezeled. Érdemes megnézni, kikkel szeretnél jobban kapcsolódni.
 
 **Közepes (−0,5 és +0,5 között).** Itt a segítés és a hűség nagyjából a többi érték súlyát viseli, és a helyzetek hol felerősítik, hol háttérbe teszik.
 
-**Magas (+0,5 fölött).** A jóindulat előkelő helyen áll. Ez nem erény vagy teher: arra érdemes figyelni, hogy a gondoskodásban jut-e hely neked is.
+**Magas (+0,5 fölött).** A jóindulat előkelő helyen áll. Arra érdemes figyelni, hogy a gondoskodásban jut-e hely neked is.
 
 A kérdés nem a sáv neve, hanem az, hogy a súly illik-e a te életedhez.
 
@@ -125,7 +131,7 @@ A három szereplő költött alak, nem valódi személy.
 
 Dóra minden műszakban beugrik másnak, és otthon is ő szervez mindent. A barátai szeretik, de a születésnapját csak ketten ünnepelték vele. Egyre gyakrabban érzi, hogy kiürült.
 
-[példa] Dóra jóindulata magas, de a kérés nála nehezebben jön, mint az adás. A kimerülés jelzi, hogy a határ hiányzik.
+[példa] Dóra jóindulata magas, de a kérés nála nehezebben jön, mint az adás. A kimerülés jelezheti, hogy a határ hiányzik.
 
 Egy kolléganője megkérdezi:
 
@@ -133,7 +139,7 @@ Egy kolléganője megkérdezi:
 > „Nem emlékszem rá.”
 > „Mit kérnél, ha biztos lenne, hogy nem sérül meg senki?”
 
-Dóra egy hétre elkér egy szabad hétvégét, és ezt meg is kapja.
+Dóra elkér egy szabad hétvégét, és ezt meg is kapja.
 
 Figyeld meg: a kérés nem gyengíti a törődést, hanem hosszabb távra fenntartja.
 
@@ -143,7 +149,7 @@ Figyeld meg: a kérés nem gyengíti a törődést, hanem hosszabb távra fennta
 
 Gábor azt mondja, nem az a típus, aki mások érzéseivel foglalkozik. A barátait azonban évtizedek óta ismeri, és mindenkinek segít költözni, ha kell. A barátság neki tettekben él, nem beszélgetésekben.
 
-[példa] Gábor jóindulata a pontszámban közepes, de a tettei mélyebbek. A skála két tétele a segítést és a hűséget kérdezi, ő pedig ez utóbbiban erős.
+[példa] Gábor jóindulata a pontszámban közepes, a tettei viszont nem látszanak a két tételben. A skála a segítést és a hűséget kérdezi, ő pedig ez utóbbiban erős.
 
 A párja megjegyzi:
 
@@ -223,10 +229,10 @@ Képzeld magad helyére a barátodat ugyanabban a szorult helyzetben, és írd l
 
 ## Mikor érdemes segítséget kérni?
 
-Az, hogy fontos a mások jóléte, nem baj. Beszélj szakemberrel, ha a sok gondoskodás miatt hónapok óta fáradt vagy lehangolt vagy, ha a nemet mondástól retteg a gyomrod, vagy ha a kapcsolatodban megfélemlítés, fenyegetés történik. Ha elviselhetetlenné válik a lelki teher, a 116-123-as Lelki Elsősegély Telefonszolgálat várja a hívásodat; ha életveszély áll fenn, tárcsázd a 112-t. A háziorvosod, egy pszichológus vagy pszichoterapeuta szintén tud segíteni.
+Az nem baj, ha fontos neked mások jóléte. Beszélj szakemberrel, ha a sok gondoskodás miatt hónapok óta fáradt vagy lehangolt vagy, ha a nemet mondástól retteg a gyomrod, vagy ha a kapcsolatodban megfélemlítés, fenyegetés történik. Ha elviselhetetlenné válik a lelki teher, a 116-123-as Lelki Elsősegély Telefonszolgálat várja a hívásodat; ha életveszély áll fenn, tárcsázd a 112-t. A háziorvosod, egy pszichológus vagy pszichoterapeuta szintén tud segíteni.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A tárgyalt irodalom: Cieciuch és Schwartz 2012, Bardi és Schwartz 2003, Boer és Fischer 2013, Nezlek 2023, Bojanowska és mtsai 2021; keretként Schwartz és mtsai 2012.
 
-Mit tud tehát a szám? Mindössze azt, hogy két átültetett állításnál mennyivel jelöltél többet vagy kevesebbet a saját átlagodnál. Magyar hitelesítést nem találtam, a sávhatárok mi szabtuk, a szöveget szakember nem látta. Fontosságot mutat, erényt nem, és a jövőbeli tetteid nem következnek belőle.
+A szám mindössze azt mutatja, hogy két átültetett állításnál mennyivel jelöltél többet vagy kevesebbet a saját átlagodnál. Magyar hitelesítést nem találtam, a sávhatárok mi szabtuk, a szöveget szakember nem látta. Fontosságot mutat, erényt nem, és a jövőbeli tetteid nem következnek belőle.

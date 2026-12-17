@@ -17,7 +17,9 @@ The score shows how familiar this constant state of readiness is to you. It does
 
 ## What the scale measures, and what it does not {d}
 
-The items ask how much you fear unexpected misfortune, illness, accidents or collapse, and how much you shape your life around that. Six-point answers are averaged. The background is Young's schema therapy theory; the Hungarian text is our own translation, not checked item by item.
+The items ask how much you fear unexpected misfortune, illness, accidents or collapse, and how much you shape your life around that. Six-point answers are averaged. The background is Young's schema therapy theory; the Hungarian text is our own translation, not checked item by item. The literature background rests on a descriptive list of schema therapy (a web page whose content the editor did not verify), so treat the definition of the schema concept as a hypothesis.
+
+The 14 items cover several areas. Two ask whether a catastrophe could come at any minute; three concern money and the fear of becoming homeless; one the fear of being attacked; one whether you feel you are generally a fearful person; two the dangerousness of the world and bad news (crime, pollution). Three items concern health and bodily signs: that you are very careful about getting ill or hurt, that you fear a serious illness although your doctor has not said so, and that you fear a heart attack although there is almost no reason for it. Two items ask about the feeling of "going crazy" and of an anxiety attack. These last five sentences are stronger, but not diagnostic: if you mark one of them high, it shows the presence of the fear, not that you have such an illness. If an attack, palpitations or chest pain really occur, a doctor must examine them.
 
 A few things are worth seeing clearly. The scale does not diagnose an anxiety disorder, panic or health anxiety: those are determined by a professional. It does not pass judgment on whether your fears are well founded: if you live with a real illness, or in an environment where there are dangers, caution is understandable. And it does not replace a medical examination: if you notice a physical symptom, it is worth seeing a doctor even though the schema feels familiar.
 
@@ -29,17 +31,17 @@ The schema works like a kind of inner alarm that reacts sensitively to anything 
 
 [példa] In the morning you feel a stab in your chest. You stop at once and pay attention. In your head comes the thought of a heart attack straight away. You search for the symptoms, take out a monitor, count your pulse. The stab has already passed, but your attention stays on your body, and you notice every tiny flicker. The morning passes uneasily, and in the evening you feel relieved: "I was lucky." The next month the same thing repeats.
 
-[kutatás] A meta-analysis (117 studies, 792 effect sizes) found that anxiety sensitivity, meaning fear of the bodily sensations that come with anxiety, is broadly linked to mood and anxiety disorders, especially panic, generalized anxiety and post-traumatic stress. The studies are based on concurrent measurements, so according to the authors no causal direction can be inferred.
+[kutatás] According to the meta-analysis by Naragon-Gainey (2010) (117 studies, 792 effect sizes), anxiety sensitivity, meaning fear of the bodily sensations that come with anxiety, is broadly linked to mood and anxiety disorders, especially panic, generalized anxiety and post-traumatic stress. The studies are based on concurrent measurements, so according to the authors no causal direction can be inferred.
 
-[kutatás] One review found that intolerance of uncertainty is a transdiagnostic risk and maintaining factor in emotional disorders. The authors stress that a great deal is still unknown about its development, its measurement and its relationship with other cognitive vulnerabilities.
+[kutatás] According to the review by Shihata and colleagues (2016), intolerance of uncertainty is a transdiagnostic risk and maintaining factor in emotional disorders. The authors stress that a great deal is still unknown about its development, its measurement and its relationship with other cognitive vulnerabilities.
 
 [magyarázat] It is conceivable that the schema feeds on the interpretation of uncertainty and bodily signals, not on the actual size of the danger: an open question is harder to bear than bad news. The schema and anxiety sensitivity are not the same, but the mechanism may be related.
-
-There are two places to intervene: at the first alarming thought, and in waiting it out instead of seeking checking or reassurance.
 
 [modell] The workings of the schema can be described as a repeating cycle. Some news, sign or uncertainty draws your attention, and the attention narrows to the danger. The thought takes the form "what if...", the body goes into a state of readiness, and this state itself seems like a sign of danger. Calm then depends on precautions or avoidance, which reduces tension for a while but in the longer run strengthens the conviction that the world is dangerous.
 
 [példa] Someone does not get on the metro because they read about an accident. On one day this spares them an unpleasant feeling, but on the next they board even the tram tensely, because from their experience they did not learn that "it is safe," but that "only avoidance protected me."
+
+[magyarázat] The cycle can be broken at two points: at the first alarming thought, and in waiting it out instead of seeking checking or reassurance.
 
 [magyarázat] The schema differs from reasonable caution. Caution responds to a specific risk and can be closed with an appropriate measure; the vulnerability schema, however, does not settle even after the measure has been taken, because the question is not "is the protection good enough?" but "what if it happens anyway?"
 
@@ -49,7 +51,9 @@ When and from what the fear started cannot be decided from here. The following a
 
 [modell] According to schema therapy, the schema often grows in an environment where the child lived with a worried parent, often heard that the world is dangerous, or went through illness or a sudden loss themselves that they could not process. Overprotection can also send the message that the world is too dangerous for the child.
 
-[kutatás] A review of parental factors for children aged 5 to 11 (141 articles) found that less warmth, abusive parental behavior and overinvolvement reliably went together with internalizing problems, but no firm link was found for anxiety specifically. According to the authors, the results can be generalized across cultures only to a limited extent.
+[kutatás] According to the meta-analysis by Pilkington and colleagues (2021), summarizing 33 studies, schemas show smaller or larger correlations with childhood neglect and abuse; the link of the Vulnerability schema was r = 0.20 with emotional abuse and r = 0.16 with physical neglect, physical abuse and sexual abuse, at the lower end of the domains examined. Only one study was longitudinal, so the data do not prove causation, and they do not mean that anything like this happened to you.
+
+[kutatás] According to the review by Yap and Jorm (2015) of parental factors in children aged 5 to 11 (141 articles), less warmth, abusive parental behavior and overinvolvement reliably went together with internalizing problems, but no firm link was found for anxiety specifically. According to the authors, the results can be generalized across cultures only to a limited extent.
 
 [magyarázat] Several paths can lead here at once: a sensitive, cautious child can learn early that the world is dangerous; a serious illness, accident or loss can make things feel uncertain; in adulthood a trauma, an exhausting period of stress or becoming a parent can intensify the pattern. And it is also possible that your surroundings really are unpredictable.
 
@@ -75,13 +79,17 @@ The difference between caution and schema-level readiness lies in flexibility. A
 
 The deepest point of the schema is usually not a specific danger, but that you cannot know in advance what will happen. Tolerating uncertainty is a skill that can be practiced, and it does not mean becoming indifferent to risk.
 
+[modell] The steps below build on cognitive-behavioral principles used in the treatment of anxiety disorders, for example the gradual reduction of safety nets and checking; the role of tolerance of uncertainty is reviewed by Shihata and colleagues (2016). This is the platform's practical summary, not a treatment plan.
+
 **The first step is separating the risk from the feeling.** That something feels frightening is not the same as it being likely. It is worth writing down both separately: how threatening it feels, and what you actually know about the chance of it happening.
 
 **The second step is finishing the "what if" question.** The schema stops where the worst imagining begins. If you follow the thought through ("and then what would I do?"), it often turns out that you have a plan, you have people, and you have room to move. This is not an optimistic prediction, but an assessment of your ability to cope.
 
 **The third step is handling safety nets.** Habits such as repeated checking, asking for reassurance or constantly following the news bring relief in the short run. If you reduce them gradually and in a way decided in advance, you can experience that the tension passes even if you do not "insure" yourself.
 
-**The fourth step is interpreting bodily signals.** A faster heartbeat or a tight stomach is a natural companion of readiness and does not mean there is danger. If you know this, you respond to the body's signals with less new fear.
+**The fourth step is interpreting bodily signals.** A faster heartbeat or a tight stomach is a common companion of readiness and is often harmless; with a new, serious or lasting symptom, however, it is worth seeing a doctor. If you can keep the two apart, you respond to the body's signals with less new fear.
+
+**Addition: the bad scenario as a plan.** It can be useful to follow the bad scenario through as well, but not in the way of endless brooding, rather as a plan: what is the most likely outcome, what is the worst imaginable, and what would you do if it happened. Many people discover that the worst case is more manageable than the fear suggests, and that they have an answer to it. From there, preparing is no longer the compulsion of fear, but a short task that can be closed. Another useful question: whom would you call if there were trouble? If you have an answer, the sense of danger is already smaller.
 
 If this tension lastingly gets in the way of your daily life, it is worth turning to a professional: anxiety states are treatable, and this is not a sign of "weakness."
 
@@ -113,6 +121,8 @@ It appears most often in uncertain, unexpected or out-of-control situations: tra
 
 The three paths agree on one thing: safety behavior takes away the chance to experience that the disaster did not happen, or would have been manageable.
 
+[magyarázat] The schema often grows stronger in connection with life stages: after having a child, a parent's illness, a move or losing a job, a worry that was once manageable can widen. This does not mean the danger has grown; it means the stakes have risen, and the schema responds even more strongly to high stakes.
+
 ## Areas of life
 
 **Partnership.** In a relationship the schema often appears as worry about the other person's safety: frequent calls, checking, asking for reassurance. The other person may experience this as both care and a burden.
@@ -125,11 +135,9 @@ The three paths agree on one thing: safety behavior takes away the chance to exp
 
 **Travel and leisure.** Many people avoid travel, flying, public transport or unfamiliar places. Avoidance eases things in the short run, but narrows your living space in the long run.
 
-It can be useful to follow the bad scenario through as well, but not in the way of endless brooding, rather as a plan: what is the most likely outcome, what is the worst imaginable, and what would you do if it happened. Many people discover that the worst case is more manageable than the fear suggests, and that they have an answer to it. From there, preparing is no longer the compulsion of fear, but a short task that can be closed. Another useful question: whom would you call if there were trouble? If you have an answer, the sense of danger is already smaller.
-
 ## How others can help, and how they cannot
 
-The people around someone living with the vulnerability schema often strengthen the pattern with good intentions. Reassurance ("nothing will go wrong") gives momentary relief, but it also sends the message that the situation cannot be handled alone. Taking over ("I'll take care of it") looks like protection, but in fact it reduces your chance to experience your own coping.
+[modell] The people around someone living with the vulnerability schema often strengthen the pattern with good intentions. Reassurance ("nothing will go wrong") gives momentary relief, but it also sends the message that the situation cannot be handled alone. Taking over ("I'll take care of it") looks like protection, but in fact it reduces your chance to experience your own coping.
 
 More useful support is the kind that acknowledges the feeling and neither escalates nor belittles it. "I can see this is weighing on you a lot right now. What would you like to do with it?" This question hands the decision back to you while not leaving you alone.
 
@@ -145,9 +153,7 @@ If you are the close relative, clarify your own boundaries too: reassurance give
 
 ## When it is worth turning to a professional
 
-A high score on the scale does not mean a diagnosis, but the experience behind it may be worth a professional conversation if the fear lastingly narrows your life: you avoid situations, you cannot sleep, physical signals (palpitations, shortness of breath, dizziness) are frequent, or the bad feeling of foreboding does not let go for days. A family doctor, psychologist or psychiatrist can help decide what lies in the background and what the right support is. Physical symptoms may also have a medical cause, so it is worth having them examined by a doctor too, not only looking for the psychological explanation.
-
-[magyarázat] The schema often grows stronger in connection with life stages: after having a child, a parent's illness, a move or losing a job, a worry that was once manageable can widen. This does not mean the danger has grown; it means the stakes have risen, and the schema responds even more strongly to high stakes.
+A high score on the scale does not mean a diagnosis, but the experience behind it may be worth a professional conversation if the fear lastingly narrows your life: you avoid situations, you cannot sleep, physical signals (palpitations, shortness of breath, dizziness) are frequent, or the bad feeling of foreboding does not let go for days. A family doctor, psychologist or psychiatrist can help decide what lies in the background and what the right support is. Physical symptoms may also have a medical cause, so it is worth having them examined by a doctor too, not only looking for the psychological explanation. If the fear escalates into panic or brings thoughts of self-harm, the Lelki Elsősegély Telefonszolgálat (Mental First Aid Helpline) on 116-123 can be called day and night; in immediate danger, or if chest pain, shortness of breath or a feeling of fainting does not pass, call 112.
 
 ## Distinctions
 
@@ -159,21 +165,25 @@ A high score on the scale does not mean a diagnosis, but the experience behind i
 
 **Punitiveness.** There the punishment of a mistake is at the center; here, the external danger.
 
-**Anxiety disorders.** Panic, generalized anxiety, health anxiety and obsessive-compulsive disorder are conditions that a professional can determine; the schema does not replace them. If fear limits your life, it is worth turning to a professional.
+**Negativity and pessimism (ysq.np).** Related, because both tune attention to the bad. ysq.np is about a general, lasting tuning to the bad and an unfavorable view of the future; Vulnerability is the expectation of a specific, near catastrophe and the defense against it (checking, avoidance, insuring). Both can be high in one person, so it is worth reading the two chapters together.
+
+**Health anxiety.** Beyond illness, Vulnerability also includes fear of accidents, money, crime and the dangers of the world; health anxiety is narrower: bodily signs and illness are at the center, and a professional determines it. If worry about bodily signs dominates your days, the picture of the latter may be closer.
+
+**Anxiety disorders.** Panic, generalized anxiety, health anxiety and obsessive-compulsive disorder are conditions a professional can determine; the schema does not replace them. If fear limits your life, it is worth turning to a professional.
 
 **A real medical problem.** If the symptoms are new, serious or lasting, you first need a medical examination.
 
-**An observation task for a week.** Note how many times the "what if" thought appears, what triggered it, what you did afterward, and how long it took for the tension to drop. For many people the first surprise is that the tension fades even if nothing was done to soothe it.
-
 ## Low, medium and high scores {d}
 
-The result is the arithmetic mean of the items. The 2.7 and 4.3 cutoffs are a local convention: they mark the lower and upper third of the scale.
+The result is the arithmetic mean of the items; the scale runs 1–6. The 2.7 and 4.3 cutoffs are a local convention: they divide the 1–6 range into three roughly equal parts (an exact split into thirds gives 2.67 and 4.33). The low band is below 2.7, the medium between 2.7 and 4.3, the high above 4.3; a value on a boundary belongs to the upper band, and these are not published cutoffs.
 
 **Low.** You see the world as roughly safe, and you feel you can solve difficulties. Caution is natural in some situations.
 
 **Medium.** In some areas (health, travel, money, the safety of your loved ones) readiness is stronger. It is worth looking at where it is greatest.
 
 **High.** Fear of disaster often influences your days. This does not mean you are ill or weak, but that it takes a lot of your energy, and it is worth talking it over with a professional. The questionnaire records the current state: a recent loss, illness or accident can raise it temporarily.
+
+Besides the mean, the interface also shows a supplementary indicator: how many of the 14 items you marked 5 or 6 (the number and the proportion). This is not a cutoff, not a diagnosis and not a band boundary. It shows whether there are a few very strong answers behind the mean, or many medium ones. That two people have the same mean does not mean the same thing lies behind it.
 
 ## Cases
 
@@ -280,6 +290,14 @@ Choose a repeated check (for example pulse, phone, locks). Delay it by five minu
 Choose an avoided activity whose real risk is small. Plan when, where and with whom you will try it. Observe your fear before, during and after.
 
 *Safety note:* do not start with a situation that is truly dangerous. Go step by step.
+
+### 5. An observation task for a week
+
+*Goal:* recognizing the pattern of the "what if" thought. *Duration:* one week.
+
+Note how many times the "what if" thought appears, what triggered it, what you did afterward, and how long it took for the tension to drop. For many people the first surprise is that the tension fades even if nothing was done to soothe it.
+
+*Safety note:* the note-taking should not become another check; if the counting increases the tension, stop.
 
 ## Literature and limits {d}
 

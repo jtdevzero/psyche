@@ -51,7 +51,9 @@ For many people it sounds like this: I would like to enjoy the attention, but I 
 
 ## How the voice sounds in the body and in language
 
-This voice often scans: mirror, shop window, phone, other people's gaze. Its sentences are usually comparing ("she looks better") or predicting ("they must have noticed"). In the body it can be accompanied by adjusting your posture, tension in the belly or a faster heartbeat.
+[modell] This voice often scans: mirror, shop window, phone, other people's gaze. Its sentences are usually comparing ("she looks better") or predicting ("they must have noticed").
+
+[magyarázat] In the body it can be accompanied by adjusting your posture, tension in the belly or a faster heartbeat, but this is not so for everyone.
 
 It is also useful to observe the joyful version: when does the attention come lightly, playfully, and when in checking mode.
 
@@ -102,11 +104,13 @@ Avoidance also maintains it: someone who does not take on being looked at does n
 
 The division rests on three cuts (18, 27, 36); the value is the sum of the nine items.
 
-**Very low and low (below 27).** You hardly track how you come across to others. Behind it there can be inner calm, withdrawal or simply other interests.
+**Very low (9–17).** Your answers are mostly on the "rather not" side: you rarely attend to how you come across to others. Behind it there can be inner calm, withdrawal or simply other interests.
+
+**Low (18–26).** Your answers are below the neutral point (27): you attend to this less often than the middle of the scale would indicate. This does not mean you do not notice the signals.
 
 **Medium (27–35).** The situation decides how much you attend to this, and it rarely becomes a burden.
 
-**High (above 36).** You follow with alertness how you come across. The question is whether this is play or compulsion.
+**High (36–45).** You follow with alertness how you come across. The question is whether this is play or compulsion.
 
 No band marks a virtue or a fault.
 

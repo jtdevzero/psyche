@@ -5,14 +5,14 @@ instrument: kotodes
 tier: A
 status: mintafejezet
 review: nincs
-sources: [dozier1992, berant2005, ran2018, roisman2002, roisman2007, fraley2000, luyten2015, fonagy2009, eubanks2018, luyten2024]
+sources: [dozier1992, berant2005, ran2018, roisman2002, roisman2007, fraley2000, luyten2015, fonagy2009, eubanks2018]
 related: [kotodes.avo, ecr.anx, ecr.avd, ysq.ab, ysq.em, ysq.ed]
 updated: 2026-12-15
 ---
 
 ## Röviden {r}
 
-[példa] Este kilenc van. Elküldtél egy hosszabb, őszinte üzenetet, és a telefon azt mutatja: látta. Válasz nincs. Az egyikünk a konyhában áll, és fejben sorra veszi, mit mondhatott rosszul, mit érthetett félre a másik, és mit jelent ez a csend. A másikunk ugyanebben a percben ír még egy üzenetet, aztán egy harmadikat is, hogy legalább valami reakció jöjjön. Mindketten ugyanazt akarják: biztosat tudni arról, hogy számítanak.
+[példa] Este kilenc van. Elküldtél egy hosszabb, őszinte üzenetet, és a telefon azt mutatja: látta. Válasz nincs. Az egyik ember a konyhában áll, és fejben sorra veszi, mit mondhatott rosszul, mit érthetett félre a másik, és mit jelent ez a csend. A másik ugyanebben a percben ír még egy üzenetet, aztán egy harmadikat is, hogy legalább valami reakció jöjjön. Mindketten ugyanazt akarják: biztosat tudni arról, hogy számítanak.
 
 [modell] A kötődési mélytérkép szorongás-tengelye azt írja le, mennyire tartja számon a rendszered a fontos ember érzelmi elérhetőségét, és mennyire erős a válasza, amikor ez a jelzés bizonytalanná válik. A térkép két módját különíti el: a passzív oldalon a belső forgatás, az aggódás és a „biztos elhagynak" gondolata áll; az aktív oldalon a figyelés, az ellenőrzés, a kontaktus keresése és a reakció kiprovokálása. Az eredmény 0 és 100 között alakul.
 
@@ -32,11 +32,13 @@ A skála nem mér szorongásos zavart, általános szorongást vagy félelmet. N
 
 A kérdéssorra a mérési szakirodalom is figyelmeztet: Fraley és munkatársai (2000) négy gyakran használt felnőtt kötődési önbeszámolót elemeztek tételválasz-elmélettel, 1085 ember adatán. Arra jutottak, hogy az átlagolással vagy összegzéssel pontozott skálák hibás következtetésekhez vezethetnek, és több szempontból javíthatók. Tehát egy ilyen rövid kérdőívnél különösen nem érdemes tizedpontokat értelmezni.
 
-A passzív és az aktív alpontszám négy, illetve hat tételből készül. Ennyiből nem lehet megbízható alskálát építeni: az eltérés irányt jelezhet, de nem bizonyít. Ugyanez igaz a térkép többi mutatójára. Ezek a számok kevésbé mérések, inkább a gondolkodást segítő kérdések.
+A passzív és az aktív alpontszám hat, illetve négy tételből készül. Ennyiből nem lehet megbízható alskálát építeni: az eltérés irányt jelezhet, de nem bizonyít. Ugyanez igaz a térkép többi mutatójára. Ezek a számok kevésbé mérések, inkább a gondolkodást segítő kérdések.
 
 ## Hogyan működik {d}
 
 A szorongó kötődési mintát legkönnyebben egy ismétlődő körként lehet leírni.
+
+[magyarázat] A kör egy lehetséges leírás, nem mért folyamat.
 
 **Jel.** Valami azt sugallja, hogy a másik most kevésbé elérhető: késik a válasz, rövidebb a mondata, elfoglalt, hangulata megváltozott. A jel lehet valódi, lehet semleges, és lehet a te észlelésed szüleménye.
 
@@ -48,13 +50,13 @@ A szorongó kötődési mintát legkönnyebben egy ismétlődő körként lehet 
 
 **Következmény.** Ha a másik válaszol és megnyugtat, a feszültség rövid időre elenged, de a rendszered megtanulja: a bizonytalanságot a megerősítés oldja. Ha a másik visszahúzódik a nyomástól, a kezdeti félelem igazolódni látszik. Mindkét esetben a kör erősödhet.
 
-[modell] A kötődéselmélet ezt a mintázatot hiperaktivációnak nevezi: a kötődési rendszer „felhangosodik", és a figyelem, valamint a közelségkeresés felerősödik. Dozier és Kobak (1992) a felnőtt kötődési interjú dimenzióit úgy írja le, hogy a stratégiák egyik tengelye a biztonság és a szorongás, a másik a deaktiváció és a hiperaktiváció. Az 50 egyetemista bőrvezetési vizsgálatukból főleg a deaktiváló oldalról tudunk meg többet, a hiperaktivációt viszont ez a tanulmány nem mérte közvetlenül, ezért itt csak a keretet kölcsönzöm tőle.
+[modell] A kötődéselmélet ezt a mintázatot hiperaktivációnak nevezi: a kötődési rendszer „felhangosodik", és a figyelem, valamint a közelségkeresés felerősödik. Dozier és Kobak (1992) absztraktja szerint a felnőtt kötődési interjúban a szabályozási stratégiák két dimenzió mentén írhatók le: biztonság–szorongás és deaktiváció–hiperaktiváció. Az 50 egyetemista bőrvezetési vizsgálatukból főleg a deaktiváló oldalról tudunk meg többet, a hiperaktivációt viszont ez a tanulmány nem mérte közvetlenül, ezért itt csak a keretet vesszük át belőle.
 
 [kutatás] Ran és Zhang (2018) 12 képalkotó vizsgálat összevonásából azt találták, hogy a kötődési szorongás pontszáma pozitívan járt együtt a bal amygdala aktivitásával az érzelmi ingerek feldolgozása közben. A szerzők ezt fokozott éberségként értelmezték.
 
 [magyarázat] Ez a fajta eredmény azt támogatja, hogy a szorongó mintázat mögött lehet idegrendszeri érzékenység az érzelmi jelekre. Nem azt mutatja, hogy a gondolataid „agyi hibából" jönnek, és nem jósolja meg, hogy nálad mi történik egy adott helyzetben. Tizenkét vizsgálatból kialakult átlagos kép, amely a te szintedre nem fordítható át.
 
-Egy további finomság: a két út nem zárja ki egymást. Sok embernél a passzív forgatás fokozódik, míg át nem fordul cselekvésbe, vagy fordítva, az aktív ellenőrzés után következik a gyötrő utólagos töprengés. Ha a két alpontszám közel van egymáshoz, valószínűleg mindkét irányban gyakorlod.
+[magyarázat] Egy további finomság: a két út nem zárja ki egymást. Előfordulhat, hogy a passzív forgatás fokozódik, míg át nem fordul cselekvésbe, vagy fordítva, az aktív ellenőrzés után jön a gyötrő utólagos töprengés. Ha a két alpontszám közel van egymáshoz, lehet, hogy mindkét irányban gyakorlod; ez csak beszélgetésindító, nem eredmény.
 
 ## Honnan alakulhat ki {d}
 
@@ -76,7 +78,7 @@ A kérdőívből nem derül ki, hogy a te szorongó mintád hogyan jött létre.
 
 [magyarázat] Ez illik ahhoz a szemlélethez, amelyet ez a térkép is követ: a szorongás nem „van vagy nincs", hanem fokozatokban változik, és nálad is más lehet egy adott időszakban.
 
-## Szükségletek és belső konfliktus
+## Kielégítetlen szükségletek és belső konfliktus
 
 A szorongó működés mögött leggyakrabban a megbízható jelenlét szükséglete áll: hogy legyen valaki, akiről tudod, hogy ott van akkor is, ha nem látod, és ha éppen nehéz veled lenni. Hozzá kapcsolódik az észrevettség: hogy a hangulatodra, a jelzéseidre reagáljanak, ne csak a teljesítményedre.
 
@@ -99,7 +101,7 @@ Az aktív oldal mondatai inkább felszólítások:
 - „Majd meglátom, hogy jön-e utánam, ha most nem szólok."
 - „Most kell tisztázni, nem bírom ki reggelig."
 
-Ezek mindegyike felismerhető, és mindegyikben van valami érthető. A gondolat akkor válik teherré, amikor tényként kezeled, és amikor ráépül egy cselekvés, amely nem a valódi szükségletedet szolgálja.
+Ezek felismerhetők, és van bennük valami érthető. A gondolat akkor válik teherré, amikor tényként kezeled, és amikor ráépül egy cselekvés, amely nem a valódi szükségletedet szolgálja.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -109,7 +111,7 @@ A mintázat legtöbbször olyan helyzetekben szólal meg, amelyekben a másik el
 
 **A megerősítés köre.** Ha rákérdezel, és kapsz választ, megkönnyebbülsz, de a megkönnyebbülés múlékony. Egy idő után újabb megerősítésre lesz szükséged, és a másik érezhetően fárad.
 
-**A forgatás köre.** Minél többet gondolsz egy lehetséges elutasításra, annál valóságosabbnak érződik, mert az ismétlés a gondolatot ismerőssé, így hihetővé teszi.
+**A forgatás köre.** Minél többet gondolsz egy lehetséges elutasításra, annál valóságosabbnak érződhet; feltehetően azért is, mert az ismétlés a gondolatot ismerőssé teszi. Ez elméleti feltevés, nem a térkép mért eredménye.
 
 **A próba köre.** Ha tudatosan vagy félig tudatosan teszed próbára a másikat, két eredmény lehetséges: ha „megbukik", a félelmed igazolódik; ha „megfelel", a következő alkalommal újabb próba kell, mert a siker nem lett bizalom.
 
@@ -121,9 +123,9 @@ A mintázat legtöbbször olyan helyzetekben szólal meg, amelyekben a másik el
 
 **Család.** A családi kapcsolatokban a szorongás gyakran a jóváhagyás keresésében, az „elégedett-e velem" kérdésben jelenik meg, szülők, testvérek vagy felnőtt gyerekek irányában. A térkép külön kérdezi, hogy ez a minta a családban is erős-e.
 
-**Barátság.** A baráti szorongás kevésbé látványos: ki hívott utoljára, kit hívnak meg a közös programra, ki kinek tart igazán fontos barátot. Sokan úgy élik meg, hogy ez „nem fér bele" egy felnőtt barátságba, ezért nem beszélnek róla.
+**Barátság.** A baráti szorongás kevésbé látványos: ki hívott utoljára, kit hívnak meg a közös programra.
 
-**Munka.** A munkahelyen a szorongás az értékelés és a vezető elérhetősége körül jelenhet meg. Az aktív oldal itt például a gyakori visszajelzés-kérés, a passzív az, hogy az ember napokig forgat egy mondatot.
+**Munka.** A szorongás az értékelés és a vezető elérhetősége körül jelenhet meg: aktívan gyakori visszajelzés-kéréssel, passzívan napokig forgatott mondattal.
 
 A térkép kontextus-szakasza megengedi, hogy a mintád ne legyen mindenhol egyforma. Aki például a párkapcsolatában szorongó, a munkában viszont nyugodt, az nem „kétszínű": a rendszere ott másképp van érintve.
 
@@ -143,9 +145,9 @@ Az erősségek és a vakfoltok ugyanabból a forrásból erednek: az érzékenys
 
 **Elhagyatottság-séma.** A sématerápiás nézőpontban az elhagyatottság mélyebb, tartósabb meggyőződés (hogy az emberek elmennek). A kötődési szorongás ennek lehet a viselkedéses oldala, de a kettő nem azonos: az egyik a hiedelem, a másik a rendszer reakciómintája.
 
-**Összefonódás és szorongás.** Az összefonódásban a határ elmosódik a másikkal, a kötődési szorongásnál a határ megvan, de a közelség elvesztése fenyeget.
+**Összefonódás és szorongás.** [magyarázat] Az összefonódásban a határ elmosódhat a másikkal, a kötődési szorongásnál a határ általában megvan, de a közelség elvesztése fenyeget.
 
-**Szorongás és az ecr-alapú mérés.** Az ecr.* fejezetek a kötődési szorongás és elkerülés dimenzióit általános nézőpontból tárgyalják. Ez a fejezet a részletes térképet olvassa: a passzív és aktív részt, az aktivációs stratégiákat, a kontextust, a mentalizációt és a szerzett biztonságot.
+**Szorongás és az ECR-alapú mérés.** Az ECR-fejezetek a kötődési szorongás és elkerülés dimenzióit általános nézőpontból tárgyalják. Ez a fejezet a részletes térképet olvassa: a passzív és aktív részt, az aktivációs stratégiákat, a kontextust, a mentalizációt és a szerzett biztonságot.
 
 A pontszámot a pillanatnyi élethelyzeted is formálja: egy friss szakítás után vagy egy bizonytalan időszakban az érték magasabb lehet, mint egy nyugodt hónapban.
 
@@ -155,19 +157,17 @@ A határok csak e fejezet olvasási segédvonalai: a 40-es az alkalmazás stílu
 
 **Alacsonyabb (40 alatt).** A másik elérhetetlensége ritkábban vált ki erős belső riasztást. Ez lehet szilárd biztonság, de lehet az is, hogy a figyelmed inkább máshol van, vagy a szorongás elhárítással van elfedve. A másik tengely, az elkerülés mutatja meg, melyikről lehet szó.
 
-**Közepes (40–59).** Időnként érzed a bizonytalanságot, de általában meg tudod fogni, és ki tudod mondani. A helyzet sokat számít: terheltebb időszakban magasabbra, nyugodtabban alacsonyabbra kerülsz.
+**Közepes (40–59).** Időnként érzed a bizonytalanságot, de sokszor meg tudod fogni, és ki tudod mondani. A helyzet sokat számít: terheltebb időszakban magasabbra, nyugodtabban alacsonyabbra kerülsz. Figyelem: az alkalmazás a 40-es vonaltól már „Szorongó” elsődleges stílust jelez. Ez a címke csak a 40-es vonal átlépését mutatja, nem azt, hogy a szorongás erős vagy nehezen kezelhető; a fenti sávok olvasási segédvonalak.
 
-**Magasabb (60 fölött).** A kapcsolati bizonytalanság gyakran és erősen megszólít, és az életedben látható helye van. Ez nem hiba: azt jelzi, hogy érdemes lenne kidolgozni a megnyugvás más útjait is, mint a másiktól kapott megerősítés.
-
-Az alacsony, közepes és magas sáv egyike sem jobb a másiknál. Az számít, hogy a stílusod milyen költséggel jár a kapcsolataidban, és milyen rugalmasan tudsz váltani.
+**Magasabb (60 fölött).** A kapcsolati bizonytalanság gyakran és erősen megszólít, és az életedben látható helye van. Ez nem hiba: érdemes lehet a megnyugvás más útjait is kidolgozni a másiktól kapott megerősítés mellett.
 
 ## A passzív és az aktív út
 
-Ez a rész a két alpontszámot teszi egymás mellé, amelyek négy, illetve hat tételre épülnek. Illusztráció, nem diagnosztika.
+Ez a rész a két alpontszámot teszi egymás mellé, amelyek hat, illetve négy tételre épülnek. Illusztráció, nem diagnosztika: mind a négy olvasat csak beszélgetésindító, nem eredmény.
 
 **Passzív: a belső forgatás.** Kevésbé látszik kívülről, a másik gyakran nem is tud róla. Az energia befelé megy: töprengés, szorongó várakozás, a lehetséges forgatókönyvek lejátszása. A veszély az elhallgatás: a másik nem tudja, hogy rosszul vagy, ezért nem is tud segíteni.
 
-**Aktív: a kifelé irányuló cselekvés.** Látható viselkedés: írás, hívás, ellenőrzés, kérdezősködés, apró próbák. A veszély a nyomás: a másik sürgetésnek, bizalmatlanságnak vagy kontrollnak éli meg, és ez ronthat a helyzeten.
+**Aktív: a kifelé irányuló cselekvés.** Látható viselkedés: írás, hívás, ellenőrzés, kérdezősködés, apró próbák. A veszély a nyomás: a másik sürgetésnek, bizalmatlanságnak vagy kontrollnak éli meg, és ez ronthat a helyzeten. A partner telefonjának nézése, követése, tesztelése vagy sürgetése neki sérelem, és kontrollba mehet át; a saját szorongásod ezt nem teszi jogossá.
 
 **Mindkettő magas.** Ez gyakran a legkimerítőbb: belül forgatod, kívül ellenőrzöl. Itt segíthet, ha egy lépést kiiktatsz, és a másik helyett saját magadnak adsz előbb jelzést.
 
@@ -203,9 +203,9 @@ A szorongás idején a legnehezebb a gondolkodás: a rendszer a veszélyre áll 
 
 [modell] A mentalizáció a mások és a saját viselkedés mögötti lelki állapotok (érzések, vágyak, szándékok) megértésének képessége. Luyten és Fonagy (2015) szerint a mentalizálásnak több dimenziója van, és az idegi hálózatai összefüggenek a kötődés és az izgalmi állapot szabályozásával.
 
-[kutatás] Fonagy és Luyten (2009) a borderline személyiségzavarra kidolgozott mentalizáció-alapú modelljükben azt írták le, hogy ebben a zavarban a kötődési rendszer aktiválásának küszöbe alacsony, és ilyenkor a kontrollált mentalizáció háttérbe szorul.
+[modell] Fonagy és Luyten (2009) elméleti áttekintése a borderline személyiségzavarra kidolgozott mentalizáció-alapú modellben azt írja le, hogy ebben a zavarban a kötődési rendszer aktiválásának küszöbe alacsony, és ilyenkor a kontrollált mentalizáció háttérbe szorul. Ez egy elmélet állítása, nem kutatási eredmény.
 
-[magyarázat] Nem azt állítom, hogy a szorongó mintázat és a borderline személyiségzavar azonos. Az eredmény inkább egy általános elvet világít meg: amikor erősen aktiválódik a kötődési rendszer, a mentalizációs képesség rosszabbul működik. Ezért érdemes a szünet és a testi észlelés felé építeni, mert ezek előbb elérhetők, mint a hűvös, mérlegelő gondolkodás.
+[magyarázat] A fejezet nem azt állítja, hogy a szorongó mintázat és a borderline személyiségzavar azonos. Az eredmény inkább egy általános elvet világít meg: amikor erősen aktiválódik a kötődési rendszer, a mentalizációs képesség rosszabbul működik. Ezért érdemes a szünet és a testi észlelés felé építeni, mert ezek előbb elérhetők, mint a hűvös, mérlegelő gondolkodás.
 
 A test azért hasznos, mert gyakran előbb jelez, mint a fej. Ha észreveszed, hogy gyorsult a légzésed, szorít a gyomrod, vagy megfeszült a vállad, az a „most aktiválódott a régi riasztó" jele lehet. A jel nem azt mondja meg, hogy a másik rosszat akar, csak azt, hogy a rendszered készenlétbe állt.
 
@@ -218,6 +218,18 @@ A térkép utolsó szakasza azt nézi, mi van meg benned abból, ami a kapcsolat
 [magyarázat] Ez pszichoterápiás kapcsolatra vonatkozik, nem párkapcsolatra, ezért nem bizonyíték arra, hogy a párodnál is így működik. Mégis jól mutatja azt az elvet, amelyre a térkép is épít: nem a zökkenőmentes kapcsolat a biztonságos, hanem az, amelyben a törés után vissza lehet találni.
 
 [modell] A szerzett biztonság elmélete szerint egy ember a kezdeti tapasztalatoktól függetlenül is eljuthat biztonságosabb működéshez, ha megértő kapcsolatban, terápiában, vagy tudatos munkával átdolgozza a mintáit. A mi térképünkön ezt a „szerzett biztonság" mutató és a javítás-mutató jelzi, de egyik sem igazolja, hogy a biztonság már megvan: ez az önbeszámolód.
+
+## Szorongó–elkerülő kör a párkapcsolatban
+
+[modell] A kötődéselmélet az „üldöző–menekülő” kört gyakran írja le: a szorongó oldal közelít, kérdez, ellenőriz, a másik, ha az elkerülő oldalra hajlik, visszahúzódik, a visszahúzódás pedig a szorongást fokozza. Egyik fél sem „rossz”: két, egymást felerősítő védekezés. Ha a másik oldal képe érdekel, az „Elkerülés a kötődési mélytérképen” fejezet a kör másik felét mutatja. Ha a kapcsolatban nem a közelség és a távolság hullámzik, hanem félelmet, megaláztatást vagy fenyegetést élsz át, az már nem kötődési mintázat kérdése.
+
+## Jogos aggodalom és kötődési riasztás
+
+[magyarázat] Nem minden aggodalom a régi minta jele. Ha konkrét jel van arra, hogy a másik hazudik, hűtlen, vagy a kapcsolatban fenyegetés, kontroll vagy erőszak jelenik meg, a figyelmed nem túlérzékenység, hanem információ. Ilyenkor nem az ellenőrzés a megoldás, hanem a nyílt beszélgetés, és ha a helyzet veszélyes, külső segítség: egyéni, bántalmazás-ismerő szakember vagy áldozatsegítő szolgálat; sürgős veszélyben 112, beszélgetésre a 116-123 hívható. Megkülönböztető kérdés: mi a bizonyíték a kamera szerint, és mi a történet, amit rá mondok?
+
+## Digitális helyzetek
+
+[magyarázat] A „látta, nem válaszolt”, az „utoljára online” jelzés vagy a hirtelen elhallgatás (ghosting) azért ég, mert kevés jelből sokat kell kitalálni, és a bizonytalanság itt hosszan tart. Segíthet, ha előre megbeszéltek egy jelet („ma este nem érek rá, holnap írok”), kikapcsolod az olvasási és az „utoljára online” nyomon követést, és nem a másik képernyős jelenlétéből olvasol érzelmi állapotot. A válaszidő nem kapcsolati mérőszám.
 
 ## Hogyan segíthet a környezet?
 
@@ -247,7 +259,7 @@ A barátnője megkérdezi:
 
 Dóra hosszan hallgat. Aztán azt mondja: „Soha nem gondoltam arra, hogy a csendem is üzenet." Hétvégén egy mondatot mond a párjának: „Amikor sokáig nem válaszolsz, én magamban elkezdek aggódni. Nem kérem, hogy más legyél, csak jó, ha tudod." A párja meglepődik, aztán megkönnyebbül.
 
-Mit érdemes megfigyelni? Dóránál a változás nem a szorongás megszűnése volt, hanem az, hogy a belső történet kimondott mondattá vált, és a kapcsolatban megoszlott.
+Dóránál a változás nem a szorongás megszűnése volt, hanem az, hogy a belső történet kimondott mondattá vált.
 
 [kérdés] Mi az a mondat, amelyet inkább magadban tartasz, pedig a kapcsolatod ezzel többet nyerne, mint veszítene?
 
@@ -267,7 +279,7 @@ A kollégája, akivel jóban van, egy ebédnél megjegyzi:
 
 Gergő ezen elgondolkodik. Egy hétig kipróbálja: egy üzenet, utána tizenöt perc séta a telefon nélkül. A harmadik napon a barátnője magától ír. Gergő nem hiszi el rögtön, hogy ez nem a véletlen műve, de a következő héten megismétli.
 
-Mit érdemes megfigyelni? Gergő a kellemetlen érzés elviselését gyakorolta, nem a szorongás eltüntetését. Ez a kettő különbözik: az elsőt meg lehet tanulni.
+Gergő a kellemetlen érzés elviselését gyakorolta, nem a szorongás eltüntetését.
 
 [kérdés] Mi történne, ha a következő kellemetlen várakozást nem azonnal oldanád fel?
 
@@ -286,7 +298,7 @@ Egy közeli barátnője megkérdezi:
 
 Ilona maga is meglepődik a mondaton, és eltűnődik rajta. Egy beszélgetésben megosztja a lányával, hogy a hallgatás számára nehéz, de nem a lánya hibája. A lánya először védekezik, aztán azt mondja: „Én nem gondoltam, hogy ennyire számít."
 
-Mit érdemes megfigyelni? Ilona nem a szorongását szüntette meg, hanem megnevezte, és ezzel a beszélgetés mást kezdhetett, mint a számonkérés.
+Ilona nem a szorongását szüntette meg, hanem megnevezte.
 
 [kérdés] Melyik kapcsolatodban van meg már az a nyugalom, amelyet máshol szeretnél?
 
@@ -300,9 +312,7 @@ Ezek lehetséges megfogalmazások, nem forgatókönyvek.
 
 **Ehelyett:** (hallgatás, majd csípős megjegyzés) **Próbáld így:** „Nehéz most. Nem a te hibád, de jó lenne, ha tíz percet velem lennél."
 
-**Ehelyett:** „Te úgyis elmész." **Próbáld így:** „Van bennem egy félelem, hogy ez nem tart. Szeretnék erről beszélni, nem vádolni."
 
-**Ehelyett:** (egy próba, például úgy tenni, mintha nem érdekelne) **Próbáld így:** „Szeretném, ha jobban odafigyelnél rám. Ezt kérem tőled kimondva."
 
 ## Gyakorlatok
 
@@ -314,7 +324,7 @@ Négy próba következik. Ha a gyakorlat közben erős szorongás, pánik, tart�
 
 Amikor késztetést érzel az ellenőrzésre vagy az újabb üzenetre, írd fel az időpontot, és várj kilenc percet. Közben lélegezz lassan, vagy mozogj egy kicsit. Utána dönts, hogy még mindig kell-e az üzenet.
 
-*Vigyázz:* a cél nem a visszatartás, hanem a döntés megválasztása. Ha valódi veszélyre utaló jel van, azonnal lépj.
+*Vigyázz:* a cél nem a visszatartás, hanem a döntés megválasztása. Ha valódi veszélyre utaló jel van, azonnal lépj. A másik telefonjának, helyzetének vagy üzeneteinek ellenőrzése nem megnyugtatás: neki sérelem, és a kapcsolatot is rontja.
 
 ### 2. Jel, történet, test
 
@@ -346,6 +356,6 @@ A szorongó kötődési mintázat sok embernél jelen van, és nem betegség. Se
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Tíz forrásra támaszkodik a fejezet: a kötődési stratégiák keretére (Dozier és Kobak 1992), az önbeszámoló és a Rorschach kapcsolatára (Berant és mtsai 2005), az idegi hátterekre (Ran és Zhang 2018), a szerzett biztonságra és a kötődés dimenzionális szerkezetére (Roisman és mtsai 2002, 2007), a mérési korlátokra (Fraley és mtsai 2000), a mentalizációra (Luyten és Fonagy 2015; Fonagy és Luyten 2009; Luyten és mtsai 2024) és a kapcsolati javításra (Eubanks és mtsai 2018). Mindegyik csoportszintű vagy elméleti, az okok irányát nem döntik el.
+[kutatás] Kilenc forrásra támaszkodik a fejezet: a kötődési stratégiák keretére (Dozier és Kobak 1992), az önbeszámoló és a Rorschach kapcsolatára (Berant és mtsai 2005), az idegi hátterekre (Ran és Zhang 2018), a szerzett biztonságra és a kötődés dimenzionális szerkezetére (Roisman és mtsai 2002, 2007), a mérési korlátokra (Fraley és mtsai 2000), a mentalizációra (Luyten és Fonagy 2015; Fonagy és Luyten 2009) és a kapcsolati javításra (Eubanks és mtsai 2018). Mindegyik csoportszintű vagy elméleti, az okok irányát nem döntik el.
 
 A kérdőív rövid, saját fejlesztésű, a magyar fordítás nem validált, a 40-es határ és a 60-as olvasási vonal megállapodás, nem norma. A passzív és az aktív alpontszám, a hiperaktiváció, a kontextus-térkép, a mentalizáció és a szerzett biztonság mutatói kevés tételből állnak, ezért inkább beszélgetésindítók. Szakember nem lektorálta a szöveget, diagnózist nem ad, és nem helyettesít kezelést. A szorongó tengely nem gyengeség és nem ítélet a kapcsolataid felől.

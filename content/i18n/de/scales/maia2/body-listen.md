@@ -17,9 +17,11 @@ title: Auf den Körper hören (MAIA-2)
 
 Die drei Items beschreiben eine aktive Gewohnheit: Du wendest dich dem Körpersignal zu und nutzt es. Das erste bezieht sich auf den emotionalen Zustand, das zweite auf das Prüfen des Körpers bei Aufgewühltheit, das dritte auf die Richtung des Handelns. Es gibt keine umgepolten Items, und es kommen keine Ablenkung und kein Sich-Sorgen darin vor.
 
-Sie misst nicht, ob die Botschaft des Körpers richtig ist. In der zweiten Studie von Dunn und Kollegen (2010) half eine bessere interozeptive Fähigkeit bei der vorteilhaften Entscheidung, wenn das vorangehende Körpersignal ebenfalls zur vorteilhaften Möglichkeit wies, und verschlechterte sie, wenn es irreführend war. Ein hoher Mittelwert garantiert also keine gute Entscheidung.
+Sie misst nicht, ob die Botschaft des Körpers richtig ist. In der zweiten Studie von Dunn und Kollegen (2010) half eine bessere interozeptive Fähigkeit bei der vorteilhaften Entscheidung, wenn das vorangehende Körpersignal ebenfalls zur vorteilhaften Möglichkeit wies, und verschlechterte sie, wenn es irreführend war. Ein wichtiger Unterschied: Ihre erste Studie nutzte Herzschlagverfolgung, ein leistungsbasiertes Genauigkeitsmaß, das MAIA-2 misst dagegen eine selbstberichtete Gewohnheit. Ein hoher Mittelwert garantiert also keine genaue Wahrnehmung, und genaue Wahrnehmung garantiert keine gute Entscheidung (zur Unterscheidung siehe Garfinkel et al., 2015, im Abschnitt Abgrenzung).
 
-Der ungarische Text des Fragebogens ist eine lokale Übersetzung, und eine Validierung der ungarischen Fassung habe ich nicht gefunden. Das englische Original wurde an 1090 Besuchern eines Londoner Museums erprobt (Mehling et al., 2018).
+Der ungarische Text des Fragebogens ist eine lokale Übersetzung, und eine Validierung der ungarischen Fassung habe ich nicht gefunden. Das MAIA-2 mit 37 Items und acht Bereichen wurde an 1090 Besuchern des Science Museum in London erprobt (Mehling et al., 2018).
+
+[példa] Die drei Items in der lokalen Übersetzung sind die Fragen 32–34: „Ich achte darauf, welche Information mir mein Körper über meinen emotionalen Zustand gibt.“ · „Wenn ich aufgewühlt bin, nehme ich mir Zeit, zu prüfen, wie sich mein Körper anfühlt.“ · „Ich höre auf meinen Körper, damit er mir hilft zu entscheiden, was ich tun soll.“ Auf-den-Körper-Hören ist einer der acht Bereiche des MAIA-2; die anderen (zum Beispiel Vertrauen oder Aufmerksamkeitsregulation) erhalten eigene Werte, dieser Mittelwert urteilt also nicht über die Körperwahrnehmung insgesamt.
 
 Sie ist keine Diagnose, misst kein emotionales Problem, und die Deutung eines körperlichen Symptoms ersetzt keine ärztliche Untersuchung. Egal wie gut du auf deinen Körper hörst: Eine neue oder anhaltende Beschwerde verlangt eine Abklärung.
 
@@ -27,11 +29,11 @@ Sie ist keine Diagnose, misst kein emotionales Problem, und die Deutung eines k�
 
 Die Schritte der Gewohnheit: Ein Signal kommt, deine Aufmerksamkeit hält an, du fragst nach („was sagt mir das?“) und leitest eine Antwort ab, die du in deiner Entscheidung berücksichtigst.
 
-[kutatás] In der ersten Studie von Dunn und Kollegen (2010) bedeutete eine genauere Verfolgung des Herzschlags einen stärkeren Zusammenhang zwischen Puls und der Erregungsbewertung eines Bildes. In der zweiten Studie half oder behinderte die Verbesserung der Körperwahrnehmung die Entscheidung, je nachdem, ob die vorangehenden Körpersignale die vorteilhafte oder die nachteilige Wahl unterstützten.
+[kutatás] In der ersten Studie von Dunn und Kollegen (2010) bedeutete eine genauere Verfolgung des Herzschlags einen stärkeren Zusammenhang zwischen der Pulsreaktion und der Erregungsbewertung emotionaler Bilder (nicht ihrer positiv-negativ-Bewertung). In der zweiten Studie half oder behinderte die Verbesserung der Körperwahrnehmung die Entscheidung, je nachdem, ob die vorangehenden Körpersignale die vorteilhafte oder die nachteilige Wahl unterstützten.
 
 [magyarázat] Der Körper ist also kein unfehlbares Signalsystem. Neben der Information braucht es immer eine andere: Fakten, Erfahrung, die Meinung anderer.
 
-[kutatás] Schuman-Olivier und Kollegen (2024) fanden bei 274 Patienten der Grundversorgung, dass Achtsamkeitstraining durch das gemeinsame Wachsen von Auf-den-Körper-Hören und Körpervertrauen den Beginn von Gesundheitsverhalten unterstützte; der Effekt wurde durch den Schweregrad der Depression verändert.
+[kutatás] Schuman-Olivier und Kollegen (2024) fanden bei 274 Patienten der Grundversorgung, dass das gemeinsame Maß aus Auf-den-Körper-Hören und Körpervertrauen („interozeptive Wertschätzung“) die Wirkung von Achtsamkeitstraining auf den Beginn eines Gesundheitsverhaltensplans vermittelte. Ohne Depression (n = 76) vermittelte teilweise das Auf-den-Körper-Hören, bei mittelschwerer bis schwerer Depression (n = 132) das Körpervertrauen.
 
 [magyarázat] Ein Körpersignal kann also Schwung für das Handeln geben. Das ist ein Gruppendurchschnitt; er sagt nicht, was bei dir geschehen würde, und er behauptet auch nicht, dass das Zuhören allein genügt.
 
@@ -43,7 +45,9 @@ Warum du so viel oder so wenig auf deinen Körper hörst, verraten drei Items ni
 
 [modell] Der zweite: berufliche oder Hobbyeinflüsse: Sport, Tanz, Musik, Pflege, Handwerk bauen auf die Signale des Körpers.
 
-[magyarázat] Der dritte: Erfahrung. Wer einmal eine Entscheidung in die richtige Richtung „gefühlt“ hat, vertraut dem beim nächsten Mal leichter; wer sich einmal geirrt hat, ist vorsichtiger. Der vierte ist eine negative Erfahrung mit dem Körper (Krankheit, Schmerz), wegen der das Hinhören unangenehm sein kann.
+[modell] Der dritte: Erfahrung. Wer einmal eine Entscheidung in die richtige Richtung „gefühlt“ hat, vertraut dem beim nächsten Mal leichter; wer sich einmal geirrt hat, ist vorsichtiger.
+
+[modell] Der vierte ist eine negative Erfahrung mit dem Körper (Krankheit, Schmerz), wegen der das Hinhören unangenehm sein kann.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -59,7 +63,7 @@ Der innere Konflikt: Die Stimme des „Vernünftigen“ und die des „Ich spür
 - „Ich habe keine Zeit zu prüfen, was ich fühle.“
 - „Wenn ich darauf höre, werde ich verletzlich.“
 
-Diese können auch Vorsicht bedeuten. Das Problem entsteht, wenn das Körpersignal immer fehlt oder wenn es immer allein die entscheidende Rolle bekommt.
+[magyarázat] Diese können auch Vorsicht bedeuten. Das Problem entsteht, wenn das Körpersignal immer fehlt oder wenn es immer allein die entscheidende Rolle bekommt.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -87,7 +91,7 @@ Es kommt vor allem vor oder nach Entscheidungen (Arbeit, Beziehung, Umzug), Verh
 
 *Blinde Flecken eines hohen Mittelwerts:* Du könntest das Körpersignal für unfehlbar halten; auch ein angstbedingtes Körpersignal kann wie eine „Botschaft“ wirken.
 
-*Stärken eines niedrigen Mittelwerts:* Du stützt dich auf Fakten und Argumente und bist dem Auf und Ab der Stimmung weniger ausgesetzt.
+*Stärken eines niedrigen Mittelwerts:* Vielleicht stützt du dich stärker auf Fakten und Argumente; ob dich das auch vor dem Auf und Ab der Stimmung schützt, zeigt die Skala nicht.
 
 *Blinde Flecken eines niedrigen Mittelwerts:* Du könntest die frühe Warnung verpassen; Erschöpfung fällt spät auf.
 
@@ -103,13 +107,13 @@ Es kommt vor allem vor oder nach Entscheidungen (Arbeit, Beziehung, Umzug), Verh
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Der Wert ist der Mittelwert der drei Antworten. Die Grenzen um 2,5 und 3,5 folgen der internen Einteilung der Anwendung; eine klinische oder ungarische Grundlage haben sie nicht.
+Der Wert ist der Mittelwert der drei Antworten, zwischen 0 und 5. Die Ergebnisansicht der Anwendung nutzt fünf Bänder von einer Einheit Breite (es sind die eigenen Leseeinteilungen der Anwendung, ohne klinische oder ungarische Norm); die vertiefte Auswertung teilt den Bereich 0–5 in drei gleiche Teile. Die beiden Einteilungen sind nicht identisch, nimm einen Wert nahe einer Grenze also nicht als scharf.
 
-**Niedrigerer Mittelwert.** Du befragst deinen Körper selten. Das kann auch ein Lebensstil sein, aber die Signale der Müdigkeit können deiner Aufmerksamkeit leicht entgehen.
+**Sehr niedrig (0–<1) und niedrig (1–<2).** Du befragst deinen Körper selten oder nur gelegentlich. Das kann auch ein Lebensstil sein, aber die Signale der Müdigkeit können deiner Aufmerksamkeit leicht entgehen.
 
-**Mittlerer Wert.** In manchen Situationen hörst du auf deinen Körper, in anderen nicht; es lohnt sich herauszufinden, in welchen.
+**Mittel (2–<3).** In manchen Situationen hörst du auf deinen Körper, in anderen nicht; es lohnt sich herauszufinden, in welchen.
 
-**Hoch (über 3,5).** Du nutzt regelmäßig die Signale des Körpers. Wenn jedes Signal Sorge auslöst, lohnt es sich, es mit einer Fachperson zu besprechen.
+**Hoch (3–<4) und sehr hoch (4–5).** Du nutzt regelmäßig die Signale des Körpers. Wenn jedes Signal Sorge auslöst, lohnt es sich, es mit einer Fachperson zu besprechen.
 
 ## Fallbeispiele
 
@@ -156,7 +160,7 @@ Nóra liest jedes Körpersignal als Bedeutung und ist deshalb ständig angespann
 
 ## Übungen
 
-Wenn dich die auf den Körper gerichtete Aufmerksamkeit überflutet oder Panik kommt, hör auf.
+Wenn dich die auf den Körper gerichtete Aufmerksamkeit überflutet oder Panik kommt, hör auf. Besondere Vorsicht ist geboten, wenn du traumatische Erfahrungen, eine Essstörung oder Gesundheitsangst hast: Dann kann die Körperaufmerksamkeit die Angst verstärken, kürze die Übungen also oder lass sie weg und sprich mit einer Fachperson (Psychologin, Psychotherapeut) darüber, was hilft.
 
 ### 1. Drei Atemzüge vor einer Entscheidung
 
@@ -196,6 +200,6 @@ Wenn die Körpersignale anhaltend Angst auslösen oder jede Empfindung wie eine 
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Grundlagen: körperliche Vorzeichen und intuitive Entscheidung (Dunn 2010, zwei Studien); Auf-den-Körper-Hören, Körpervertrauen und Handlungsbeginn (Schuman-Olivier 2024); das gemeinsame Auftreten von Schweregrad der Depression und geringerem Hören auf den Körper (Dunne 2021, Querschnitt); Trennung von Genauigkeit und Selbsteinschätzung (Garfinkel 2015); Entwicklung des Fragebogens (Mehling 2012, 2018).
+[kutatás] Grundlagen: körperliche Vorzeichen und intuitive Entscheidung (Dunn 2010, zwei Studien); Auf-den-Körper-Hören, Körpervertrauen und Handlungsbeginn (Schuman-Olivier 2024); das gemeinsame Auftreten von Schweregrad der Depression und geringerem Hören auf den Körper bei mittelschwerer bis schwerer Depression, das nach Korrektur für multiples Testen nur beim Körpervertrauen bestehen blieb (Dunne 2021, 281 Patienten, Querschnitt); Trennung von Genauigkeit und Selbsteinschätzung (Garfinkel 2015); Entwicklung des Fragebogens (Mehling 2012, 2018).
 
 Grenzen: Drei Items sind eine sehr schmale Stichprobe, die Übersetzung ist nicht validiert, die Bereiche haben wir selbst aufgestellt, und nichts davon ist eine Diagnose. Lass alles, was sich in deinem Körper anhaltend verändert, ärztlich abklären. Wenn die Lage unerträglich ist, ruf die 116-123 (Ungarn) oder die 112 an.

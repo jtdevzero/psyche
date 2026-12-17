@@ -17,9 +17,11 @@ title: Love (VIA)
 
 The three items: "Close human relationships mean a lot to me", "It is important to me to feel loved", "I build deep relationships with others". The five-point answer runs from "not at all" to "very much". From the totals the interface makes a ranking of the 24 strengths and shows the top five. In the VIA system, love belongs to the virtue group of humanity, alongside kindness and social intelligence.
 
-This is a shortened, in-house set of items; I cannot claim that it matches the official VIA-IS. McGrath and Wallace (2021) examined the revised version of the official instrument in two adult samples and judged it adequate, but this does not apply to these three sentences. I found no data on Hungarian validation.
+This is the platform's own shortened, VIA-inspired item set; I cannot claim that it matches the official VIA-IS. McGrath and Wallace (2021) examined the revised version of the official instrument in two adult samples and judged it adequate, but this does not apply to these three sentences. I found no data on Hungarian validation.
 
-An important inaccuracy: the three statements ask about the importance of relationships and the intention to build them, not about the actual quality of a relationship. A very longing but lonely person and a content person living in a close family can both get a high score. The middle item ("It is important to me to feel loved") can also be high with anxious attachment, where it rather reflects the need for reassurance.
+What does it mean if Love is in your top five? That, in the ranking of the 24 strengths, the importance and building of close, mutual relationships stands relatively higher for you. It does not mean that you have good relationships, nor that you are more loving than others: the ranking only orders your own strengths against each other. What does it mean if it is not in the top five? That other strengths stand higher right now, for example curiosity or perseverance; love can still be important and alive, and a lower place is not a sign of coldness.
+
+The three statements ask about the importance of relationships and the intention to build them, not about the actual quality of a relationship. A very longing but lonely person and a content person living in a close family can both get a high score. The middle item ("It is important to me to feel loved") can also be high with anxious attachment, where it rather reflects the need for reassurance.
 
 ## How it works {d}
 
@@ -35,11 +37,13 @@ An important inaccuracy: the three statements ask about the importance of relati
 
 The path that led here cannot be read from three sentences, and several threads may be woven together.
 
-[modell] One is the series of early experiences: if you received predictable care as a child, closeness may have come more naturally. Another is later relationships: a good friendship, a supportive teacher, a loving partner can correct things. The third is temperament: some people attach faster, some more slowly, and this is not a value, only a difference. The fourth is your current situation: a move, grief, a new child or a change reshuffles who gets your energy.
+[modell] One is the series of early experiences: if you received predictable care as a child, closeness may have come more naturally. Another is later relationships: a good friendship, a supportive teacher, a loving partner can correct things. The third is temperament (see below). The fourth is your current situation: a move, grief, a new child or a change reshuffles who gets your energy.
 
-[kutatás] According to the article by Fraley and Roisman (2019) reviewing the development of adult attachment styles, the link between early experiences and later attachment patterns is complex, not deterministic. The follow-up study by Fraley and colleagues (2011) tested the continuity and change of adult attachment, and indicates that the pattern is not finally closed off over time.
+[kutatás] According to the article by Fraley and Roisman (2019) reviewing the development of adult attachment styles, the link between early experiences and later attachment patterns is complex, not deterministic. In two intensive follow-up studies (203 people daily for 30 days, 388 people weekly for a year), Fraley and colleagues (2011) found that the stability of adult attachment is best described by a "prototype model": there is a lasting base around which the attachment experience can fluctuate temporarily.
 
-[magyarázat] That is, your current love score is not an unchangeable fate. Relationship experiences can shape it, even in adulthood.
+[magyarázat] Two things can be read from this: your current score is not a random snapshot, but neither is it fate carved in stone, because circumstances and relationships can bring fluctuation. How far and how fast this changes things lastingly, these studies do not say.
+
+[magyarázat] About temperament: some people attach faster, some more slowly. This wording does not judge, it only shows a difference, and it does not mean a lack.
 
 ## Unmet needs and inner conflict
 
@@ -88,6 +92,8 @@ A maintaining loop: fear of being hurt creates distance, the distance means less
 **Dependence.** If losing the relationship causes unbearable panic, or you cannot function without the other, that is a different question, one worth talking through with a professional.
 
 **Social isolation.** If, next to the longing for love, there is nobody you can talk to, the score may also signal the lack.
+
+**Love and relationship status.** VIA love is the capacity for mutual closeness, not romantic feeling and not relationship status. You can be single with a high score, and live in a stable relationship with a low one. The question is not whether you have a partner, but how important closeness is to you, and how much you build it.
 
 ## Low, medium and high score {d}
 

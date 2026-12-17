@@ -27,6 +27,8 @@ The scale does not tell you how much you drank, why you drink, nor whether alcoh
 
 [kutatás] According to the review by Wetherill and Fromme, around half of the drinkers studied experience alcohol-related memory gaps, and injury is also associated with them; according to the researchers, not only the amount consumed but also individual differences increase the likelihood. Lee and colleagues describe that a memory gap can be complete or fragmentary, and in the fragmentary case cues can help remembering. According to these, item 8 does not indicate a flaw of character, but a particular dropout of memory.
 
+[magyarázat] So item 8 does not point to a character flaw but to a particular kind of memory gap. Frequent blackouts, however, also signal that intoxication was high at the time, and that the risk of injury, accidents and other risky situations rises. That alone is reason enough for a calm conversation, perhaps with your family doctor.
+
 [kutatás] In their study of 1,599 injured people in hospital emergency departments in Sydney, Williams and colleagues found that among drinkers the risk of injury was 1.42 times that of non-drinkers, and at very high intake it rose significantly in both sexes. This shows the background of item 9, but not what will happen on which evening or to which person.
 
 [magyarázat] All of these are group-level results. Your answers show what happened to you, not what you "should" think about it.
@@ -43,7 +45,7 @@ Behind the four consequence items there can be several routes, and these can mix
 
 ## Unmet needs and inner conflict
 
-Through the consequences, what often shows is a need for someone finally to rest, loosen up, or belong somewhere. Drinking promises this quickly and reliably, but the price is the next day.
+[magyarázat] Through the consequences, the need often shows through that someone finally gets to rest, unwind, or belong somewhere. Drinking promises this quickly and reliably, but the price comes the next day.
 
 Two voices argue inside. One: "I could do with a bit of switching off." The other: "I shouldn't have done that." The argument breeds guilt, guilt breeds tension, and tension again brings the desire for relief.
 
@@ -72,11 +74,15 @@ The consequences often appear on special occasions, after a long week, or on eve
 
 **Relationship.** A memory gap or worry affects the other side too. A common argument is that someone "again doesn't remember", and silence or defensiveness takes you even further away.
 
+**Driving and operating machinery.** This matters especially if you drive or operate machines for a living. The WHO AUDIT guidance treats drinking and this kind of work as a separate risk area. If you answered yes to item 9, or you still feel the effects of last night's drinking the next day, it is worth thinking about when you get behind the wheel; this is not a moral question but a safety one.
+
 **Work.** The next-day state can show in performance, accuracy and mood. In a more tense workplace, guilt alone can be exhausting.
 
 **Physical health.** Injuries and bouts of sickness are physical consequences that a GP can deal with without judging.
 
 **Friendship.** If the shared activity of a circle of friends is drinking, words of concern are hard to say, or easily end in awkward silence.
+
+**If you are the worried relative.** Item 10 asks whether someone has been worried about you; on the other side, you may be that person. According to the interviews by Hellum and colleagues, relatives carried the burden alone for a long time, and many found asking for help the hardest part. You deserve support too: your family doctor, a family support service or a support group for relatives can help, and the other person does not have to see the problem first. If there is abuse or threats, 112 can be called, and 116-123 will listen too.
 
 ## Strengths and blind spots
 
@@ -202,6 +208,8 @@ Ask someone who was worried about you: "What did you see that unsettled you?" He
 *Be careful:* if the conversation turns into shouting, break it off, and continue later.
 
 ## When is it worth asking for help?
+
+A short conversation can also matter: according to the Cochrane review (Kaner and colleagues), after brief advice, feedback and joint planning in primary care, the average consumption of hazardous drinkers was 20 grams per week lower after one year than in the control group. This is a moderate effect, not a miracle cure, but it shows that the first step can be a simple conversation; it does not need a big resolution.
 
 Recurring memory gaps, injury or your surroundings' worry, shame around drinking, or a high total on the whole AUDIT are all reasons to talk to your GP, or to see an addiction specialist. Someone who regularly drinks a lot should ask a doctor's advice before stopping suddenly, because withdrawal can be dangerous. If you feel hopeless, or would harm yourself, you can call the 116-123 Emotional First Aid Telephone Service (Hungary); in immediate danger to life, 112. If you are outside Hungary, call your local emergency number (112 in the EU).
 

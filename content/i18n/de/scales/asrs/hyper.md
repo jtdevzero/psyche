@@ -15,9 +15,13 @@ title: Hyperaktivität und Impulsivität
 
 Von den achtzehn Fragen der ASRS v1.1 ordnet die Plattform neun hier zu: die Fragen 5, 6, 12, 13, 14, 15, 16, 17 und 18. Davon gehören die Fragen 5 und 6 auch zum ersten, sechs Items umfassenden Teil des Screenings. Es gibt keine umgekehrten Items; eine höhere Antwort bedeutet immer: häufiger.
 
-[kutatás] Das Sechser-Screening schnitt in einer Gemeindestichprobe besser ab als die volle Summe aus achtzehn Items (Kessler et al., 2005), und in einer weiteren Stichprobe, von einer Krankenversicherung, zeigte es auch eine starke Übereinstimmung mit der klinischen Diagnose (Kessler et al., 2007). In einer schwedischen Bevölkerungsstudie war das Sechser-Screening dagegen eindimensional, und die Hyperaktivitäts- und Impulsivitätsitems passten schlechter als die Aufmerksamkeitsitems (Lundin et al., 2019). Das heißt: Diese Seite ist die „weichere“ Hälfte des Fragebogens.
+[kutatás] In einer Gemeindestichprobe von 154 Personen stimmte das Sechser-Screening besser mit der verblindeten klinischen Einstufung überein als die Gesamtsumme aller achtzehn Fragen: Seine Sensitivität lag bei 68,7 %, die Spezifität bei 99,5 % (bei der Achtzehner-Version 56,3 % und 98,3 %; Kessler et al., 2005). In einer Stichprobe von 668 Mitgliedern einer Krankenversicherung stimmte die Vierkategorien-Version des Screenings stark mit der Diagnose von Klinikern überein (AUC = 0,90; Kessler et al., 2007). In einer schwedischen Bevölkerungsstudie war das Sechser-Screening jedoch eindimensional, und die Hyperaktivitäts- und Impulsivitätsitems passten schlechter als die Aufmerksamkeitsitems (Lundin et al., 2019).
+
+[magyarázat] Hohe Spezifität bei mäßiger Sensitivität bedeutet, dass das Screening viele Menschen mit ADHS übersehen kann; eine niedrige Zahl schließt also nichts aus. Die Hyperaktivitäts-Impulsivitäts-Items sind schon im Sechser-Screening der schlechter passende Teil, und die hier addierten neun Items wurden nicht gesondert geprüft.
 
 Unsere Übersetzung ist nicht validiert, und für die Summe der neun Items gibt es keinen veröffentlichten Grenzwert. Die Summe zeigt, wie häufig Unruhe und impulsive Reaktionen bei dir sind; sie zeigt nicht, seit wann das besteht und was es verursacht, und sie liefert keine Diagnose.
+
+[magyarázat] Im Erwachsenenalter bleibt die Hyperaktivität oft innen: Du rennst nicht herum, sondern kommst in Gedanken nicht zur Ruhe, und selbst Ausruhen fühlt sich wie eine Aufgabe an. Von außen ist das kaum zu sehen, sodass lange niemand daran denkt – und du selbst auch nicht. Bevor du Unruhe mit irgendeinem Etikett versiehst, prüft eine ärztliche Abklärung auch den Schlaf, die Schilddrüse und die Medikamente, die du nimmst.
 
 ## Wie es funktioniert {d}
 
@@ -66,6 +70,14 @@ Bei einem hohen Wert sind häufige Stärken Energie, Begeisterung, schnelles Rea
 
 **Unruhe und Angst.** Bei Angst wird die Anspannung von Sorge genährt; bei Hyperaktivität ist der Bewegungsdrang auch dann da, wenn dich nichts beunruhigt. **Unruhe und Stimmungslage.** Wenn du tagelang ungewöhnlich viel Energie hast, kaum schläfst und dabei keine Müdigkeit spürst, kann das auf einen anderen Hintergrund hinweisen; dann lohnt es sich, eine Fachperson aufzusuchen. **Impulsivität und emotionale Reaktivität.** Eine Metaanalyse, die 13 Studien zusammenfasst, fand bei Erwachsenen mit ADHS stärkere Schwierigkeiten bei der Emotionsregulation (Beheshti et al., 2020); die beiden Bereiche können sich überschneiden, deshalb lohnt es sich, sie getrennt anzusehen (siehe ders.impulse).
 
+[modell] **Impulsivität und starke Emotion.** Impulsives Handeln hat auch eine emotionsgetriebene Form: Unter starken positiven oder negativen Gefühlen handelst du voreilig (Cyders und Smith, 2008). Diese Skala trennt nicht, ob bei dir die Ungeduld oder der Druck der Emotion antreibt.
+
+[kutatás] **Unruhe und Substanzgebrauch.** In einer Stichprobe von 1870 chinesischen Studierenden (ASRS-v1.1, Querschnitt) hing Hyperaktivität-Impulsivität mit Rauchen und Alkoholkonsum zusammen, und dieser Zusammenhang wurde teilweise durch Angst und gedrückte Stimmung vermittelt (Tong et al., 2016).
+
+[magyarázat] Aus Daten zu einem einzigen Zeitpunkt lässt sich die Richtung nicht ablesen; sie deuten aber an, dass es sich lohnt, auch Angst und Stimmung anzuschauen, wenn du Unruhe mit Zigaretten, Alkohol oder spätabendlicher Zerstreuung zu lösen versuchst.
+
+**Medizinischer Hintergrund.** Wenig Schlaf, zu viel Koffein, eine Schilddrüsenüberfunktion und Nebenwirkungen mancher Medikamente können ebenfalls innere Erregung auslösen; das kann ein Arzt ausschließen.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Neun Items, insgesamt 0–36 Punkte. Die Bereiche sind eine runde Einteilung um Item-Mittelwerte von etwa 1,5 und 2,5; wir haben sie nicht aus der Forschung übernommen.
@@ -89,7 +101,7 @@ Zoltán ist gern mit Menschen zusammen, in Besprechungen fällt er aber oft in S
 
 Dorottya ist den ganzen Tag unterwegs: Arbeit, Schule, Einkaufen. Abends kann sie sich nicht hinsetzen, weil „man immer etwas tun sollte“. Ihrem Mann zufolge ruht sie nie aus.
 
-[modell] Das Rasen ist hier nicht unbedingt ein Symptom: Die Belastung und die Erwartungen treiben selbst an.
+[magyarázat] Das Rasen ist hier nicht unbedingt ein Symptom: Die Belastung und die Erwartungen treiben selbst an.
 
 > „Wann hattest du zuletzt einen Abend, an dem du nichts getan hast?“
 > „Ich weiß nicht. Irgendwie ist es unangenehm.“

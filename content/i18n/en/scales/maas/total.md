@@ -19,6 +19,8 @@ The scale's fifteen items are about lapses of attention: you break something bec
 
 The instrument was described in Brown and Ryan's 2003 paper. According to them, the MAAS measures a particular quality of consciousness that goes together with several indicators of well-being and distinguishes practitioners from other people. Baer and colleagues examined the scale together with the other self-report mindfulness questionnaires, and found that such questionnaires together contain five clearly separable components, so the MAAS is only one slice of the concept of "mindfulness": it does not ask about an open, non-judgmental attitude. Taleb and colleagues found the Arabic version one-dimensional in 483 Lebanese adults, and weaker memory, smoking and negative emotions went together with a lower score.
 
+If your score fluctuates from week to week, that is to be expected: the MAAS shows something about both your disposition and your current state (sleep, load, mood), and a single completion cannot separate the two effects. So do not look at a single number but at the band that emerges over time: if you stay in a similar range across several completions, that is a more stable picture; if one particularly turbulent week stands out, it reflects the state more. With repeated completions at short intervals, memory and habituation can also distort, so let at least a few weeks pass between them.
+
 The Hungarian text is a local translation, and its accuracy has not been examined in a Hungarian sample. The 3 and the 4.5 are only this page's own cut-off points, not norms. According to Grossman's critique, the weak point of such questionnaires is that the feeling of "how much I pay attention" does not necessarily match actual attention, and in addition, more experienced practitioners may interpret the statements differently.
 
 ## How it works {d}
@@ -27,9 +29,13 @@ A simple picture lies behind the questionnaire: your attention is either on the 
 
 [példa] Kata walks home along the same route every evening. For three weeks she has been calling her mother, but during the call she does the dishes and listens with half an ear. Her mother once asks: "Are you there?" Kata says yes, and only later notices that she remembers nothing of what she told her.
 
-[kutatás] According to Killingsworth and Gilbert's smartphone experience-sampling study, people think about what is not happening almost as often as about what is happening, and are typically less happy because of it. In the randomised study by Mrazek and colleagues, a two-week mindfulness training reduced mind-wandering and improved reading comprehension and working memory.
+[kutatás] According to Killingsworth and Gilbert's smartphone experience-sampling study, people think about what is not happening almost as often as about what is, and in those moments they typically reported being less happy. This is observational sampling: it does not settle the direction (whether mind-wandering causes unhappiness or a bad mood pulls you out of the present). In the randomized study by Mrazek and colleagues, a two-week mindfulness training reduced mind-wandering and improved reading comprehension and working memory.
 
-[magyarázat] It does not follow from this that presence is always better: planning and remembering are useful too. The scale only shows how much it seems that the wandering was not your choice. In Hill and Updegraff's diary study, higher mindfulness was associated with finer emotion differentiation and fewer emotional difficulties, so attention may play a role in managing feelings as well.
+[magyarázat] It does not follow that presence is always better: planning and remembering are useful too. The scale shows only how much it seems that the wandering was not your choice.
+
+[kutatás] In Hill and Updegraff's experience-sampling study, young adult participants reported their current emotions six times a day for a week, and higher mindfulness was associated with finer emotion differentiation and fewer emotional difficulties.
+
+[magyarázat] This may suggest that attention also plays a role in handling feelings, but the study shows an association, not causation.
 
 With a high average you drop out of the moment less often, with a low one you more often do things "on autopilot". Neither is typical of every situation: on a familiar route, everyone switches to autopilot.
 
@@ -39,7 +45,7 @@ The questionnaire does not reveal why you are the way you are. Several paths are
 
 [modell] Disposition may be part of it: for some people attention wanders faster, for others more slowly. Your current life situation matters too: many tasks, notifications, little sleep and lasting stress all narrow what your attention is left with. Another path is learned habit: someone who has experienced since childhood that attention is directed at performance may find it easier to run past the experiences of the present.
 
-[kutatás] Brown and Ryan found that mindfulness practitioners reached higher values than the others. Mrazek's training study shows that attention can be shaped by practice.
+[kutatás] According to the randomized study by Mrazek and colleagues, a two-week training reduced mind-wandering, so attention can be shaped by practice. This is about changeability, not about where your current pattern comes from. (The group difference found by Brown and Ryan, the higher score of practitioners, concerns the validity of the measurement, which is why it appears in the section "What the scale measures".)
 
 [magyarázat] This does not mean that someone who gets a lower value has "messed up", or that without training everything stays the same. The MAAS is a snapshot: after a calm week and after a month of deadlines, you may get different averages.
 
@@ -70,7 +76,7 @@ Lapses are common during routine tasks, meals, driving, phone use and conversati
 
 **Work.** Mechanical execution can cause mistakes, but with routine activities it can also be efficient.
 
-**Eating, exercise.** Attention during meals can also help with the signals of fullness.
+[modell] **Eating, exercise.** It is possible that attention while eating also supports the signals of fullness, but the chapter's sources do not examine this.
 
 **Traffic.** On a well-known route, attention easily lets go of the wheel, so safety is at stake here too.
 
@@ -122,6 +128,8 @@ Her friend asks:
 
 Kata laughs, then thinks it over. For a week she eats the first three bites without her phone. She does not become "a different person", but after two days she already notices when she reaches for the device.
 
+[példa] In Kata's case the attention lapses come from load and the device together, not from a flaw of character.
+
 [kérdés] At which meal would it be hardest to put your phone down?
 
 ### Zoltán, 46, project manager
@@ -134,6 +142,8 @@ During a meeting, Zoltán is preparing for the next meeting. His colleague point
 > "Then my mind is on the next one."
 
 Zoltán decides to write a question in his notebook at the beginning of meetings and to look back at it at the end. It soon turns out that he cannot remember the answer to part of the question.
+
+[példa] In Zoltán's case the lapses come from constant planning ahead, not from carelessness.
 
 [kérdés] What would your question be at the next meeting?
 
@@ -149,6 +159,8 @@ Her daughter asks:
 
 Ildikó finally goes. The family doctor asks about sleep and mood, not about her attention.
 
+[példa] Behind Ildikó's foggy attention there may be grief and exhaustion; in such a case human support and professional help come first, rather than presence exercises.
+
 [kérdés] When was the last day when you were less foggy?
 
 ## Communication examples
@@ -160,6 +172,8 @@ Ildikó finally goes. The family doctor asks about sleep and mood, not about her
 ## Exercises
 
 Short experiments, not a pressure to perform. If during them you notice lasting exhaustion or a self-harming thought, talk to someone.
+
+[modell] Attention exercises can sometimes bring unpleasant experiences: anxiety, intensified bodily sensations, unusual emotions or the surfacing of difficult memories. This does not mean you are doing it wrong. If this happens, shorten the exercise, open your eyes, look around the room, put your feet on the ground, or switch to external attention, and stop if it does not ease. If you have a past traumatic experience, or the practice repeatedly unsettles you, it is worth talking this over with a professional before you continue.
 
 ### 1. Three breaths before the coffee
 
@@ -201,4 +215,4 @@ If, along with your attention falling apart, you also sleep badly for a long tim
 
 [kutatás] The chapter is built on the founding paper of the MAAS (Brown and Ryan 2003), the multifaceted view (Baer 2006), the critique (Grossman 2011), a recent psychometric study (Taleb 2024), mind-wandering (Killingsworth 2010, Mrazek 2013), the emotional connection (Hill 2012) and an overview of mindfulness-based therapies (Khoury 2013). Based on 209 studies, Khoury and colleagues found a moderate effect for the therapies, but this does not refer to the MAAS score.
 
-Limitations: the Hungarian sentences are local translations, the bands were drawn by this page, and what you mark on a questionnaire does not necessarily match what your attention actually does. No reviewer has read it. The score is not a diagnosis, and it does not replace an assessment.
+Limits: the Hungarian sentences are local translations, the bands are the site's own conventions, and what you mark in a questionnaire does not necessarily match what your attention actually does. No expert has reviewed it. The score is not a diagnosis and does not replace an examination.

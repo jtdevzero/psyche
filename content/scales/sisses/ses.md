@@ -24,7 +24,9 @@ Ez nem diagnózis és nem rangsor. Egy hajlam lenyomata, amelyet a pillanat, a p
 
 A SES tizenöt állításból áll, ezek mindegyike egy ingert vagy helyzetet ír le, és azt kérdezi, hogy az felizgat-e („nagyon nem” – „nagyon igen”, 1–4). Fordított tétel nincs, így az átlag 1 és 4 között mozog. A tételek között szerepel látvány („egy szexi kép”), érintés, hangulat, fantázia, spontán helyzet és a hosszú kapcsolatban megjelenő ismerős vonzerő is.
 
-Az eszköz férfiak szexuális izgalmi és gátlási hajlamának mérésére készült a kétezres évek elején, és a faktorelemzés egy izgalmi (SES) és két gátlási (SIS1, SIS2) tényezőt hozott ki. Ennek a kérdőívnek a magyar változata helyben készült fordítás, az angollal tételenként nem vetették össze, és magyar mintán sem próbálták ki. Több tétel férfi heteroszexuális helyzetre van szabva (a fantázia, a vonzó nő, a merevedés), ezért nem mindenkire illik egyformán. Nőkre más eszközt dolgoztak ki, a szerzők a férfi- és a női változatot külön tárgyalják.
+Az eszköz férfiak szexuális izgalmi és gátlási hajlamának mérésére készült a kétezres évek elején, és a faktorelemzés egy izgalmi (SES) és két gátlási (SIS1, SIS2) tényezőt hozott ki. Ennek a kérdőívnek a magyar változata helyben készült fordítás, az angollal tételenként nem vetették össze, és magyar mintán sem próbálták ki. Több tétel férfi heteroszexuális helyzetre van szabva (a fantázia, a vonzó nő, a merevedés), ezért nem mindenkire illik egyformán. Nőkre más eszközt dolgoztak ki, a szerzők a férfi- és a női változatot külön tárgyalják (Bancroft és mtsai 2009).
+
+Ha nő, nem-bináris, azonos nemű vagy aszexuális vagy, az eredmény kevésbé értelmezhető: nem veled van baj, hanem a kérdések nem rólad szólnak, és a pontszám nem mond sokat a te izgalmi hajlamodról. Ilyenkor más eszköz kell, például a női változat, vagy beszélgetés szakemberrel. Ezért az alábbi esetek is férfiak.
 
 [kutatás] Egy 2008-as, 2045 egyetemistát bevonó vizsgálatban (1067 nő, 978 férfi) a nők a férfiaknál alacsonyabb izgalmi és magasabb gátlási értéket értek el, bár az eredeti skálákat a nőkre is sikerült alkalmazni (Carpenter és mtsai).
 
@@ -32,11 +34,11 @@ A SES nem méri a vágy tartalmát, az irányultságot, a kapcsolat minőségét
 
 ## Hogyan működik {d}
 
-[modell] A kettős kontroll modell szerint a szexuális válasz két rendszer együttes eredménye: az egyik fokozza, a másik fékezi az izgalmat, és az emberek abban különböznek, mekkora a hajlamuk mindkettőre. Bancroft és munkatársai szerint mindkét hajlam közel normális eloszlást mutat, tehát a „középső” a gyakori.
+[modell] A kettős kontroll modell szerint a szexuális válasz két rendszer együttes eredménye: az egyik fokozza, a másik fékezi az izgalmat, és az emberek abban különböznek, mekkora a hajlamuk mindkettőre. Bancroft és munkatársai (2009) összefoglalója szerint a férfiaknál és a nőknél mért értékek közel normális változékonyságot mutatnak, vagyis a „középső” a gyakori, és a gátlásra való hajlam „normális” szintje alkalmazkodó lehet.
 
 A SES azt a gázpedált írja le. Magas értéknél kisebb inger is elég: a figyelem gyorsan a testre vagy a helyzetre fordul, és a válasz meglepően gyorsan jön. Alacsonyabb értéknél több feltétel kell együtt: nyugalom, kötődés, lassabb felépítés, jó hangulat. Mindkettő működő változat.
 
-[kutatás] Egy 40 férfival végzett kísérletben, amelyben fenyegető és nem fenyegető erotikus filmeket vetítettek, a magas SES-csoport összességében erősebben válaszolt (Janssen és mtsai 2002b). Ez az alskála mellett szól.
+[kutatás] Egy 40 férfival végzett kísérletben, amelyben fenyegető és nem fenyegető erotikus filmeket vetítettek, a magas SES-csoport összességében erősebben válaszolt, míg a magas és alacsony SIS1 csoport nem különbözött (Janssen és mtsai 2002b). Ez a skála érvényessége mellett szól.
 
 A SES „pedálja” azonban a kontextustól sem független. Ugyanaz az ember, ugyanazzal a hajlammal, kimerülten, hajnalban egy vita után kevésbé reagál. A pontszám nem a pillanat, hanem a tipikus hajlam.
 
@@ -46,7 +48,7 @@ Az érzékenység eredetét tizenöt mondatból nem lehet megmondani, és több 
 
 [modell] Az egyik a vérmérséklet és az alkat: az emberek eleve eltérően reagálnak ingerekre, és ez a szexuális területre is kiterjedhet. A másik a tanulás: ha az izgalom korán biztonságos, örömteli élményekhez kötődött, a „pedál” könnyebben lehet érzékeny; ha szégyenhez vagy titkolózáshoz, akár eltompulhat. A harmadik a mostani életszakasz: kapcsolat, stressz, hangulat, kor, gyógyszerek, alvás.
 
-[kutatás] A kutatási összefoglalók a SES-t a vágyhoz és a válaszkészséghez kötik, és szerepet kapott a túlzott szexualitás és az aszexualitás vizsgálatában is (Janssen és Bancroft, 2023, 152 közlemény alapján). Egy lengyel, 498 férfit felmérő vizsgálatban a SES közepes mértékben járt együtt a szexuális tevékenység gyakoriságával, a hiperszexuális viselkedéssel és a kockázatvállalással.
+[kutatás] A kutatási összefoglalók a SES-t a vágyhoz és a válaszkészséghez kötik, és szerepet kapott a túlzott szexualitás és az aszexualitás vizsgálatában is (Janssen és Bancroft, 2023, 152 közlemény alapján). Egy lengyel, 498, 18 és 55 év közötti férfit felmérő vizsgálatban a SES közepes mértékben járt együtt a szexuális tevékenység gyakoriságával, a hiperszexuális viselkedéssel és a kockázatvállalással.
 
 [magyarázat] Ezek csoportszintű összefüggések. Az, hogy kicsi vagy nagy az érték, nem árulja el, hol alakult ki, és nem bizonyít semmilyen gyermekkori élményt. Aki szigorú, szégyenre épülő légkörben nőtt fel, nem feltétlenül lesz alacsony, aki szabadabban, nem feltétlenül magas.
 
@@ -73,7 +75,7 @@ Az izgalmi hajlam akkor kerül a figyelem középpontjába, amikor egy kapcsolat
 
 [modell] Egy gyakori kör: a pedál lassabban reagál, ezért valaki a vágyat „hiányzónak” értelmezi, ettől szorong, a szorongás pedig a fék felé tolja a rendszert, így még kevésbé indul be. A másik oldali kör: a gyors beindulás miatti szégyen miatt valaki elfojtja vagy titkolja az izgalmát, ettől távolabb kerül a partnerétől.
 
-Louizos és munkatársai 2014-es vizsgálatában a pszichogén erekciós zavar miatt kezelt férfiaknál az enyhébb csoportban a SES nőtt, a gátlás csökkent a három hónap alatt, míg a súlyosabbnál a SES tovább esett. A szerzők szerint azonban a skálák kevéssé jósolták meg az erekciós funkciót, tehát a pontszámból nem lehet egyéni kimenetelt kiolvasni.
+[kutatás] Louizos és munkatársai (2014) PDE5-gátlóval kezelt, pszichogén erekciós zavarral diagnosztizált férfiaknál három hónap alatt azt találták, hogy az enyhébben érintett csoportban a SES nőtt, a SIS1 és a SIS2 csökkent; az enyhe–közepes csoportban a SES tovább esett, a SIS1 emelkedett. A skálák azonban keveset segítettek az erekciós funkció előrejelzésében, tehát a pontszámból nem lehet egyéni kimenetelt kiolvasni.
 
 ## Életterületek
 
@@ -83,13 +85,13 @@ Louizos és munkatársai 2014-es vizsgálatában a pszichogén erekciós zavar m
 
 **Munka és tempó.** Hosszú, feszes időszakokban a pedál lekopik, és ez nem jelenti a kapcsolat romlását.
 
-**Egészség.** Alvás, alkohol, gyógyszerek, hormonális és egyéb testi tényezők mind befolyásolják, ezt a kérdőív nem látja.
+**Egészség.** Alvás, alkohol, gyógyszerek, hormonális és egyéb testi tényezők mind befolyásolják, ezt a kérdőív nem látja. Az alkohol átmenetileg gátolhat és tompíthat, a kevés alvás és a tartós stressz is csökkentheti az izgalom könnyű beindulását. Egyes gyógyszerek, például bizonyos antidepresszánsok is változtathatnak a szexuális működésen. Ha ezt gyanítod, ne hagyd el és ne módosítsd a gyógyszert magadtól: beszéld meg az orvosoddal, aki át tudja nézni az adagot vagy a lehetőségeket.
 
 ## Erősségek és vakfoltok
 
 *Erősségek.* A könnyen induló izgalom gazdag testi és érzéki élményt adhat, könnyebb a kezdeményezés, a játékosság. Az alacsonyabb izgalmi hajlam mellett gyakran jelen van a figyelmes, lassan építkező, kapcsolatra hangolt intimitás.
 
-*Vakfoltok.* Magas hajlamnál az elterelődés, a kockázat félresiklása és a partnerrel való eltérő tempó lehet nehéz. Alacsonyabb értéknél a vágy „hiányként” való félreértése és a kapcsolatban a magyarázkodás. Az önbeszámoló torzíthat: az, ami a kérdőívben „könnyen izgat”, a gyakorlatban lehet akadályozott.
+*Vakfoltok.* Magas hajlamnál az elterelődés, a kockázatosabb helyzetek vállalása (a lengyel vizsgálatban a SES mérsékelten függött össze a szexuális kockázatvállalással, Nowosielski és mtsai 2021) és a partnerrel való eltérő tempó lehet nehéz. Alacsonyabb értéknél a vágy „hiányként” való félreértése és a kapcsolatban a magyarázkodás. Az önbeszámoló torzíthat: az, ami a kérdőívben „könnyen izgat”, a gyakorlatban lehet akadályozott.
 
 ## Megkülönböztetés
 
@@ -97,7 +99,7 @@ Louizos és munkatársai 2014-es vizsgálatában a pszichogén erekciós zavar m
 
 **SES és SIS.** Az izgalmi és a gátlási oldal egymástól független hajlam: lehet valaki egyszerre könnyen izgalomba jövő és nagyon gátolt.
 
-**Kedélyállapot.** Egy rossz időszak vagy tartós feszültség magában is tompíthatja az izgalmat, és a lapon ezt nem lehet elkülöníteni az alkati hajlamtól.
+**Kedélyállapot.** Egy rossz időszak vagy tartós feszültség magában is tompíthatja az izgalmat, és a kérdőívből ezt nem lehet elkülöníteni az alkati hajlamtól.
 
 **Szexuális működési zavar.** A SES nem mér diagnózist. Ha tartós panaszod van, az orvosi és szexuálterápiás kivizsgálás dolga.
 
@@ -119,7 +121,7 @@ A gázpedál (SES) mellett két fék szerepel a modellben: az egyik a kudarctól
 
 ## Esetek
 
-Dániel, Réka és Tamás kitalált szereplők, nem létező embereket takarnak. Nálad máshogy is lehet.
+Dániel, Márk és Tamás kitalált szereplők, nem létező embereket takarnak. Nálad máshogy is lehet.
 
 ### Dániel, 27 éves, fejlesztő
 
@@ -137,11 +139,11 @@ Mi látszik ebből? A különbség tempóbeli volt, nem a vonzódásban.
 
 [kérdés] Mit gondolsz, mi kell neked ahhoz, hogy „odaérj”?
 
-### Réka, 38 éves, tanár
+### Márk, 38 éves, tanár
 
-Réka szerint „nála nincs spontán vágy”. Kisgyerekek mellett fáradt, és a férje azt mondja, hogy ő soha nem kezdeményez. Réka szégyelli ezt, és azt hiszi, hogy hiányzik belőle valami.
+Márk szerint „nála nincs spontán vágy”. Kisgyerekek mellett fáradt, és a párja azt mondja, hogy már régóta nem kezdeményez. Márk szégyelli ezt, és azt hiszi, hogy hiányzik belőle valami.
 
-[példa] A férfiváltozat itt csak közelítés, de a mintázat ismerős: a vágy nála inkább válaszként, kapcsolódás után jelenik meg, és a kimerültség tovább csökkenti.
+[példa] Márknál a vágy inkább lassabban, a pihentség és a kapcsolódás után jelenik meg, és a kimerültség tovább csökkenti. Lehet, hogy a gázpedál lassabban reagál, és az is, hogy a fék (SIS) erősebben működik; a SES önmagában ezt nem választja szét.
 
 > „Amikor pihent vagyok és érzem, hogy figyelsz rám, akkor igen.”
 > „Akkor együtt kitaláljuk, hogyan lehet több ilyen alkalmad.”
@@ -210,7 +212,7 @@ Amikor ítélkező gondolatot észlelsz („velem baj van”), írd át: „Ez a
 
 ## Mikor érdemes segítséget kérni?
 
-Szakemberhez (háziorvos, urológus, szexuálterapeuta, pszichológus) akkor érdemes fordulni, ha az izgalmi nehézség hónapok óta tart és szenvedést okoz, ha hirtelen jelent meg, gyógyszer, betegség vagy hangulatromlás mellett, vagy ha a kapcsolatodra nyomást tesz. Ha a gondolataid az élet értelmetlenségéről vagy önbántásról szólnak, a 116-123-as Lelki Elsősegély vonalat bármikor felhívhatod, közvetlen veszély esetén pedig a 112 az első hívás.
+Szakemberhez (háziorvos, urológus, szexuálterapeuta, pszichológus) akkor érdemes fordulni, ha az izgalmi nehézség hónapok óta tart és szenvedést okoz, ha hirtelen jelent meg, gyógyszer, betegség vagy hangulatromlás mellett, vagy ha a kapcsolatodra nyomást tesz. Fordulj orvoshoz akkor is, ha az együttlét közben fájdalmat érzel. Ha kényszert vagy erőszakot éltél át, vagy egy korábbi bántó élmény után elzárkózol az intimitástól, ez nem a te hibád, és nem a kérdőíven múlik: pszichológus vagy szexuálterapeuta segíthet, és egy kapcsolatban mindkét félnek joga van nemet mondani. Közvetlen veszélyben hívd a 112-t. Ha a gondolataid az élet értelmetlenségéről vagy önbántásról szólnak, a 116-123-as Lelki Elsősegély vonalat bármikor felhívhatod, közvetlen veszély esetén pedig a 112 az első hívás.
 
 ## Szakirodalom és korlátok {d}
 

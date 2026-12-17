@@ -21,6 +21,10 @@ Anhand der Daten von 503 amerikanischen Erwachsenen fanden Sinclair und Kollegin
 
 [magyarázat] Dieselbe Summe kann also bei jemandem in den Zwanzigern etwas anderes bedeuten als bei jemandem in den Sechzigern; ein einziger Maßstab ist nicht gerecht. Eine ungarische Validierung habe ich nicht gefunden: Es ist eine lokale Übersetzung im Einsatz.
 
+Die Skala ist mit Rosenbergs Namen verbunden; ihren Ursprung belegen wir hier nicht aus einer zitierten Quelle. Schmitt und Allik (2005) untersuchten sie in 53 Ländern mit 16 998 Teilnehmenden in 28 Sprachen: Die Struktur war ungefähr gleich, der Mittelwert jedes Landes lag über der theoretischen Mitte, in kollektivistischeren Kulturen war aber der Zug zu neutralen Antworten häufiger, und die negativ formulierten Items wurden von Land zu Land unterschiedlich gedeutet. Nach Ansicht der Autoren ist ein direkter Vergleich der Länderwerte daher nur begrenzt aussagekräftig. All das bedeutet: Vergleiche deine Werte besser mit deinen eigenen früheren Werten als mit ausländischen Durchschnitten.
+
+Selbstwert hat einen dauerhaften, eigenschaftsartigen und einen augenblicklichen, situationsgebundenen Anteil: Die Skala fragt nach dem allgemeinen Verhältnis, deshalb kann eine schlechte Woche sie vorübergehend verschieben, misst aber nicht in erster Linie das. Die umgekehrten Items (fünf negativ formulierte Aussagen) sind auch eine methodische Frage: Antwortstil und sprachliche Schwierigkeit können bei ihnen stärker hineinspielen, deshalb lohnt es sich, langsam auszufüllen und jedes Item einzeln zu lesen.
+
 Nicht erkennbar ist daraus, ob dein Selbstbild begründet oder aufgebläht ist, wie fest es ist und in welchem Bereich du viel weißt.
 
 ## Wie es funktioniert {d}
@@ -43,7 +47,7 @@ Die Wurzeln lassen sich aus den zehn Aussagen nicht ablesen. Es kann mehrere Weg
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-In der Tiefe steht oft das Bedürfnis nach Annahme und wertgeschätzter Gleichwertigkeit: die Erfahrung, dass du dir dein Dasein nicht verdienen musst. Wurde das nicht stabil genug erfüllt, muss man entweder ständig beweisen oder meidet die Situationen, in denen ein Mangel zutage treten könnte.
+[modell] In der Tiefe steht oft das Bedürfnis nach Annahme und wertgeschätzter Gleichwertigkeit: die Erfahrung, dass du dir dein Dasein nicht verdienen musst. Wurde das nicht stabil genug erfüllt, muss man entweder ständig beweisen oder meidet die Situationen, in denen ein Mangel zutage treten könnte.
 
 Eine Stimme des inneren Konflikts sagt: „Ich muss genügen“, die andere: „Ich werde ohnehin nie genug sein.“ Dazwischen kann auch eine dritte Stimme da sein: „Es wäre gut, endlich nicht mehr darauf zu achten.“
 
@@ -205,6 +209,14 @@ Sag auf ein Lob: „Danke.“ Mach es danach nicht klein und gib es nicht sofort
 Schreib nach einem Fehler drei Zeilen: was passiert ist, was ich gelernt habe, was der nächste Schritt ist. Das Wort „ich“ soll nur in der dritten vorkommen.
 
 *Pass auf:* Wenn dich Fehler ständig überfluten, lohnt es sich, mit jemandem zu sprechen.
+
+### 5. Grundlagen
+
+*Ziel:* die Grundbedingungen, die den Selbstwert stützen, in Ordnung halten. *Zeit:* zwei Wochen.
+
+Schau, wie Schlaf, Essen und Bewegung bei dir aussehen, und wähle eines, das du mit einem winzigen Schritt verbessern würdest (zum Beispiel an zwei Abenden eine Stunde früher ins Bett gehen). Hunger und Erschöpfung können die Selbstkritik verstärken, doch das ist ein Vorschlag, kein bewiesener Zusammenhang.
+
+*Vorsicht:* Wenn Schlaf oder Essen dauerhaft durcheinander sind, versuche nicht, es allein zu ordnen; sprich auch deine Hausärztin oder deinen Hausarzt darauf an.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

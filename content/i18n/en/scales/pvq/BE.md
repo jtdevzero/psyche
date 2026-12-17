@@ -23,11 +23,13 @@ What it does not see: what you are really like in your friends' eyes, how much t
 
 [modell] On the circle of values, benevolence stands on the self-transcendence side, as the neighbor of universalism. Opposite it lies self-enhancement: power and achievement. Where a lot of time and energy goes to one's own success, less is left for others, so the two directions often pull against each other, although they can fit within one life.
 
-[kutatás] On a Polish sample (N = 10,439), Cieciuch and Schwartz found that the circle of ten values can be confirmed, and that benevolence and universalism can swap places on the map, so the two neighbors stand close to each other. In the finer, 15-value breakdown, benevolence remained as a single value.
+[kutatás] On a Polish sample (N = 10,439), Cieciuch and Schwartz found that the circle of ten values can be confirmed, although in this sample benevolence and universalism swapped places on the map. In the finer analysis breaking the values into 15, universalism split into two parts (protecting the environment and societal concern), while benevolence remained a single value.
 
-[kutatás] Schwartz and colleagues' 2012 ten-country study proposed refining the theory: there benevolence can already be split into reliability and caring parts. Our two items do not separate these: one asks more about caring, the other about loyalty.
+[kutatás] Schwartz and colleagues' 2012 ten-country study proposed refining the theory: they distinguished 19 values instead of ten, and in this system benevolence splits into two parts, caring and dependability. Our two items do not separate these: one asks more about caring, the other about loyalty.
 
-[kutatás] According to three studies by Bardi and Schwartz, the relationship between values and behavior ranges between weak and moderate, and depends on the type of value. Someone who describes themselves as benevolent does not necessarily help in every situation.
+[kutatás] According to three studies by Bardi and Schwartz, the relationship between values and behavior depends on the type of value: stimulation and tradition showed up strongly in the matching behaviors, several other values moderately, benevolence only slightly. Someone who describes themselves as benevolent does not necessarily help in every situation.
+
+[modell] The ten values of the value circle follow each other in this order: self-direction, stimulation, hedonism, achievement, power, security, conformity, tradition, benevolence, universalism, and then self-direction again. Neighboring values are related, those on opposite sides may clash: benevolence and universalism (self-transcendence) stand opposite power and achievement (self-enhancement).
 
 ## Where it can come from {d}
 
@@ -37,7 +39,7 @@ Three possible explanations follow. None of them is proven for you, they can mix
 
 [modell] The second: need and role. If early on you had to look after a sibling, a parent or the mood in the house, helping may also have become fixed as a duty. The third: culture and community, where loyalty and mutual help are a basic expectation.
 
-[kutatás] Bojanowska and colleagues followed values in a Polish group in the first weeks of the pandemic (N = 215), and saw that the importance of caring and universalism grew. So values can shift in a crisis; they are not fixed traits.
+[kutatás] Bojanowska and colleagues followed values in a Polish group in the first weeks of the pandemic (N = 215), and saw that the importance of caring and universalism grew (in the period studied also that of self-direction, security, conformity and humility, while that of hedonism fell). So values can shift in a crisis; they are not fixed traits.
 
 ## Unmet needs and inner conflict
 
@@ -47,9 +49,7 @@ Inner tension can appear in two places: "I have to help" and "I'm tired," and "t
 
 ## How the voice sounds in the body and in language
 
-The voice of benevolence is mostly soft and attentive: "all right, we'll sort it out," "what do you need?", "don't worry." In the body, leaning forward while listening, quick responding, a calm, open position of the hands may go with it.
-
-With exhaustion the voice changes: "it's left to me again," "nobody asks how I am." Then a tightness in the chest or shoulder may signal that language and body too are asking for a boundary.
+[példa] The voice of benevolence is often soft and attentive: "all right, we'll sort it out," "what do you need?" With exhaustion the voice may change: "it's left to me again," "nobody asks how I am." It may be that then a tightness in the chest or shoulder also signals that the limit has been reached; this is individual, not general.
 
 ## Typical automatic thoughts
 
@@ -68,7 +68,7 @@ There is truth in these, but the thought becomes distorted where caring turns in
 
 One form of the maintaining loop: you give a lot, others settle into it, you become exhausted, and the request does not come because "you don't want to burden." The other: the lack of reciprocation hurts, but you do not say it, so anger can turn into quiet bitterness.
 
-[kutatás] On ESS data (nine waves), Nezlek found that benevolence is related to life satisfaction and happiness, while with universalism this was not so. This is cross-sectional, so it does not prove a cause.
+[kutatás] On ESS data (nine waves), Nezlek found that benevolence is positively related to life satisfaction and happiness, while universalism is negatively related. This is cross-sectional, so it does not prove a cause.
 
 ## Areas of life
 
@@ -78,11 +78,13 @@ One form of the maintaining loop: you give a lot, others settle into it, you bec
 
 **Work.** In helping professions the value is a treasure, but it carries a risk of burnout if there is no framework for it.
 
+**Friendship.** Here benevolence appears as loyalty and availability. It helps if the friendship is mutual: you can ask, and the other can give; if care flows from one side only for a long time, the relationship begins to wear down.
+
 **Health.** Someone who pays attention to others notices their own signals later: sleep, meals, medical checkups get left out.
 
 ## Strengths and blind spots
 
-*Strengths.* A reliable friend, an attentive listener, someone who is easy to reach out to. Communities often rest on them.
+*Strengths.* If benevolence is important to you, this can often show up as reliability, attentive listening and being easy to reach. Two items, however, do not establish that you really are like this.
 
 *Blind spots.* Helping can sometimes also be control: if you think you know what is good for the other, you pay less attention to what they ask for. The other blind spot is pushing your own needs into the background.
 
@@ -96,17 +98,21 @@ One form of the maintaining loop: you give a lot, others settle into it, you bec
 
 **Attachment anxiety.** The ecr.anx scale measures fear of being left alone, while benevolence measures the importance of caring. They can occur together, but they ask different questions.
 
+**Tradition and security.** Tradition is attachment to the customs of the community, security to stability; benevolence is directed at the well-being of the other person. The same decision (for example going home to the family) can arise from several values.
+
+**Empathy and helping behavior.** The value measures importance, empathy measures feeling with others, helping behavior measures the deed. These are different constructs (for example bf.A, ecr.anx), and their scores cannot be compared.
+
 **Score and character.** A high result does not imply selflessness, nor a low one coldness; only the order of importance is visible.
 
 ## Low, medium and high score {d}
 
 From the average of your two answers we subtract the average of your whole questionnaire. The edges of the bands were fixed by the interface.
 
-**Low (below −0.5).** Benevolence stands on a further-back level of your ranking. It may be that other values, for example independence or achievement, come first for you, or you handle closeness cautiously. It is worth looking at whom you would like to connect with more.
+**Low (below −0.5).** Benevolence carries less weight than your other values. It may be that other values, for example independence or achievement, come first for you, or you handle closeness cautiously. It is worth looking at whom you would like to connect with more.
 
 **Medium (between −0.5 and +0.5).** Here helping and loyalty carry about the weight of the other values, and situations sometimes amplify them, sometimes push them into the background.
 
-**High (above +0.5).** Benevolence stands in a prominent place. This is neither a virtue nor a burden: it is worth watching whether there is room for you in the caring too.
+**High (above +0.5).** Benevolence stands in a prominent place. It is worth watching whether there is room for you in the caring too.
 
 The question is not the name of the band, but whether the weight fits your life.
 
@@ -118,7 +124,7 @@ The three characters are invented figures, not real persons.
 
 Dóra fills in for others on every shift, and at home too she organizes everything. Her friends love her, but only two people celebrated her birthday with her. More and more often she feels she has been emptied out.
 
-[példa] Dóra's benevolence is high, but asking comes harder for her than giving. The exhaustion signals that the boundary is missing.
+[példa] Dóra's benevolence is high, but asking comes harder for her than giving. The exhaustion may signal that the boundary is missing.
 
 A female colleague asks her:
 
@@ -126,7 +132,7 @@ A female colleague asks her:
 > "I don't remember."
 > "What would you ask for if it were certain that nobody would get hurt?"
 
-Dóra asks for a free weekend for the coming week, and she gets it.
+Dóra asks for a free weekend, and she gets it.
 
 Notice: asking does not weaken caring, it sustains it over the longer term.
 
@@ -136,7 +142,7 @@ Notice: asking does not weaken caring, it sustains it over the longer term.
 
 Gábor says he is not the type who deals with other people's feelings. Yet he has known his friends for decades, and helps everyone move if needed. Friendship lives for him in deeds, not in conversations.
 
-[példa] Gábor's benevolence is medium in the score, but his deeds go deeper. The scale's two items ask about helping and loyalty, and he is strong in the latter.
+[példa] Gábor's benevolence is medium in the score, but his deeds do not show in the two items. The scale asks about helping and loyalty, and he is strong in the latter.
 
 His partner remarks:
 
@@ -216,10 +222,10 @@ Imagine your friend in your place in the same tight spot, and write down what yo
 
 ## When is it worth seeking help?
 
-That the well-being of others matters to you is not a problem. Talk to a professional if for months you have been tired or low from all the caregiving, if your stomach dreads saying no, or if intimidation or threats occur in your relationship. If the emotional burden becomes unbearable, the 116-123 (Hungary) Lelki Elsősegély Telefonszolgálat (Emotional First Aid Telephone Service) awaits your call; if there is danger to life, dial 112. If you are outside Hungary, call your local emergency number (112 in the EU). Your family doctor, a psychologist or a psychotherapist can also help.
+It is not a problem if the well-being of others matters to you. Talk to a professional if for months you have been tired or low from all the caregiving, if your stomach dreads saying no, or if intimidation or threats occur in your relationship. If the emotional burden becomes unbearable, the 116-123 (Hungary) Lelki Elsősegély Telefonszolgálat (Emotional First Aid Telephone Service) awaits your call; if there is danger to life, dial 112. If you are outside Hungary, call your local emergency number (112 in the EU). Your family doctor, a psychologist or a psychotherapist can also help.
 
 ## Literature and limits {d}
 
 [kutatás] The literature discussed: Cieciuch and Schwartz 2012, Bardi and Schwartz 2003, Boer and Fischer 2013, Nezlek 2023, Bojanowska and colleagues 2021; as a framework Schwartz and colleagues 2012.
 
-So what does the number know? Only this: by how much, on two adapted statements, you marked more or less than your own average. I did not find a Hungarian validation, we set the band boundaries, and no professional has seen the text. It shows importance, not virtue, and your future deeds do not follow from it.
+The number shows only this: by how much, on two adapted statements, you marked more or less than your own average. I did not find a Hungarian validation, we set the band boundaries, and no professional has seen the text. It shows importance, not virtue, and your future deeds do not follow from it.

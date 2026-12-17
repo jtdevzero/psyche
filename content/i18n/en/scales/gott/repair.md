@@ -61,11 +61,11 @@ Repair is hardest where there are many tangled topics (money, relatives, housewo
 
 **Partnership.** Repair has its most visible role here, but the habits are formed in everyday trifles.
 
-**Parent and child.** There is reconciliation here too, and taking the first step is the adult's job.
+**Parent and child.** There is reconciliation here too, and taking the first step is the adult's job. For example the morning after a shouting evening: "I was too loud yesterday, I'm sorry. We'll still talk about what was important." From this the child learns that after an argument you can return to each other.
 
-**Workplace.** After a delicate meeting, a short "are we okay?" plays a similar role.
+**Workplace.** After a delicate meeting, a short "are we okay?" plays a similar role. Among colleagues, a professional sentence ("You were right about this, I'll fix it") is often the most natural repair.
 
-**Friendship.** With friends repair often does not happen, so the relationship quietly fades.
+[magyarázat] **Friendship.** With friends, repair sometimes does not happen, so the relationship may quietly fade. A short message ("I was thinking about that conversation, I miss you") is often enough for a fresh start.
 
 ## Strengths and blind spots
 
@@ -73,7 +73,7 @@ Repair is hardest where there are many tangled topics (money, relatives, housewo
 
 *Blind spots of higher repair.* Quick reconciliation can cover up the real problem; if you are always the one who gives in, it may be not repair but adaptation.
 
-*Strengths of lower repair.* Persistence in your own position, slow, thorough processing.
+[magyarázat] *Strengths of lower repair.* Perhaps persistence in your own position or slower processing is also a strength, but the score does not show this.
 
 *Blind spots of lower repair.* Long-lasting sulking, an accumulation of unresolved arguments, misreading the other person's gestures.
 
@@ -124,6 +124,8 @@ After an argument Márk stays silent for days, because he feels that he should n
 > "Then I'll try to tell you now."
 
 Márk learns that he does not have to solve everything, it is enough if he says: "I'm still thinking, but I'm not angry."
+
+On the second day his girlfriend had already brought him a tea, but Márk pushed it aside without a word. Next time his girlfriend did not try. The price of a rejected repair is that the other person dares to approach less. Later Márk put it this way: "Thank you for the tea. I can't talk yet, but it felt good." This way the gesture was not lost, and the boundary stayed too.
 
 [kérdés] What would you say to break a silence after an argument?
 

@@ -45,9 +45,15 @@ Der typische Verlauf einer mangelnden Bewusstheit ist alltäglich. Etwas geschie
 
 [magyarázat] Dieses Muster deutet darauf hin, dass Aufmerksamkeit und Benennen zusammengehen können, aber die Untersuchung betrifft nur eine einzige Woche mit jungen Menschen und beweist nicht, dass mehr Aufmerksamkeit irgendetwas verändert. Als praktische Lehre bleibt höchstens, dass Aufmerksamkeit und Benennen einander wahrscheinlich helfen.
 
-Die andere Hälfte des Kreises ist die Abwehr. Wenn ein Gefühl unangenehm ist, rutscht die Aufmerksamkeit leicht weg. Das ist nicht immer eine bewusste Entscheidung: Viele Menschen haben sich einfach angewöhnt, es „nicht aufzunehmen“. Nach der Zusammenfassung von Chawla und Ostafin steht die Vermeidung innerer Erlebnisse (Erlebnisvermeidung) hinter mehreren psychischen Problemen, wobei die Definition des Begriffs noch geschärft werden muss. Vermeidung ist bequem, hat aber ihren Preis: Was keine Aufmerksamkeit bekommt, wird auch nicht gelöst und kehrt beim nächsten Mal unerwarteter zurück.
+Die andere Hälfte des Kreises ist die Abwehr. Ist ein Gefühl unangenehm, wandert die Aufmerksamkeit leicht weg. Das wird nicht immer von einer bewussten Entscheidung gesteuert: Viele Menschen haben sich einfach daran gewöhnt, „es nicht aufzunehmen“.
 
-Aldao und Kolleginnen und Kollegen (2010) sahen in der Zusammenfassung von 114 Studien, dass Grübeln am stärksten mit seelischen Symptomen zusammenhing, Neubewertung und Akzeptanz dagegen deutlich lockerer. Aufmerksamkeit allein heilt also nicht: Wer beim Blick auf sein Gefühl ständig grübelt, ist nicht „bewusst“, sondern festgefahren. Entscheidend ist die Haltung: Betrachtest du, oder versinkst du?
+[kutatás] Nach der Übersichtsarbeit von Chawla und Ostafin kommt die Vermeidung innerer Erlebnisse (Erlebnisvermeidung) bei mehreren psychischen Problemen als möglicher Faktor vor, auch wenn Definition und Messung des Begriffs noch verfeinert werden müssen.
+
+[magyarázat] Vermeidung ist bequem, kann aber ihren Preis haben: Was keine Aufmerksamkeit bekommt, löst sich nicht unbedingt, und beim nächsten Mal kann es unerwarteter zurückkehren.
+
+[kutatás] Aldao und Kollegen (2010) fanden anhand von 241 Effektstärken aus 114 Studien, dass Grübeln am stärksten mit psychischen Symptomen zusammenhing (große Effektstärke), Neubewertung und Akzeptanz dagegen in kleinem bis mittlerem Maß.
+
+[magyarázat] Aufmerksamkeit allein hilft also nicht unbedingt: Wer ständig grübelnd auf sein Gefühl schaut, ist nicht „bewusst“, sondern steckengeblieben. Entscheidend kann die Haltung sein: ob du beobachtest oder dich verlierst.
 
 ## Woher es kommen kann {d}
 
@@ -63,7 +69,9 @@ Woher deine Gewohnheit der Aufmerksamkeit stammt, lässt sich aus drei Sätzen n
 
 [magyarázat] Diese Studien beziehen sich auf Alexithymie, nicht ausdrücklich auf den DERS-Bewusstheits-Bereich, und sie handeln von Gruppendurchschnitten. Dass jemand seinen Gefühlen wenig Aufmerksamkeit schenkt, heißt nicht sicher, dass er misshandelt wurde; und wer so etwas erlebt hat, verliert nicht zwangsläufig die Aufmerksamkeit für Gefühle. Der vierte Weg: In der Vergangenheit ist nichts Besonderes, es gab nur eine lange, erschöpfende Zeit. Erschöpfung, Überlastung, Schlafmangel und anhaltende Angst verengen allesamt die Aufmerksamkeit, und das Erste, was wir dann weglassen, ist gerade die Beobachtung des eigenen Zustands.
 
-Nook und Kolleginnen und Kollegen zufolge verändert sich zwischen dem 6. und dem 25. Lebensjahr auch die Struktur der Gefühlskonzepte: Kinder denken zunächst vor allem auf der Achse gut–schlecht, später kommt die Achse der Erregung hinzu, und dabei vermittelt das wachsende Vokabular. Das handelt nicht direkt von Bewusstheit, zeigt aber, dass die Verfeinerung der Wahrnehmung erlernbar ist und sich mit dem Alter entwickelt.
+[kutatás] Nach Nook und Kollegen verändert sich zwischen dem 6. und 25. Lebensjahr auch die Struktur der Emotionskonzepte: Kinder denken zunächst vor allem auf der Achse gut–schlecht (positiv–negativ), später kommt die Achse der Lebhaftigkeit (Aktivierung) hinzu, und das wachsende Vokabular vermittelt dies.
+
+[magyarázat] Das betrifft die Struktur der Emotionskonzepte und sagt nichts direkt über Aufmerksamkeit oder Bewusstheit aus. Es deutet höchstens an, dass unsere Wörter auch unser Denken über Emotionen prägen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -99,7 +107,9 @@ Die Aufmerksamkeit setzt am ehesten aus, wenn mehreres zusammentrifft: Das Tempo
 
 **Überkompensation.** Du stellst dich darüber: Du bist diszipliniert, organisiert, hast immer alles unter Kontrolle. Gefühle dürfen nicht mitreden, deshalb schaust du auch nicht in ihre Richtung. Von außen wirkt das Bild solide, innen setzt sich die Anspannung im Körper fest, zum Beispiel als Kopfschmerzen, Magenbeschwerden oder Schlafstörungen.
 
-Butler und Kolleginnen und Kollegen ließen in zwei Studien einander unbekannte Frauenpaare über ein aufwühlendes Thema sprechen. Wo eine Seite das Zeigen ihrer Gefühle unterdrückte, verschlechterte sich die Kommunikation, auch der Blutdruck der Gesprächspartnerin stieg, und die vertraute Stimmung nahm ab. Gross und John fanden in fünf Studien, dass Menschen, die häufiger unterdrückten, weniger positive Gefühle erlebten und ihre Beziehungen weniger nah waren. Diese Studien messen nicht genau dasselbe wie mangelnde Bewusstheit, aber sie bestärken den Verdacht, dass das Unterdrücken eines Gefühls teurer ist, als es aussieht.
+[kutatás] In zwei Studien ließen Butler und Kollegen Paare einander unbekannter Frauen über ein aufwühlendes Thema sprechen. Wo eine Partnerin den Ausdruck ihrer Gefühle unterdrückte, verschlechterte sich die Kommunikation, der Blutdruck der Gesprächspartnerin stieg ebenfalls, und das Gefühl von Vertrautheit nahm ab. Gross und John fanden in fünf Studien, dass Menschen, die häufiger unterdrückten, weniger positive Emotionen erlebten und ausdrückten und über ein schlechteres soziales Funktionieren berichteten.
+
+[magyarázat] Diese messen nicht genau dasselbe wie fehlende Bewusstheit, bestärken aber den Verdacht, dass das Unterdrücken eines Gefühls seinen Preis haben kann.
 
 ## Lebensbereiche
 
@@ -109,9 +119,9 @@ Butler und Kolleginnen und Kollegen ließen in zwei Studien einander unbekannte 
 
 **Familie.** Über deine Kinder oder deine Eltern weißt du sehr viel, über dich selbst weniger. Als Elternteil ist es wichtig, die eigene Anspannung zu bemerken, weil das Kind auf deine Stimmung reagiert, nicht auf deine Worte.
 
-**Arbeit.** Mangelnde Bewusstheit ist hier in der Phase vor dem Burnout am gefährlichsten. Wer nicht merkt, dass seine Kraft schwindet, bekommt die Rechnung später, auf einmal.
+[magyarázat] **Arbeit.** Fehlende Bewusstheit kann hier in der Phase vor dem Burnout riskant sein. Wer nicht merkt, dass seine Kraft schwindet, kann erleben, dass die Erschöpfung später auf einmal kommt.
 
-**Gesundheit und Körper.** Körperliche Signale sind die ersten Träger emotionaler Signale. Wiederkehrende Kopfschmerzen, ein verspannter Nacken, Magenkrämpfe sind nicht immer emotional bedingt, deshalb darf die ärztliche Abklärung nicht entfallen. Wenn es aber keine körperliche Erklärung gibt, lohnt es sich zu schauen, was ihnen vorausging.
+**Gesundheit und Körper.** Körperliche Signale sind die ersten Träger emotionaler Signale. Wiederkehrende Kopfschmerzen, ein verspannter Nacken, Magenkrämpfe sind nicht immer emotional bedingt, deshalb darf die ärztliche Abklärung nicht entfallen. Gibt es aber keine körperliche Erklärung, lohnt es sich zu prüfen, was ihnen vorausging. Ist eine körperliche Beschwerde neu, verschlimmert sie sich, tritt sie auch nachts auf oder geht mit Brustschmerzen, Atemnot oder starkem Gewichtsverlust einher, führe sie nicht auf Gefühle zurück: Geh zum Arzt. Verwechsle einen niedrigen DERS-Bewusstheitswert nicht mit Alexithymie: Er bedeutet nicht zwingend Unempfindlichkeit für Körpersignale, und umgekehrt gilt das ebenso nicht.
 
 ## Stärken und blinde Flecken
 
@@ -172,7 +182,7 @@ Was sieht man daran? Die Aufmerksamkeit wurde nicht größer, sie bekam nur eine
 
 ### Tamás, 52 Jahre, Kleinunternehmer
 
-Tamás leitet eine Autowerkstatt. Seiner Ansicht nach sind Gefühle „Frauensache“, er sieht auf die Tatsachen. Seit drei Monaten schläft er jedoch schlecht, sein Magen schmerzt ständig, und mit seiner Frau streitet er oft. Sein Arzt hat ihn untersuchen lassen: Eine körperliche Ursache gibt es nicht.
+Tamás leitet eine Autowerkstatt. Seiner Ansicht nach lohnt es sich nicht, sich mit Gefühlen zu beschäftigen, nur mit Tatsachen. Diese Regel hat er irgendwo gelernt; seine Natur diktiert sie nicht. Seit drei Monaten schläft er jedoch schlecht, sein Magen schmerzt ständig, und mit seiner Frau streitet er oft. Sein Arzt hat ihn untersuchen lassen: Eine körperliche Ursache gibt es nicht.
 
 [példa] Tamás hat nicht das Gefühl, dass im Hintergrund Gefühle wären, doch sein Körper meldet sich. Die mangelnde Bewusstheit stammt hier aus der Regel „nur die Tatsachen zählen“.
 
@@ -200,7 +210,7 @@ Ihre Mutter fragte:
 > „Wann hast du dich zuletzt hingesetzt, ohne dass jemand etwas von dir wollte?“
 > „Ich weiß gar nicht … vielleicht nach der Geburt.“
 
-Ildikó vereinbarte mit ihrem Mann, einmal pro Woche anderthalb Stunden allein zu sein. Zuerst wusste sie damit nicht einmal etwas anzufangen. Dann stellte sich heraus, dass sie wütend war und schon lange müde.
+Ildikó vereinbarte mit ihrem Mann, einmal pro Woche anderthalb Stunden allein zu sein. Zuerst wusste sie damit nicht einmal etwas anzufangen. Dann stellte sich heraus, dass sie wütend war und schon lange müde. Wiederholt sich eine solche Erstarrung oder kommen anhaltende Niedergeschlagenheit oder Angst hinzu, lohnt sich ein Gespräch mit der Hausärztin oder dem Hausarzt; anderthalb Stunden pro Woche ersetzen keine Untersuchung.
 
 Was sieht man daran? Das Bemerken ist nicht immer angenehm, aber es eröffnet die Möglichkeit zur Veränderung.
 
@@ -229,6 +239,8 @@ Die vier Experimente ersetzen keine Behandlung. Wenn dich dabei Panik überkommt
 Setz dich einmal täglich für drei Minuten hin. Du gehst deinen Körper von den Füßen bis zum Kopf durch und merkst dir nur, wo du Anspannung, Wärme, Schwere oder nichts spürst. Du musst nichts deuten.
 
 *Achte darauf:* Wenn die Körperaufmerksamkeit beunruhigend oder beängstigend ist, kürze sie auf eine Minute, öffne die Augen oder wähle einen neutralen Punkt (Hand, Fuß).
+
+*Wenn die Körperwahrnehmung schwerfällt.* Fällt es dir schwer oder macht es dir Angst, auf deinen Körper zu achten (zum Beispiel wegen traumatischer oder dissoziativer Erfahrungen), erzwinge es nicht. Wähle einen äußeren Anker: Sieh dir drei Gegenstände im Raum an, höre auf drei Geräusche, spüre den Boden unter den Füßen oder halte einen kühlen Gegenstand in der Hand. Auch das ist Aufmerksamkeit, nur von außen beginnend. Wenn dich auch das aufwühlt, hör auf und sprich mit einer Fachperson.
 
 ### 2. Torwächter-Frage
 

@@ -43,6 +43,8 @@ Beide Richtungen halten sich gegenseitig aufrecht: Wer mit sich selbst streng is
 
 [magyarázat] Man muss keinen Missbrauch erlebt haben, damit sich das Schema entwickelt: Ein sehr strenges familiäres oder religiöses Umfeld, das auf Leistung oder moralischen Werten aufbaut, kann genügen. Seltener lässt sich dasselbe Muster auch durch das Zusammenspiel von Temperament und Umgebung erklären.
 
+[kutatás] Nach der Übersichtsarbeit von Pilkington und Kollegen (2021) auf Grundlage von 33 Studien zeigen Vernachlässigung und Missbrauch in der Kindheit kleine bis große Zusammenhänge mit Schemawerten im Erwachsenenalter. Das Abstract hebt für das strafende Schema keine gesonderten Daten hervor, und nur eine der Studien war längsschnittlich, daher beweist dieser Zusammenhang keine Ursache und auch nicht den Ursprung des Schemas.
+
 [magyarázat] Es ist wichtig, zwischen dem Fehler und der Person, die ihn gemacht hat, zu unterscheiden. Das Schema verschmilzt beides: Aus dem Fehler wird ein Urteil über den Menschen. Einer der ersten Schritte der Veränderung ist, beides auseinanderzuhalten: Ein Verhalten kann inakzeptabel sein, ohne dass du die Person ablehnst.
 
 Das Schema funktioniert oft so, dass das Umfeld die Strenge als Wert sieht: Ein konsequenter, gerechter Mensch erzeugt Respekt. Deshalb bedeutet Veränderung nicht, die Werte aufzugeben, sondern sie anders auszudrücken: derselbe Gerechtigkeitssinn, in dem Verständnis Platz hat und in dem neben der Konsequenz auch der Erhalt der Beziehung ein Ziel ist.
@@ -61,13 +63,13 @@ Der innere Konflikt besteht darin, dass die Strenge Schutz vor künftigen Fehler
 
 ## Wie die strafende Stimme sich im Körper anfühlt
 
-Die innere Anklage oder der Ärger zeigen sich im Körper als Anspannung: zusammengebissene Kiefer, eine kalte, steife Haltung, ein gerötetes Gesicht, schneller Herzschlag, Spannung im Bauch. Wenn sie gegen dich selbst gerichtet sind, können auch Müdigkeit, Niedergeschlagenheit, ein schwerer Brustkorb oder ein Abwenden vom eigenen Körper darauf hinweisen.
+[magyarázat] Die innere Anklage oder der Ärger zeigen sich im Körper als Anspannung: zusammengebissene Kiefer, eine kalte, steife Haltung, ein gerötetes Gesicht, schneller Herzschlag, Spannung im Bauch. Wenn sie gegen dich selbst gerichtet sind, können auch Müdigkeit, Niedergeschlagenheit, ein schwerer Brustkorb oder ein Abwenden vom eigenen Körper darauf hinweisen.
 
 Wenn diese Gefühle häufig und unerträglich sind oder du wegen deines Ärgers fürchtest, die Kontrolle zu verlieren, lohnt es sich, mit einer Fachperson zu sprechen.
 
 ## Die Schattierungen von Ärger und Strenge
 
-Bestrafungsneigung ist kein einzelnes Gefühl, sondern hat mehrere Schichten: an der Oberfläche der Ärger, darunter oft Enttäuschung, Schmerz oder Angst. Wer streng ist, fühlt sich selten ruhig: Strenge geht in der Regel mit Anspannung und Erschöpfung einher.
+[modell] Bestrafungsneigung ist kein einzelnes Gefühl, sondern hat mehrere Schichten: an der Oberfläche der Ärger, darunter oft Enttäuschung, Schmerz oder Angst. Wer streng ist, fühlt sich selten ruhig: Strenge geht in der Regel mit Anspannung und Erschöpfung einher.
 
 **Die Oberfläche des Ärgers.** Urteilende Sätze, kaltes Schweigen, eine scharfe Stimme, Vergeltungsgedanken. Das ist die sichtbare Schicht, und sie nimmt das Umfeld am meisten wahr.
 
@@ -77,15 +79,17 @@ Bestrafungsneigung ist kein einzelnes Gefühl, sondern hat mehrere Schichten: an
 
 **Die Schicht der Angst.** „Wenn ich nicht streng bin, kann es wieder passieren.“ Die Strenge ist eine Abwehr gegen künftige Verletzlichkeit.
 
-Wenn du auch die tieferen Schichten benennen kannst, lässt die Strenge oft nach, denn das Bedürfnis dahinter wird aussprechbar: „Ich war gekränkt“, „Ich hatte Angst“, „Mir hat Fürsorge gefehlt“. Dieses Aussprechen wirkt oft besser als Strafe.
+Wenn du auch die tieferen Schichten benennen kannst, lässt die Strenge oft nach, denn das Bedürfnis dahinter wird aussprechbar: „Ich war gekränkt“, „Ich hatte Angst“, „Mir hat Fürsorge gefehlt“.
+
+[magyarázat] Dieses Aussprechen hilft vielleicht mehr als Strafe, doch das wurde nicht gemessen: Es lässt sich ausprobieren, ist aber nicht bewiesen.
 
 ## Entschuldigung und Vergebung
 
-Das Schema macht sowohl das Entschuldigen als auch das Verzeihen schwer. Wer anderen gegenüber streng ist, ist es oft auch sich selbst gegenüber, und deshalb fällt es schwer, eigene Fehler zuzugeben: Eine Entschuldigung würde bedeuten, die eigene Strafe anzunehmen.
+[modell] Das Schema macht sowohl das Entschuldigen als auch das Verzeihen schwer. Wer anderen gegenüber streng ist, ist es oft auch sich selbst gegenüber, und deshalb fällt es schwer, eigene Fehler zuzugeben: Eine Entschuldigung würde bedeuten, die eigene Strafe anzunehmen.
 
 **Die Bestandteile einer Entschuldigung.** Das sachliche Eingestehen („das habe ich getan“), das Erkennen der Wirkung („das hat bei dir das ausgelöst“), das Übernehmen von Verantwortung (ohne Ausreden) und die Zusage von Wiedergutmachung oder Veränderung. Sie muss nicht von Selbstverachtung begleitet sein: Die Aussage „Ich bin ein schrecklicher Mensch“ lenkt die Aufmerksamkeit in Wirklichkeit auf die Person, die sich entschuldigt.
 
-**Vergebung ist nicht Vergessen.** Vergebung bedeutet, dass du auf Vergeltung verzichtest und entscheidest, wie du dich künftig dazu verhältst. Sie ist kein Pflichtgefühl, sondern ein Prozess, der Wochen oder Jahre dauern kann, und sie bedeutet weder Vertrauen noch die Fortsetzung der Beziehung.
+[magyarázat] **Vergebung ist nicht Vergessen.** Vergebung bedeutet, dass du auf Vergeltung verzichtest und entscheidest, wie du dich künftig dazu verhältst. Sie ist kein Pflichtgefühl, sondern ein Prozess, der Wochen oder Jahre dauern kann, und sie bedeutet weder Vertrauen noch die Fortsetzung der Beziehung.
 
 **Die Grenzen bleiben.** Wer verzeiht, kann weiterhin Grenzen ziehen: Er kann entscheiden, die andere Person nicht nahe heranzulassen oder Bedingungen zu stellen. Strenge und Grenze sind nicht dasselbe.
 
@@ -131,8 +135,6 @@ Der aufrechterhaltende Kreislauf: Kurzfristig gibt die Strenge Ordnung und ein G
 
 **Gesundheit.** Das Verweigern körperlicher oder seelischer Fürsorge („Ich habe es nicht verdient“), das Hinauszögern der Genesung, selbstschädigende Gewohnheiten aus Schuldgefühl.
 
-**Gesellschaftliche Ansichten.** Ein starkes Bedürfnis nach Bestrafung in öffentlichen Debatten. Das ist für sich genommen kein Schema, aber wenn das Urteilen auch die alltäglichen Beziehungen beherrscht, lohnt es sich, darauf zu achten.
-
 ## Stärken und blinde Flecken
 
 *Stärken.* Wer dieses Muster hat, besitzt typischerweise einen starken Gerechtigkeitssinn, ist konsequent und verantwortungsbewusst. Er oder sie bleibt den eigenen Werten treu und tritt für sie ein.
@@ -144,6 +146,10 @@ Eine hilfreiche Frage zur Unterscheidung: Dient deine Strenge dem Lernen nach ei
 ## Abgrenzung
 
 **Unerbittliche Standards.** Dort ist der Maßstab die Erwartung an Leistung; hier ist die Bestrafung nach einem Fehler die Hauptfrage. Beides tritt oft gemeinsam auf.
+
+**Strafender-Eltern-Modus und Schema Bestrafungsneigung.** Der Strafende Elternteil (smi.punitive) ist ein augenblicklicher innerer Zustand, in dem die innere Stimme urteilt; die Bestrafungsneigung (ysq.pu) ist eine länger anhaltende Überzeugung von der Notwendigkeit der Strafe und gilt auch für andere. Der Modus kann ein Ausdruck des Schemas sein, aber beides ist nicht dasselbe.
+
+**Bestrafungsneigung und Selbstaufopferung.** Selbstaufopferung (ysq.ss) heißt, die Bedürfnisse anderer voranzustellen; wenn du streng mit dir bist, kann sie sich auch in Opfern für den Komfort anderer zeigen, aber die beiden Schemata stellen unterschiedliche Fragen.
 
 **Fehlerhaftigkeit und Scham.** Bei der Scham ist die Grundüberzeugung, dass du selbst fehlerhaft bist; hier steht das mit dem Fehler verbundene Bedürfnis nach Bestrafung im Mittelpunkt.
 
@@ -158,6 +164,8 @@ Eine hilfreiche Frage zur Unterscheidung: Dient deine Strenge dem Lernen nach ei
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Das Ergebnis ist ein Durchschnitt zwischen 1 und 6, die Bereiche markieren das äußere Drittel der Skala (2,7 und 4,3). Das sind redaktionelle Vereinbarungen, keine veröffentlichten Grenzwerte.
+
+Neben dem Durchschnitt zeigt die Plattform als ergänzenden Indikator auch, wie viele deiner Antworten 5 oder 6 waren („überwiegend“ oder „völlig zutreffend“) und wie viel Prozent deiner Antworten das sind. Das ist weder ein Grenzwert noch ein diagnostisches Zeichen: Der Durchschnitt kann es verdecken, wenn einige Aussagen sehr, die übrigen kaum auf dich zutreffen, und der Anteil der 5–6-Antworten zeigt genau das. Beides misst du am besten an deinen eigenen früheren Werten.
 
 **Niedrig.** Du bist meist nachsichtig mit dir und anderen und siehst einen Fehler als Lernchance. Das heißt nicht, dass du keine Grenzen hast.
 
@@ -187,7 +195,7 @@ Der Forschung zufolge ist Selbstmitgefühl ein vielversprechender Weg, Selbstkri
 
 ## Fallbeispiele
 
-Tamás, Lilla und Gizella sind erfundene Figuren und beziehen sich auf keine reale Person. Sie zeigen ein Muster, deine Situation kann sich auch anders entwickeln.
+Tamás, Lilla, Gizella und Dóra sind erfundene Figuren und beziehen sich auf keine reale Person. Sie zeigen ein Muster, deine Situation kann sich auch anders entwickeln.
 
 ### Tamás, 44, Schichtleiter
 
@@ -243,7 +251,25 @@ Was lohnt sich zu beobachten? Hinter der Strenge standen auch Liebe und Angst. D
 
 [kérdés] Welche Botschaft möchtest du hinter deiner Strenge jemandem übermitteln, und wie würdest du sie ohne Strenge aussprechen?
 
-**Was zeigen die drei Geschichten zusammen?** Tamás reagiert auf Fehler mit Strenge, Lilla vermischt Vergebung mit Vertrauen, Gizella gibt die Strenge weiter. Bei allen dreien standen hinter der Strenge Werte und auch Angst, und bei allen dreien brachte die Veränderung nicht das Aufgeben des Gerechtigkeitssinns, sondern eine neue Form des Ausdrucks: ein abschließender Satz, eine getrennt betrachtete Frage, ein Brief.
+### Dóra, 19 Jahre, Studentin
+
+Dóra arbeitet in ihrem ersten Semester mit ihren Kommilitonen an einem gemeinsamen Projekt. Eine von ihnen vergisst, ihren Teil abzugeben, und Dóra spricht tagelang nicht mit ihr, dann fordert sie im Gruppenchat scharf Rechenschaft. Dabei grübelt sie auch über ihre eigenen kleineren Fehler stundenlang und sagt sich dann: „Das darf ich nicht ungestraft lassen.“
+
+[példa] Bei Dóra mischt sich die Strenge mit dem Bedürfnis, sich zu beweisen, und der Angst, dazuzugehören. In jungen Jahren ist das Fehlermachen noch neu, und Rückmeldungen wirken schärfer.
+
+Ihr Betreuer fragt:
+
+> „Was möchtest du, dass die Gruppe sagt, wenn du das nächste Mal etwas vergisst?“
+> „Dass es nicht schlimm ist.“
+> „Was würdest du dann heute deiner Kommilitonin sagen?“
+
+Dóra schreibt eine kurze Nachricht: „Bitte hol deinen Teil bis Freitag nach, und sag Bescheid, wenn du Hilfe brauchst.“ Ihre Kommilitonin bedankt sich noch am selben Tag.
+
+Die Strenge verschwand nicht, aber in einem Satz bekam auch das Verständnis Platz.
+
+[kérdés] Was würdest du heute dir selbst oder jemand anderem sagen, was du gern hören würdest, wenn du einen Fehler machtest?
+
+**Was zeigen die vier Geschichten zusammen?** Tamás reagiert auf Fehler mit Strenge, Lilla vermischt Vergebung mit Vertrauen, Gizella gibt die Strenge weiter, Dóra lernt früh, dass neben der Strenge auch Verständnis Platz hat. Bei allen standen hinter der Strenge Werte und Angst, und die Veränderung kam nicht vom Aufgeben des Gerechtigkeitssinns, sondern von einer neuen Form, ihn auszudrücken: ein abschließender Satz, eine getrennte Frage, ein Brief.
 
 ## Beispiele für Kommunikation
 

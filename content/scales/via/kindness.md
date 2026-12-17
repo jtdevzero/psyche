@@ -12,9 +12,9 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] A buszon feláll valaki, hogy leültessen egy idős nőt. A kollégád tegnap elmondta, hogy rossz napja van, te pedig ma csendben hoztál neki egy teát. Ilyen apróságokból áll a kedvesség, és sokszor észre sem vesszük, hogy mennyi energiánkba kerül.
+[példa] A buszon feláll valaki, hogy leültessen egy idős nőt. A kollégád tegnap elmondta, hogy rossz napja van, te pedig ma csendben hoztál neki egy teát. Ilyen apróságokból áll a kedvesség.
 
-[modell] Ebben a kérdőívben a kedvességet három mondat méri: jólesik-e segíteni, kedvesnek tartod-e magad az emberekkel, és észreveszed-e, mire van szüksége a másiknak. Mindegyik 1–5 pontot kap, így 3 és 15 közé esik az összeg. Megfordított mondat nincs. Az oldal a 24 erősséget az összegek szerint sorba állítja, és az első ötöt mutatja meg.
+[modell] Ebben a kérdőívben a kedvességet három mondat méri: jólesik-e segíteni, kedvesnek tartod-e magad az emberekkel, és feltűnik-e neked, ha a másiknak valami hiányzik. Mindegyik 1–5 pontot kap, így 3 és 15 közé esik az összeg. Megfordított mondat nincs. Az oldal a 24 erősséget az összegek alapján rangsorolja, és csak a legelső ötöt jeleníti meg.
 
 [magyarázat] A pontszám az önképedet mutatja, nem a tényleges viselkedésedet. Kedvesnek gondolni magad és kedvesen cselekedni nem mindig ugyanaz, és az is lehet, hogy másokkal kedvesebb vagy, mint magaddal.
 
@@ -24,9 +24,9 @@ updated: 2026-12-15
 
 A három állítás a segítés örömére, az emberekkel szembeni kedvességre és a mások igényei iránti figyelemre kérdez; a válasz a „nem” és a „nagyon” között ötfokú. A VIA-felosztás szerint a kedvesség az emberség erényéhez tartozik.
 
-Három mondat nem a VIA-IS, és egyenértékűséget nem állítok. Az eredeti, átdolgozott kérdőívet McGrath és Wallace (2021) kétféle felnőtt mintán próbálta ki, és általában rendben találta; erre a mi kivonatunk nem támaszkodhat. A magyar változatra vonatkozó vizsgálatot nem találtam.
+Három mondat nem a VIA-IS, és egyenértékűséget nem állítunk. Az eredeti, átdolgozott kérdőívet McGrath és Wallace (2021) kétféle felnőtt mintán próbálta ki, és általában rendben találta; erre a mi kivonatunk nem támaszkodhat. A magyar változatra vonatkozó vizsgálatot nem találtam.
 
-Két korlát fontos. Az első a társas kívánatosság: a kedvesség olyan jellemvonás, amelyet szívesen tulajdonítunk magunknak, ezért a legtöbb pontszám hajlamos felfelé csúszni. A második: a három állítás főleg a segítőkészséget és a figyelmet kérdezi, a kedvesség mélyebb formáit, például az önmagunkhoz való kedvességet nem. Az se derül ki, hogy a segítség kéri-e valaki, vagy te kínálod fel.
+Két korlát fontos. Az első a társas kívánatosság: a kedvesség olyan jellemvonás, amelyet szívesen tulajdonítunk magunknak, ezért a legtöbb pontszám hajlamos felfelé csúszni. A második: a három állítás főleg a segítőkészséget és a figyelmet kérdezi, a kedvesség mélyebb formáit, például az önmagunkhoz való kedvességet nem. Az sem derül ki, hogy valaki kéri a segítséget, vagy te kínálod fel.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,9 @@ Két korlát fontos. Az első a társas kívánatosság: a kedvesség olyan jell
 
 [kutatás] Aknin és mtsai (2013) 136 ország adatait elemezték, és azt találták, hogy a mások javára költött pénz a boldogság magasabb szintjével járt együtt gazdag és szegény országokban is. Kísérletekben (Kanada, Uganda, India) az is kiderült, hogy a korábbi segítő költés felidézése fokozta a boldogságot, és egy kanadai-dél-afrikai vizsgálatban a jótékony célra vásárlók pozitívabb érzelmekről számoltak be, mint akik magukra költöttek.
 
-[kutatás] Byrne és mtsai (2023) 30 vizsgálatot áttekintő munkájában a segítő beavatkozások 17 vizsgálatban jártak jó egészségi eredménnyel a segítőnél, 8-ban a kapott segítségnél. A beavatkozások között a legtöbb a kedvesség cselekedete volt (12 vizsgálat).
+[kutatás] Byrne és mtsai (2023) 30 vizsgálatot áttekintő munkájában a proszociális beavatkozások 17 vizsgálatban jártak jó egészségi eredménnyel a segítőnél, 8-ban a kapott segítségnél. A proszociális beavatkozások között a legtöbb a kedvesség cselekedete volt (12 vizsgálat).
+
+[magyarázat] A kedvesség többféle lehet: tett (segítség, szívesség), szó (elismerés, biztatás) és figyelem (feltűnik, ha a másiknak valamire szüksége van). A három tétel főleg a segítés örömét, a kedves önképet és a figyelmet fedi; a szóban megnyilvánuló kedvesség kimaradhat, ahogyan az is, aki tettben kedves, de nem tartja magát annak (lásd Tamás esetét). Ezért alacsony pontszám mellett is lehet jelen a kedvesség más formája.
 
 [magyarázat] Mindez csoportszintű eredmény; nem azt mondja, hogy minden segítés jólesik, vagy hogy aki sokat segít, az boldog. A kutatók maguk is jelzik, hogy további vizsgálatok kellenek.
 
@@ -42,13 +44,13 @@ Két korlát fontos. Az első a társas kívánatosság: a kedvesség olyan jell
 
 Az eredetről a pontszám semmit sem árul el, és több magyarázat is együtt állhat fenn.
 
-[modell] Az egyik a minta: ha otthon a gondoskodás természetes volt, és láthattad, hogyan segít egy felnőtt, könnyebb volt megtanulni. A másik a szerepek: akit gyerekként korán a testvére vagy beteg szülője mellé állítottak, az „kedvessé” válhatott, mert szükség volt rá, és ez nem mindig választás volt. A harmadik az alkat: vannak, akik érzékenyebben reagálnak másokra. A negyedik a közösség: egy szomszédság, egyház, egyesület, ahol a segítés elvárás és öröm is.
+[modell] Az első a minta: ha a családodban a gondoskodás természetes volt, és láthattad, hogyan segít egy felnőtt, könnyebb volt megtanulni. A másik a szerepek: akit gyerekként korán a testvére vagy beteg szülője mellé állítottak, az „kedvessé” válhatott, mert szükség volt rá, és ez nem mindig választás volt. A harmadik az alkat: vannak, akik érzékenyebben reagálnak másokra. A negyedik a közösség: egy szomszédság, egyház, egyesület, ahol a segítés elvárás és öröm is.
 
-[kutatás] Thielmann és mtsai (2020) 770 tanulmányt összegző metaanalízise szerint a személyiségjegyek és a mások javára hozott döntések kapcsolata csak mérsékelt volt (a korrelációk −0,18 és 0,26 között mozogtak), és helyzettől is függött, mennyire mutatkoztak meg.
+[kutatás] Thielmann és mtsai (2020) 770 tanulmányt összegző metaanalízise szerint a személyiségjegyek és a mások javára hozott döntések kapcsolata csak mérsékelt volt (a korrelációk értéke −0,18 és 0,26 közé esett), és helyzettől is függött, mennyire mutatkoztak meg.
 
 [magyarázat] Ezért a kedvességed pontszáma nem jósolja meg, hogy minden helyzetben segítesz. A közeg és a tét ugyanannyit számít, mint az alkat.
 
-[kutatás] Cebolla és mtsai (2025) 21 áttekintés összegzése szerint a kedvességet célzó beavatkozásokra a legjobb a bizonyíték az erősségek fejlesztésénél, vagyis nem csak adottság, gyakorolható is.
+[kutatás] Cebolla és mtsai (2025) szisztematikus áttekintése 21 randomizált vizsgálatot összegzett; a hála, a kedvesség, a humor, a remény és a perspektíva fejlesztésére irányuló beavatkozásoknál volt a legerősebb a bizonyíték, miközben az ilyen vizsgálatok száma még kevés. Ez azt támogatja, hogy a kedvesség nem csak adottság, gyakorolható is.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -80,7 +82,7 @@ Fenntartó kör: a segítség jólesik, a környezet számít rád, egyre többe
 
 **Család.** A gondoskodó szerep tartós teherré válhat, különösen betegápolásnál vagy a „jó gyerek” szerepben.
 
-**Munka.** Szociális és egészségügyi pályákon a kedvesség érték, de szakmai határok nélkül kiégést hozhat.
+**Munka.** Szociális és egészségügyi pályákon a kedvesség érték, de szakmai határok nélkül kiégéshez vezethet.
 
 ## Erősségek és vakfoltok
 
@@ -100,7 +102,7 @@ Fenntartó kör: a segítség jólesik, a környezet számít rád, egyre többe
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Sávokat az oldal nem hoz létre, a tartományokat itt én javaslom, hogy könnyebb legyen olvasni; forrás nem áll mögöttük.
+Sávokat az oldal nem hoz létre, a tartományokat itt mi javasoljuk, hogy könnyebb legyen olvasni; forrás nem áll mögöttük.
 
 **Alacsony (3–7).** Mostanában kevesebb a segítési kedved és a figyelmed másokra. Mögötte állhat fáradtság, óvatosság, vagy hogy máshol van a súlypontod.
 
@@ -135,7 +137,7 @@ Tamás pontszáma alacsony. Nem mutat érzelmet, de a szomszédok szerint ő az,
 
 [példa] Tamásnál a kedvesség tettekben él, szavakban nem; a három állítás ezt nem biztos, hogy megragadja.
 
-> „A kérdőív szerint nem vagy kedves.”
+> „A kérdőívben alacsony pontot kaptál.”
 > „Lehet, hogy nem. De a szomszédnak megcsináltam a kerítést.”
 > „Miért csináltad meg?”
 > „Mert láttam, hogy nem megy neki.”
@@ -204,10 +206,14 @@ Kérj meg valakit egy apróságra, és vedd észre, mit érzel.
 
 *Vigyázz:* ha a kérés nagyon félelmetes, kezdd kisebbel.
 
+## Mikor érdemes segítséget kérni?
+
+A kedvesség nem kötelesség, és nem baj, ha elfáradsz benne. Érdemes szakemberhez fordulni, ha már hetek óta kimerített a segítés, cinikusnak vagy üresnek érzed magad, nem tudsz nemet mondani, mert az bűntudatot vagy félelmet kelt, vagy úgy érzed, hogy mások rendszeresen kihasználnak. Ugyanez igaz, ha a kedvességed mögött inkább kényszert vagy félelmet érzel. Háziorvos vagy pszichológus segíthet átnézni, mi a teher és mi a választás. Ha összeroppansz, vagy önsértés gondolata foglalkoztat, a 116-123-on a Lelki Elsősegély Telefonszolgálat munkatársai fogadják a hívásodat; közvetlen veszélyben a 112 hívható.
+
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Háttérként Seligman és mtsai (2005) áttekintése és McGrath és Wallace (2021) VIA-vizsgálata szolgált. A segítő viselkedés jóllétre gyakorolt hatásáról Aknin és mtsai (2013) kísérletei és Byrne és mtsai (2023) áttekintése szól, a személyiség és a segítő viselkedés kapcsolatáról Thielmann és mtsai (2020) metaanalízise. Weziak-Bialowolska és mtsai (2021) két követéses vizsgálatban (1209 és 495 fő) azt találták, hogy a mások javát célzó beállítottság az idővel jobb jólléttel, alacsonyabb szorongással, depresszióval és magánnyal járt együtt; megfigyeléses adat, ok-okozatot nem bizonyít. A Cebolla és mtsai (2025) összegzés szerint a kedvességre irányuló beavatkozások az egyik legjobban alátámasztott terület.
+[kutatás] Háttérként Seligman és mtsai (2005) áttekintése és hat csoportos, véletlen besorolású internetes vizsgálata, valamint McGrath és Wallace (2021) VIA-vizsgálata szolgált. A segítő viselkedés jóllétre gyakorolt hatásáról Aknin és mtsai (2013) kísérletei és Byrne és mtsai (2023) áttekintése szól, a személyiség és a segítő viselkedés kapcsolatáról Thielmann és mtsai (2020) metaanalízise. Weziak-Bialowolska és mtsai (2021) két követéses kutatásában (1209, illetve 495 résztvevő) azt találták, hogy a mások javát célzó beállítottság az idővel jobb jólléttel, alacsonyabb szorongással, depresszióval és magánnyal járt együtt; megfigyeléses adat, ok-okozatot nem bizonyít. Cebolla és mtsai (2025) összegzése szerint a kedvesség a legjobban alátámasztott öt erősség egyike, a vizsgálatok száma azonban kevés.
 
 [magyarázat] Egyik forrás sem a három tételes helyi változatot vizsgálta.
 
-Ami kimarad: a pontszám önkép, amelyet a kívánatos válasz felé húz a társas kívánatosság; a fordítást nem ellenőrizték, a három tartományt kitaláltam, szakember nem olvasta. A kedvesség nem kötelesség és nem diagnózis. Ha a segítés kimerít, vagy úgy érzed, hogy mások kihasználnak, érdemes pszichológussal beszélni. Ha összeroppansz, a 116-123-as Lelki Elsősegély segít; ha közvetlen veszélyben vagy, hívd a 112-t.
+Ami kimarad: a pontszám önkép, amelyet a kívánatos válasz felé húz a társas kívánatosság; a fordítást nem ellenőrizték, a három tartományt mi állapítottuk meg, szakember nem olvasta. A kedvesség nem kötelesség és nem diagnózis. Hogy mikor fordulj szakemberhez, azt a „Mikor érdemes segítséget kérni?” szakasz tárgyalja.

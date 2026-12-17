@@ -29,6 +29,8 @@ The difficulty appears when the feeling itself is the point: in grief, in a conf
 
 [kutatás] In the questionnaire study by Gaggero and colleagues, difficulty perceiving bodily signals was linked more with identifying and describing feelings, and more weakly with externally oriented thinking.
 
+[kutatás] In a sample of 208 people, Brewer and colleagues (2016) found alexithymia to be linked also with weaker self-reported perception of non-emotional bodily signals (such as hunger or temperature); this concerns alexithymia as a whole, and I saw no separate data for EOT.
+
 [magyarázat] This suggests that the EOT is of a different kind than the other two subscales: it is less about perceiving inner signals and more about a style of attention and attitude.
 
 ## Where it may come from {d}
@@ -74,6 +76,8 @@ The EOT lives mainly in stress, under time pressure, in arguments, and in conver
 
 **Work.** Matter-of-fact, well organised, but the mood in the team can be overlooked.
 
+**Gender, age, setting.** [modell] The “we don't talk about feelings” pattern may be part of socialization in many places: in some families and communities boys or men are expected to show care in deeds, in others in words. These are generalizations, not rules, and they differ greatly between individuals; your score cannot tell where your own style comes from.
+
 **Parenthood.** The pattern shows in naming a child's emotions: if you teach the word, they will learn it too.
 
 **Friendship.** Shared activity (hiking, playing, working) is the natural form of friendship, but sometimes it is good to talk too.
@@ -103,6 +107,8 @@ The three bands for the eight-item total are only local help, with no cut-off ta
 **Medium total.** You switch flexibly between facts and feelings, depending on the situation. This is the most common range.
 
 **Higher total.** You attend more to facts, to what needs doing and to the outer world. This is a strength, especially when a task has to be solved, and it is a difficulty only if your relationships signal back a lack of the emotional side, or if you yourself feel your inner world is narrow. In that case it is worth widening the repertoire in small steps, with curiosity.
+
+[modell] It is worth reading EOT together with DIF (tas.DIF) and DDF (tas.DDF). A few possible profiles, not types: low DIF and high EOT: you identify your feelings well, yet attend more to facts; this is often a style, not a lack. High DIF and high EOT: identifying feelings is hard, and your attention also turns to the outer world; here feelings may recede because they lack names. Low EOT and high DIF or DDF: you are much occupied with your inner world, but struggle to find words or names; this can be exhausting. All three low: you tune in to your feelings easily and express them too. The sums are local bands and measure different questions, so no profile is a diagnosis.
 
 ## Cases
 

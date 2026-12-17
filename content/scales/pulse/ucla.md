@@ -5,7 +5,7 @@ instrument: pulse
 tier: C
 status: mintafejezet
 review: nincs
-sources: [hughes2004, boomsma2007, curtis2025, hawkley2010, cacioppo2010, holtlunstad2015, masi2011, deng2023]
+sources: [hughes2004, boomsma2007, curtis2025, hawkley2010, cacioppo2010, holtlunstad2015, masi2011, deng2023, feng2026]
 related: [ucla.total, pulse.who5, pulse.pss4, pulse.cbiP, pulse.sleep, bf.E, ecr.avd]
 updated: 2026-12-15
 ---
@@ -30,7 +30,7 @@ A skála a szubjektív magányt méri: azt az érzést, hogy kevesebb vagy gyeng
 
 [modell] A magányérzet jelzés, hasonlóan az éhséghez: azt mutatja, hogy a kapcsolódás szükséglete nem teljesül. Fenntartó kör lehet, hogy a magány miatt óvatosabb, bizalmatlanabb leszel, kevesebbet kezdeményezel, így még kevesebb kapcsolat jön létre.
 
-[kutatás] Hawkley és Cacioppo áttekintése szerint a magány a hosszabb távú következményekkel és mechanizmusokkal együtt vizsgálható, Cacioppo és munkatársai 229, 50–68 éves felnőttet öt évig követtek: a magányosság a későbbi depressziós tünetek változását jósolta, fordítva nem. Hughes és munkatársai szerint a tényleges társas elszigeteltség és a magányérzet összefügg, de csak mérsékelten, vagyis két külön dologról van szó.
+[kutatás] Hawkley és Cacioppo áttekintése szerint a magány a hosszabb távú következményekkel és mechanizmusokkal együtt vizsgálható, Cacioppo és munkatársai 229, 50–68 éves felnőttet öt évig követtek: a magányosság a későbbi depressziós tünetek változását jósolta, fordítva nem. Hughes és munkatársai szerint a tényleges társas elszigeteltség és a magányérzet összefügg, de a kapcsolat viszonylag szerény, vagyis két külön dologról van szó. Holt-Lunstad és munkatársai (2015) metaanalízise szerint a magányosság és a társas elszigeteltség egyaránt összefügg a korai halálozás nagyobb valószínűségével (a magányosságra a kontrollált vizsgálatokban OR = 1,26). Ez csoportszintű összefüggés, nem jóslat a saját életedre.
 
 ## Honnan alakulhat ki {d}
 
@@ -58,7 +58,7 @@ Az utolsó mondat rövid távon védelem, hosszabb távon azonban fenntartja a k
 
 A magányérzet jellemzően átmenetekkor erősödik: új hely, új munka, szakítás, szülés utáni időszak, gyász, hétvége vagy ünnep. A fenntartó körben a magány miatt kevesebbet írsz, kevesebbet hívsz, és a csend megerősíti a gondolatot, hogy nem számítasz.
 
-[kutatás] Masi és munkatársai a magányt csökkentő beavatkozások metaanalízisét végezték; ebből annyi vihető át ide, hogy a magány változtatható, nem fix tulajdonság.
+[kutatás] Masi és munkatársai (2011) a magányt csökkentő beavatkozások metaanalízisét végezték. A véletlen elosztásos vizsgálatok közül azok a beavatkozások voltak a legsikeresebbek, amelyek a rosszul alkalmazkodó társas gondolkodást célozták, vagyis azt, ahogyan a magányos ember a másokkal való helyzeteket értelmezi. Ebből annyi vihető át ide, hogy a magány változtatható, nem fix tulajdonság; ez nem jelent ígéretet az egyéni eredményre.
 
 ## Életterületek
 
@@ -70,19 +70,21 @@ A magányérzet jellemzően átmenetekkor erősödik: új hely, új munka, szak�
 
 **Idősebb kor.** A veszteségek és a mozgáskorlátozottság szűkíthetik a kört.
 
-**Alvás.** Idősebb felnőtteknél a magány és a rossz alvásminőség együtt jár (Deng és mtsai 2023, OR = 1,75), erről az alvás fejezetében is szó van.
+**Alvás.** Idősebb felnőtteknél a magány és a rossz alvásminőség együtt jár: Deng és mtsai (2023) metaanalízisében, amelybe hat vizsgálat került, a magányos idősebbeknek 1,75-szörös volt az esélye a rossz alvásminőségre (OR = 1,75). Erről az alvás fejezetében is szó van.
+
+**Online és digitális kapcsolattartás.** A képernyőn át tartott kapcsolat sokaknak valódi támaszt jelent, de nem mindegy, hogyan használod. Feng és munkatársai (2026) serdülők és fiatal felnőttek 59 vizsgálatát összegző metaanalízisében a problémás közösségimédia-használat mérsékelt, egyenletes összefüggést mutatott a magányérzettel (r = 0,29), a közösségi oldalakon töltött idő viszont csak kicsivel (r = 0,07). Ezek kapcsolatok, nem okok: a magányosabb ember is fordulhat többet a képernyő felé. Ha a digitális kapcsolat segít találkozót szervezni vagy egy távoli embert elérni, az hasznos; ha mindent helyettesít, érdemes megnézni, mit hiányolsz.
 
 ## Erősségek és vakfoltok
 
-*Erősség.* Aki tudja, hogy magányos, már megtette az első lépést: érzékeli, hogy kapcsolódásra vágyik. A havi mérés azt is megmutatja, ha egy jó időszak után a szám visszaesik, és nyoma marad, mi segített.
+[magyarázat] *Erősség.* Aki tudja, hogy magányos, már megtette az első lépést: érzékeli, hogy kapcsolódásra vágyik. A havi mérés azt is megmutatja, ha egy jó időszak után a szám visszaesik, és nyoma marad, mi segített.
 
-*Vakfolt.* Három kérdés nem mutatja a magány típusát (intim, baráti, közösségi), és aki szégyelli, az enyhébbre válaszolhat.
+[magyarázat] *Vakfolt.* Három kérdés nem mutatja a magány típusát (intim, baráti, közösségi), és aki szégyelli, az enyhébbre válaszolhat.
 
 ## Megkülönböztetés
 
 **Magány és egyedüllét.** Egyedül lenni választás is lehet, a magány viszont mindig hiányérzet.
 
-**Magány és társas szorongás.** Társas szorongásnál vágysz az emberekre, de félsz tőlük; magánynál a kapcsolat hiányát érzed.
+**Magány és társas szorongás.** Társas szorongásnál sokszor vágysz az emberekre, de félsz tőlük; magánynál a kapcsolat hiányát érzed.
 
 **Magány és lehangoltság.** A két állapot sokszor társul, és három kérdés nem tud köztük különbséget tenni.
 
@@ -97,6 +99,8 @@ A lenti szakaszok csak az eligazodást szolgálják; sem szakmai határ, sem mag
 **Közepes (5–6).** Néha megjelenik a hiány vagy a kimaradás érzése. Itt a változás iránya a fontos: egy rossz hónap még nem tartós állapot.
 
 **Magas (7–9).** A magányérzet gyakori. Ez nem betegség, de ha a következő hónapokban is magas marad, vagy lehangoltsággal jár, érdemes valakinek elmondani, és szakemberrel is beszélni.
+
+**A havi változás olvasása.** A 3–9-es skálán egyetlen válasz 1 pontot mozdít, ezért egy hónap egy pontos elmozdulása még lehet a hét vagy az alkalom hangulata. Fontosabb jel, ha az érték két-három egymást követő hónapon át ugyanabba az irányba mozdul, vagy ha egyik hónapról a másikra legalább 2–3 pontot változik. Ezt a saját méréseidből érdemes nézni, nem a mások számához hasonlítani. Ez helyi ökölszabály, nem publikált határ; a hónapok alakulása többet mond, mint egyetlen szám.
 
 ## Esetek
 
@@ -137,7 +141,7 @@ Nóra értéke 6, hetente tíz emberrel találkozik, mégis kimaradónak érzi m
 
 > „Hányan hívtak el az utóbbi időben?”
 > „Sokan. De én csak ott vagyok, nem tartozom oda.”
-> „Szóval a hiány nem a találkozásokból, a mélységből fakad?”
+> „Szóval a hiány nem a találkozások számából, hanem a kapcsolat mélységéből fakad?”
 > „Igen. Valakivel igazán beszélni.”
 
 Nóra egy emberrel hetente kétszer hosszabban beszél.
@@ -156,9 +160,9 @@ Nóra egy emberrel hetente kétszer hosszabban beszél.
 
 Négy apró lépés a kapcsolódás felé. Ha valamelyik mélyebb fájdalmat vagy önbántó gondolatot hoz felszínre, állj meg, és szólj valakinek.
 
-### 1. Egy üzenet naponta
+### 1. Egy rövid üzenet
 
-*Idő:* két hét. Küldj egyetlen rövid üzenetet valakinek, akit rég nem hallottál.
+*Idő:* két hét, hetente két-három alkalom. Alkalmanként küldj egyetlen rövid üzenetet valakinek, akit rég nem hallottál.
 
 ### 2. Az állandó hely
 

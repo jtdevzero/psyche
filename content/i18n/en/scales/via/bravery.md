@@ -19,6 +19,8 @@ You read three statements: "I stand up for what I believe in, even when it is un
 
 This short, in-house set of items does not claim to match the original, long questionnaire of the VIA-IS. The structure of the official instrument has been examined in large samples: in the data of 447,573 participants, Ng and colleagues (2017) found six virtues alongside a general positivity factor, in which bravery appeared as a separate dimension. McGrath (2014), however, pointed out that the six groups of virtues cannot be cleanly confirmed. I found no validation of the Hungarian text, and no fine-grained conclusions can be built on three items.
 
+In the VIA, the virtue of courage consists of four strengths (bravery, perseverance, honesty, zest). [modell] In everyday speech, physical, psychological and moral courage are often distinguished. The three items mainly ask about the social and moral side: standing up, persevering, speaking out. They say nothing about courage in physical danger.
+
 Nothing can be read off the number about what you would do in real danger, whether your stand was right, or where bravery ends and recklessness begins. It is neither a diagnosis nor a rating.
 
 ## How it works {d}
@@ -34,8 +36,6 @@ Nothing can be read off the number about what you would do in real danger, wheth
 The questionnaire does not shed light on where it comes from in your case, and several routes can exist at once.
 
 [modell] One: practice. Someone who took smaller risks and survived them may have learned that fear is bearable. Another: a role, for example the child who stood by a sibling or a friend. A third: following a model, if at home or at school you saw someone who stood up against an injustice. A fourth: honest words not having had consequences. The opposite is possible too: where speaking up was punished, bravery may show up differently, for example as quiet perseverance.
-
-[kutatás] According to a meta-analysis covering 92 samples (Roberts et al., 2006), social dominance on average strengthens most between the ages of twenty and forty. This is a group average; it says nothing about your own route, it only reminds you that traits can move.
 
 ## Unmet needs and inner conflict
 
@@ -185,9 +185,13 @@ Write down three moments from last month when you did something difficult, even 
 
 *Careful:* don't measure it against other people's.
 
+## When is it worth seeking help?
+
+Courage is not always safe. Do not stand up alone if the other person is abusive or threatening, if you depend on them financially or for housing, or if standing up would really endanger you. In such cases, first look for safety and support: a trusted person, a family doctor, a psychologist, a legal adviser. If fear paralyses your everyday life, or you suffer threats or abuse for standing up, look for a professional. If despair overwhelms you, the Lelki Elsősegély helpline (116-123) can be called around the clock; in immediate danger, call 112.
+
 ## Literature and limits {d}
 
-[kutatás] I built on four sources: two large-sample analyses of the VIA structure (McGrath, 2014; Ng et al., 2017), the review of moral courage (Sasse et al., 2022) and the meta-analysis of trait change (Roberts et al., 2006).
+[kutatás] This rests on three sources: two large-sample analyses of the VIA structure (McGrath, 2014; Ng et al., 2017) and the review of moral courage (Sasse et al., 2022).
 
 [magyarázat] There is a separate, extensive literature on measuring bravery; I have not worked it up here, and the local three items are only an approximation. The parts on the link between fear and standing up are largely at the level of [modell], without direct research confirmation. Moral stands can also have consequences for others, and not everyone will necessarily judge them to be good.
 

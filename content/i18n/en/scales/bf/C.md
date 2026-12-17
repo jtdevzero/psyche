@@ -25,9 +25,9 @@ The scale doesn't tell you how effective, skilled or successful you are. It does
 
 ## How it works {d}
 
-The core of conscientiousness is that your actions are guided by longer-term goals, not by the mood of the moment. A person with a high score more often postpones an immediate reward for a later result, and is happy to follow a rule. A person with a low score responds more flexibly to the moment.
+[modell] The core of conscientiousness is that your actions are guided by longer-term goals, not by the mood of the moment. A person with a high score more often postpones an immediate reward for a later result and is happier to follow a rule; a person with a low score responds more flexibly to the moment. This is the description of the Five Factor model, not a mechanism measured by the scale.
 
-This mechanism also works in habits: for someone conscientious, a daily routine, a list and a deadline usually take less effort, because they have become habit. The trait works partly on its own and partly depends on conscious self-control.
+[modell] It may work in habits too: for someone whose conscientiousness is high, a daily routine, a list and a deadline may usually take less effort, because they have become habit. So the trait may have an automatic part and a part that depends on conscious self-control, but the questionnaire does not measure their proportion.
 
 [példa] Two students are preparing for the same exam. One divides up the material three weeks ahead and learns a part every day. The other sits down to it in the last week and studies at night. Both pass, but the first is calmer, while the second sleeps less and gets tired faster.
 
@@ -53,7 +53,7 @@ The questionnaire cannot uncover the origin of the trait. What follows is only a
 
 ## Unmet needs and inner conflict
 
-Conscientiousness is linked to the need for control and predictability. With a high score, it is the need for things to be in their place and to be able to count on yourself. With a low score, it is the need for freedom and flexibility.
+[modell] The need for control and predictability may be linked to conscientiousness. With a high score, it is the need for things to be in their place and to be able to count on yourself. With a low score, the need for freedom and flexibility may come to the foreground.
 
 **With high conscientiousness** the need is often reassurance and accepting "good enough." If this is missing, perfectionism, overload and guilt about resting can appear.
 
@@ -95,11 +95,13 @@ Conscientiousness kicks in when a deadline, a responsibility, an expectation or 
 
 **Family.** Parents' regularity gives children security, but rigid rules can create tension. An environment that is too loose can cause uncertainty.
 
-**Work.** Conscientiousness is one of the stable predictors of job performance, and reliability is a value. Too much conscientiousness, however, can show up as overtime, difficulty delegating and perfectionism.
+**Work.** Reliability is a value in most workplaces. Too much conscientiousness, however, can show up as overtime, difficulty delegating and perfectionism. [modell] What consequences the same score has also depends on the environment: in a rigid, controlling setting regularity gives security but makes change harder; in a flexible, project-based setting a looser style can work well, while for someone with a high score unpredictability can be more of a burden. Regularity is not a moral measure: you are not a better person for keeping your calendar more precisely.
 
-**Learning.** For academic performance, conscientiousness is one of the strongest personality traits, and persistent work helps a lot.
+**Learning.** According to Poropat's (2009) summary, conscientiousness, together with agreeableness and openness, showed a significant relationship with academic performance. This is a group average; persistent work can help a lot in an individual situation too, but it is no guarantee.
 
 **Health.** The 2004 meta-analysis by Bogg and Roberts, based on 194 studies, found that conscientiousness-related traits were negatively related to all risky health behaviors (smoking, excessive alcohol consumption, risky driving, violence, drug use and others) and positively related to health-protective behaviors. The relationship is correlational: it doesn't mean the trait in itself offers protection.
+
+**Well-being.** [kutatás] Anglim and colleagues (2020) summarized from 462 studies (334,567 people in total) how the Five Factor model and HEXACO relate to subjective and psychological well-being. According to the result, neuroticism, extraversion and conscientiousness are the most important. [magyarázat] Conscientiousness thus goes on average with better well-being, but this is a correlational group relationship: regularity is neither a precondition nor a guarantee of well-being, and in your life the relationship may turn out differently.
 
 **Money and everyday life.** Order helps in handling bills, taxes and official matters, while a low score can be a challenge if these arrive scattered.
 
@@ -121,27 +123,25 @@ Conscientiousness kicks in when a deadline, a responsibility, an expectation or 
 
 **Neuroticism.** Neuroticism measures the frequency of negative emotions, and it can be high together with conscientiousness: in that case, anxiety drives the performance.
 
+[modell] **Combinations.** With high conscientiousness and high neuroticism, regularity is often also a defense against uncertainty: you check a lot, find it hard to let go, and it is the fear of mistakes that drives you, not the joy of the goal. With high conscientiousness and low openness, the tried-and-tested order is comfortable, but change or an unusual solution fits in less easily. With low conscientiousness and high openness, there are many ideas, but an external frame is needed for carrying them out. These are descriptive patterns, not types; the questionnaire does not show the cause of a combination, and you need to read the result for Neuroticism and for Openness separately.
+
 **Attention disorder.** Behind constant disorganization and procrastination there can also be adult attention disorder. The questionnaire doesn't decide this; if it has been present since childhood and causes problems in several areas of life, it is worth talking it over with a professional.
 
-**Depression.** A collapse of motivation and persistence can also occur in a depressive state. In the meta-analysis of Kotov and colleagues (2010), summarizing 175 studies, every depressive, anxiety and substance use group analyzed was associated with lower conscientiousness (mean d = -1.01). This is not a diagnostic tool, and it doesn't indicate the direction of causes either.
+**Depression.** A collapse of motivation and persistence can also occur in a depressive state. In the meta-analysis of Kotov and colleagues (2010), summarizing 175 studies, the depressive, anxiety and substance use groups analyzed were on average lower in conscientiousness (mean d = -1.01); the relationship was stronger in patient groups than in population samples. This is not a diagnostic tool, and it doesn't indicate the direction of causes either.
 
-**Stage of life.** With a small child or during an illness, lower organization is a realistic adaptation, not a change of trait.
-
-It is important that the score also reflects your life situation: if there is a lot of burden now or little sleep, regularity may temporarily get worse. That is why it is worth filling in the result again a few months later and comparing the two values.
+**Stage of life.** With a small child, in a new job, when moving or during an illness, lower organization is a realistic adaptation, not a change of trait. That is why what is interesting is not where you land on a single occasion, but how well your style fits your current tasks; it is worth filling in the result again a few months later and comparing the two values.
 
 ## Low, medium and high scores {d}
 
-The three bands (below 30, 31–42, above 43) are the platform's own; no published norm supports them.
+The platform marks five bands (22 or less, 23–30, 31–42, 43–50, 51 or more); these are local conventions arising from the range of the scale, and no published norm supports them. For the description, the two outer bands are combined with their neighbors.
 
-**Low (below 30).** A looser, more flexible style. You would rather follow the moment than the plan, and you find rules and routine harder to bear.
+**Low (30 or less; on the platform "very low" up to 22).** A looser, more flexible style. You would rather follow the moment than the plan, and you find rules and routine harder to bear.
 
 **Medium (31–42).** You have a system, yet you stay flexible. The situation determines when you plan and when you let things go.
 
-**High (above 43).** An organized, persistent, goal-oriented way of functioning. You generally see through what you start, and people can count on you.
+**High (43 or more; on the platform "very high" from 51).** An organized, persistent, goal-oriented way of functioning. You generally see through what you start, and people can count on you.
 
 Neither band is a verdict: look at whether your style suits your tasks and your relationships.
-
-It is worth measuring the score against your own stage of life as well. A new job, a small child or a move temporarily turns regularity upside down, and the score can fluctuate with it. So what is interesting is not where you land on a single occasion, but how well your style fits your current tasks, and what you can keep up with little energy.
 
 ## The six facets of conscientiousness
 
@@ -274,6 +274,10 @@ What is worth noticing? Instead of losing structure, Edit gradually learned to h
 [kérdés] When did you last let a period go by unplanned, and what did you feel?
 
 **What do the three stories show together?** Réka gained a spoken limit, Marci an external reminder, Edit slow freedom. All three solutions adjusted the environment and the habit to the trait, and none of them tried to swap out the trait.
+
+## External structure with a very low score
+
+[modell] If your score is very low and getting started has been hard for months, it is not a lack of willpower: an external structure can supply what the inner system doesn't. A shared plan can have three steps. First, break the largest open task down into steps that take ten minutes each. Second, tell a partner, a colleague or a friend which step you commit to by when, and ask them to simply check in at the agreed time. Third, at the end of the week look together at what got done and what got stuck; the sticking is information, not a verdict. If the plan doesn't work for weeks, or you suspect attention disorder, ask for a professional opinion as described in the "When is it worth seeking help?" section.
 
 ## Communication examples
 

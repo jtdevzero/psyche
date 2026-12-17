@@ -21,6 +21,8 @@ Das ursprüngliche Instrument entwickelten Symonds und Kollegen: Sie gingen von 
 
 Aus einem Gesamtwert fehlen drei Dinge: die Zeit (es geht nicht hervor, um wie viele Minuten es sich handelt), der Typ (lebenslang oder später aufgetreten) und die Ursache (körperlich, seelisch oder partnerschaftlich). Er ersetzt kein ärztliches oder sexualtherapeutisches Gespräch. Der ungarische Text ist unsere eigene Übersetzung; eine ungarische Validierung habe ich nicht gefunden, und wir haben ihn nicht Item für Item mit dem englischen Original verglichen. Der Fragebogen bezieht sich auf das Zusammensein mit einem Partner oder einer Partnerin, nicht auf Selbstbefriedigung.
 
+Der PEDT und die Ejakulationslatenzzeit (IELT, die Zeit von der Penetration bis zur Ejakulation) sind zwei verschiedene Dinge. Der Fragebogen fragt nicht nach Minuten, fachliche Definitionen nennen aber Zahlen: Nach dem internationalen Komitee sind bei der lebenslangen Form etwa eine Minute und bei der später erworbenen ungefähr drei Minuten oder weniger typisch (ISSM, 2014). In der Validierung der türkischen Übersetzung zeigten der PEDT und die per Stoppuhr oder Schätzung gemessene Zeit einen mäßigen Zusammenhang (rho = 0,44, bei 35 Männern); der Wert ersetzt also keine Zeitmessung, und die Zeit ersetzt nicht den Wert (Serefoglu et al., 2009). Auch ist nicht sicher, dass Minuten für dich zählen: In den Definitionen stehen der Kontrollverlust und die seelische Belastung ebenso.
+
 ## Wie es funktioniert {d}
 
 [modell] Die sexuelle Reaktion ist das Zusammenspiel zweier Systeme: Das eine beschleunigt, das andere bremst. Anspannung, Beobachten und leistungsbezogene Gedanken stören die Arbeit der Bremse oft. Wer sich den Kopf zerbricht, „wie halte ich jetzt durch“, achtet weniger auf die körperlichen Signale, gerade vor dem nächsten Schritt, und nimmt das Herannahen des Samenergusses spät wahr.
@@ -39,9 +41,11 @@ Was bei dir dahintersteht, decken fünf Fragen nicht auf. Mehrere Fäden können
 
 [modell] Der erste ist körperlich: die Empfindlichkeit des Nervensystems, hormonelle oder Schilddrüsenerkrankung, Prostataentzündung oder die Wirkung bestimmter Medikamente und Substanzen. Danach kann eine Ärztin oder ein Arzt fragen. Der zweite ist das Lernen: Wer in jungen Jahren gelernt hat, sexuelle Erregung schnell, heimlich und ängstlich zu erleben, an dessen Körper kann sich ein solches Tempo gewöhnt haben. Der dritte ist seelisch: Leistungsangst, Stress, niedergedrückte Stimmung, Spannung in der Beziehung. Der vierte ist partnerschaftlich: unausgesprochene Erwartungen, fehlende Gespräche, die Reaktion des Partners oder der Partnerin.
 
-[kutatás] In den zehn kontrollierten Studien, die Cooper und Kollegen durchgesehen haben (521 Teilnehmende), verlängerten einige der Verhaltenstechniken (Stopp-Start, Squeeze, Sensate Focus, Beckenbodenübungen) die Verzögerungszeit im Vergleich zur Warteliste tatsächlich, die Qualität der Belege war aber unsicher, und den psychotherapeutischen Ansatz untersuchte nur eine einzige Studie.
+[kutatás] Cooper und Kollegen sichteten zehn randomisierte Studien (521 Teilnehmende). Bei zwei der vier Wartelistenvergleiche verlängerten die Verhaltenstechniken (Squeeze, Stopp-Start, Sensate Focus) die Ejakulationslatenz um 7–9 Minuten; bei den anderen beiden (webbasierter Sensate Focus, Stimulationsgerät) gab es nach der Behandlung keinen Unterschied. Insgesamt waren die Belege begrenzt, das Verzerrungsrisiko unklar, und nur eine einzige Studie umfasste einen psychotherapeutischen Ansatz.
 
 [magyarázat] Verhaltensübungen können also helfen, und die Wirkung ist unterschiedlich. Es ist nicht sicher, dass die Schwierigkeit „im Kopf“ liegt, und auch nicht, dass sie ausschließlich körperlich ist. Eine anhaltende oder neu aufgetretene Beschwerde verdient eine ärztliche Abklärung und ein fachliches Gespräch.
+
+Es gibt auch medizinische Möglichkeiten. Nach der AUA/SMSNA-Leitlinie kommen psychologische, verhaltensbezogene und medikamentöse Ansätze in Frage, in den USA ist aber kein Medikament für den vorzeitigen Samenerguss zugelassen, die Anwendung erfolgt off-label (Shindel et al., 2022). Nach Cooper und Kollegen kann eine Verhaltenstechnik zusammen mit einem Medikament ein besseres Ergebnis geben als das Medikament allein, das war aber ein kleiner Unterschied von einer halben bis einer Minute. Was für dich in Frage kommt, bespricht man am besten mit einer Ärztin, einem Arzt oder einer Sexualtherapeutin, als eigene Entscheidung und in Kenntnis der Nebenwirkungen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -121,7 +125,7 @@ Neben dem Gesamtwert lohnt es sich, auch die einzelnen Items anzuschauen: Hinter
 
 ## Fallbeispiele
 
-Dávid, Tamás und Bálint sind erfundene Figuren, hinter denen keine reale Person steht. Ihre Lagen sind verschieden, dein Weg kann ein anderer sein.
+Dávid, Tamás, Bálint und Kristóf sind erfundene Figuren, hinter denen keine reale Person steht. Ihre Situationen sind verschieden; dein Weg kann anders sein.
 
 ### Dávid, 27, Informatiker
 
@@ -177,7 +181,25 @@ Was sieht man daran? Die Aufmerksamkeit verlagerte sich vom anderen auf die eige
 
 [kérdés] Was würdest du fühlen, wenn du einmal nicht messen müsstest, ob der andere zufrieden ist?
 
-**Zusammenfassung.** Dávid sprach es an, Tamás ließ sich untersuchen, Bálint nahm sich den Prüfungszwang ab: drei verschiedene Türen zum selben Ziel, dass das Thema kein Geheimnis bleibt.
+### Kristóf, 29 Jahre, Grafiker
+
+Kristóf lebt mit seinem Partner Máté zusammen. Sein PEDT-Wert ist hoch, aber seiner Ansicht nach liegt das Problem nicht in der Zeit, sondern darin, dass sich die Begegnungen „immer um den Höhepunkt drehen“. Máté sagt, es störe ihn nicht, aber Kristóf glaubt ihm nicht.
+
+[példa] Bei Kristóf passt die auf Partner und Penetration zugeschnittene Sprache der Skala nicht genau zu seiner Erfahrung, die Anspannung ist dennoch real. Die Sicht des Partners ist hier der Schlüssel: Der Satz „nicht die Zeit zählt“ braucht eine Entfaltung.
+
+Eines Abends formuliert Máté es so:
+
+> „Was mir guttut, ist, neben dir zu sein. Wann es endet, interessiert mich nicht.“
+> „Ich zähle trotzdem mit.“
+> „Dann zählen wir gemeinsam, was guttut, nicht die Zeit.“
+
+Sie machen eine Liste dessen, was beiden gefällt. Kristóf sagt, nach der Liste habe er weniger an die Uhr gedacht.
+
+Was ist zu sehen? Die Beruhigung des Partners reicht nicht immer: Der eigene Maßstab, Fragen zur ganzen Begegnung statt zur „Zeit“, kann helfen.
+
+[kérdés] Wenn dein Partner sagte, dass die Zeit nicht zählt, was würde das an deiner Aufmerksamkeit ändern?
+
+**Zusammenfassung.** Dávid sprach es an, Tamás ließ es untersuchen, Bálint legte den Prüfungsdruck ab und Kristóf formulierte den Maßstab gemeinsam mit seinem Partner neu: vier verschiedene Türen zum selben Ziel, damit das Thema kein Geheimnis bleibt.
 
 ## Beispiele für die Kommunikation
 
@@ -231,5 +253,7 @@ Wenn die Schwierigkeit seit Monaten besteht, plötzlich begann, mit Schmerz, Blu
 ## Literatur und Grenzen {d}
 
 [kutatás] Quellen: die Entwicklung und Validierung des Instruments (Symonds 2007, 2007b; Serefoglu 2009), die Definition (Serefoglu 2014), die Folgen (Rosen und Althof 2008), eine Übersicht über Behandlungsmöglichkeiten (Cooper 2015), der Zusammenhang zwischen sexuellem und allgemeinem Wohlbefinden (Vasconcelos 2024). Alle auf Gruppenebene.
+
+Ein großer Teil der Forschung befasst sich mit dem PEDT und dem vorzeitigen Samenerguss. Zum Zusammenhang von sexueller Gesundheit und Wohlbefinden fand eine Übersicht über 63 Studien (Vasconcelos et al., 2024), dass in fast allen Studien ein starker Zusammenhang zwischen positiven Indikatoren sexueller Gesundheit und geringerer Depression und Angst, höherer Lebensqualität und Lebenszufriedenheit bestand, auch in gleich- und gemischtgeschlechtlichen Paaren. Das ist ein Zusammenhang, keine Ursache.
 
 Ein Teil der zitierten Arbeiten entstand an klinischen oder freiwillig gemeldeten Stichproben, meist mit heterosexuellen Teilnehmenden in Mann-Frau-Beziehungen, sodass die Ergebnisse nicht unbedingt auch für dich gelten. Nach Cooper und Kollegen sind die Belege für Verhaltensmethoden von unsicherer Qualität. Der PEDT wurde ursprünglich für die Auswahl in klinischen Studien gemacht, nicht für individuelle Selbsterkenntnis. Der Text hier ist eine lokale Übersetzung; eine ungarische Validierung habe ich nicht gefunden, und die Auswertungsbereiche stammen aus der Stichprobe der Entwickler. Eine Fachperson hat ihn nicht lektoriert, und das Ergebnis ist keine Diagnose und kein Urteil.

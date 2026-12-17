@@ -19,6 +19,8 @@ Pragma consists of four items; you answer each from 1 to 5, the score is the ave
 
 [magyarázat] A replication from another country is encouraging, but it is not enough for use here. I have not found a Hungarian validation; what you see on this site is our own translation.
 
+According to the instructions, you think of your current, most recent or imagined relationship. The items of Pragma are in the past tense about choosing a partner ("was an important consideration"), so if you have no relationship at the moment, or your relationship did not begin with a deliberate choice, the answers fit less easily, and the score is harder to interpret. In that case it is better to think over the points of the items than to look at the number.
+
 With four questions, even a single answer shifts the result a lot, so don't read much into small differences. The scale does not judge whether you chose well, it does not reveal whether you listened to your heart or your head more, and it does not predict relationship satisfaction. Because of what the items are like, you can fill it in even if your relationship did not begin with a conscious "selection", but then the answers fit less easily. The bands are house conventions.
 
 ## How it works {d}
@@ -63,6 +65,8 @@ Behind Pragma there may be a need for predictability, security and responsibilit
 
 ## Life domains
 
+**Cultural frame.** The weight of practical considerations in choosing a partner may differ by culture, family and generation: in some places and times it is natural for the family to have a say, elsewhere this is felt as interference. Cho and Cross's Taiwanese data point this way; we found no Hungarian data among our sources. So do not hold your own score against an "average"; look at which consideration you chose freely and which you took over.
+
 **Partnership.** Clarifying shared goals can give a stable foundation. The question is whether there is room for the heart and for kindness as well.
 
 **Family.** For many people the family's opinion really is a consideration, and that is not a weakness. It becomes hard when the family's opinion overrides your own feelings.
@@ -93,17 +97,19 @@ Behind Pragma there may be a need for predictability, security and responsibilit
 
 The limits were set by the site; don't read them as a norm or a clinical threshold. The score is the 1–5 average of the four answers.
 
-**Very low or low (below 3).** You remember that you did not weigh up background, family and career beforehand. Feeling or chance led the way.
+**Very low (below 2).** You remember that you hardly weighed up background, family and career beforehand. Feeling or chance led the way.
+
+**Low (between 2 and 3).** A few practical considerations came up, but they were not what decided.
 
 **Medium (3–4).** Background and future were a consideration, but not the only one. In many longer relationships this is typical.
 
-**High or very high (above 4).** Practical fit counted for a lot in choosing your partner. That is not yet coldness or calculation; it is enough to check whether the emotional side gets room too.
+**Strong (4 or more).** Practical fit counted for a lot in choosing your partner. That is not yet coldness or calculation; it is enough to check whether the emotional side gets room too.
 
 None of the bands judges you.
 
 ## Cases
 
-Réka, Attila and Judit are not real people; they illustrate three imaginable life situations.
+Réka, Attila, Judit, Ákos and Márton are not real people; they illustrate four imaginable life situations.
 
 ### Réka, 33, lawyer
 
@@ -147,7 +153,20 @@ Judit writes down three things she knows about her feeling, and three from her s
 
 [kérdés] Which consideration would you carry over from your earlier relationship, and which would you leave behind?
 
-**What do Réka's, Attila's and Judit's cases bring out?** With Réka, the relationship between planning and honest approach; with Attila, the collision of list and feeling; with Judit, the caution carried over from her earlier marriage. Pragma is not an absence of emotion.
+### Ákos and Márton, 37 and 39, in a long-term relationship
+
+Ákos and Márton have lived together for eight years and would like to buy a flat. There is no question about their feelings; the conversation is about loan repayment, joint ownership and what happens if one of them gets a job abroad. To Ákos this seems cool; Márton thinks it is exactly what shows they are serious.
+
+[példa] Here the practical negotiation takes place in an already emotionally secure relationship, not at the beginning of choosing. The items of Pragma ask about the past, while the present conversation shows how the pragmatic outlook is used today.
+
+> "It's strange that we're talking about papers when we're doing this because of you."
+> "That's exactly why it's worth it: so that it doesn't become an argument later."
+
+They do not manage to settle everything at once: they postpone the question of the job abroad, because one of them does not yet have an answer.
+
+[kérdés] In which joint decision would it help to discuss the practical and the emotional side separately, but side by side?
+
+**What do the four cases bring out?** With Réka, the relationship between planning and honest approach; with Attila, the collision of list and feeling; with Judit, the caution carried over from her earlier marriage; with Ákos and Márton, practical negotiation within a lasting relationship. Pragma on its own says nothing about how strong your emotions are.
 
 ## Communication examples
 

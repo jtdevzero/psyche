@@ -5,7 +5,7 @@ instrument: iief
 tier: B
 status: mintafejezet
 review: nincs
-sources: [rosen1997, cappelleri1999, sexuality]
+sources: [rosen1997, cappelleri1999, sexuality, yafi2016]
 related: [iief.EF, iief.OF, iief.SD, iief.OS, ecr.avd, smi.demanding, ders.total]
 updated: 2026-12-15
 ---
@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Az este rendben lezajlott, mégis ott fekszel a sötétben, és azon gondolkodsz, valami hiányzott. Nem a másikkal van baj, nem is magaddal, inkább az volt a furcsa, hogy végig mintha „elvégezted volna”, ami következik. Másnap reggel pedig nem tudod megmondani, jó volt-e.
 
-[modell] A közösülési elégedettség skála három kérdést tartalmaz az elmúlt négy hétről: hányszor próbálkoztál közösüléssel, milyen gyakran volt kielégítő, és mennyire élvezted. Egyenként 0–5 pontot adnak, az összeg 0 és 15 közé esik. Fontos furcsaság, hogy az első kérdés az alkalmak számát, nem az elégedettséget méri.
+[modell] A közösülési elégedettség skála három kérdést tartalmaz az elmúlt négy hétről: hányszor próbálkoztál közösüléssel, milyen gyakran volt kielégítő, és mennyire élvezted. Egyenként 0–5 pontot adnak, az összeg 0 és 15 közé esik. Furcsa módon az első kérdés az alkalmak számát, nem az elégedettséget méri.
 
 [magyarázat] A terület tehát egyszerre mutatja a gyakoriságot és az élményt. Ha kevés volt az alkalom, az összeg alacsony lesz, akkor is, ha ami volt, nagyon jó volt.
 
@@ -24,17 +24,21 @@ updated: 2026-12-15
 
 Három tétel: a próbálkozások száma (0 = nem próbáltam, 5 = tizenegy vagy több alkalom), a kielégítő alkalmak gyakorisága és az élvezet mértéke (0 = nem volt közösülés, 5 = rendkívül élveztem). A közösülés itt behatolásos együttlétre vonatkozik. Más közelségformák, például a simogatás, az orális vagy a kézzel való kielégülés a kérdésekben nem szerepelnek, így azok élménye sem látszik a számban.
 
-Amit a skála nem tud: miért volt kevés vagy sok alkalom, milyen volt a kapcsolati háttér, és mit tartasz kielégítőnek. Aki nem volt együtt senkivel az elmúlt hónapban, az alacsony összeget kap, ami nem elégedetlenségről, hanem alkalom hiányáról szól. Cappelleri és mtsai (1999) az EF-pontszámot a közösülési elégedettség tételével vetették össze, amikor az ED fokozatait kialakították; ez jelzi, hogy az elégedettség önálló mérce, nem csak a működés tükre.
+Kinek szól? Az IIEF férfiaknak készült kérdőív, az erekciós zavar (ED) vizsgálatához és kezelésének követéséhez fejlesztették (Rosen és mtsai, 1997). Ezért a tételei párkapcsolati háttérrel, behatolásos együttlétre kérdeznek. Ha nem férfiként élsz, ha a szexuális élményed nem behatolásos, vagy jelenleg nincs partnered, a kérdőív szűk keretben látja az életedet: ilyenkor a pontszám nem elégedetlenséget, hanem a kérdések és a helyzeted eltérését mutatja. Ez nem hiba benned.
 
-A három sáv, amelyet a felület használ, helyi megegyezés. A magyar változat validációját nem találtam, és hivatalos eszközzel való azonosságot nem állítok.
+Amit a skála nem tud: miért volt kevés vagy sok alkalom, milyen volt a kapcsolati háttér, és mit tartasz kielégítőnek. Aki nem volt együtt senkivel az elmúlt hónapban, az alacsony összeget kap, ami nem elégedetlenségről, hanem alkalom hiányáról szól. Cappelleri és mtsai (1999) az ED súlyossági fokozatait úgy alakították ki, hogy az EF-pontszámot a közösülési elégedettség tételével vetették össze. Ez azt mutatja, hogy az elégedettség és az erekciós működés összefügg; azt viszont nem, hogy az elégedettség önálló mérce volna.
+
+Az egyes tételek 0 értéke mást jelent. Az első tételnél (próbálkozások) a 0 azt, hogy nem próbálkoztál. A másik kettőnél a 0 azt, hogy nem volt közösülés, amelyről véleményt mondhatnál, tehát az elégedettségről nincs információ. Ha mindhárom tétel 0, a kérdőív nem elégedetlenséget, hanem alkalom hiányát rögzíti.
+
+A felület az összeget öt sávba rendezi: a lehetséges maximum (15) 20, 40, 60 és 80 százalékánál húz határt, vagyis 0–2, 3–5, 6–8, 9–11 és 12–15 pont a felület sávja (Nagyon alacsony, Alacsony, Közepes, Jó, Magas). Ez helyi megegyezés, nem publikált határérték. A magyar változat validációját nem találtam, és hivatalos eszközzel való azonosságot nem állítok. A szexuális egészség tágabb értelmezéséhez a WHO fogalmi kerete adhat támpontot.
 
 ## Hogyan működik {d}
 
 [modell] Az elégedettség nem pusztán a testi működés eredménye. Befolyásolja, mit vártál, mihez hasonlítod, mennyire voltál jelen, mennyire érezted biztonságban magad, és érzett-e a másik is közelséget. Egy technikailag problémamentes alkalom is lehet üres, egy bizonytalan viszont meleg és kielégítő.
 
-Egyik gyakori kör: ha az együttlét kötelezettséggé vagy bizonyítássá válik, az öröm helyét a megfelelési figyelem veszi át. Ilyenkor a számlálás is bekapcsolhat: „mennyiszer, mennyi ideig, jó volt-e”. Ettől sem az élmény nem javul, sem a kapcsolat nem erősödik.
+[modell] Egy gyakori kör: ha az együttlét kötelezettséggé vagy bizonyítássá válik, az öröm helyét a megfelelési figyelem veszi át. Ilyenkor a számlálás is bekapcsolhat: „mennyiszer, mennyi ideig, jó volt-e”. Ettől sem az élmény nem javul, sem a kapcsolat nem erősödik.
 
-[kutatás] Rosen és munkatársai (1997) a közösülési elégedettséget az IIEF öt, főkomponens-elemzéssel kimutatott tényezőjének egyikeként írták le az erekciós funkció, az orgazmusfunkció, a vágy és az általános elégedettség mellett. A közlemény szerint mind az öt terület érzékeny volt a kezelés okozta változásokra a gyógyszerre reagáló csoportban, a nem reagálókban nem.
+[kutatás] Rosen és munkatársai (1997) a közösülési elégedettséget az IIEF öt, főkomponens-elemzéssel kimutatott tényezőjének egyikeként írták le az erekciós funkció, az orgazmusfunkció, a vágy és az általános elégedettség mellett. A közlemény szerint mind az öt terület érzékeny volt a kezelés okozta változásokra a kezelésre reagáló csoportban, a nem reagálókban nem.
 
 [magyarázat] Mindez arra utal, hogy az elégedettség mérhető és változékony, és részben a működés javulásával nő. Más tényezők, például a kapcsolat minősége ebből a közleményből nem derülnek ki.
 
@@ -43,6 +47,10 @@ Egyik gyakori kör: ha az együttlét kötelezettséggé vagy bizonyítássá v�
 A skála nem mondja meg, miért alacsony vagy magas az értéked. Több lehetőséget érdemes mérlegelni.
 
 [modell] A testi működés: ha az erekció vagy az orgazmus bizonytalan, az elégedettség is csökkenhet. Ez nem szükségszerű, hiszen sokan találnak más formában is örömöt.
+
+[kutatás] Az erekciós zavar többdimenziós jelenség: szervi, kapcsolati és lélektani tényezők egyaránt szerepet játszhatnak benne, és erős összefüggést mutat az anyagcsere-szindrómával és a szív-érrendszeri betegséggel (Yafi és mtsai, 2016). Gyógyszermellékhatás, alvás, alkohol vagy hormonális változás szintén befolyásolhatja a működést; ezek orvosi kivizsgálással tisztázhatók.
+
+[magyarázat] Ha a változás tartós, hirtelen jött, vagy más testi tünet (mellkasi nyomás, fáradékonyság, szomjúság) is társul hozzá, érdemes háziorvosnál vagy urológusnál kivizsgáltatni. A kérdőív erről nem tud semmit.
 
 [modell] A kapcsolati légkör: a bizalom, a kommunikáció, a megoldatlan sérelem vagy az, hogy mennyire merünk kérni és nemet mondani. Ugyanaz a testi működés más hangulatban egész más élményt ad.
 
@@ -62,11 +70,11 @@ A háttérben gyakran a kapcsolódás, az érzelmi biztonság és az öröm szü
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Az elégedettséget lerontja a sietség, a fáradtság, a megoldatlan vita, a tartós feszültség, az elvárások és az alkalmak ritkulása. Fenntartja a hallgatás, a kimondatlan elvárás, az összehasonlítás és az, hogy az „ez van” megnyugvás helyett lemondássá válik. Ha az alacsony elégedettség miatt kevesebb az alkalom, az még tovább csökkentheti a rutint és a bizalmat.
+[modell] Az elégedettséget lerontja a sietség, a fáradtság, a megoldatlan vita, a tartós feszültség, az elvárások és az alkalmak ritkulása. Fenntartja a hallgatás, a kimondatlan elvárás, az összehasonlítás és az, hogy az „ez van” megnyugvás helyett lemondássá válik. Ha az alacsony elégedettség miatt kevesebb az alkalom, az még tovább csökkentheti a rutint és a bizalmat.
 
 ## Életterületek
 
-**Párkapcsolat.** Az elégedettség közös tér; a két fél élménye eltérhet, és ez is rendben van, ha beszéltek róla.
+**Párkapcsolat.** Az elégedettség közös tér; a két fél élménye eltérhet, és ez is rendben van, ha beszéltek róla. Segíthet, ha nem a szexről általában, hanem egy konkrét, jó pillanatról beszélgettek, és nem közvetlenül az együttlét után. A nem szexuális intimitás (ölelés, közös idő, figyelem) sokaknál a szexuális elégedettség talaja is: ha ott hiány van, az gyakran itt is megjelenik.
 
 **Egyedüllét vagy új kapcsolat.** Ilyenkor kevés az alkalom, ezért a pontszám nem elégedetlenséget jelez.
 
@@ -88,15 +96,17 @@ Erősség lehet az, hogy fontos számodra az együttlét minősége, és hajland
 
 ## Alacsony, közepes és magas pontszám {d}
 
-**0–5.** Kevés vagy alig kielégítő alkalom. Ha nem is volt együttlét, ez az érték tájékoztat, de nem minősít. Ha volt, és elégedetlen vagy, érdemes megnézni, mi hiányzott.
+A felület öt sávot használ (a lehetséges 15 pont 20, 40, 60 és 80 százalékánál). A sávok helyi felosztások, nem publikált értékek.
 
-**6–10.** Vegyes élmény: egyes alkalmak jók, mások kevésbé. Segíthet észrevenni, mi különbözteti meg őket.
+**Nagyon alacsony (0–2) és Alacsony (3–5).** Kevés vagy alig kielégítő alkalom. Ha nem volt együttlét, ez az érték tájékoztat, de nem minősít. Ha volt, és elégedetlen vagy, érdemes megnézni, mi hiányzott. A három tételt külön is nézd meg: az alacsony szám jöhet az alkalmak ritkaságából, vagy az élmény gyengeségéből, és a kettő mást kíván.
 
-**11–15.** Gyakori és kielégítő együttlét. Ez nem kötelező cél; ha te másként élsz, ez is lehet teljes élet. A sávok helyi felosztások, nem publikált értékek.
+**Közepes (6–8).** Vegyes élmény: egyes alkalmak jók, mások kevésbé. Segíthet észrevenni, mi különbözteti meg őket.
+
+**Jó (9–11) és Magas (12–15).** Gyakori és kielégítő együttlét. Ez nem kötelező cél; ha te másként élsz, ez is lehet teljes élet.
 
 ## Esetek
 
-A három szereplő, Kristóf, Miklós és Ferenc, kitalált alak, és senki valóban létezőre nem utal.
+A három szereplő, Kristóf, Miklós és Gusztáv, kitalált alak, és senki valóban létezőre nem utal.
 
 ### Kristóf, 31 éves, grafikus
 
@@ -110,7 +120,7 @@ A párja megkérdezi:
 > „Nem tudom. Inkább csak megtörtént.”
 > „Én is így éreztem.”
 
-Úgy döntenek, hogy lassabban, kevesebb elvárással próbálkoznak.
+Úgy döntenek, hogy lassabban, kevesebb elvárással próbálkoznak. Kristóf a következő héten fel is jegyzi, mi esett jól, és ez többet mond neki a számnál.
 
 [kérdés] Mi tenné a következő alkalmat „megtörténtből” megélt élménnyé?
 
@@ -126,13 +136,13 @@ A felesége így fogalmaz:
 > „Én is, csak az időm kevés.”
 > „Akkor a ritka időt tegyük jobbá.”
 
-Elkezdik előre tervezni a közös időt.
+Elkezdik előre tervezni a közös időt. Miklós észreveszi, hogy az összeg csak az alkalmak számát mutatta alacsonynak, az élvezetre adott válasza közepes volt.
 
 [kérdés] Mit tennél, ha a ritka alkalmat kellene különlegessé tenned?
 
-### Ferenc, 66 éves, nyugdíjas
+### Gusztáv, 66 éves, nyugdíjas
 
-Ferenc műtét után más formában keresi az együttlétet. A közösülés ritka, mégis közelebb érzi magát a feleségéhez.
+Gusztáv műtét után más formában keresi az együttlétet. A közösülés ritka, mégis közelebb érzi magát a feleségéhez. A kérdőív alacsony összeget adna neki, mert csak behatolásos együttlétre kérdez.
 
 [példa] Az elégedettség más módon is épülhet, mint a hagyományos közösülés útján.
 
@@ -192,6 +202,6 @@ Ha az elégedetlenség hosszabb ideje tart, ha fájdalommal jár, ha a másik ny
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: az IIEF kidolgozása és tényezői (Rosen 1997), az EF-terület fokozatai és a közösülési elégedettség tétele (Cappelleri 1999).
+[kutatás] Alapok: az IIEF kidolgozása és tényezői (Rosen 1997), az EF-terület fokozatai és a közösülési elégedettség tétele (Cappelleri 1999), az erekciós zavar szervi és kapcsolati háttere (Yafi 2016). A WHO szexuális egészségről szóló fogalmi kerete a skála szélesebb értelmezéséhez ad támpontot.
 
 A két közlemény klinikai, gyógyszeres vizsgálatokra épül. A helyi három tétel nem validált fordítás, és az alkalmak számát is tartalmazza, ezért az összeg nem tiszta elégedettségmérő.

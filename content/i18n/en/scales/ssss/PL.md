@@ -19,6 +19,8 @@ The interface version consists of 27 adjectives of the Sexual Self-Schema Scale 
 
 An important note on translation: in Hungarian the word "meleg" has two meanings, the temperature sense and the emotional one (in English "warm"), and it can also refer to sexual orientation. In the scale we mean emotional warmth. If this made you unsure, a small distortion of the score is possible on the first item. The translation has not been checked item by item, and I found no Hungarian validation.
 
+This questionnaire is the scale meant for men, yet anyone can fill it in. If you are a woman or non-binary, your score can be interpreted according to words worked out on male samples, not according to norms worked out for your own sex: that is why it is worth measuring yourself against your own words and not against an average. The scale developed for women has a different structure, and the shared scale for men and women was described by Hill (2007).
+
 The original questionnaire was developed by Andersen, Cyranowski and Espindle with men, and they identified three dimensions: passionate-loving, powerful-aggressive and open-liberal characteristics (Andersen and colleagues, 1999). The interface names the other two groups "powerful-independent" and "open-direct," so the labels do not necessarily match the original. The scale does not measure desire, functioning, pleasure or behaviour, says nothing about your sexual orientation, and does not diagnose. The name "passionate-loving" does not mean "passionate sex": it refers to the loving, tender side.
 
 ## How it works {d}
@@ -83,6 +85,12 @@ The limits of the four ranges (19, 32, 49) came from proportions of the possible
 **Medium (33–49).** The passionate-loving traits are present too, but they don't dominate. In this band the most interesting thing is the proportion in which the three dimensions stand.
 
 **Strong (50 or more).** Tenderness, romance and passion strongly characterise your self-image. This does not automatically mean that your relationships are good, and it does not replace your partner's needs either.
+
+## Low score and asexuality
+
+A low score is not a lack and not a symptom.
+
+[magyarázat] For asexual, gray-asexual people or people who feel little sexual desire, the words that describe a sexual self-image can also be further away, because the role of a sexual being is less important in their identity. They can still have deep, tender relationships, they just put them differently. It doesn't need to be "fixed", and the questionnaire is not meant for that. If this is your situation, tender words can also refer to friendships, other elements of a partnership, or your relationship with yourself.
 
 ## Cases
 

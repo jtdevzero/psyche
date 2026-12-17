@@ -27,7 +27,7 @@ The line between the bands (between 7 and 8, and between 10 and 11) was not draw
 
 The loop begins with the prediction. When you are upset, your attention narrows, and the present feeling seems to fill the whole future. The “bad right now” quickly turns into “it will always be bad.” This belief then influences what you try. If you are sure it won't pass, why would you start anything? The decision is not conscious, rather the step doesn't happen: you don't call your friend, you don't set out for a walk, you don't get started on the task.
 
-The next stage is narrowing. The most common, familiar responses are rumination (you think over and over why things are the way they are), avoidance (you rather get distracted) and waiting (you sit it out). Of these, rumination is the one most recognizable in the word “wallowing”: the thought goes round in circles, the mood doesn't change, and yet there is the impression that you are working on something.
+[modell] The next stage is narrowing. The most common, familiar responses are rumination (you go over and over why things are as they are), avoidance (you distract yourself) and waiting (you sit it out). Of these, rumination is the one most recognisable in the word "wallowing": the thought goes round, the mood does not change, yet there is still the impression that you are working on something.
 
 The third element of the loop is feedback. If the tension nevertheless fades (and time most often makes it fade), we rarely count this in the loop, because it wasn't our “merit.” This way the belief “nothing helps” filters out the evidence.
 
@@ -107,7 +107,7 @@ The belief kicks in most when the tension comes suddenly or lasts: after a confl
 
 **Friendship.** Talking with friends is accessible, among most strategies, to most people, if the belief “there's no point telling” doesn't stand in the way.
 
-**Health.** During sleep disorders, pain or illness, the feeling of helplessness rests on real factors. In such cases, separating “I am who I am” from “the steps available” matters most.
+**Health.** During sleep problems, pain or illness, the feeling of helplessness rests on real factors. What helps then is looking separately at what truly cannot be changed because of the illness and what you can change with one small step.
 
 ## Strengths and blind spots
 
@@ -115,7 +115,7 @@ The belief kicks in most when the tension comes suddenly or lasts: after a confl
 
 *Blind spots of a high score.* The prediction takes away the desire to try, so you rarely give it a chance to be refuted. Asking for help is hard, ruminating and avoiding are easier. Exhaustion is quiet, and the environment notices nothing for a long time.
 
-*Strengths of a low score.* You believe that tension is manageable, so you try sooner, ask for help, and the risk is smaller that rumination takes over.
+*Strengths of a low score.* [magyarázat] If you believe tension can be managed, you may try sooner and ask for help, so rumination grows less. This is one possible explanation, not a measured link.
 
 *Blind spots of a low score.* If your confidence doesn't rest on experience, in a sudden, lasting situation (grief, illness) the belief can collapse quickly. A low score can also mean that you ward off the thought that it is hard.
 
@@ -129,7 +129,7 @@ The belief kicks in most when the tension comes suddenly or lasts: after a confl
 
 **Reappraisal and suppression.** According to Gross's 2002 review, the effects of the two strategies differ: reappraisal acts earlier, suppression on the outward signs. This doesn't mean that one is always better than the other.
 
-**Flexibility and rigidity.** According to Bonanno and Burton (2013), the “fallacy of uniform efficacy” is thinking that a strategy is always good or always bad. In their view important elements are sensitivity to context, the availability of a variety of strategies, and responsiveness to feedback.
+**Flexibility and rigidity.** According to Bonanno and Burton (2013), the "fallacy of uniform efficacy" is regarding a strategy as always good or always bad. They consider important the sensitivity to context, the availability of many strategies and responsiveness to feedback. [kutatás] In three experiments by Sheppes et al. (2011), people in low-intensity negative situations preferred reappraisal, and in high-intensity ones distraction. Matthews et al. (2021), reviewing 219 studies, found eighteen factors that influence whether someone regulates their emotion and how; and according to Aldao and Nolen-Hoeksema (2013), people spontaneously use several strategies even in response to a single emotional situation.
 
 **Realistic and distorted prediction.** If you really are in a long, serious situation (for example grief), “I'll stay like this for a long time” may be accurate. Examining the distortion doesn't mean denying the real difficulty.
 
@@ -142,6 +142,8 @@ We look at the average of the three answers, a number between 1 and 5. The band 
 **Medium (8–10).** There are situations in which you see being upset as hopeless, and there are ones in which you don't. It is worth noticing which situation triggers which belief, and what the difference between them is.
 
 **High (11–15).** When upset, you often or almost always believe that it will be lasting and that there are few ways to manage it. This is not a verdict, and it doesn't necessarily reflect your actual possibilities. If the hopelessness has lasted for months or limits your everyday life, it is worth talking to a professional.
+
+The same total can arise in several ways. A 9, for example, can be 3+3+3 (you find all three statements moderately true), but it can also be 1+3+5 or 2+2+5: then one thought (for instance "all I can do is wallow in it") pulls the total up and the other two hardly do. It is worth noticing which statement carries the score, because the next step can be tailored to that belief.
 
 Neither band is a verdict. Everything depends on the relationship between your belief and your experience: can you run small experiments and observe what comes of them?
 

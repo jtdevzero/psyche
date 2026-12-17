@@ -41,6 +41,7 @@ function bkCard50(dev,share){
  <h3>Tartós tárhely</h3>
  <p id="bkPersist" role="status">Állapot ellenőrzése…</p><p id="bkQuota"></p>
  <div class="tools"><button type="button" id="bkAsk" hidden>Tartós tárhely kérése</button>${share?'<button type="button" id="bkShare">Mentés megosztása</button>':''}</div>
+ <div id="bkMail"></div>
  ${share?'<p id="bkShareMsg" role="status"></p><p><small>A megosztott fájl titkosítatlan. Jelszavas változathoz használd a titkosított mentést.</small></p>':''}`
 }
 export async function mountBackupSafety(ctx,el){
@@ -55,6 +56,7 @@ export async function mountBackupSafety(ctx,el){
   q('#bkQuota').textContent=usageText(s.est)
   q('#bkAsk').hidden=!(s.supported&&!s.persisted&&typeof navigator.storage.persist==='function')
  }
+ (globalThis.psycheUse?.mountMail?Promise.resolve():import('./use-mail.mjs')).then(()=>globalThis.psycheUse.mountMail({el:q('#bkMail'),state:ctx.state,kind:'backup'})).catch(()=>{})
  paint()
  q('#bkAsk').onclick=async()=>{
   const b=q('#bkAsk');b.disabled=true

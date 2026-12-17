@@ -41,7 +41,7 @@ Woher es bei dir stammt, lässt sich aus den Aussagen nicht ablesen; das Folgend
 
 [modell] Eine ist das bewertende Umfeld: Wenn über Sexualität vor allem in beurteilenden Sätzen, Witzen oder Vergleichen gesprochen wurde, lernt man leichter, den eigenen Körper und das eigene Verhalten aus der Sicht anderer zu betrachten. Eine andere ist das idealisierte Bild aus den Medien, der Pornografie oder dem sozialen Raum, an dem man sich misst.
 
-[magyarázat] Die dritte ist eine frühere peinliche oder verletzende Erfahrung: Nach einer Zurückweisung, einer spöttischen Bemerkung oder einem Misserfolg kann die Aufmerksamkeit abwehrend kontrollierend werden. Die vierte ist die persönliche Empfindlichkeit: Wer ohnehin ängstlicher gegenüber Beurteilung ist, neigt auch in einer sexuellen Situation eher zur Selbstbeobachtung.
+[modell] Die dritte ist eine frühere peinliche oder verletzende Erfahrung: Nach einer Zurückweisung, einer spöttischen Bemerkung oder einem Misserfolg kann die Aufmerksamkeit schützend kontrollierend werden. Dazu können auch sexuelle Erfahrungen mit Zwang, Druck oder Gewalt gehören: Steht eine solche Erinnerung im Hintergrund, ist das kein „Leistungsproblem“ und nicht deine Schuld. Eine traumasensible Fachperson kann helfen, versuche es nicht allein zu verarbeiten; in einer Krise ist die ungarische Telefonseelsorge Lelki Elsősegély unter 116-123 erreichbar, bei unmittelbarer Gefahr die 112. Die vierte ist die persönliche Empfindlichkeit: Wer ohnehin ängstlicher gegenüber Bewertung ist, neigt auch in sexuellen Situationen eher zur Selbstbeobachtung.
 
 [kutatás] Nach der Zusammenfassung von Woertman und van den Brink von 2012 ist die Aufmerksamkeit auf sich selbst einer der Schlüssel zum Zusammenhang zwischen Körperbild und Sexualität. Daraus folgt nicht, dass deine Sorge ihren Ursprung im Körperbild hat.
 
@@ -114,7 +114,7 @@ Kein Bereich stellt eine Rangordnung auf.
 
 ## Fallbeispiele
 
-Vera, Bálint und Edit sind erfundene Figuren.
+Vera, Bálint, Edit und Dani sind erfundene Figuren.
 
 ### Vera, 27, Grafikerin
 
@@ -163,7 +163,20 @@ Was lohnt sich zu beobachten? Der körperliche und der psychische Teil haben gem
 
 [kérdés] Was würdest du deiner Freundin sagen, wenn sie dir dasselbe erzählte?
 
-**Die drei Geschichten zusammen:** Vera hat ihre Sorge ausgesprochen, Bálint hat den Leistungsrahmen gelöst, Edit hat sowohl die körperliche als auch die innere Schicht angegangen. Keiner von ihnen hörte an einem Tag auf, sich zu sorgen, aber sie gingen anders damit um.
+### Dani, 29, Grafiker
+
+Dani ist ein Mann und lebt mit einem Mann zusammen. Er beobachtet ständig, wie „männlich genug“ oder „gut genug“ er in den Augen seines Partners ist, und was ihn antreibt, ist nicht Leistung, sondern der Wunsch, auch im Freundeskreis einem vorgestellten Bild zu entsprechen. Er hat das Gefühl, dass auch andere in seinem Umfeld ihn so ansehen.
+
+[példa] Bei Dani geht es bei der Angst vor Bewertung nicht um die Leistung beim Sex, sondern um das Beobachten, das auch aus einer Minderheitenposition stammt. Sein Monitoring-Wert kann auch deshalb erhöht sein, weil er im Vergleich mit anderen Akzeptanz sucht.
+
+> „Als wäre immer ein äußeres Auge da.“
+> „Ich sehe nicht, was du fürchtest, dass ich sehe.“
+
+In den folgenden Wochen versucht Dani zu bemerken, wann das äußere Auge auftaucht, und liest seinem Partner einmal aus seinem Tagebuch vor. Es verschwindet nicht, aber er kann es nun benennen.
+
+[kérdés] Mit wessen Augen betrachtest du dich, wenn du dich beobachtest: mit denen deines Partners oder mit denen eines vorgestellten Publikums?
+
+**Die vier Geschichten zusammen:** Vera hat ihre Sorge ausgesprochen, Bálint hat den Leistungsrahmen gelöst, Edit hat sowohl die körperliche als auch die innere Schicht angegangen, und Dani hat das benannte „äußere Auge“ ins Gespräch gebracht. Keiner von ihnen hörte an einem Tag auf, sich zu sorgen, aber sie gingen anders damit um.
 
 ## Kommunikationsbeispiele
 

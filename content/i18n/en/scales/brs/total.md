@@ -25,6 +25,8 @@ The scale does not show what resources you rely on, or how hard the event you we
 
 The BRS uses the narrowest understanding of resilience: the return after stress. This is different from what Bonanno (2004) describes: for him resilience is not recovery but maintaining stable functioning during a stressful event, a separate trajectory from slow recovery.
 
+[modell] Trajectories after a loss are often described with four illustrative patterns (the BRS touches only the speed of the return). In the *resilient* trajectory functioning is hardly disturbed. In the *recovering* trajectory functioning worsens for a while and then returns gradually. In the *chronic* trajectory the difficulty remains for months or years. In the *delayed* trajectory the burden appears only later. This is an illustrative model, not a classification: your own path may combine several patterns. The abstract of Bonanno's 2004 review records that resilience is a trajectory distinct from recovery and that resilience can develop along several routes; the detailed description of the four patterns is in the full text of the article, and the abstract does not confirm it here.
+
 [kutatás] According to Bonanno's review, resilience after loss or potential trauma is more common than the literature long assumed, and it can develop along several, sometimes unexpected routes. Aburn and colleagues (2016), on the basis of a review of a hundred empirical articles, concluded that the concept of resilience has no universally accepted definition.
 
 [magyarázat] That is why the BRS only shows how you see your own bouncing back.
@@ -49,7 +51,7 @@ Why you get back on your feet faster or more slowly cannot be seen from six sent
 
 ## Unmet needs and inner conflict
 
-Behind bouncing back there are the needs for safety and connection. Someone who recovers slowly often lacks rest, support or permission to feel bad. Someone who recovers very quickly sometimes lacks acknowledgment that it was hard along the way. The inner conflict goes, with a low score: "I shouldn't still be feeling this bad", with a high one: "I don't want to lose time on grieving".
+[modell] Behind bouncing back there are the needs for safety and connection. Someone who recovers slowly often lacks rest, support or permission to feel bad. Someone who recovers very quickly sometimes lacks acknowledgment that it was hard along the way. The inner conflict goes, with a low score: "I shouldn't still be feeling this bad", with a high one: "I don't want to lose time on grieving".
 
 ## Typical automatic thoughts
 
@@ -102,6 +104,8 @@ The content of the scale is activated when an unexpected loss, a failure at work
 **Emotional numbness.** If you are "fine" quickly but feel nothing, that is not the same as bouncing back.
 
 **Optimism and self-efficacy.** Kunzler and colleagues (2018), in a German population sample (n = 1128), found that higher perceived stress and lower optimism and self-efficacy predicted a lower BRS score. The BRS measures bouncing back, not these resources.
+
+**Grief and resilience.** After a loss, quickly getting back on your feet is neither a flaw nor a virtue, and grief is not a competition. Some people return quickly to their usual functioning, and this can be healthy (according to Bonanno 2004, such resistance after loss is more common than previously thought). In others the pain comes up later, unexpectedly, as Zoltán's case shows. The BRS measures the speed of return, not the depth or absence of grief. If weeks or months after a loss it is impossible to work, sleep or eat, or if grief becomes suffocating, seek professional help.
 
 **Neuroticism.** The emotional instability dimension of the Big Five (bf.N) can partly overlap with the BRS, but it asks a different question.
 

@@ -10,7 +10,7 @@
  "header.statusText": "Modellbasierte Kurzversion · kein offizieller Itemsatz · die lokale Übersetzung ist nicht validiert",
  "header.eyebrow": "IPIP-basierte Version mit 60 Items · nach der Struktur der 30 Facetten des NEO-PI-R (Johnson, 2014)",
  "header.title": "Dein <em style=\"color:#60a5fa\">OCEAN-Profil</em>",
- "header.lead": "Das Big-Five-Modell ist das Ergebnis eines 60 Jahre alten Konsenses darüber, dass sich Persönlichkeitsmerkmale systematisch entlang von 5 Grunddimensionen beschreiben lassen. Es ist das am besten validierte, kulturübergreifende Persönlichkeitsmodell der Psychologie.",
+ "header.lead": "Das Big-Five-Modell beruht auf jahrzehntelanger Forschung, nach der sich Persönlichkeitsmerkmale systematisch entlang von 5 Grunddimensionen beschreiben lassen. Es ist eines der am häufigsten erforschten Persönlichkeitsmodelle; diese kurze, lokal übersetzte Version ist jedoch nicht validiert.",
  "header.intro": "<p><strong>So füllst du aus:</strong> Du liest 60 Aussagen. Bewerte jede auf einer Skala von 1–5 danach, wie sehr sie auf dich zutrifft. Antworte nicht für dein \"Idealbild\", sondern dafür, wie du aktuell tatsächlich bist.</p><p>1 = trifft überhaupt nicht zu · 2 = eher nicht · 3 = neutral · 4 = eher ja · 5 = trifft völlig zu. Einige Items werden umgekehrt gewertet (das übernimmt das System).</p>",
  "sections.0.title": "Teil I — Neurotizismus (emotionale Stabilität)",
  "sections.0.desc": "Anxiety · Anger · Depression · Self-Consciousness · Immoderation · Vulnerability. Niedriger Wert = stabil; hoher Wert = reaktiv.",

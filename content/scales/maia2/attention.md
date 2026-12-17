@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 A hét tétel nem azt méri, hogy mennyire érzed a testedet, hanem azt, hogy képes vagy-e a figyelmet a testen tartani, ott fenntartani és onnan elkalandozás után visszahozni. Egyik tétel sincs megfordítva.
 
-[kutatás] A hét tétel a kérdőív legnagyobb alskáláját alkotja, a megerősített nyolctényezős szerkezet részeként (Mehling és mtsai, 2018). A tételek az önbeszámolóra épülnek; Garfinkel és munkatársai kimutatták, hogy az önbeszámolt tudatosság és az objektíven mért pontosság nem esik egybe (Garfinkel és mtsai, 2015). A magyar fordítás validációját nem találtam.
+[kutatás] A hét tétel a kérdőív legnagyobb alskáláját alkotja, a megerősített nyolctényezős szerkezet részeként (Mehling és mtsai, 2018). A tételek az önbeszámolóra épülnek; Garfinkel és munkatársai kimutatták, hogy az önbeszámolt tudatosság és az objektíven mért pontosság nem esik egybe (Garfinkel és mtsai, 2015). A magyar fordítás validációját nem ismerjük.
 
 A szám ezért nem bizonyítja, hogy jól figyelsz, csak azt, hogy szerinted menni szokott. Nem mér figyelemzavart, koncentrációs problémát vagy meditációs jártasságot. A magas pontszám meditációs gyakorlat nélkül is előfordulhat, az alacsony pedig nem jelent „rossz” figyelmet, csak a testre irányulót.
 
@@ -30,15 +30,15 @@ A szám ezért nem bizonyítja, hogy jól figyelsz, csak azt, hogy szerinted men
 
 A figyelem szabályozása több részből áll: kiválasztod a célt (légzés, talp, kéz), fenntartod, észreveszed az elkalandozást, és kedvesen visszahozod. A gyakorlat nagy része az utolsó két lépés, vagyis az elkalandozás észrevétele és a visszatérés.
 
-[kutatás] Mrazek és munkatársai randomizált kísérletében a rövid mindfulness-tréning javította a munkamemóriát és csökkentette az elkalandozást (Mrazek és mtsai, 2013). Haase és munkatársai 20 órás, mindfulness-alapú tréninget kapó katonai csoportban csökkent jobb oldali anterior insula- és cingularis aktiválást találtak egy kellemetlen légzési terhelés alatt (Haase és mtsai, 2016).
+[kutatás] Mrazek és munkatársai randomizált kísérletében a rövid mindfulness-tréning javította a munkamemóriát és csökkentette az elkalandozást (Mrazek és mtsai, 2013). Haase és munkatársai 20 órás, mindfulness-alapú tréninget kapó katonai (tengerészgyalogos) csoportban csökkent jobb oldali anterior insula- és cingularis aktiválást találtak egy kellemetlen légzési terhelés alatt (online 2014-ben, nyomtatásban 2016-ban jelent meg; Haase és mtsai, 2016).
 
 [magyarázat] Ezek arra utalnak, hogy a figyelem gyakorlása hatással lehet a kellemetlen belső ingerek feldolgozására. Kontrollcsoportos vizsgálatok, de speciális mintán vagy feladaton, ezért nem mondják meg, hogy a te hétköznapjaidban mennyit javulna.
 
 ## Honnan alakulhat ki {d}
 
-A figyelem szabályozása nem veleszületett képesség, de a hajlamok különbözők. Több útvonal is létezik.
+A figyelem szabályozása nem pusztán veleszületett képesség, de a hajlamok különbözők. Több útvonal is létezik.
 
-[magyarázat] A rendszeres gyakorlás (légzés, jóga, tai-chi, meditáció, éneklés, hangszer) javíthatja. A környezet is számít: ha a gyerekkorban a figyelmet gyakran kellett kifelé fordítani (hangulatok, veszély), a befelé figyelés ritkábban fejlődött. Az alvás, a stressz és a képernyőhasználat átmenetileg ront. A temperamentum is szerepet játszik: egyesek természetesen nyugodtabban rögzítik a figyelmet.
+[magyarázat] A rendszeres gyakorlás (légzés, jóga, tai-chi, meditáció, éneklés, hangszer) javíthatja. A környezet is számít: előfordulhat, hogy ha a gyerekkorban a figyelmet gyakran kellett kifelé fordítani (hangulatok, veszély), a befelé figyelés ritkábban fejlődött. Ez lehetséges magyarázat, nem a te történeted. Az alvás, a stressz és a képernyőhasználat átmenetileg ront. A temperamentum is szerepet játszik: egyesek természetesen nyugodtabban rögzítik a figyelmet.
 
 [kutatás] A konszenzusos jelentés szerint a figyelmi folyamatok az interocepció külön szintjén vizsgálandók (Khalsa és mtsai, 2018). Hogy nálad mi vezetett ide, ebből nem derül ki.
 
@@ -60,7 +60,7 @@ Zajos környezet, értesítések, hosszú ülés, fáradtság, vita. Fenntartó 
 
 ## Életterületek
 
-**Munka.** A rövid testi horgonyok (talp, légzés) a megbeszélésen belül segítenek visszaterelődni. **Beszélgetés.** A testtartás észlelése fékezi a szorongásos „lefagyást”. **Alvás.** Az elalvás előtti testi figyelem sokaknál segít. **Sport.** A légzés és az izomfeszülés követése. **Fájdalom.** A test egészére figyelés, nem csak a fájó részre (lásd 21. tétel).
+**Munka.** A rövid testi horgonyok (talp, légzés) a megbeszélésen belül segítenek visszaterelődni. **Beszélgetés.** A testtartás észlelése segíthet lehetőségként a szorongásos „lefagyás” oldásában; ez egyéni, és kutatási eredmény nincs mögötte. **Alvás.** Az elalvás előtti testi figyelem sokaknál segít. **Sport.** A légzés és az izomfeszülés követése. **Fájdalom.** A test egészére figyelés, nem csak a fájó részre (lásd 21. tétel).
 
 ## Erősségek és vakfoltok
 
@@ -68,13 +68,13 @@ Zajos környezet, értesítések, hosszú ülés, fáradtság, vita. Fenntartó 
 
 ## Megkülönböztetés
 
-**Figyelem-szabályozás és Észrevevés.** Az egyik a tudatos irányítás, a másik az érzékelés ténye. **Figyelem-szabályozás és Nem-elterelődés.** Utóbbi a kellemetlen jelekre való nyitottság, az előbbi a figyelem képessége. **Figyelem-szabályozás és általános koncentráció.** Egy projektre koncentrálni és a testre figyelni két külön készség. **Figyelem-szabályozás és figyelemhiányos zavar.** Ha tartósan nehéz a figyelem a munkában és az életben is, ezt nem ez a kérdőív vizsgálja; szakember tud eligazítani.
+**Figyelem-szabályozás és Észrevevés.** Az egyik a tudatos irányítás, a másik az érzékelés ténye. **Figyelem-szabályozás és Önszabályozás.** Az Önszabályozás alskála azt kérdezi, megnyugszol-e, ha a testedre figyelsz („A légzésemmel csökkenteni tudom a feszültséget.”); a Figyelem-szabályozás csak azt, hogy oda tudod-e vinni és ott tudod-e tartani a figyelmedet. Valaki jól irányíthatja a figyelmét, és mégsem érez közben nyugalmat. **Figyelem-szabályozás és Nem-elterelődés.** Utóbbi a kellemetlen jelekre való nyitottság, az előbbi a figyelem képessége. Az egyik hat tétele fordított megfogalmazású („Elterelem a figyelmemet a kényelmetlen érzésekről.”), a másik hét tétele egyenes („Ha elkalandozik a figyelmem, vissza tudom terelni a testemre.”). **Figyelem-szabályozás és általános koncentráció.** Egy projektre koncentrálni és a testre figyelni két külön készség. **Figyelem-szabályozás és figyelemhiányos zavar.** Ha tartósan nehéz a figyelem a munkában és az életben is, ezt nem ez a kérdőív vizsgálja; szakember tud eligazítani.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi három sáv helyi felosztás, nem validált sáv; publikált határérték nincs mögötte, magyar normaadatot pedig nem találtam.
+Az alkalmazás a hét tétel átlagát öt, egyenlő sávra osztja; ez helyi felosztás, nem validált sáv, publikált határérték nincs mögötte, magyar normaadatot pedig nem ismerünk.
 
-**Alacsony (2,0 alatt).** Nehezen vagy ritkán irányítod a figyelmed a testedre. Lehet gyakorlathiány, de lehet, hogy a kérdéses szituációk (zaj, fájdalom) nehezek. **Közepes (2,0–3,5).** Csendes helyzetben megy, zavaró környezetben nehezebb. **Magas (3,5 fölött).** Általában tudsz a testre irányítani és ott maradni. Ha emellett az Észrevevés alacsony, érdemes megnézni, hogy a figyelem nem túl elméleti-e.
+**0 – 1 alatt (nagyon alacsony).** A figyelmet ritkán tudod a testre irányítani; lehet gyakorlathiány, vagy a kérdéses helyzetek (zaj, fájdalom) nehezek. **1 – 2 alatt (alacsony).** Kedvező környezetben néha megy, zavaróban alig. **2 – 3 alatt (közepes).** Csendes helyzetben megy, zavaró környezetben nehezebb. **3 – 4 alatt (magas).** Általában tudsz a testre irányítani és ott maradni. **4–5 (nagyon magas).** A figyelmed a legtöbb helyzetben rugalmasan visszatér. Ha emellett az Észrevevés alacsony, érdemes megnézni, hogy a figyelem nem túl elméleti-e.
 
 Ez nem képességminősítés: a figyelem a nap szakaszától, kialvatlanságtól és hangulattól is függ.
 
@@ -102,7 +102,9 @@ Szabolcs színpadi fellépés előtt a légzésére figyel, ez rutin. Hétközna
 > „Mi a különbség?”
 > „Otthon nincs tétje.”
 
-[modell] Szabolcsnál a készség megvan, a helyzethez kötődik. A hétköznapi gyakorlás a már ismert módszer átvitele lehet.
+[példa] Szabolcsnál a készség megvan, a helyzethez kötődik. A hétköznapi gyakorlás a már ismert módszer átvitele lehet.
+
+[kérdés] Melyik hétköznapi helyzetben vinnéd át azt, amit a színpadon már tudsz?
 
 ### Pál, 63 éves, nyugdíjas postás
 
@@ -112,7 +114,9 @@ Pál térdfájdalom miatt tornázik. Amikor fájdalmat érez, az egész testét 
 > „Kipróbáltad, hogy a teljes testedet érzékeled?”
 > „Hogy a fájás csak egy rész a sokból?”
 
-[magyarázat] A skála 21. tétele erre a készségre kérdez rá. Pál gyógytornásza ennek gyakorlását javasolta, a tartós térdfájdalom orvosi kivizsgálása mellett.
+[példa] A skála 21. tétele erre a készségre kérdez rá. Pál gyógytornásza ennek gyakorlását javasolta, a tartós térdfájdalom orvosi kivizsgálása mellett.
+
+[kérdés] Mit éreznél, ha a fájó rész mellett a testednek egy semleges pontját is megkeresnéd?
 
 **A három eset közös pontja.** Vera időhiány, Szabolcs a helyzetfüggés, Pál a fájdalom miatt nehezen irányítja a figyelmet; a készség mindháromnál gyakorolható.
 
@@ -125,11 +129,11 @@ Pál térdfájdalom miatt tornázik. Amikor fájdalmat érez, az egész testét 
 
 ## Gyakorlatok
 
-Kipróbálásra valók, nem kezelés. Ha a testre figyelés szorongást, szédülést vagy zavaró emlékeket hoz, hagyd abba, és fordíts a figyelmet kifelé.
+Kipróbálásra valók, nem kezelés. Ha a testre figyelés szorongást, szédülést vagy zavaró emlékeket hoz, hagyd abba, és fordíts a figyelmet kifelé. Ha a testi figyelem számodra feszítő vagy nehéz emlékeket idéz, használj külső horgonyt: nevezz meg három dolgot, amit látsz, két hangot, amit hallasz, és fogj meg egy tárgyat (kulcs, bögre), figyelve a súlyát és a hőmérsékletét. Ez nem terápia; ha gyakran felkavar, szakemberrel beszéld meg.
 
 ### 1. Egy perc légzés
 
-*Cél:* a figyelem megtartása. *Idő:* két hét, naponta egy perc. Számold a kilégzéseket tízig; ha elveszted a fonalat, kezdd elölről. *Vigyázz:* nincs rossz eredmény.
+*Cél:* a figyelem megtartása. *Idő:* két hét, naponta egy perc. Számold a kilégzéseket tízig; ha elveszted a fonalat, kezdd elölről. Ha a lehunyt szem kényelmetlen, ülj egyenes háttal, nyitott szemmel, és nézz egy nem feszítő pontot a padlón. *Vigyázz:* nincs rossz eredmény.
 
 ### 2. Visszatérés-jelölés
 
@@ -137,7 +141,7 @@ Kipróbálásra valók, nem kezelés. Ha a testre figyelés szorongást, szédü
 
 ### 3. Beszélgetés közben a testtartás
 
-*Cél:* figyelem megosztása. *Idő:* egy beszélgetés naponta. Egyszer nézd meg a lábad és a vállad helyzetét, aztán térj vissza a másikhoz. *Vigyázz:* ne vond el magad a beszélgetéstől.
+*Cél:* a figyelem megosztása. *Idő:* egy beszélgetés naponta. Egyszer nézd meg a lábad és a vállad helyzetét, aztán térj vissza a másikhoz. *Vigyázz:* ne vond el magad a beszélgetéstől.
 
 ### 4. Teljes test, apró hang
 

@@ -25,13 +25,15 @@ Der Wert sagt nicht, ob du flexibel bist oder ob du mitten im Streit immer an de
 
 ## Wie es funktioniert {d}
 
-Dem Modell zufolge ist der Kompromiss die Mitte der beiden Achsen: etwas eigenes und etwas gemeinsames Interesse. Er ist schnell, deshalb beliebt. Er verlangt keine tiefe Erkundung, braucht kein volles Vertrauen und funktioniert auch, wenn die Kräfte der Beteiligten nahezu gleich sind.
+[modell] Dem Modell zufolge ist der Kompromiss die Mitte der beiden Achsen: etwas eigenes und etwas gemeinsames Interesse. Er ist schnell, deshalb beliebt. Er verlangt keine tiefe Erkundung, braucht kein volles Vertrauen und funktioniert auch, wenn die Kräfte der Beteiligten nahezu gleich sind.
 
-Die momentane Abfolge: eine Auslösesituation, in der zwei Bedürfnisse aufeinanderprallen und keine Zeit für einen langen Streit ist. Der Gedanke: „Treffen wir uns irgendwo in der Mitte." Gefühl: Ungeduld, leichtes Abwägen. Im Körper: mittlere Spannung, leicht nach vorn geneigte, anbietende Haltung. Im Verhalten: Rechnen, Teilen, „ich gebe hier nach, du dort". Folge: schnelleres Ende, aber es kommt vor, dass keiner von euch wirklich zufrieden ist.
+[modell] Die momentane Abfolge: eine Auslösesituation, in der zwei Bedürfnisse aufeinanderprallen und keine Zeit für einen langen Streit ist. Der Gedanke: „Treffen wir uns irgendwo in der Mitte." Gefühl: Ungeduld, leichtes Abwägen. Im Körper: mittlere Spannung, leicht nach vorn geneigte, anbietende Haltung. Im Verhalten: Rechnen, Teilen, „ich gebe hier nach, du dort". Folge: schnelleres Ende, aber es kommt vor, dass keiner von euch wirklich zufrieden ist.
 
 [kutatás] In der Untersuchung von 2007 mit 126 Studierenden wählten die Pflegestudierenden am häufigsten den Kompromiss, am zweithäufigsten die Vermeidung; bei den Studierenden der anderen Gesundheitsfächer lag die Vermeidung vorn, gefolgt von Kompromiss und Anpassung. Ausbildungsstufe und Geschlecht machten keinen Unterschied.
 
 [kutatás] Kulesa und Kollegen maßen Assistenzärzte der Kinderheilkunde zweimal im Abstand von sechs Monaten: Von den fünf Modi sank allein der Kompromisswert signifikant. An der zweiten Erhebung nahmen 45 Personen teil, die Stichprobe ist also klein.
+
+[kutatás] Anhand der Daten von 19 Assistenzärzten fanden Ogunyemi und Kollegen, dass Kompromiss-Werte positiv mit zwei Bereichen der Dozentenbewertung zusammenhingen (problembasiertes Lernen, Professionalität). Die Stichprobe ist sehr klein, der Zusammenhang nicht kausal.
 
 [magyarázat] Daraus folgt höchstens, dass der Kompromiss empfindlich auf den Druck der Umgebung oder auf eine veränderte Rolle reagieren kann. Über die Ursache sagt die Studie nichts.
 
@@ -85,6 +87,8 @@ Der aufrechterhaltende Kreislauf: eine schnelle Lösung, wenig Konflikt, deshalb
 
 **Gesundheit und Körper.** Wenn es um eine Behandlung geht, ist „halb mitmachen" in der Regel kein guter Kompromiss.
 
+**Macht und Kultur.** In einem hierarchischen Betrieb oder in einem Umfeld, in dem höfliches Nachgeben erwartet wird, ist "halbe-halbe" nicht immer eine freie Wahl: Möglicherweise gibt die schwächer positionierte Seite mehr nach, und was als "die Mitte" gilt, ist eine Frage der Perspektive. Es lohnt sich, den Kompromiss im Licht der Machtverhältnisse zu betrachten.
+
 ## Stärken und blinde Flecken
 
 *Stärken.* Schnell, auf Fairness bedacht, anpassungsfähig, der Streit zieht sich nicht hin.
@@ -117,7 +121,7 @@ Es gibt keinen guten oder schlechten Bereich; der Einsatz und die Situation zäh
 
 ## Fälle
 
-Erfundene Figuren: Lilla, Ferenc und Anikó.
+Erfundene Figuren: Lilla, Ferenc, Anikó und Imre.
 
 ### Lilla, 26, Grafikerin
 
@@ -165,7 +169,22 @@ Worauf lohnt es sich zu achten? Ein Kompromiss ist fair, wenn beide Seiten die M
 
 [kérdés] Wer sagt bei dir, wo die Mitte ist?
 
-**Was zeigen die drei Geschichten zusammen?** Bei Lilla zahlte sich der schnelle Handel aus, Ferenc erkannte, wo das Teilen endet, und Anikó lernte, die „Mitte" gemeinsam festzulegen.
+### Imre, 34 Jahre, Softwaretester
+
+Imres Wert ist niedrig: Er geht selten Kompromisse ein. Gibt es im Team Streit, bleibt er bei seiner Position und argumentiert lieber lange, als nachzugeben. Seine Kollegen sprechen ihn immer seltener an, weil er "ohnehin nicht nachgibt". Imre hat nicht das Gefühl, etwas Schlechtes zu wollen; er meint, fachliche Wahrheit lasse sich nicht halbieren.
+
+[példa] Bei Imre ist die Beharrlichkeit grundsätzlich, bleibt aber auch bei Kleinigkeiten bestehen, und das macht ihn einsam.
+
+> "Worin würdest du nie nachgeben?"
+> "Bei fehlerhaftem Code."
+> "Und beim Termin, bei der Aufgabenverteilung?"
+> "Na ja... da vielleicht schon."
+
+Imre legt zwei Dinge fest, bei denen er nicht nachgibt (Qualitätskontrolle und Sicherheit), und probiert beim Übrigen das Halbieren aus.
+
+[kérdés] Worin würdest du nie nachgeben, und worin schon, wenn du darüber nachdenkst?
+
+**Was zeigen die vier Geschichten zusammen?** Bei Lilla zahlte sich der schnelle Handel aus, Ferenc erkannte, wo das Halbieren endet, Anikó lernte, die "Mitte" gemeinsam festzulegen, und Imre, dass auch das Nicht-Verhandeln eine Grenze haben kann.
 
 ## Beispiele für die Kommunikation
 

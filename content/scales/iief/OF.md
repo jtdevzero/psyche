@@ -5,14 +5,14 @@ instrument: iief
 tier: B
 status: mintafejezet
 review: nincs
-sources: [rosen1997, shindel2022, pyke2020, sexuality]
+sources: [rosen1997, shindel2022, pyke2020, serretti2009, sexuality]
 related: [iief.EF, iief.SD, iief.IS, iief.OS, ders.total, smi.detached]
 updated: 2026-12-15
 ---
 
 ## Röviden {r}
 
-[példa] Gondolatban már a végén jársz, mielőtt még igazán elkezdődött volna: figyeled az időt, a testi jeleket, a másik arcát. Később azt sem tudod, mi történt valójában, csak azt, hogy gyorsabban, lassabban vagy máshogy ért véget, mint terveztél.
+[példa] Gondolatban már a végén jársz, mielőtt még igazán elkezdődött volna: figyeled az időt, a testi jeleket, a másik arcát. Később azt sem tudod, mi történt valójában, csak azt, hogy gyorsabban, lassabban vagy máshogy ért véget, mint terveztél. Másnak épp az ismerős, hogy a végkifejlet nem akar eljönni, és a figyelme közben a testén, a fáradtságán vagy a másik türelmén jár.
 
 [modell] Az orgazmusfunkció terület két kérdésből áll: milyen gyakran volt ejakulációd, és milyen gyakran volt orgazmusod, akár ejakulációval, akár anélkül. Mindkettő 0–5 pont az elmúlt négy hétre, az összeg 0 és 10 között mozog. A magasabb érték gyakoribb orgazmust és ejakulációt jelent.
 
@@ -26,17 +26,21 @@ updated: 2026-12-15
 
 A két tétel szexuális stimuláció vagy közösülés közbeni ejakulációra, illetve orgazmusra kérdez rá. Az „orgazmus ejakulációval vagy anélkül” megfogalmazás jelzi, hogy a kettő nem mindig esik egybe. A válaszlehetőségek a „nem próbáltam” 0 pontjától az „majdnem mindig” 5 pontjáig tartanak, fordított tétel nincs.
 
-Ami nem szerepel benne: mennyi idő telt el az ingerléstől a végéig, érezted-e, hogy van beleszólásod az időzítésbe, fájt-e, zavart-e, és mit gondolt erről a másik. Épp ezek döntenék el, hogy egy tapasztalat tartós panasszá válik-e. Az irányelvek nem a gyakoriságra, hanem a kontroll hiányára és a rá adott lelki terhelésre építik a definíciókat (Shindel és mtsai 2022).
+Ami nem szerepel benne: mennyi idő telt el az ingerléstől a végéig, érezted-e, hogy van beleszólásod az időzítésbe, fájt-e, zavart-e, és mit gondolt erről a másik. Épp ezek döntenék el, hogy egy tapasztalat tartós panasszá válik-e. Az AUA/SMSNA irányelv a korai magömlést a behatolás előtti vagy utáni rövid időn belüli magömléssel, a kontroll érzetének hiányával és lelki terheléssel írja le; a késleltetett magömlést a szexuális csúcspont elérésének nehézségével és szintén lelki terheléssel (Shindel és mtsai 2022). Vagyis nem pusztán a gyakoriság számít, hanem az is, mit élsz át közben.
 
 Mivel csak két tétel van, egy rossz hónap vagy egy elmaradt alkalom is erősen elmozdítja az összeget. A felület a tartományokat az összeg százalékában olvassa (80, 60, 40, 20 százalék); ez helyi megegyezés, nem publikált határérték. A magyar változat validációját nem találtam.
+
+Ha az elmúlt négy hétben nem volt szexuális alkalmad, a „nem próbáltam” válasz 0 pontot ad. Ez nem jelent működési gondot: a pontszám ilyenkor a lehetőség hiányát tükrözi. Két tételnél egy kimaradt hónap sokat elmozdít az összegen, ezért inkább egy hosszabb időszakra gondolj vissza, vagy várj egy olyan hónapig, amelyikben volt alkalom.
+
+A két kérdés a közösülés, a behatolással járó szex nyelvén íródott. Ha a szexualitásod másképp néz ki (nincs partnered, nincs behatolás, azonos nemű párod van), a tételek nem biztos, hogy a te tapasztalatodat fedik le. Ez a skála kerete, nem a te hibád.
 
 ## Hogyan működik {d}
 
 [modell] Az orgazmus testi reflex és figyelmi élmény egyszerre. Az ejakuláció idegi és izom-folyamat, amelyet az izgalom szintje, a feszültség és a helyzet hangulata egyaránt módosít. A figyelem szabályozása azért fontos, mert aki folyamatosan a következő lépést lesi, annak nehezebb követni a saját izgalmát.
 
-Két ellentétes irány is ismert. Az egyiknél a végkifejlet túl hamar jön, és az érintett úgy érzi, nem tudja szabályozni. A másiknál alig vagy csak sokára, esetleg csak bizonyos helyzetekben. Az AUA/SMSNA irányelv ezeket csak akkor tekinti rendellenességnek, ha a kontroll hiánya mellett tartós a kellemetlen érzés is (Shindel és mtsai 2022); az irányelv ugyanakkor kiemeli, hogy pszichológiai, viselkedéses és gyógyszeres lehetőségek is léteznek, és a klinikus feladata a kivizsgálás és a tájékoztatás.
+Két ellentétes irány is ismert. Az egyiknél a végkifejlet túl hamar jön, és az érintett úgy érzi, nem tudja szabályozni. A másiknál alig vagy csak sokára, esetleg csak bizonyos helyzetekben. Az AUA/SMSNA irányelv szerint korai magömlésről akkor lehet szó, ha a magömlés a behatolás előtt vagy röviddel utána történik, kontroll érzete nélkül, és ez lelki terheléssel jár. A késleltetett magömlésnél a szexuális csúcspont elérésének nehézsége és a hozzá kapcsolódó terhelés a lényeg (Shindel és mtsai 2022). Az irányelv szerint pszichológiai, viselkedéses és gyógyszeres lehetőségek is léteznek, de egyik gyógyszer sincs erre az Egyesült Államokban jóváhagyva, használatuk off-label; a klinikus feladata a kivizsgálás, a tájékoztatás és a közös döntés.
 
-[kutatás] Pyke (2020) áttekintése szerint a teljesítményszorongás a korai magömlés fontos összetevője. Mivel a közlemény kezelési részei nagyrészt hipotetikusak, a gyakorlati következtetést ne ebből vond le.
+[kutatás] Pyke (2020) áttekintése szerint a szexuális teljesítményszorongás a férfiak 9–25%-át érinti, és hozzájárul a korai magömléshez és a lelki eredetű erekciós zavarhoz. A szerző szerint egyik kezelés sem bizonyított jól: a kognitív viselkedésterápiát és a tudatos jelenlét gyakorlását ajánlja, de ezekről kontrollált vizsgálat még nincs, ezért a gyakorlati következtetést ne ebből vond le.
 
 [magyarázat] Ha az orgazmus körüli figyelem kényszeres pontozássá válik, az fenntarthatja a nehézséget, de ez általános lehetőség, nem a te esetedre szóló állítás.
 
@@ -45,6 +49,10 @@ Két ellentétes irány is ismert. Az egyiknél a végkifejlet túl hamar jön, 
 A két kérdés mögött nem fér meg egyetlen magyarázat, és a kérdőív nem tudja megkülönböztetni őket.
 
 [modell] A testi tényezők: gyógyszer-mellékhatás (például egyes antidepresszánsok), idegrendszeri vagy prosztatával kapcsolatos állapot, hormonális változás, cukorbetegség. Ezeket orvosnak kell megnéznie.
+
+[kutatás] Antidepresszánsoknál a szexuális működés zavara gyakori mellékhatás, és szerenként nagyon eltér: egy metaanalízis szerint egyes szereknél a betegek 25,8–80,3%-ánál jelentkezett, másoknál (például bupropion, mirtazapin) nem tért el a placebótól (Serretti és Chiesa, 2009). Hogy nálad a gyógyszer okozza-e, azt csak az orvosod tudja megítélni; a gyógyszert ne hagyd abba önállóan.
+
+[magyarázat] Az alkohol, a kialvatlanság és a tartós stressz is szóba kerül, ha az orgazmus körüli működés megváltozik. Ezekre itt nem hivatkozom külön forrással: orvosi beszélgetésen érdemes felsorolni őket, hogy ne csak egy ok kerüljön szóba.
 
 [modell] A lelki tényezők: szorongás, feszültség, siető vagy titkolt szexuális élmények, a „gyorsan kell végezni” megtanult mintája, vagy az ellenkezője, a tartós önmegfigyelés, amely elnyomja az izgalmat.
 
@@ -94,11 +102,11 @@ Erősség lehet a figyelem a másik jelzéseire és a hajlandóság a változtat
 
 **4–7.** Váltakozó gyakoriság. Érdemes megnézni, mi különböztette meg a könnyebb alkalmakat a nehezebbektől.
 
-**0–3.** Ritka vagy elmaradó orgazmus és ejakuláció. Ha nem volt szexuális alkalom, az alacsony szám nem nehézség jele. Ha volt, és zavar, orvosi vagy terápiás beszélgetés indokolt. A sávhatárok helyi megegyezések, a magyar változat nem validált.
+**0–3.** Ritka vagy elmaradó orgazmus és ejakuláció, akár korai, akár késői végkifejlet mellett, mert a skála csak gyakoriságot kérdez. Ha nem volt szexuális alkalom, az alacsony szám nem nehézség jele. Ha volt, és zavar, orvosi vagy terápiás beszélgetés indokolt. A fejezet három sávot használ, az eredményoldal finomabban, öt szintre oszt (8+, 6–7, 4–5, 2–3, 0–1 pont); mindkettő helyi megegyezés, nem publikált határérték, és a magyar változat nem validált.
 
 ## Esetek
 
-Dávid, Ervin és Pál kitalált személyek, nem valós férfiak.
+Dávid, Ervin, Pál és Ákos kitalált személyek, nem valós férfiak.
 
 ### Dávid, 26 éves, ápoló
 
@@ -120,7 +128,7 @@ Dávid szexuálterapeutához fordul, aki a figyelem szabályozását gyakoroltat
 
 Ervin egy ideje antidepresszánst szed. Észreveszi, hogy az orgazmus lassabban jön, néha el sem éri. Nem akarja megemlíteni az orvosának.
 
-[példa] A gyógyszer és a közérzet összefügghet; az orvos adhat tájékoztatást anélkül, hogy a gyógyszert felrúgnák.
+[példa] A gyógyszer és a közérzet összefügghet; az orvos adhat tájékoztatást anélkül, hogy egyedül abbahagynád a gyógyszert.
 
 Orvosa megkérdezi:
 
@@ -134,7 +142,7 @@ Ervin hetekig egyeztet az orvossal, a gyógyszert közösen értékelik.
 
 ### Pál, 68 éves, nyugdíjas
 
-Pálnál az orgazmus ritkább és halványabb lett, és közben a felesége sem éri el a régi intenzitást. Mindketten másképp élik meg az együttlétet, mint harminc éve.
+Pálnál az orgazmus ritkább és halványabb lett, és közben a felesége élménye is megváltozott. Mindketten másképp élik meg az együttlétet, mint harminc éve.
 
 [példa] Az életkorral változhat a működés, a skála alacsony pontja nem biztos, hogy probléma, ha a pár elégedett.
 
@@ -146,6 +154,23 @@ Felesége megjegyzi:
 Elkezdik felfedezni, mi esik jól most.
 
 [kérdés] Mi változott, és mi az, ami ma is jó?
+
+### Ákos, 33 éves, könyvtáros
+
+Ákos a párjával, Gáborral él. Hónapok óta nehezen ér el orgazmust, és ha el is jut odáig, az hosszú idő, sok figyelem és fáradtság. A skálán alacsony a pontszáma, de nem a szám zavarja, hanem hogy a másik már azt kérdezi, miért nem jó neki.
+
+[példa] Ákosnál a pontszám arra mutat, hogy a végkifejlet ritkább, a lelki terhelés viszont nem a számból, hanem a kimondatlan feszültségből jön. A skála behatolás-központú nyelve ráadásul nem pontosan az ő együttléteiről szól.
+
+Gábor egyszer ezt mondja:
+
+> „Nem azt akarom, hogy eljuss valahová. Azt akarom tudni, jó-e neked.”
+> „Jó. Csak közben azt figyelem, mikor lesz vége.”
+
+Ákos aznap este elmondja, hogy mostanában sokat dolgozik, keveset alszik, és a figyelmét nehéz a testén tartani. Az orvosával átnézi a gyógyszereit, és megbeszélik, mit érdemes megnézni.
+
+Mire figyelj? A segítség itt nem az orgazmus „kicsikarása”, hanem hogy a kimondatlan nyomás oldódjon, és a testi okokat is megnézze valaki.
+
+[kérdés] Ha nem az lenne a kérdés, hogy „eljutsz-e”, hanem az, hogy mi esik jól, mit válaszolnál?
 
 ## Kommunikációs példák
 
@@ -192,10 +217,10 @@ Gyűjtsd össze, milyen gyógyszert szedsz, mióta tart a változás, és mit é
 
 ## Mikor érdemes segítséget kérni?
 
-Ha az orgazmus vagy az ejakuláció hónapok óta zavar, ha fájdalmas, ha vér jelenik meg benne, vagy ha új gyógyszer után változott meg, keress háziorvost vagy urológust. Szexuálterapeuta akkor jó választás, ha a szorongás és a kapcsolati feszültség áll a középpontban. Ha az egész miatt elhatalmasodik a szégyen és a kilátástalanság, a 116-123 hívható; veszély esetén a 112.
+Ha az orgazmus vagy az ejakuláció hónapok óta zavar, ha fájdalmas, ha vér jelenik meg benne, vagy ha új gyógyszer után változott meg, keress háziorvost vagy urológust. Szexuálterapeuta akkor jó választás, ha a szorongás és a kapcsolati feszültség áll a középpontban. Ha az egész miatt elhatalmasodik a szégyen és a kilátástalanság, vagy önsértő gondolatod támad, a 116-123 hívható; veszély esetén a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: az IIEF területeinek kidolgozása (Rosen 1997), az ejakulációs zavarok irányelve (Shindel 2022), a szexuális teljesítményszorongás (Pyke 2020).
+[kutatás] Alapok: az IIEF területeinek kidolgozása (Rosen 1997), az ejakulációs zavarok irányelve (Shindel 2022), a szexuális teljesítményszorongás (Pyke 2020) és az antidepresszánsok szexuális mellékhatásai (Serretti és Chiesa 2009).
 
 Az irányelv orvosi, klinikai terepre készült, ezért a hétköznapi önismereti használatra csak óvatosan vonatkoztatható. A felület két tétele helyben fordított, nem validált, és nem ad diagnózist.

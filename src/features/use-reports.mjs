@@ -7,6 +7,7 @@ import {crisisKindsOfRow,crisisBlock} from './crisis.mjs'
 import {reportBook} from './report-book.mjs'
 import {prompts} from './tables.mjs'
 import {mountCsv} from './csv-export.mjs'
+import {mountMail,reportFile70} from './use-mail.mjs'
 export function mountReports({state,latest}){
  const rows=state.history,ids=Object.keys(C)
  if(!rows.length){main.innerHTML='<section class="panel"><h2>Riportok</h2><p>Az első kitöltés után itt választhatod ki a riportba kerülő méréseket.</p><a class="btn" href="#home">Tesztet választok</a></section>';return}
@@ -14,7 +15,7 @@ export function mountReports({state,latest}){
  <p>Jelöld ki a megosztani kívánt méréseket. A napló, a tételes válaszok és a félbehagyott tesztek kimaradnak. A letöltött fájl titkosítatlan.</p>
  <div class="tools"><select id="scope" aria-label="Teszt kiválasztása"><option value="">Minden kérdőív</option>${ids.filter(id=>latest(id)).map(id=>'<option value="'+id+'">'+esc(C[id].title)+'</option>').join('')}</select><button id="recent">Tesztenként a legutóbbi</button><button id="none">Kijelölés törlése</button></div>
  <label><input id="maskReport" type="checkbox"> Csak skálák · dátumok, mérési összefoglalók és idősorok nélkül (PDF és JSON)</label><p>A skálaértékek önmagukban is érzékenyek. Megosztás előtt ellenőrizd az előnézetet és kapcsold ki a böngésző nyomtatási fejléceit.</p><div id="choices"></div>
- <div class="tools"><span id="selected" role="status"></span><button class="btn" id="pdf">Nyomtatás / PDF</button><button id="json">Kijelöltek JSON-fájlba</button></div><div id="csvSlot"></div></div><div id="report"></div>`
+ <div class="tools"><span id="selected" role="status"></span><button class="btn" id="pdf">Nyomtatás / PDF</button><button id="json">Kijelöltek JSON-fájlba</button></div><div id="csvSlot"></div><div id="mailSlot"></div></div><div id="report"></div>`
  const picked=new Set()
  let payload=[]
  function preview(){
@@ -41,6 +42,7 @@ export function mountReports({state,latest}){
   a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,measurements:$('#maskReport').checked?payload.map(({id,title,scales})=>({id,title,scales})):payload},null,2)],{type:'application/json'}))
   a.download='psyche-riport.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
  }
+ mountMail({el:$('#mailSlot'),state,getRows:()=>rows.filter(x=>picked.has(x.time)),getReport:()=>payload.length?reportFile70(rows.filter(x=>picked.has(x.time)),{mask:$('#maskReport').checked}):null})
  choices();mountCsv($('#csvSlot'),()=>rows.filter(x=>picked.has(x.time)),C)
 }
 export function mountSynthesis({raw,state,latest,started,validTheme,timeline,bindTimeline}){
@@ -95,7 +97,7 @@ export function mountAtlas(a){
  }
  main.innerHTML=`<div class="tools">${modes.map((name,i)=>`<button data-lens="${i}" aria-pressed="${lensIx57===i}" class="${lensIx57===i?'chosen':''}">${name}</button>`).join('')}</div><section class="hero atlas"><svg viewBox="0 0 300 300" role="group" aria-label="Témakörök"><circle cx="150" cy="150" r="113" fill="none" stroke="#929ac0"/>${groups.map((list,i)=>sector(i,list)).join('')}<text x="150" y="156" font-family="Georgia" font-size="38" fill="white" text-anchor="middle">${units(ids)}${lensIx57<2?' / '+ids.length:''}</text><text x="150" y="177" fill="#ced4ff" text-anchor="middle" font-size="10">${modes[lensIx57].toUpperCase()}</text></svg><article><span class="tag">SAJÁT TÉRKÉP · ${state.history.length} MÉRÉS</span><h2>${esc(topic)}</h2><p>${prompts[n]}</p><small>A türkiz pontok a kiválasztott nézetben adatot tartalmazó témák. Az arany pont a kiválasztott témád.</small></article></section>
  <div class="explore"><aside>${groups.map((list,i)=>`<a class="${i===n?'current':''}" href="#map/${i}"><strong>${i+1}</strong><span>${esc(topics[i])}</span><small>${units(list)}${lensIx57<2?'/'+list.length:''}</small></a>`).join('')}</aside>
- <section><div class="row"><h3>${esc(topic)}</h3><select id="theme" aria-label="Témakör">${topics.map((x,i)=>'<option value="'+i+'" '+(n===i?'selected':'')+'>'+(i+1)+'. '+esc(x)+'</option>').join('')}</select></div>
+ <section><div class="row"><h1 class="h2v h3v">${esc(topic)}</h1><select id="theme" aria-label="Témakör">${topics.map((x,i)=>'<option value="'+i+'" '+(n===i?'selected':'')+'>'+(i+1)+'. '+esc(x)+'</option>').join('')}</select></div>
  <p>${modes[lensIx57]} · ${units(group)}</p>
  ${lensIx57===2?state.goals.filter(g=>!g.done&&group.includes(g.id)).map(g=>`<a class="card sp" href="#profile/${g.id}"><small>${esc(C[g.id].title)}</small>${esc(g.text)}</a>`).join(''):lensIx57===3?state.notes.filter(x=>group.includes(x.id)).map(x=>`<details class="entry"><summary>${esc(C[x.id].n)} · ${stamp(x.time)}</summary><p class="note">${esc(x.text)}</p></details>`).join(''):''}
  ${group.filter(id=>lensIx57===0||units([id])>0).map(id=>{const r=latest(id);return r?`<article class="card sp"><small>${stamp(r.time)}</small><h3>${esc(C[id].title)}</h3><p>${clean(r.h||C[id].what)}</p><div class="row"><a class="btn" href="#result/${r.time}">Mérés megnyitása</a><a href="#info/${id}">Ismétlés →</a></div></article>`:'<div class="sp">'+card(id)+'</div>'}).join('')}</section></div>`

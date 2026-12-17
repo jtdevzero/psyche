@@ -3,7 +3,7 @@
 // így a viselkedés megegyezik azzal, amikor a kód még az app.mjs-ben volt. A mentés, titkosítás és ütközéskezelés logikája változatlan.
 import {$,main} from '../core/dom.mjs'
 import {stateView} from '../ui/states.mjs'
-import {seal,unpack,mergeProfile,migrate7,dryRestore} from '../../backup.mjs'
+import {seal,unpack,mergeProfile,migrate7,dryRestore,draftConflicts} from '../../backup.mjs'
 import {i18nLang} from '../../loader.mjs'
 import {markBackup} from './reminders.mjs'
 export function createSettings(ctx){
@@ -35,7 +35,8 @@ export function createSettings(ctx){
   apply.after(restore)
   let pending=null,point=null
   const fail=(key,detail)=>{message.textContent='';$('#stateSlot').innerHTML=stateView(key,{detail})}
-  const reset=()=>{pending=null;point=null;restore.hidden=true;apply.hidden=true;preview.textContent='';message.textContent='';$('#stateSlot').innerHTML=''}
+  const conf=document.createElement('div');conf.id='draftConf';preview.after(conf)
+  const reset=()=>{conf.textContent='';pending=null;point=null;restore.hidden=true;apply.hidden=true;apply.disabled=false;preview.textContent='';message.textContent='';$('#stateSlot').innerHTML=''}
   file.onchange=pass.oninput=reset
   $('#lock').onclick=async e=>{
    const b=e.currentTarget
@@ -68,15 +69,42 @@ export function createSettings(ctx){
     if(!ctx.db)throw Error()
     if(ctx.locked||!pass.isConnected)return
     point=data;restore.hidden=false
-    try{pending=mergeProfile(ctx.state,data)}catch{
-     message.textContent='Az ellenőrzött mentés nem egyesíthető a jelenlegi profillal. Ellenőrizd az aktív fókuszok számát. A teljes visszaállítás felülírja a profilt.'
-     return
-    }
+    const found=draftConflicts(ctx.state,data),choices={}
+    const sameIds=Object.keys(data.drafts).filter(id=>ctx.state.drafts[id]&&!found.some(c=>c.id===id)&&JSON.stringify(ctx.state.drafts[id].a)===JSON.stringify(data.drafts[id].a)).length
     const count=x=>Object.values(x.studio||{}).reduce((n,list)=>n+list.length,0)+Object.keys(x.log||{}).length+x.favorites.length+x.goals.length+x.history.length+x.notes.length+Object.keys(x.drafts).length
-    const added=count(pending)-count(ctx.state)
-    preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(ctx.state.log||{}).length} · Új kedvenc: ${pending.favorites.length-ctx.state.favorites.length} · Új cél: ${pending.goals.length-ctx.state.goals.length} · Új mérés: ${pending.history.length-ctx.state.history.length} · Új jegyzet: ${pending.notes.length-ctx.state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(ctx.state.drafts).length} · Kihagyva: ${count(data)-added}`
-    apply.hidden=!added
-    message.textContent=added?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
+    const when=t=>t?new Date(t).toLocaleString('hu-HU'):'nincs időbélyeg'
+    const recompute=()=>{
+     try{pending=mergeProfile(ctx.state,data,choices)}catch{
+      pending=null;apply.hidden=true
+      message.textContent='Az ellenőrzött mentés nem egyesíthető a jelenlegi profillal. Ellenőrizd az aktív fókuszok számát. A teljes visszaállítás felülírja a profilt.'
+      return false
+     }
+     const added=count(pending)-count(ctx.state)
+     const changed=Object.keys(pending.drafts).filter(id=>ctx.state.drafts[id]&&JSON.stringify(ctx.state.drafts[id])!==JSON.stringify(pending.drafts[id])).length
+     const open=found.filter(c=>c.needsChoice&&!choices[c.id]).length
+     preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(ctx.state.log||{}).length} · Új kedvenc: ${pending.favorites.length-ctx.state.favorites.length} · Új cél: ${pending.goals.length-ctx.state.goals.length} · Új mérés: ${pending.history.length-ctx.state.history.length} · Új jegyzet: ${pending.notes.length-ctx.state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(ctx.state.drafts).length} · Bővülő vagy cserélődő piszkozat: ${changed} · Azonos piszkozat, kihagyva: ${sameIds} · Kihagyva: ${count(data)-added}`
+     apply.hidden=!(added||changed)
+     apply.disabled=open>0
+     message.textContent=open?`Piszkozat-ütközés: ${open} esetben válassz, mielőtt hozzáadod.`:added||changed?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
+     return true
+    }
+    conf.textContent=''
+    if(found.length){
+     const ul=document.createElement('ul')
+     for(const c of found){
+      const li=document.createElement('li'),sum=`helyi: ${c.local.n} válasz (${when(c.local.updated)}) · fájl: ${c.file.n} válasz (${when(c.file.updated)})`
+      if(c.kind==='union'){li.textContent=`${c.id} piszkozat: nincs ellentmondó válasz, a két oldal válaszai egyesülnek, semmi nem vész el. ${sum}.`}
+      else{
+       const sel=document.createElement('select');sel.setAttribute('aria-label',c.id+' piszkozat: melyik változat maradjon aktív')
+       for(const [v,t] of [['',c.auto?'Javasolt: '+(c.auto==='file'?'a fájlé':'a helyi'):'— válassz —'],['local','Megtartom a helyit'],['file','A fájlét választom']]){const o=document.createElement('option');o.value=v;o.textContent=t;sel.append(o)}
+       sel.onchange=()=>{if(sel.value)choices[c.id]=sel.value;else delete choices[c.id];recompute()}
+       li.append(`${c.id} piszkozat: eltérő válasz a(z) ${c.clash.join(', ')}. tételnél. ${sum}. A nem választott változat eltérő válaszai nem kerülnek a profilba (a fájlban megmaradnak, a helyi változatot előbb mentsd le). `,sel)
+      }
+      ul.append(li)
+     }
+     conf.append(ul)
+    }
+    recompute()
    }catch{if(ctx.db)fail('importBad','Hibás jelszó vagy érvénytelen mentés.');else fail('storage')}
    finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
   }
@@ -91,7 +119,7 @@ export function createSettings(ctx){
     if(ctx.locked||!pass.isConnected)return
     const r=dryRestore(ctx.state,data),lab={measurements:'mérés',notes:'jegyzet',drafts:'piszkozat',favorites:'kedvenc',goals:'cél',observations:'megfigyelés'}
     const part=o=>Object.entries(lab).map(([k,n])=>o[k]+' '+n).join(' · ')
-    preview.textContent=`Próbavisszaállítás, semmi nem íródott át. A fájl rendben van és olvasható (${r.stable?'a beolvasás ismételve is azonos':'a beolvasás ismételve eltér'}). A fájlban: ${part(r.file)}. Egyesítéskor új: ${r.added?part(r.added):'nem egyesíthető'}. Teljes visszaállításnál elveszne a jelenlegi profilból: ${part(r.lostOnFullRestore)}.`
+    preview.textContent=`Próbavisszaállítás, semmi nem íródott át. A fájl rendben van és olvasható (${r.stable?'a beolvasás ismételve is azonos':'a beolvasás ismételve eltér'}). A fájlban: ${part(r.file)}. Egyesítéskor új: ${r.added?part(r.added):'nem egyesíthető'}. Teljes visszaállításnál elveszne a jelenlegi profilból: ${part(r.lostOnFullRestore)}. Piszkozatok tartalom szerint: ${r.draftsFull.missing} hiányzik a fájlból · ${r.draftsFull.shorter} rövidebb a fájlban · ${r.draftsFull.changed} eltér · ${r.draftsFull.same} azonos; a teljes visszaállítás ${r.draftsFull.answersLost} jelenlegi piszkozat-választ dobna el. Egyesítéskor ${r.draftConflicts.filter(c=>c.kind==='clash').length} piszkozatnál kell választanod.`
     message.textContent='A próba csak ellenőrzés volt: a profilod változatlan.'
    }catch{if(ctx.db)fail('importBad','Hibás jelszó vagy érvénytelen mentés.');else fail('storage')}
    finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}

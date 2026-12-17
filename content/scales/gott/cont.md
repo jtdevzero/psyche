@@ -24,23 +24,23 @@ updated: 2026-12-15
 
 Három állítás, 1–5 közötti válasszal, fordított tétel nélkül. Az első arról kérdez, előfordul-e, hogy szarkasztikus vagy gúnyos vagy a párodhoz. A második a nonverbális jelekre és a lekezelő hangnemre vonatkozik (szemforgatás, leereszkedés). A harmadik az érzésről szól: néha úgy érzed, felette állsz. A pontszám az átlag.
 
-A felület három kérdéssel nem tudja megmondani, mi a tréfás évődés és mi a bántó. Nem látja a hangsúlyt, a mimikát, és azt sem, hogy a párod hogyan éli meg. Az őszinte válasz is nehéz, mert a lenézés a legkevésbé tudatos „lovas”. A kérdőív a modell elemeit követő helyi, rövid változat, nem a jogvédett eredeti, és a magyar validációját nem találtam.
+A felület három kérdéssel nem tudja megmondani, mi a tréfás évődés és mi a bántó. Nem látja a hangsúlyt, a mimikát, és azt sem, hogy a párod hogyan éli meg. Az őszinte válasz is nehéz, mert a lenézést a saját oldaladról könnyebb tréfának vagy igazságnak érezni, mint megvetésnek. A kérdőív a modell elemeit követő helyi, rövid változat, nem a jogvédett eredeti, magyar validációja nincs.
 
 ## Hogyan működik {d}
 
 [modell] A Gottman-modell szerint a megvetés a kapcsolati bizalom lassú mérgezése: a másikat lent, értéktelennek tünteti fel, és ez a minősítés egyszerre bántó és megalázó. Aki megvetést kap, nem a hibájáról hall, hanem arról, hogy kisebbrendű, és az ilyen sebre nehéz javítással válaszolni.
 
-[kutatás] Egy 780 iráni párt felmérő kérdőíves vizsgálatban (Hashemi és mtsai) hálózatelemzéssel kiderült, hogy a megvetés mutatta a legnagyobb erősséget és közvetítő szerepet a négy lovas között, mindkét nemnél. Sommer és munkatársai nagy, sokszínű páros mintán vizsgálták a laborban megfigyelt megvetést és a bántalmazásra vonatkozó beszámolókat: a megvetés az illető saját és a másik fél fizikai bántalmazásával is összefüggött, a düh viszont csak a sajátjával.
+[kutatás] Egy 780 iráni párt felmérő kérdőíves vizsgálatban (Hashemi és mtsai) hálózatelemzéssel kiderült, hogy a megvetés mutatta a legnagyobb erősséget és közvetítő szerepet a hálózatban, mindkét nemnél. Sommer és munkatársai nagy, sokszínű, heteroszexuális páros mintán vizsgálták a megvetést, a dühöt és a fizikai bántalmazás elkövetését: a megvetés az illető saját és a másik fél fizikai bántalmazásának elkövetésével is összefüggött, a düh viszont csak a sajátjával.
 
-[magyarázat] Egyik eredmény sem ok-okozatot igazol, és egyénre nem jósol. A bántalmazási adat azt sem mondja ki, hogy a megvetés erőszakot teremt; annyit jelez, hogy sok lenézés mellett a biztonságra külön figyelni kell.
+[magyarázat] Egyik eredmény sem ok-okozatot igazol, és egyénre nem jósol. A Hashemi-féle minta iráni párokból állt, magyar közegre az eredmény közvetlenül nem vonatkoztatható; ugyanez igaz arra, hogy a laborban megfigyelt minták nálunk hogyan érvényesülnek. A bántalmazási adat azt sem mondja ki, hogy a megvetés erőszakot teremt; annyit jelez, hogy sok lenézés mellett a biztonságra külön figyelni kell.
 
 ## Honnan alakulhat ki {d}
 
-A lenéző hang eredetéről a tételek nem mondanak semmit, négy elképzelhető forrást sorolok, akár együtt is hathatnak.
+A lenéző hang eredetéről a tételek nem mondanak semmit. Négy lehetséges út következik, akár együtt is hathatnak.
 
 [modell] Az első a felhalmozott sérelem: sok el nem mondott csalódás végül gúnnyá keményedik. A második a megszokott hang: ha a családodban a gúny vagy a lekezelés a vitatkozás módja volt, természetesnek hat. A harmadik a védelem: aki nagyon sebezhetőnek érzi magát, a felsőbbrendűség érzésével próbálja megóvni az önbecsülését (erről az smi.grandiose és smi.punitive szólhat). A negyedik a kapcsolati távolság: a megbecsülés és csodálat (gott.fond) fogyásával a másik hibái lesznek feltűnőek.
 
-[kutatás] 73 pár követése alapján (Gottman–Levenson, 1992) azt közölték, hogy a nehezen szabályozó párokban gyakoribb volt a negatív érzelemkifejezés és a védekezés, ritkább a pozitív; a megvetés külön súlyát az absztrakt nem részletezi.
+[kutatás] 73 pár követése alapján (Gottman–Levenson, 1992) a szerzők érzelmi szabályozás szerint „szabályozott” és „nem szabályozott” párokra osztották a mintát. A nem szabályozott csoportban több volt a negatív és kevesebb a pozitív érzelemkifejezés, nagyobb a védekezés, a makacsság és a visszahúzódás, és később nagyobb volt a házasság felbomlásának kockázata. A megvetés külön súlyát az absztrakt nem részletezi.
 
 [magyarázat] Mindez találgatás: a tételek alapján nem dönthető el, nálad melyik működik.
 
@@ -64,6 +64,14 @@ Ezek a mondatok gyorsan megkönnyebbülést adnak, ugyanakkor szétszedik a tisz
 
 Megvetést válthat ki a hosszan tartó, megoldatlan sérelem, a hierarchia a kapcsolatban (anyagi vagy szerepbeli), a fáradtság és a nyilvános megszégyenítés. Fenntartó kör: a lenézés megsebzi a másikat, aki visszavonul vagy visszavág, ami újabb bizonyítéknak tűnik arra, hogy „tényleg kisebb”. A másik kör a titkos belső kommentár: az ember nem mondja ki, de gondolatban folyamatosan értékeli a másikat.
 
+## Ha te kapod a megvetést
+
+[modell] A skála csak a saját viselkedésedre kérdez, de a megvetést kapó fél élménye is ide tartozik. Aki gyakran kap szemforgatást, gúnyt vagy lekezelést, abban ismétlődő érzések alakulhatnak ki: szégyen, düh, elbizonytalanodás, vagy az a vágy, hogy minél kevesebbet mondjon.
+
+[magyarázat] A megvetés a másik értékét támadja, ezért a védekező vagy visszavágó reakció érthető, de általában nem old fel semmit. Ami segíthet: a hatást nyugodtan megnevezni („amikor így beszélsz, kisebbnek érzem magam”), egy konkrét helyzetet kiválasztani, és nem a másik jellemét vitatni. Ha a lenézés rendszeres, ha félsz tőle, vagy a másik ilyenkor fenyeget, nem a te feladatod a hangnem megváltoztatása: kérj külső segítséget (lásd a „Mikor érdemes segítséget kérni?” részt).
+
+[kérdés] Ha a másik hangja kisebbnek érezteti veled magad, mit szeretnél, hogy tudjon róla?
+
 ## Életterületek
 
 **Párkapcsolat.** Különösen bántó a gúny ott, ahol a másik nem tud sem kilépni, sem visszavágni.
@@ -76,7 +84,7 @@ Megvetést válthat ki a hosszan tartó, megoldatlan sérelem, a hierarchia a ka
 
 ## Erősségek és vakfoltok
 
-*Magasabb megvetés erősségei.* Éles szem, kritikai gondolkodás, humor (amelyet jó helyre lehet irányítani).
+*Magasabb megvetés mögötti erősségek.* Maga a megvetés nem erősség. A mögötte álló igény viszont az lehet: igényes mérce, érzékenység a tiszteletlenségre, éles megfigyelés, amelyet jó helyre lehet irányítani.
 
 *Magasabb megvetés vakfoltjai.* A másik méltóságának sérülése, a bizalom megkopása, a magad elszigetelődése, az, hogy a gúny a saját sebzettségedet fedi.
 
@@ -88,7 +96,7 @@ Megvetést válthat ki a hosszan tartó, megoldatlan sérelem, a hierarchia a ka
 
 **Kritika (gott.crit).** A bírálat támad, a megvetés lenéz; a kettő gyakran társul egymáshoz.
 
-**Düh.** A düh forró és tárgyra irányul, a megvetés hideg és a másik értékét kérdőjelezi meg.
+[modell] **Düh.** A düh gyakran forró és egy konkrét dologra irányul, a megvetés inkább hideg, és a másik értékét kérdőjelezi meg. Sommer és munkatársai eredménye is mutatja, hogy a kettő másként függ össze a bántalmazással.
 
 **Megbecsülés (gott.fond).** A megvetés ellentéte a rendszeres, őszinte csodálat és megbecsülés.
 
@@ -187,10 +195,10 @@ Amikor szemet forgatnál, mondd ki, mit érzel: fáradt, bosszús, tehetetlen va
 
 ## Mikor érdemes segítséget kérni?
 
-Megalázás, fenyegetés, kontroll vagy bántalmazás esetén nem a hangnem a kérdés, hanem a testi-lelki biztonságod, és ez nem rajtad múlik. Beszélj egy megbízható emberrel, és fordulj szakemberhez. Hívhatod a 116-123-at (Lelki Elsősegély Telefonszolgálat); ha azonnali a veszély, a 112-t. Ha te vagy az, aki bánt vagy fenyeget, akkor is szakmai segítség kell, otthoni gyakorlás nem elég.
+Megalázás, fenyegetés, kontroll vagy bántalmazás esetén nem a hangnem a kérdés, hanem a testi-lelki biztonság. Ha téged bántanak: nem te vagy a felelős azért, ami veled történik, és ezt nem neked kell egyedül megoldanod. Beszélj egy megbízható emberrel, és fordulj szakemberhez. Hívhatod a 116-123-at (Lelki Elsősegély Telefonszolgálat); ha azonnali a veszély, a 112-t. Párkapcsolati erőszakra szakosodott segítséget az áldozatsegítő szolgálatoknál és a családon belüli erőszakkal foglalkozó civil szervezeteknél találsz; az aktuális telefonszámot a hivatalos oldalukon ellenőrizd, ide nem másoltuk be, mert nem tudtuk itt hitelesíteni. Ha te vagy az, aki bánt vagy fenyeget: az, hogy észreveszed, jó kiindulás, de szakmai segítség kell, otthoni gyakorlás nem elég.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Forrásai: Sommer és mtsai 2019 (megvetés, düh, partnerbántalmazás), Hashemi és mtsai 2025 (a négy lovas hálózata), Gottman és Levenson 1992, Carrère és Gottman 1999, Driver és Gottman 2004. Az utolsó három absztraktja a megvetésről külön nem szól, csak általában a negatív és pozitív érzelmi mintákról.
+[kutatás] A megvetés témáját közvetlenül két forrás támasztja alá: Sommer és mtsai (megvetés, düh, partnerbántalmazás) és Hashemi és mtsai 2025 (a négy lovas hálózata). Háttérként szerepel Gottman és Levenson 1992, Carrère és Gottman 1999, valamint Driver és Gottman 2004; ezek absztraktja a megvetésről külön nem szól, csak a negatív és pozitív érzelmi mintákról, a vita kezdetéről és a mindennapi pillanatokról.
 
 A felsorolt munkák párokat vizsgáltak laborban vagy kérdőívvel. Összefüggést jeleznek, egy konkrét emberre nem jósolnak, és a megvetés–bántalmazás kapcsolatból sem következik ok-okozat. Az itteni kérdőív rövid, helyben készült, nem validált, szakmai lektor még nem látta, és nem diagnosztikai eszköz.

@@ -5,14 +5,14 @@ instrument: ius12
 tier: C
 status: mintafejezet
 review: nincs
-sources: [carleton2007ius, carleton2012, carleton2016, mcevoy2012, dugas1998, buhr2002, bakos2024, shihata2016]
+sources: [carleton2007ius, carleton2016, mcevoy2012, dugas1998, buhr2002, bakos2024, shihata2016, feng2022]
 related: [ius12.pros, ius12.inh, pswq.total, gad7.total, rrs.brood, pss.total, bf.N]
 updated: 2026-12-16
 ---
 
 ## Röviden {r}
 
-[példa] Egy orvosi lelet két napja „feldolgozás alatt” van. Nem tudod, mi lesz benne, és a várakozás nehezebb, mint amit a lelet akár tartalmazhat. Közben mindenfélét csinálsz, hogy ne gondolj rá, de a gondolat visszajön.
+[példa] Egy orvosi lelet két napja „feldolgozás alatt” van. Nem tudod, mi lesz benne, és a várakozás sokszor nehezebb, mint maga a lelet lenne. Közben mindenfélét csinálsz, hogy ne gondolj rá, de a gondolat visszajön.
 
 [modell] Az IUS-12 tizenkét állítása azt vizsgálja, mennyire viseled nehezen, ha valami kimenetele nem látható előre. Minden tételre ötfokú választ adsz, a teljes pontszám tehát tizenkettőtől hatvanig terjed, és ahogy emelkedik, úgy erősebb a nehézség. Visszafordított állítás nincs. A kérdőív két részből áll: az egyik a jövőre vetített nyugtalanságot, a másik a bizonytalanság miatti megtorpanást kérdezi.
 
@@ -24,15 +24,17 @@ updated: 2026-12-16
 
 Carleton és munkatársai a bizonytalanság-intoleranciát úgy írják le, mint azt a hajlamot, hogy egy kedvezőtlen esemény lehetőségét elfogadhatatlannak tartjuk, függetlenül a bekövetkezés valószínűségétől. A tizenkét tételes rövid változatot a 27 tételes eredeti skálából vezették le, két egyetemista mintán, és két tényezős szerkezetet találtak.
 
-A tizenkét állítás összesített pontja egy tulajdonságszerű hozzáállást ír le a bizonytalansághoz. Nem azt méri, mennyi aggodalmad van éppen, nem klinikai szorongásszint, és szorongásos zavarról semmit sem árul el. A tételek nyílt hozzáférésű közleményekben ellenőrzött szövege és pontozása szerint tételenként 1–5 fokú, az összeg 12–60 (Vadivel 2022, Feng 2022).
+A tizenkét állítás összesített pontja egy tulajdonságszerű hozzáállást ír le a bizonytalansághoz. Nem azt méri, mennyi aggodalmad van éppen, nem klinikai szorongásszint, és szorongásos zavarról semmit sem árul el. A tételek nyílt hozzáférésű közleményekben ellenőrzött szövege és pontozása szerint tételenként 1–5 fokú, az összeg 12–60 (Feng 2022).
 
-A magyar fordítás itt helyi munka. Magyar validációs vizsgálat létezik (Bakos és Koós 2024, 1747 fős nem klinikai minta), az ott használt szöveget nem másoltam át, csak hivatkozom rá. Ez a vizsgálat nem erősítette meg megerősítő faktorelemzéssel a kéttényezős szerkezetet, a feltáró elemzés viszont ugyanazt a két tényezőt találta, és a belső megbízhatóság kiváló volt. Határpontot nem adunk meg: publikált értéket nem vettünk át.
+A magyar fordítás itt helyi munka. Magyar validációs vizsgálat létezik (Bakos és Koós 2024, 1747 fős nem klinikai minta), az ott használt szöveget nem másoltam át, csak hivatkozom rá. Ez a vizsgálat nem erősítette meg megerősítő faktorelemzéssel a kéttényezős szerkezetet, a feltáró elemzés viszont ugyanazt a két tényezőt találta, a belső megbízhatóság kiváló volt (α = 0,897), és az észlelt stresszel közepes mértékű összefüggést mutatott (r = 0,438). A szerzők szerint használat előtt további, nagy mintás vizsgálat kell. Határpontot nem adunk meg: publikált értéket nem vettünk át.
+
+[modell] A tizenkét tétel két részből áll. A prospektív rész hét tétele a jövőre irányuló nyugtalanságot kérdezi: zavar-e a váratlan, és kell-e előre mindent látnod (7–35 pont). A gátló rész öt tétele azt, hogy a bizonytalanság megállít-e, megbénít-e (5–25 pont). Az összpont 12–60. Két ember azonos összpontja mögött más lehet a kép: az egyiknél inkább az előre aggódás, a másiknál inkább a halogatás és a megtorpanás dominál, és ehhez más mozdulat illik: az előbbinél a felkészülés határainak kijelölése, az utóbbinál a kis, vállalható lépések. A két részről külön fejezet szól: ius12.pros és ius12.inh.
 
 ## Hogyan működik {d}
 
 [modell] A modell szerint a bizonytalan helyzet jelzésként hat: a figyelem a lehetséges rossz kimenetelre fordul, a gondolkodás „mi lesz, ha” irányt vesz, a test feszültebb lesz, a cselekvés pedig vagy a biztosíték felé tolódik (ellenőrzés, kérdezgetés, túltervezés), vagy elmarad, mert a döntés is kockázat. A rövid megkönnyebbülés után a bizonytalanság újra előjön.
 
-[kutatás] Dugas és munkatársai korai vizsgálatában a bizonytalanság-intolerancia volt a legfontosabb tényező, amely elkülönítette a generalizált szorongásos betegeket a nem klinikai kontrollcsoporttól (24 beteg, 20 kontroll). A minta kicsi volt, ezért ez inkább kiindulópont. McEvoy és Mahoney 328 kezelést kereső személyen azt találta, hogy a bizonytalanság-intolerancia részlegesen közvetítette a neuroticizmus és több szorongásos tünet, valamint a depresszió közti kapcsolatot. Shihata és csoportja a konstruktumot több zavart átfogó, kockázatot növelő és fenntartó tényezőnek tartja.
+[kutatás] Dugas és munkatársai korai vizsgálatában a bizonytalanság-intolerancia kulcsszerepet játszott abban, hogy a generalizált szorongásos betegeket el lehetett különíteni a nem klinikai kontrollcsoporttól (24 beteg, 20 kontroll). A minta kicsi volt, ezért ez inkább kiindulópont. McEvoy és Mahoney 328 kezelést kereső személyen azt találta, hogy a bizonytalanság-intolerancia részlegesen közvetítette a neuroticizmus és több szorongásos tünet, valamint a depresszió közti kapcsolatot. Shihata és csoportja a konstruktumot több zavart átfogó, kockázatot növelő és fenntartó tényezőnek tartja.
 
 [magyarázat] Ez kutatási összefüggés, nem ok-okozati ítélet rólad. Azt jelenti, hogy a bizonytalansághoz való viszony sok különböző nehézségben szerepet játszhat.
 
@@ -65,7 +67,7 @@ Az egyik hangod azt mondja: „ha mindent tudok, nyugodt leszek”. A másik: �
 
 Tipikus kiváltók: várakozás eredményre, új helyzet, változás a munkahelyen, kapcsolati határozatlanság, egészségügyi vizsgálat, pénzügyi döntés.
 
-[modell] A sématerápiás nyelv három reakciót különböztet meg.
+[modell] Ez a három reakció a sématerápia nyelvén íródott le (behódolás, elkerülés, túlkompenzálás); saját értelmezés, nem az IUS-12 kutatásából származik.
 
 **Behódolás.** A bizonytalanságot elviselhetetlennek fogadod el, és ennek megfelelően élsz: nem vállalsz, nem kezdesz.
 
@@ -89,7 +91,7 @@ Tipikus kiváltók: várakozás eredményre, új helyzet, változás a munkahely
 
 *Erősségek.* Aki nehezen viseli a bizonytalanságot, gyakran előrelátó, körültekintő és megbízható.
 
-*Vakfoltok.* Elsőként: a teljes biztonság nem létezik, ezért a keresése kimeríthet. Másodszor: a biztosítékkeresés megerősítheti azt a hitet, hogy a bizonytalanság veszélyes. Harmadszor: a kisebb szám nem mindig nyugalom, lehet, hogy óvatlanság.
+*Vakfoltok.* Elsőként: a teljes biztonság nem létezik, ezért a keresése kimeríthet. Másodszor: a biztosítékkeresés megerősítheti azt a hitet, hogy a bizonytalanság veszélyes. Harmadszor: a kisebb szám nem feltétlenül nyugalom, előfordulhat, hogy a kockázatok háttérbe szorulnak. Ezt a skála nem mutatja meg.
 
 ## Megkülönböztetés
 
@@ -103,7 +105,7 @@ Tipikus kiváltók: várakozás eredményre, új helyzet, változás a munkahely
 
 Határértéket nem rögzítünk, publikált értékhatár hiányában. Az alábbi sorok kizárólag támpontok.
 
-**Alacsonyabb tartomány.** A nem tudás többnyire elviselhető. Ez rugalmasság is lehet, de olykor azt jelenti, hogy a kockázatokat kevésbé veszed észre.
+**Alacsonyabb tartomány.** A nem tudás többnyire elviselhető. Ez rugalmasság is lehet. Előfordulhat, hogy a kockázatokat kevésbé veszed észre, de erre a skála nem ad bizonyítékot.
 
 **Középső tartomány.** Helyzettől függ: van, ami nem zavar, és van, ami igen. Érdemes megnézni, melyik téma emeli meg.
 
@@ -115,7 +117,7 @@ Az alábbi két ember kitalált; a te körülményeid mások lehetnek.
 
 ### Réka, 29 éves, kutató
 
-Réka egy pályázat eredményére vár, és a várakozás három hete elviselhetetlen. Az IUS-12 összpontja magas.
+Réka egy pályázat eredményére vár, és a várakozás három hete elviselhetetlen. Réka összpontja a skála felső részén van, de ez nem sáv.
 
 [példa] Rékánál a nyugtalanság főleg a várakozásra vonatkozik, nem a kimenetelre.
 
@@ -190,7 +192,7 @@ Sorold fel, mi aggaszt, majd jelöld meg, amihez van ráhatásod. A többinél �
 
 Jegyezd fel, hányszor kértél megerősítést vagy ellenőriztél. Csak figyelj, ne tiltsd meg magadnak.
 
-*Megjegyzés:* a szám önmagában nem baj; a minta a lényeg.
+*Megjegyzés:* a szám önmagában nem baj; a minta a lényeg. Ha a megerősítéskérés vagy az ellenőrzés kényszeres, azaz nem tudod abbahagyni, és napi életet akadályoz (órákat visz el, megállít a munkában vagy a kapcsolatban), az nem önsegítés dolga: szakemberhez érdemes fordulni.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -198,6 +200,6 @@ Ha a bizonytalanság okozta feszültség hónapokig nem enyhül, akadályozza a 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A skála rövid változata (Carleton 2007), klinikai és nem klinikai minták összevetése (Carleton 2012), az elméleti modellek áttekintése (Carleton 2016), a közvetítő szerep (McEvoy 2012), az aggódási modell (Dugas 1998), az eredeti skála szerkezete (Buhr 2002), a magyar változat vizsgálata (Bakos 2024), az érzelmi zavarok kutatási menetrendje (Shihata 2016).
+[kutatás] A skála rövid változata (Carleton 2007), az elméleti modellek áttekintése (Carleton 2016), a közvetítő szerep (McEvoy 2012), az aggódási modell (Dugas 1998), az eredeti skála szerkezete (Buhr 2002), a magyar változat vizsgálata (Bakos 2024), az érzelmi zavarok kutatási menetrendje (Shihata 2016), a tételek és pontozás nyílt hozzáférésű ellenőrzése (Feng 2022).
 
 A kutatások többsége angol nyelvű mintán készült, korrelációs, és a mögöttes modell vitatott. A magyar tételeket saját fordításban közöljük, a pontszám nem kórjelzés, és szakember nem nézte át.

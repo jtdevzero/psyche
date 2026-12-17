@@ -19,7 +19,14 @@ title: Sichtbarkeit und Anerkennung (Praktisches Selbstvertrauen)
 
 Die vier Items decken drei verschiedene Dinge ab: das Annehmen von Lob, das Aushalten öffentlicher Aufmerksamkeit und die Zuschreibung von Erfolg. Diese können zusammenhängen, sind aber nicht identisch: Jemand steht gern auf der Bühne und schreibt den Erfolg trotzdem dem Glück zu. Dieser Mittelwert kann solche Abweichungen verdecken. Der Fragebogen ist nicht validiert, hat keine Normdaten, und eine Validierung der ungarischen Fassung habe ich nicht gefunden; ein Item verschiebt den Mittelwert um 0,25 Punkte.
 
+- Lob annehmen (Item 1): das Annehmen von Lob.
+- Im Hintergrund bleiben, umgekehrt (Item 2): das Aushalten öffentlicher Aufmerksamkeit.
+- Worin ich gut bin (Item 3): das Annehmen von Lob und das Aussprechen des eigenen Verdienstes.
+- Glück, umgekehrt (Item 4): die Zuschreibung des Erfolgs.
+
 Das „Impostor-Phänomen“ misst sie nicht, dafür gibt es eigene, untersuchte Fragebögen. Sie zeigt nicht, ob du in dem, wofür du anerkannt wirst, tatsächlich gut bist, und auch nicht, ob der Rückzug in den Hintergrund deine Entscheidung oder ein Zwang ist. Die Bandgrenzen (etwa 2,8 und 3,8) sind lokale Vereinbarungen.
+
+Das „Impostor-Phänomen“ misst sie nicht; dafür gibt es eigene, geprüfte Fragebögen. Das Abwehren von Lob und das Zuschreiben des Erfolgs an Glück ist jedoch ein Muster, das dem Impostor-Erleben nahesteht, weshalb sich das Kapitel auf die Impostor-Forschung als Nachbargebiet bezieht und nicht als Ergebnis, das für diese vier Items entstand. Sie zeigt nicht, ob du in dem, wofür du anerkannt wirst, wirklich gut bist, und auch nicht, ob das Im-Hintergrund-Bleiben deine Entscheidung oder ein Zwang ist. Die Bandgrenzen (2,8 und 3,8) sind lokale Vereinbarungen.
 
 ## Wie es funktioniert {d}
 
@@ -38,6 +45,8 @@ Auch warum Aufmerksamkeit bei dir peinlich wurde, sieht man der Zahl nicht an. V
 [modell] Die erste ist die Bescheidenheitsnorm: Wenn in deinem Umfeld „Angeberei“ etwas Schlechtes war, kann das Annehmen von Lob peinlich geworden sein. Die zweite ist bedingte Anerkennung: Wer gelernt hat, dass Lob Leistung erfordert, kann im Lob einen neuen Maßstab hören. Die dritte ist frühere unangenehme Aufmerksamkeit: Die Beschämung nach Spott oder Herausstellung kann Sichtbarkeit mit Gefahr verbinden. Die vierte ist der Unterschied im Umfeld: Wenn du einer Gruppe angehörst, die sich von anderen unterscheidet (zum Beispiel wegen des Hintergrunds, des Geschlechts oder des Alters), kann Aufmerksamkeit mehr bedeuten.
 
 [kutatás] Patzak und Kolleginnen und Kollegen befragten 2017 online 459 leistungsstarke Studierende im ersten Studienjahr (315 Frauen). Ein höherer Wert beim Impostor-Phänomen ging mit geringerem Selbstmitgefühl einher, und das Selbstmitgefühl vermittelte den Zusammenhang zwischen Geschlechterrollen und dem Impostor-Erleben. [magyarázat] Das ist eine Querschnittsuntersuchung, daher lässt sich keine ursächliche Aussage treffen, und sie betrifft Studierende.
+
+[kutatás] Bernard und Kollegen befragten 157 afroamerikanische Studierende zu zwei Zeitpunkten. Laut der Studie sagte die Erfahrung rassistischer Diskriminierung höhere spätere Impostor-Werte voraus. [magyarázat] Das ist eine amerikanische Studierendenstichprobe und betrifft das Impostor-Erleben, nicht diese Skala; sie zeigt, dass Minderheitenstatus und Diskriminierung auch das Erleben von Aufmerksamkeit und Anerkennung prägen können. Auf ungarische Verhältnisse lässt sich das nicht eins zu eins übertragen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -167,23 +176,25 @@ Es folgen vier Versuche. Wenn starke Angst, Scham oder Panik über dich kommt, w
 
 ### 1. Danke, und fertig
 
-*Ziel:* Lob annehmen. *Zeit:* zwei Wochen.
-Sag auf Lob nur dies: „Danke.“ Notiere, was du gefühlt hast.
+*Ziel:* Lob annehmen. *Zeit:* zwei Wochen. Sag auf Lob nur dies: „Danke.“ Notiere, was du gefühlt hast.
+
+*Pass auf dich auf:* Wenn Lob eine schmerzhafte Erinnerung weckt, hör auf und sprich mit jemandem darüber.
 
 ### 2. Das Protokoll des Erfolgs
 
-*Ziel:* das eigene Verdienst sichtbar machen. *Zeitrahmen:* vier Wochen, ein Eintrag pro Woche.
-Schreib einen Erfolg so auf, dass deine Rolle darin vorkommt.
+*Ziel:* das eigene Verdienst sichtbar machen. *Zeitrahmen:* vier Wochen, ein Eintrag pro Woche. Schreib einen Erfolg so auf, dass deine Rolle darin vorkommt.
+
+*Pass auf dich auf:* Überschätze dich nicht; schreib nur die Schritte auf, die du tatsächlich selbst getan hast.
 
 ### 3. Ein Satz über mich
 
-*Ziel:* aussprechen, „worin ich gut bin“. *Zeit:* eine Woche.
-Schreib einen Satz auf und sag ihn dann jemandem, dem du vertraust.
+*Ziel:* aussprechen, „worin ich gut bin“. *Zeit:* eine Woche. Schreib einen Satz auf und sag ihn dann jemandem, dem du vertraust.
+
+*Pass auf dich auf:* Wenn dir das zu viel wird, fang kleiner an, oder es genügt, es nur aufzuschreiben.
 
 ### 4. Kleine Sichtbarkeit
 
-*Ziel:* Aufmerksamkeit aushalten. *Zeit:* drei Wochen.
-Melde dich in einer Besprechung zu Wort oder teile etwas, das du gemacht hast.
+*Ziel:* Aufmerksamkeit aushalten. *Zeit:* drei Wochen. Melde dich in einer Besprechung zu Wort oder teile etwas, das du gemacht hast.
 
 *Pass auf:* fang nicht mit dem schwierigsten Umfeld an.
 

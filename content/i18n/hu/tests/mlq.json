@@ -13,7 +13,7 @@
  "header.eyebrow": "Meaning in Life Questionnaire · Michael F. Steger",
  "header.title": "Mennyire érzed <em style=\"color:#d4a017\">értelmesnek</em> az életed",
  "header.lead": "Az MLQ két dolgot külön mér: mennyire <strong>érzed jelen</strong> az értelmet az életedben, és mennyire <strong>keresed</strong> azt. A kettő független: lehet valaki egyszerre megtalálta és tovább kereső, és lehet, hogy egyik sem jellemző rá.",
- "header.intro": "<p><strong>Kitöltés:</strong> szánj egy pillanatot arra, mi teszi számodra fontossá az életed. Mennyire igazak rád az alábbi állítások? Egy állítás fordított pontozású.</p><p>Alskálánként 5–35. A szerző javaslata szerint 24 felett magas.</p>",
+ "header.intro": "<p><strong>Kitöltés:</strong> szánj egy pillanatot arra, mi teszi számodra fontossá az életed. Mennyire igazak rád az alábbi állítások? Egy állítás fordított pontozású.</p><p>Alskálánként 5–35. A 24 feletti érték megjelölése helyi megállapodás, nem validált sáv.</p>",
  "sections.0.title": "10 állítás",
  "sections.0.items.0.t": "Értem, mi az életem értelme.",
  "sections.0.items.1.t": "Keresek valamit, amitől az életem értelmesnek érződik.",

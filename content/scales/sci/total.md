@@ -12,7 +12,7 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Éjjel kettőkor ébren fekszel, és számolod, hány óra alvás maradt. Reggel a kávé már a kávéfőző előtt jár a gondolataidban, napközben pedig a koncentráció csúszik el.
+[példa] Éjjel kettőkor ébren fekszel, és számolod, hány óra alvás maradt. Reggel már a kávén jár az eszed, napközben pedig a koncentráció csúszik el.
 
 [modell] A Sleep Condition Indicator nyolc kérdése egyszerre néz rá az elalvásra, az éjszakai ébrenlétre, az alvás minőségére, a nappali következményekre és arra, mióta tart a baj. Az összeg 0 és 32 között van, és itt a magasabb szám a jobb alvást jelenti. Nem laborvizsgálat és nem diagnózis, csak szűrő jellegű kép egy átlagos éjszakáról az elmúlt hónapban.
 
@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 Espie és mtsai (2014) az SCI-t mindennapi klinikai használatra fejlesztették, 30 941 fős mintán. A nyolc tétel az elalvás, az ébren maradás, az alvásminőség, a nappali működés, a teljesítmény, a probléma időtartama, a heti rossz éjszakák és a zavartság mértékére kérdez rá. A belső konzisztencia erős volt (α ≥ 0,86), és az eredmények összefüggtek a Pittsburgh Alvásminőségi Index és az Insomnia Severity Index pontszámaival.
 
-A szerzők szerint az eszköz a DSM-5 szerinti álmatlansági tünetek szűrésére alkalmas lehet. Ez a megfogalmazás óvatos, és nem jelent diagnózist. Hogy a közlemény pontosan melyik pontszámnál húz határt, az absztraktból nem derül ki; az alkalmazásban a 16 és az alatti érték „valószínű álmatlanság” sávja helyi konvenció, nem validált sáv.
+A szerzők szerint az eszköz a DSM-5 szerinti álmatlansági tünetek szűrésére alkalmas lehet. Ez a megfogalmazás óvatos, és nem jelent diagnózist. A 16 és az alatti érték „valószínű álmatlanság” sávja a szerzők közölt vágópontja (a PubMed-absztraktban nem szerepel, a szabad hozzáférésű teljes szövegben igen): az Insomnia Severity Indexhez hasonlítva tesztelték, és maguk is jelzik, hogy független klinikai értékeléssel még igazolni kell. Ez a közölt határérték az eredeti angol skálára vonatkozik; a magyar fordítás nem validált, ezért itt is csak tájékoztató jelzés.
 
 A helyi magyar fordítás nem validált. A kérdőív az alvás mennyiségét és a nappali álmosságot nem méri külön; erre az Epworth-skála szolgál (ess.total).
 
@@ -39,6 +39,8 @@ A helyi magyar fordítás nem validált. A kérdőív az alvás mennyiségét é
 [modell] Az álmatlanság legtöbbször egy kiváltó helyzettel indul: nehéz időszak, gyász, munkahelyi változás, betegség. A kiváltó elmúlhat, de a megtanult szokások (hosszú ágyban fekvés, éjszakai órafigyelés, nappali alvás) megtarthatják. Mások eleve érzékenyebbek: könnyebben ébrednek, és kevésbé tudnak lekapcsolni.
 
 [magyarázat] Testi okok is szóba jöhetnek: fájdalom, reflux, mellékhatás, pajzsmirigyprobléma, alvási apnoé vagy nyugtalan láb. Ezeket kérdőívvel nem lehet kizárni.
+
+[magyarázat] Az alvási higiénia (fény, kávé, képernyő, rendszeres ébredés) és a CBT-I nem ugyanaz. A higiénia alapszokás-rendezés, a CBT-I strukturált program: alvásnapló, az ágyban töltött idő összehangolása a tényleges alvással, az ágy és az alvás újra összekapcsolása, valamint az aggódó gondolatokkal való munka. Az ACP irányelve szerint a krónikus álmatlanság első kezelése a CBT-I, nem a gyógyszer (Qaseem és mtsai, 2016). Ezt érdemes képzett szakemberrel, szükség esetén az orvossal egyeztetve végezni; a fejezet gyakorlatai ezt nem pótolják.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -61,7 +63,7 @@ Késő esti képernyő, felgyülemlett teendők, éjszakai órafigyelés, hétv�
 
 ## Erősségek és vakfoltok
 
-A magas SCI-érték azt jelzi, hogy az alvásod jelenleg többnyire támogat; ennek vakfoltja lehet, hogy az apróbb jeleket (horkolás, nappali bóbiskolás) nem veszed észre. Az alacsony érték erőssége, hogy érzékeled a problémát, és ez a segítségkérés kiindulópontja; vakfoltja, hogy minden nehézséget az alvásra fogsz.
+A magas SCI-érték azt jelzi, hogy az alvásod jelenleg többnyire támogat; ennek vakfoltja lehet, hogy az apróbb jeleket (horkolás, nappali bóbiskolás) nem veszed észre. Az alacsony érték erőssége, hogy érzékeled a problémát, és ez a segítségkérés kiindulópontja; vakfoltja, hogy minden nehézséget az alvásra fogod.
 
 ## Megkülönböztetés
 
@@ -72,6 +74,8 @@ A magas SCI-érték azt jelzi, hogy az alvásod jelenleg többnyire támogat; en
 A határok helyi konvenciók, nem publikált klinikai értékek; a magyar változat nem validált.
 
 **25–32:** az alvásod többnyire elég jó. **17–24:** vannak nehezebb időszakok; érdemes alvásnaplót vezetni. **0–16:** az alvás tartósan nehézségeket okoz. Ez nem diagnózis. Ha ez hónapok óta fennáll, beszélj a háziorvosoddal.
+
+A sávok egész pontszámokra vonatkoznak, nem fedik egymást: a 16 még a legalsó sáv, a 17 már a középső. A 16-os határ a közölt vágópont (Espie és mtsai), a 24-es és a 25-ös helyi felosztás, nem publikált érték. A nyolc tétel mindegyike 0–4 pontot ér; az eredménynél a „gyenge pontok” azok a tételek, ahol a válaszod 0 vagy 1 pontot kapott, vagyis ahol a legnagyobb a nehézség. Két azonos összpontszám mögött így más-más gond állhat: az egyiknél az elalvás, a másiknál a nappali hatás.
 
 ## Esetek
 
@@ -118,17 +122,19 @@ Az alábbi gyakorlatok általános alvásszokásokra vonatkoznak; ha növelik a 
 
 *Cél:* a valós mintázat. *Idő:* 3 perc reggelente. Írd le, mikor feküdtél le, mikor keltél, és hogyan érezted magad.
 
+Mintasor: „Hétfő: lefeküdtem 23:15, elalvás kb. 45 perc, kétszer ébredtem, felkeltem 6:30; reggel fáradt, 2/5.” Mellé írhatsz egy sort a kávéról és az esti képernyőről. Ez a mintázat feltérképezésére való, nem pontos mérésre. *Vigyázz:* ha az éjszakai óranézés rosszabbá teszi, becsüld meg reggel, ne mérd.
+
 ### 2. Esti lassítás
 
-*Cél:* átmenet a nappalból. *Idő:* 30 perc. Halványabb fény, képernyő nélküli tevékenység.
+*Cél:* átmenet a nappalból. *Idő:* 30 perc. Halványabb fény, képernyő nélküli tevékenység. *Vigyázz:* ne válj kényszeressé; ha egy este kimarad, nem baj.
 
 ### 3. Gondolat-parkoló
 
-*Cél:* az esti aggódás kiszervezése. *Idő:* 10 perc. Írd le a teendőket és a gondjaidat.
+*Cél:* az esti aggódás kiszervezése. *Idő:* 10 perc. Írd le a teendőket és a gondjaidat. *Vigyázz:* ha az írás felkavar, elég a teendők listája.
 
 ### 4. Reggeli fény
 
-*Cél:* a napi ritmus rögzítése. *Idő:* 15 perc. Menj ki nappali fényre reggel.
+*Cél:* a napi ritmus rögzítése. *Idő:* 15 perc. Menj ki nappali fényre reggel. *Vigyázz:* ha a fény vagy a korai kelés a hangulatod miatt nehéz, szólj orvosnak.
 
 ## Mikor érdemes segítséget kérni?
 

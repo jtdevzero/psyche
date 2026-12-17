@@ -21,15 +21,19 @@ Dieser Bereich umfasst sechs Aussagen. Vier fragen nach der Häufigkeit (kommt d
 
 Die Oberfläche liest die Summe mit den von Cappelleri u. a. (1999) veröffentlichten Bereichen: 26–30, 22–25, 17–21, 11–16 und 10 oder weniger. Diese Veröffentlichung arbeitete mit den Daten von 1151 Männern, die alle sexuelle Aktivität versucht hatten und von denen die meisten an einer klinischen Arzneimittelstudie teilnahmen. Eine Frage stellt sich deshalb sofort: Wenn es im letzten Monat keine Gelegenheit oder keine Partnerin oder keinen Partner gab, zieht die Null für „nicht versucht“ die Summe nach unten, und daraus folgt kein Funktionsproblem.
 
+Die Items fragen nach dem Geschlechtsverkehr (Eindringen, Aufrechterhalten der Erektion bis zum Ende des Verkehrs). Wenn dein Leben nicht auf Geschlechtsverkehr ausgerichtet ist, du einen gleichgeschlechtlichen Partner oder keine Partnerschaft hast oder deine Intimität andere Formen hat, sagt der Wert weniger über dich aus, und die Antwort „nicht versucht“ ist völlig nachvollziehbar. Der Begriff der sexuellen Gesundheit (WHO) ist in der Regel weiter als die Funktion, deshalb lies das Ergebnis nicht als „Leistungsmessung“.
+
 Eine Diagnose gibt sie nicht. Eine Ursache sucht sie auch nicht: Sie trennt die gegenwärtige Erschöpfung nicht von einem seit Langem bestehenden Problem und weiß nicht, wie sehr dich das belastet. Eine Validierung der ungarischen Fassung habe ich nicht gefunden; die Aussagen wurden vor Ort übersetzt und nicht mit dem offiziellen Instrument verglichen.
 
 ## Wie es funktioniert {d}
 
 [modell] Eine Erektion ist ein körperliches Ereignis, aber nicht nur das: Sie ist ein Nerven-, Gefäß- und Hormonprozess, den auch Aufmerksamkeit, Stimmung und Situation beeinflussen. Deshalb kann dieselbe körperliche Ausgangslage an einem Abend anders funktionieren als an einem anderen. Die Skala fragt nicht nach dieser Schwankung, sondern gibt nur das Gesamtbild der letzten vier Wochen.
 
-Die begleitenden Kreisläufe der Leistungsangst sind gut bekannt. Nach einem schwierigeren Abend taucht vor dem nächsten die Erwartung auf („heute klappt es auch nicht“), die Aufmerksamkeit richtet sich auf den Körper, und die Anspannung verschlechtert die Lage selbst. Das Ergebnis bestätigt die Angst, deshalb verstärkt sich der Kreislauf. Nach dem Überblick von Pyke (2020) betrifft sexuelle Leistungsangst 9–25 Prozent der Männer und trägt zur Entstehung einer psychogenen erektilen Dysfunktion bei. Die Veröffentlichung merkt an, dass es dafür keine eigene Diagnose gibt und die Zahl der Behandlungsstudien gering ist.
+[modell] Der Kreislauf der Leistungsangst ist ein bekanntes Muster. Nach einem schwierigeren Abend stellt sich vor dem nächsten die Erwartung ein („heute klappt es auch nicht“), die Aufmerksamkeit richtet sich auf den Körper, und die Anspannung selbst verschlechtert die Situation. Das Ergebnis bestätigt die Angst, und der Kreis verstärkt sich.
 
 [kutatás] Rosen und Kollegen (1997) prüften den ursprünglichen IIEF sprachlich in mehreren Sprachen, fanden fünf Faktoren, und die innere Zuverlässigkeit der einzelnen Bereiche lag über 0,73. Cappelleri u. a. (2016) zeigten anhand von Daten einer Sildenafil-Studie, dass mit dem Anstieg des EF-Wertes auch der „Erfolg“ der einzelnen Aussagen steigt; bei einem Wert von 22 lag zum Beispiel die Wahrscheinlichkeit, die Erektion aufrechtzuerhalten, bei 67 Prozent und die des Selbstvertrauens bei 32 Prozent.
+
+[kutatás] Rosen und Kollegen (1997) validierten den ursprünglichen IIEF sprachlich in zehn Sprachen, fanden fünf Faktoren, und die interne Reliabilität der einzelnen Bereiche (Cronbach-Alpha) lag bei 0,73 oder höher. Cappelleri und Kollegen (2016) zeigten anhand von Daten einer Sildenafil-Studie, dass mit steigendem EF-Wert auch der „Erfolg“ der Items steigt; bei einem Wert von 22 betrug die Wahrscheinlichkeit einer „erfolgreichen“ Antwort (eine der beiden günstigsten Kategorien) beim Aufrechterhalten der Erektion 67 und bei der Zuversicht 32 Prozent.
 
 [magyarázat] Das legt nahe, dass das Selbstvertrauen von den Indikatoren als letztes zurückkehrt. Auch nach einem gelungenen Abend folgt das Vertrauen nicht unbedingt sofort.
 
@@ -65,6 +69,8 @@ Auslöser können eine neue Partnerin oder ein neuer Partner sein, das erste Mal
 
 **Gesundheit.** Wenn die Veränderung anhaltend ist oder plötzlich auftrat, sollte sie auch medizinisch abgeklärt werden.
 
+**Sicherheit.** Der Inhalt von online aus ungeprüfter Quelle bestellten „Potenzmitteln“ kann unsicher sein. Die gleichzeitige Einnahme von erektionsfördernden Arzneimitteln und nitrathaltigen Herzmedikamenten kann zu einem starken Blutdruckabfall führen, weshalb nach Chrysant (2013) die gemeinsame Einnahme verboten ist. Nimm Medikamente deshalb nur nach einer ärztlichen Untersuchung.
+
 **Arbeit und Stress.** Anhaltender Druck und Schlafmangel verändern auch die körperliche Reaktion.
 
 **Selbstbild.** Für viele Männer ist die Funktion Teil des Selbstwertgefühls; das erhöht den Einsatz.
@@ -91,15 +97,17 @@ Aus den sechs Aussagen ergibt sich eine Summe von 1 bis 30. Die folgenden Zeilen
 
 **11–16 und unter 10.** Die Schwierigkeit war häufig oder durchgehend. Das bedeutet keine Diagnose, aber es ist berechtigt, bei deiner Ärztin oder deinem Arzt einen Termin zu machen. Wenn die Antworten „nicht versucht“ einen großen Teil des Wertes ausmachen, ist der Wert weniger aussagekräftig.
 
+**11–16 und 10 oder weniger.** Die Schwierigkeit war häufig oder dauerhaft. Das bedeutet keine Diagnose, aber ein Termin bei deiner Ärztin oder deinem Arzt ist angebracht. Wenn die Antworten „nicht versucht“ den größten Teil des Wertes ausmachen, ist der Wert weniger aussagekräftig.
+
 ## Fallbeispiele
 
-Gergő, Tamás und Zoltán sind erfundene Figuren. Deine Situation kann von ihnen abweichen.
+Máté, Tamás und Zoltán sind erfundene Figuren. Deine Situation kann von ihnen abweichen.
 
-### Gergő, 29, Entwickler
+### Máté, 29, Entwickler
 
-Gergő ist seit zwei Monaten in einer neuen Beziehung. Nach dem ersten gemeinsamen Abend hatte er Angst, dass es „wieder nicht klappt“, und bei den folgenden Gelegenheiten ging es tatsächlich weniger gut.
+Máté ist seit zwei Monaten in einer neuen Beziehung. Nach dem ersten gemeinsamen Abend hatte er Angst, dass es „wieder nicht klappt“, und bei den folgenden Gelegenheiten ging es tatsächlich weniger gut.
 
-[példa] Bei Gergő wandte sich die aus der Erwartung aufgebaute Aufmerksamkeit dem Körper zu, und der Kreislauf verstärkte sich selbst.
+[példa] Bei Máté wandte sich die aus der Erwartung aufgebaute Aufmerksamkeit dem Körper zu, und der Kreislauf verstärkte sich selbst.
 
 Sein Freund fragt:
 
@@ -108,7 +116,7 @@ Sein Freund fragt:
 > „Und auf das Mädchen?“
 > „Auf sie nicht wirklich.“
 
-Gergő bespricht mit seiner Partnerin, dass bei den ersten Malen nicht das „Schaffen“ das Ziel ist. Innerhalb weniger Wochen löst sich die Anspannung.
+Máté bespricht mit seiner Partnerin, dass bei den ersten Malen nicht das „Schaffen“ das Ziel ist. Innerhalb weniger Wochen löst sich die Anspannung.
 
 [kérdés] Was wäre, wenn du beim nächsten Mal auf die Berührung des anderen achten würdest statt auf deinen eigenen Zustand?
 

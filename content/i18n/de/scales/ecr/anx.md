@@ -25,11 +25,13 @@ Die ungarische Formulierung einiger Aussagen ist umständlich. Die 33. („Ich m
 
 Die Skala misst nicht, wie sehr du deinen Partner liebst, und sie zeigt nicht, wie stabil deine Beziehung ist. Sie fällt auch kein Urteil über deinen Bindungs-„Typ“: Die Oberfläche bildet den Stilnamen aus der Kombination zweier Mittelwerte mit der Grenze 3,5, und das ist eine lokale Vereinbarung, kein veröffentlichter Wert. Sie ist kein diagnostisches Instrument und ersetzt nicht das Gespräch mit jemandem, der deine Lebensgeschichte kennt.
 
+Die ECR-R-Aussagen handeln vom Partner bzw. der Partnerin („mein Partner …“), die Skala misst also die Bindung in der Paarbeziehung. Wie du an deine Eltern, Freunde oder Kollegen gebunden bist, zeigt sie nicht: Dieselbe Zahl sagt darüber nichts aus. Wenn dich Familie oder Freundschaft interessieren, stellt der ECR-RS-Fragebogen der Plattform (Bindung nach Beziehung) dieselben neun Aussagen getrennt zu Mutter, Vater, Partner und Freund. Der ECR-RS ist ein anderes Instrument, deshalb vergleichst du die beiden Werte besser nicht, sondern legst sie nur nebeneinander.
+
 ## Wie es funktioniert {d}
 
-Bindungsangst lässt sich als überempfindliche Alarmanlage in der Beziehung vorstellen. Die Aufgabe dieses Systems wäre es, ein Signal zu geben, wenn der andere unerreichbar wird. Bei höherer Angst schlägt dieses System früher und stärker an und schaltet sich schwerer wieder ab.
+[modell] Bindungsangst lässt sich als überempfindliche Alarmanlage in der Beziehung vorstellen. Die Aufgabe dieses Systems wäre es, ein Signal zu geben, wenn der andere unerreichbar wird. Bei höherer Angst schlägt dieses System früher und stärker an und schaltet sich schwerer wieder ab.
 
-Der Kreislauf läuft meist so. Ein Signal (späte Antwort, kurzer Satz, ein verplantes Wochenende) → Gedanke („Mit mir stimmt etwas nicht“, „Ich bin ihm nicht mehr wichtig“) → Gefühl (Unruhe, Enge, Wut) → Körpersignal (schneller Herzschlag, verkrampfter Magen, Schlafprobleme) → Verhalten (Kontrollieren, Nachfragen, Kontaktsuche oder auch gekränktes Schweigen) → Folge (der andere beruhigt dich oder zieht sich zurück, und der Kreislauf verstärkt sich).
+[modell] Der Kreislauf läuft meist so. Ein Signal (späte Antwort, kurzer Satz, ein verplantes Wochenende) → Gedanke („Mit mir stimmt etwas nicht“, „Ich bin ihm nicht mehr wichtig“) → Gefühl (Unruhe, Enge, Wut) → Körpersignal (schneller Herzschlag, verkrampfter Magen, Schlafprobleme) → Verhalten (Kontrollieren, Nachfragen, Kontaktsuche oder auch gekränktes Schweigen) → Folge (der andere beruhigt dich oder zieht sich zurück, und der Kreislauf verstärkt sich).
 
 [modell] Forschende der Bindungstheorie nennen die ängstliche Funktionsweise eine hyperaktivierende Strategie: Die Suche nach Nähe nimmt zu, die Aufmerksamkeit verengt sich auf die Erreichbarkeit des anderen, und Bedrohung tritt schnell und lebhaft auf. Laut dem Übersichtsartikel von Mikulincer und Shaver trägt Bindungsunsicherheit wesentlich zu psychischen Störungen bei, und die Stärkung der Sicherheit kann die Besserung unterstützen (Mikulincer und Shaver, 2012). Die Übersicht beweist die Richtung des Zusammenhangs nicht und bedeutet nicht, dass ängstliche Bindung die „Ursache“ irgendeiner Krankheit wäre.
 
@@ -45,7 +47,7 @@ Der Fragebogen verrät nicht, warum deine Angst gerade so ausgeprägt ist. Die f
 
 [modell] Ein theoretischer Weg ist die frühe Fürsorge: Wenn ein Kind erlebt hat, dass das Elternteil manchmal warm und da ist, manchmal zerstreut, unberechenbar oder überlastet, hat es möglicherweise gelernt, dass es Nähe lauter und ausdauernder suchen muss. Ein anderer Weg sind spätere Beziehungserfahrungen: Nach einer erschütternden Trennung, nach Untreue oder einem plötzlichen Verlust wird die Wachsamkeit bei vielen stärker. Auf dem dritten Weg stehen Unterschiede in Persönlichkeit und Stressempfindlichkeit, die man als Veranlagung mitbringt: Dasselbe unsichere Signal löst bei manchen einen stärkeren Alarm aus.
 
-[kutatás] Laut Fraley und Roisman zeigt sich in langen Längsschnittstudien, dass der Zusammenhang zwischen dem Bindungsstil im Erwachsenenalter und der frühen Fürsorge schwach ist und über die Messbereiche hinweg nicht einheitlich. Die Stile sind in Kindheit und Jugend formbarer, und die frühe Erfahrung legt das Ergebnis im Erwachsenenalter nicht fest (Fraley und Roisman, 2019).
+[kutatás] Nach Fraley und Roisman zeigen Längsschnittstudien, dass der Zusammenhang zwischen dem Bindungsstil Erwachsener und früher Fürsorge schwach und über Messbereiche hinweg uneinheitlich ist. Nach den Autoren erscheinen Bindungsstile in Kindheit und Jugend formbarer als im Erwachsenenalter, und frühe Erfahrung bestimmt das Ergebnis im Erwachsenenalter nicht (Fraley und Roisman, 2019).
 
 [magyarázat] Deshalb ist Vorsicht angebracht, bevor du deine jetzige Angst auf ein einziges altes Ereignis zurückführst. Der Fragebogen weiß nichts über die Vergangenheit, und die Forschung behauptet nicht, dass die frühe Erfahrung allein das Muster im Erwachsenenalter entscheidet.
 
@@ -89,11 +91,11 @@ Die Angst wird am häufigsten in Situationen aktiv, in denen die Erreichbarkeit 
 
 **Partnerschaft.** Hier ist sie am stärksten: Die Wellen von Nähe und Distanz wirken sich unmittelbar auf die Stimmung aus. Der Bindungsstil des anderen spielt eine große Rolle, denn die natürliche Distanz eines eher vermeidenden Partners kann der ängstlichen Seite wie Ablehnung vorkommen, und das Suchen der ängstlichen Seite dem eher Vermeidenden wie Drängen.
 
-**Freundschaft.** Viele sind hier weniger ängstlich, und doch zeigt sie sich: der Schmerz einer nicht erwiderten Einladung oder davon, bei einem Plan übergangen zu werden, das Gefühl „er ist mir wichtiger als ich ihm“.
+**Freundschaft.** Viele sind hier weniger ängstlich, trotzdem kann es auftreten: der Schmerz einer unerwiderten Einladung oder eines Plans, aus dem man herausfällt, das Gefühl „der andere ist mir wichtiger als ich ihm“. Die ECR-R-Aussagen fragen nach dem Partner, deshalb sagt für diesen Bereich der Freundesblock des ECR-RS mehr aus.
 
-**Familie.** Die Beziehung zu Eltern und Geschwistern ist ein häufiger Ort heutiger Angst: Hier kehren die alten Rollen (die Fürsorgliche, der Streitbare) leicht zurück.
+**Familie.** Die Beziehung zu Eltern und Geschwistern ist für viele ein häufiger Ort der Angst: Alte Rollen (die Fürsorgliche, der Streitbare) kehren hier leicht zurück. Der ECR-R misst das nicht; die Bindung an die Eltern kann der Mutter- und der Vaterblock des ECR-RS zeigen.
 
-**Arbeit.** Wenn Rückmeldungen unregelmäßig kommen, kann die ängstliche Funktionsweise auch das Schweigen von Vorgesetzten oder Kolleginnen und Kollegen als Signal nehmen. Die Beziehung ist hier kleiner, die Wirkung trotzdem real.
+**Arbeit.** Wenn Rückmeldungen unregelmäßig sind, kann die ängstliche Funktionsweise auch das Schweigen von Vorgesetzten oder Kollegen als Signal nehmen. Die Skala misst Arbeitsbeziehungen nicht, die Wirkung kann trotzdem real sein.
 
 **Online-Präsenz.** Lesebestätigungen, „zuletzt online“ und Aktivität in sozialen Medien sind ein neuer, ständiger Reiz für Menschen, die empfindlich auf Unsicherheit reagieren. Das ist nicht die Schuld der Technik, aber in diesem Bereich kann eine bewusste Pause helfen.
 
@@ -121,13 +123,17 @@ Die beiden Seiten speisen sich aus derselben Quelle: Die Wichtigkeit der Verbund
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Grenzen sind Vereinbarungen der Bequemlichkeit, keine Normen: Wir haben den Bereich von 1 bis 7 in fünf gleiche Teile geteilt (ca. 2,2; 3,4; 4,6; 5,8). Einen Vergleichswert aus einer ungarischen Stichprobe gibt es nicht, deshalb wissen wir nicht, wo ein Mittelwert im Vergleich zu Erwachsenen in Ungarn steht.
+Die Grenzen sind Vereinbarungen der Bequemlichkeit, keine Normen. Die Plattform teilt den Bereich 1–7 der Antwortskala in fünf gleiche Teile (die Grenzen sind 2,2; 3,4; 4,6 und 5,8) und sagt, wo dein Mittelwert innerhalb der Skala selbst liegt. Einen Vergleichswert aus einer ungarischen Stichprobe gibt es nicht, deshalb wissen wir nicht, wo ein Mittelwert im Vergleich zu Erwachsenen in Ungarn steht.
 
-**Niedrig (unter 3,4).** Die Unsicherheit der Beziehung beschäftigt dich selten. Du beruhigst dich ziemlich leicht, wenn der andere für ein paar Stunden verschwindet. Es lohnt sich zu überlegen, ob das echte innere Sicherheit ist oder zum Teil ein Zurückstellen deiner Bedürfnisse.
+**Sehr niedrig (unter 2,2).** Die Unsicherheit der Beziehung beschäftigt dich kaum. Es lohnt sich zu überlegen, ob das echte innere Sicherheit ist oder teils das Zurückstellen deiner eigenen Bedürfnisse.
 
-**Mittel (zwischen 3,4 und 4,6).** Manchmal beunruhigt dich die Unerreichbarkeit des anderen, manchmal nicht. Die Phase der Beziehung und deine derzeitigen Belastungen spielen eine große Rolle.
+**Niedrig (2,2 bis 3,4).** Die Unsicherheit beschäftigt dich selten. Du beruhigst dich ziemlich leicht, wenn der andere für ein paar Stunden verschwindet.
 
-**Hoch (über 4,6).** Die Unsicherheit der Beziehung rückt oft in den Vordergrund, und das Bedürfnis nach Bestätigung ist stark. Das ist keine Krankheit, sondern ein Hinweis darauf, dass du für Beziehungssicherheit mehr brauchst, als deine jetzige Situation bietet.
+**Mittel (3,4 bis 4,6).** Manchmal beunruhigt dich die Unerreichbarkeit des anderen, manchmal nicht. Die Phase der Beziehung und deine aktuellen Belastungen spielen eine große Rolle.
+
+**Hoch (4,6 bis 5,8).** Die Unsicherheit der Beziehung rückt oft in den Vordergrund, und das Bedürfnis nach Bestätigung ist stark. Das ist keine Krankheit. Es kann ein Hinweis sein, dass du für Beziehungssicherheit mehr brauchst, als deine jetzige Situation bietet, aber es kann auch ein dauerhaftes Merkmal, die gerade durchlebte Phase oder die Wirkung des Verhaltens eines Partners sein.
+
+**Sehr hoch (5,8 oder mehr).** Die Sicherheit der Beziehung nimmt in deinem Alltag viel Raum ein. Auch das ist keine Diagnose, aber wenn es schon lange so ist und deine Kraft aufzehrt, lohnt es sich, es mit einer Fachperson zu besprechen (siehe unten den Abschnitt zur Hilfesuche).
 
 Der Stilname wechselt bei der Grenze 3,5, deshalb ist ein Mittelwert von 3,6 dort „hoch“, hier noch mittel. Die beiden Vereinbarungen unterscheiden sich, und keine ist ein wissenschaftlicher Grenzwert. Mehr als das Etikett sagen das Verhältnis der beiden Achsen und die Veränderung über die Zeit.
 
@@ -202,6 +208,14 @@ Sätze, die helfen können, wenn du aussprechen möchtest, was in mir vorgeht. S
 - Statt: stummes Beleidigtsein. Versuche es so: „Ich bin gerade wütend und will nichts sagen, was ich bereue. Können wir in einer halben Stunde reden?“
 - Statt: „Ist doch egal, ich brauche nichts.“ Versuche es so: „Ich möchte, dass du heute Abend bei mir bist. Wenn es nicht geht, sag mir, wann du Zeit hast.“
 - Der Satz des anderen: „Ich sehe, dass du angespannt bist. Ich bin da, aber ich muss jetzt schlafen, ich rufe dich morgen früh an.“
+
+## Wohin kann es sich bewegen?
+
+[kutatás] Nach einem systematischen Überblick schien nach psychologischer Therapie die Bindungssicherheit zu steigen und die Bindungsangst zu sinken, bei der Vermeidung war die Richtung nicht eindeutig. Die Autoren betonen selbst, dass weitere kontrollierte Studien nötig sind, um das zu bestätigen (Taylor und Mitarbeitende, 2015).
+
+[modell] Es ist eine theoretische Vorstellung, dass eine dauerhaft verfügbare, zugewandte Beziehung (eine Partnerschaft, ein Freund oder eine Therapeutin) das Sicherheitsgefühl mit der Zeit verbessern kann; das wird oft „erworbene Sicherheit“ genannt. Wir stellen das hier nicht auf Grundlage einer einzelnen Studie fest, sondern als theoretischen Rahmen dar.
+
+[magyarázat] Nach dem Fraley-Bild oben ist dein Wert nicht festgelegt: Es gibt eine relativ stabile Grundlinie, aber sie ist kein Schicksal. Eine sicherheitgebende Erfahrung löscht die Angst nicht aus; sie lässt eher Angst und Beziehung gleichzeitig bestehen. Wenn die Angst lange viel Raum einnimmt, ist Hilfe (siehe unten) der erprobte Weg.
 
 ## Übungen
 

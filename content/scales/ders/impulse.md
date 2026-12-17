@@ -22,11 +22,13 @@ Ez a szám egy pillanatfelvétel, nem ítélet és nem orvosi megállapítás. S
 
 ## Mit mér a skála, és mit nem {d}
 
-A DERS-SF hat területe közül ez a legrövidebbnek tűnő, hiszen három állításból áll, és mind a három a feldúlt pillanatra vonatkozik: elveszíted az irányítást, nehezen kontrollálod a viselkedésedet, elveszíted a kontrollt a tetteid felett. Ötfokú gyakorisági skálán felelsz, az 5 a „szinte mindig”. Fordított tétel nincs, ezért a válaszok simán összeadódnak.
+A DERS-SF mind a hat területéhez három állítás tartozik, így ez sem több és nem is kevesebb a többinél. Az impulzusterület három állítása a feldúlt pillanatra vonatkozik: elveszíted az irányítást, nehezen kontrollálod a viselkedésedet, elveszíted a kontrollt a tetteid felett. Ötfokú gyakorisági skálán felelsz, az 5 a „szinte mindig”. Fordított tétel nincs, ezért a válaszok simán összeadódnak. A három állítás nem három külön képességet kérdez, inkább ugyanannak a tapasztalatnak három megfogalmazása: az első az irányítás elvesztéséről, a második a viselkedés kontrollálásának nehézségéről, a harmadik a kontroll elvesztéséről szól. Ha csak az egyikre válaszolsz magasra, az elsősorban a szóhasználatodról és arról mond valamit, hogy melyik megfogalmazás áll közel hozzád; három közelálló állításból nem lehet különálló jelentést kiolvasni.
+
+Ez az alskála a teljes DERS (lásd DERS-SF összpontszám) nélkül keveset ér. Sloan és munkatársai 2026-os metaanalízise (188 vizsgálat, 15 diagnózis) szerint a teljes DERS-pontszám mind a 12 elemzett zavarcsoportnál nagy különbséget mutatott az egészséges kontrollhoz képest, tehát a magas érték nem utal egyetlen zavarra, és önmagában nem mondja meg az okot.
 
 A rövid formát Kaufman és munkatársai dolgozták ki 2016-ban az eredeti DERS tételeinek feléből, hat alskálával. A portugál változat 646 fős mintán elfogadható illeszkedést mutatott (Gouveia és munkatársai). Hallion és munkatársai kezelést kereső felnőtteknél (N = 427) azt látták, hogy a DERS és rövid változatai egy közös, általános zavartsági tényezőre épülnek, az alskálák pedig ennél kisebb, külön hozzájárulást adnak.
 
-Két óvatosság következik ebből. Egyrészt három tételből nem lehet finom különbségeket kiolvasni, ezért az alskálát az összpontszám mellett érdemes nézni. Másrészt ez a magyar szöveg itt, az oldalon készült fordítás: magyar mintán nem próbálták ki, és nincs hozzá normatáblázat. Azt sem tudjuk meg belőle, mit csináltál valójában, csak azt, hogyan látod magad, és ez eltérhet attól, amit egy kívülálló látna.
+Két óvatosság következik ebből. Egyrészt három tételből nem lehet finom különbségeket kiolvasni, ezért az alskálát az összpontszám mellett érdemes nézni. Másrészt ez a magyar szöveg itt, az oldalon készült fordítás: a rövid forma ezen fordítását magyar mintán nem vizsgálták, és nincs hozzá normatáblázat. Azt sem tudjuk meg belőle, mit csináltál valójában, csak azt, hogyan látod magad, és ez eltérhet attól, amit egy kívülálló látna.
 
 [kutatás] Berg és munkatársai 115 vizsgálat, összesen 40 432 résztvevő adatait összegezték az impulzivitás UPPS-modelljéről. A „negatív sürgetés” (negative urgency) mutatta a legnagyobb összefüggéseket a pszichés problémák széles körével, vagyis az, aki érzelmi nyomás alatt kapkod, többféle nehézségnél kerül elő. Ez a fogalom közel áll ahhoz, amit a DERS három tétele kérdez, de nem azonos vele: az urgency-skálák hajlamot mérnek, a DERS tétele a „feldúlt állapotban” helyzetre szűkít.
 
@@ -42,7 +44,7 @@ Egy tipikus folyamat négy lépcsőből áll. Először megjelenik a belső hull
 
 [magyarázat] Ez átrendezi a kérdést. A „nincs akaratom” helyett pontosabb lehet az, hogy az elme a megkönnyebbülést szolgálja, nem a későbbi célt. A késztetés mögött nem gyengeség, hanem sürgős szabályozási igény áll, amely rossz eszközt választ.
 
-[kutatás] Schmeichel négy kísérletében az érzelmi kifejezés eltúlzása után a résztvevők válaszgátlása gyengébb lett, ami a végrehajtó kontroll korlátozott készletére utalt. Csakhogy egy 23 laborra kiterjedő, előre regisztrált ismétlés (Hagger és munkatársai, N = 2141) a hasonló „kimerülési” hatást gyakorlatilag nullának találta (d = 0,04). Egy-egy késztetés tehát nem feltétlenül azért győz, mert „elfogyott az erőd”; a mechanizmus ma még vitatott.
+[kutatás] Schmeichel négy kísérletében a végrehajtó kontrollt igénylő korábbi feladat (a figyelem irányítása, memóriafrissítés, az érzelmi kifejezés eltúlzása) után a következő kontrollfeladat gyengébben sikerült; az érzelmi kifejezés eltúlzása után a résztvevők válaszgátlása gyengébb lett. Ez a végrehajtó kontroll korlátozott készletére utalt. Csakhogy egy 23 laborra kiterjedő, előre regisztrált ismétlés (Hagger és munkatársai, N = 2141) a hasonló „kimerülési” hatást gyakorlatilag nullának találta (d = 0,04). Egy-egy késztetés tehát nem feltétlenül azért győz, mert „elfogyott az erőd”; a mechanizmus ma még vitatott.
 
 ## Honnan alakulhat ki {d}
 
@@ -50,11 +52,11 @@ Hogy te miért kapod el magad így, azt egy három tételes skálából nem lehe
 
 [modell] Az első a temperamentum: aki gyorsan és erősen reagál, annak a késztetés és a döntés között kevesebb idő marad, ugyanaz a helyzet nagyobb hullámot ad. A második a tanulás: ahol a felnőttek maguk is kiabálva, ajtót csapva vagy evéssel, ivással vezették le a feszültséget, ott a gyerek ezt a mintát láthatta „normálisnak”. Ahol viszont az érzésekre büntetés vagy gúny jött, ott előfordulhat, hogy a hullámot titkolni kellett, és a kitörés ritkábban, de hevesebben jött. A harmadik út a mostani terhelés: tartós alváshiány, alkohol, krónikus fájdalom, kiégés vagy gyász átmenetileg lecsökkenti a rendelkezésre álló fékezőkészséget.
 
-[kutatás] Li és munkatársai 191 cikk, 164 459 fiatal adatát összegző metaanalízise szerint a szülői nevelés és a serdülők önkontrollja mérsékelten, kétirányúan függ össze (r ≈ 0,20 keresztmetszetben, 0,16 hosszú távon), és a fiatal önkontrollja a későbbi szülői viselkedést is befolyásolta. Moffitt és munkatársai hosszú követéses vizsgálata szerint a gyerekkori önkontroll gradiense a felnőttkori egészséggel, anyagi helyzettel és a közbiztonságot érintő kimenetekkel függött össze. Ezek csoportszintű mintázatok, és az önkontroll fogalma tágabb, mint a feldúlt állapotbeli impulzus.
+[kutatás] Li és munkatársai 191 cikk, 164 459 fiatal adatát összegző metaanalízise szerint a szülői nevelés és a serdülők önkontrollja szerény, kétirányú összefüggést mutat (r ≈ 0,20 keresztmetszetben, 0,16 hosszú távon), és a fiatal önkontrollja a későbbi szülői viselkedést is befolyásolta. Moffitt és munkatársai hosszú követéses vizsgálata szerint a gyerekkori önkontroll gradiense a felnőttkori egészséggel, anyagi helyzettel és a közbiztonságot érintő kimenetekkel függött össze. Ezek csoportszintű mintázatok, és az önkontroll fogalma tágabb, mint a feldúlt állapotbeli impulzus.
 
 [magyarázat] Ezekből nem olvasható ki, hogy nálad a nevelés okozta volna a nehézséget, és az sem, hogy végleges. A szülő és a gyerek egymásra is hat: a türelmetlenebb gyerek más bánásmódot kap. Az is megeshet, hogy a korai évekről keveset tudsz, vagy hogy a mostani gyorsaság főleg az elmúlt hónapok terhéből ered.
 
-[kutatás] Christian és munkatársai 306 egyetemistánál azt vizsgálták, hogy a figyelemhiányos-hiperaktív (ADHD-) és az evészavari tünetekhez az érzelemszabályozási nehézségek vagy a negatív sürgetés járul-e hozzá. Az érzelemszabályozási nehézségek mindkét tünetcsoporttal önállóan összefüggtek, a negatív sürgetés csak az evészavari tünetekkel. A szerzők szerint a két fogalom nem ugyanaz, és az érzelemszabályozási nehézségek lehetnek a tágabb közös sérülékenység.
+[kutatás] Christian és munkatársai 306 egyetemistánál azt vizsgálták, hogy a figyelemhiányos-hiperaktív (ADHD-) és az evészavari tünetekhez az érzelemszabályozási nehézségek vagy a negatív sürgetés járul-e hozzá. Az érzelemszabályozási nehézségek az ADHD- és az evészavari tünetek minden vizsgált dimenziójával önállóan összefüggtek; a negatív sürgetés, ha a két mutatót egyszerre vették figyelembe, az ADHD-tünetekkel nem, csak az evészavari tünetek egy részével (globális és bulimiás tünetek, soványságra törekvés). A szerzők szerint a két fogalom nem ugyanaz, és az érzelemszabályozási nehézségek lehetnek a tágabb közös sérülékenység.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -74,7 +76,9 @@ A harmadik feszültség a sebesség és az igazság között húzódik: ha azonn
 - „Jobb, ha csinálok valamit, bármit.”
 - „Megint elszúrtam, milyen ember vagyok én?”
 
-A „már mindegy” és a „megint elszúrtam” mondatok különösen hajlamosak a körforgásra: az egyik a második lépést engedi, a másik a szégyent hozza, ami a harmadik lépést készíti elő. Nolen-Hoeksema és munkatársai áttekintése szerint a rágódás összefügg a binge-evéssel, az ivással és az önsértéssel is, ami arra utal, hogy a belső szóváltás gyakran előkészíti a cselekvést.
+A „már mindegy” és a „megint elszúrtam” mondatok különösen hajlamosak a körforgásra: az egyik a második lépést engedi, a másik a szégyent hozza, ami a harmadik lépést készíti elő.
+
+[kutatás] Nolen-Hoeksema és munkatársai áttekintése szerint a rágódás összefügg a binge-evéssel, az ivással és az önsértéssel is. Az összefüggés nem bizonyítja, hogy a belső szóváltás idézi elő a cselekvést, de azt jelzi, hogy a kettő sokszor együtt jár.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -102,17 +106,19 @@ A nehézség jellemzően akkor mutatkozik, amikor három dolog egyszerre áll fe
 
 **Munka.** Egy elküldött ingerült e-mail, egy hevesen megfogalmazott kritika, egy hirtelen felmondás vagy egy ad hoc vásárlás drága lehet. Ha tudod, mi a te hullámod, egy egyszerű szabály (a haragos levelet csak másnap küldöd el) sokat segít.
 
-**Pénz és szokások.** A feszültségvásárlás, a későn éjjeli falatozás, az ital, a szerencsejáték vagy a képernyő olyan eszközök, amelyek gyorsan nyugtatnak. Amlung és munkatársai metaanalízise szerint a pillanatnyi jutalom felé hajló preferenciát (delay discounting) több pszichés állapotban magasabbnak találták, borderline személyiségzavarban például közepes-nagy mértékben (g = 0,60). Ez nem a te egyéni helyzetedről szól, csak azt mutatja, hogy a késleltetés nehézsége tágabb jelenség.
+**Pénz és szokások.** A feszültségvásárlás, a későn éjjeli falatozás, az ital, a szerencsejáték vagy a képernyő olyan eszközök, amelyek gyorsan nyugtatnak. 
+
+[kutatás] Amlung és munkatársai metaanalízise szerint a pillanatnyi jutalom felé hajló preferenciát (delay discounting) több pszichés állapotban magasabbnak találták, borderline személyiségzavarban például közepes-nagy mértékben (g = 0,60). Ez nem a te egyéni helyzetedről szól, csak azt mutatja, hogy a késleltetés nehézsége tágabb jelenség.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki érzelmi hullámban gyorsan cselekszik, az sokszor szenvedélyes, őszinte, és ki tud állni önmagáért. Ha ez a lendület késleltetéssel és célzással párosul, kreativitás, határozottság és kezdeményezőkészség lehet belőle. Sokan, akik átdolgozták ezt a nehézséget, kiváló kríziskezelővé válnak, mert ismerik a hullám belülről.
+*Erősségek.* [magyarázat] Aki érzelmi hullámban gyorsan cselekszik, az lehet szenvedélyes, őszinte, és ki tud állni önmagáért. Ha ez a lendület késleltetéssel és célzással párosul, kreativitás, határozottság és kezdeményezőkészség is lehet belőle. Aki dolgozott ezen a nehézségen, annak az is hasznára lehet, hogy belülről ismeri a hullámot; ez megfigyelés, nem kutatási eredmény.
 
 *Vakfoltok.* Az első vakfolt a szégyen, amely miatt a nehézséget titkoljuk, így nem kapunk segítséget. A második: a kisebb, látható kárral járó impulzusok (egy rendelés) könnyebben észrevehetők, mint a lassan felhalmozódó (kialvatlanság, tartós kemény hangnem a gyerekkel). A harmadik: mivel a skála önbeszámoló, aki nem észleli a saját kontrollvesztését, alacsonyabbra pontozhat, mint amit mások látnak.
 
 ## Megkülönböztetés
 
-**Impulzivitás mint vonás és impulzus feldúltan.** A vonás általános hajlam (például a figyelem és a tervezés szintjén), a DERS pedig a feldúlt állapotra szűkít. Berg és munkatársai szerint a negatív sürgetés a legerősebb a pszichés nehézségekkel való összefüggés tekintetében; a „tervezés hiánya” és a „kitartás hiánya” külön vonás, és eltérő mintázatot adhat.
+[kutatás] **Impulzivitás mint vonás és impulzus feldúltan.** A vonás általános hajlam (például a figyelem és a tervezés szintjén), a DERS pedig a feldúlt állapotra szűkít. Berg és munkatársai szerint a negatív sürgetés a legerősebb a pszichés nehézségekkel való összefüggés tekintetében; a „tervezés hiánya” és a „kitartás hiánya” külön vonás, és eltérő mintázatot adhat.
 
 **Harag.** A harag érzés, az impulzus viselkedés. Lehet valaki nagyon dühös, és nyugodtan cselekedni, és fordítva: kevés haragnál is hirtelen reagálni. Az SMI Dühös gyermek és Impulzív gyermek módja érzelmi és viselkedéses oldalról írja ezt le.
 
@@ -120,7 +126,9 @@ A nehézség jellemzően akkor mutatkozik, amikor három dolog egyszerre áll fe
 
 **Szerhasználat és evészavar.** A skála nem mér szerhasználatot vagy evési mintát. Ha az impulzus a tartós ivás, evéshányás vagy szerhasználat körül forog, az külön vizsgálatot igényel.
 
-**Figyelemhiány (ADHD).** Christian és munkatársai szerint az érzelemszabályozási nehézségek a figyelemhiányos tünetekkel is összefüggnek, tehát a magas érték mögött lehet ilyen háttér is. Diagnózist ez a skála nem állít fel.
+[kutatás] **Figyelemhiány (ADHD).** Christian és munkatársai szerint az érzelemszabályozási nehézségek a figyelemhiányos tünetekkel is összefüggnek, tehát a magas érték mögött lehet ilyen háttér is. Diagnózist ez a skála nem állít fel.
+
+**Trauma, intenzív érzelmi kitörések és ADHD.** Az indulatkitörés több mögöttes helyzetből is jöhet: figyelemhiányos-hiperaktív működésből, hosszan tartó stressz vagy korábbi megterhelő élmények utóhatásából, vagy alváshiányból és szerhasználatból. Ezt a három tételes skála nem tudja szétválasztani: nem diagnózis, és a határok elmosódnak. Ha a kitörések tartósak, és úgy érzed, hogy ezek a korábbi nehéz élmények miatt erősödnek, érdemes szakemberrel átnézni.
 
 **Célirányos működés.** Az a kérdés, hogy a feldúltság mit tesz a munkáddal és a figyelmeddel (lásd Célirányos működés). Az impulzus a viselkedés kontrolljáról szól, a célirányos működés a koncentrációról.
 
@@ -128,17 +136,17 @@ A nehézség jellemzően akkor mutatkozik, amikor három dolog egyszerre áll fe
 
 Az összeg 3 és 15 közé esik. A három tartomány határa az átlagos válasz 2,5-es és 3,5-es értékénél húzódik; ezt mi választottuk, szakirodalmi támasza nincs, magyar mintán nem tesztelték, és egyetlen válasz is átcsúsztathat a szomszéd sávba.
 
-**Alacsony (3–7).** Feldúlt állapotban többnyire megvan a távolság az érzés és a tett között. Ez nem azt jelenti, hogy sosem csúszik ki valami a kezedből. Ha az érték nagyon alacsony, érdemes megkérdezned magadtól, hogy a nyugalom valódi-e, vagy az érzések eleve nem jutnak el a cselekvésig, mert a háttérben elnyomás vagy tompaság működik.
+**Alacsony (3–7).** Feldúlt állapotban többnyire megvan a távolság az érzés és a tett között. Ez nem azt jelenti, hogy sosem csúszik ki valami a kezedből. Ha az érték nagyon alacsony, érdemes megkérdezned magadtól, hogy a nyugalom valódi-e, vagy az érzések eleve nem jutnak el a cselekvésig; ez lehetséges, de a skála ezt nem tudja eldönteni.
 
 **Közepes (8–10).** Bizonyos helyzetekben (fáradtan, vita közben, éhesen, sok teher alatt) valószínűleg gyakran előfordul, hogy gyorsabban cselekszel, mint ahogy szeretnél. A leghasznosabb kérdés: melyik helyzet, melyik napszak, melyik kiváltó áll mögötte, és mi változik, ha enyhül.
 
-**Magas (11–15).** Ha feldúlt vagy, gyakran vagy majdnem mindig úgy érzed, hogy kicsúszik a kezedből, amit teszel. Ettől még nem vagy veszélyes, és nem biztos, hogy mindig így lesz, de érdemes komolyan venni, és nem egyedül nekiállni a változtatásnak, főleg ha a viselkedés neked vagy másoknak árt. Pszichológus vagy pszichoterapeuta olyan készségeket taníthat, amelyek épp erre a helyzetre szólnak.
+**Magas (11–15).** Ha feldúlt vagy, gyakran vagy majdnem mindig úgy érzed, hogy kicsúszik a kezedből, amit teszel. Ez nem ítélet rólad, és nem biztos, hogy mindig így lesz, de érdemes komolyan venni, és nem egyedül nekiállni a változtatásnak, főleg ha a viselkedés neked vagy másoknak árt. Pszichológus vagy pszichoterapeuta olyan készségeket taníthat, amelyek épp erre a helyzetre szólnak.
 
 Ha a magas érték a hat terület többségén is magas, az általános szabályozási nehézségre utal; ha csak ezen az egyen, akkor érdemes a konkrét helyzeteket és kiváltókat megnézni.
 
 ## Esetek
 
-Barnabás, Szilvia és Olivér a szerkesztés szülöttei, nem létező emberek. Az impulzus három különböző arcát mutatják; a tied lehet más is.
+Barnabás, Szilvia és Olivér kitalált szereplők, nem létező emberek. Az impulzus három különböző arcát mutatják; a tied lehet más is.
 
 ### Barnabás, 38 éves, értékesítési vezető
 
@@ -154,7 +162,7 @@ A feleségével egy csendesebb este így beszélnek:
 
 Három hét alatt kétszer éltek vele. Barnabás azt írja: „Furcsa volt, hogy a tíz perc alatt az esetek felében már nem is akartam elmondani, amit ki akartam.”
 
-Mit érdemes megfigyelni? Nem a késztetés tűnt el, hanem a késleltetés révén kisebb lett a súlya. A megállapodást nem egyedül, hanem közösen alkották meg.
+Nem a késztetés tűnt el, hanem a késleltetés révén kisebb lett a súlya. A megállapodást nem egyedül, hanem közösen alkották meg.
 
 [kérdés] Van-e olyan jelmondat, amelyet a hozzád közel állók kimondhatnak, hogy lelassítson?
 
@@ -172,7 +180,7 @@ A pszichológusával a következőket beszélik meg:
 
 Szilvia összeállít egy kis „fáradt esti listát”: forró zuhany, tea, tíz perc telefon a barátnőjével. A rendelések száma nem tűnt el, de felére csökkent, és a szégyen is enyhült.
 
-Mit érdemes megfigyelni? Szilvia körében a szégyen kísérte az impulzust, és amíg a „milyen ember vagyok” hang hangos maradt, a kör újraindult.
+Szilviánál a szégyen kísérte az impulzust, és amíg a „milyen ember vagyok” hang hangos maradt, a kör újraindult.
 
 [kérdés] Mi az a „valami jó”, amit az esti pillanatban keresel, és milyen más úton érheted el?
 
@@ -188,7 +196,7 @@ Egy egyetemi mentálhigiénés tanácsadóval az alábbi szabályt dolgozzák ki
 > „Elborított a szégyen, és azonnal rendbe akartam tenni.”
 > „Értem. Akkor a szabály nem a levélre vonatkozik, hanem arra a pár percre, amikor a szégyen a legerősebb.”
 
-Mit érdemes megfigyelni? Az egyik szabály (piszkozat) azonnal kipróbálható, a másik (ivás) segítőt igényel. A kettő nem zárja ki egymást.
+Az egyik szabály (piszkozat) azonnal kipróbálható, a másik (ivás) segítőt igényel. A kettő nem zárja ki egymást.
 
 [kérdés] Melyik az a döntés, amelyet legközelebb éjszaka hoznál meg, de nappal is meg akarsz vitatni valakivel?
 
@@ -229,7 +237,9 @@ Amikor erős késztetésed van (üzenet, rendelés, evés), mondd magadnak: „T
 
 *Cél:* kevésbé káros eszköz kijelölése ugyanarra a szükségletre. *Idő:* két hét előkészület, utána folyamatosan.
 
-Írd össze, mi nyugtatott meg eddig: zuhany, séta, lassú légzés, egy telefonhívás. Húzd alá, amelyik tíz percen belül elérhető. Egy 154 vizsgálatot összegző metaanalízisben (Kjærvik és Bushman) az izgalmat csökkentő tevékenységek, például a mély légzés és a mindfulness mérsékelték a haragot és az agressziót, az izgalmat fokozóké, mint a bokszzsák ütlegelése, összességében nem hozott javulást. Ezért a listádra inkább lehiggító, mint felpörgető dolgok kerüljenek.
+Írd össze, mi nyugtatott meg eddig: zuhany, séta, lassú légzés, egy telefonhívás. Húzd alá, amelyik tíz percen belül elérhető. 
+
+[kutatás] Egy 154 vizsgálatot összegző metaanalízisben (Kjærvik és Bushman) az izgalmat csökkentő tevékenységek, például a mély légzés és a mindfulness mérsékelték a haragot és az agressziót, az izgalmat fokozóké, mint a bokszzsák ütlegelése, összességében nem hozott javulást. Ezért a listádra inkább lehiggító, mint felpörgető dolgok kerüljenek.
 
 *Vigyázz:* ami egy embernek nyugtat, a másiknak pörget; keress egyedit.
 
@@ -237,16 +247,18 @@ Amikor erős késztetésed van (üzenet, rendelés, evés), mondd magadnak: „T
 
 *Cél:* megnevezni, mi hajt, még a lépés előtt. *Időtartam:* három hét, naponta egy alkalom.
 
-Mondd ki magadban vagy írd le: „Most düh van bennem, és az a késztetés, hogy odaszóljak.” Lieberman és munkatársai képalkotó vizsgálata szerint az érzés megnevezése csökkentette az amygdala válaszát negatív képekre. Guo metaanalízise szerint a távolságtartó, kívülről nézős visszatekintés kis hatást mutat az érzelmek enyhítésében (g = −0,26), és az írásban vagy beszédben kimondott változat hatásosabb. Ez kis hatás, nem csodaszer.
+Mondd ki magadban vagy írd le: „Most düh van bennem, és az a késztetés, hogy odaszóljak.” 
+
+[kutatás] Lieberman és munkatársai képalkotó vizsgálata szerint az érzés megnevezése csökkentette az amygdala válaszát negatív képekre. Guo metaanalízise szerint a távolságtartó, kívülről nézős visszatekintés kis hatást mutat az érzelmek enyhítésében (g = −0,26), és az írásban vagy beszédben kimondott változat hatásosabb. Ez kis hatás, nem csodaszer.
 
 *Vigyázz:* ha a megnevezés mélyít az érzésen, térj vissza a lélegzetre.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kontrollvesztés rendszeresen kárt okoz, benned vagy másokban, a munkádat, a kapcsolataidat vagy a pénzedet veszélyezteti, esetleg szerhasználat, evészavar vagy bántalmazó helyzet áll mögötte, ne cipeld egyedül. Kezdheted a háziorvossal, klinikai szakpszichológussal vagy pszichoterapeutával. Ha magadnak vagy másnak készülsz ártani, azonnal keress olyat, aki testben is melletted lehet, és hívd a 112-t; ha csak beszélgetnél, a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal, ingyenesen hívható.
+Ha a kontrollvesztés rendszeresen kárt okoz, benned vagy másokban, a munkádat, a kapcsolataidat vagy a pénzedet veszélyezteti, esetleg szerhasználat, evészavar vagy bántalmazó helyzet áll mögötte, ne cipeld egyedül. Kezdheted a háziorvossal, klinikai szakpszichológussal vagy pszichoterapeutával. Ha a késztetés időnként önsértésre vagy arra irányul, hogy magadnak ártsz, a tíz perces késleltetés önmagában kevés: ilyenkor ne maradj egyedül a hullámmal. Szólj valakinek, aki mellett lehetsz, és keress szakembert. A segítség ilyenkor nem várhat. Ha magadnak vagy másnak készülsz ártani, hívd a 112-t; ha csak beszélgetnél, a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal, ingyenesen hívható.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Ebben a fejezetben csak olyan közleményre támaszkodtam, amelynek az absztraktját végigolvastam. A kérdőív felépítéséről Kaufman és mtsai (2016), Hallion és mtsai (2018), valamint Gouveia és mtsai (2022) írnak. Az érzelem hajtotta cselekvést Cyders és Smith (2008), Berg és mtsai (2015) és Tice és mtsai (2001) tárgyalják; az agresszió, a falásroham és az ivás összefüggéseit Smith és mtsai (2026), Borm és mtsai (2025), illetve Bresin és Mekawi (2021). Az önkontroll „kimerüléséről” Schmeichel (2007) és Hagger és mtsai (2016) szól, a nevelés és a korai önkontroll kapcsolatáról Li és mtsai (2019) és Moffitt és mtsai (2011), az ADHD és az evészavari tünetek szerepéről Christian és mtsai (2020). A pillanatnyi jutalom felé hajlásról Amlung és mtsai (2019), a rágódásról Nolen-Hoeksema és mtsai (2008) számol be. A gyakorlatok hátteréhez Kjærvik és Bushman (2024), Lieberman és mtsai (2007), Guo (2022) tartozik; a különböző zavarcsoportok összevetéséhez Sloan és mtsai (2026). Valamennyi csoportátlagot ír le, egyiket sem lehet rád vetíteni, és sok közülük keresztmetszeti vagy laboratóriumi.
+[kutatás] A fejezet olyan közleményekre épül, amelyek absztraktját ellenőriztük. A kérdőív felépítéséről Kaufman és mtsai (2016), Hallion és mtsai (2018), valamint Gouveia és mtsai (2022) írnak. Az érzelem hajtotta cselekvést Cyders és Smith (2008), Berg és mtsai (2015) és Tice és mtsai (2001) tárgyalják; az agresszió, a falásroham és az ivás összefüggéseit Smith és mtsai (2026), Borm és mtsai (2025), illetve Bresin és Mekawi (2021). Az önkontroll „kimerüléséről” Schmeichel (2007) és Hagger és mtsai (2016) szól, a nevelés és a korai önkontroll kapcsolatáról Li és mtsai (2019) és Moffitt és mtsai (2011), az ADHD és az evészavari tünetek szerepéről Christian és mtsai (2020). A pillanatnyi jutalom felé hajlásról Amlung és mtsai (2019), a rágódásról Nolen-Hoeksema és mtsai (2008) számol be. A gyakorlatok hátteréhez Kjærvik és Bushman (2024), Lieberman és mtsai (2007), Guo (2022) tartozik; az érzelemszabályozási nehézségek zavarcsoportok közötti összevetéséhez Sloan és mtsai (2026). Valamennyi csoportátlagot ír le, egyiket sem lehet rád vetíteni, és sok közülük keresztmetszeti vagy laboratóriumi.
 
 Nyitott kérdések: a fordítás helyi, magyar mintán nem vizsgálták, és három tétel kevés egy területhez. A sávhatárokat az oldal szerkesztői jelölték ki, szakember nem ellenőrizte őket. A szám nem diagnózis, és a jellemedről sem mond ítéletet. Az érzelem-hajtotta impulzivitás fogalmáról szakmai viták folynak, a kimerülési hatás megismétlése pedig nem sikerült. Ha a viselkedésed tartósan árt, a következő lépés egy szakemberrel folytatott beszélgetés.

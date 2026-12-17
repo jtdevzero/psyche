@@ -25,6 +25,8 @@ What it leaves out: the number and quality of your relationships, the cause of t
 
 [modell] The mechanism can be a cycle: loneliness makes you more watchful and cautious, others may read this as keeping their distance, this leads to less connection, and the loneliness becomes more lasting. The cycle can be broken at any point: at the level of attention, behavior or relationships.
 
+[kutatás] According to the meta-analysis by Holt-Lunstad and colleagues (2015), both loneliness and social isolation were associated with a higher likelihood of early mortality (for loneliness OR = 1.26 in the controlled studies); this is an average group-level result.
+
 [magyarázat] The results come mainly from older, Western samples; we can't know whether exactly the same works in you.
 
 ## Where it can come from {d}
@@ -60,7 +62,11 @@ A high score shows that you consider connection important, and that is a strong 
 
 ## Distinctions
 
-**Loneliness and being alone.** Being alone can also be a free choice. **Loneliness and low mood.** Alongside the feeling of loneliness, interest and energy can disappear too; in that case it is worth talking to a professional. **Loneliness and social anxiety.** Fear of judgment can hold back taking the first step.
+**Loneliness and being alone.** Being alone can also be a free choice; and someone can be lonely without being single, for example in a relationship or among many acquaintances. According to Hughes and colleagues (2004) the association between loneliness and objective isolation is moderate, so the two are not the same. **Loneliness and low mood.** Alongside the feeling of loneliness, interest and energy can disappear too; in that case it is worth talking to a professional. **Loneliness and social anxiety.** Fear of judgment can hold back taking the first step.
+
+**Temporary and lasting loneliness.** The loneliness of the weeks after a move, break-up or bereavement often eases as the new situation settles; a lack that lasts months or years regardless of circumstances has a different weight and asks for longer-lasting attention.
+
+**The three items separately.** The first asks about the lack of company, the second about being left out, the third about isolation. The first may be high while the other two are low: then you would rather spend more time with others than feel excluded. If mainly the second or third is high, the quality of relationships and the sense of belonging is the question, not necessarily the number of meetings.
 
 ## Low, medium and high score {d}
 

@@ -22,9 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A helyi VIA-72 változat huszonnégy erősséget három-három állítással mér. A Kreativitás állításai: új ötleteid gyakran meglepik a többieket, élvezed az új és szokatlan gondolatokba való elmerülést, és mások kreatívnak tartanak. Ötfokú skálán jelölsz, a szélső értékek „nem” és „nagyon”, az összeg három és tizenöt között mozog. A felület az erősségeket sorba rendezi, és az első ötöt kiemeli.
+A helyi VIA-72 változat huszonnégy erősséget három-három állítással mér. A Kreativitás állításai: új ötleteid gyakran meglepik a többieket, élvezed az új és szokatlan gondolatokba való elmerülést, és mások kreatívnak tartanak. Ötfokú skálán jelölsz, a szélső értékek „nem” és „nagyon”, az összeg három és tizenöt között mozog. A felület az erősségeket sorba rendezi, és az első ötöt kiemeli. A VIA-felosztás szerint a huszonnégy erősség hat erénycsoportba tartozik, az oldalon pedig összesen 72 tétel fut; az eredmény lényege a rangsor, amelyben a Kreativitás helye többet mond, mint a nyers összeg.
 
-Hivatalos VIA-kérdőívről itt nincs szó: az oldal maga is modell-alapú rövidítésnek nevezi. Magyar validálásról nem találtam adatot, ezért egyezést sem állítok a hivatalos eredménnyel.
+A kreativitás itt nem azonos a művészettel: hétköznapi kreativitás az is, ha valaki új módot talál egy családi vagy munkahelyi feladat megoldására, míg a kiemelkedő, mások számára is új alkotás ennek ritkább, külön kérdés. A három tétel főleg az előbbit érinti.
+
+Hivatalos VIA-kérdőívről itt nincs szó: az oldal maga is modell-alapú rövidítésnek nevezi. Magyar validálásról nem találtunk adatot, ezért egyezést sem állítunk a hivatalos eredménnyel.
 
 A három mondat egyszerre kérdez a gondolkodásmódodról és a környezeted visszajelzéséről. Nem mutatja meg, hogy tényleg alkotsz-e, hogy az ötleteid használhatók-e, és azt sem, mi mindent csinálsz másképp, mint a környezeted. Egy hangulatos héten magasabb, kimerült időszakban alacsonyabb lehet.
 
@@ -32,19 +34,19 @@ A három mondat egyszerre kérdez a gondolkodásmódodról és a környezeted vi
 
 [modell] A kreatív gondolkodást gyakran két mozdulatként szokás leírni: először sok lehetőség jelenik meg, aztán kiválasztod és kidolgozod a használhatót. Az első szakasz a szabad kapcsolódás, a második a mérlegelés. Aki csak az elsőt végzi, sok félkész ötletet gyűjt; aki csak a másodikat, az pontosan, de újdonság nélkül dolgozik.
 
-[kutatás] Beaty és munkatársai (2016) áttekintése szerint a különböző kreatív feladatokban, a szokatlan használati ötletektől a zeneimprovizációig, az agy két hálózata, az önmagától induló gondolkodást támogató és a célirányos figyelmet vezérlő rendszer együttműködik. Ez az áttekintés nem a kérdőíves pontszámodról szól.
+[kutatás] Beaty és munkatársai (2016) áttekintése szerint a különböző kreatív feladatokban, a szokatlan használati ötletektől a zeneimprovizációig, az agy két nagy hálózata, az önmagától induló gondolkodást támogató (alapértelmezett) és a célirányos figyelmet vezérlő rendszer, amelyek egyébként gyakran egymással szemben működnek, együttműködni látszik. Ez az áttekintés nem a kérdőíves pontszámodról szól.
 
-[magyarázat] A hétköznapi jelentése: a kreatív ötlet nem a fegyelem hiányából jön, hanem a szabad és a tudatosan irányított gondolkodás váltakozásából. A te három válaszod ebből csak azt mutatja, mennyire érzed ismerősnek ezt a működést.
+[magyarázat] A hétköznapi jelentése: a kreatív ötlet születésében a szabad és a tudatosan irányított gondolkodás együttműködhet. [modell] A kétlépéses kép (előbb sok ötlet, aztán válogatás) szemléletes leírás, de a váltakozás ebben a formában nem a Beaty-áttekintés állítása. A te három válaszod ebből csak azt mutatja, mennyire érzed ismerősnek ezt a működést.
 
 ## Honnan alakulhat ki {d}
 
 Az eredetet kérdőívből nem lehet kiolvasni, és több útvonal egyszerre is igaz lehet.
 
-[kutatás] Kaufman és mtsai (2016, négy minta, 1035 fő) szerint a személyiség nyitottság-dimenziója a művészeti, az értelemhez kötődő intellektus-összetevő a tudományos alkotói eredményeket jósolta jobban. A kapcsolat tehát a területtől függ.
+[kutatás] Kaufman és mtsai (2016, négy minta, 1035 fő) szerint a nyitottság (Openness) a művészeti, az értelemhez kötődő intellektus (Intellect) a tudományos alkotói eredményeket jósolta jobban; a kutatók a nyitottságtól függetlenül az extraverziót is összefüggésben találták a művészeti alkotói eredménnyel. A kapcsolat tehát a területtől függ.
 
 [modell] Egy lehetséges útvonal az alkat: aki gyorsabban kapcsol távoli gondolatokat, könnyebben talál szokatlan megoldást. Egy másik a környezet. Ahol a kérdezés, a kísérletezés és a hibázás elfért, ott az ötletelés gyakorolt szokássá válhatott; ahol a pontos másolás volt a követelmény, ott ugyanez rejtve is maradhatott. Egy harmadik a mesterség: aki hosszú ideig egy területen dolgozik, annak a variációk bősége is nő.
 
-[kutatás] Baas és mtsai (2008) metaanalízise 102 hatásméret alapján azt találta, hogy a pozitív hangulat kismértékben (r = 0,15) növeli a kreativitást a semleges állapothoz képest, a szorongás pedig inkább rontja. Ez átlagos laboratóriumi összefüggés, rád másként is vonatkozhat.
+[kutatás] Baas és mtsai (2008) metaanalízise 102 hatásméret alapján azt találta, hogy a pozitív hangulat kismértékben (r = 0,15) összefügg nagyobb kreativitással a semleges állapothoz képest; a negatív hangulatok összességében nem tértek el a semlegestől (r = −0,03), de a félelem és a szorongás alacsonyabb kreativitással járt, különösen a gondolkodás rugalmasságában. Ez átlagos laboratóriumi összefüggés, rád másként is vonatkozhat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -96,30 +98,30 @@ Fenntartó kör: a kritikától tartva visszatartod az ötleteid, ezért nem kap
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Ehhez az erősséghez nincs közölt határérték. Ha mégis szavakba öntenéd a három és tizenöt közötti összeget, három tágas sáv segíthet; ezeket én húztam meg, a kézikönyvekben nem szerepelnek.
+Ehhez az erősséghez nincs közölt határérték. Ha mégis szavakba öntenéd a három és tizenöt közötti összeget, három tágas sáv segíthet; ezeket az oldal állapította meg, a kézikönyvekben nem szerepelnek.
 
 **Visszafogott összeg (3–7).** Kevésbé illik rád a leírás. Ez nem hiány: lehet, hogy az ötletelés a hétköznapokban nem a te terepeted, vagy te másnak nevezed.
 
 **Mérsékelt összeg (8–11).** Néhol újat alkotsz, máshol a bevált út vezet.
 
-**Kiemelkedő összeg (12–15).** Az ötletelés a mindennapjaid része, és a környezeted is észreveszi. A kérdés inkább az, mi lesz belőle: kész dolog, elmaradó vázlat vagy konfliktus.
+**Magas összeg (12–15).** Az ötletelés a mindennapjaid része, és a környezeted is észreveheti; mivel az egyik állítás mások véleményére kérdez, az összeg részben a környezet visszajelzésén múlik. A kérdés inkább az, mi lesz belőle: kész dolog, elmaradó vázlat vagy konfliktus.
 
 Fontosabb, hogy hányadik helyen áll ez az erősség a saját huszonnégyes listádon, mint a nyers szám.
 
 ## Esetek
 
-Bence, Márta és Gábor nem valós emberek, a példa kedvéért alkottam őket. Más úton is járhatsz.
+Bence, Márta és Gábor nem valós emberek, a példa kedvéért találtuk ki őket. Más úton is járhatsz.
 
 ### Bence, 17 éves, gimnazista
 
 Bence a füzet szélére rajzol, a matekórán történeteket gyárt. A tanárok szerint szétszórt, ő viszont azt mondja, így gondolkodik.
 
-[példa] Bencénél a kreatív gondolkodás és a figyelmi nehézség könnyen összekeveredik a környezet szemében.
+[példa] Bencénél a környezet a szétszórtságot és a kreatív gondolkodást könnyen összemossa, pedig ez két külön dolog: a kreativitás nem jelent figyelmi nehézséget, és fordítva sem. Ha a szétszórtság tartós és a mindennapokat is megnehezíti, érdemes szakemberrel kivizsgáltatni.
 
-> „Mikor jönnek a legjobb ötleteid?”
-> „Amikor unatkozom, és nem kell semmit megoldanom.”
-> „És amikor kell?”
-> „Akkor leblokkolok, mintha üres lenne a fejem.”
+> A művészeti tanára: „Mikor jönnek a legjobb ötleteid?”
+> Bence: „Amikor unatkozom, és nem kell semmit megoldanom.”
+> A művészeti tanára: „És amikor kell?”
+> Bence: „Akkor leblokkolok, mintha üres lenne a fejem.”
 
 Bence kipróbálja, hogy a feladat elé tíz perc szabad firkálást iktat be, és megnézi, változik-e valami.
 
@@ -131,10 +133,10 @@ Márta tavaly óta saját ötleteit csempészi a havi riportokba, de senkinek se
 
 [példa] Márta kreativitása a rejtett terepen él, mert a nyílt megjelenéstől tart.
 
-> „Mit tennél, ha a vezetőd ötletnek venné?”
-> „Rosszul esne, ha elvetné.”
-> „És ha mégis jól fogadná?”
-> „Akkor... tényleg érdekes lenne.”
+> A barátnője: „Mit tennél, ha a vezetőd ötletnek venné?”
+> Márta: „Rosszul esne, ha elvetné.”
+> A barátnője: „És ha mégis jól fogadná?”
+> Márta: „Akkor... tényleg érdekes lenne.”
 
 Márta egy összefoglalót két változatban küld át, a sajátját kérdésként fogalmazva.
 
@@ -146,12 +148,12 @@ Gábor egész életében megrendelésre dolgozott, most unokájának játékot t
 
 [példa] Gábornál a keret eltűnésével szabadult fel egy régóta élő képesség.
 
-> „Miben más ez, mint a munka?”
-> „Nem kell senkinek megfelelni.”
-> „Mit csinálnál még így?”
-> „Talán egy egész mesevilágot.”
+> A lánya: „Miben más ez, mint a munka?”
+> Gábor: „Nem kell senkinek megfelelni.”
+> A lánya: „Mit csinálnál még így?”
+> Gábor: „Talán egy egész mesevilágot.”
 
-Gábor mintát készít, amit az unokája szétszedhet. Közben érdemes számolnia azzal, hogy ez nem időpazarlás.
+Gábor mintát készít, amit az unokája szétszedhet, és maga is meglepődik, hogy ez nem érződik időpazarlásnak.
 
 [kérdés] Mit alkotnál, ha senkinek nem kellene megfelelnie?
 
@@ -190,7 +192,15 @@ Válassz egy mindennapi tevékenységet, és változtass meg benne egy elemet: �
 
 *Vigyázz:* biztonsági vagy szabályozott helyzetben ne kísérletezz.
 
-### 4. Visszajelzés kérése
+### 4. Két összeférhetetlen dolog
+
+*Cél:* az ötletgenerálás gyakorlása kombinációval és korláttal. *Idő:* tíz perc, bármikor.
+
+Válassz véletlenszerűen két egymástól távoli tárgyat vagy fogalmat (például „esernyő” és „naptár”), és tíz percen belül írj le legalább öt módot, ahogyan összekapcsolhatók, vagy ahogyan egy új dolog lehetne belőlük. Állíts be időkorlátot, és ne válogass közben.
+
+*Vigyázz:* ha a korlát szorongást vált ki, nyújtsd az időt, a cél a játék.
+
+### 5. Visszajelzés kérése
 
 *Cél:* az ötlet kitétele. *Idő:* egy beszélgetés.
 
@@ -200,12 +210,12 @@ Mutass meg egy ötletet valakinek, akiben megbízol, és kérdezd, mi tetszik, m
 
 ## Mikor érdemes segítséget kérni?
 
-Szakemberrel érdemes egyeztetned, ha az ötletek napokig tartó, alvás nélküli rohamban érkeznek, vagy ha az alkotókedved teljesen elapadt, és közben lehangolt vagy. Önsértő gondolatnál a Lelki Elsősegély Telefonszolgálat a 116-123-as számon fogad; ha azonnali a veszély, tárcsázd a 112-t.
+Szakemberrel érdemes egyeztetned, ha az ötletek napokig tartó, alvás nélküli rohamban érkeznek, vagy ha az alkotókedved teljesen elapadt, és közben lehangolt vagy. A tartós alkotói blokk lehet a kiégés vagy a depresszió jele is, ilyenkor nem a „kreativitás hiányáról” van szó, és szakemberrel érdemes beszélni. A „zseni és őrület” közhely nem igaz általában: az alkotás nem betegség, és a nagy ötletáradat sem jelenti, hogy valami baj van; a baj akkor kezdődik, ha az alvás eltűnik, az ítélőképesség romlik, vagy a hangulat tartósan szélsőséges. Önsértő gondolatnál a Lelki Elsősegély Telefonszolgálat a 116-123-as számon fogad; ha azonnali a veszély, tárcsázd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Négy területről hívtam segítségül kutatást: a VIA-eszköz szerkezetéről (McGrath 2014, N = 458 998; McGrath 2023), a személyiség és az alkotói teljesítmény kapcsolatáról (Kaufman és mtsai, 2016), a hangulat szerepéről (Baas és mtsai, 2008) és az agyi hálózatokról (Beaty és mtsai, 2016). McGrath 2014 szerint az eredeti VIA-skálák többdimenziósak lehetnek, és a hatfős erényszerkezet nem minden elemzésben állt meg.
+[kutatás] Négy területről használ a fejezet kutatást: a VIA-eszköz szerkezetéről (McGrath 2014, N = 458 998; McGrath 2023), a személyiség és az alkotói teljesítmény kapcsolatáról (Kaufman és mtsai, 2016), a hangulat szerepéről (Baas és mtsai, 2008) és az agyi hálózatokról (Beaty és mtsai, 2016). McGrath (2014) szerint az eredeti VIA-skálák többdimenziósak lehetnek, a második szintű elemzés öt tényezőt jelzett a hat erény helyett. McGrath 2023 a frontmatterben szerepel, de ebben a fejezetben nincs rá épülő állítás.
 
 [magyarázat] Mindegyik átlagot ír le sok emberre; nem a te három válaszodat.
 
-Mit nem tud ez a fejezet: háromtételes kérdésből nem lehet pontos portrét rajzolni, a mondatok magyar fordítása nem átvizsgált, a sávokat én találtam ki, és szakember még nem olvasta. Az erősségeid között nincs rangsor érték szerint, és a szám nem lelki diagnózis.
+Mit nem tud ez a fejezet: háromtételes kérdésből nem lehet pontos portrét rajzolni, a mondatok magyar fordítása nem átvizsgált, a sávokat az oldal találta ki, és szakember még nem olvasta. Az erősségeid között nincs rangsor érték szerint, és a szám nem lelki diagnózis.

@@ -5,7 +5,7 @@ instrument: via
 tier: B
 status: mintafejezet
 review: nincs
-sources: [judge2002, cheng2013, beal2003, positive]
+sources: [judge2002, cheng2013, beal2003, positive, taras2010]
 related: [via.teamwork, via.fairness, via.humility, via.social_iq, bf.E, bf.C]
 updated: 2026-12-15
 ---
@@ -22,6 +22,8 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
+[modell] A VIA-modellben a vezetői készség a 24 karaktererősség egyike, az igazságosság erénycsoportban, a csapatmunka (via.teamwork) és az igazságosság (via.fairness) mellett. Ha a VIA-erősségeid rangsorát ismered a hivatalos VIA-kérdőívből, ezt a három tételt csak kiegészítésnek használd: ez a rövid változat nem helyettesíti a rangsort, és nem tudja, hogy a vezetés nálad az első öt erősség közé tartozik-e.
+
 A helyi VIA-változat három állítása: természetesen átveszed a vezetést egy csoportban, jól tudsz másokat motiválni egy közös cél felé, és az emberek követnek téged. A válaszok egytől ötig mennek, nincs fordított tétel; az összeg adja a pontszámot.
 
 Ez a rövid, házi változat nem azonos a hivatalos VIA-IS kérdőívvel, és a magyar fordítás validációját nem találtam. A „követnek engem” tétel mások viselkedését kérdezi, vagyis a saját benyomásodat arról, hogyan látnak.
@@ -36,17 +38,17 @@ A skála nem mutatja meg, jó vezető vagy-e. Nem különíti el az irányítás
 
 [kutatás] Egy másik kísérlet (Cheng és mtsai, 2013) két úton mutatta ki a befolyás megszerzését: a dominancia (félelemkeltés, erőszak) és a presztízs (szakértelem megosztása) egyaránt növelte a befolyást, de a presztízsre törekvőket kedvelték, a dominánsokat nem.
 
-[magyarázat] Mindkét eredmény csoportszinten mér, és ismeretlen vagy ismerősök közötti helyzetekre vonatkozik. Azt viszont jól mutatják, hogy a vezetés nem egyetlen stílus.
+[kutatás] Beal és mtsai (2003) csoportokról szóló metaanalízise szerint a csoportösszetartás és a teljesítmény kapcsolata erősebb volt, ha a munkafolyamat szorosabban összekapcsolta a tagokat.
+
+[magyarázat] Az eredmények csoportszinten mérnek, és nem a te vezetői mintádról szólnak. A Judge–Cheng eredmények azt mutatják, hogy a vezetés nem egyetlen stílus; a Beal-eredményből óvatosan az következhet, hogy a vezetés egyik lehetséges feladata a tagok egymásra hangolása, de a tanulmány vezetőket nem vizsgált.
 
 ## Honnan alakulhat ki {d}
 
 Honnan jön? Ezt a pontszám nem árulja el, és több szál egyszerre is szerepet játszhat.
 
-[modell] Az egyik útvonal a korai szerep: ha gyerekként a testvérek vagy az osztály szervezője voltál, a vezetés rutinná válhatott. A másik a kényszer: ha valakinek a családodban hirtelen át kellett vennie a gondoskodás irányítását, korán megtanulhattad a felelősséget, és ez később a vezetésben is látszhatott. A harmadik az elismerés: ha a vezetés jutalmat hozott, megerősödött.
+[modell] Az egyik útvonal a korai szerep: ha gyerekként a testvérek vagy az osztály szervezője voltál, a vezetés rutinná válhatott. A másik a kényszer: ha a családodban neked kellett hirtelen átvenned a gondoskodás irányítását, korán megtanulhattad a felelősséget, és ez később a vezetésben is látszhatott. A harmadik az elismerés: ha a vezetés jutalmat hozott, megerősödött.
 
 [magyarázat] A vezető szerep fokozatos lehet: sokan nem „születtek vezetőnek”, hanem megkaptak egy lehetőséget, és belenőttek. A pontszám ezt nem látja.
-
-[kutatás] Beal és mtsai (2003) csoportokról szóló metaanalízise szerint a csoportösszetartás és a teljesítmény kapcsolata erősebb volt, ha a munkafolyamat szorosabban összekapcsolta a tagokat. Ebből óvatosan annyi következik, hogy a vezetés egyik lehetséges feladata a tagok egymásra hangolása; a tanulmány ezt vezetőkről nem vizsgálta.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -65,6 +67,8 @@ A tipikus ellentmondás: „irányítani akarok” és „nem akarok nyomást gy
 ## Aktiváló helyzetek és fenntartó körök
 
 Leginkább a vezető nélküli csoportok, a határidők, a krízisek és az olyan helyzetek hívják elő, amikor mások rád néznek.
+
+[modell] A tartós vezetői teher kiégéshez is vezethet. Lehetséges jelei: egyre nehezebb elengedni a munkát, folyamatos fáradtság, cinizmus a csapat iránt, az, hogy egyedül érzed a felelősséget. Ha ez hetek óta tart, vagy az alvásodat, az étkezésedet, a kapcsolataidat is érinti, ne a „jó vezető bírja” elvvel ellenkezz: beszélj háziorvossal, pszichológussal, vagy kérj tehermentesítést a munkahelyeden.
 
 [modell] Túlhasználatnál a vezetés uralkodásba vagy mikromenedzselésbe csúszhat, és a többiek passzívvá válnak. Alulhasználatnál visszahúzódsz, miközben a csoportnak szüksége lenne az irányodra. Mindkét leírás óvatos modell, nem ítélet.
 
@@ -96,11 +100,13 @@ Fenntartó kör: átveszed az irányítást, a többiek hagyják, te egyre több
 
 **Extraverzió (bf.E).** A határozottság gyakran extravertált személyiséggel jár, de nem minden vezető extravertált.
 
+**Vezetés és kulturális közeg.** [kutatás] Taras és mtsai (2010) 598 vizsgálat (több mint 200 000 fő) metaanalízisében Hofstede kulturális értékdimenziói (köztük a hatalmi távolság) szervezeti kimenetekkel átlagosan kicsi-közepes (ρ = 0,18) összefüggést mutattak, és ez menedzserekben erősebb volt, mint diákokban. [magyarázat] Ebből az következik, hogy a vezetésről alkotott kép és a „megfelelő” vezetői viselkedés közegtől is függhet: ahol nagyobb a hatalmi távolság, mást vár a csoport egy vezetőtől, mint ahol laposabbak a viszonyok. A három tételből nem derül ki, nálad melyik közeg számít.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 Háromféle tartomány, az app saját felosztása szerint (3–15); publikált határértékek nincsenek mögötte.
 
-**Alacsony (3–7).** Nem vágysz vezető szerepre, vagy nem hiszed, hogy követnének. Lehet, hogy inkább szakértő, támogató vagy kivitelező vagy.
+**Alacsony (3–7).** Lehet, hogy nem vágysz vezető szerepre, vagy nem hiszed, hogy követnének. Lehet, hogy inkább szakértő, támogató vagy kivitelező vagy.
 
 **Közepes (8–11).** A helyzettől függ: ha szükséges, vezetsz, máskor szívesen követsz.
 
@@ -198,10 +204,14 @@ Kérd meg egy bizalmas munkatársadat, hogy két dolgot mondjon: miben segít, m
 
 *Vigyázz:* ha a válasz fáj, tarts szünetet, mielőtt reagálsz.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a vezetés súlya felőröl, hetek óta kimerült vagy cinikus vagy, a hatalmi viták a hétköznapjaidat is szétfeszítik, vagy alvás, étvágy, hangulat romlik, beszélj háziorvossal, pszichológussal, vagy egy bizalmas emberrel. Ha elfogy az erőd, vagy önsértő gondolat jön, a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható; közvetlen veszélyben a 112.
+
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet egy személyiség–vezetés metaanalízisre (Judge és mtsai, 2002), egy dominancia–presztízs kísérletre (Cheng és mtsai, 2013) és egy csoportkohézióról szóló metaanalízisre (Beal és mtsai, 2003) épül. A karaktererősségeket célzó beavatkozások áttekintése csak a tágabb kereteket adja.
+[kutatás] A fejezet egy személyiség–vezetés metaanalízisre (Judge és mtsai, 2002), egy dominancia–presztízs kísérletre (Cheng és mtsai, 2013) és egy csoportkohézióról szóló metaanalízisre (Beal és mtsai, 2003) épül. Cebolla és mtsai (2025) 21 szisztematikus áttekintés alapján 162 randomizált vizsgálatot összegeztek 15 karaktererősségről (33 032 résztvevő); a legjobb bizonyíték a kedvesség, a humor, a remény, a perspektíva és a hála fejlesztésére volt. Az absztrakt a vezetést külön nem említi, ezért a vezetői készség fejleszthetőségéről ebből nem állítok semmit.
 
 [magyarázat] Ezek a tanulmányok csoportok és minták szintjén beszélnek, a te vezetői mintádról nem. Judge és munkatársai például azt is megmutatták, hogy a barátságosság és a vezetés kapcsolata gyenge volt (r = 0,08), ezért nem érdemes minden kedves embert vezetőnek, vagy minden vezetőt kedvesnek feltételezni.
 
-Végül a határok: az egész három tételre épül, a magyar szöveg nem hivatalos fordítás, a sávok házi beosztások, pszichológus pedig nem nézte át. Minősítést nem ad. Ha a vezetés súlya felőröl, vagy a hatalmi viták a hétköznapjaidat is szétfeszítik, beszélj egy bizalmas emberrel vagy szakemberrel. Ha elfogy az erőd, a 116-123 lelki segélyvonal hívható; közvetlen veszély esetén 112.
+Végül a határok: az egész három tételre épül, a magyar szöveg nem hivatalos fordítás, a sávok házi beosztások, pszichológus pedig nem nézte át. Minősítést nem ad. A segélyvonalak a „Mikor érdemes segítséget kérni?” részben vannak.

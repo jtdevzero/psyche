@@ -19,6 +19,8 @@ Der Wert zeigt, wie vertraut dir diese innere Regel ist. Er sagt nicht, was du f
 
 Die Fragen ertasten, wie riskant oder schwierig du es findest, Gefühle zu zeigen, und wie sehr du Nüchternheit, Selbstbeherrschung und Zurückhaltung schätzt. Aus den sechsstufigen Antworten wird ein Durchschnitt. Die theoretische Grundlage ist Youngs Schematherapie; die ungarischen Sätze sind lokale Übersetzungen, die nicht Item für Item mit dem englischen Original verglichen wurden.
 
+Unter den Items gehen drei um die Angst vor Wut und Kontrollverlust, zum Beispiel: „Ich mache mir Sorgen, dass ich jemanden ernsthaft verletze, wenn meine Wut außer Kontrolle gerät.“ Wenn du diesen Satz siehst, heißt das nicht, dass du zu Gewalt neigst: Zum Schema gehört, dass Wut gefährlicher erscheint, als sie wirklich ist. Wenn du aber tatsächlich jemanden verletzt oder verletzen würdest, warte nicht: Such dir Hilfe (siehe den Abschnitt „Wann lohnt es sich, Hilfe zu suchen“).
+
 Der Wert behauptet nicht, dass du keine Gefühle hast, und er ist nicht dasselbe wie emotionale Abstumpfung oder Alexithymie, die andere Phänomene sind. Er ist keine klinische Kategorie und urteilt nicht über die Qualität deiner Beziehungen. Der Fragebogen misst die augenblickliche Haltung: Eine schwere Zeit oder ein neues Umfeld kann sie verändern.
 
 Es lohnt sich, zwischen Zurückhalten und Loslassen zu unterscheiden. Das Zurückhalten ist nicht immer ein Problem: In einer Besprechung oder vor einem Fremden ist Mäßigung vernünftig. Das Schema wird dort problematisch, wo dieselbe Mäßigung auch in deinen engsten Beziehungen wirkt und du nicht mehr entscheiden kannst, wann es gut wäre, es anders zu machen. Die Frage ist also nicht, ob du dich zurückhältst, sondern ob du eine Wahl hast.
@@ -31,7 +33,7 @@ Das Schema arbeitet in zwei Schritten. Zuerst meldet sich ein Gefühl oder Impul
 
 [kutatás] Ein Überblick von 2026 fasste 29 Studien (insgesamt 8357 Teilnehmende) zur Flexibilität des Gefühlsausdrucks zusammen, also dazu, ob jemand je nach Situation seine sichtbaren emotionalen Reaktionen verstärken oder zurückhalten kann. Größere Flexibilität ging im Allgemeinen mit weniger psychischen Symptomen und besserem sozialem Funktionieren einher; der Zusammenhang mit depressiven Symptomen betrug r = –0,14, mit Angst r = –0,13. Der größte Teil der Ergebnisse stammt aus Querschnittsstudien an nichtklinischen Stichproben, die Unterschiede zwischen den Studien waren groß, und nach Ansicht der Autoren lässt sich über die Ursachen kein sicherer Schluss ziehen.
 
-[magyarázat] Der Kern des Schemas ist also nicht, dass du dich zurückhältst, sondern dass dieses Zurückhalten nicht von der Situation abhängt, sondern zur Regel geworden ist.
+[modell] Der Kern des Schemas ist also nicht, dass du dich zurückhältst, sondern dass dieses Zurückhalten nicht von der Situation abhängt, sondern zur Regel geworden ist.
 
 ## Woher es kommen kann {d}
 
@@ -39,11 +41,13 @@ Zur Herkunft sagt der Fragebogen nichts. Was folgt, ist nur ein möglicher Weg; 
 
 [modell] Der Theorie nach kann das Schema in einem Umfeld stärker werden, in dem auf den Gefühlsausdruck stille oder laute Ablehnung folgte: Du wurdest ausgelacht, beschämt, „hysterisch“ genannt, oder in der Familie waren Disziplin und nüchternes Verhalten der Wert. Manchmal lehrt nicht die Strafe, sondern das Vorbild: Wenn die Erwachsenen selbst keine Gefühle zeigten, kann das Kind den Schluss ziehen, dass das natürlich so ist. Ein dritter Weg ist die Abwehr: Wer einmal erlebt hat, dass ein Gefühl ihn ausliefert, kann gelernt haben, es zu verbergen.
 
+[kutatás] In der Metaanalyse von Pilkington et al. (2021), die 33 Studien zusammenfasst, zeigten Schemata im Erwachsenenalter einen kleinen bis großen Zusammenhang mit emotionaler Vernachlässigung in der Kindheit, einen kleinen bis mäßigen mit emotionalem Missbrauch und einen kleinen mit körperlicher Vernachlässigung sowie körperlichem und sexuellem Missbrauch; nur eine Studie war längsschnittlich, daher ist das ein Ergebnis auf Gruppenebene, kein ursächliches. Den genauen Wert allein für die Emotionale Gehemmtheit heben wir daraus nicht hervor.
+
 [kutatás] Eine Metaanalyse von 2026 untersuchte 124 unabhängige Stichproben, und eine im Erwachsenenalter berichtete Vorgeschichte emotionalen Missbrauchs in der Kindheit ging mit Schwierigkeiten der Emotionsregulation einher: mit vermeidenden Strategien (r = 0,32) und mit dem ablehnenden Zeigen von Gefühlen (r = 0,24). Die Effekte im Zusammenhang mit unterdrückenden Bemühungen waren im Allgemeinen größer. Die Daten sind korrelativ und beruhen teilweise auf der Erinnerung, deshalb beweisen sie nicht, dass sich die Gehemmtheit bei jemandem deswegen entwickelt hat.
 
 [magyarázat] Nicht jeder, der zurückhaltend ist, hat Missbrauch erlebt, und nicht jeder, der verletzt wurde, wird zurückhaltend. Temperament, Kultur und Familienatmosphäre können alle eine Rolle spielen. Es ist auch möglich, dass ein schweigsames Umfeld schlicht kein Vorbild dafür gab, Gefühle zu benennen.
 
-[magyarázat] Wichtig ist auch die Reihenfolge innerhalb dieses Abschnitts. Das Schema beschäftigt sich oft nicht mit dem starken Gefühl, sondern mit den Folgen des Zeigens: Es fürchtet, was die Leute sagen, was sie denken werden und wie man danach in der Gemeinschaft weiterleben kann. Die Angst vor Scham und Kontrollverlust ist so oft ein stärkerer Faktor als das Gefühl selbst.
+[modell] Wichtig ist auch die Reihenfolge innerhalb dieses Abschnitts. Das Schema beschäftigt sich oft nicht mit dem starken Gefühl, sondern mit den Folgen des Zeigens: Es fürchtet, was die Leute sagen, was sie denken werden und wie man danach in der Gemeinschaft weiterleben kann. Die Angst vor Scham und Kontrollverlust ist so oft ein stärkerer Faktor als das Gefühl selbst.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -59,7 +63,7 @@ Der innere Konflikt besteht darin, dass das Gefühl nach außen drängt, währen
 
 ## Wie sich emotionale Gehemmtheit im Körper zeigt
 
-Ein zurückgehaltenes Gefühl kann eine körperliche Spur hinterlassen: zusammengepresster Kiefer, angespannter Nacken und angespannte Schultern, Enge in der Brust, zugeschnürte Kehle, flache Atmung. Viele spüren die Anspannung im Bauch oder bezeichnen sich als müde und erschöpft, ohne genau zu wissen, was sie bedrückt.
+[modell] Ein zurückgehaltenes Gefühl kann eine körperliche Spur hinterlassen: zusammengepresster Kiefer, angespannter Nacken und angespannte Schultern, Enge in der Brust, zugeschnürte Kehle, flache Atmung. Viele spüren die Anspannung im Bauch oder bezeichnen sich als müde und erschöpft, ohne genau zu wissen, was sie bedrückt.
 
 Wenn du diese Empfindungen bemerkst, ist das kein Problem: Der Körper zeigt an, dass etwas geschieht. Wenn du anhaltende Schmerzen oder Herzbeschwerden hast, lohnt es sich immer, das auch ärztlich abklären zu lassen, denn nicht jedes körperliche Symptom hat einen seelischen Ursprung.
 
@@ -209,24 +213,24 @@ Was lohnt sich zu beobachten? Die Wut diente als Information, nicht als Angriff.
 
 [kérdés] Wo leitest du deine Wut auf Umwegen ab, und was wäre der einfache, direkte Satz stattdessen?
 
-### Margit, 63 Jahre, pensionierte Lehrerin
+### Hanna, 63 Jahre, pensionierte Lehrerin
 
-Margit hat von ihrer Großmutter gelernt, dass „ein anständiger Mensch nicht klagt“. Ihre Kinder sind erwachsen, und ihre Tochter sagte ihr einmal: „Mama, ich wusste nie, ob du mich liebst.“ Margit war erschüttert. Sie hatte sie immer geliebt, gekocht, geholfen, aber mit Worten nie gesagt, weil das für sie ein leeres Wort war.
+Hanna hat von ihrer Großmutter gelernt, dass „ein anständiger Mensch nicht klagt“. Ihre Kinder sind erwachsen, und ihre Tochter sagte ihr einmal: „Mama, ich wusste nie, ob du mich liebst.“ Hanna war erschüttert. Sie hatte sie immer geliebt, gekocht, geholfen, aber mit Worten nie gesagt, weil das für sie ein leeres Wort war.
 
 [példa] Das Schema schließt bei ihr das Aussprechen der Liebe aus, nicht die Liebe selbst. Die Taten der Fürsorge sind treu, aber für die Tochter fehlt der fehlende Satz.
 
-Am nächsten Tag ruft Margit ihre Tochter an:
+Am nächsten Tag ruft Hanna ihre Tochter an:
 
 > „Du hast neulich gesagt, du wüsstest nicht, ob ich dich liebe. Ich … liebe dich. Es fällt mir schwer, es zu sagen.“
 > „Mama, das bedeutet mir sehr viel.“
 
-Das Gespräch ist kurz und unbeholfen, aber ihre Tochter ruft seitdem öfter an. Nach jedem Anruf schreibt Margit auf einen kleinen Zettel einen Satz, den sie beim nächsten Mal sagen möchte.
+Das Gespräch ist kurz und unbeholfen, aber ihre Tochter ruft seitdem öfter an. Nach jedem Anruf schreibt Hanna auf einen kleinen Zettel einen Satz, den sie beim nächsten Mal sagen möchte.
 
 Was lohnt sich zu beobachten? Die Veränderung ist keine Frage des Alters: Auch jemand über sechzig kann üben, sich auf neue Weise zu verbinden. Das Anerkennen der Schwierigkeit („es fällt mir schwer, es zu sagen“) hilft auch dem anderen.
 
 [kérdés] Gibt es jemanden, dem du schon lange einen Satz sagen solltest, den du nur durch Taten gezeigt hast?
 
-**Was zeigen die drei Geschichten zusammen?** Gergely flüchtet sich in Aufgaben, Zsófia passt sich an und tobt hinterher, Margit liebt mit Taten, aber nicht in Worten. Bei allen dreien gab es einen echten Grund für das Zurückhalten, und bei allen dreien brachte ein kurzer, ehrlicher Satz die Wende. Die Veränderung war kein plötzliches Überfließen der Gefühle, sondern ein kleiner, kontrollierter Ausdruck.
+**Was zeigen die drei Geschichten zusammen?** Gergely flüchtet sich in Aufgaben, Zsófia passt sich an und tobt hinterher, Hanna liebt mit Taten, aber nicht in Worten. Bei allen dreien gab es einen echten Grund für das Zurückhalten, und bei allen dreien brachte ein kurzer, ehrlicher Satz die Wende. Die Veränderung war kein plötzliches Überfließen der Gefühle, sondern ein kleiner, kontrollierter Ausdruck.
 
 ## Kommunikationsbeispiele
 

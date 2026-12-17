@@ -15,9 +15,11 @@ title: Agape (selbstaufopfernder Liebesstil)
 
 Auf der Agape-Skala beurteilst du vier Sätze von eins bis fünf, und deren Mittelwert ist dein Wert. Keine der Aussagen ist umgekehrt: Ein höherer Wert zeigt, dass der Gedanke „Du zuerst, ich später“ in dir stärker lebt. Du kannst an deinen jetzigen Partner denken, an deine letzte Beziehung oder an die, die du dir wünschst.
 
-[kutatás] Die Aussagen stammen aus einer gekürzten Fassung der Love Attitudes Scale; eine Entwicklung in Taiwan mit 460 Personen kam zu einem ähnlichen Aufbau (Huang, 1999).
+[kutatás] Die Items stammen aus einer gekürzten Version der Love Attitudes Scale: Die Kurzformen von Hendrick, Hendrick und Dicke haben drei oder vier Items pro Subskala, und eine unabhängig davon in Taiwan mit 460 Studierenden entwickelte Kurzform mit achtzehn Items kam zu einem ähnlichen Aufbau (Huang, 1999).
 
 [magyarázat] Im Ausland ist es also ein bekanntes Instrument, aber von einer ungarischen Validierung weiß ich nichts; dieser Text ist keine geprüfte Übersetzung und kommt ohne Vergleichswert.
+
+[modell] Die Skala unterscheidet sechs Liebesstile: Eros (leidenschaftliche Anziehung), Ludus (spielerisch, ohne Bindung), Storge (aus Freundschaft gewachsen, ruhig), Pragma (praktisch, auf der Suche nach einem passenden Partner), Mania (besitzergreifend, ängstliche Rückversicherung) und Agape (gebend, fürsorglich). Keiner ist „besser“, und die Mischung des Profils sagt mehr als ein einzelner Wert: Es lohnt sich, den Agape-Wert zusammen mit Eros und Mania zu lesen, denn dieselbe hohe Zahl bedeutet etwas anderes, je nachdem, ob daneben starke Anziehung, Angst oder ruhige Freundschaft steht.
 
 Der Wert sagt nicht, ob du gesund oder selbstschädigend gibst: Dazu gehört, ob der andere erwidert und wie gut du damit lebst. Er misst nicht die Großzügigkeit gegenüber Freunden oder Kindern, diagnostiziert keine Abhängigkeit oder Selbstaufgabe und behauptet nicht, dass Aufopferung die „bessere“ Liebe sei. Die Bänder (3, 4) sind lokale Einteilungen, keine veröffentlichten Werte.
 
@@ -27,7 +29,7 @@ In einer Beziehung mit Agape-Schwerpunkt kommt die Freude oft aus dem Geben: dar
 
 Ein möglicher Kreislauf: Das Bedürfnis des anderen taucht auf, du tust etwas, er ist dankbar oder erleichtert, du fühlst dich gut und springst beim nächsten Mal noch schneller ein. Der Kreislauf ist gut, solange er gegenseitig ist und auch du etwas bekommst. Wenn deine eigenen Bedürfnisse aber monatelang unausgesprochen bleiben, wird die Dankbarkeit allmählich von Müdigkeit, Groll oder Leere abgelöst.
 
-[kutatás] Als Hammock und Richardson die Phasen einer Beziehung analysierten, trat Agape am stärksten in der Aufrechterhaltung hervor, zusammen mit Bindung und Treue; bei der Auflösung ging sie mit schmerzhaften Gefühlen einher (Hammock und Richardson, 2011).
+[kutatás] Als Hammock und Richardson die Phasen einer Beziehung analysierten, trat Agape (zusammen mit Mania) am deutlichsten in der Aufrechterhaltungsphase hervor, im Zusammenhang mit Indikatoren für Engagement und Treue; bei der Auflösung der Beziehung gingen Agape, Mania und Eros alle mit negativen Gefühlen einher (Hammock und Richardson, 2011).
 
 [magyarázat] Das heißt: Der hingebungsvolle Stil kann in der Beziehung viel geben und am Ende auch viel verlieren. Das sind Querschnitts- und Korrelationsdaten, die Ursachen kennen wir nicht.
 
@@ -93,11 +95,11 @@ Hinter Agape kann das Bedürfnis nach Nähe, Angenommensein und Wert stehen: Du 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die drei Bänder haben wir selbst festgelegt, es sind keine veröffentlichten Grenzwerte; die Zahl ist der Mittelwert aus vier Antworten.
+Die drei Bereiche sind lokale Einteilungen, keine veröffentlichten Grenzwerte, und es gibt keine Normdaten dahinter; die Zahl ist der Durchschnitt von vier Antworten, und die Bereiche helfen nur beim Ordnen.
 
-**Niedriges Band (unter 3).** Du stellst die Freude des Partners nicht regelmäßig vor deine eigene. Das kann Gleichrangigkeit anzeigen, aber auch, dass dich die Beziehung weniger erfüllt.
+**Niedriger Bereich (unter 3).** Du stellst die Freude deines Partners nicht regelmäßig vor deine eigene. Das kann Gleichrangigkeit anzeigen; die einzelne Zahl zeigt nicht, warum es so ist.
 
-**Mittel (3–4).** Du bist bereit zu geben, aber nicht um jeden Preis. Die meisten Menschen fühlen sich hier wohl: Opfer und eigenes Bedürfnis sind im Gleichgewicht.
+**Mittel (ab 3 bis unter 4).** Du bist bereit zu geben, aber nicht um jeden Preis. Es gibt keine Normdaten, daher lässt sich nicht behaupten, dies sei der „gute“ oder häufigste Bereich; er zeigt nur, dass Geben nicht dein einziges Leitprinzip ist.
 
 **Hoch und sehr hoch (über 4).** Geben ist fast deine Grunderfahrung. Das ist an sich kein Problem; es lohnt sich zu schauen, was du dafür zahlst und ob du etwas sagst, wenn du müde wirst.
 
@@ -133,6 +135,8 @@ Tamás' Freundin macht seit Langem eine depressive Phase durch. Tamás übernimm
 
 Tamás gibt sich pro Woche zwei Stunden zurück und besucht eine Selbsthilfegruppe.
 
+Die Pflege eines kranken Partners ist eine echte Belastung: Wer hilft, hat auch ein Recht auf eigene Grenzen, Ruhe und Unterstützung. Der Genesung deines Partners hilft deine Erschöpfung nicht, daher ist es nicht egoistisch, selbst Hilfe zu suchen, sondern eine Voraussetzung dafür, die Fürsorge durchzuhalten. Wenn sich der Zustand des gepflegten Partners verschlechtert oder du selbst niedergeschlagen bist, können neben Hausarzt und Psychologen auch Familienberatungsstellen helfen.
+
 [kérdés] Wo verläuft die Grenze zwischen Helfen und sich selbst aufzehren?
 
 ### Szilvia, 29 Jahre, Bäckerin
@@ -146,9 +150,9 @@ Szilvias Partner ist oft schlecht gelaunt und spricht manchmal demütigend mit i
 > „Ich weiß nicht, was ich tun soll.“
 > „Sprich mit einer Fachperson. Ich begleite dich, wenn du möchtest.“
 
-Szilvia ruft die 116-123 (Ungarn) an und bittet dann bei einer Familienberatungsstelle um einen Termin.
+Szilvia ruft die 116-123 an und bittet dann eine Familienberatungsstelle um einen Termin. Sie muss noch am selben Tag nicht entscheiden, was mit der Beziehung geschehen soll; sie kann aber auf ihre Sicherheit achten und einer vertrauten Person sagen, was geschieht.
 
-[kérdés] Wem würdest du sagen, dass du nicht sicher bist, ob dir die Beziehung guttut?
+[kérdés] Wem würdest du es sagen, wenn du dich in der Beziehung nicht sicher fühlen würdest?
 
 **Was zeigen die drei Geschichten zusammen?** Bei Gyöngyi war das Thema das unausgesprochene Bedürfnis, bei Tamás die Erschöpfung, bei Szilvia das Ertragen von Verletzung. Agape ist ein Wert, wenn der andere auch dich sieht. Wenn „alles“ Demütigung bedeutet, müssen die Grenzen geschützt werden.
 

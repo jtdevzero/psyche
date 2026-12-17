@@ -35,6 +35,9 @@ jobs:
           node tools/i18n-extract-kb.mjs --check
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
+          node tests/password-nfc-test.mjs
+
+          node tests/therapist-rev-test.mjs
           node tests/therapist-large-test.mjs
           node tests/old-save-migration-test.mjs
           node tests/ysq-extra-test.mjs
@@ -43,16 +46,21 @@ jobs:
           node tests/timeline-test.mjs
           node tests/use-test.mjs
           node tests/csv-export-test.mjs
+          node tests/route-test.mjs
           node tests/backup-safety-test.mjs
+          node tests/storage-reopen-test.mjs
+          node tests/merge-conflict-test.mjs
           node tests/states-test.mjs
           node tests/reader-test.mjs
           node tests/scoring-golden-test.mjs
+          node tests/kotodes-reverse-test.mjs
           node tests/band-limit-test.mjs
           node tests/crisis-matrix-test.mjs
           node tests/contrast-test.mjs
           node tests/read-boot-test.mjs
           node tests/lazy-chapters-test.mjs
           node tests/perf-budget-test.mjs
+          node tests/email-share-test.mjs
           node tests/scoring-golden-2-test.mjs
           node tests/check-live-test.mjs
           node tests/sccs-test.mjs
@@ -67,11 +75,15 @@ jobs:
       - run: |
           node browser-test.mjs
           node tests/browser-security-test.mjs
+          node tests/browser-email-share-test.mjs
           node tests/browser-crisis-views-test.mjs
           node tests/browser-radiogroup-test.mjs
+          node tests/browser-h1-targets-test.mjs
+          node tests/browser-fastfill-test.mjs
           node tests/browser-chapter-test.mjs
           node tests/browser-bundle-test.mjs
           node tests/browser-therapist-test.mjs
+          node tests/browser-therapist-rev-test.mjs
           node tests/browser-therapist-task-test.mjs
           node tests/browser-therapist-contrast-test.mjs
           node tests/browser-ysq-extra-test.mjs
@@ -80,6 +92,7 @@ jobs:
           node tests/browser-reader-test.mjs
           node tests/browser-use-test.mjs
           node tests/browser-csv-test.mjs
+          node tests/browser-route-test.mjs
           node tests/browser-update-test.mjs
           node tests/browser-backup-safety-test.mjs
           node tests/browser-i18n-test.mjs

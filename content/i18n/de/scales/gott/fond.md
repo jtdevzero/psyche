@@ -5,9 +5,9 @@ title: Wertschätzung und Bewunderung (Gottman-Landkarte)
 
 ## Kurz gesagt {r}
 
-[példa] Nach einer langen Woche kommt dein Partner oder deine Partnerin nach Hause und sagt nur: „Ich habe die Unterlagen erledigt.“ Und du denkst, noch bevor der Mantel ausgezogen ist: „endlich“, und fragst stattdessen, warum nicht früher. Der andere Satz, der sagen würde: „Das war nett von dir“, bleibt irgendwo auf halbem Weg stecken.
+[példa] Nach einer langen Woche kommt dein Partner nach Hause und sagt nur: „Ich habe die Papiere erledigt." Und du denkst, noch bevor er den Mantel ausgezogen hat: „endlich", und fragst lieber, warum nicht früher. Dagegen bleibt ein „Das war nett von dir" irgendwo auf halbem Weg stecken.
 
-[modell] Wertschätzung und Bewunderung sind nach Gottman die „wohlwollende Grundfarbe“ einer Beziehung: wie du an deinen Partner oder deine Partnerin denkst, was du an ihm oder ihr als wertvoll siehst, wie gut du dich an die Anfänge erinnerst und wie sehr du das auch aussprichst. Im Fragebogen fragen fünf Aussagen danach, bewertet von 1 bis 5; ein höherer Durchschnitt bedeutet stärkere Wertschätzung.
+[modell] Wertschätzung und Bewunderung sind der wohlwollende Grundton einer Beziehung (das ist die Formulierung dieses Kapitels; in der Paarforschung steht ihr ungefähr der Begriff positive sentiment override nahe): wie du an deinen Partner denkst, was du an ihm als wertvoll siehst, wie gut du dich an den Anfang erinnerst und wie sehr du es auch aussprichst. Im Fragebogen fragen fünf Aussagen danach, bewertet von 1 bis 5; ein höherer Durchschnitt bedeutet stärkere Wertschätzung.
 
 [magyarázat] Wertschätzung ist nicht ein anderer Name für Glück und auch keine „rosarote Brille“. Sie besteht aus kleinen Sätzen, die dem anderen sagen, dass man etwas bemerkt hat. Fehlt das, kann die Beziehung nach und nach kalt werden, auch wenn nichts Schlimmes geschehen ist.
 
@@ -19,7 +19,11 @@ Von den fünf Items ist ein Teil Gedanke (ich kann mich leicht erinnern, was ich
 
 Die Antworten sind Selbstbeschreibungen, deshalb beeinflusst deine Stimmung sie stark. An einem Abend nach einem Streit ist Bewunderung schwerer abzurufen als nach einem guten Wochenende. Es kann auch sein, dass jemand wirklich wertschätzt, es aber nicht auszusprechen pflegt und deshalb beim Item „ich drücke aus“ niedrig bewertet.
 
-Die fünf Sätze sind eigene Formulierungen auf Grundlage des Modells, also nicht identisch mit dem offiziellen Fragebogen des Gottman-Instituts, und Messdaten dazu habe ich nicht gefunden. Sie berühren weder Liebe, Anziehung noch Treue und auch nicht die wirklichen Gefühle deines Partners oder deiner Partnerin: Sie zeigen ausschließlich deine Sicht. Auch bei einer niedrigen Zahl kann es Liebe geben.
+Die fünf Sätze sind eigene Formulierungen nach dem Modell, also nicht identisch mit dem offiziellen Fragebogen des Gottman Institute, und Messdaten dazu habe ich nicht gefunden.
+
+Die zitierten Studien stammen von einer amerikanischen Forschungsgruppe und wurden mit frisch verheirateten oder verheirateten Paaren durchgeführt. Die Abstracts nennen nicht, dass gleichgeschlechtliche, unverheiratete oder lange, jahrzehntelange Beziehungen einbezogen waren; wie weit die Ergebnisse dort gelten, ist daher nicht bekannt. Wenn du in einer solchen Beziehung lebst, kannst du die Aussagen trotzdem ausfüllen, nimm die Forschungszahlen aber nicht auf dich.
+
+Sie berührt weder Liebe, Anziehung noch Treue, auch nicht die wahren Gefühle deines Partners: Sie zeigt ausschließlich deine Sichtweise. Auch bei einer niedrigen Zahl kann Liebe da sein.
 
 ## Wie es wirkt {d}
 
@@ -29,15 +33,17 @@ Sie zu erhalten ist eine aktive Aufgabe. Bewunderung bleibt nicht von selbst bes
 
 [kutatás] Als frisch verheiratete Paare gebeten wurden, von ihrer gemeinsamen Vergangenheit zu erzählen, hing die aus dem Interview hervortretende wahrgenommene Bindung laut der Veröffentlichung mit dem späteren Schicksal der Ehe zusammen (Carrère und Kollegen 2000; 95 Paare). Nach Ansicht der Autoren kann das Bild von der Beziehung auch mit selektiver Aufmerksamkeit zusammenhängen.
 
-[kutatás] In einer anderen Arbeit wurde auch ein angenehmes Gespräch nach dem Streit kodiert: Aus den emotionalen Daten ließ sich laut Veröffentlichung eine Scheidung innerhalb von vier Jahren mit 92,7 % Genauigkeit anzeigen, aus den Daten des Streits mit 82,6 % (Gottman und Levenson 1999).
+[kutatás] In einer anderen Arbeit wurde auch das angenehme Gespräch nach dem Streit kodiert: Im vierjährigen Verlauf konnte die Scheidung anhand des emotionalen Verhaltens mit 82,6 % Genauigkeit aus dem Konfliktgespräch und mit 92,7 % Genauigkeit aus dem angenehmen Gespräch nach dem Konflikt klassifiziert werden (Gottman und Levenson 1999). Das Abstract sagt nicht, ob sich das an einer neuen Stichprobe bestätigte; es handelt sich also um die Genauigkeit einer Klassifikation, nicht um eine Vorhersage für deine Beziehung.
 
-[magyarázat] Beide Ergebnisse legen nahe, dass gute Momente und Sätze über die Beziehung mit dem weiteren Schicksal der Beziehung zusammenhängen. Die Muster betreffen amerikanische Ehepaare; du kannst sie nicht als Vorhersage auf dich anwenden.
+[kutatás] Carrère und Gottman (1999) konnten bei 124 frisch verheirateten Paaren anhand der emotionalen Kodierung der ersten drei Minuten des Konfliktgesprächs den Ausgang über sechs Jahre Verlauf anzeigen, und Driver und Gottman (2004) beobachteten bei 49 frisch verheirateten Paaren, dass Verspieltheit und Begeisterung beim alltäglichen Abendessen mit dem Humor und der Zuneigung im späteren Konflikt zusammenhingen. Das ist eine beobachtende, korrelative Studie und beweist die Richtung nicht.
+
+[magyarázat] Diese Ergebnisse deuten darauf hin, dass gute Momente und die Sätze über die Beziehung mit dem weiteren Verlauf der Beziehung zusammenhängen. Die Muster betreffen amerikanische, verheiratete Paare, du kannst sie nicht als Prognose auf dich anwenden.
 
 ## Woher es kommen kann {d}
 
 [modell] Ein Weg ist der Beginn der Beziehung: In der Phase des Kennenlernens ist Bewunderung natürlich. Die Frage ist, was davon mit der Zeit bleibt.
 
-[magyarázat] Der zweite ist die Gewohnheit alltäglicher Anerkennung. Wer zu Hause gesehen hat, dass die Erwachsenen einander aussprachen, was sie schätzen, tut sich leichter, dasselbe zu tun. Wer so etwas selten gehört hat, findet es vielleicht peinlich.
+[magyarázat] Der zweite ist die Gewohnheit der alltäglichen Anerkennung. Wer zu Hause sah, dass die Erwachsenen einander aussprachen, was sie schätzen, dem fällt es vielleicht leichter, dasselbe zu tun. Wer so etwas selten hörte, empfindet es womöglich als peinlich.
 
 [modell] Der dritte ist die Richtung der Aufmerksamkeit. In belasteten Zeiten (Kinder, Geld, Arbeit) richtet sich die Aufmerksamkeit auf die Probleme, und die Vorzüge des anderen treten in den Hintergrund.
 
@@ -118,7 +124,7 @@ Wir haben drei Bequemlichkeitsbereiche markiert (unter 2,5, von 2,5 bis 3,4, ab 
 
 ## Fallbeispiele
 
-Judit, Szabolcs und Réka sind erfundene Figuren.
+Judit, Eszter und Réka sind erfundene Figuren.
 
 ### Judit, 36, Informatikerin
 
@@ -135,16 +141,16 @@ Was lohnt sich zu beobachten? Das Aussprechen baut die Beziehung auf, nicht das 
 
 [kérdés] Was hältst du an deinem Partner oder deiner Partnerin für selbstverständlich, das es in Wirklichkeit nicht ist?
 
-### Szabolcs, 48, Maurer
+### Eszter, 48 Jahre, Bauleiterin
 
-Szabolcs’ Durchschnitt beträgt 3,9, er ist aufrichtig in seiner Bewunderung und gibt beim Item „ich drücke aus“ dennoch eine 2. Seine Frau Anikó sagt: „Du sagst es nie.“
+Eszters Durchschnitt liegt bei 3,9, sie ist aufrichtig in ihrer Bewunderung, und trotzdem gibt sie bei der Aussage „Ich drücke es aus" eine 2. Ihr Mann Gábor sagt: „Du sagst es nie."
 
-[példa] Nach Szabolcs’ Ansicht sprechen seine Taten: Er repariert, bringt nach Hause, erledigt.
+[példa] Eszter meint, ihre Taten sprächen: Sie repariert, bringt nach Hause, erledigt. Das ist nur ein Muster: Die Rollen können bei jedem vertauscht sein.
 
 > „Ich würde mir wünschen, dass du einmal aussprichst, dass du stolz auf mich bist.“
 > „Das sieht man doch, oder?“
 
-Beim Abendessen bringt Szabolcs einen Satz heraus: „Ich bin stolz, dass du die Prüfung durchgezogen hast.“ Anikó fängt an zu weinen.
+Beim Abendessen bringt Eszter einen Satz heraus: „Ich bin stolz, dass du die Prüfung durchgezogen hast." Gábor kommen die Tränen.
 
 Was lohnt sich zu beobachten? Die Bewunderung war da, das Aussprechen fehlte.
 
@@ -165,7 +171,13 @@ Was lohnt sich zu beobachten? Die Wertschätzung von früher ist eine Ressource 
 
 [kérdés] Was hat dir an dem anderen zuerst gefallen, und ist es noch da?
 
-**Zusammenfassung der drei Geschichten.** Bei Judit war die Anerkennung in Vergessenheit geraten, bei Szabolcs wurde sie nicht ausgesprochen, und bei Réka lebt sie nur in den Erinnerungen; zu jeder passt ein anderer Schritt.
+**Zusammenfassung der drei Geschichten.** Bei Judit war die Anerkennung in Vergessenheit geraten, bei Eszter wurde sie nicht ausgesprochen, und bei Réka lebt sie nur in den Erinnerungen; zu jeder passt ein anderer Schritt.
+
+## Wenn die Wertschätzung nur von einer Seite fehlt
+
+Die Übungen setzen Gegenseitigkeit voraus, aber das ist nicht immer die Lage. Wenn du gibst und dein Partner nichts zurückgibt, lässt sich das eine Weile durchhalten, dann kann es Müdigkeit, Bitterkeit oder Verachtung erzeugen.
+
+[magyarázat] Es lohnt sich, zwei Fragen zu trennen: ob er es nicht bemerkt oder nicht will. Das Erste bessert sich durch eine Bitte („Ich würde mich freuen, wenn du ab und zu etwas sagst"), das Zweite verlangt ein anderes Gespräch. Wenn es seit Monaten einseitig ist und sich auch auf deine Bitte hin nichts ändert, liegt das nicht an der Qualität deiner Anerkennung. Gib nicht weiter, um dir eine Gegenleistung zu verdienen, sondern weil es auch dir wichtig ist. Wenn dich das zusätzlich erschöpft, tritt einen Schritt zurück und sprich es mit deinem Partner oder einer Fachperson durch.
 
 ## Beispiele für die Kommunikation
 
@@ -185,7 +197,7 @@ Es folgen vier kleine Experimente. Wenn eines sich erzwungen anfühlt, wähl ein
 
 Sag eine konkrete Sache, die du an diesem Tag geschätzt hast.
 
-*Achtung:* Hänge kein „aber“ an den Satz.
+*Achtung:* setze kein „aber" ans Satzende.
 
 ### 2. Eine Erinnerung an den Anfang
 
@@ -213,10 +225,10 @@ Schreib von Hand ein paar Zeilen darüber, was er oder sie im letzten Monat für
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn du seit Monaten nichts Gutes mehr im anderen siehst, an die Stelle der Bewunderung Herabsetzung getreten ist oder es in der Beziehung Demütigung, Kontrolle und Angst gibt, such dir Hilfe bei einem Paartherapeuten oder einer Paartherapeutin. Wenn du bei dir einen selbstverletzenden Gedanken findest, lohnt es sich, neben der 116-123 (Lelki Elsősegély, Ungarn) auch persönlich jemanden aufzusuchen; bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn du seit Monaten nichts Gutes mehr im anderen siehst, Verachtung an die Stelle der Bewunderung getreten ist oder du in der Beziehung nicht weißt, wie es weitergehen soll, such dir Hilfe bei einer Paartherapeutin oder einem Paartherapeuten. Wenn in der Beziehung Demütigung, Kontrolle oder Angst vorkommen, fang nicht mit Paartherapie an, weil es dort nicht sicher ist, Dinge offen auszusprechen: Wende dich an die Opferhilfe-Telefonlinie oder an deine Hausärztin bzw. deinen Hausarzt, such dir individuelle Hilfe bei einer Psychologin oder einem Psychologen, und ruf bei unmittelbarer Gefahr die 112 an. Wenn du selbstverletzende Gedanken bei dir findest, ist es neben 116-123 (Lelki Elsősegély, seelische Erste Hilfe) sinnvoll, auch persönlich jemanden aufzusuchen; bei unmittelbarer Gefahr 112.
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Quellen: Carrère 2000 (Interview und Bindung), Gottman und Levenson 1999 sowie Carrère und Gottman 1999 (positive Gefühle und Ausgang), Gable 2006 (gute Nachrichten), Fredrickson 2001 (erweiternde positive Gefühle), Driver 2004 (alltägliche Momente), Levenson 1993 (ältere Ehen). Gruppendurchschnitte, hauptsächlich amerikanische Ehepaare.
+[kutatás] Quellen: Carrère 2000 (Interview und Bindung), Gottman und Levenson 1999 sowie Carrère und Gottman 1999 (positive Emotionen und Ausgang), Gable 2006 (gute Nachrichten), Fredrickson 2001 (erweiternde positive Emotionen), Driver 2004 (alltägliche Momente), Levenson 1993 (ältere Ehen). Gruppendurchschnitte, an verheirateten amerikanischen Paaren.
 
 Grenzen: fünf Items, ohne Messdaten, und die Antworten schwanken mit der Stimmung des Augenblicks. Keine Diagnose, keine Vorhersage.

@@ -12,9 +12,9 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Egy ajánlatnál nem az a kérdés, hogy mennyit fizetnek, hanem hogy ki szól bele abba, hogyan csinálod. Ha két állásból az egyiknél kapsz több pénzt, a másiknál több szabadságot, nálad gyakran a második ér többet.
+[példa] Egy ajánlatnál nem az a kérdés, hogy mennyit fizetnek, hanem hogy ki szól bele abba, hogyan csinálod. Ha két állásból az egyiknél kapsz több pénzt, a másiknál több szabadságot: ha az önirányítás fontos neked, gyakran a második ér többet.
 
-[modell] Schwartz értékelmélete szerint az önirányítás az az érték, amely a saját gondolkodás, a saját döntés és az alkotás szabadságát jelenti. A PVQ-21-ben két portré tartozik hozzá: az egyik az új ötletekről és az eredeti módszerről, a másik a döntés önállóságáról szól. A felület mindegyik válaszodból levonja a saját 21 tételes átlagodat, így az eredmény nem az abszolút szám, hanem az, hogy az önirányítás hol áll a többi érték között. Pozitív szám: nálad fontosabb az átlagnál, negatív: kevésbé.
+[modell] Schwartz értékelmélete szerint az önirányítás az az érték, amely a saját gondolkodás, a saját döntés és az alkotás szabadságát jelenti. A PVQ-21-ben két portré tartozik hozzá: az egyik az új ötletekről és az eredeti módszerről, a másik a döntés önállóságáról szól. A felület az önirányítás két tételének átlagából levonja a saját 21 tételes átlagodat, így az eredmény nem az abszolút szám, hanem az, hogy az önirányítás hol áll a többi érték között. Pozitív szám: nálad fontosabb az átlagnál, negatív: kevésbé.
 
 [magyarázat] Ha a szám alacsony, abból nem következik, hogy kevéssé vagy önálló; csak annyi, hogy nálad más értékek előzik meg.
 
@@ -24,13 +24,15 @@ updated: 2026-12-15
 
 A PVQ-21 két állítása képviseli ezt az értéket. Az első egy olyan embert ír le, akinek fontos az új ötlet, a kreativitás és az, hogy a dolgokat saját, eredeti módján végezze. A második azt, akinek fontos, hogy maga döntsön, szabad legyen, és ne függjön másoktól. Hatfokú skálán adod meg, mennyire hasonlít rád a portré. Fordított tétel nincs.
 
-A pontozás három lépés: kiszámolja a 21 válaszod átlagát, a két önirányítás-tétel átlagából kivonja, majd az eredményt a felület −3 és +3 közötti skálán mutatja. A nyers átlagot is eltárolja. A centrálás azért kell, mert vannak, akik mindenre magas számot adnak, mások mindenre alacsonyat, és ez a válaszstílus elfedné a valódi sorrendet. Parks-Leduc és mtsai (2015) metaanalízise is azt javasolja, hogy az értékeknél érdemes figyelembe venni a személyes skálahasználatot.
+A pontozás három lépés: kiszámolja a 21 válaszod átlagát, a két önirányítás-tétel átlagából kivonja, majd az eredményt a felület −3…+3 megjelenítési tartományban ábrázolja (a képlet elvileg ennél szélesebb, legfeljebb 4,5 körüli különbséget is adhatna). A nyers átlagot is eltárolja. Egy példa: ha a két önirányítás-tételre átlagosan 5,0-t adtál, a 21 tétel átlagod pedig 4,0, a centrált érték +1,0. Ha valaki más ugyanerre a két tételre 3,0-t adott, de az összátlaga 2,0, az övé is +1,0, noha a nyers számuk két ponttal tér el. A kapott +1,0 tehát azt mondja, hogy nálad az önirányítás egy pontnyival az átlagos válaszod fölött van, nem azt, hogy 5,0 vagy 3,0 a „jó” szám. A centrálás azért kell, mert vannak, akik mindenre magas számot adnak, mások mindenre alacsonyat, és ez a válaszstílus elfedné a valódi sorrendet. Parks-Leduc és mtsai (2015), a személyiségvonások és az értékek 60 vizsgálatot összegző metaanalízisének záró megállapítása szerint is tanácsos az értékeknél a személyes skálahasználatot kontrollálni.
 
-Azt, hogy a mindennapokban mennyire élsz önállóan, a szám nem tükrözi, és a képességeddel sem azonos. A finomított elméletben (Schwartz és mtsai, 2012) a gondolati és a cselekvési önirányítás külön érték, de két tételből ez nem bontható szét. A magyar változat validációját nem találtam, és nincs népességi norma.
+Azt, hogy a mindennapokban mennyire élsz önállóan, a szám nem tükrözi, és a képességeddel sem azonos. A finomított elméletben (Schwartz és mtsai, 2012) a gondolati és a cselekvési önirányítás külön érték, de két tételből ez nem bontható szét. A tételek az European Social Survey PVQ-21 változatából valók; az ESS országonként hivatalos fordításokat használ, de a felületen megjelenő magyar szöveg helyi fordítás, hivatalos ESS-dokumentációval nem vetettem össze. Magyar validációs vizsgálatot nem találtam, és népességi norma sincs.
 
 ## Hogyan működik {d}
 
 [modell] Schwartz modelljében a tíz alapérték egy körben helyezkedik el. Az önirányítás a kör nyitottság oldalán áll, a stimuláció és a hedonizmus közelében, a konformitással, a hagyománnyal és a biztonsággal szemben. A szomszédok többnyire összeférnek, a szemközti értékek húzása ellentétes.
+
+[modell] A tíz értéket négy magasabb csoportba szokás rendezni, ahogy a felület is: Változásra nyitottság (önirányítás, stimuláció, hedonizmus), Önérvényesítés (teljesítmény, hatalom), Megőrzés (biztonság, konformitás, hagyomány) és Önmeghaladás (jóindulat, univerzalizmus). Az önirányítás a Változásra nyitottság csoportban van, vele szemben a Megőrzés áll: ezért érzed gyakran, hogy a szabadság és a biztonság, a saját út és a megszokott rend egymás ellen húz.
 
 [kutatás] Három vizsgálatban az önirányítás mérsékelten függött össze a hozzá illő viselkedéssel (Bardi és Schwartz, 2003). A magyarázat szerint, ahol a környezet erősen előír vagy tilt valamit, ott az érték kevésbé látszik a tettekből.
 
@@ -126,7 +128,7 @@ Lilla a következő évben egy kis közösséghez csatlakozik, ahol a projektek 
 
 ### Tamás, 44 éves, osztályvezető
 
-Tamás maga is érzi, hogy a csapatán irányít, és közben kikéri mindenki véleményét, mégis idegesíti, ha a felettese döntést hoz helyette. A központi vezetés új eljárásokat vezet be.
+Tamás a csapatában maga irányít, de kikéri mindenki véleményét. Ha viszont a felettese dönt helyette, ideges lesz. A központi vezetés új eljárásokat vezet be.
 
 [példa] Itt az önirányítás a saját területre is kiterjed, ami feszültséget kelthet a hierarchiával.
 
@@ -141,7 +143,7 @@ Tamás megfogalmazza a felettesének, melyik döntést szeretné megtartani, és
 
 ### Margit, 66 éves, nyugdíjas
 
-Margit egész életében a család igényeit követte. Nyugdíjba menve a kérdőívben az önirányítás magas, és ez megzavarja: nem tudja, mit kezdjen a hirtelen szabadsággal.
+Margit évtizedekig főleg a munkahelye és a családja menetrendjéhez igazodott. Nyugdíjba menve a kérdőívben az önirányítás magas, és ez megzavarja: nem tudja, mit kezdjen a hirtelen szabadsággal.
 
 [példa] Az érték régóta jelen lehet, csak nem volt teret kapni.
 
@@ -199,6 +201,6 @@ Válassz egy ésszerű szabályt, és kövesd úgy, hogy közben tudod: te vála
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet Schwartz és mtsai (2012) finomított értékelméletére, Bardi és Schwartz (2003) érték–viselkedés vizsgálatára, Sagiv és Schwartz (2022) áttekintésére és Parks-Leduc és mtsai (2015) 60 vizsgálatot összegző metaanalízisére épül. Vecchione és Schwartz (2022) két olasz mintában azt találta, hogy a gondolati önirányítás az osztályzatokkal pozitívan függött össze, a cselekvési önirányítás nem. Zercher és mtsai (2015) az ESS PVQ-tételeinek összehasonlíthatóságát vizsgálták, és az eredmény óvatosságra int a kultúrák közötti összevetésben.
+[kutatás] A fejezet Schwartz és mtsai (2012) finomított értékelméletére, Bardi és Schwartz (2003) érték–viselkedés vizsgálatára, Sagiv és Schwartz (2022) áttekintésére és Parks-Leduc és mtsai (2015) 60 vizsgálatot összegző metaanalízisére épül. Vecchione és Schwartz (2022) két olasz középiskolás mintában (PVQ-40, illetve PVQ-RR, vagyis nem a PVQ-21) azt találta, hogy a gondolati önirányítás az osztályzatokkal pozitívan függött össze, a cselekvési önirányítás nem. Zercher és mtsai (2015) az ESS-ben csak az univerzalizmus értékét mérő PVQ-tételek összehasonlíthatóságát vizsgálták 15 országban és hat fordulón át (173 071 válaszadó): a hagyományos módszerrel a 90 csoportból csak 37-nél, a közelítő (Bayes-féle) módszerrel 73-nál lehetett az átlagokat összevetni. Ez az önirányításra nem vonatkozik közvetlenül, de óvatosságra int a kultúrák közötti összevetésben.
 
-Két tétel durva eszköz, a magyar szöveg hitelesítéséről nincs adatom, szakmai átnézés pedig nem történt. A számból nem következik, mit kellene fontosnak tartanod. Ha a szabadságvágy ismétlődően szétfeszíti a kapcsolataidat vagy a munkádat, érdemes pszichológussal átbeszélni. Szétesés közeli állapotban a 116-123 lelki elsősegély-szám hívható, életveszélynél a 112.
+Két tétel durva eszköz, a magyar szöveg hitelesítéséről nincs adatom, szakmai átnézés pedig nem történt. A számból nem következik, mit kellene fontosnak tartanod. Ha a szabadságvágy ismétlődően szétfeszíti a kapcsolataidat vagy a munkádat, érdemes pszichológussal átbeszélni. Ha elöntenek az érzések, és úgy érzed, nem bírod, hívhatod a 116-123-at; életveszélynél 112.

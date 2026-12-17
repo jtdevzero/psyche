@@ -14,9 +14,9 @@ updated: 2026-12-15
 
 [példa] Hazaérsz, a mosogatóban ott áll a reggeli edény. A „Megint nem tetted el” még elmenne panasznak. A „Te sosem veszed észre, mi a dolgod, ilyen vagy” viszont már rólad szóló ítélet, és arra a másik ritkán tud mást mondani, mint hogy megvédi magát vagy elhallgat.
 
-[modell] Három kijelentés kérdezi, mennyire fogalmazod a panaszaidat a párod személyiségére, nem egy konkrét viselkedésre, érzed-e, hogy vele alapjaiban baj van, és vádként hangzanak-e a panaszaid. Az átlag 1 és 5 közé esik; ennél a skálánál a magasabb érték nagyobb kockázatot jelent, vagyis az iránya ellentétes az előző kettőével.
+[modell] Három kijelentés kérdezi, mennyire fogalmazod a panaszaidat a párod személyiségére, nem egy konkrét viselkedésre, érzed-e, hogy vele alapjaiban baj van, és vádként hangzanak-e a panaszaid. Az átlag 1 és 5 közé esik; ennél a skálánál a magasabb érték nagyobb kockázatot jelent, ellentétben az „alapok” skáláival.
 
-[magyarázat] Nem a panasz a probléma: az a kapcsolat természetes része. A kritikában a panasz személy elleni támadássá válik.
+[magyarázat] Nem a panasz a probléma: az a kapcsolat természetes része. A kritikában a panasz személy elleni támadássá válik. Ezt a különbséget próbálja a három tétel együtt megmutatni.
 
 [kérdés] Mit akartál elérni azzal, amikor legutóbb azt mondtad valakinek: „te mindig”?
 
@@ -24,25 +24,25 @@ updated: 2026-12-15
 
 Három tétel, 1–5-ös válaszskála, fordított tétel nélkül. Az első arra kérdez rá, hogy vitában inkább a párod személyiségét hibáztatod-e („mindig”, „soha”), vagy egy konkrét viselkedését. A második arról szól, érzed-e gyakran, hogy a párodban alapvetően valami nem stimmel. A harmadik azt, hogy a panaszaid vádként szólalnak-e meg. A három válasz átlaga adja az eredményt.
 
-A válaszokat te adod magadról, és a jogos panasz meg a kritika közti határ nehezen kijelölhető. Azt nem méri, mennyire van igazad a panaszban, és azt sem, hogy a párod mit hall ki a hangodból. Gottman jogvédett eredeti kérdőívéről nincs szó: ez egy helyben írt, rövid változat, amely a modell elemeit követi; magyar validálását nem találtam.
+A válaszokat te adod magadról, és a jogos panasz meg a kritika közti határ nehezen kijelölhető. Azt nem méri, mennyire van igazad a panaszban, és azt sem, hogy a párod mit hall ki a hangodból. Gottman jogvédett eredeti kérdőívéről nincs szó: ez egy helyben írt, rövid változat, amely a modell elemeit követi; magyar validálását nem ismerjük.
 
 ## Hogyan működik {d}
 
-[modell] A Gottman-féle sorban a kritika a „négy lovas” első tagja: a panasz átfordul a másik jellemének minősítésébe. Ilyenkor a hallgató nem a kérést hallja, hanem a támadást, ezért védekezik, ellentámad, vagy kivonul, és a kért változás elmarad.
+[modell] A Gottman-féle sorban a kritika a „négy lovas” első tagja (a másik három a megvetés, a védekezés és a falazás; ezekről a gott.cont, gott.def és gott.stone fejezet szól): a panasz átfordul a másik jellemének minősítésébe. Ilyenkor a hallgató nem a kérést hallja, hanem a támadást, ezért védekezik, ellentámad, vagy kivonul, és a kért változás elmarad.
 
-[kutatás] Carrère és Gottman 124 friss házaspár tizenöt perces konfliktusbeszélgetését kódolták, és a beszélgetés első három perce hat éven belül jelezte a válást: az indulás hangulata sokat számít. Gottman és Levenson egy 73 pár követéséből álló korábbi vizsgálata szerint a szabályozatlan párok több negatív érzelmet és védekezést mutattak. Hashemi és munkatársai 780 iráni pár kérdőíves adataiból a négy lovasról hálózatelemzést végeztek, amelyben a megvetés bizonyult a legközpontibb elemnek.
+[kutatás] Carrère és Gottman 124 friss házaspár tizenöt perces konfliktusbeszélgetését kódolták, és a beszélgetés első három perce hat éven belül jelezte a válást: az indulás hangulata sokat számít. Gottman és Levenson egy 73 pár követéséből álló korábbi vizsgálata szerint a szabályozatlan párok (akiknél a negatív és pozitív megnyilvánulások egyensúlya felborult) több negatív érzelmet fejeztek ki, és védekezőbbek voltak, mint a szabályozott párok. Hashemi és munkatársai 780 iráni pár kérdőíves adataiból a négy lovasról hálózatelemzést végeztek, amelyben a megvetés mutatta a legnagyobb erősséget és közöttiséget; a védekezés a legnagyobb várható befolyást.
+
+[kutatás] Gottman és Tabares 94 pár bevonásával randomizáltan két rövid beavatkozást próbált ki a konfliktus közben: az egyikben a házastársak elismeréseket mondtak (pozitivitás növelése), a másikban kritizálták egymást (negativitás növelése). A beszélgetés érzelmi hangulatában a két beavatkozás és a kontrollcsoport között nem volt főhatás; az számított, hogyan értelmezték a párok a feladatot.
 
 [magyarázat] Egyik sem mondja azt, hogy egy kritikus mondat romba dönti a kapcsolatot. Párok tartós mintázatait vizsgálták, nem egyetlen vitát, és nem egy embert.
 
 ## Honnan alakulhat ki {d}
 
-Hogy mi áll a kritikus hangnem mögött, az nem derül ki a számból. Négy elképzelhető irányt mutatok, amelyek akár keveredhetnek is.
+Hogy mi áll a kritikus hangnem mögött, az nem derül ki a számból. Négy elképzelhető irányt mutatunk, amelyek akár keveredhetnek is.
 
 [modell] Egyik a tanult hangnem: ha otthon a panasz minősítésként hangzott el, könnyen így beszélsz te is. Másik a kielégítetlen szükséglet: ha a kérés nem tűnt megengedettnek, a harag vádként tör ki. Harmadik a belső mérce: aki magával szigorú, a másikkal is az lehet (erről szól az smi.punitive és az smi.demanding). Negyedik a felgyűlt sérelem: sok kimondatlan panasz végül egy mondatban robban.
 
-[kutatás] Gottman és Tabares 94 párral próbált ki két rövid beavatkozást, dicséretet és kritikát, és főhatást nem talált; az döntött, hogyan értelmezték a párok a beavatkozást.
-
-[magyarázat] Ezért nem érdemes a kritikát kizárólag a „rossz szokás” oldaláról nézni: a háttérben hiány, kimerültség vagy félelem is állhat.
+[magyarázat] Ezért nem érdemes a kritikát kizárólag a „rossz szokás” oldaláról nézni: a háttérben hiány, kimerültség vagy félelem is állhat. (Ez a skála saját értelmezése, nem kutatási eredmény.)
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -72,7 +72,7 @@ Kritikát válthat ki a fáradtság, az éhség, a pénzügyi stressz, egy vissz
 
 **Munka.** A vezetői visszajelzésben a személy és a teljesítmény szétválasztása ugyanilyen fontos.
 
-**Önmagaddal.** Aki másnak személyiségből kritizál, gyakran magának is így beszél.
+**Önmagaddal.** Lehet, hogy aki másnak személyiségből kritizál, magának is így beszél; erről a smi.punitive skála mondhat többet, ez itt saját értelmezés, nem kutatási állítás.
 
 ## Erősségek és vakfoltok
 
@@ -86,7 +86,7 @@ Kritikát válthat ki a fáradtság, az éhség, a pénzügyi stressz, egy vissz
 
 ## Megkülönböztetés
 
-**Panasz és kritika.** Az egyik egy cselekvésre mutat, a másik a személyre; a határ olykor elmosódik.
+**Panasz és kritika.** Az egyik egy cselekvésre mutat, a másik a személyre; a határ olykor elmosódik. Példák: „A mosatlan már harmadik napja áll” (panasz) és „Te lusta vagy” (kritika); „A csütörtöki találkozóról lemaradtál, és ez bántott” (panasz) és „Rád sosem lehet számítani” (kritika). A panaszban benne van, mit szeretnél másképp; a kritikában a másiknak nincs mit tennie, csak védekeznie.
 
 **Megvetés (gott.cont).** A kritika a viselkedést vagy személyt támadja, a megvetés lenézésből fakad.
 
@@ -106,41 +106,41 @@ A sávokat az oldal húzta meg, irodalmi forrás nincs mögöttük. Ezen a skál
 
 ## Esetek
 
-Tamás, Lilla és Gergely kitalált alakok, a te története másképp is alakulhat.
+Lilla, Tamás és Gergely kitalált alakok, a te története másképp is alakulhat. A kritika és a kontroll bármelyik nemű partnernél előfordulhat.
 
-### Tamás, 36 éves, építésvezető
+### Lilla, 36 éves, építésvezető
 
-Tamás hazaér, és a felesége megint nem rakta el a szerszámait. Kifakad.
+Lilla hazaér, és a férje megint nem rakta el a szerszámait. Kifakad.
 
 > „Te vagy a legrendetlenebb ember, akit ismerek.”
 > „Ezt most miért kell így mondani?”
 > „Mert kiborít.”
 
-Később Tamás ezt mondja: „Nem a rendetlenség a baj, hanem hogy fáradt vagyok, és nem akarok még rendet rakni. Segítenél?”
+Később Lilla ezt mondja: „Nem a rendetlenség a baj, hanem hogy fáradt vagyok, és nem akarok még rendet rakni. Segítenél?”
 
 [kérdés] Mit szeretnél valójában, amikor kritizálsz?
 
-### Lilla, 31 éves, óvónő
+### Tamás, 31 éves, óvodapedagógus
 
-Lilla úgy érzi, mindent ő csinál otthon. Hetek óta nem szól, aztán egy este felrobban.
+Tamás úgy érzi, mindent ő csinál otthon. Hetek óta nem szól, aztán egy este felrobban.
 
 > „Soha nem segítesz, mindig engem hagysz ott!”
 > „Ez nem igaz, a héten kétszer is főztem.”
 > „Nem erről van szó!”
 
-Lilla jegyzetet készít a konkrét kéréseiről. Legközelebb azt mondja: „Szeretném, ha kedden te vinnéd el a gyereket.”
+Tamás jegyzetet készít a konkrét kéréseiről. Legközelebb azt mondja: „Szeretném, ha kedden te vinnéd el a gyereket.”
 
 [kérdés] Melyik kimondatlan kérés van a haragod mögött?
 
 ### Gergely, 44 éves, ügyfélszolgálati vezető
 
-Gergely a feleségét rendszeresen ellenőrzi és bírálja: mit költött, kivel beszélt. A felesége már fél hazaérkezni.
+Gergely a párját rendszeresen ellenőrzi és bírálja: mit költött, kivel beszélt. A párja már fél hazaérkezni.
 
 > „Miért nem mondtad, hova mész?”
 > „Nem szeretem, hogy ellenőrzöl.”
 > „Nem ellenőrzöm, csak tudni akarom.”
 
-Itt már nem a kritika stílusáról van szó, hanem kontrollról. Ha valaki félelmet érez a másik mellett, ez nem gyakorlással rendezhető, hanem segítséget kell kérni.
+Itt már nem a kritika stílusáról van szó, hanem kontrollról. Ha valaki félelmet érez a másik mellett, ez nem gyakorlással rendezhető, hanem segítséget kell kérni. Sommer és munkatársai csoportszinten azt találták, hogy a megvetés a saját és a társ fizikai bántalmazó viselkedésével is összefüggött (a harag csak a sajátjával), ez azonban összefüggés, nem ok, és egyetlen párra sem mond semmit.
 
 [kérdés] Mit tennél másképp, ha a másik félelem nélkül szólhatna hozzád?
 
@@ -176,7 +176,7 @@ Mielőtt kényes témát hozol szóba, találj ki egy mondatot, amellyel lágyan
 
 Kritika előtt kérdezd meg magadtól: mire van szükségem most?
 
-*Vigyázz:* ne légy önkritikus ezért sem.
+*Vigyázz:* ne ostorozd magad azért sem, hogy dühös vagy.
 
 ### 4. Elismerés-napló
 
@@ -188,7 +188,7 @@ Kritika előtt kérdezd meg magadtól: mire van szükségem most?
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a bírálat megaláztatásba, fenyegetésbe, folyamatos ellenőrzésbe vagy erőszakba fordul, az már nem kommunikációs kérdés, hanem biztonsági helyzet. Fordulj szakemberhez vagy bizalmas emberhez; a Lelki Elsősegély vonala (116-123) elérhető, és közvetlen veszély esetén a 112 a teendő. Aki azt veszi észre, hogy ő az, aki kontrollál vagy bánt, szintén szakembert keressen, ne házi gyakorlatot.
+Ha a bírálat megaláztatásba, fenyegetésbe, folyamatos ellenőrzésbe vagy erőszakba fordul, az már nem kommunikációs kérdés, hanem biztonsági helyzet. Fordulj szakemberhez vagy bizalmas emberhez; a Lelki Elsősegély vonala (116-123) elérhető, és közvetlen veszély esetén a 112 a teendő. Ha te félsz a párodtól, nem a te dolgod „jobban kommunikálni”: beszélj egy bizalmas emberrel vagy szakemberrel (háziorvos, pszichológus, családsegítő), és ha azonnali veszélyben vagy, hívd a 112-t; a 116-123-on támogatást kaphatsz, ha beszélni szeretnél valakivel. Aki azt veszi észre, hogy ő az, aki kontrollál vagy bánt, szintén szakembert keressen, ne házi gyakorlatot.
 
 ## Szakirodalom és korlátok {d}
 

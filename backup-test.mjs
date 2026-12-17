@@ -53,6 +53,27 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
  console.log('OK olvasási haladás: mentés, érvénytelen kulcsok, összefésülés, titkosítás')
 }
 
+// 10.65: 14 napos útvonal a napló-objektumban (route-ÉÉÉÉ-HH-NN); a régi mentés (útvonal nélkül) hibátlanul betöltődik
+{
+ const rt=(values,text='start',time=10)=>({time,text,values})
+ const v=n=>Array.from({length:14},(_,i)=>i<n?1:0)
+ const withLog=log=>({...plain,log})
+ assert.equal(readProfile(plain).log,undefined,'útvonal nélküli régi mentés változatlan')
+ const old=readProfile(withLog({'checkin-2026-12-01':{time:3,text:'',values:[1,2,3]}}))
+ assert.equal(Object.keys(old.log).some(k=>k.startsWith('route-')),false)
+ const ok=readProfile(withLog({'route-2026-12-01':rt(v(5))}))
+ assert.deepEqual(ok.log['route-2026-12-01'].values,v(5))
+ for(const bad of [{'route-2026-12-01':rt(v(5).slice(1))},{'route-2026-12-01':rt(v(5).map(x=>x*2))},{'route-2026-13-01':rt(v(1))},{'route-2026-12-01':rt(v(1),'Nagy Betű')},{'route-2026-12-01':rt(v(1),'')},{'route-x':rt(v(1))},{'route-2026-12-01':{...rt(v(1)),text:5}}])
+  assert.throws(()=>readProfile(withLog(bad)),Error,'érvénytelen útvonal: '+Object.keys(bad))
+ const a=readProfile(withLog({'route-2026-12-01':rt([1,1,0,0,0,0,0,0,0,0,0,0,0,0],'start',20)})),b=readProfile(withLog({'route-2026-12-01':rt([0,1,1,0,0,0,0,0,0,0,0,0,0,1],'start',30),'route-2026-11-01':rt(v(14))}))
+ const m=mergeProfile(a,b).log
+ assert.deepEqual(m['route-2026-12-01'].values,[1,1,1,0,0,0,0,0,0,0,0,0,0,1]);assert.equal(m['route-2026-12-01'].time,30);assert.equal(m['route-2026-11-01'].values.length,14)
+ assert.deepEqual(mergeProfile(a,a),a,'idempotens')
+ const sealed=await seal(ok,'utvonal-teszt-1234');assert.deepEqual(await unpack(sealed,'utvonal-teszt-1234'),ok)
+ assert.equal(dryRestore(ok,ok).stable,true)
+ console.log('OK 14 napos útvonal: mentés, érvénytelen kulcsok, összefésülés, titkosítás, régi mentés')
+}
+
 // Próbavisszaállítás: írás nélkül megmondja, mi van a fájlban, mi kerülne hozzá és mi veszne el teljes visszaállításnál
 {
  const current=structuredClone(restored)

@@ -27,11 +27,17 @@ Die Skala liefert eine Zahl für die Kollision; über den Wert von Arbeit oder F
 
 [modell] Nach einer einfachen Vorstellung speisen sich Arbeit und Zuhause aus demselben Rahmen von Zeit und Energie: Was bei dem einen aufgebraucht wird, fehlt beim anderen. Wer bei der Arbeit angespannt ist, kann die Anspannung mit nach Hause nehmen.
 
+[magyarázat] Der Konflikt, der von der Arbeit ausgeht, kann eine zeitliche Kollision, mit nach Hause gebrachte Anspannung oder das Umorganisieren der Pläne für zu Hause sein; die fünf Items berühren mehrere davon, daher können hinter demselben Mittelwert zwei Menschen in unterschiedlichen Lagen stecken: bei dem einen die lange Schicht, bei dem anderen die mit nach Hause genommene Sorge. Diese Einteilung ist veranschaulichend, keine gemessene Subskala.
+
+[kérdés] Was ist bei dir typischer: dass du nicht genug Zeit für zu Hause hast oder dass die Arbeit noch in deinem Kopf ist?
+
 ## Woher es kommen kann {d}
 
 [kutatás] Nach einer Übersichtsarbeit lassen sich die Folgen des Konflikts Arbeit → Familie in drei Gruppen einteilen: arbeitsbezogene, nicht arbeitsbezogene und stressbezogene Ergebnisse (Allen und Kollegen, 2000). Die Vorläufer wurden gesondert in metaanalytischen Übersichten zusammengefasst (Michel und Kollegen, 2011; Byron, 2005).
 
 [modell] Ein Weg ist die Struktur der Arbeit: lange und unberechenbare Arbeitszeiten, ständige Erreichbarkeit, schwer unterbrechbare Aufgaben. Ein anderer Weg ist das Fehlen von Grenzen: Ist die Arbeit auch zu Hause präsent, ist die Zeit daheim nie ganz frei. Ein dritter ist der innere Maßstab: Wer meint, bei der Arbeit immer mehr leisten zu müssen, dessen Zeit zu Hause ist von Schuldgefühlen gefärbt.
+
+[modell] Ein vierter Weg ist die Familienseite: die Verteilung der Haushalts- und Pflegelast, die Betreuung eines kleinen Kindes oder eines älteren Angehörigen, das Alleinerziehen oder der Umstand, dass Arbeit und Zuhause im Homeoffice im selben Raum stattfinden. Einige Studien fanden Unterschiede zwischen der Belastung von Frauen und Männern, doch das hängt von Kultur und Beruf ab, und ein Durchschnitt sagt nichts darüber, wie es bei dir ist.
 
 [magyarázat] Das sind mögliche Erklärungen. Welche auf dich zutrifft, kann sich aus deiner eigenen Situation ergeben.
 
@@ -58,10 +64,6 @@ Wochen vor einer Frist, unerwartete Anfragen bei der Arbeit, Homeoffice, späte 
 
 Bei niedriger Punktzahl sind Arbeit und Zuhause relativ gut getrennt, was ein Schutzfaktor ist. Der blinde Fleck: Hinter einer kleinen Punktzahl kann auch übermäßige Abgrenzung stecken, oder der Konflikt kommt aus der anderen Richtung. Bei höherer Punktzahl kann starkes Engagement eine Stärke sein; der blinde Fleck sind Erschöpfung und die Vernachlässigung von Beziehungen.
 
-[magyarázat] Zu den Arten des Konflikts, der von der Arbeit ausgeht, gehören die zeitliche Kollision, die mit nach Hause gebrachte Anspannung und die Notwendigkeit, wegen beruflicher Verpflichtungen die Pläne für zu Hause umzuorganisieren. Die Items berühren mehrere davon, daher können hinter demselben Mittelwert zwei Menschen in unterschiedlichen Lagen stecken: bei dem einen die lange Schicht, bei dem anderen die mit nach Hause genommene Sorge.
-
-[kérdés] Was ist bei dir typischer: dass du nicht genug Zeit für zu Hause hast oder dass die Arbeit noch in deinem Kopf ist?
-
 ## Abgrenzung
 
 **Arbeit → Familie und Familie → Arbeit.** Die Richtungen zählen getrennt: Die eine kann hoch, die andere niedrig sein. **Konflikt und Burnout.** Die arbeitsbezogene Subskala des CBI misst Erschöpfung, der WIF die Kollision; sie können einander Ursache und Folge sein. **Konflikt und Arbeitsengagement.** Auch bei hohem Engagement kann es großen Konflikt geben, wenn die Arbeit viel Zeit und Aufmerksamkeit bindet.
@@ -74,7 +76,7 @@ Die folgenden Beschreibungen sind an Drittel des Bereichs 1–7 gebunden und sin
 
 ## Fälle
 
-Bálint, Edit und Kriszta sind erfundene Figuren in unterschiedlichen beruflichen und familiären Lagen.
+Bálint, Edit, Kriszta und Lilla sind erfundene Figuren in unterschiedlichen beruflichen und familiären Lagen.
 
 ### Bálint, 36, Projektmanager
 
@@ -102,6 +104,15 @@ Krisztas Mittelwert beträgt 3,0. Sie legt ihre Arbeitszeit selbst fest, aber la
 > „Was würdest du tun, wenn du jede Woche einen Abend für deine Familie reservierst?“
 
 [kérdés] Welche Arbeitsaufgabe könntest du für einen Abend abgeben oder aufschieben?
+
+### Lilla, 34, Buchhalterin in Teilzeit (ein Fall, der auf die andere Richtung hinweist)
+
+Lillas Mittelwert Arbeit → Familie ist niedrig, 2,4, und doch ist sie erschöpft: Sie pflegt ihre kranke Mutter und muss während der Arbeit oft den Arzttermin und die Medikamente organisieren.
+
+> „Die Arbeit ist in Ordnung, nur ist mein Kopf immer woanders.“
+> „Vielleicht behindert nicht die Arbeit das Zuhause, sondern umgekehrt.“
+
+[példa] Lillas Lage würde eher die Richtung Familie → Arbeit (wfc.FIW) beschreiben; der WIF allein könnte irreführend sein.
 
 ## Kommunikationsbeispiele
 

@@ -7,7 +7,7 @@ title: Emotional awareness (MAIA-2)
 
 [példa] On an ordinary Wednesday at the bus stop you notice that your stomach has tightened, although nothing has happened. Then it occurs to you that in the afternoon you are meeting the colleague you fell out with last week. Your body knew before you did.
 
-[modell] The emotional awareness domain of the MAIA-2 asks, through five statements, how much you connect bodily changes with emotions: with anger, with letting go after good experiences, with easy breathing, with joy, and with the fact that if something in your life is not right, it also shows up in your body. You mark each statement from 0 (never) to 5 (always), so the average of the domain lies between 0 and 5.
+[modell] The emotional awareness domain of the MAIA-2 asks, through five statements, how much you connect bodily changes with emotions: with anger, with the bodily change after peaceful experiences, with free breathing, with joy, and with the fact that if something in your life is not right, it also shows up in your body. You mark each statement from 0 (never) to 5 (always), so the average of the domain lies between 0 and 5.
 
 [magyarázat] The question here is not whether you feel a lot, but whether you can also read the signals of the body as emotion. For some people a feeling appears first in the head, for others first in the chest or the stomach.
 
@@ -15,7 +15,7 @@ title: Emotional awareness (MAIA-2)
 
 ## What the scale measures, and what it does not {d}
 
-The five items look in one direction: whether you recognise a bodily change as an emotional change as well. Three statements concern unpleasant or intense situations (anger, "something is not right"), two concern good states (peace, joy, free breathing). The domain therefore does not take account only of distressing signals. There are no reversed items: a higher average always means more bodily-emotional connection.
+The five items look in one direction: whether you recognise a bodily change as an emotional change as well. The five statements are: how my body changes when I am angry; when something is not right in my life, I feel it in my body; my body feels different after a peaceful experience; my breathing becomes free and easy when I feel well; how my body changes when I am happy. Two statements concern unpleasant or tense situations (anger, "something is not right"), three concern good states (peace, free breathing, joy). The domain therefore does not take account only of distressing signals. There are no reversed items: a higher average always means more bodily-emotional connection.
 
 This is self-description, not a test. According to the 80-person study by Garfinkel and colleagues (2015), accurate perception of the heartbeat, self-estimation of it, and the judgement of how well the two match are three separate dimensions that overlap only partly. The number you get here therefore shows how much you believe you connect the body with emotions, not how well this objectively succeeds.
 
@@ -33,7 +33,7 @@ The process has four steps: an event triggers a bodily change, the change reache
 
 [kutatás] According to two experiments by Shah and colleagues (2016), weak heartbeat perception was linked to alexithymia (difficulty identifying feelings), not to autism, once alexithymia was taken into account.
 
-[magyarázat] Emotional awareness is therefore not simply "sensitivity" but translation: words have to be made out of the message of the body. If the translation stalls, the signal is there, it just has no name.
+[modell] Emotional awareness is therefore not simply "sensitivity" but translation: words have to be made out of the message of the body. If the translation stalls, the signal is there, it just has no name.
 
 ## Where it may come from {d}
 
@@ -43,7 +43,7 @@ Why the connection is the way it is for you, five items cannot tell. Any of the 
 
 [modell] Another is the direction of attention: someone who from childhood paid attention to performance, movement or the needs of others got less practice in inner signals.
 
-[magyarázat] The third is temperament and bodily disposition: someone who feels strongly learns the connection more easily, but someone who has difficulty perceiving inner signals needs more conscious practice. A broader experience, such as a long illness, sport or meditation, can also transform the relationship.
+[modell] The third is temperament and bodily disposition: someone who feels strongly learns the connection more easily, but someone who has difficulty perceiving inner signals needs more conscious practice. A broader experience, such as a long illness, sport or meditation, can also transform the relationship.
 
 ## Unmet needs and inner conflict
 
@@ -100,6 +100,8 @@ It is most often brought out by conflict, waiting, evaluation or unexpected good
 **Emotional awareness and anxious bodily sensitivity.** Someone who worries alarmingly because of bodily signals differs in the MAIA-2 "not-worrying" domain, not here.
 
 **Accuracy and self-estimation.** The performance of heartbeat perception and self-estimation are separate dimensions (Garfinkel et al., 2015).
+
+**Emotional awareness, Noticing and Body trust together.** [modell] The three domains (maia2.noticing, maia2.trusting and this one) give a more nuanced picture together. High Noticing and low Body trust: you notice many signals but find them suspicious or threatening, which can be exhausting. High Noticing and high Emotional awareness: the signals often become emotion words. Low Noticing and high Emotional awareness: you notice signals less often, but when you do, you easily connect them with your life situation. Low Body trust and low Emotional awareness: the signal stays without a connection. [kutatás] In the data of Dunne and colleagues (2021), body trust was the domain whose link with the severity of depressive symptoms remained after correction for multiple comparisons; this is cross-sectional data and shows no cause. If persistent low mood accompanies it, it is worth talking to a professional.
 
 ## Low, medium and high score {d}
 

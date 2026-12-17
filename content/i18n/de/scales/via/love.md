@@ -17,9 +17,11 @@ title: Liebe (VIA)
 
 Die drei Items: „Enge menschliche Beziehungen bedeuten mir viel“, „Es ist mir wichtig, mich geliebt zu fühlen“, „Ich baue tiefe Beziehungen zu anderen auf“. Die fünfstufige Antwort reicht von „gar nicht“ bis „sehr“. Aus den Summen erstellt die Oberfläche eine Rangliste der 24 Stärken und zeigt die ersten fünf. Im VIA-System gehört die Liebe zur Tugendgruppe Humanität, neben Freundlichkeit und sozialer Intelligenz.
 
-Das ist ein gekürzter, hauseigener Itemsatz; dass er mit dem offiziellen VIA-IS übereinstimmt, kann ich nicht behaupten. Die überarbeitete Fassung des offiziellen Instruments wurde von McGrath und Wallace (2021) in zwei Erwachsenenstichproben untersucht und als angemessen beurteilt, doch das gilt nicht für diese drei Sätze. Zu einer ungarischen Validierung habe ich keine Daten gefunden.
+Das ist der eigene, gekürzte, VIA-inspirierte Itemsatz der Plattform; dass er mit dem offiziellen VIA-IS übereinstimmt, kann ich nicht behaupten. Die überarbeitete Fassung des offiziellen Instruments wurde von McGrath und Wallace (2021) in zwei Erwachsenenstichproben untersucht und als angemessen beurteilt, doch das gilt nicht für diese drei Sätze. Zu einer ungarischen Validierung habe ich keine Daten gefunden.
 
-Eine wichtige Ungenauigkeit: Die drei Aussagen fragen nach der Wichtigkeit von Beziehungen und der Absicht, sie aufzubauen, nicht nach der tatsächlichen Qualität einer Beziehung. Ein sehr sehnsüchtiger, aber einsamer Mensch und ein zufriedener Mensch in einer engen Familie können beide einen hohen Wert bekommen. Das mittlere Item („Es ist mir wichtig, mich geliebt zu fühlen“) kann auch bei ängstlicher Bindung hoch sein, wo es eher das Bedürfnis nach Bestätigung widerspiegelt.
+Was bedeutet es, wenn Liebe unter deinen ersten fünf steht? Dass in der Rangliste der 24 Stärken die Wichtigkeit und der Aufbau enger, gegenseitiger Beziehungen bei dir relativ weiter vorn stehen. Es heißt nicht, dass du gute Beziehungen hast, und auch nicht, dass du liebevoller bist als andere: Die Rangliste ordnet nur deine eigenen Stärken zueinander. Was bedeutet es, wenn sie nicht unter den ersten fünf steht? Dass jetzt andere Stärken weiter vorn stehen, zum Beispiel Neugier oder Ausdauer; die Liebe kann trotzdem wichtig und lebendig sein, und ein hinterer Platz ist kein Zeichen von Kälte.
+
+Die drei Aussagen fragen nach der Wichtigkeit von Beziehungen und der Absicht, sie aufzubauen, nicht nach der tatsächlichen Qualität einer Beziehung. Ein sehr sehnsüchtiger, aber einsamer Mensch und ein zufriedener Mensch in einer engen Familie können beide einen hohen Wert bekommen. Das mittlere Item („Es ist mir wichtig, mich geliebt zu fühlen“) kann auch bei ängstlicher Bindung hoch sein, wo es eher das Bedürfnis nach Bestätigung widerspiegelt.
 
 ## Wie sie wirkt {d}
 
@@ -35,11 +37,13 @@ Eine wichtige Ungenauigkeit: Die drei Aussagen fragen nach der Wichtigkeit von B
 
 Der Weg, der dich hierhergeführt hat, lässt sich aus drei Sätzen nicht ablesen, und mehrere Fäden können sich verflechten.
 
-[modell] Einer ist die Reihe der frühen Erfahrungen: Wenn du als Kind verlässliche Fürsorge bekommen hast, kann dir Nähe leichter selbstverständlich gewesen sein. Ein anderer sind spätere Beziehungen: Eine gute Freundschaft, ein unterstützender Lehrer, ein liebevoller Partner können korrigieren. Der dritte ist das Naturell: Manche binden sich schneller, manche langsamer, und das ist kein Wert, nur ein Unterschied. Der vierte ist die jetzige Lebenssituation: Ein Umzug, Trauer, ein neues Kind oder ein Wechsel ordnen neu, für wen Energie bleibt.
+[modell] Einer ist die Reihe der frühen Erfahrungen: Wenn du als Kind verlässliche Fürsorge bekommen hast, kann dir Nähe leichter selbstverständlich gewesen sein. Ein anderer sind spätere Beziehungen: Eine gute Freundschaft, ein unterstützender Lehrer, ein liebevoller Partner können korrigieren. Der dritte ist das Naturell (siehe unten). Der vierte ist die jetzige Lebenssituation: Ein Umzug, Trauer, ein neues Kind oder ein Wechsel ordnen neu, für wen Energie bleibt.
 
-[kutatás] Nach dem Artikel von Fraley und Roisman (2019), der die Entwicklung erwachsener Bindungsstile überblickt, ist der Zusammenhang zwischen frühen Erfahrungen und späteren Bindungsmustern komplex, nicht deterministisch. Die Längsschnittstudie von Fraley und Kollegen (2011) prüfte Kontinuität und Veränderung der Bindung im Erwachsenenalter und weist darauf hin, dass sich das Muster mit der Zeit nicht endgültig schließt.
+[kutatás] Nach dem Artikel von Fraley und Roisman (2019), der die Entwicklung erwachsener Bindungsstile überblickt, ist der Zusammenhang zwischen frühen Erfahrungen und späteren Bindungsmustern komplex, nicht deterministisch. In zwei intensiven Längsschnittstudien (203 Personen 30 Tage lang täglich, 388 Personen ein Jahr lang wöchentlich) fanden Fraley und Kollegen (2011), dass sich die Stabilität der Bindung im Erwachsenenalter am besten durch ein „Prototypmodell“ beschreiben lässt: Es gibt eine dauerhafte Grundlage, um die die Bindungserfahrung vorübergehend schwanken kann.
 
-[magyarázat] Dein jetziger Liebeswert ist also kein unabänderliches Schicksal. Beziehungserfahrungen können ihn formen, auch im Erwachsenenalter.
+[magyarázat] Daraus lassen sich zwei Dinge ablesen: Dein jetziger Wert ist keine zufällige Momentaufnahme, aber auch kein in Stein gemeißeltes Schicksal, denn Umstände und Beziehungen können Schwankungen bringen. Wie weit und wie schnell sich dadurch etwas dauerhaft verändert, sagen diese Studien nicht.
+
+[magyarázat] Zum Naturell: Manche binden sich schneller, manche langsamer. Diese Formulierung wertet nicht, sie zeigt nur einen Unterschied und bedeutet keinen Mangel.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -88,6 +92,8 @@ Aufrechterhaltender Kreislauf: Die Angst vor Verletzung schafft Distanz, durch d
 **Abhängigkeit.** Wenn der Verlust der Beziehung unerträgliche Panik auslöst oder du ohne den anderen nicht funktionieren kannst, ist das eine andere Frage, die du mit einer Fachperson besprechen solltest.
 
 **Soziale Isolation.** Wenn es neben der Sehnsucht nach Liebe niemanden gibt, mit dem du sprechen kannst, kann der Wert auch den Mangel anzeigen.
+
+**Liebe und Beziehungsstatus.** VIA-Liebe ist die Fähigkeit zu gegenseitiger Nähe, nicht das Verliebtsein und nicht der Beziehungsstatus. Du kannst mit hohem Wert allein sein und mit niedrigem in einer stabilen Beziehung leben. Die Frage ist nicht, ob du einen Partner hast, sondern wie wichtig dir Nähe ist und wie sehr du sie aufbaust.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 

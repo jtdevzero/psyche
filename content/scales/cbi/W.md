@@ -5,7 +5,7 @@ instrument: cbi
 tier: B
 status: mintafejezet
 review: nincs
-sources: [borritz2006, montgomery2021, demerouti2001, rotenstein2018, aiello2022, salvagioni2017]
+sources: [kristensen2005, borritz2006, montgomery2021, demerouti2001, rotenstein2018, aiello2022, salvagioni2017]
 related: [cbi.P, grit.PE, pss.E, bf.C, bf.N]
 updated: 2026-12-15
 ---
@@ -18,15 +18,15 @@ updated: 2026-12-15
 
 [magyarázat] A személyes kiégés alskálával együtt olvasva látszik, hogy a kimerültség az egész életedre kiterjed, vagy főként a munkához tapad. A kettő mást kíván: az egyiknél a munkakörnyezetet, a másiknál az egész életritmust érdemes megnézni.
 
-Ha a nyomás csak hétköznap van jelen, az azt sugallja, hogy a munkahelyi helyzet a fő tényező.
+[magyarázat] Ha a nyomás csak hétköznap van jelen, az arra utalhat, hogy a munkahelyi helyzet a fő tényező.
 
-[kérdés] A hétvége elmúlásával a szorongásod a munkához vagy valami máshoz kapcsolódik?
+[kérdés] Ha vasárnap este szorít a gyomrod, a munkához kötődik, vagy máshoz?
 
 ## Mit mér a skála, és mit nem {d}
 
 A hét tétel: érzelmileg kimerítő-e a munkád, kiégettnek érzed-e magad tőle, frusztrál-e, elcsigázott vagy-e a munkanap végén, kimerült vagy-e már reggel, ha a következő munkanapra gondolsz, fárasztó-e minden munkaóra, és marad-e energiád a szabadidődben a családra és a barátokra. Az utolsó fordított, vagyis a sok energia alacsony pontot ad. Az első három tétel mértékre (nagyon kis mértékben–nagyon nagy mértékben), a többi gyakoriságra kérdez.
 
-Az alskálát a dán PUMA-vizsgálat kutatói dolgozták ki (Borritz és mtsai, 2006), humán szolgáltató szektorban dolgozó 2391 emberen. A „munka" itt tágan értendő: a vállalkozói tevékenység, a tanulás vagy a fő elfoglaltságod is annak számít. A magyar változat validációját nem találtam, és az 50 és 75 körüli sávhatár helyi megegyezés.
+A CBI-t Kristensen és mtsai (2005) írták le, és a dán PUMA-vizsgálatban használták, humán szolgáltató szektorban dolgozó 2391 embernél (Borritz és mtsai, 2006). A „munka" itt tágan értendő: a vállalkozói tevékenység, a tanulás vagy a fő elfoglaltságod is annak számít. A magyar változat validációját nem találtam, és az 50 és 75 körüli sávhatár helyi megegyezés.
 
 Ez a skála nem mondja meg, hogy a munkád miatt vagy másért vagy fáradt, csak azt, hogy te a munkának tulajdonítod. Nem diagnózis, és nem helyettesíti a foglalkozás-egészségügyi vagy orvosi vizsgálatot.
 
@@ -36,7 +36,7 @@ Ez a skála nem mondja meg, hogy a munkád miatt vagy másért vagy fáradt, csa
 
 [kutatás] Demerouti és mtsai (2001) 374 fős, három foglalkozási csoportban végzett vizsgálata szerint a munkahelyi követelmények elsősorban a kimerüléssel, az erőforrások hiánya pedig az eltávolodással függött össze, és ez a minta hasonló volt a humán szolgáltatásban, az iparban és a közlekedésben.
 
-[kutatás] A PUMA-felmérésben (Borritz és mtsai, 2006) a munkához kötött kiégés a legnagyobb pontszámot a szülésznők és az otthoni ápolók körében érte el, a vezetőknél és az irodai asszisztenseknél alacsony volt. A legmagasabb negyedbe tartozók átlagosan 13,9 betegnapot jelentettek, a legalacsonyabbba tartozók 6,0-t.
+[kutatás] A PUMA-felmérésben (Borritz és mtsai, 2006) a szülésznők és az otthoni ápolók mind a munkához, mind az ügyfelekhez kötött kiégésben magas értéket mutattak, a vezetők és az irodai asszisztensek mindkettőben alacsonyat. A munkához kötött kiégés a munkaelégedettséggel (r = −0,51) és a mennyiségi követelményekkel (r = 0,48) függött össze a legerősebben. A munkához kötött kiégés szerinti legmagasabb negyedbe tartozók 13,9, a legalacsonyabb negyedbe tartozók 6,0 napot voltak betegállományban.
 
 [magyarázat] Az eredmények csoportátlagok. Nem a te munkahelyedről szólnak, de megmutatják, hogy a kimerülés a munka jellegéhez és szervezéséhez köthető.
 
@@ -46,13 +46,13 @@ A kérdőívből nem derül ki az ok, és több tényező együtt is hathat.
 
 [modell] Lehetséges útvonalak: tartós túlterhelés és határidőnyomás; kiszámíthatatlan beosztás, éjszakai és műszakos munka; szerepkonfliktus; kevés önállóság; igazságtalannak érzett elismerés; érzelmi munka (ügyfelek, betegek, diákok); a szabadidő és a munka határának elmosódása; a munkahelyi támogatás hiánya. Egyéni tényezők is szerepet kaphatnak: nehezen mondasz nemet, perfekcionista vagy, vagy az otthoni terhek miatt nincs tartalékod.
 
-[kutatás] Montgomery és mtsai (2021) 928 amerikai ápolónál azt találták, hogy a munkához kötött kiégés alskálájának belső megbízhatósága 0,89 volt, és a mérőszám mérsékelten vagy erősen kapcsolódott a munkakörnyezethez, a munkaelégedettséghez és a távozási szándékhoz, a várt irányban.
+[kutatás] Montgomery és mtsai (2021) alabamai kórházak 928 ápolójánál azt találták, hogy a munkához kötött kiégés alskálájának belső megbízhatósága (Cronbach-α) 0,89 volt, és a CBI mérsékelten vagy erősen kapcsolódott az általános munkakörnyezethez, a munkaelégedettséghez és a távozási szándékhoz, a várt irányban. Ez egyetlen amerikai ápolómintán alapul.
 
 [magyarázat] A kérdés tehát az, mely tényező hat nálad: a mennyiség, a kiszámíthatatlanság, a kapcsolatok vagy az értelem hiánya.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Gyakori hiányzó szükségletek: kontroll és beleszólás, elismerés, tisztesség, értelem, regeneráció. A belső konfliktus sokszor a lojalitás és az önvédelem között feszül: nem akarod cserben hagyni a csapatot, de már a saját energiád sem elég.
+[modell] Gyakran hiányzó szükségletek lehetnek: kontroll és beleszólás, elismerés, tisztesség, értelem, regeneráció. A belső konfliktus sokszor a lojalitás és az önvédelem között feszülhet: nem akarod cserben hagyni a csapatot, de már a saját energiád sem elég.
 
 ## Tipikus automatikus gondolatok
 
@@ -99,6 +99,10 @@ Fenntartó kör: a fáradt figyelem hibákat szül, a hibák nyomást, a nyomás
 
 **Személyes kiégés.** Ha az egész életedben kimerült vagy, a személyes alskála is magas lesz. Lásd cbi.P.
 
+## A két alskála együtt
+
+[magyarázat] Ha a munkához kötött érték magas, a személyes alacsonyabb, a kimerültség főként a munkához tapad, és ott érdemes változtatni: terhelés, beosztás, támogatás. Ha a személyes érték magas, a munkához kötött alacsonyabb, a fáradtság nem elsősorban a munkából jön: alvás, testi állapot, otthoni terhek, hangulat is szóba jöhet. Ha mindkettő magas, a kimerültség átterjed az élet minden területére, ilyenkor nem elég a munkahelyi helyzeten gondolkodni, érdemes szakemberrel is átnézni. Ha mindkettő alacsony, ez a mérés most nem mutat jelentős kimerültséget. Ez négy leegyszerűsített kép, nem diagnózis, és a sávok helyi beosztások.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 A sávok a felület helyi beosztásai, nem szakmai határok.
@@ -109,7 +113,7 @@ A sávok a felület helyi beosztásai, nem szakmai határok.
 
 **Magas (75 vagy több).** A munka szinte folyamatosan kimerít. Beszélj valakivel, és vedd számba, mi változtatható a munkahelyeden.
 
-[kutatás] A kiégés küszöbei kutatásonként nagyon eltérnek. Rotenstein és mtsai (2018) 182 vizsgálatot néztek át, és legalább 142 különböző kiégés-definíciót találtak, a gyakoriság 0 és 80,5% között szóródott. Aiello és mtsai (2022) 915 olasz orvosnál a CBI 19 tételes változatán a 69/90-es értéket találták optimálisnak a saját mintájukban. Ez nem a mi sávunk igazolása.
+[kutatás] A kiégés küszöbei kutatásonként nagyon eltérnek. Rotenstein és mtsai (2018) 182 vizsgálatot néztek át, és legalább 142 különböző kiégés-definíciót találtak, a gyakoriság 0 és 80,5% között szóródott. Aiello és mtsai (2022) 915 olasz orvosnál, a PHQ-8-hoz, a GAD-7-hez és az önhatékonysági skálához mérve, a CBI-n a 69/90-es értéket találták optimálisnak a saját mintájukban. Az absztrakt nem írja le, hogy ez melyik alskálára vonatkozik, ezért erre az alskálára nem vehető át, és a mi sávunkat sem igazolja.
 
 ## Esetek
 
@@ -208,12 +212,12 @@ Kérj egy rövid beszélgetést a vezetőtől vagy egy bizalmas kollégától a 
 
 ## Mikor érdemes segítséget kérni?
 
-Háziorvoshoz, foglalkozás-egészségügyi szakemberhez vagy pszichológushoz érdemes fordulnod, ha a munkahelyi kimerültséged hetek óta fennáll, romlik az alvásod, az étvágyad vagy a hangulatod, a munka miatt testi tüneteid vannak, vagy már a napi feladatokkal sem boldogulsz. Ha önsértés vagy az élet feladásának gondolata támad, azonnal szólj valakinek. A 116-123-as Lelki Elsősegély Telefonszolgálat hívható, közvetlen veszélyben a 112.
+Háziorvoshoz, foglalkozás-egészségügyi szakemberhez vagy pszichológushoz érdemes fordulnod, ha a munkahelyi kimerültséged hetek óta fennáll, romlik az alvásod, az étvágyad vagy a hangulatod, a munka miatt testi tüneteid vannak, vagy már a napi feladatokkal sem boldogulsz. A háziorvos a foglalkozás-egészségügyi orvossal és a keresőképtelenség (táppénz) kérdésével kapcsolatban is eligazíthat. Ha önsértés vagy az élet feladásának gondolata támad, azonnal szólj valakinek. A 116-123-as Lelki Elsősegély Telefonszolgálat hívható, közvetlen veszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hat forrásra támaszkodtam. Az alskála eredete és a munkához kötött kiégés összefüggései: Borritz és mtsai (2006). A követelmény–erőforrás modell: Demerouti és mtsai (2001). A CBI pszichometriája: Montgomery és mtsai (2021), Aiello és mtsai (2022). A kiégés mérésének és határértékeinek különbségei: Rotenstein és mtsai (2018). A kiégés következményei: Salvagioni és mtsai (2017) prospektív vizsgálatok áttekintésében a kiégés előrejelezte többek között az alvászavart, a depressziós tüneteket és a munkahelyi hiányzást.
+[kutatás] Hét forrásra támaszkodtam. A CBI leírása: Kristensen és mtsai (2005). A munkához kötött kiégés összefüggései és a csoportok közti különbségek: Borritz és mtsai (2006). A követelmény–erőforrás modell: Demerouti és mtsai (2001). A CBI pszichometriája: Montgomery és mtsai (2021), Aiello és mtsai (2022). A kiégés mérésének és határértékeinek különbségei: Rotenstein és mtsai (2018). A kiégés következményei: Salvagioni és mtsai (2017) prospektív vizsgálatok áttekintésében a kiégés előrejelezte többek között az alvászavart, a depressziós tüneteket és a munkahelyi hiányzást.
 
 [magyarázat] A kutatások nagy része egészségügyi és szociális dolgozókra vonatkozik, csoportszinten ír le összefüggéseket, és nem mondja meg, mi igaz rád.
 
-Mindezek mellett: hét tétel mögül olvasol ki egy képet, a magyar változat validációját nem találtam, és a sávok helyiek. Szakember a fejezetet nem olvasta át. Nem diagnózis, és vizsgálatot nem pótol.
+Hét tétel mögül olvasol ki egy képet, a magyar változat validációját nem találtam, és a sávok helyiek. Szakember a fejezetet nem olvasta át. Nem diagnózis, és vizsgálatot nem pótol.

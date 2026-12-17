@@ -22,17 +22,21 @@ updated: 2026-12-16
 
 ## Mit mér a skála, és mit nem {d}
 
-Az elkerülés a közelséggel és a másik emberre támaszkodással kapcsolatos kényelmetlenséget írja le. A hat tételből négy fordított: ott a magasabb egyetértés kevesebb elkerülést jelent. A pontozást és a tételek sorrendjét nyílt hozzáférésű közleményekben ellenőriztem (Maghfira 2023, Azayem 2024), az eredeti kérdőívet pedig Fraley és munkatársai írták le 2011-ben.
+Az elkerülés a közelséggel és a másik emberre támaszkodással kapcsolatos kényelmetlenséget írja le. A hat tételből négy fordított: ott a magasabb egyetértés kevesebb elkerülést jelent. A skála és a pontozás leírása az eredeti közleményen alapul: az ECR-RS-t Fraley és munkatársai írták le 2011-ben. A magyar változat ennek helyi fordítása. A skála tételszövegei és fordítottsági sorrendje a felület saját beállítása, a közlemény alapján.
 
-Az ECR-RS ötlete az, hogy a kötődési modell kapcsolatonként más lehet. A szerzők huszonegyezernél is több netes kitöltő válaszából kiindulva megbízhatónak találták a pontokat. Egy kisebb mintán (388 fő) a kapcsolatonkénti mérés a kimenetelek többségét pontosabban jelezte előre, mint a kötődés általános mérése.
+Az ECR-RS ötlete az, hogy a kötődési modell kapcsolatonként más lehet. [kutatás] A szerzők huszonegyezernél is több netes kitöltő válaszából kiindulva megbízhatónak találták a pontokat. Egy kisebb mintán (388 fő) a kapcsolatspecifikus mérések általában jobban jelezték előre a kapcsolati és az egyéni kimeneteleket, mint a tágabb, általános kötődésmérések; a személyiségvonásokat viszont az általános mérések jelezték jobban. Arról, hogy a négy kapcsolat közti eltérés mekkora, a közlemény szerint önmagában (a biztonság átlagos szintjétől függetlenül) nem jósolt lelki kimenetelt.
 
 Az elkerülés nem egyenlő a hidegséggel és nem gyengeség. Nem mutatja meg, hogy a másik jó-e vagy sem, és nem is azt, hogy te mit érzel valójában. Kórjelzés nincs mögötte. A magyar szöveg helyi fordítás, hitelesített magyar változatot az ECR-RS-hez nem találtam. Pontsávot sem húzunk: közölt határértéket nem használtunk.
 
+Fontos a kitöltés logikája is: ha az egyik személy már nem él, vagy nem is volt ilyen szerepű ember az életedben, arra gondolj, aki ehhez a szerephez legközelebb áll. Ha a kapcsolat bántó, bizonytalan vagy fenyegető volt, a magas elkerülés védő, értelmes alkalmazkodás is lehet, nem hiba és nem „rossz tulajdonság”. Ilyenkor nem az a kérdés, hogyan lehetne közelebb kerülnöd, hanem hogy mire volt szükséged, és mire van most. Ha ez a kitöltés közben felkavar, hagyd abba, és beszélj egy bizalmas emberrel vagy szakemberrel.
+
 ## Hogyan működik {d}
 
-[modell] Az elkerülő irány lényege, hogy a közelség és a függés kényelmetlen vagy kockázatos. Ennek megfelelően a megoldás az önállóság hangsúlyozása, az érzések visszatartása, a nehézségek egyedül kezelése. Hazan és Shaver felnőtt kötődési munkája szerint a kötődési stílusok a felnőtt kapcsolatokban a szeretet megélésének különbségeiben is megjelennek.
+[modell] Az elkerülő irány lényege, hogy a közelség és a függés kényelmetlen vagy kockázatos. Ennek megfelelően a megoldás az önállóság hangsúlyozása, az érzések visszatartása, a nehézségek egyedül kezelése.
 
-[kutatás] Serdülők körében (15–18 év, n = 1999) Feddern Donbaek és Elklit a szülői és a legjobb barát kapcsolatra is két, egymással összefüggő dimenziót kapott, és ezt elfogadható szerkezetnek ítélte. Fraley, Waller és Brennan elemzése szerint az elterjedt kötődési skálák pontozási módja (átlagolás, összegzés) torzíthat, mert a tételek nem egyformán információsak.
+[kutatás] Hazan és Shaver (1987) két kérdőíves vizsgálata szerint a három kötődési stílus (biztonságos, elkerülő, szorongó-ambivalens) a felnőttek szerelemélményében is előre jelezhetően különbözött, és a stílus a gyermekkori szülői kapcsolatokkal is összefüggött. Mikulincer és Shaver (2012) áttekintése szerint a kötődési bizonytalanság a lelki zavarok egyik jelentős hozzájárulója, a biztonság erősítése pedig segítheti a gyógyulást. Simpson és Rholes (az „Adult Attachment, Stress, and Romantic Relationships” szerzői) összefoglalója szerint az elkerülés és a szorongás különböző érzelemszabályozási mintákkal jár együtt a stresszes helyzetekben. Ezek csoportszintű, nem ECR-RS-specifikus eredmények.
+
+[kutatás] Serdülők körében (15–18 év, n = 1999) Feddern Donbaek és Elklit a szülői és a legjobb barát kapcsolatra is két, egymással összefüggő dimenziót kapott, és ezt elfogadható szerkezetnek ítélte. Fraley, Waller és Brennan (2000) elemzése szerint az elterjedt kötődési skálák pontozási módja (átlagolás, összegzés) torzíthat, mert a tételek nem egyformán információsak.
 
 [magyarázat] A számok tehát támpontok, nem ítéletek.
 
@@ -40,7 +44,7 @@ Az elkerülés nem egyenlő a hidegséggel és nem gyengeség. Nem mutatja meg, 
 
 Az elkerülés eredetére a kérdőív nem ad választ.
 
-[kutatás] Fraley és Roisman longitudinális áttekintése alapján a gyermekkori gondozás és a felnőtt kötődési stílus kapcsolata gyenge és ingadozó; a stílus fiatalabb korban alakíthatóbb; a felnőttkori kimenetelt az első évek nem döntik el.
+[kutatás] Fraley és Roisman (2019) longitudinális áttekintése szerint a felnőtt kötődési stílus a korai gondozásban gyökerezik, de a kapcsolat gyenge és a mérési területek között ingadozó; a stílusok gyermek- és serdülőkorban alakíthatóbbak, mint felnőttkorban; a korai élmények nem döntik el a felnőttkori kimenetelt.
 
 [modell] Lehetséges útvonalak: olyan környezet, ahol az érzelmek kifejezése nem volt szokás vagy nem volt biztonságos; korai önállóságra kényszerülés; olyan kapcsolatok, ahol a támaszkodás csalódással járt; kulturális és családi normák az önállóságról; alkati visszafogottság; vagy a mostani életszakasz terhei.
 
@@ -48,7 +52,7 @@ Az elkerülés eredetére a kérdőív nem ad választ.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Mögötte sokszor az önrendelkezés és a csalódás elleni védelem szükséglete áll, a közelség vágya mellett.
+[modell] Mögötte lehet az önrendelkezés és a csalódás elleni védelem szükséglete, a közelség vágya mellett.
 
 Az egyik hang szerint „nem függök senkitől”. A másik halkan hozzáteszi: „jó lenne, ha tudná valaki, mi zajlik bennem”.
 
@@ -67,11 +71,11 @@ A tét az, hogy a megnyílás sebezhetővé tesz, a hallgatás pedig magányoss�
 
 Kiváltók: nehéz helyzet, amelyben támogatásra volna szükség; a másik érzelmi nyomása; hosszabb közös idő; beszélgetések a kapcsolatról; a másik sírása vagy kiborulása.
 
-[modell] Sématerápiás szóhasználattal három reakció képzelhető el:
+[modell] A sématerápia szóhasználatával három reakció képzelhető el (a megküzdési stílusok elnevezése a sématerápiából származik, a kérdőív nem ezeket méri):
 
 **Behódolás.** „Én már csak ilyen vagyok” – ezt elfogadva sosem kérsz, és keveset mondasz el.
 
-**Elkerülés.** Kihátrálsz a mélyebb beszélgetésekből: munka, telefon, edzés, vicc, hirtelen téma váltás.
+**Elkerülés.** Kihátrálsz a mélyebb beszélgetésekből: munka, telefon, edzés, vicc, hirtelen témaváltás.
 
 **Túlkompenzálás.** Túlzottan önállóvá válsz, másoknak segítesz, de magad nem fogadsz el segítséget.
 
@@ -79,25 +83,25 @@ Fenntartó kör: nehézség, visszahúzódás, rövid megkönnyebbülés, a más
 
 ## Életterületek
 
-**Anya, apa.** A szülői kapcsolatban az elkerülés lehet udvarias felszíni kapcsolattartás vagy kerülő téma. Ez nem jelent szeretetlenséget.
+[modell] **Anya, apa.** A szülői kapcsolatban az elkerülés lehet udvarias felszíni kapcsolattartás vagy kerülő téma. Ez nem jelent szeretetlenséget. Kulturális és generációs norma is lehet: előfordul, hogy a szülők és a gyerekek között az érzelmekről beszélni nem volt szokás (magyar családokban is), ezért a visszafogottság a közös nyelv hiányát is jelezheti, nem csak a távolságot. A normák kultúránként és generációnként eltérnek, a skálához nincs ilyen bontású magyar viszonyítási adat.
 
-**Párkapcsolat.** A partnered gyakran úgy érzi, hogy zárva az ajtód. Ugyanakkor a távolságtartás neked védelmet jelenthet.
+**Párkapcsolat.** Előfordulhat, hogy a partnered zártnak éli meg a hallgatásodat, és neked a távolságtartás védelmet jelent. Érdemes mindkét nézőpontot megkérdezni, nem csak a sajátodat.
 
-**Barátság.** Az elkerülő minta gyakran „vidám, de felszínes” barátságot jelent: sokat nevettek, de keveset beszéltek a mélyebb dolgokról.
+**Barátság.** Elkerülés mellett a barátság lehet kellemes és nevetős, miközben a mélyebb dolgok kevésbé kerülnek szóba. Ez önmagában nem baj, ha neked így jó.
 
 **Munka és mindennapok.** Az önállóság erény lehet, de a segítségkérés hiánya kimerüléshez vezethet.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki elkerülő irányban erősebb, gyakran önálló, nyugodt válságban és tiszteletben tartja a másik terét.
+*Erősségek.* Aki elkerülő irányban erősebb, gyakran önálló, és tiszteletben tartja a másik terét. A külső nyugodtság nem feltétlenül jelent belső nyugalmat; ezt a kérdőív nem méri.
 
-*Vakfoltok.* Kezdjük azzal, hogy a segítség hiánya magányhoz és kimerüléshez vezethet. Aztán: a másik gyakran elutasításnak éli meg a távolságtartást. Végül a nagyon alacsony szám is kérdés lehet: ha valahol szinte nincs elkerülés, érdemes megnézni, nem megy-e ez a saját határaid rovására.
+*Vakfoltok.* A segítség hiánya magányhoz és kimerüléshez vezethet. A másik gyakran elutasításnak éli meg a távolságtartást. Ha valahol nagyon alacsony az elkerülés, az önmagában nem baj; érdemes csak megnézni, a másik támogatására való támaszkodás mellett kimondod-e a saját igényeidet is.
 
 ## Megkülönböztetés
 
 **ECR-RS és ECR-R.** Egyiknél négy kapcsolat szerepel kilenc tétellel, a másiknál a párkapcsolat 36 tétellel. Az értékek nem azonos skálán állnak, ezért nem hasonlíthatók.
 
-**Elkerülés és szorongás.** Az egyik a közelség terhe, a másik az elhagyástól való rettegés. Egy emberben lehet mindkettő erős.
+**Elkerülés és szorongás.** Az egyik a közelség terhe, a másik az elhagyástól való rettegés. Egy emberben lehet mindkettő erős. [modell] A kötődés két tengellyel írható le: az elkerülés és a szorongás külön értéke együtt ad képet. Az alacsony elkerülés és az alacsony szorongás együttese a kötődési biztonság egyik jele lehet, a kettő nem típus, hanem két független tengely. Ezért a szorongás-skála (ecrrs.anx) nélkül az alacsony elkerülésből nem dönthető el, hogy biztonságosan kötődsz-e: magas szorongás mellett az alacsony elkerülés inkább ragaszkodást jelezhet.
 
 **Kötődési elkerülés és introverzió.** Egy introvertált ember is lehet bizalmas, biztonságos kötődésű. Az elkerülés a kapcsolati közelségre vonatkozik, nem a társas energiaszintre.
 
@@ -107,7 +111,7 @@ Fenntartó kör: nehézség, visszahúzódás, rövid megkönnyebbülés, a más
 
 Határértéket nem rögzítünk; az alábbi leíró képek az átlagra (1–7) vonatkoznak.
 
-**Alacsonyabb átlag.** A négy kapcsolatban könnyen fordulsz másokhoz, és nem zavar a közelség. Ez általában biztonságos kapcsolati viszonyt tükröz.
+**Alacsonyabb átlag.** A négy kapcsolatban könnyen fordulsz másokhoz, és nem zavar a közelség. Ez a kapcsolati biztonság egyik jele lehet; a szorongás-skála nélkül nem eldönthető.
 
 **Közepes átlag.** Bizonyos kapcsolatokban könnyebben nyílsz meg, másokban nehezebben. Érdemes megnézni, melyikben.
 
@@ -128,8 +132,8 @@ Dávid elkerülése a párkapcsolatában magas, a legjobb barátjával alacsony.
 A barátja megkérdezi:
 
 > „Miért mondod el nekem, és neki nem?”
-> „Vele nehezebb. Félek, hogy túl sokat jelent.”
-> „Mit jelent az, hogy túl sokat?”
+> „Vele nehezebb. Ha elmondom, utána már nem lehet visszacsinálni.”
+> „Mit jelent az, hogy nem lehet visszacsinálni?”
 
 Dávid megpróbál a barátnőjének is elmondani egy apróbb dolgot. Utána nem érzi olyan rossznak, mint várta.
 
@@ -137,11 +141,11 @@ Mit mutat ez? Ahol a tét nagyobb, ott nehezebb a megnyílás.
 
 [kérdés] Kinek mondanál el valamit, amit eddig nem?
 
-### Hajnalka, 55 éves, ápolónő
+### Hajnalka, 55 éves, műszaki ellenőr
 
 Hajnalka elkerülése mindegyik kapcsolatban magas. Mindig mások gondját viseli, a sajátját nem említi.
 
-[példa] Hajnalkánál az önállóság ápolói szerepben erény, de a magánéletben teher.
+[példa] Hajnalkánál az önállóság a munkájában erény, de a magánéletben teher.
 
 A lánya mondja:
 
@@ -172,13 +176,13 @@ Egy rövid beszélgetés, amelyben valaki mégis megnyílik:
 
 ## Gyakorlatok
 
-Három próba, kiegészítő jelleggel. Ha gyakorlás közben szorongás tör rád, vagy önsértésre gondolsz, tedd le a tollat, és keress meg valakit, akiben megbízol.
+Négy próba, kiegészítő jelleggel. Ha gyakorlás közben szorongás tör rád, vagy önsértésre gondolsz, tedd le a tollat, és keress meg valakit, akiben megbízol.
 
 ### 1. Egy mondat
 
 *Cél:* az érzések apró kimondása. *Időtartam:* három hét, hetente egy alkalom.
 
-Közölj egyetlen mondatot egy bizalmas emberrel arról, hogyan vagy. Indoklás nem szükséges.
+Mondj el egyetlen mondatot egy bizalmas emberrel arról, hogyan vagy. Indoklás nem szükséges.
 
 *Figyelj:* nem a teljes megnyílás a feladat, csak az első lépés.
 
@@ -198,12 +202,20 @@ Kérj egy apró dolgot valakitől (egy tanácsot, egy szívességet), és figyel
 
 *Figyelj:* megfigyelj, ne ítélkezz.
 
+### 4. Kapcsolati térkép
+
+*Cél:* látni, melyik kapcsolatban miért könnyebb vagy nehezebb. *Időtartam:* egy alkalom, 15 perc.
+
+Rajzold fel a négy kapcsolatot (anya, apa, partner, barát), és mindegyik mellé írd fel, melyikben könnyű, melyikben nehéz megnyílnod. Írd mellé, mi segít (például a másik reakciója, a tét, a múlt), és mi nehezíti. Nézd meg, a különbségek mit mondanak arról, mire van szükséged.
+
+*Figyelj:* nem kell az eredményt megváltoztatnod; elég, ha észreveszed. Ha valamelyik kapcsolatnál fájdalmas emlékek jönnek elő, ott állj meg.
+
 ## Mikor érdemes segítséget kérni?
 
 Ha az elkerülés tartós magányt hoz, elnyomja a kedvedet, vagy a legfontosabb kapcsolataidat kikezdi, érdemes klinikai szakember (pszichológus, terapeuta, pszichiáter) segítségét kérned. Ha eljut hozzád a gondolat, hogy meghalnál, vagy kárt tennél magadban, még ma hívd a Lelki Elsősegély Telefonszolgálatot (116-123, ingyenes, éjjel-nappal), közvetlen életveszélynél a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet alapjai: a kérdőív eredeti közlése (Fraley és mtsai 2011), kamaszokon végzett ellenőrzése (Feddern Donbaek és Elklit 2014), a pontozási módszerek bírálata (Fraley és mtsai 2000), a kötődési stílusok kialakulásáról szóló összefoglaló (Fraley és Roisman 2019), a pszichopatológiai nézőpont (Mikulincer és Shaver 2012), a felnőtt szerelmi kötődés klasszikusa (Hazan és Shaver 1987), valamint Simpson és Rholes áttekintése.
+[kutatás] A fejezet alapjai: a kérdőív eredeti közlése (Fraley és mtsai 2011), kamaszokon végzett ellenőrzése (Feddern Donbaek és Elklit 2014), a pontozási módszerek bírálata (Fraley és mtsai 2000), a kötődési stílusok kialakulásáról szóló összefoglaló (Fraley és Roisman 2019), a pszichopatológiai nézőpont (Mikulincer és Shaver 2012), a felnőtt szerelmi kötődés klasszikusa (Hazan és Shaver 1987), valamint Simpson és Rholes áttekintése a felnőtt kötődésről és a stresszről. Korlát az is, hogy a fejezet kapcsolatonkénti normáiról (például szülői érzelmi nyitottságról) nincs magyar adat.
 
 Korlát: túlnyomórészt angol nyelvű minták, validálatlan magyar szöveg, önbevallás. A szám nem kórjelzés és nem ítélet a kapcsolataidról; szakember nem nézte át.

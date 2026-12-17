@@ -16,7 +16,7 @@ const originalBands={
    "high": "Magas tolerancia a testi diszkomfort iránt. Szomatikus érettség jele."
   },
   "not-worry": {
-   "low": "A testi érzések szorongást, aggodalmat indítanak el. Ez egy \"rendszer-szintű hibajelzés\": minden testi szignál veszélyként kódolódik. Jellemző egészségszorongásra, korai bántalmazás-történetre, vagy magas alapszintű autonóm aktivációra.",
+   "low": "A testi érzések szorongást, aggodalmat indítanak el. Ez egy \"rendszer-szintű hibajelzés\": minden testi szignál veszélyként kódolódik. Lehetséges háttér: egészségszorongás, korai nehéz élmények vagy magas alapszintű autonóm aktiváció; ez csak lehetőség, a kérdőívből nem derül ki.",
    "reduced": "Bizonyos testi érzéseknél bekapcsol a szorongás. Megjósolható minta, sokszor bizonyos zónákhoz vagy szituációkhoz kötve.",
    "mid": "Kiegyensúlyozott viszony. Néha aggódsz, néha nem — és ez függ a kontextustól és az érzés intenzitásától.",
    "good": "A testi érzéseket képes vagy szorongás nélkül tudomásul venni. Mentális szabadságot ad.",

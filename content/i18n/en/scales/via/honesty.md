@@ -19,7 +19,9 @@ The three statements: "I am honest, even when it is uncomfortable," "I do not sa
 
 These three sentences are an abbreviation born here, in the app, which does not claim a match with the official VIA-IS, and I know of no Hungarian validation of it. The structure of the longer original was analyzed on large samples: in the responses of 458,998 adults McGrath (2014) saw a five-factor second-level structure instead of the six-virtue model, and the sample of 447,573 people of Ng and colleagues (2017) showed a general positivity factor alongside six virtues, which also means that responses on desirable strengths move together with each other.
 
-On this scale the "do I say things that are not true" item is hard to measure with self-report: someone who looks at themselves by a strict standard rates lower, someone who notices smaller embellishments less rates higher. The number does not show real behavior, does not uncover lies, and does not pass judgment. It is not a diagnosis.
+On this scale the "do I say things that are not true" item is hard to measure with self-report: someone who looks at themselves by a strict standard rates lower, someone who notices smaller embellishments less rates higher.
+
+[magyarázat] With honesty, social desirability matters especially: it is hard to admit to being "not honest", so answers tend to drift upward. Self-deception can play a part too: you may sincerely believe you are honest while not seeing your own reasons clearly. So a high number does not prove honesty, and a low one does not mean lying. It is worth treating the number as a basis for conversation, not a verdict, and from time to time asking someone else for feedback. The number does not show real behavior, does not uncover lies, and does not pass judgment. It is not a diagnosis.
 
 ## How it works {d}
 
@@ -36,6 +38,8 @@ The number does not reveal where your honesty comes from. Several paths can exis
 [modell] One: the example, if at home difficult things could be said and a mistake did not come with shaming. Another: punishment, if the discovery of a lie carried a heavy consequence, and a "I don't lie" rule formed. The third: the choice of values, on a religious, philosophical or community basis. The fourth: injury, if you were once cheated, and you vowed that you would not be like that.
 
 [kutatás] In the HEXACO study of Zettler and colleagues (2020) summarizing 426 meta-analyses, the honesty-humility dimension was tied to the outcome area of exploitation. This is a dimension of a personality model, not identical to the VIA strength, but there may be an overlap: fairness and refraining from taking advantage of others belong here too.
+
+[kutatás] In an anonymous survey of 94 surgeons by Ockerman and colleagues (2024), a higher authentic-living score went together with less burnout and depression; the study also asked about suicidal thoughts, and the authenticity subscales showed no significant relation with the positive screen, though certain items did. This concerns authenticity, not directly honesty, so we mention it here only as a pointer.
 
 [magyarázat] More than this about the origin we cannot claim. A constitutional disposition and the influence of the environment may both play a role, but your path is unknown.
 
@@ -153,7 +157,7 @@ The conversation brings them closer.
 
 ## Exercises
 
-A few trials, any of which can be skipped. If you feel any of them is too risky, do not take it on, but bring it up with someone you trust.
+A few trials, any of which can be skipped. If you feel any of them is too risky, do not take it on, but bring it up with someone you trust. If the other person's reaction could be threatening, abusive or controlling, do not carry out the exercises with them: your safety comes before honesty, and ask for help (Lelki Elsősegély 116-123, in immediate danger 112).
 
 ### 1. One sentence of truth
 
@@ -171,7 +175,7 @@ Write down the situations where you show yourself as other than you are, and nex
 
 *Be careful:* do not judge yourself.
 
-### 3. True, gentle, useful
+### 3. True, necessary, kind
 
 *Aim:* polishing the tone. *Time:* one week.
 
@@ -179,7 +183,15 @@ Before saying something, ask yourself: is it true, is it necessary, and is its f
 
 *Be careful:* do not be so cautious that you say nothing.
 
-### 4. Lie journal
+### 4. Outside feedback
+
+*Aim:* seeing your honesty from the outside too. *Time:* one conversation.
+
+Ask someone you confide in: when do they think you are too blunt, and when do you beat around the bush. Do not defend yourself, just listen, and ask for an example.
+
+*Be careful:* choose someone with whom you feel safe.
+
+### 5. Lie journal
 
 *Aim:* becoming aware of embellishments. *Time:* three days.
 

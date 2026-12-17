@@ -11,9 +11,9 @@ title: Failure to Achieve
 
 The number shows your own judgment of yourself: it says nothing about your actual effectiveness, and nothing about whether the expectations of the people around you are reasonable.
 
-[kérdés] When did you last feel real satisfaction after an achievement, and what happened afterward?
+[magyarázat] The schema often catches up with the best performers, too: alongside an outstanding result, the suspicion can remain that the truth will come out next time. That is why the feeling of failure is not always the consequence of weak performance.
 
-The schema often catches up with the best performers, too: alongside an outstanding result, the suspicion can remain that the truth will come out next time. That is why the feeling of failure is not always the consequence of weak performance.
+[kérdés] When did you last feel real satisfaction after an achievement, and what happened afterward?
 
 ## What the scale measures and what it does not {d}
 
@@ -33,7 +33,7 @@ The schema behaves like a kind of inner bookkeeper: it writes success into the "
 
 There are two places where you can intervene: when you notice the inner judgment about the result, and when, instead of the "I have to work even more" reflex, you choose a smaller step set out in advance.
 
-The failure schema is also fed by the selectivity of attention. Someone who files their achievements under "luck" and their mistakes under "evidence" builds a one-sided picture over time: success looks like the exception, failure like the rule. This inner bookkeeping is not a conscious decision but a practiced habit of interpretation, and that is exactly why it can be changed: if you deliberately write results and their causes into two columns, it quickly becomes clear how uneven the balance is.
+[modell] The failure schema is also fed by the selectivity of attention. Someone who files their achievements under "luck" and their mistakes under "evidence" builds a one-sided picture over time: success looks like the exception, failure like the rule. This inner bookkeeping is not a conscious decision but a practiced habit of interpretation, and that is exactly why it can be changed: if you deliberately write results and their causes into two columns, it quickly becomes clear how uneven the balance is.
 
 ## Where it can come from {d}
 
@@ -46,6 +46,8 @@ The questionnaire knows nothing about your past, so what follows is only a hypot
 [magyarázat] These paths can also meet. A talented child who was always compared to a sibling may have learned that they are never good enough. For another, for whom studying really was harder, adults' criticism may have supplied the final conclusion. In adulthood, being laid off, failing an exam or burnout can also revive the pattern. And it is also possible that the current environment really does place expectations that are too high or changeable.
 
 [kutatás] According to a large meta-analysis, shame is more closely tied to depressive symptoms than guilt is. This is not about the failure schema, yet it indicates something: failure hurts most when it turns from a judgment about the deed into a judgment about the whole person.
+
+[magyarázat] It is conceivable that failure hurts most when, instead of the deed, it becomes a judgment on the whole person. This is the interpretation of this text, not a finding of the study.
 
 ## Unmet needs and inner conflict
 
@@ -61,19 +63,19 @@ What is missing is the experience of competence and the possibility of protected
 
 ## What fear of failure looks like in the body
 
-Fear of performance often breaks through the body as tension, a knotted stomach, poor sleep. Before an exam or a deadline, some people literally feel sick, others procrastinate and rush in the last minutes. Some cannot settle even after finishing, and check their work again and again. The bodily signal helps you notice early that the fear does not mean you are doing it wrong, but that it matters to you. The difference counts for a lot, because the first one stops you, while the second can set you in motion.
+[magyarázat] Fear of performance often breaks through the body as tension, a knotted stomach, poor sleep. Before an exam or a deadline, some people literally feel sick, others procrastinate and rush in the last minutes. Some cannot settle even after finishing, and check their work again and again. The bodily signal helps you notice early that the fear does not mean you are doing it wrong, but that it matters to you. The difference counts for a lot, because the first one stops you, while the second can set you in motion.
 
 ## Measuring success and failure differently
 
-The feeling of failure is often built on a single yardstick: the result. Yet every performance has three components, two of which depend on factors outside you or only partly on you. The first is the work invested and the knowledge, which you can influence. The second is the circumstances: who is evaluating, how much time there is, what state you are in that day, how strong the competition is. The third is luck. If after a failure you think through all three factors, instead of "I'm to blame" what often remains is a concrete, fixable question: more time was needed, a different way of preparing was needed, or the situation was simply hard.
+[modell] The feeling of failure is often built on a single yardstick: the result. Yet every performance has three components, two of which depend on factors outside you or only partly on you. The first is the work invested and the knowledge, which you can influence. The second is the circumstances: who is evaluating, how much time there is, what state you are in that day, how strong the competition is. The third is luck. If after a failure you think through all three factors, instead of "I'm to blame" what often remains is a concrete, fixable question: more time was needed, a different way of preparing was needed, or the situation was simply hard.
 
-A "good enough" standard is useful too. This is not about lowering your expectations, but about defining in advance what counts as a satisfactory result, and stopping there. Someone who always demands the best possible can never say they are done. A concrete limit set in advance at least gives you a chance to finish and to feel satisfied.
+[magyarázat] A "good enough" standard is useful too. This is not about lowering your expectations, but about defining in advance what counts as a satisfactory result, and stopping there. Someone who always demands the best possible can never say they are done. A concrete limit set in advance at least gives you a chance to finish and to feel satisfied.
 
 Finally, it is worth separating the result from learning. Anyone who starts something inevitably makes mistakes; mistakes are a natural part of the learning process. If you treat a mistake as information ("it's not working yet here") rather than as a verdict ("I'm no good"), the next attempt comes with less fear.
 
 ## Procrastination and the schema
 
-Procrastination is often the most common visible sign of fear of failure. Someone afraid that their work won't be good enough tends to leave it to the last moment, because that way they can blame a weak result on lack of time rather than on their abilities. In the short term this protects the self-image, but in the long term it reinforces the schema, because rushing really does lead to a worse result.
+[modell] Procrastination is often the most common visible sign of fear of failure. Someone afraid that their work won't be good enough tends to leave it to the last moment, because that way they can blame a weak result on lack of time rather than on their abilities. In the short term this protects the self-image, but in the long term it reinforces the schema, because rushing really does lead to a worse result.
 
 The way out is not more willpower but dividing the task and making it easier to start. Make the first step so small that the fear barely reacts to it: opening the document, writing down three points, looking at the first question. After you start, the tension typically drops, because the reality of the task is smaller than the picture of it. It is worth observing and noting this experience too: the thought "I can't start" usually passes faster during the work than you would think while procrastinating.
 
@@ -127,7 +129,7 @@ What the three styles have in common is that they take away the chance for new e
 
 ## Receiving feedback
 
-The failure schema distorts how feedback is received. Alongside praise, attention jumps to the attached "but", and criticism grows into a judgment about the whole person. It is worth learning how to turn feedback into factual information.
+[magyarázat] The failure schema distorts how feedback is received. Alongside praise, attention jumps to the attached "but", and criticism grows into a judgment about the whole person. It is worth learning how to turn feedback into factual information.
 
 **First, ask for clarification.** With the question "Which part exactly do you mean?" criticism becomes concrete and less threatening.
 
@@ -145,6 +147,10 @@ The failure schema distorts how feedback is received. Alongside praise, attentio
 
 **Social undesirability.** There, the social impact and appearance are at stake; here, ability and results.
 
+**Functional dependence and Negativity.** Functional dependence (ysq.di) describes the conviction that you could not manage without help; with Failure to Achieve the core is that you perform worse than others. Negativity (ysq.np) is a pessimistic outlook focused on bad outcomes in general, not only on performance.
+
+**Impostor feeling.** [magyarázat] An everyday name for the feeling that your success is not legitimate and that it will come out that you do not deserve it. It is not a diagnosis and not a separate schema; it may overlap with Failure to Achieve, but I have no source here to say more.
+
 **Learning difficulty or attention disorder.** If the difficulty is lasting and appears mainly when learning (reading, calculating, attention), have it assessed by a professional. In that case the schema can be secondary, and the support is not only psychological.
 
 **Burnout or depression.** If lasting fatigue, loss of interest, or sleep or appetite problems appear alongside the feeling of failure, see a family doctor or a psychologist.
@@ -158,6 +164,10 @@ The score is the average of the six-point items. The values 2.7 and 4.3 come fro
 **Medium.** In certain areas (studying, work, sport) the feeling of failure is stronger, in others less. It is worth looking at which area and which comparison causes the most difficulty.
 
 **High.** Fear of failure is a frequent companion and shapes your decisions. This does not mean weakness, but rather that the topic ties up a lot of your energy. It is good to talk it over with a trusted person or a professional. The questionnaire measures the present state; a recent failure or layoff can push it temporarily higher.
+
+## When is it worth asking for help?
+
+It is worth asking for help if fear of failure has been spoiling your sleep or appetite for weeks, if lasting exhaustion, loss of interest and hopelessness join it, if studying or reading has been lastingly harder for you than for others (then your family doctor or a school psychologist can help with the assessment), or if procrastination and overwork already affect your health or relationships. A family doctor, psychologist or psychotherapist can be sought. If self-harming thoughts arise or you feel you cannot go on, call the Emotional First Aid Telephone Service on 116-123 (free, round the clock); in immediate danger 112.
 
 ## Cases
 
@@ -266,6 +276,8 @@ Write a letter to a friend who has been through the same failure as you. What wo
 *Safety note:* if writing the letter is painful, pause, and look for support.
 
 ## What does "good enough" mean?
+
+"Good enough" is not a low standard but a standard stated in advance: you say what counts as a satisfactory result, and you stop there. Two examples: for an assignment, "good enough" is if all the requested parts are in, you read it through twice and hand it in before the deadline, not that you rewrote every sentence three times. For a work presentation, "good enough" is if the three main messages are clear, not that you have a ready answer to every possible question. Practise it with the 2nd exercise: write the standard down in advance, and then compare how you felt with reality.
 
 [kérdés] If by tomorrow you had to decide which three things you would like to improve in and which three you are already good enough in, which list would be easier? The difference reveals a lot about where you keep the balance more strictly, and where it is worth directing your attention.
 

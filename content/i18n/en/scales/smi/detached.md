@@ -25,7 +25,7 @@ The score doesn't measure dissociation, depression or a personality disorder, an
 
 ## How it works {d}
 
-The way the Detached Protector works can mostly be described in four steps. First, something starts that brings an emotional load: closeness, criticism, failure, grief, a memory. Second, you feel overwhelmed, possibly with bodily signs: tightness in the chest, stomach cramps, dizziness. Third, your attention "turns away": thinking slows down, your head empties, even your voice gets flatter. Fourth comes relief, which feels like quiet, but the price of the quiet is also the loss of connection and joy. This isn't a conscious decision, and often you only notice it afterwards.
+[modell] According to one possible description, the Detached Protector works in four steps; it is not like this for everyone. First, something sets off an emotional load: closeness, criticism, failure, grief, a memory. Second, overwhelm appears, perhaps with bodily signs: tightness in the chest, stomach cramp, dizziness. Third, attention "turns away": thinking slows, the head empties, the voice gets flatter. Fourth comes relief, which feels like quiet, but the price of the quiet is also the loss of connection and joy. This is not a conscious decision; often you only notice it afterwards.
 
 [példa] Two days after his sister's funeral, András goes back to work and tells everyone he's fine. In the evening he sits in the kitchen and thinks: "It doesn't even hurt. There must be something wrong with me." For a few days the protector switched off the feeling, but the comfort along with it: he doesn't cry, and he doesn't ask anyone to be near him.
 
@@ -93,7 +93,7 @@ The state is most often brought out by closeness (a loving sentence, a hug), cri
 
 ## Areas of life
 
-**Relationship.** The other person often experiences that they can't reach you, although they don't understand what they did wrong. Closeness disappears just when it would be needed. Pulling away at the moment of intimacy is a common pattern.
+**Partnership.** The other person often experiences that they cannot reach you, although they do not understand what they did wrong. Closeness fades just when it would be needed. If you are the partner who sees the withdrawal: this is often not about you. Patience, predictability and concrete sentences can help: "I see you are far away right now. You don't have to say anything, I'm here. When can we talk?" You do not have to force openness, but you can also keep your own boundaries: your tiredness counts too, and if the absence has hurt for a long time, couple or individual therapy can help.
 
 **Family.** As a parent, it can be hard to be present in your child's emotions or to discuss difficult topics. As a child, it's common to "switch off" in a family argument, and later nobody knows what you think.
 
@@ -103,7 +103,7 @@ The state is most often brought out by closeness (a loving sentence, a hug), cri
 
 **Health.** Bodily signs speak instead of emotions: headache, tension, sleep problems. Someone who often switches off may perceive bodily signals at a reduced volume too.
 
-**Grief and loss.** The protector can be useful in the first days of grief, since it lets you organize what needs doing. If it lasts months later, grief can get stuck.
+**Grief and loss.** In the first days of grief the protector can be useful, since it lets you organise what needs doing. Grief has many styles: some cry, some keep busy, and both can be natural. If months of deep low mood or inability to function go with it, or you cannot sleep or eat, a professional can help.
 
 ## Strengths and blind spots
 
@@ -187,7 +187,7 @@ What is worth noticing? Eszter got a signal and turned to a professional in time
 
 Gizella's husband died three years ago. Since then she keeps the apartment in order, cooks, pays the bills. Her daughter is worried because her mother never cries and doesn't talk about her husband. Gizella says: "I don't see the point. I won't bring him back by crying." At night she sometimes wakes up to the house being empty, but by morning it passes.
 
-[példa] In Gizella, the Detached Protector shields her from grief. The sentence "I don't see the point" hides fear: if the pain opened up, she wouldn't be able to stop. The protector kept order for three years, but the grief made no progress meanwhile.
+[példa] With Gizella the Detached Protector may be shielding her from grief; it may also be simply her style of grieving. The sentence "I don't see the point" can also hide fear: if the pain opened up, she could not stop. Her daughter is worried, but the absence of crying does not in itself show that grief is stuck.
 
 One Sunday her daughter asks:
 
@@ -249,6 +249,10 @@ Find a person you trust at least a little, and tell them one sentence about what
 Write a short letter to the protector: "Thank you for looking after me all these years. I think you knew that this was what was needed then. Now I'd like to try, sometimes, what it would be like if I allowed myself to feel a little, and you stayed beside me." You don't have to accept it, just read it.
 
 *Take care:* if the letter stirs up intense pain or self-blame, put it aside and tell someone.
+
+## When is it worth seeking help?
+
+See a professional (family doctor, psychologist, psychiatrist) if the numbness or emptiness has lasted for weeks and hurts, if you experience time gaps, lasting feelings of unreality or watching yourself from outside, if your work or relationships are suffering because of it, or if the distance comes with recalling a difficult experience. You do not have to wait until it is "bad enough". If you have thoughts of self-harm or feel hopeless, do not stay alone: the Lelki Elsősegély Telefonszolgálat (mental first-aid helpline) is available day and night on 116-123; in immediate danger call 112.
 
 ## References and limits {d}
 

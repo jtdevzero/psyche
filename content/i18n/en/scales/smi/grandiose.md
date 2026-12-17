@@ -17,6 +17,8 @@ The mode is a momentary state, not a type and not a label. Someone for whom it c
 
 The questionnaire contains five statements about this mode: "I am better than most people," "I deserve special treatment," "I look down on the 'weak'," "I want to keep everything under control" and "I don't care what others think of me." The answers are on six levels (from never to always), and the result is the average of the five answers, so it falls between 1 and 6.
 
+[magyarázat] The acceptability of "self-promotion", confident presentation and competition differs by culture, profession and community: in some environments (sales, stage, startup) you are expected to represent your achievements loudly, elsewhere the same comes across as arrogant at once. The scale does not take this environmental norm into account, so the same answer can mean something different in another setting; a high score may not be about inner functioning, but about the expectation of the environment.
+
 The items don't all cover the same thing. The first two sentences describe the feeling of superiority and entitlement. The third touches on rejecting weakness, the fourth on the need for control, the fifth on indifference to outside opinion. [magyarázat] In meaning, the last two also shift toward the Demanding Parent or Detached Protector mode, so an average score doesn't show which item pushes the value up. It's worth looking at your answers separately too.
 
 The questionnaire belongs to the family of the schema mode model, whose measuring instrument was examined by Lobbestael and colleagues; they also tested the links between mode profiles and personality disorder traits. According to their 2008 study, most of the hypothesized associations were confirmed, but some disorders were linked to many modes, which calls the precision of the mode model into question. Your questionnaire is much shorter than that, its Hungarian translation has not been checked item by item, and the average has no published reliability.
@@ -25,7 +27,7 @@ The result doesn't show whether you have narcissistic personality disorder, nor 
 
 ## How it works {d}
 
-Research separates two faces, and it's worth knowing this, because the mode is related to both. According to the review by Cain and colleagues, clinical theories over thirty-five years have consistently described two kinds of presentation: one emphasizing grandeur, the other emphasizing vulnerable emotional states. In personality psychology studies, the same appears as two factors (Grandiosity-Exhibitionism and Vulnerability-Sensitivity-Exhaustion). Pincus and Lukowitsky ask for the same two themes in diagnostic systems as well.
+Research distinguishes two faces, and it is worth knowing them, because the mode is related to both. [kutatás] According to the review by Cain and colleagues, clinical theories over thirty-five years consistently described two kinds of presentation: one emphasizing grandiosity, the other vulnerable emotional states. In personality-psychology studies the same appears as two factors (Grandiosity-Exhibitionism and Vulnerability-Sensitivity-Exhaustion). The review by Pincus and Lukowitsky asks diagnostic systems to take both themes into account, grandiosity and vulnerability.
 
 [kutatás] In a sample of 858 people, examining three self-report narcissism measures, Miller and colleagues found two relatively independent factors: the grandiose and the vulnerable. The network of the two dimensions (personality traits, relational behavior, psychological symptoms) was largely independent of each other, although both went with hostile, antagonistic treatment of others.
 
@@ -33,7 +35,7 @@ Research separates two faces, and it's worth knowing this, because the mode is r
 
 [modell] Dieckmann and Behary (2015), writing from the schema therapy perspective about patients with narcissistic personality disorder, describe that they respond to a wounded self-image with vulnerable emotions, but often don't show them. Instead they move into a coping mode, such as the Self-Aggrandizer and the Detached Self-Soother, in which superior self-presentation and compulsive, addiction-like behavior serve a self-regulating role.
 
-Back and colleagues (2013) described two paths by which someone who needs it maintains a grand self-image: one is seeking admiration, the other is rivalry, putting rivals down. The two strivings are positively related, but have different consequences, especially in friendships and romantic relationships. [magyarázat] Among the questionnaire items, "I look down on the weak" is closer to the second direction, "I am better than most people" more to the first; the questionnaire, however, doesn't separate the two.
+[kutatás] Back and colleagues (2013) described two paths by which someone for whom it is important maintains a large self-image: one is seeking admiration, the other rivalry, that is, putting down competitors. The two strivings are positively related, but have different consequences, especially in friendships and romantic relationships. [magyarázat] Of the mode's questionnaire items, "I look down on the weak" is closer to the second direction, "I am better than most people" more to the first; the questionnaire, however, does not separate the two.
 
 [magyarázat] The model suggests that superior behavior is not a sign of inner security but often a substitute for it. Research partly supports this (the two faces are related), but it doesn't prove that hidden shame stands behind every superior behavior. It's also possible that someone's superiority is relatively stable, with hardly any stated vulnerability behind it. [kutatás] In the study of 314 people by Rogoza and colleagues, rivalry was positively related to vulnerable narcissism, and both vulnerable narcissism and rivalry predicted fragile self-esteem, whereas admiration seeking predicted optimal self-esteem. [magyarázat] So behavior that looks superior can cover two kinds of inner background.
 
@@ -47,15 +49,15 @@ Five items can't show what led here in your case. Several paths are conceivable,
 
 [kutatás] Brummelman and colleagues followed data from 565 children and their parents in four waves, six months apart, between ages seven and twelve. Narcissism was predicted by parental overvaluation, not by a lack of parental warmth; self-esteem, by contrast, was predicted by parental warmth, not by overvaluation. According to the authors, children partly internalize what they perceived as their parents' inflated views of them (for example that they are better than others and entitled to privileges).
 
-[magyarázat] This is an important finding, but a narrow one: it rests on children's self-reports, concerns a short stretch of childhood, and shows a group average. It doesn't follow that your parents did this or that. Your own story may include high expectations, deprivation, a singled-out role, ostracism, or several of these side by side, and there may be no specific memory behind it. The mode can develop even if adolescence or adulthood brought failure or humiliation, and the self-aggrandizing state became a protection then.
+[magyarázat] This data is valuable but limited: it rests on the reports of children and their parents, concerns a short stretch of childhood, and shows a group average. It does not follow that your parents did this or that. In your own story there may be great expectation, lack, a distinguished role, exclusion, or several side by side, and there may be no concrete memory behind it at all. The mode can also develop if adolescence or adulthood brought failure or humiliation, and the self-inflating state then became a defense.
 
-Krizan and Herlache (2018), in their spectrum model of narcissism, interpret the traits as a process between the individual and the social environment, not as isolated characteristics, and so they point out that the developmental path can take many forms. Behind the Self-Aggrandizer mode there can be temperament (a more sensitive, more competitive nature), the family and school environment, cultural influences and later experiences.
+[kutatás] Krizan and Herlache (2018), in their spectrum model of narcissism, interpret the traits as a process between the individual and the social environment, not as isolated properties, and therefore draw attention to the developmental path being able to take many forms. Behind the Self-Aggrandizer mode there may be temperament (a more sensitive, more competitive nature), family and school environment, cultural influences and later experiences.
 
-According to the meta-analysis by Grijalva and colleagues (2015), in American college cohorts men were on average somewhat more narcissistic than women, but this was due to the entitlement and leadership aspects (d = 0.29 and 0.20), grandiosity-exhibitionism hardly differed (d = 0.04), and for vulnerable narcissism there was no difference. The authors warn that small effect sizes must not be used to feed stereotypes. From this questionnaire, nothing can be concluded about comparing the sexes.
+[kutatás] According to the meta-analysis by Grijalva and colleagues (2015), in American college cohorts men were on average somewhat more narcissistic than women, but this was because of the entitlement and leadership aspects (d = 0.29 and 0.20), grandiosity-exhibitionism differed hardly (d = 0.04), and in vulnerable narcissism there was no difference. The authors warn that small effect sizes should not be used to feed stereotypes. No conclusion about comparing the sexes can be drawn from this questionnaire.
 
 ## Unmet needs and inner conflict
 
-Behind the Self-Aggrandizer there is usually the need for esteem, acceptance, worth and safe connection. But the mode precisely prevents this from getting a response: the missing thing you want (someone who stays with you even in your vulnerability) can never really arrive, since you are showing your superiority.
+Behind the Self-Aggrandizer there is often a need for esteem, acceptance, worth and secure connection. The mode, however, prevents precisely this from getting an answer: the missing thing you would like (someone who stays with you even in your vulnerability) can never expressly arrive, since you show your superiority.
 
 The inner conflict runs between "I'm enough, even more" and "it could be exposed at any moment that I'm not enough." Another tension is between closeness and distance: to be loved you have to be seen, but to not be hurt you have to hide. The third: control and vulnerability. Someone who keeps everything under control doesn't end up in a vulnerable position, but also has no chance of anyone taking care of them.
 
@@ -97,13 +99,13 @@ Typical triggers: public criticism, others being recognized where you also feel 
 
 **Friendship.** In friendships there is rarely a ladder, which is why the mode stands out here: someone always tells a better story, knows everything better, is hard to listen to. Friendships may stay superficial because of this.
 
-**Family.** In the family you come from, the old roles (the "pride," the "genius," the "responsible one") activate quickly, so this is where contempt and harsh mockery, or disobedience, come out most. With your own children the mode can easily be passed on: inflated praise and disappointment when they don't perform.
+**Family.** In the family of origin the old roles (the "pride", the "genius", the "responsible one") activate quickly, so contempt and harsh mockery or disobedience come out most here. [magyarázat] In relation to your own children the mode can appear for example in inflated praise or disappointment when the child does not perform. This is not inevitable, and it is not parental fault: Brummelman and colleagues studied the antecedents of children's narcissism, not the questionnaire's mode, so there is no data for this conclusion from that either.
 
 **Work.** At work the mode is rewarded in many places: decisiveness, a leader's presence, competitive spirit. Its weak points are accepting feedback, teamwork and admitting mistakes. At the organizational level, the danger is the drying up of honest feedback.
 
 ## Strengths and blind spots
 
-*Strengths.* Determination, initiative, risk-taking, negotiating strength, facing an attack, holding your own in rivalry. [kutatás] According to the cross-cultural meta-analysis by Sedikides and colleagues, grandiose narcissism went with better well-being and vulnerable narcissism with weaker well-being, but these associations disappeared when self-esteem was filtered out: that is, the well-being advantage largely comes from self-esteem.
+*Strengths.* Determination, initiative, risk-taking, negotiating strength, facing attack, holding your own in rivalry. [kutatás] According to the cross-cultural meta-analysis by Sedikides and colleagues, grandiose narcissism went with better well-being, vulnerable with poorer well-being, but these relationships disappeared when self-esteem was filtered out: that is, the well-being link may be explained by self-esteem.
 
 *Blind spots.* [kutatás] According to the meta-analysis by Grijalva and Zhang (36 studies, 6,423 participants), narcissism is related to seeing oneself more favorably than others or objective measures see one (r = 0.21). This was stronger for traits concerning agency and performance (r = 0.29), and hardly present for communal, relational traits (r = 0.05). [magyarázat] That is, the distortion is mainly expected on the question "how excellent am I," less on "how kind am I." For this reason your own judgment is especially unreliable, and it's worth asking for outside feedback.
 
@@ -115,25 +117,27 @@ Other blind spots: overlooking other people's feelings, denying the need for con
 
 **Hurtful, intimidating behavior and the Self-Aggrandizer.** The Bully and Attack mode means open threats, intimidation and revenge. The Self-Aggrandizer rather looks down and controls, but doesn't necessarily hurt. The two often go together, but can also occur separately.
 
-**Demanding Parent.** The Demanding Parent is an inner voice: "you're never good enough." The Self-Aggrandizer projects the standard onto the outside world: "I'm better, you're lesser." The inner critic and the superiority often feed from the same perfectionist root.
+**Demanding parent.** The Demanding parent is an inner voice: "you are never good enough". The Self-Aggrandizer projects the standard onto the outer world: "I am better, you are less." [magyarázat] It is conceivable that the demanding inner standard and the superior attitude feed on the same high expectation of performance, but no source supports this here. The inner critic is a separate mode: the Punitive parent (smi.punitive).
+
+**Quiet, "hidden" superiority and vulnerable narcissism.** [modell] With a high score it is not always loud superiority in the background. If mainly item 5 ("I don't care what they think of me") and item 4 (control) push up the average, the picture can be more a disconnected, defensive state, or a quietly keeping-everything-in-hand state, not a showy grandiosity. Research describes the grandiose and vulnerable faces as separate factors (Miller et al., 2011), so the questionnaire's average alone does not decide which it is. If vulnerability, shame or painful dependence on others' opinions is also familiar, look at the result of the Vulnerable Child mode too (smi.vuln).
 
 **Detached Protector.** Someone who writes that they don't care what others think of them isn't necessarily superior. They may have switched off, and the emotions don't reach them. Indifference in itself is not entitlement.
 
-**Narcissistic personality disorder.** The questionnaire is not a diagnostic tool. A personality disorder is established by a professional, and the mere presence or absence of the mode doesn't decide it. According to the review by Pincus and Lukowitsky, the diagnostic category itself is contested: there is a discrepancy between the low frequency of the personality disorder diagnosis and the higher rate that practicing professionals find for pathological narcissism.
+**Narcissistic personality disorder.** The questionnaire is not a diagnostic tool. A personality disorder is established by a professional; the mere presence or absence of the mode does not decide. According to the review by Pincus and Lukowitsky, the diagnostic category itself is disputed: there is a gap between the low prevalence of narcissistic personality disorder diagnosis and the much higher rate professionals establish for pathological narcissism, that is, the diagnostic description does not cover well what clinical practice describes as narcissism.
 
 **Happy Child and Healthy Adult.** Pride in your own work, joy in success and firmly standing up for yourself are not self-aggrandizing. In those cases, curiosity and connection remain alongside the pride.
 
 ## Low, medium and high score {d}
 
-The four bands are this site's own division for reading the average. There is no publication behind them, and we know of no norm sample for them.
+The five bands are the site's own division for reading the average: below 2 very low, 2–2.99 low, 3–3.99 medium, 4–4.99 high, 5 or more very high. No publication stands behind it, and we know of no norm sample for it.
 
-**Low (below 3).** You feel most of the five statements are true rarely or only sometimes. This generally means the superior reaction isn't typical of you, but it may also indicate that you find it hard to admit such things, or that you tend to correct yourself downward. If the Punitive Parent is high too, an inner critic may be suppressing the big thoughts.
+**Very low (below 2) and low (2–2.99).** You feel most of the five statements true rarely or only sometimes. This generally means that the superior reaction is not typical of you, but it can also suggest that you find it hard to admit such a thing, or that you tend to correct yourself downward. If the value is also high on the Punitive parent mode, it may be that the inner criticism determines how much you dare to think big of yourself.
 
 **Medium (3-3.99).** It appears from time to time, typically in tense or being-measured situations. For many people this is part of everyday life: sometimes it feels good to feel you're better than others, and sometimes you want to be in charge. It's worth observing what situations bring it out.
 
-**High (4-4.99).** In the past half year you were often in a superior, entitled or contemptuous state, or strongly longed for control. It's worth looking at what this brings in your relationships, and how much it is working against blaming, anger or emptiness.
+**High (4–4.99).** Over the past half year you gave frequent answers on the average of the five items. This may indicate that you often felt superiority, entitlement or contempt, or strongly longed for control, but the average does not show which item pushes it up (control and indifference are not the same as superiority). It is worth looking at what this brings in your relationships, and how much it works against blame, anger or emptiness.
 
-**Very high (above 5).** An almost constant way of operating. Not a diagnosis, but a good reason to talk through with a professional what is happening, especially if those around you often signal that they are drifting away, or if your job or relationship is threatened by it.
+**Very high (5 or more).** You marked almost every one of the five items as frequently or almost always characteristic, which shows that this state may pervade a large part of your everyday life. It is not a diagnosis, but a good reason to talk with a professional about what is happening, especially if your surroundings often signal that they are drifting away, or if your work or relationship is threatened by it.
 
 If the first two of the five items are high and the rest low, that points rather to the feeling of superiority and entitlement. If control and indifference push up the average, it's worth looking at the results for the Demanding Parent and the Detached Protector as well.
 
@@ -192,7 +196,7 @@ His doctor asks:
 > "I'd go out of my mind."
 > "Maybe. Let's try it with something small."
 
-Gyula hands one supplier decision over to his son and doesn't ask about it for a week. The son decides badly, but sorts it out. Gyula admits to his wife that the "going out of my mind" didn't happen, he was just restless.
+Gyula hands a supplier decision to his son, and does not ask about it for a week. The son decides badly, but sorts it out. Gyula admits to his wife that the "I'll go mad" did not happen, he was only restless. How much work and load he can take on after the heart attack, Gyula should settle with his treating doctor and cardiac follow-up, not decide alone.
 
 What can be seen here? The small, measurable handover reduced the catastrophe prediction. The doctor didn't argue with his superiority, but suggested an experiment.
 
@@ -245,6 +249,10 @@ Tell someone that you don't know something, or that you were wrong. Note how the
 In a conversation, ask three questions about the other person without comparing them to yourself. Afterwards, write down what you learned.
 
 *Take care:* if the other person starts to get defensive, don't take it as an attack, and don't push.
+
+## If you recognize it in someone else
+
+Often you ask not about yourself but about your partner, boss or a family member whether this is superiority in them. [magyarázat] The questionnaire measures your own state; it cannot be used to judge anyone else, and the word "narcissistic" is not a diagnosis either when you say it in the middle of a relationship quarrel. What is more important: someone being superior or critical does not yet mean abuse. If, however, the other persistently humiliates you, isolates you from your friends, controls your money, your phone or your movements, threatens, or you fear their reaction, that can be a sign of coercive control and abuse, even if from outside they are a "successful, attractive person". In that case do not work on decoding the other: your own safety comes first. Talk to a trusted person, a family doctor or a psychologist, and in immediate danger call 112; if you are falling apart, the Lelki Elsősegély Telefonszolgálat (116-123) can also be called. It is worth planning boundaries and leaving only with a safety plan, not alone.
 
 ## When is it worth asking for help?
 

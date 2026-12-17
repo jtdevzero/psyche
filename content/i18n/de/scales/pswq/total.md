@@ -19,7 +19,7 @@ Der PSWQ wurde von Meyer, Miller, Metzger und Borkovec entwickelt; nach der Besc
 
 Brown, Antony und Barlow fanden später an 436 Patientinnen und Patienten mit Angststörungen und 32 gesunden Kontrollpersonen, dass der Fragebogen eindimensional ist und die Gruppe mit generalisierter Angst von den übrigen Angststörungen und auch von der Zwangsstörung abgrenzt. Diese Veröffentlichungen beschreiben die Eigenschaften der Skala, nicht dich.
 
-Der PSWQ untersucht eine Denkgewohnheit: wie allgemein das Sich-Sorgen ist und wie schwer es fällt, es beiseitezulegen. Er misst weder die Stärke der augenblicklichen Angst noch körperliche Symptome und ist kein diagnostisches Instrument. Items und Auswertung wurden an einer Open-Access-Quelle überprüft: Die Arbeit von Bani Issa und Kolleginnen und Kollegen nennt die sechzehn Aussagen, die Skala von 1 bis 5, die Items 1, 3, 8, 10 und 11 als umgekehrt gewertet sowie den Punktebereich 16–80. Eine validierte ungarische Fassung habe ich nicht gefunden; die Items hier sind eigene Übersetzungen. Deshalb nennen wir keinen Grenzwert, da kein veröffentlichter Grenzwert übernommen wurde.
+Der PSWQ untersucht eine Denkgewohnheit: wie allgemein das Sich-Sorgen ist und wie schwer es fällt, es beiseitezulegen. Er misst nicht die Stärke momentaner Angst oder körperlicher Symptome und ist kein diagnostisches Instrument. Die Items und die Auswertung sind aus einer frei zugänglichen Quelle geprüft: Die Veröffentlichung von Bani Issa und Kollegen nennt die sechzehn Aussagen, die 1–5-Skala, die Items 1, 3, 8, 10 und 11 als umgepolt und den Wertebereich 16–80. Diese Veröffentlichung ist eine Pilotstudie zur Schlafhygiene, die den PSWQ als Ergebnisvariable nutzte; die ursprüngliche Quelle der Skala ist der Artikel von Meyer und Kollegen von 1990, der als primäre Referenz gelten sollte. Eine validierte ungarische Fassung ist nicht bekannt, die Items hier sind eigene Übersetzungen. Einen Grenzwert gibt es deshalb nicht, weil kein veröffentlichter Grenzwert übernommen wurde.
 
 ## Wie es funktioniert {d}
 
@@ -62,7 +62,7 @@ Der Satz „Wenn ich mir keine Sorgen mache, bin ich verantwortungslos“ kann b
 
 Häufige Auslöser: Fristen, unerwartete Nachrichten, das Warten auf ein Ergebnis, die Stunden vor Entscheidungen, Ungewissheit bei Gesundheit, Geld oder Kindern.
 
-[modell] In der Sprache der Schematherapie lassen sich drei Arten von Reaktion unterscheiden.
+[modell] Ein mögliches Modell, übernommen aus den Bewältigungsreaktionen der Schematherapie und für das Sich-Sorgen nicht untersucht, unterscheidet drei Arten von Reaktionen.
 
 **Unterwerfung.** Du nimmst es hin mit „So bin ich eben“, und die Sorgen führen. Ein Teil des Tages vergeht mit den Sorgen.
 
@@ -102,7 +102,7 @@ Der Kreislauf schließt sich oft so: Sorge, kleine Erleichterung durch Planen od
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Wir ziehen keine Bänder, weil kein veröffentlichter Grenzwert übernommen wurde. Die folgende Beschreibung dient der Orientierung und ist kein Bevölkerungsranking.
+Es gibt kein Band, weil kein veröffentlichter Grenzwert übernommen wurde. Die folgende Beschreibung dient der Orientierung, nicht der Einordnung in einer Bevölkerungsrangfolge.
 
 **Niedrigerer Wert.** Du empfindest die meisten der sechzehn Aussagen als weniger typisch. Das zeigt im Allgemeinen, dass Sorgen seltener auftreten oder sich leichter loslassen lassen, kann aber auch Vermeidung bedeuten, wenn währenddessen wichtige Dinge liegen bleiben.
 
@@ -110,7 +110,7 @@ Wir ziehen keine Bänder, weil kein veröffentlichter Grenzwert übernommen wurd
 
 **Höherer Wert.** Das Sorgen ist häufig, übernimmt die Führung und lässt sich schwer beenden. Wenn das den Alltag behindert oder anhält, lohnt sich ein Gespräch mit einer Fachperson. Aus dem Wert lässt sich weder eine Diagnose noch eine Ursache ablesen.
 
-Die umgekehrt gewerteten Items lassen sich auch gesondert ansehen: Ist dein Wert dort hoch, du lässt Sorgen also nur schwer los, deutet das auf ein anderes Muster hin, als wenn er bei Items wie „Ich sorge mich ständig“ hoch ist.
+Die fünf umgepolten Items (1, 3, 8, 10, 11) rechnet die Seite bereits umgepolt in die Summe ein, deshalb solltest du aus ihnen einzeln nichts herauslesen: In der Rohantwort bedeutet ein hoher Wert hier gerade die Abwesenheit von Sorgen, und die Items 1, 3 und 10 handeln nicht einmal vom Loslassen von Sorgen. Deute den Wert als Ganzes.
 
 ## Fallbeispiele
 
@@ -134,11 +134,11 @@ Daran sieht man, dass Rangfolge und ein festgelegter Zeitpunkt entlasten können
 
 [kérdés] Welcher Punkt auf deiner abendlichen Liste kann wirklich nicht bis zum Morgen warten?
 
-### Gábor, 58, Maschinenschlosser
+### Kálmán, 58, Maschinenschlosser
 
-Gábors Wert ist niedrig. Er sagt, er mache sich normalerweise keine Sorgen, und seine Familie meint, deshalb sei es schwer, ihn zum Arzt zu bekommen.
+Kálmáns Wert ist niedrig. Er sagt, er mache sich normalerweise keine Sorgen, und seine Familie meint, deshalb sei es schwer, ihn zum Arzt zu bekommen.
 
-[példa] Hinter Gábors niedrigem Wert kann auch Vermeidung stehen: Das Nicht-Sorgen ist hier eine Form des Aufschiebens.
+[példa] Hinter Kálmáns niedrigem Wert kann auch Vermeidung stehen: Das Nicht-Sorgen ist hier eine Form des Aufschiebens.
 
 Seine Tochter sagt:
 
@@ -146,7 +146,7 @@ Seine Tochter sagt:
 > „Das geht vorbei, wozu sich Sorgen machen.“
 > „Du sollst dir keine Sorgen machen. Du sollst einen Termin ausmachen.“
 
-Gábor geht schließlich zu seinem Hausarzt. Danach formuliert er es so: Nicht das Sorgen habe gefehlt, sondern ein Schritt.
+Kálmán geht schließlich zu seinem Hausarzt. Danach formuliert er es so: Nicht das Sorgen habe gefehlt, sondern ein Schritt.
 
 Daran sieht man, dass ein niedriger Wert nicht immer Ruhe bedeutet: Das Problem kann ausgeblendet bleiben.
 
@@ -195,12 +195,20 @@ Notiere, wovor du dich gefürchtet hast, und später, was geschehen ist. Sieh na
 
 *Achtung:* Wenn die Wirklichkeit schwerer war als erwartet, bewerte damit nicht, wie „berechtigt“ dein Sorgen war.
 
+## Was kann helfen?
+
+[kutatás] Die Übersichtsarbeit von Behar und Kollegen vergleicht fünf theoretische Modelle des Sich-Sorgens und der generalisierten Angst und bespricht zu jedem die zugehörigen, evidenzbasierten Interventionen. Den Modellen ist ihrer Ansicht nach die Betonung des Vermeidens innerer Erfahrungen (Gedanken, Gefühle) gemeinsam.
+
+[magyarázat] Im Alltag heißt das, dass du neben der Sorgenzeit aus mehreren Richtungen arbeiten kannst: durch das Üben, Ungewissheit auszuhalten (in kleinen Schritten, indem du das Gefühl „ich weiß es nicht sicher“ zulässt), durch das Beobachten, wie du über das Sorgen nachdenkst, oder durch akzeptanzbasierte Arbeit, die nicht gegen die Gedanken kämpft. Auch die kognitive Verhaltenstherapie und die Akzeptanz- und Commitment-Therapie (ACT) nutzen solche Richtungen; welche zu dir passt, wählst du am besten gemeinsam mit einer Fachperson. Eine Metaanalyse achtsamkeitsbasierter Therapien (Khoury et al. 2013, 209 Studien) fand sie besonders wirksam bei der Verringerung von Angst, Depression und Stress, wobei dieses Ergebnis allgemein Angst- und Stimmungsbeschwerden betrifft, nicht speziell das Sich-Sorgen.
+
+Das ist keine Diagnose und keine Behandlungsempfehlung: Wenn das Sich-Sorgen seit Monaten anhält oder deinen Alltag behindert, hilft dir der nächste Abschnitt zu entscheiden, wann der Weg zu einer Fachperson sinnvoll ist.
+
 ## Wann ist es sinnvoll, Hilfe zu suchen?
 
-Wenn das Sorgen seit Monaten besteht, deinen Schlaf, deine Arbeit oder deine Beziehungen stört und du es allein nicht in den Griff bekommst, sprich mit deiner Hausärztin oder deinem Hausarzt oder vereinbare einen Termin bei einer Psychologin, einem Psychologen oder einer Psychiaterin bzw. einem Psychiater. Wenn auch Hoffnungslosigkeit oder der Gedanke auftaucht, dir etwas anzutun, warte nicht: Der ungarische Lelki Elsősegély Telefonszolgálat (seelische Erste Hilfe per Telefon) ist unter 116-123 kostenlos, Tag und Nacht erreichbar, bei unmittelbarer Gefahr ruf die 112 an.
+Fachleute schauen meist auf drei Dinge: wie lange das Sich-Sorgen schon anhält (Monate, nicht einige Wochen), wie sehr es den größten Teil des Tages präsent ist und wie sehr es Schlaf, Arbeit, Beziehungen oder deinen körperlichen Zustand stört (zum Beispiel anhaltende Anspannung, Müdigkeit). Wenn das Sich-Sorgen seit Monaten anhält, deinen Schlaf, deine Arbeit oder deine Beziehungen stört und du allein nicht zurechtkommst, lohnt sich der Weg zu einer Hausärztin, einem Psychologen oder einer Psychiaterin. Wenn auch Hoffnungslosigkeit oder ein selbstverletzender Gedanke auftaucht, warte nicht: Der Lelki Elsősegély Telefonszolgálat (116-123) ist kostenlos und rund um die Uhr erreichbar, bei unmittelbarer Lebensgefahr die 112.
 
 ## Literatur und Grenzen {d}
 
 [kutatás] Quellen: die Entwicklung des Fragebogens (Meyer 1990), seine psychometrische Prüfung an einer klinischen Stichprobe (Brown 1992), Items und Auswertung in einer Open-Access-Arbeit (Bani Issa 2023), die Wirkung des Sorgens auf die Stressreaktion (Brosschot 2006), das kognitive Modell (Hirsch 2012), theoretische Modelle der generalisierten Angst (Behar 2009) und die Messung inhaltsunabhängigen wiederholten negativen Denkens (Ehring 2011).
 
-Die meisten der zitierten Studien sind englischsprachig, an Studierenden- oder Patientenstichproben entstanden, zeigen Muster auf Gruppenebene, und ein Teil der Modelle ist noch umstritten. Die ungarischen Items sind unsere eigene, nicht validierte Übersetzung; der Wert ist keine Diagnose und keine Vorhersage. Eine fachliche Prüfung hat nicht stattgefunden.
+Die meisten zitierten Arbeiten sind englischsprachig, beruhen auf Studierenden- oder Patientenstichproben, beschreiben Muster auf Gruppenebene, und ein Teil der Modelle ist umstritten. Die ungarischen Items sind eigene Übersetzungen, ohne Validierung; die Zahl ist keine Diagnose und keine Vorhersage. Keine Fachperson hat es begutachtet.

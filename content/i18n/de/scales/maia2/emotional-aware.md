@@ -7,7 +7,7 @@ title: Emotionale Bewusstheit (MAIA-2)
 
 [példa] An einem gewöhnlichen Mittwoch bemerkst du an der Bushaltestelle, dass sich dein Magen zusammengezogen hat, obwohl nichts passiert ist. Dann fällt dir ein, dass du am Nachmittag den Kollegen triffst, mit dem du dich letzte Woche gestritten hast. Der Körper wusste es früher als du.
 
-[modell] Der Bereich emotionale Bewusstheit der MAIA-2 fragt mit fünf Aussagen, wie sehr du körperliche Veränderungen mit Gefühlen verbindest: mit Wut, mit dem Loslassen nach guten Erlebnissen, mit leichtem Atmen, mit Freude und damit, dass sich, wenn in deinem Leben etwas nicht stimmt, das auch in deinem Körper zeigt. Du kreuzt jede Aussage von 0 (nie) bis 5 (immer) an, der Mittelwert des Bereichs liegt also zwischen 0 und 5.
+[modell] Der Bereich emotionale Bewusstheit der MAIA-2 fragt mit fünf Aussagen, wie sehr du körperliche Veränderungen mit Gefühlen verbindest: mit Wut, mit der körperlichen Veränderung nach friedlichen Erlebnissen, mit freiem Atmen, mit Freude und damit, dass sich, wenn in deinem Leben etwas nicht stimmt, das auch in deinem Körper zeigt. Du kreuzt jede Aussage von 0 (nie) bis 5 (immer) an, der Mittelwert des Bereichs liegt also zwischen 0 und 5.
 
 [magyarázat] Die Frage ist hier nicht, ob du viel fühlst, sondern ob du die Signale des Körpers auch als Gefühl lesen kannst. Bei manchen zeigt sich ein Gefühl zuerst im Kopf, bei anderen zuerst in der Brust oder im Magen.
 
@@ -15,7 +15,7 @@ title: Emotionale Bewusstheit (MAIA-2)
 
 ## Was die Skala misst und was nicht {d}
 
-Die fünf Items blicken in eine Richtung: ob du eine körperliche Veränderung auch als emotionale Veränderung erkennst. Drei Aussagen beziehen sich auf unangenehme oder intensive Situationen (Wut, „etwas stimmt nicht“), zwei auf gute Zustände (Frieden, Freude, freies Atmen). Der Bereich erfasst also nicht nur belastende Signale. Es gibt keine umgepolten Items: Ein höherer Mittelwert bedeutet immer mehr körperlich-emotionale Verbindung.
+Die fünf Items blicken in eine Richtung: ob du eine körperliche Veränderung auch als emotionale Veränderung erkennst. Die fünf Aussagen lauten: wie sich mein Körper verändert, wenn ich wütend bin; wenn in meinem Leben etwas nicht stimmt, spüre ich es im Körper; mein Körper fühlt sich nach einem friedlichen Erlebnis anders an; mein Atem wird frei und leicht, wenn es mir gut geht; wie sich mein Körper verändert, wenn ich glücklich bin. Zwei Aussagen beziehen sich auf unangenehme oder angespannte Situationen (Wut, „etwas stimmt nicht“), drei auf gute Zustände (Frieden, freies Atmen, Freude). Der Bereich erfasst also nicht nur belastende Signale. Es gibt keine umgepolten Items: Ein höherer Mittelwert bedeutet immer mehr körperlich-emotionale Verbindung.
 
 Das ist Selbstbeschreibung, kein Test. Nach der Studie mit 80 Personen von Garfinkel und Kollegen (2015) sind die genaue Wahrnehmung des Herzschlags, die Selbsteinschätzung dazu und die Beurteilung, wie gut beide übereinstimmen, drei getrennte Dimensionen, die sich nur teilweise überdecken. Die Zahl, die du hier erhältst, zeigt also, wie sehr du glaubst, Körper und Gefühle zu verbinden, nicht, wie gut das objektiv gelingt.
 
@@ -33,7 +33,7 @@ Der Vorgang besteht aus vier Schritten: Ein Ereignis löst eine körperliche Ver
 
 [kutatás] Nach zwei Experimenten von Shah und Kollegen (2016) hing eine schwache Herzschlagwahrnehmung mit Alexithymie (Schwierigkeit, Gefühle zu erkennen) zusammen, nicht mit Autismus, wenn man die Alexithymie berücksichtigte.
 
-[magyarázat] Emotionale Bewusstheit ist also nicht einfach „Empfindlichkeit“, sondern Übersetzung: Aus der Botschaft des Körpers müssen Worte werden. Wenn die Übersetzung stockt, ist das Signal da, es hat nur keinen Namen.
+[modell] Emotionale Bewusstheit ist also nicht einfach „Empfindlichkeit“, sondern Übersetzung: Aus der Botschaft des Körpers müssen Worte werden. Wenn die Übersetzung stockt, ist das Signal da, es hat nur keinen Namen.
 
 ## Woher es kommen kann {d}
 
@@ -43,7 +43,7 @@ Warum die Verbindung bei dir so ist, wie sie ist, können fünf Items nicht sage
 
 [modell] Ein anderer ist die Richtung der Aufmerksamkeit: Wer von Kindheit an auf Leistung, Bewegung oder die Bedürfnisse anderer achtete, bekam weniger Übung mit den inneren Signalen.
 
-[magyarázat] Der dritte sind Temperament und körperliche Veranlagung: Wer stark fühlt, lernt die Verbindung leichter, wer aber innere Signale schwer wahrnimmt, braucht dafür mehr bewusstes Üben. Auch eine weitere Erfahrung, etwa eine lange Krankheit, Sport oder Meditation, kann das Verhältnis verändern.
+[modell] Der dritte sind Temperament und körperliche Veranlagung: Wer stark fühlt, lernt die Verbindung leichter, wer aber innere Signale schwer wahrnimmt, braucht dafür mehr bewusstes Üben. Auch eine weitere Erfahrung, etwa eine lange Krankheit, Sport oder Meditation, kann das Verhältnis verändern.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -100,6 +100,8 @@ Am häufigsten rufen es Konflikt, Warten, Bewertung oder eine unerwartete gute N
 **Emotionale Bewusstheit und ängstliche Körperempfindlichkeit.** Wer sich wegen Körpersignalen beunruhigend sorgt, unterscheidet sich im MAIA-2-Bereich „Nicht-Sorgen“, nicht hier.
 
 **Genauigkeit und Selbsteinschätzung.** Die Leistung der Herzschlagwahrnehmung und die Selbsteinschätzung sind getrennte Dimensionen (Garfinkel et al., 2015).
+
+**Emotionale Bewusstheit, Wahrnehmen und Körpervertrauen zusammen.** [modell] Die drei Bereiche (maia2.noticing, maia2.trusting und dieser) ergeben zusammen ein differenzierteres Bild. Hohes Wahrnehmen und geringes Körpervertrauen: Du bemerkst viele Signale, empfindest sie aber als verdächtig oder bedrohlich, was erschöpfend sein kann. Hohes Wahrnehmen und hohe emotionale Bewusstheit: Aus den Signalen werden oft Gefühlswörter. Geringes Wahrnehmen und hohe emotionale Bewusstheit: Du bemerkst Signale seltener, verknüpfst sie aber leicht mit deiner Lebenssituation, wenn du es tust. Geringes Körpervertrauen und geringe emotionale Bewusstheit: Das Signal bleibt ohne Verbindung. [kutatás] In den Daten von Dunne und Kollegen (2021) war das Körpervertrauen der Bereich, dessen Zusammenhang mit der Schwere depressiver Symptome nach Korrektur für multiple Vergleiche bestehen blieb; das sind Querschnittsdaten und zeigen keine Ursache. Wenn eine anhaltende gedrückte Stimmung dazukommt, lohnt sich das Gespräch mit einer Fachperson.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
