@@ -99,7 +99,7 @@ export function createSettings(ctx){
        li.append(`${c.id} piszkozat: eltérő válasz a(z) ${c.clash.join(', ')}. tételnél. ${sum}. A csak az egyik oldalon szereplő válaszok mindenképp megmaradnak; csak a vitás tételekről döntesz. ${c.auto?'Javasolt: '+(c.auto==='file'?'a fájlé':'a helyi')+' (módosítható). ':''}`)
        const t=ctx.tests?.[c.id],all=document.createElement('select')
        all.setAttribute('aria-label',c.id+' piszkozat: minden vitás tétel')
-       for(const [v,x] of [['','Minden vitás tételnél: — válassz —'],['local','Minden vitás tételnél a helyit'],['file','Minden vitás tételnél a fájlét']]){const o=document.createElement('option');o.value=v;o.textContent=x;all.append(o)}
+       for(const [v,x] of [['','Mind a vitásnál: — válassz —'],['local','Mind a vitásnál a helyi'],['file','Mind a vitásnál a fájlbeli']]){const o=document.createElement('option');o.value=v;o.textContent=x;all.append(o)}
        const dl=document.createElement('ul'),sels=[]
        for(const q of c.clash){
         const row=document.createElement('li'),sel=document.createElement('select')
