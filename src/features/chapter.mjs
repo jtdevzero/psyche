@@ -3,6 +3,7 @@ import {chapterIndex} from '../generated/chapters.mjs'
 import {sources8,sourcesCheckedOn} from '../core/sources.mjs'
 import {LAYERS,words,readMinutes} from '../core/text.mjs'
 import {sectionGroup,splitExercises} from './reader.mjs'
+import {figureHtml} from '../ui/figures.mjs'
 // A fejezetek szövege kérdőívenként külön modulban van (src/generated/ch-<kérdőív>.mjs), és csak megnyitáskor töltődik be.
 // A jegyzék (chapterIndex) könnyű, ebből tudjuk, hogy van-e fejezet. A szöveghez előbb `await loadChapter(slug)` kell.
 // Az önálló PSYCHE.html a magyar szövegeket előre beregisztrálja a chapterPacks-be, ott nincs dinamikus import.
@@ -69,6 +70,7 @@ function blockMd(b){
  if(b.k==='ul')return '<ul>'+b.items.map(i=>'<li>'+inlineMd(i)+'</li>').join('')+'</ul>'
  if(b.k==='ol')return '<ol>'+b.items.map(i=>'<li>'+inlineMd(i)+'</li>').join('')+'</ol>'
  // párbeszéd: váltakozó oldalú buborékok (a sorok sorrendje az elhangzás sorrendje)
+ if(b.k==='fig')return figureHtml(b)
  if(b.k==='q')return '<blockquote class="dlg10">'+b.lines.map((l,i)=>'<p class="bub10 bub10-'+(i%2?'b':'a')+'">'+inlineMd(l)+'</p>').join('')+'</blockquote>'
  const label=b.layer&&LAYERS[b.layer]?'<small class="layer10" data-layer="'+escMd(b.layer)+'"><span class="ly10-ic" aria-hidden="true">'+(LAYER_ICON[b.layer]||'')+'</span>'+escMd(LAYERS[b.layer])+'</small>':''
  return '<p'+(b.layer?' class="lay10" data-layer="'+escMd(b.layer)+'"':'')+'>'+label+inlineMd(b.t)+'</p>'

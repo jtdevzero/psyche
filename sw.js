@@ -39,6 +39,7 @@ const assets=[
   "./src/core/format.mjs",
   "./src/features/tables.mjs",
   "./src/ui/charts.mjs",
+  "./src/ui/figures.mjs",
   "./src/features/report-book.mjs",
   "./src/features/settings.mjs",
   "./src/features/fragments.mjs",

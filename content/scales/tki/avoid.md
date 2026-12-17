@@ -34,7 +34,32 @@ A pontszám nem mondja meg, hogy félsz-e, hogy gyáva vagy-e, vagy hogy a vissz
 
 A modell két tengelyén az elkerülés mindkettőn alacsony: sem önérvényesítés, sem együttműködés. Nem „semmit sem teszek”, hanem aktív döntés is lehet: elhalasztom, kivárom, kiszállok.
 
+~~~ábra matrix
+cím: A Thomas–Kilmann-modell két tengelye
+leírás: Elméleti modell, nem mért érték. A kiemelt negyed az elkerülés: alacsony önérvényesítés és alacsony együttműködés. A kompromisszum a kettő között, középen áll.
+ikon: kompasz
+x: Együttműködés
+y: Önérvényesítés
+negyed: Versengés | magas önérvényesítés, alacsony együttműködés
+negyed: Együttműködés | mindkettő magas
+negyed: Elkerülés | mindkettő alacsony
+negyed: Alkalmazkodás | alacsony önérvényesítés, magas együttműködés
+kiemelés: 3
+~~~
+
 [modell] A kör így néz ki. Kiváltó helyzet: feszült témába kerülsz, vagy valaki éles hangot üt meg. A gondolat: „ennek most nincs ideje” vagy „ebből baj lesz”. Az érzés: nyugtalanság, könnyebbség a kilépéskor. A testben lehet összehúzódás, szorító gyomor, rövid légzés, majd a menekülés enyhülése, de ez egyénenként eltér. Viselkedés: témaváltás, hallgatás, kimenekülés, napirend halogatása. Következmény: rövid távon enyhül a feszültség; hosszabb távon a téma visszatér, és a kerülés megerősödik.
+
+~~~ábra flow
+cím: Az elkerülés köre
+leírás: Egy lehetséges lefutás, nem szabály; nálad másként is alakulhat.
+ikon: ajto
+lépés: Kiváltó | feszült téma vagy éles hang
+lépés: Gondolat | „ennek most nincs ideje”
+lépés: Érzés | nyugtalanság, majd könnyebbség
+lépés: Test | feszülő vállak, szorító gyomor
+lépés: Viselkedés | halasztás, kivárás, kilépés
+lépés: Következmény | a téma megoldatlan marad, újra előjön
+~~~
 
 [kutatás] Bruce és munkatársai 2024-ben 1471 amerikai felnőttnél azt találták, hogy a magasabb konfliktuskerülésű csoportok a pszichés distressz mérésén magasabb pontszámot mutattak, mint az alacsonyabbak, férfiaknál és nőknél egyaránt. A magas konfliktusmegoldás-csoport distressze alacsonyabb volt. A vizsgálat keresztmetszeti, ezért nem dönti el az irányt, és más (családi) konfliktuseszközöket használt, mint a TKI.
 

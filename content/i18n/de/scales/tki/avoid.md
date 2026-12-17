@@ -27,7 +27,32 @@ Der Wert sagt nicht, ob du Angst hast, ob du feige bist oder was hinter deinem R
 
 Auf den beiden Achsen des Modells ist Vermeidung auf beiden niedrig: weder Durchsetzung noch Kooperation. Es heißt nicht „ich tue nichts", es kann auch eine aktive Entscheidung sein: Ich verschiebe, ich warte ab, ich steige aus.
 
+~~~ábra matrix
+cím: Die zwei Achsen des Thomas-Kilmann-Modells
+leírás: Ein theoretisches Modell, kein gemessener Wert. Das hervorgehobene Feld ist die Vermeidung: geringe Durchsetzung und geringe Kooperation. Der Kompromiss liegt dazwischen, in der Mitte.
+ikon: kompasz
+x: Kooperation
+y: Durchsetzung
+negyed: Wettbewerb | hohe Durchsetzung, geringe Kooperation
+negyed: Zusammenarbeit | beides hoch
+negyed: Vermeidung | beides gering
+negyed: Anpassung | geringe Durchsetzung, hohe Kooperation
+kiemelés: 3
+~~~
+
 [modell] Der Kreislauf sieht so aus. Auslöser: Du gerätst in ein angespanntes Thema, oder jemand schlägt einen scharfen Ton an. Gedanke: „Dafür ist jetzt keine Zeit" oder „Daraus wird nur Ärger". Gefühl: Unruhe, beim Ausstieg Erleichterung. Im Körper kann es Zusammenziehen, einen verkrampften Magen, kurze Atmung und dann das Nachlassen durch die Flucht geben, das ist aber von Mensch zu Mensch verschieden. Verhalten: Themenwechsel, Schweigen, Davonschleichen, Aufschieben des Tagesordnungspunkts. Folge: Kurzfristig lässt die Spannung nach; langfristig kehrt das Thema zurück, und die Vermeidung wird stärker.
+
+~~~ábra flow
+cím: Der Kreislauf der Vermeidung
+leírás: Ein möglicher Verlauf, keine Regel; bei dir kann es anders aussehen.
+ikon: ajto
+lépés: Auslöser | ein angespanntes Thema oder ein scharfer Ton
+lépés: Gedanke | „dafür ist jetzt keine Zeit“
+lépés: Gefühl | Unruhe, dann Erleichterung
+lépés: Körper | angespannte Schultern, verkrampfter Magen
+lépés: Verhalten | aufschieben, abwarten, aussteigen
+lépés: Folge | das Thema bleibt ungelöst und kehrt zurück
+~~~
 
 [kutatás] Bruce und Kollegen fanden 2024 bei 1471 erwachsenen Amerikanern, dass die Gruppen mit höherer Konfliktvermeidung bei einem Maß für psychische Belastung höhere Werte zeigten als die mit niedrigerer, bei Männern wie Frauen. In der Gruppe mit hoher Konfliktlösung war die Belastung niedriger. Die Untersuchung war eine Querschnittsstudie und entscheidet daher nicht über die Richtung; außerdem nutzte sie andere (familiäre) Konfliktinstrumente als das TKI.
 
