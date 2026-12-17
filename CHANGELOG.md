@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.84 – Fejezetenkénti minőségi audit (2026-12-17)
+
+- **Új:** `tools/quality-audit.mjs` → `audit/quality.json` és `docs/MINOSEG-AUDIT.md`: 264 soros bizonyítéktábla (szint, státusz, szószám, közös szöveg, forrás ellenőrzött/db, ábra, 15 szakasz, segítségkérő szakasz, en/de), külön az emberi lektorálás oszlopa. A CI `--check`-kel őrzi a frissességet; `tests/quality-audit-test.mjs`.
+- **Ábra nélküli 12 fejezet egyenként indokolva:** 9 szándékosan ábra nélküli (DES-II ×4, PHQ-9, AUDIT ×4: krízisblokkos nézetek közelében a tulajdonos szabálya szerint nincs ábra); 3 ábra-jelölt, még nem készült el (`ysq.fa`, `nsss.PA`, `mspss.total`).
+- **Lektorálási sor:** en/de anyanyelvi átnézés (0/264), a forrás-állításegyezés szúrópróbája emberi lektorral, az ábra-jelöltek.
+- **Nem állítjuk:** a forrásellenőrzés nem bizonyítja, hogy a hivatkozott kutatás minden állítást alátámaszt.
+
 ## 10.83 – „Kész” státusz mind a 264 fejezetnek (2026-12-17)
 
 - **Státusz:** a tulajdonos jóváhagyta a „kész” státuszt, és közölte, hogy a magyar szövegek jogi és szakmai átnézése megtörtént, szakpszichológus végezte, a 21 új „Mikor érdemes segítséget kérni?” szakaszt is beleértve. A `content/tiers.json` és mind a 264 fejezet frontmatterje: `status: kész`, `review: szakpszichológus`. Ez a tulajdonos közlése; a repóban lektori dokumentum nincs, a jogi átnézés a státuszsémában nem szerepel.
