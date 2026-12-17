@@ -24,17 +24,19 @@ updated: 2026-12-15
 
 A kérdőív hat állításból áll, mindegyiknél hét fokon jelölöd, mennyire értesz egyet: 1 az „egyáltalán nem értek egyet”, 7 a „teljesen egyetértek”. Négy állítás pozitív irányú (például „sok mindenért lehetek hálás az életemben”, „sokféle embernek vagyok hálás”), kettő fordított (a „nem sok mindent látok, amiért hálás lehetnék” és a „hosszú idő telhet el, mire hálát érzek”). A fordított tételeknél a pontozás megfordul, így mind a hat ugyanabba az irányba mutat, és az összeg 6 és 42 között alakul.
 
-Az eszköz McCullough, Emmons és Tsang 2002-es, négy vizsgálatból álló munkájából származik. A szerzők szerint az önbeszámoló és a megfigyelői értékelés egyaránt kapcsolódott a pozitív érzelmekhez és a jóllét mutatóihoz, a segítő viselkedéshez és a vallásossághoz, negatívan pedig az irigységhez és az anyagiasságú beállítódáshoz. Ezek a kapcsolatok az extraverzió, a neuroticizmus és az együttműködés kiszűrése után is megmaradtak. A hat tételes változat egydimenziós; Cousin és munkatársai 298, szívbetegség kockázatának kitett afroamerikai felnőtt mintáján az elfogadható belső megbízhatóságot (alfa 0,73) és az egyfaktoros szerkezetet is megerősítették, a hála pozitív érzelemmel és szellemi jóléttel, negatívan a lehangoltsággal járt együtt.
+Az eszköz McCullough, Emmons és Tsang 2002-es, négy vizsgálatból álló munkájából származik. A szerzők szerint az önbeszámoló és a megfigyelői értékelés egyaránt kapcsolódott a pozitív érzelmekhez és a jóllét mutatóihoz, a segítő viselkedéshez és a vallásossághoz, negatívan pedig az irigységhez és az anyagiasságú beállítódáshoz. Ezek a kapcsolatok az extraverzió, a neuroticizmus és az együttműködés kiszűrése után is megmaradtak. A hat tételes változat egydimenziós; Cousin és munkatársai 298, szívbetegség kockázatának kitett afroamerikai felnőtt mintáján az elfogadható belső megbízhatóságot (alfa 0,73) és az egyfaktoros szerkezetet is megerősítették, a hála pozitív érzelemmel és spirituális jóléttel, negatívan a depressziós tünetekkel járt együtt.
 
-A skála nem mér konkrét hálát, hanem hosszabb távú hajlandóságot. Nem mutatja meg, hogy mi iránt vagy hálás, és azt sem, hogy ez őszinte vagy kötelességből fakadó-e. Nem helyettesíti a jóllét, a lehangoltság vagy a kapcsolatok vizsgálatát. A hat tétel kevés ahhoz, hogy árnyalt képet adjon. A kérdőív helyi fordítás, a magyar változat validációját nem találtam. Az oldal leírása egy amerikai felnőtt minta eloszlására hivatkozik (35 vagy kevesebb az alsó negyed, 39 fölött a felső fél); ez a szám forrásból nem ellenőrzött, ezért tájékozódásnak tekintsd, nem mércének.
+[modell] A hála szokásos leírásában az számít, hogy milyen gyakran, mennyire erősen és hány dologra terjed ki. Ez a platform olvasata szerint a hat tétel ezeket más-más oldalról érinti: a hosszú lista (2.) a terjedelmet, a „sokféle embernek” (4.) a személyek körét, a „lassan jön a hála” fordított tétel (6.) a gyakoriságot és a küszöböt, a „nem sok mindent látok” fordított tétel (3.) pedig a figyelem szűkülését. Ez a besorolás nem a szerzőké, a tételekből egyetlen összeg lesz, részpontszám nem.
+
+A skála nem mér konkrét hálát, hanem hosszabb távú hajlandóságot. Nem mutatja meg, hogy mi iránt vagy hálás, és azt sem, hogy ez őszinte vagy kötelességből fakadó-e. Nem helyettesíti a jóllét, a lehangoltság vagy a kapcsolatok vizsgálatát. A hat tétel kevés ahhoz, hogy árnyalt képet adjon. A kérdőív helyi fordítás, a magyar változat validációja nem ismert. Az oldal leírása egy amerikai felnőtt minta eloszlására hivatkozik (35 vagy kevesebb az alsó negyed, 39 fölött a felső fél); ez a szám forrásból nem ellenőrzött, ezért tájékozódásnak tekintsd, nem mércének.
 
 ## Hogyan működik {d}
 
 [modell] A hála két mozzanatból áll: észreveszed, hogy valami jót kaptál, és elismered, hogy ez nem teljesen magától értetődő. Az első a figyelem dolga, a második az értékelésé. Ha a figyelem a hiányra, a határidőre vagy a következő feladatra szűkül, a hála kevésbé jelenik meg.
 
-Egy tipikus kör így működik. Ha észreveszed, hogy valaki segített, jobban érzed magad, és hajlamosabb vagy viszonozni. A viszonzás erősíti a kapcsolatot, a kapcsolat pedig még több észrevehető jót hoz. A fordított kör hasonlóan működik: a hiány hangsúlyozása elhúz a másiktól, ami kevesebb jót hoz, és a „nincs mit megköszönnöm” érzés megerősödik.
+[modell] Egy lehetséges kör így működik. Ha észreveszed, hogy valaki segített, jobban érzed magad, és hajlamosabb vagy viszonozni. A viszonzás erősíti a kapcsolatot, a kapcsolat pedig még több észrevehető jót hoz. A fordított kör hasonlóan működik: a hiány hangsúlyozása elhúz a másiktól, ami kevesebb jót hoz, és a „nincs mit megköszönnöm” érzés megerősödik.
 
-[kutatás] Emmons és McCullough három kísérletében a résztvevők véletlenszerűen kerültek a „hála-lista”, a „bosszúság-lista” vagy egy semleges csoportba; a hála-csoportokban több területen javult a jóllét, és a pozitív érzelemre gyakorolt hatás volt a legstabilabb. Wood és munkatársai áttekintése szerint a hála szorosan összefügg a jólléttel, bárhogyan határozzák is meg, a hála növelésére szolgáló egyszerű gyakorlatokat pedig ígéretesnek, de még korlátozottan kipróbáltnak tartják. Davis és munkatársai metaanalízise szerint a hálagyakorlatok a mérésnélküli kontrollhoz képest kis hatást mutattak a jóllétre (d = 0,31), az aktív összehasonlításhoz képest viszont a hatás kicsi volt (d = 0,17), és egy másik pszichológiai beavatkozáshoz mérve nem volt különbség.
+[kutatás] Emmons és McCullough három vizsgálatából az első kettőben a résztvevők véletlenszerűen kerültek a bosszúságok, a hála-lista vagy egy semleges (illetve társas összehasonlító) csoportba, a harmadikban neuromuszkuláris betegséggel élők hála- vagy kontrollcsoportba; a hála-csoportokban a jóllét több, de nem minden mutatón javult, és a pozitív érzelemre gyakorolt hatás tűnt a legerősebbnek (Emmons és McCullough, 2003). Wood és munkatársai áttekintése szerint a hála szorosan összefügg a jólléttel, bárhogyan határozzák is meg, a hála növelésére szolgáló egyszerű gyakorlatokat pedig ígéretesnek, de még korlátozottan kipróbáltnak tartják. Davis és munkatársai metaanalízise szerint a hálagyakorlatok a csak mérést kapó kontrollhoz képest kis hatást mutattak a pszichológiai jóllétre (d = 0,31, de a bizonytalansági sáv széles: 0,04–0,58), egy másik tevékenységhez képest még kisebbet (d = 0,17), egy lélektanilag aktív összehasonlításhoz mérve pedig nem volt különbség.
 
 [magyarázat] Ez azt jelzi, hogy a hálagyakorlat hasznos lehet, de nem csodaszer: többnyire annyit ad, mint más, jól megválasztott lelki gyakorlat. A hála akkor működik, ha őszinte, és nem kényszer.
 
@@ -42,7 +44,7 @@ Egy tipikus kör így működik. Ha észreveszed, hogy valaki segített, jobban 
 
 A te hálahajlandóságodnak az okát egy hat tételes kérdőívből nem lehet megtudni. Többféle útvonal szóba jöhet, akár egyszerre is.
 
-[modell] Az első a temperamentum és a személyiség: aki érzelmileg nyitottabb és társasabb, könnyebben észleli, mi az, amit kapott. A második a tanulás: ha otthon rendszeres volt a köszönet és a visszajelzés, ez beépülhet, de ha a gesztusok ritkák voltak, vagy mindig kötelezettséggel jártak, a hála nehezebb lehet. A harmadik a kapcsolati tapasztalat: mennyire volt biztonságos elfogadni valamit. A negyedik az élethelyzet: tartós terhelés, kimerültség, betegség vagy veszteség mellett kevesebb figyelem jut az észrevételre. Az ötödik a kultúra és a nyelv: nálunk a „köszönöm” és a „hálás vagyok” más súllyal bír, mint máshol.
+[modell] Az első a temperamentum és a személyiség: előfordulhat, hogy aki társasabb és érzelmileg nyitottabb, az könnyebben észreveszi, mit kapott, de ezt a tételsor nem méri. A második a tanulás: ha otthon rendszeres volt a köszönet és a visszajelzés, ez beépülhet, de ha a gesztusok ritkák voltak, vagy mindig kötelezettséggel jártak, a hála nehezebb lehet. A harmadik a kapcsolati tapasztalat: mennyire volt biztonságos elfogadni valamit. A negyedik az élethelyzet: tartós terhelés, kimerültség, betegség vagy veszteség mellett kevesebb figyelem jut az észrevételre. Az ötödik a kultúra és a nyelv: a „köszönöm” és a „hálás vagyok” szavaknak más-más súlya lehet különböző közösségekben, de erről ez a lap nem tud adatot adni.
 
 [kutatás] McCullough és munkatársai szerint a hála az extraverzió, a neuroticizmus és az együttműködés hatásának kiszűrése után is kapcsolódott a jólléthez, tehát nem egyszerűen a személyiség mellékterméke.
 
@@ -74,7 +76,7 @@ A „hálásnak kellene lennem, de nem érzem” mondat különösen fontos: a h
 
 A hála gyakran háttérbe szorul hajsza, kimerültség, veszteség, vita vagy összehasonlítás idején. Ünnepek, nehéz időszakok vége, vagy egy váratlan segítség ezzel szemben előhozhatják.
 
-[modell] A sématerápia három válaszmódja a hálában is megjelenik.
+[modell] Lehetséges olvasat: a sématerápia három megküzdési módja (behódolás, elkerülés, túlkompenzálás) a hálával kapcsolatban is felismerhető lehet. Ez az oldal saját értelmezése, a hálára nem vizsgálták.
 
 **Behódolás.** Elfogadod, hogy „nekem nincs mit megköszönnöm”, és nem keresed. A hiányra irányuló figyelem megerősíti a hitet.
 
@@ -94,11 +96,13 @@ A fenntartó kör rendszerint a „semmi sem elég” és az „ezt mindenki meg
 
 **Munka.** A kollégák elismerése és a visszajelzés a munkahelyi légkör egyik alapja. A kiégés időszakában ez nehezebb.
 
-**Egészség és nehéz időszak.** Betegség vagy veszteség idején a hála nem tagadja a fájdalmat. Lehet egyszerre bánat és hála is, és ha nem megy, az rendben van.
+**Vallásosság és közösség.** McCullough és mtsai (2002) a hálás beállítódást a vallásossággal és a spiritualitással is összefüggésben találták. Ha számodra a hit vagy a közösség fontos, a hála ott természetes nyelvet kaphat; ha nem, ez nem hiányosság.
+
+**Egészség és nehéz időszak.** Betegség vagy veszteség idején a hála nem tagadja a fájdalmat. Lehet egyszerre bánat és hála is, és ha nem megy, az rendben van. Gyászban különösen: ha mások „légy hálás, hogy…” mondattal próbálnak vigasztalni, az lehet bántó; a hála ilyenkor sem kötelező, és nem helyettesíti a gyászt. Ha a gyász hetek óta teljesen megbénít, érdemes segítséget kérni.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki gyakran él át hálát, az többnyire észreveszi a jót a mindennapokban, és kapcsolatokban is jobban tud kapni és adni. A hála mellett a figyelem és a jelenlét is erősödik.
+*Erősségek.* Aki gyakran él át hálát, az többnyire észreveszi a jót a mindennapokban, és kapcsolatokban is jobban tud kapni és adni. Ez a skálából nem derül ki, csak lehetséges kísérő.
 
 *Vakfoltok.* A skála önbeszámoló, és társas megfelelésre hajlamos: aki úgy gondolja, hogy „illik hálásnak lenni”, magasabbra pontozhat. A második vakfolt, hogy a magas hála eltakarhat jogos elégedetlenséget: aki mindig hálás, nehezebben mond nemet vagy kér többet. A harmadik, hogy az alacsony érték nem hálátlanság: gyakran kimerültséget vagy fájdalmat tükröz.
 
@@ -118,11 +122,11 @@ A fenntartó kör rendszerint a „semmi sem elég” és az „ezt mindenki meg
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávok (35 vagy kevesebb, 36–38, 39 vagy több) az oldal tájékozódási segédletei; az oldal szerint egy amerikai felnőtt minta eloszlásán alapulnak. A szám forrásból nem ellenőrzött, magyar mintán nem próbálták ki, klinikai határérték nincs mögötte.
+A sávok (35 vagy kevesebb, 36–38, 39 vagy több) az oldal tájékozódási segédletei; az oldal szerint egy amerikai felnőtt minta eloszlásán alapulnak, vagyis azt mutatják, hol állsz ahhoz a mintához képest. A szám forrásból nem ellenőrzött, magyar mintán nem próbálták ki, klinikai határérték nincs mögötte. Egy 6–42 közötti összegnél a 35 pont is átlagosan 5,8 a 7-ből, tehát erős egyetértés.
 
-**Ritkábban megélt hála (6–35).** A hat állítás többségét kevésbé érzed igaznak. Ez gyakran terhelt időszakot jelez, és nem jellemhibát. Érdemes megnézni, mi viszi a figyelmedet máshová.
+**Az amerikai mintához képest ritkábban megélt hála (6–35).** A mintán belül az alsó negyedbe esel, de ez nem azt jelenti, hogy keveset érzel: 35 pont is magas egyetértés. Ha az érték mégis alacsony, az gyakran terhelt időszakot jelez, és nem jellemhibát. Érdemes megnézni, mi viszi a figyelmedet máshová.
 
-**Közepes (36–38).** A hála időnként jelen van, időnként háttérbe szorul. Ez a leggyakoribb tartomány, és jó alap a finomhangoláshoz.
+**Közepes (36–38).** Az amerikai mintán belül az alsó fél felső vége. A hála időnként jelen van, időnként háttérbe szorul, és ez jó alap a finomhangoláshoz.
 
 **Erős (39–42).** A hála gyakori. Ez erősség, de nem kötelező célpont: ha a magas érték mögött megfelelési kényszer áll, érdemes ezt is megnézni.
 
@@ -241,4 +245,4 @@ Ha hetek óta levertség, örömtelenség, kilátástalanság vagy magány nyoma
 
 [kutatás] Források: a kérdőív eredete és kapcsolatai (McCullough 2002), a hálaműveletek kísérleti vizsgálata (Emmons 2003), az áttekintés és az elmélet (Wood 2010), a metaanalízis (Davis 2016), a GQ-6 pszichometriája egy különleges mintán (Cousin 2020). Mind csoportszintű.
 
-A hivatkozott munkák nagy része egyetemista, angol nyelvű, amerikai mintán készült, és többnyire egy időpontban mér összefüggést. Davis és munkatársai szerint a hálagyakorlatok hatása kicsi, és az aktív kontrollhoz képest nem mindig különbözik. A kérdőív helyi fordítás: magyar validációját nem találtam, a sávok tájékozódási keretek, az amerikai mintára hivatkozó szám forrásból nem ellenőrzött. Szakember nem lektorálta. A pontszám nem diagnózis, nem ítélet és nem jóslat.
+A hivatkozott munkák nagy része egyetemista, angol nyelvű, amerikai mintán készült, és többnyire egy időpontban mér összefüggést. Davis és munkatársai szerint a hálagyakorlatok hatása kicsi, és az aktív kontrollhoz képest nem mindig különbözik. A kérdőív helyi fordítás: magyar validációja nem ismert, a sávok tájékozódási keretek, az amerikai mintára hivatkozó szám forrásból nem ellenőrzött. Szakmai lektorálás nem történt. A pontszám nem diagnózis, nem ítélet és nem jóslat.

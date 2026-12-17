@@ -15,9 +15,11 @@ title: Agape (self-sacrificing love style)
 
 On the Agape scale you rate four sentences from one to five, and their average is your score. None of the items is reversed: a higher value indicates that the thought "you first, me later" lives more strongly in you. You can think of your current partner, your most recent relationship, or the kind you would like to have.
 
-[kutatás] The items come from a shortened version of the Love Attitudes Scale; a development in Taiwan involving 460 people arrived at a similar structure (Huang, 1999).
+[kutatás] The items come from a shortened version of the Love Attitudes Scale: the short forms by Hendrick, Hendrick and Dicke have three or four items per subscale, and an eighteen-item short form developed independently in Taiwan with 460 university students arrived at a similar structure (Huang, 1999).
 
 [magyarázat] So it is a known instrument abroad, but I know of no Hungarian validation; this text is not a verified translation, and it comes without a reference value.
+
+[modell] The scale distinguishes six love styles: Eros (passionate attraction), Ludus (playful, free of commitments), Storge (grown from friendship, calm), Pragma (practical, looking for a suitable partner), Mania (possessive, anxious reassurance-seeking) and Agape (giving, caring). None is "better", and the mix of the profile says more than a single score: it is worth reading the Agape value alongside Eros and Mania, because the same high number gets a different meaning depending on whether strong attraction, anxiety or calm friendship stands beside it.
 
 The score does not tell you whether you give in a healthy or a self-harming way: that depends on whether the other person reciprocates and how well you live with this. It does not measure generosity toward friends or children, it does not diagnose dependence or self-abandonment, and it does not claim that sacrifice is "better" love. The bands (3, 4) are local groupings, not published values.
 
@@ -27,7 +29,7 @@ In a relationship with an Agape emphasis, joy often comes from giving: from the 
 
 One possible cycle: the other's need arises, you do something, they are grateful or relieved, you feel good, and next time you step in even faster. The cycle is good as long as it is mutual and you receive too. If, however, your own needs stay unspoken for months, gratitude is gradually replaced by tiredness, resentment or emptiness.
 
-[kutatás] When Hammock and Richardson analyzed the stages of a relationship, Agape stood out most in maintenance, together with commitment and fidelity; at dissolution it was associated with painful feelings (Hammock and Richardson, 2011).
+[kutatás] When Hammock and Richardson analysed the stages of a relationship, Agape (together with Mania) was most apparent during maintenance, in connection with indicators of involvement and loyalty; at the dissolution of the relationship, Agape, Mania and Eros were all associated with negative emotions (Hammock and Richardson, 2011).
 
 [magyarázat] That is, the devoted style can give a lot within a relationship, and can lose a lot at the end. This is cross-sectional, correlational data; we do not know the causes.
 
@@ -93,11 +95,11 @@ Behind Agape there can be a need for closeness, acceptance and worth: you may ho
 
 ## Low, medium and high score {d}
 
-We set the three bands ourselves; they are not published thresholds; the number is the average of four answers.
+The three bands are local divisions, not published cut-offs, and there are no norm data behind them; the number is the average of four answers, and the bands only help with sorting.
 
-**Low band (below 3).** You do not regularly put your partner's joy before your own. This can indicate equality, but also that the relationship fulfills you less.
+**Low band (below 3).** You do not regularly put your partner's joy before your own. This can indicate equality; the single number does not show why it is so.
 
-**Medium (3–4).** You are willing to give, but not at any price. Most people feel well here: sacrifice and your own needs are in balance.
+**Medium (from 3 to under 4).** You are willing to give, but not at any price. There are no norm data, so it cannot be claimed that this is the "good" or the most common band; it only shows that giving is not your only guiding principle.
 
 **High and very high (above 4).** Giving is almost your basic experience. That is not a problem in itself; what is worth looking at is what you pay for it, and whether you speak up when you get tired.
 
@@ -133,6 +135,8 @@ Tamás's girlfriend has been going through a depressive period for a long time. 
 
 Tamás gives himself back two hours a week and visits a support group.
 
+Caring for a sick partner is a real burden: whoever helps also has a right to their own limits, rest and support. Your partner's recovery is not helped by your exhaustion, so asking for help yourself is not selfish but a condition of sustaining the care. If the cared-for partner's condition worsens, or you yourself feel low, besides the family doctor and a psychologist, a family support service can also help.
+
 [kérdés] Where does the line lie between helping and using yourself up?
 
 ### Szilvia, 29, baker
@@ -146,9 +150,9 @@ Szilvia's partner is often in a bad mood and sometimes speaks to her in a humili
 > "I don't know what to do."
 > "Talk to a professional. I'll go with you if you'd like."
 
-Szilvia calls 116-123 (Hungary), then asks for an appointment with a family support service.
+Szilvia calls 116-123, then asks a family support service for an appointment. She does not have to decide that same day what to do about the relationship; but she can pay attention to her safety and tell a trusted person what is happening.
 
-[kérdés] Who is the person you would tell that you are not sure the relationship is good for you?
+[kérdés] Whom would you tell if you did not feel safe in the relationship?
 
 **What do the three stories show together?** For Gyöngyi the theme was the unspoken need, for Tamás exhaustion, for Szilvia tolerating being hurt. Agape is a value when the other sees you too. If "anything" means being humiliated, the boundaries must be protected.
 

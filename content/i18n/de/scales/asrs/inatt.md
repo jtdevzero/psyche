@@ -17,15 +17,17 @@ Diese Skala ist kein eigenes, veröffentlichtes Messinstrument. Die Plattform or
 
 [kutatás] Die achtzehn Fragen wurden für die WHO entwickelt, und der aus sechs Fragen bestehende Screening-Teil erwies sich in einer Gemeindestichprobe von 154 Personen als der beste: Die Sensitivität der Sechser-Version lag bei 68,7 %, die Spezifität bei 99,5 %, die der vollen Summe aus achtzehn Items bei 56,3 % und 98,3 % (Kessler et al., 2005). In einer US-amerikanischen Stichprobe einer Krankenversicherung lag die Retest-Reliabilität des Sechser-Screenings zwischen 0,58 und 0,77, und die AUC betrug 0,90 (Kessler et al., 2007). Beides bezieht sich auf das englische Original und auf das Sechser-Screening, nicht auf diese Summe aus neun Items.
 
-Unsere Übersetzung haben wir nicht validiert, und für diese Subskala gibt es keinen veröffentlichten Grenzwert. Was du bekommst, ist eine beschreibende Summe dafür, wie häufig Aufmerksamkeits- und Organisationsschwierigkeiten bei dir sind. Sie zeigt nicht, ob das seit der Kindheit besteht, was es verursacht und in welchem Lebensbereich es Probleme macht. Auch nicht, ob es sich um ADHS handelt.
+Unsere Übersetzung wurde nicht validiert, und für diese Unterskala gibt es keinen veröffentlichten Grenzwert. Was du erhältst, ist eine beschreibende Summe darüber, wie häufig bei dir Aufmerksamkeits- und Organisationsschwierigkeiten auftreten. Ein wichtiger Unterschied: Die ersten vier Items des Sechser-Screeners (Teil A des ASRS) betreffen die Aufmerksamkeit und gehören auch zu deinen neun Items (1–4), doch das Screener-Ergebnis, das sie liefern, bedeutet etwas anderes als diese Summe.
+
+Was sie bedeutet: wie häufig Aufmerksamkeits- und Organisationsschwierigkeiten in den letzten sechs Monaten waren, in einer einzigen Summe, als Ausgangspunkt für ein Gespräch. Was sie nicht bedeutet: Sie ist nicht das Ergebnis des Sechser-Screeners (das liefert die eigene Zusammenfassung des Fragebogens), sie zeigt nicht, ob die Schwierigkeit seit der Kindheit besteht, und sie ist kein ADHS-Hinweis.
 
 ## Wie es funktioniert {d}
 
-Aufmerksamkeitsschwierigkeiten sehen selten so aus, dass du nicht aufpassen könntest. Typischer ist, dass sich deine Aufmerksamkeit an augenblickliche Reize oder interessantere Gedanken heftet, während weniger interessante, aber wichtige Aufgaben untergehen. Der schwierige Teil einer Aufgabe gelingt leicht; Abschließen, Aufräumen und der Umgang mit Erinnerungen gehen aus.
+[modell] Bei vielen sieht eine Aufmerksamkeitsschwierigkeit nicht so aus, dass sie nicht aufpassen könnten. Eher bleibt die Aufmerksamkeit an augenblicklichen Reizen oder interessanteren Gedanken hängen, während weniger interessante, aber wichtige Aufgaben untergehen. Es kann vorkommen, dass du den schwierigen Teil einer Aufgabe schaffst, das Abschließen, Aufräumen und der Umgang mit Erinnerungen aber liegen bleiben.
 
 [modell] Nach Barkleys Theorie ist die gemeinsame Wurzel der Schwierigkeiten eine Schwäche der Verhaltenshemmung, und darauf baut das schwächere Funktionieren von Arbeitsgedächtnis, emotional-motivationaler Selbstregulation und innerer Sprache auf (Barkley, 1997). Das Arbeitsgedächtnis bedeutet, die Aufgabe „im Kopf zu halten“, deshalb lassen sich der vergessene Termin und der abgebrochene Schritt aus demselben Mechanismus verstehen.
 
-[magyarázat] Das ist eine Theorie, die laut Forschung vielversprechend ist, bei der der Autor selbst aber darauf hinweist, dass weitere Untersuchungen nötig sind. Sie ist kein Beweis dafür, dass bei dir genau das abläuft.
+[magyarázat] Das ist eine Theorie: Der Autor selbst nennt sie nur vielversprechend und betont, dass für ihre Vorhersagen weit mehr Forschung nötig ist (Barkley, 1997). Sie ist umstritten und nicht jede Studie stützt sie, daher ist sie kein Beleg dafür, dass bei dir genau das abläuft.
 
 ## Woher es kommen kann {d}
 
@@ -33,7 +35,11 @@ Woher deine Aufmerksamkeitsschwierigkeit kommt, kann diese Seite nicht entscheid
 
 [kutatás] Laut Expertenkonsens beginnt ADHS oft in der Kindheit, kann auch im Erwachsenenalter fortbestehen und wird in vielen europäischen Ländern zu wenig diagnostiziert (Kooij et al., 2019). Nach einer Übersicht über die breitere Literatur beruhen viele Aussagen zu Wesen, Verlauf und Ursachen von ADHS auf starker Evidenz (Faraone et al., 2021).
 
-[magyarázat] Ein anderer Weg ist die gegenwärtige Belastung: Schlafmangel, zu viele parallele Aufgaben, anhaltende Sorgen oder gedrückte Stimmung nehmen alle Aufmerksamkeit weg. In einer Stichprobe chinesischer Studierender ging Unaufmerksamkeit mit Depression einher (Tong et al., 2016); das sind Querschnittsdaten und sie sagen nicht, was was verursacht. Eine dritte Möglichkeit ist ein medizinischer Hintergrund (z. B. eine Schilddrüsen- oder Schlafstörung), den ein Arzt ausschließen kann. Ein Fragebogen entscheidet nicht, welcher Weg zutrifft.
+[magyarázat] Ein weiterer Weg ist die aktuelle Belastung: Schlafmangel, zu viele parallele Aufgaben, anhaltende Sorgen oder gedrückte Stimmung lenken alle von der Aufmerksamkeit ab.
+
+[kutatás] In einer Stichprobe von 1870 Studierenden in Shanghai, mit dem ASRS v1.1, ging Unaufmerksamkeit mit einem höheren Depressionsrisiko einher (Tong et al., 2016); das sind Querschnittsdaten und sie sagen nicht, was was verursacht.
+
+[magyarázat] Eine dritte Möglichkeit ist ein medizinischer Hintergrund (z. B. eine Schilddrüsen- oder Schlafstörung), den ein Arzt ausschließen kann. Ein Fragebogen entscheidet nicht, welcher Weg zutrifft.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -58,7 +64,7 @@ Ausgelöst wird es vor allem durch lange, eintönige Arbeit, Behördengänge und
 
 ## Stärken und blinde Flecken
 
-Bei einem hohen Wert sind häufige Stärken der schnelle Themenwechsel, Begeisterung und flexibles Denken in neuen Situationen. Der blinde Fleck ist, dass dir wegen des fehlenden Systems schon die kleinsten Aufgaben zu groß erscheinen und dass du dasselbe Scheitern oft deinem Charakter zuschreibst, nicht den Umständen. Die Stärke eines niedrigen Wertes ist verlässliche, stetige Arbeit; sein blinder Fleck kann sein, dass du dasselbe auch von weniger organisierten Menschen erwartest.
+[magyarázat] Bei einem hohen Wert ist es möglich, dass schnelles Themenwechseln, Begeisterung und flexible Anpassung an neue Situationen deine Stärken sind; das ist nicht ADHS-spezifisch und trifft nicht auf alle zu. Der blinde Fleck ist, dass ohne ein System schon die kleinsten Aufgaben zu groß wirken und dass du dasselbe Scheitern oft deinem Charakter statt den Umständen zuschreibst. Die Stärke eines niedrigen Werts ist verlässliche, gleichmäßige Arbeit; sein blinder Fleck kann sein, dass du dasselbe von weniger organisierten Menschen erwartest.
 
 ## Abgrenzungen
 
@@ -87,7 +93,7 @@ Barnabás hastet seit drei Jahren jedes Monatsende auf dieselbe Weise herum, wei
 
 Beim Lesen von Studien schweift Szilvia innerhalb von Minuten ab, im Labor versinkt sie aber stundenlang. „Wenn es mich interessiert, geht es“, sagt sie. Wegen Geldsorgen hat sie in den letzten Monaten wenig geschlafen.
 
-[modell] Schwankende Aufmerksamkeit ist nicht gleich ein Defizit: Bei Schlafmangel wäre das bei jedem das Muster.
+[magyarázat] Schwankende Aufmerksamkeit ist nicht gleich ein Defizit: Bei Schlafmangel lässt die Aufmerksamkeit bei vielen nach, und dann kann auch das Ergebnis des Fragebogens höher ausfallen.
 
 > „Vielleicht sollte ich erst meinen Schlaf in Ordnung bringen?“
 > „Vielleicht. Wenn es danach nicht besser wird, frage ich den Arzt.“

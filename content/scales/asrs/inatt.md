@@ -22,29 +22,35 @@ updated: 2026-12-15
 
 Ez a skála nem külön, publikált mérőeszköz. Az ASRS v1.1 kérdéseit a platform két csoportba rendezi: az egyikben azok a tételek vannak, amelyek a figyelem fenntartásáról, a szervezésről és az emlékezésről szólnak. A felületen ezek az 1., 2., 3., 4., 7., 8., 9., 10. és 11. kérdés. Fordított tétel nincs, minden válasz ugyanabba az irányba számít.
 
-[kutatás] A tizennyolc kérdést a WHO számára fejlesztették, és a hat kérdésből álló szűrőrész bizonyult a legjobbnak egy 154 fős közösségi mintán: a hatos változat érzékenysége 68,7%, fajlagossága 99,5% volt, a teljes tizennyolc tételes összegé 56,3% és 98,3% (Kessler és mtsai, 2005). Egy amerikai egészségbiztosítói mintán a hatos szűrő újrafelvételi megbízhatósága 0,58–0,77 között mozgott, és az AUC 0,90 volt (Kessler és mtsai, 2007). Mindkettő az angol eredetire vonatkozik, és a hatos szűrőre, nem erre a kilenc tételes összegre.
+[kutatás] A tizennyolc kérdést a WHO számára fejlesztették. Egy 154 fős amerikai mintán (az országos komorbiditási felmérés korábbi résztvevői, köztük a gyerekkori ADHD-t jelzők túlreprezentálásával) a hat kérdésből álló szűrőrész jobban egyezett a vak klinikai besorolással, mint a teljes tizennyolc tétel: érzékenysége 68,7%, fajlagossága 99,5% volt, a tizennyolc tételes összegé 56,3% és 98,3% (Kessler és mtsai, 2005). Egy amerikai egészségbiztosítói, 668 fős mintán a hatos szűrő újrafelvételi megbízhatósága 0,58–0,77 között mozgott, a négykategóriás változat AUC-ja pedig 0,90 volt (Kessler és mtsai, 2007). A számok az angol eredeti hatos szűrőjére vonatkoznak, nem erre a kilenc tételes összegre.
 
-A mi fordításunkat nem validáltuk, és ennek az alskálának nincs publikált határértéke. Amit kapsz, az egy leíró összeg arról, mennyire gyakori nálad a figyelmi és szervezési nehézség. Nem mutatja meg, hogy ez gyerekkor óta fennáll-e, mi okozza, és az életed mely területén okoz gondot. Azt sem, hogy ADHD-ról van-e szó.
+A mi fordításunkat nem validáltuk, és ennek az alskálának nincs publikált határértéke. Amit kapsz, az egy leíró összeg arról, mennyire gyakori nálad a figyelmi és szervezési nehézség. Fontos különbség: a hatos szűrő (az ASRS A része) első négy tétele figyelmi, és ezek a te kilenc tételed között is ott vannak (1–4.), de az általuk adott szűrőeredmény mást jelent, mint ez az összeg.
+
+Mit jelent: az elmúlt hat hónap figyelmi és szervezési nehézségének gyakoriságát egyetlen összegben, beszélgetési kiindulópontként. Mit nem jelent: nem a hatos szűrő eredménye (azt a kérdőív saját összegzése adja), nem mutatja meg, hogy a nehézség gyerekkor óta fennáll-e, és nem ADHD-jelzés.
 
 ## Hogyan működik {d}
 
-A figyelmi nehézség ritkán úgy néz ki, hogy nem tudsz odafigyelni. Inkább az a jellemző, hogy a figyelmed pillanatnyi ingerekhez vagy érdekesebb gondolatokhoz kötődik, a kevésbé érdekes, de fontos feladatok pedig lecsúsznak. A feladat nehéz része könnyen megvan, a lezárás, a rendberakás és az emlékeztetők kezelése elfogy.
+[modell] A figyelmi nehézség sokaknál nem úgy néz ki, hogy nem tudnak odafigyelni. Inkább az fordul elő, hogy a figyelem pillanatnyi ingerekhez vagy érdekesebb gondolatokhoz kötődik, a kevésbé érdekes, de fontos feladatok pedig lecsúsznak. Előfordul, hogy a feladat nehéz részével elboldogulsz, a lezárás, a rendberakás és az emlékeztetők kezelése viszont elmarad.
 
 [modell] Barkley elmélete szerint a nehézségek közös gyökere a viselkedéses gátlás gyengesége, és erre épül a munkamemória, az érzelmi-motivációs önszabályozás és a belső beszéd gyengébb működése (Barkley, 1997). A munkamemória a feladat „fejben tartása”, ezért az elfelejtett időpont és a félbehagyott lépés ugyanabból a mechanizmusból érthető.
 
-[magyarázat] Ez egy elmélet, amely a kutatás szerint ígéretes, de a szerző maga is jelzi, hogy további vizsgálat kell hozzá. Nem bizonyíték arra, hogy nálad pont ez zajlik.
+[magyarázat] Ez egy elmélet: maga a szerző is csak ígéretesnek nevezi, és hangsúlyozza, hogy sokkal több kutatás kell a jóslataihoz (Barkley, 1997). Vitatott és nem minden kutatás támasztja alá, ezért nem bizonyíték arra, hogy nálad pont ez zajlik.
 
 ## Honnan alakulhat ki {d}
 
 Hogy a te figyelmi nehézséged honnan ered, azt ez a lap nem tudja eldönteni; az alábbi útvonalak egyszerre is igazak lehetnek.
 
-[kutatás] A szakértői konszenzus szerint az ADHD gyakran gyerekkorban kezdődik, tartós lehet felnőttkorban is, és számos európai országban alul van diagnosztizálva (Kooij és mtsai, 2019). A tágabb szakirodalom áttekintése szerint számos állítás erős bizonyítékon alapul az ADHD természetéről, lefolyásáról és okairól (Faraone és mtsai, 2021).
+[kutatás] A szakértői konszenzus szerint az ADHD gyakran gyerekkorban kezdődik, tartós lehet felnőttkorban is, és számos európai országban alul van diagnosztizálva (Kooij és mtsai, 2019). A tágabb szakirodalom áttekintése szerint számos állítás erős bizonyítékon alapul az ADHD természetéről, lefolyásáról és okairól (Faraone és mtsai, 2021). Ezek között a konszenzusos állítások között az öröklődés és az idegfejlődési háttér is szerepel; ez azt jelenti, hogy a figyelmi nehézség egy része a rokonoknál is gyakoribb lehet, de nem azt, hogy nálad ez a magyarázat. [magyarázat] Ha a családban többeknek hasonló volt a működésük, ez egy szempont lehet a szakember felé, de nem döntő.
 
-[magyarázat] Másik útvonal a mostani terhelés: kialvatlanság, túl sok párhuzamos feladat, tartós aggódás vagy lehangoltság mind elvisznek a figyelemből. Egy kínai egyetemista mintán a figyelmetlenség a depresszióval járt együtt (Tong és mtsai, 2016); ez keresztmetszeti adat, nem mondja meg, melyik okozza a másikat. Harmadik lehetőség az orvosi háttér (pl. pajzsmirigy- vagy alvászavar), amelyet orvos tud kizárni. Egy kérdőív nem dönti el, melyik útvonal érvényes.
+[magyarázat] Másik útvonal a mostani terhelés: kialvatlanság, túl sok párhuzamos feladat, tartós aggódás vagy lehangoltság mind elvisznek a figyelemből.
+
+[kutatás] Egy shanghaji, 1870 fős egyetemista mintán, az ASRS v1.1-et használva, a figyelmetlenség a depresszió magasabb kockázatával járt együtt (Tong és mtsai, 2016); ez keresztmetszeti adat, nem mondja meg, melyik okozza a másikat.
+
+[magyarázat] Harmadik lehetőség az orvosi háttér (pl. pajzsmirigy- vagy alvászavar), amelyet orvos tud kizárni. Egy kérdőív nem dönti el, melyik útvonal érvényes.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A háttérben gyakran a megbízhatóság és a kompetencia szükséglete áll: szeretnéd, hogy számíthassanak rád, és te is számíthass magadra. A konfliktus az, hogy közben ugyanaz a figyelem, amelyik a kedvenc témáidban kitűnő, a unalmas teendőknél cserben hagy, és ezt sokszor a „lustaság” vádjaként hallod, akár magadtól is.
+A háttérben gyakran a megbízhatóság és a kompetencia szükséglete áll: szeretnéd, hogy számíthassanak rád, és te is számíthass magadra. A konfliktus az, hogy közben ugyanaz a figyelem, amelyik a kedvenc témáidban kitűnő, az unalmas teendőknél cserben hagy, és ezt sokszor a „lustaság” vádjaként hallod, akár magadtól is.
 
 ## Tipikus automatikus gondolatok
 
@@ -65,7 +71,7 @@ Leginkább hosszú, egyhangú munka, sok apró lépésből álló ügyintézés,
 
 ## Erősségek és vakfoltok
 
-A magas érték mellett gyakori erősség a gyors témaváltás, a lelkesedés és a rugalmas gondolkodás új helyzetekben. A vakfolt, hogy a rendszer hiánya miatt a legkisebb teendők is túl nagynak látszanak, és hogy ugyanezt a kudarcot sokszor a jellemedhez kötöd, nem a körülményekhez. Az alacsony érték erőssége a megbízható, folyamatos munka; vakfoltja lehet, hogy a kevésbé szervezett embertől is ugyanezt várod.
+[magyarázat] A magas érték mellett előfordulhat, hogy a gyors témaváltás, a lelkesedés és az új helyzetekhez való rugalmas alkalmazkodás erősséged; ez nem ADHD-s sajátosság, és nem is mindenkire igaz. A vakfolt, hogy a rendszer hiánya miatt a legkisebb teendők is túl nagynak látszanak, és hogy ugyanezt a kudarcot sokszor a jellemedhez kötöd, nem a körülményekhez. Az alacsony érték erőssége a megbízható, folyamatos munka; vakfoltja lehet, hogy a kevésbé szervezett embertől is ugyanezt várod.
 
 ## Megkülönböztetés
 
@@ -90,11 +96,11 @@ Barnabás három éve minden hónap végén ugyanúgy kapkod, mert a számlák e
 
 [példa] Barnabás egy közös felületre teszi az összes határidőt, és a főnökével megbeszéli, hogy hetente öt percig átnézik. Nem a jelleme változik, a rendszer lesz külső.
 
-### Szilvia, 27 éves, egyetemi doktorandusz
+### Dóra, 27 éves, egyetemi doktorandusz
 
-Szilvia a tanulmányok olvasásánál percek alatt elkalandozik, de a laborban órákig elmerül. „Ha érdekel, megy” – mondja. Anyagi gondjai miatt az utóbbi hónapokban keveset alszik.
+Dóra a tanulmányok olvasásánál percek alatt elkalandozik, de a laborban órákig elmerül. „Ha érdekel, megy” – mondja. Anyagi gondjai miatt az utóbbi hónapokban keveset alszik.
 
-[modell] A figyelem ingadozása nem egyenlő a hiánnyal: kialvatlanság mellett bárkinél ez lenne a minta.
+[magyarázat] A figyelem ingadozása nem egyenlő a hiánnyal: kialvatlanság mellett sokaknál romlik a figyelem, és ilyenkor a kérdőív eredménye is magasabb lehet.
 
 > „Lehet, hogy előbb az alvást kellene rendbe tenni?”
 > „Lehet. Ha utána sem javul, akkor megkérdezem az orvost.”
@@ -139,10 +145,10 @@ Mindegyik gyakorlat kicsi; ha valamelyik inkább szégyent, mint segítséget ke
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a figyelmi nehézségek hónapok óta rontják a munkádat, tanulmányaidat vagy kapcsolataidat, és már gyerekkorodban is hasonlót tapasztaltál, érdemes pszichiáterhez vagy klinikai szakpszichológushoz fordulni részletes kivizsgálásra. Ha lehangoltság, kilátástalanság vagy önsértésre utaló gondolat jelentkezik, ne várj: a 116-123-as Lelki Elsősegély-vonalon beszélgethetsz valakivel, közvetlen veszély esetén pedig hívd a 112-t.
+Ha a figyelmi nehézségek hónapok óta rontják a munkádat, tanulmányaidat vagy kapcsolataidat, és már gyerekkorodban is hasonlót tapasztaltál, érdemes pszichiáterhez vagy klinikai szakpszichológushoz fordulni részletes kivizsgálásra. Vidd magaddal, ami segít a gyerekkori kép felidézésében: bizonyítványokat, tanítói megjegyzéseket, és néhány példát arra, hogyan működsz most munkában és otthon. Ha lehangoltság, kilátástalanság vagy önsértésre utaló gondolat jelentkezik, ne várj: a 116-123-as Lelki Elsősegély-vonalon beszélgethetsz valakivel, közvetlen veszély esetén pedig hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az ASRS szűrőt Kessler és mtsai (2005) mutatták be, a hatos szűrő további validálása Kessler és mtsai (2007) munkája; egy svéd lakossági mintán a hatos változat egydimenziósnak bizonyult, és a figyelmi tételek jól különítettek (Lundin és mtsai, 2019). A felnőttkori ADHD klinikai képéhez, diagnózisához és kezeléséhez az európai szakértői konszenzus (Kooij és mtsai, 2019) és a nemzetközi konszenzus (Faraone és mtsai, 2021) nyújt keretet. Az elméleti modellt Barkley (1997) adta. Az önkontroll hosszú távú következményeit Moffitt és mtsai (2011) követéses vizsgálata mutatta meg gyerekkori mérésből.
+[kutatás] Az ASRS szűrőt Kessler és mtsai (2005) mutatták be, a hatos szűrő további validálása Kessler és mtsai (2007) munkája; egy svéd lakossági mintán a hatos változat egydimenziósnak bizonyult, és a figyelmi tételek jól különítettek (Lundin és mtsai, 2019). A felnőttkori ADHD klinikai képéhez, diagnózisához és kezeléséhez az európai szakértői konszenzus (Kooij és mtsai, 2019) és a nemzetközi konszenzus (Faraone és mtsai, 2021) nyújt keretet. Az elméleti modellt Barkley (1997) adta. Az önkontroll hosszú távú következményeit Moffitt és mtsai (2011) követéses vizsgálata mutatta meg gyerekkori mérésből; ez nem ADHD-vizsgálat, csak annyit jelez, hogy a gyerekkori önkontroll és a későbbi élet összefügg. Egy tizenhárom vizsgálatot összegző metaanalízis szerint a diagnosztizált felnőtt ADHD-ban az érzelemszabályozási nehézségek az egészséges kontrollnál magasabbak (Beheshti és mtsai, 2020).
 
 Hiányzik még a fordítás validálása, a hazai normaadat, a kilenc tétel önálló küszöbe és a szakmai átnézés. A szám egy pillanatkép: mögötte nem látszik, mi okozza a nehézséget.

@@ -2,6 +2,18 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (06. csomag)
+
+Kilenc fejezet szakmai átolvasás utáni javítása: `asrs.inatt`, `ders.strat`, `gq6.total`, `las.agape`, `nsss.total`, `pvq.ho_SE`, `smi.detached`, `uwes.VI`, `ysq.as`.
+
+- Források és számok újraellenőrizve a PubMed-összefoglalók alapján (Kessler 2005/2007, Tong, Pilkington, Gerber, Lobbestael és mások); a nem ellenőrizhető állítások (pl. magyarországi segélyvonalak száma, Kulikowski 2017, a `mode` és `schema` webes források) nincsenek számként a szövegben, vagy jelezve vannak.
+- Sávhatárok a műszerfájlokhoz igazítva (LAS, UWES, YSQ). Pontozás nem változott; a PVQ −0,5/+0,5 határa a platform saját beosztása, forrás nélkül nem módosítottuk.
+- Bővítés: új esetek (nsss, pvq, uwes), egy új szakasz (smi: „Mikor érdemes segítséget kérni?”), krízis- és segítségkérési keretek 116-123 / 112 számmal, módszerleírás nélkül.
+- Mért szószám (összes / közös szöveg aránya): smi 3458 / 7,4%, nsss 2420 / 8,4%, las 2170 / 7,0%, pvq 2123 / 6,7%, ders 3530 / 8,2%, asrs 1747 / 8,6%, uwes 2306 / 7,8%, gq6 2432 / 8,7%, ysq 3405 / 9,3%.
+- Az en/de fordítások szerkezete a magyarhoz igazítva: 18 fájl újraépítve, a változatlan blokkok régi fordításával és 77 új blokk fordításával. 84 blokk fordítása csak részben egyezik a megváltozott magyar szöveggel, ezeket nyelvi átnézésre érdemes jelölni.
+- Vizuális javaslatok (31 db) nincsenek megvalósítva.
+- Ellenőrzések: `build-index`, `content-audit`, `content-trend`, `stamp-sw` `--check` zöld; `check`, `partial`, `analysis`, `backup`, `v4`, `content-lint`, `content-audit`, `consistency`, `perf-budget`, `translation-completeness`, `i18n-check --strict`, `verify-sources`, `i18n`, `crisis`, `therapist`, `ysq-extra`, `result-board`, `backup-large` zöld.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

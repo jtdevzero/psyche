@@ -19,13 +19,15 @@ Der Fragebogen besteht aus sechs Aussagen, bei jeder markierst du auf sieben Stu
 
 Das Instrument stammt aus der Arbeit von McCullough, Emmons und Tsang von 2002, die aus vier Studien besteht. Nach Angabe der Autoren hingen sowohl Selbstauskunft als auch Fremdeinschätzung mit positiven Emotionen und Wohlbefindensmaßen, mit hilfreichem Verhalten und mit Religiosität zusammen, negativ mit Neid und einer materialistischen Haltung. Diese Zusammenhänge blieben auch nach Herausrechnen von Extraversion, Neurotizismus und Verträglichkeit bestehen. Die Version mit sechs Aussagen ist eindimensional; an einer Stichprobe von 298 afroamerikanischen Erwachsenen mit Herzerkrankungsrisiko bestätigten Cousin und Kollegen auch die akzeptable interne Zuverlässigkeit (Alpha 0,73) und die einfaktorielle Struktur, und Dankbarkeit ging mit positiven Emotionen und spirituellem Wohlbefinden einher, negativ mit gedrückter Stimmung.
 
+[modell] In der üblichen Beschreibung von Dankbarkeit zählt, wie oft, wie intensiv und auf wie viele Dinge sie sich erstreckt. Nach dem Verständnis dieser Plattform berühren die sechs Items diese Seiten unterschiedlich: die lange Liste (2.) die Spannweite, „viele Arten von Menschen“ (4.) den Personenkreis, das umgepolte Item „es kann lange dauern, bis ich Dankbarkeit empfinde“ (6.) Häufigkeit und Schwelle, das umgepolte Item „ich sehe nicht viel, wofür ich dankbar sein könnte“ (3.) die Einengung der Aufmerksamkeit. Diese Einordnung stammt nicht von den Autoren; aus den Items ergibt sich nur eine Summe, keine Teilwerte.
+
 Die Skala misst keine konkrete Dankbarkeit, sondern eine längerfristige Bereitschaft. Sie zeigt nicht, wofür du dankbar bist, und auch nicht, ob das aufrichtig ist oder aus Pflichtgefühl kommt. Sie ersetzt nicht die Untersuchung von Wohlbefinden, gedrückter Stimmung oder Beziehungen. Sechs Aussagen sind zu wenig für ein differenziertes Bild. Der Fragebogen ist eine lokale Übersetzung; eine Validierung der ungarischen Fassung habe ich nicht gefunden. Die Beschreibung der Seite verweist auf die Verteilung einer amerikanischen Erwachsenenstichprobe (35 oder weniger ist das untere Viertel, über 39 die obere Hälfte); diese Zahl ist quellenmäßig nicht überprüft, betrachte sie also als Orientierung, nicht als Maßstab.
 
 ## Wie es funktioniert {d}
 
 [modell] Dankbarkeit besteht aus zwei Momenten: Du bemerkst, dass du etwas Gutes bekommen hast, und du erkennst an, dass das nicht ganz selbstverständlich ist. Das erste ist Sache der Aufmerksamkeit, das zweite der Bewertung. Wenn sich die Aufmerksamkeit auf das Fehlende, auf die Frist oder auf die nächste Aufgabe verengt, tritt Dankbarkeit weniger in Erscheinung.
 
-Ein typischer Kreislauf funktioniert so. Wenn du bemerkst, dass jemand geholfen hat, fühlst du dich besser und bist eher bereit, etwas zurückzugeben. Das Zurückgeben stärkt die Beziehung, und die Beziehung bringt noch mehr bemerkbares Gutes. Der umgekehrte Kreislauf funktioniert ähnlich: Das Betonen des Mangels entfernt dich vom anderen, was weniger Gutes bringt, und das Gefühl „Ich habe nichts, wofür ich danken könnte“ wird stärker.
+[modell] Ein möglicher Kreislauf funktioniert so: Wenn du bemerkst, dass jemand geholfen hat, fühlst du dich besser und bist eher bereit, etwas zurückzugeben. Das Erwidern stärkt die Beziehung, und die Beziehung bringt noch mehr Gutes, das du wahrnehmen kannst. Der umgekehrte Kreislauf funktioniert ähnlich: Das Betonen des Mangels entfernt dich vom anderen, was weniger Gutes bringt, und das Gefühl „ich habe nichts, wofür ich danken müsste“ verstärkt sich.
 
 [kutatás] In drei Experimenten von Emmons und McCullough wurden die Teilnehmenden zufällig einer „Dankbarkeitsliste“, einer „Ärgerliste“ oder einer neutralen Gruppe zugeteilt; in den Dankbarkeitsgruppen verbesserte sich das Wohlbefinden in mehreren Bereichen, und die Wirkung auf positive Emotionen war am stabilsten. Nach dem Überblick von Wood und Kollegen hängt Dankbarkeit eng mit dem Wohlbefinden zusammen, wie auch immer sie definiert wird, und einfache Übungen zur Steigerung der Dankbarkeit gelten als vielversprechend, aber noch begrenzt erprobt. Nach der Metaanalyse von Davis und Kollegen zeigten Dankbarkeitsübungen im Vergleich zu einer Kontrolle ohne Behandlung eine kleine Wirkung auf das Wohlbefinden (d = 0,31), im Vergleich zu einer aktiven Vergleichsbedingung war die Wirkung klein (d = 0,17), und im Vergleich zu einer anderen psychologischen Intervention gab es keinen Unterschied.
 
@@ -67,7 +69,7 @@ Der Satz „Ich sollte dankbar sein, aber ich spüre es nicht“ ist besonders w
 
 Dankbarkeit tritt oft in Zeiten von Hetze, Erschöpfung, Verlust, Streit oder Vergleich in den Hintergrund. Feiertage, das Ende schwerer Zeiten oder unerwartete Hilfe können sie dagegen hervorbringen.
 
-[modell] Die drei Bewältigungsmodi der Schematherapie zeigen sich auch bei der Dankbarkeit.
+[modell] Eine mögliche Lesart: Die drei Bewältigungsmodi der Schematherapie (Erdulden, Vermeidung, Überkompensation) könnten auch im Zusammenhang mit Dankbarkeit erkennbar sein. Das ist die eigene Deutung dieser Seite; für Dankbarkeit wurde es nicht untersucht.
 
 **Unterwerfung.** Du akzeptierst, dass „ich nichts habe, wofür ich danken könnte“, und suchst es nicht. Die auf den Mangel gerichtete Aufmerksamkeit verstärkt den Glauben.
 
@@ -87,7 +89,9 @@ Der aufrechterhaltende Kreislauf ist meist die Verbindung von „nichts ist genu
 
 **Arbeit.** Die Anerkennung von Kolleginnen und Kollegen und Rückmeldung sind eine der Grundlagen des Arbeitsklimas. In einer Zeit des Ausbrennens ist das schwerer.
 
-**Gesundheit und schwere Zeiten.** Bei Krankheit oder Verlust leugnet Dankbarkeit den Schmerz nicht. Trauer und Dankbarkeit können gleichzeitig da sein, und wenn es nicht geht, ist das in Ordnung.
+**Religiosität und Gemeinschaft.** McCullough et al. (2002) fanden die dankbare Grundhaltung auch im Zusammenhang mit Religiosität und Spiritualität. Wenn dir Glaube oder Gemeinschaft wichtig sind, kann Dankbarkeit dort eine natürliche Sprache finden; wenn nicht, ist das kein Mangel.
+
+**Gesundheit und schwierige Zeiten.** Bei Krankheit oder Verlust leugnet Dankbarkeit den Schmerz nicht. Trauer und Dankbarkeit können gleichzeitig da sein, und wenn es nicht gelingt, ist das in Ordnung. Besonders in der Trauer: Wenn andere dich mit „sei dankbar, dass …“ trösten wollen, kann das verletzen; Dankbarkeit ist auch dann nicht Pflicht und ersetzt das Trauern nicht. Wenn dich die Trauer seit Wochen völlig lähmt, lohnt es sich, Hilfe zu suchen.
 
 ## Stärken und blinde Flecken
 
@@ -113,7 +117,7 @@ Der aufrechterhaltende Kreislauf ist meist die Verbindung von „nichts ist genu
 
 Die Bereiche (35 oder weniger, 36–38, 39 oder mehr) sind Orientierungshilfen der Seite; laut der Seite beruhen sie auf der Verteilung einer amerikanischen Erwachsenenstichprobe. Die Zahl ist quellenmäßig nicht überprüft, an einer ungarischen Stichprobe wurde sie nicht erprobt, einen klinischen Grenzwert gibt es dahinter nicht.
 
-**Seltener erlebte Dankbarkeit (6–35).** Die Mehrheit der sechs Aussagen empfindest du als weniger zutreffend. Das zeigt oft eine belastete Zeit an und keinen Charakterfehler. Es lohnt sich zu schauen, was deine Aufmerksamkeit anderswohin lenkt.
+**Im Vergleich zur US-Stichprobe seltener erlebte Dankbarkeit (6–35).** Innerhalb der Stichprobe liegst du im unteren Viertel, aber das heißt nicht, dass du wenig empfindest: Auch 35 Punkte sind hohe Zustimmung. Wenn der Wert dennoch niedrig ist, deutet er oft auf eine belastete Zeit hin und nicht auf einen Charakterfehler. Es lohnt sich zu schauen, was deine Aufmerksamkeit woandershin zieht.
 
 **Mittel (36–38).** Dankbarkeit ist manchmal da, manchmal tritt sie in den Hintergrund. Das ist der häufigste Bereich und eine gute Grundlage für die Feinabstimmung.
 

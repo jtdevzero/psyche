@@ -15,7 +15,7 @@ title: Sexual satisfaction (NSSS total score)
 
 ## What the scale measures, and what it does not {d}
 
-The questionnaire consists of twenty items with a five-point answer: 1 is "very dissatisfied", 5 is "very satisfied". The items divide into two groups of ten: one half is about your own inner experience (for example the intensity of my arousal, the quality of my orgasms, how my body functions, my emotional opening up), the other half concerns the partner and the shared activity (for example my partner's initiating, variety, frequency, the balance of giving and receiving). If you currently have no partner, you can only fill in the first ten items, and in that case the total score cannot be calculated, only the subscale about your own experience. The subscales are covered in separate chapters; here the sum is the topic.
+The questionnaire has twenty items with five-point answers: 1 is "very dissatisfied", 5 is "very satisfied". The items fall into two groups of ten. The first ten concern your own experience: the intensity of arousal, the quality and frequency of orgasms, letting go, concentration, how my body functions, my emotional openness and my mood afterwards; two items (how I respond sexually to my partner and the pleasure I give my partner) are also tied to the partner, so without a partner you can answer them thinking of your current or most recent partner. The second ten concern the partner and the shared activity: the quality of the partner's orgasms, their letting go, creativity, availability and initiative, the variety and frequency of my sexual activities, the balance between what I give and receive, the partner's emotional openness, the partner's capacity for orgasm. In the app, the total is calculated only if you answered all twenty items; if only the first ten are done, you get only the subscale about your own experience. The subscales have their own chapters; here the total is the subject.
 
 Štulhofer and colleagues developed it on seven independent samples with more than two thousand Croatian and American participants (aged 18–55). They started from five theoretical areas (feelings, attention, exchange, emotional closeness, activity), and the analysis finally showed two factors: a self-centered part and a partner- and activity-centered part. Reliability was satisfactory in every sample, and one-month stability is acceptable. According to the authors, it can be useful regardless of gender, orientation and relationship status. In the 425-person comparison by Mark and colleagues, the short version (NSSS-S) received the strongest support as a two-dimensional measure.
 
@@ -83,7 +83,7 @@ The maintaining cycles are silence, guessing and explaining the other's behavior
 
 **Health.** Bodily health, pain, medications and hormonal changes affect the experience. If the change is recent, it is worth discussing with a doctor.
 
-**Work and family.** Exhaustion and lack of time are perhaps the most common, less conspicuous factor.
+**Work and family.** Exhaustion and lack of time often play a role, although the questionnaire does not show how much in your case.
 
 ## Strengths and blind spots
 
@@ -174,6 +174,19 @@ Ilona writes down in a notebook what she considers important.
 What do we see here? Satisfaction is not only about the partner, but about what you want.
 
 [kérdés] What three things would you write down that matter to you in closeness?
+
+### Lilla, 38, editor
+
+Lilla and her partner live in two cities and meet at weekends. Lilla's desire is strong before the meetings, her partner's more on weekday evenings. Her score is medium, and the partner side is lower than her own. "I don't know which of us is the 'normal' one," she says.
+
+[példa] For Lilla and her partner it is not a fault but a different rhythm, and the rarer time together that distance brings. There is no "right" level of desire, and they do not have to end up in the same place.
+
+> "When do you feel closest to me?"
+> "When we're not in a hurry. At weekends, but sometimes during a long evening phone call too."
+
+The conversation did not become a rule, only the recognition that closeness has room on weekday evenings too, without pressure.
+
+[kérdés] How do you talk about it when you long for each other's closeness at a different pace?
 
 **Summary.** Réka dared to talk about presence, Gábor about closeness, Ilona about her own desires. All three said something that had not been said until then.
 

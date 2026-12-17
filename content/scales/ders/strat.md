@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Mindhárom állítás jóslat arról, mi lesz, ha feldúlt vagy: „sokáig így leszek”, „a végén nagyon levert leszek”, „csak dagonyázni tudok benne”. Technikákról nem érdeklődik. Azt méri, mennyire látod reménytelennek az ilyen pillanatot, és mennyire hiszed úgy, hogy amit te teszel, az úgysem segít.
+Két állítás jóslat arról, mi lesz, ha feldúlt vagy („sokáig így maradok”, „a végén nagyon levert leszek”), egy pedig ítélet a lehetőségeidről („csak dagonyázni tudok benne”). Technikákról nem érdeklődik. Azt méri, mennyire látod reménytelennek az ilyen pillanatot, és mennyire hiszed úgy, hogy amit te teszel, az úgysem segít.
 
-Ez a fejezet a rövid forma hat területe közül kettő. A tizennyolc tétel területenként hármat tartalmaz. A felületen futó magyar változat helyi fordítás, nyelvi ellenőrzés és normaadat nélkül. A rövid formák pszichometriai vizsgálata (például Hallion és mtsai, 2018 treatment-seeking felnőtteken; Gouveia és mtsai, 2022 portugál mintán) nem ennek a változatnak szól. A DERS szerkezetét sem tekinti mindenki lezártnak: Raimondi és mtsai (2024) metaanalízise a hatfaktoros, 32 tételes változatot találta a legjobban illeszkedőnek. A három tételből kapott összeg tehát nem megbízható mérés, inkább beszélgetésindító.
+Ez a fejezet a rövid forma hat területe közül egyről szól. A tizennyolc tétel területenként hármat tartalmaz; a másik öt terület az érzelmek el nem fogadása, a célvezérelt viselkedés nehézsége, az impulzuskontroll, a tudatosság és az érzelmi tisztázottság. Ez a három tétel a teljes pontszám egyhatodát adja, ezért önmagában nem a teljes érzelemszabályozásról szól. Érdemes külön megnézned a három választ: ha az egyik kiugrik (például a „csak dagonyázni tudok benne”), a hited valószínűleg arra az egy gondolatra épül, nem mindháromra. A felületen futó magyar változat helyi fordítás, nyelvi ellenőrzés és normaadat nélkül. A rövid formák pszichometriai vizsgálata (például Hallion és mtsai, 2018 treatment-seeking felnőtteken; Gouveia és mtsai, 2022 portugál mintán) nem ennek a változatnak szól. A DERS szerkezetét sem tekinti mindenki lezártnak: Raimondi és mtsai (2024) metaanalízise a hatfaktoros, 32 tételes változatot találta a legjobban illeszkedőnek a teljes DERS szerkezetére. A három tételből kapott összeg tehát nem megbízható mérés, inkább beszélgetésindító.
 
 A terület arra sem ad választ, hogy a hited megáll-e: valóban nincs-e eszközöd, vagy csak annak látszik. A józan belátást (például hogy a gyász nem „megoldandó feladat”) nem választja el a reménytelenségtől. Depressziós vagy szorongásos tünetekről sem rajzol pontos képet, diagnózist pedig nem ad. Mivel három tételből áll, egyetlen válasz egy teljes ponttal mozdít az összegen; apró különbségekből ne olvass ki sokat.
 
@@ -32,9 +32,9 @@ A sávok közti vonalat (7 és 8, illetve 10 és 11 között) nem vizsgálat hú
 
 ## Hogyan működik {d}
 
-A kör a jóslattal kezdődik. Amikor feldúlt vagy, a figyelmed szűkül, és a jelen érzés mintha kitöltené az egész jövőt. A „most rossz” gyorsan „mindig rossz lesz”-szé alakul. Ez a hit aztán befolyásolja, mit próbálsz meg. Ha biztosra veszed, hogy nem múlik el, miért is kezdenél bármibe? A döntés nem tudatos, inkább elmarad a lépés: nem hívod fel a barátodat, nem indulsz el sétálni, nem kezdesz neki a feladatnak.
+A kör a jóslattal kezdődik. Amikor feldúlt vagy, a figyelmed szűkül, és a jelen érzés mintha kitöltené az egész jövőt. A „most rossz” gyorsan „mindig rossz lesz”-szé alakul. Ez a hit aztán befolyásolja, mit próbálsz meg. Ha biztosra veszed, hogy nem múlik el, miért is kezdenél bármibe? Gyakran nem tudatos döntés ez, hanem elmarad a lépés.
 
-A következő szakasz a beszűkülés. A leggyakoribb, ismerős válaszok a rágódás (újra és újra átgondolod, mi miért van), az elkerülés (inkább elterelődsz) és a várakozás (kivárod). Közülük a rágódás az, amelyik a „dagonyázás” szóban leginkább felismerhető: a gondolat körbejár, a hangulat nem változik, közben mégis ott a benyomás, hogy dolgozol valamin.
+[modell] A következő szakasz a beszűkülés. A leggyakoribb, ismerős válaszok a rágódás (újra és újra átgondolod, mi miért van), az elkerülés (inkább elterelődsz) és a várakozás (kivárod). Közülük a rágódás az, amelyik a „dagonyázás” szóban leginkább felismerhető: a gondolat körbejár, a hangulat nem változik, közben mégis ott a benyomás, hogy dolgozol valamin.
 
 A kör harmadik eleme a visszacsatolás. Ha a feszültség ennek ellenére lecseng (és az idő legtöbbször lecsengeti), azt a körben ritkán számoljuk be, mert nem a mi „érdemünk” volt. Így a „semmi sem segít” hit a bizonyítékot kiszűri.
 
@@ -44,7 +44,7 @@ A kör harmadik eleme a visszacsatolás. Ha a feszültség ennek ellenére lecse
 
 [kutatás] Aldao és Nolen-Hoeksema 2010-es vizsgálata 252 egyetemista mintán négy kognitív stratégiát (rumináció, gondolatelfojtás, átértékelés, problémamegoldás) vett szemügyre depresszióval, szorongással és evészavari tünetekkel kapcsolatban. A rumináció és az elfojtás erősebben járt együtt a tünetekkel, mint amennyire az átértékelés és a problémamegoldás hiánya. A szerzők szerint a hátrányos stratégiák használata központibb lehet, mint a hasznosak mellőzése.
 
-[magyarázat] Ez a korreláció kicsi, hallgatói mintán született eredmény. Azt veti fel, hogy a „többet kell tanulni” elv mellett a „kevesebbet kell csinálni” is lehet hasznos cél, de egy vizsgálat ezt nem dönti el.
+[magyarázat] Ez egy hallgatói mintán, kérdőívvel mért összefüggés, nem ok-okozati bizonyíték. Azt veti fel, hogy a „többet kell tanulni” elv mellett a „kevesebbet kell csinálni” is lehet hasznos cél, de egy vizsgálat ezt nem dönti el.
 
 ## Honnan alakulhat ki {d}
 
@@ -62,7 +62,7 @@ Hogy nálad honnan erednek ezek a hitek, a kérdőívből nem látszik. Az aláb
 
 [magyarázat] Ezek az események többnyire valóban nehezek voltak, a vizsgálat azt mutatja, hogy a jóslat időtartama szokott torzulni, nem azt, hogy az érzések nem számítanak. Ezt a saját életedben is meg lehet nézni: az emlékeid jósolták-e pontosan, mennyi ideig tart egy rossz hangulat?
 
-[kutatás] A szélesebb háttér: Sloan és mtsai (2026) 188 vizsgálatot összegző metaanalízise szerint a DERS pontszámai tizenkét vizsgált zavarban mind magasabbak voltak az érintetteknél, mint a kontrolloknál (0,94–2,55 hatásméret). Hofmann és mtsai (2012) az érzelmi szabályozási zavart a hangulati és szorongásos problémák közös modelljébe helyezték.
+[kutatás] A szélesebb háttér: Sloan és mtsai (2026) 188 vizsgálatot összegző metaanalízise szerint a teljes DERS pontszámai mind a tizenkét elemzett zavarban magasabbak voltak az érintetteknél, mint a kontrolloknál (0,94–2,55 közötti Hedges-g). Hofmann és mtsai (2012) az érzelmi szabályozási zavart a hangulati és szorongásos problémák közös modelljébe helyezték.
 
 [magyarázat] Mindkettő csoportszintű állítás, a te pontszámodról semmit nem mond. A magas érték figyelmeztet, hogy érdemes a saját hiteidet megnézni, de nem jelent zavart.
 
@@ -114,17 +114,17 @@ A hit leginkább akkor lép működésbe, amikor a feszültség hirtelen jön va
 
 **Barátság.** A barátokkal való beszélgetés a legtöbb stratégia közt a legtöbb embernek hozzáférhető, ha a „nincs értelme elmondani” hit nem állja útját.
 
-**Egészség.** Alvászavar, fájdalom vagy betegség idején a tehetetlenség érzése valós tényezőkön alapul. Ilyenkor a „vagyok, aki vagyok” és az „elérhető lépések” szétválasztása a legfontosabb.
+**Egészség.** Alvászavar, fájdalom vagy betegség idején a tehetetlenség érzése valós tényezőkön alapul. Ilyenkor az segít, ha külön nézed, mi az, ami a betegség miatt tényleg nem változtatható, és mi az, amin egy kis lépéssel változtatni tudsz.
 
 ## Erősségek és vakfoltok
 
-*Magas pontszám erősségei.* Realisztikus, olykor jól kalibrált óvatosság: nem ígérsz magadnak gyors megoldást. Aki ismeri a saját sérülékenységét, gyakran korán észreveszi, hogy feszültség épül.
+*Magas pontszám erősségei.* Lehet, hogy realisztikus, óvatos vagy: nem ígérsz magadnak gyors megoldást. [magyarázat] Előfordulhat, hogy aki ismeri a saját sérülékenységét, korán észreveszi, hogy feszültség épül; ez nem minden magas pontszámú embernél igaz.
 
 *Magas pontszám vakfoltjai.* A jóslat elveszi a kedvet a próbálkozástól, így ritkán adsz esélyt arra, hogy megcáfolják. Segítséget kérni nehéz, rágódni és kerülni egyszerűbb. A kimerültség csendes, a környezet sokáig semmit sem vesz észre.
 
-*Alacsony pontszám erősségei.* Úgy hiszed, hogy a feszültség kezelhető, ezért hamarabb próbálkozol, kérsz segítséget, és kisebb a kockázata, hogy a rágódás elhatalmasodik.
+*Alacsony pontszám erősségei.* [magyarázat] Ha úgy hiszed, hogy a feszültség kezelhető, előfordulhat, hogy hamarabb próbálkozol és kérsz segítséget, így kevésbé nő el a rágódás. Ez egy lehetséges magyarázat, nem mért kapcsolat.
 
-*Alacsony pontszám vakfoltjai.* Ha a bizalmad nem alapul tapasztalaton, váratlan, tartós helyzetben (gyász, betegség) a hit gyorsan összeomolhat. Az alacsony pontszám az is lehet, hogy elhárítod a gondolatot, hogy nehéz.
+*Alacsony pontszám vakfoltjai.* Ha a bizalmad nem alapul tapasztalaton, váratlan, tartós helyzetben (gyász, betegség) a hit gyorsan összeomolhat. Az alacsony pontszám azt is jelentheti, hogy elhárítod magadtól a gondolatot, hogy nehéz.
 
 ## Megkülönböztetés
 
@@ -136,7 +136,7 @@ A hit leginkább akkor lép működésbe, amikor a feszültség hirtelen jön va
 
 **Átértékelés és elfojtás.** Gross 2002-es áttekintése szerint a két stratégia hatása különbözik: az átértékelés korábban hat, az elfojtás a külső jelekre. Ez nem jelenti, hogy az egyik mindig jobb, mint a másik.
 
-**Rugalmasság és merevség.** Bonanno és Burton (2013) szerint az „egyenletes hatékonyság tévedése” az, hogy egy stratégiát mindig jónak vagy rossznak tartunk. Szerintük fontos elem a helyzetérzékenység, a sokféle stratégia elérhetősége és a visszajelzésre való reagálás.
+**Rugalmasság és merevség.** Bonanno és Burton (2013) szerint az „egyenletes hatékonyság tévedése” az, hogy egy stratégiát mindig jónak vagy rossznak tartunk. Szerintük fontos elem a helyzetérzékenység, a sokféle stratégia elérhetősége és a visszajelzésre való reagálás. [kutatás] Sheppes és mtsai (2011) három kísérletében az emberek kis intenzitású negatív helyzetben inkább az átértékelést, nagy intenzitásúban inkább az elterelést választották. Matthews és mtsai (2021) 219 vizsgálatot áttekintve tizennyolc olyan tényezőt találtak, amely befolyásolja, hogy valaki szabályozza-e az érzelmét, és hogyan; Aldao és Nolen-Hoeksema (2013) szerint pedig az emberek egyetlen érzelmi helyzetre is spontán több stratégiával reagálnak.
 
 **Reális és torz jóslat.** Ha valóban hosszú, súlyos helyzetben vagy (például gyászban), a „sokáig így maradok” lehet pontos. A torzítás vizsgálata nem a valós nehézség tagadását jelenti.
 
@@ -149,6 +149,8 @@ A három válasz átlagát nézzük, ami 1 és 5 közötti szám. A sávhatárok
 **Közepes (8–10).** Vannak helyzetek, amikor reménytelennek látod a feldúltságot, és vannak, amikor nem. Érdemes észrevenned, hogy melyik helyzet melyik hitet váltja ki, és mi a különbség köztük.
 
 **Magas (11–15).** Feldúltan gyakran vagy majdnem mindig azt hiszed, hogy tartós lesz, és nincs sok mód a kezelésére. Ez nem ítélet, és nem feltétlenül tükrözi a tényleges lehetőségeidet. Ha a reménytelenség hónapok óta tart, vagy a mindennapi életedet korlátozza, érdemes szakemberrel beszélned.
+
+Ugyanaz az összeg többféleképpen állhat elő. A 9 például lehet 3+3+3 (mindhárom állítást mérsékelten érzed igaznak), de lehet 1+3+5 vagy 2+2+5 is: ilyenkor egy gondolat (például a „csak dagonyázni tudok benne”) húzza fel az összeget, a másik kettő alig. Érdemes észrevenned, melyik állítás viszi a pontot, mert a lépés is arra a hitre szabható.
 
 Egyik sáv sem ítélet. A hited és a tapasztalatod viszonyán múlik minden: tudsz-e apró kísérleteket végezni, és megfigyelni, mi lesz belőlük.
 
@@ -264,6 +266,6 @@ Az időnkénti tehetetlenségérzés közös emberi tapasztalat, nem betegség. 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Felhasznált közlemények témánként: a rövid forma vizsgálata (Hallion 2018; Gouveia 2022; Raimondi 2024), stratégiák és tünetek (Aldao 2010; Aldao és Nolen-Hoeksema 2010; Hofmann 2012; Sloan 2026), rágódás (Nolen-Hoeksema 2008; Wahl 2019; Kovács 2020), a jóslatok torzulása (Gilbert 1998), a stratégiaválasztás rugalmassága (Aldao és Nolen-Hoeksema 2013; Bonanno és Burton 2013; Sheppes 2011; Matthews 2021), átértékelés és elfojtás (Gross 2002). Főként keresztmetszeti vagy laboratóriumi csoportadatok.
+[kutatás] Felhasznált közlemények témánként: a rövid forma és a DERS szerkezete (Hallion 2018; Gouveia 2022; Raimondi 2024), stratégiák és tünetek (Aldao és mtsai, 2010; Aldao és Nolen-Hoeksema, 2010; Hofmann 2012; Sloan 2026), rágódás (Nolen-Hoeksema 2008; Wahl 2019; Kovács 2020), a jóslatok torzulása (Gilbert 1998), a stratégiaválasztás rugalmassága (Aldao és Nolen-Hoeksema 2013; Bonanno és Burton 2013; Sheppes 2011; Matthews 2021), átértékelés és elfojtás (Gross 2002). Főként keresztmetszeti vagy laboratóriumi csoportadatok.
 
 Két dolgot tarts észben. A szöveg helyi fordítás, magyar normaadat nélkül, és az eredeti rövid formát bemutató közlemény (Kaufman és mtsai, 2016) ugyan megtalálható a PubMedben, de nem erre a helyi fordításra vonatkozik. A sávokat az oldal szerkesztői húzták, szakember nem lektorálta őket. Az eredmény nem diagnózis, és a viselkedésedre sem jósol. Tartós reménytelenség esetén a háziorvos vagy a pszichológus a következő lépés; a 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.
