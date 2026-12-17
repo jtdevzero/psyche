@@ -107,9 +107,9 @@ Die Bandgrenzen sind eigene Entscheidungen der Seite; sie stützen sich nicht au
 
 **Sehr niedrig oder niedrig (unter 3).** Spielerisches, ein geheimer Bereich und freie Bewegung kennzeichnen deine Beziehung gerade kaum. Der Grund kann ein Bedürfnis nach Transparenz sein, aber auch Angst vor Geheimnissen.
 
-**Mittel (3–4).** Einige Items treffen auf dich zu, andere nicht.
+**Mittel (ab 3, unter 4).** Einige Items treffen auf dich zu, andere nicht.
 
-**Hoch oder sehr hoch (über 4).** Es kann sein, dass dich die Beziehung wenig bindet oder dass es viele Bereiche gibt, die du nicht teilst. Das ist kein moralisches Urteil. Es lohnt sich zu überlegen, was dein Partner darüber denkt und wie gemeinsam diese Vorstellung ist.
+**Hoch oder sehr hoch (ab 4).** Es kann sein, dass dich die Beziehung wenig bindet oder dass es viele Bereiche gibt, die du nicht teilst. Das ist kein moralisches Urteil. Es lohnt sich zu überlegen, was dein Partner darüber denkt und wie gemeinsam diese Vorstellung ist.
 
 Kein Band ist „schlecht“, und keines ist „gut“.
 

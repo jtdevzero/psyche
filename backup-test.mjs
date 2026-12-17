@@ -69,6 +69,9 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
  const m=mergeProfile(a,b).log
  assert.deepEqual(m['route-2026-12-01'].values,[1,1,1,0,0,0,0,0,0,0,0,0,0,1]);assert.equal(m['route-2026-12-01'].time,30);assert.equal(m['route-2026-11-01'].values.length,14)
  assert.deepEqual(mergeProfile(a,a),a,'idempotens')
+ // 10.77: ismeretlen (újabb kiadásból való) napló-kulcs elutasítva, érthető üzenettel; az üzenet kulcsa nem tartalmazza a bejegyzés tartalmát
+ assert.throws(()=>readProfile(withLog({'future-2030-01-01':{time:5,text:'titok',values:[1]}})),/újabb kiadásból/)
+ assert.throws(()=>readProfile(withLog({'future-2030-01-01':{time:5,text:'titok',values:[1]}})),e=>!/titok/.test(e.message))
  const sealed=await seal(ok,'utvonal-teszt-1234');assert.deepEqual(await unpack(sealed,'utvonal-teszt-1234'),ok)
  assert.equal(dryRestore(ok,ok).stable,true)
  console.log('OK 14 napos útvonal: mentés, érvénytelen kulcsok, összefésülés, titkosítás, régi mentés')

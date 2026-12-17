@@ -104,9 +104,9 @@ We drew the bands, and no medical or research threshold stands behind them; the 
 
 **Low band (below 3).** Uncertainty rarely sucks you in. Calm security can stand behind it, but so can keeping distance.
 
-**Medium (3–4).** Fluctuation, suspicion or immersion are sometimes present, but there is room to move alongside them.
+**Medium (3 or more, below 4).** Fluctuation, suspicion or immersion are sometimes present, but there is room to move alongside them.
 
-**High and very high (above 4).** The relationship fills a large part of your head and your mood. It is not a sign of illness and not a rating. Ask yourself what would calm you beyond feedback, and how you could tell this to your partner.
+**High and very high (4 or more).** The relationship fills a large part of your head and your mood. It is not a sign of illness and not a rating. Ask yourself what would calm you beyond feedback, and how you could tell this to your partner.
 
 [magyarázat] The score does not indicate whether there is danger in the relationship. If your jealousy turns into control, threats, restricting the other or hurting them, that deserves bringing in a professional.
 

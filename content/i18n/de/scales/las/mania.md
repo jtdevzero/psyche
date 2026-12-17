@@ -104,9 +104,9 @@ Die Bänder haben wir gezogen, es steht kein medizinischer oder Forschungsgrenzw
 
 **Niedriges Band (unter 3).** Unsicherheit zieht dich selten hinein. Dahinter kann ruhige Sicherheit stehen, aber auch Abstandhalten.
 
-**Mittel (3–4).** Schwankung, Misstrauen oder Versinken sind manchmal da, aber daneben gibt es Spielraum.
+**Mittel (ab 3, unter 4).** Schwankung, Misstrauen oder Versinken sind manchmal da, aber daneben gibt es Spielraum.
 
-**Hoch und sehr hoch (über 4).** Die Beziehung füllt einen großen Teil deines Kopfes und deiner Stimmung. Das ist kein Krankheitszeichen und keine Bewertung. Frag dich, was dich über die Rückmeldung hinaus beruhigen würde und wie du das deinem Partner sagen könntest.
+**Hoch und sehr hoch (ab 4).** Die Beziehung füllt einen großen Teil deines Kopfes und deiner Stimmung. Das ist kein Krankheitszeichen und keine Bewertung. Frag dich, was dich über die Rückmeldung hinaus beruhigen würde und wie du das deinem Partner sagen könntest.
 
 [magyarázat] Der Wert zeigt nicht an, ob es in der Beziehung Gefahr gibt. Wenn deine Eifersucht in Kontrolle, Drohung, Einschränkung des anderen oder Verletzung umschlägt, verdient das, dass du eine Fachperson einbeziehst.
 

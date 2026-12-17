@@ -107,9 +107,9 @@ The band boundaries are this site's own decisions; they do not rely on a researc
 
 **Very low or low (below 3).** Playfulness, a secret area and free movement hardly characterize your relationship now. The reason can be a need for transparency, but also fear of secrets.
 
-**Medium (3–4).** Some items are true for you, some are not.
+**Medium (3 or more, below 4).** Some items are true for you, some are not.
 
-**High or very high (above 4).** It may be that the relationship holds you little, or that there are many areas you do not share. This is not a moral judgment. It is worth thinking through what your partner thinks about this, and how shared this idea is.
+**High or very high (4 or more).** It may be that the relationship holds you little, or that there are many areas you do not share. This is not a moral judgment. It is worth thinking through what your partner thinks about this, and how shared this idea is.
 
 No band is "bad", and none is "good".
 

@@ -45,7 +45,11 @@ export function chapterParts(text,where){
   detailed:texts(sections.filter(x=>x.level==='r'||x.level==='d')),
   all:texts(sections),
   sectionFlags:SECTIONS.map(([,rx])=>heads.some(h=>rx.test(h))?1:0),
-  cases:h3under(/eset/),exercises:h3under(/gyakorlat/)}
+  cases:h3under(/eset/),exercises:h3under(/gyakorlat/),
+  // 10.77 · leltár-szempontok: ábrák, a sávábra jelölése, segítségkérő szakasz
+  figs:sections.flatMap(x=>x.blocks.filter(b=>b.k==='fig').map(b=>b.type)),
+  bandLabelled:(()=>{const b=sections.flatMap(x=>x.blocks).filter(b=>b.k==='fig'&&b.type==='bands');return b.length?b.every(f=>/saját|helyi|házi|nem publikált|nem norma|nem klinikai|nem hivatalos|nem szakirodalmi|tájékozódó|nem validált|kutatási háttér nélkül|csak az appon/i.test(f.desc||'')):null})(),
+  helpSection:heads.some(h=>/segítséget kérni/.test(h))}
 }
 async function legacy(slug,id,key,mods){
  const {chapter9,readingAdds9}=mods.studio
@@ -84,7 +88,7 @@ export async function collect(tiersOverride){
   if(existsSync(mdPath)){
    const ch=chapterParts(readFileSync(mdPath,'utf8'),'content/scales/'+id+'/'+key+'.md')
    fm=ch.fm;sectionList=ch.sectionFlags;sections=sectionList.reduce((a,b)=>a+b,0)
-   parts={short:ch.short,detailed:ch.detailed,deepExtra:[],study:[],mdAll:ch.all,cases:ch.cases,exercises:ch.exercises,mdErrors:ch.errors}
+   parts={short:ch.short,detailed:ch.detailed,deepExtra:[],study:[],mdAll:ch.all,cases:ch.cases,exercises:ch.exercises,figs:ch.figs,bandLabelled:ch.bandLabelled,helpSection:ch.helpSection,mdErrors:ch.errors}
    src=[].concat(fm.sources||[])
    structure='Markdown (content/scales)';updated=gitDate('content/scales/'+id+'/'+key+'.md')||updated
   }else{
@@ -151,6 +155,9 @@ export async function audit(opts={}){
   out.push({slug:r.slug,instrument:r.id,instrumentName:cat.n,scale:D.labels[r.id][r.key],tier:tr.tier,status:tr.status,review:tr.review,structure:r.structure,
    words:{short:wShort,detailed:wDetailed,deep:wDeep,essay:sum(parts.essay||[]),total:wTotal,unique:st.unique,readMinutes:readMinutes(wDeep)},
    sharedPct,sections:{found:r.sections,of:SECTIONS.length},
+   figures:md?{n:parts.figs.length,types:[...new Set(parts.figs)].sort()}:{n:0,types:[]},
+   bandLabelled:md?parts.bandLabelled:null,helpSection:md?parts.helpSection:null,
+   translated:md?{en:existsSync(new URL('../content/i18n/en/scales/'+r.slug.replace('.','/')+'.md',import.meta.url)),de:existsSync(new URL('../content/i18n/de/scales/'+r.slug.replace('.','/')+'.md',import.meta.url))}:{en:false,de:false},
    cases:md?parts.cases:(specificCase?1:0)+(deepArticle?3:0),exercises:md?parts.exercises:1+(parts.steps||0),sources:r.src.length,
    sourceStatus:r.src.length?'nem ellenőrzött':'nincs forrás',meetsMinimum:meets,limits:lim,checks,updated:r.updated,sourceKeys:r.src})
  }
@@ -173,7 +180,7 @@ export function summarize(out){
  const shared=out.reduce((n,o)=>n+Math.round(o.words.total*o.sharedPct/100),0)
  const tiers=Object.fromEntries(Object.entries(by).map(([t,a])=>[t,{scales:a.length,meetMinimum:a.filter(o=>o.meetsMinimum).length,avgDeep:a.length?Math.round(a.reduce((n,o)=>n+o.words.deep,0)/a.length):0,avgShort:a.length?Math.round(a.reduce((n,o)=>n+o.words.short,0)/a.length):0,avgDetailed:a.length?Math.round(a.reduce((n,o)=>n+o.words.detailed,0)/a.length):0,avgShared:a.length?Math.round(a.reduce((n,o)=>n+o.sharedPct,0)/a.length*10)/10:0}]))
  return {scales:out.length,meetMinimum:meet,coveragePct:pct(meet,out.length),tiers,ready:out.filter(o=>o.status==='kész').length,
-  sharedPctSite:pct(shared,tokAll),totalWords:sum('total'),uniqueWords:sum('unique'),sectionsFull:out.filter(o=>o.sections.found===SECTIONS.length).length,reviewed:out.filter(o=>o.review!=='nincs').length}
+  sharedPctSite:pct(shared,tokAll),totalWords:sum('total'),uniqueWords:sum('unique'),sectionsFull:out.filter(o=>o.sections.found===SECTIONS.length).length,withFigures:out.filter(o=>o.figures.n).length,figuresTotal:out.reduce((n,o)=>n+o.figures.n,0),bandsUnlabelled:out.filter(o=>o.bandLabelled===false).length,noHelp:out.filter(o=>o.helpSection===false).length,partlyTranslated:out.filter(o=>!(o.translated.en&&o.translated.de)).length,reviewed:out.filter(o=>o.review!=='nincs').length}
 }
 function markdown(out,sum,sourcesInfo){
  const L=[]
@@ -186,13 +193,13 @@ function markdown(out,sum,sourcesInfo){
   '- **Lektorálás**: `content/tiers.json` rögzíti. Jelenleg egyetlen fejezet sincs független szakpszichológus által ellenőrizve.','')
  L.push('## Összkép','','| Mutató | Érték |','|---|---:|',
   `| Skálák | ${sum.scales} |`,`| Szint-minimumot teljesítő skála | ${sum.meetMinimum} / ${sum.scales} (${sum.coveragePct}%) |`,
-  `| „Kész” státuszú fejezet | ${sum.ready} |`,`| Mind a 15 szakaszt tartalmazó fejezet | ${sum.sectionsFull} |`,`| Lektorált fejezet (belső vagy szakpszichológus) | ${sum.reviewed} |`,
+  `| „Kész” státuszú fejezet | ${sum.ready} |`,`| Mind a 15 szakaszt tartalmazó fejezet | ${sum.sectionsFull} |`,`| Ábrát tartalmazó fejezet (ábra összesen) | ${sum.withFigures} (${sum.figuresTotal}) |`,`| Jelöletlen (helyi/nem publikált) sávábra | ${sum.bandsUnlabelled} |`,`| Segítségkérő szakasz nélküli fejezet | ${sum.noHelp} |`,`| en vagy de fordítás nélküli fejezet | ${sum.partlyTranslated} |`,`| Lektorált fejezet (belső vagy szakpszichológus) | ${sum.reviewed} |`,
   `| Szószám összesen (egyedi bekezdésekkel) | ${sum.totalWords.toLocaleString('hu-HU')} |`,`| Ebből nem közös szöveg | ${sum.uniqueWords.toLocaleString('hu-HU')} |`,`| Közös szöveg aránya az egész oldalon | ${sum.sharedPctSite}% |`,'')
  L.push('| Szint | Skála | Minimumot teljesít | Átl. Röviden | Átl. Részletesen | Átl. Mélyebben | Átl. közös szöveg |','|---|---:|---:|---:|---:|---:|---:|')
  for(const [t,v] of Object.entries(sum.tiers)){const lim=TIERS[t];L.push(`| ${t} (min. ${lim.short[0]} / ${lim.detailed[0]} / ${lim.deep?lim.deep[0]:'–'}) | ${v.scales} | ${v.meetMinimum} | ${v.avgShort} | ${v.avgDetailed} | ${v.avgDeep} | ${v.avgShared}% |`)}
  L.push('','## Források','',sourcesInfo,'')
- L.push('## Skálák','','| Skála | Kérdőív | Szint | Státusz | Lektorálás | Röv. | Részl. | Mélyebb. | Olvasás (perc) | Egyedi szó | Közös % | Szakasz | Eset | Gyak. | Forrás | Min. | Frissítve |','|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|')
- for(const o of out)L.push(`| ${o.scale} (\`${o.slug}\`) | ${o.instrumentName} | ${o.tier} | ${o.status} | ${o.review} | ${o.words.short} | ${o.words.detailed} | ${o.words.deep} | ${o.words.readMinutes} | ${o.words.unique} | ${o.sharedPct} | ${o.sections.found}/${o.sections.of} | ${o.cases} | ${o.exercises} | ${o.sources} | ${o.meetsMinimum?'igen':'nem'} | ${o.updated||'–'} |`)
+ L.push('## Skálák','','| Skála | Kérdőív | Szint | Státusz | Lektorálás | Röv. | Részl. | Mélyebb. | Olvasás (perc) | Egyedi szó | Közös % | Szakasz | Eset | Gyak. | Forrás | Min. | Ábra | Sávábra jelölt | Segítség-szakasz | en/de | Frissítve |','|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|---|---|---|')
+ for(const o of out)L.push(`| ${o.scale} (\`${o.slug}\`) | ${o.instrumentName} | ${o.tier} | ${o.status} | ${o.review} | ${o.words.short} | ${o.words.detailed} | ${o.words.deep} | ${o.words.readMinutes} | ${o.words.unique} | ${o.sharedPct} | ${o.sections.found}/${o.sections.of} | ${o.cases} | ${o.exercises} | ${o.sources} | ${o.meetsMinimum?'igen':'nem'} | ${o.figures.n?o.figures.n+' ('+o.figures.types.join(', ')+')':'–'} | ${o.bandLabelled==null?'–':o.bandLabelled?'igen':'NEM'} | ${o.helpSection==null?'–':o.helpSection?'igen':'NEM'} | ${o.translated.en&&o.translated.de?'igen':'hiányos'} | ${o.updated||'–'} |`)
  L.push('')
  return L.join('\n')
 }

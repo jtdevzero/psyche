@@ -2,7 +2,7 @@
 
 Magyar nyelvű, statikus önismereti platform. 67 kérdőív, 1555 tétel, 264 skála, tudástár, napló, gyakorlási tervek, helyi és titkosítható adatmentés. GitHub Pages-en fut, build nélkül, külső szolgáltatás, követő és hálózati adattovábbítás nélkül.
 
-**Éles:** https://jtdevzero.github.io/psyche/ · **Verzió:** 10.76 (a forrás: `src/core/format.mjs`)
+**Éles:** https://jtdevzero.github.io/psyche/ · **Verzió:** 10.77 (a forrás: `src/core/format.mjs`)
 
 Az eredmények önreflexióra szolgálnak, nem diagnózisok. A magyar változatok és a szövegek független szakpszichológusi lektorálása nem történt meg; ezt a felület is jelzi. Ha az eredmény önsértésre, súlyos lehangoltságra vagy kockázatos alkoholhasználatra utal, a felület támogatási blokkot mutat (Lelki Elsősegély Telefonszolgálat: 116-123, sürgős veszélyben: 112).
 

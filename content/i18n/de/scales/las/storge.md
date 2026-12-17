@@ -117,9 +117,9 @@ sáv: 5 | Stark | ab 4
 
 **Sehr niedrig oder niedrig (unter 3).** Deine Beziehung ist nicht von einer langsamen, auf Freundschaft aufgebauten Geschichte geprägt. Möglicherweise begann sie mit schnellem Feuer oder mit praktischer Überlegung.
 
-**Mittel (3–4).** Freundschaft und andere Elemente mischen sich, und die Geschichte der Beziehung ist nicht einfach eine Freundschaftsgeschichte.
+**Mäßig (ab 3, unter 4).** Freundschaft und andere Elemente mischen sich, und die Geschichte der Beziehung ist nicht einfach eine Freundschaftsgeschichte.
 
-**Hoch oder sehr hoch (über 4).** Eure gemeinsame Geschichte und ihre Stimmung sind stark freundschaftlich gefärbt. Das ist kein Mangel an Liebe, nur eine andere Art von Liebe. Es kann sich lohnen zu fragen, ob auch für Wünsche Platz ist.
+**Stark (ab 4).** Eure gemeinsame Geschichte und ihre Stimmung sind stark freundschaftlich gefärbt. Das ist kein Mangel an Liebe, nur eine andere Art von Liebe. Es kann sich lohnen zu fragen, ob auch für Wünsche Platz ist.
 
 Keiner der Bereiche bedeutet eine gute oder schlechte Beziehung.
 

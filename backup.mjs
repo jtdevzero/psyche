@@ -99,6 +99,8 @@ export function readProfile(file){
  if(file.log!=null){
   requireValid(record(file.log))
   for(const [key,x] of Object.entries(file.log)){
+   // 10.77 · ismeretlen, de épp alakú napló-kulcs: valószínűleg újabb kiadás mentése; a fájlt nem fogadjuk el (nem dobunk el adatot csendben), de az üzenet megmondja az okot
+   if(!/^(day|wheel|exercise|custom|checkin|route)-/.test(key)&&!KEY_RE.test(key)&&/^[a-z][a-z0-9]*-[0-9a-z-]+$/.test(key)&&record(x))throw Error('Érvénytelen PSYCHE-mentés: ismeretlen napló-kulcs ('+key.split('-')[0]+'-…), a fájl újabb kiadásból származhat; frissítsd az alkalmazást')
    requireValid((/^(day|wheel|exercise|custom|checkin|route)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
    requireValid(!key.startsWith('day-')||x.values.length===7)
    requireValid(!key.startsWith('wheel-')||x.values.length===8)
