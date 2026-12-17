@@ -11,15 +11,15 @@ title: Work-related burnout
 
 [magyarázat] Read together with the personal burnout subscale, it shows whether the exhaustion extends to your whole life or mainly sticks to work. The two call for different things: with one it is worth looking at the work environment, with the other at the rhythm of your whole life.
 
-If the pressure is present only on weekdays, that suggests the situation at work is the main factor.
+[magyarázat] If the pressure is present only on weekdays, that may suggest the situation at work is the main factor.
 
-[kérdés] When the weekend runs out, is your anxiety connected to work or to something else?
+[kérdés] If your stomach tightens on Sunday evening, is it tied to work or to something else?
 
 ## What the scale measures, and what it does not {d}
 
 The seven items: whether your work is emotionally exhausting, whether it makes you feel burned out, whether it frustrates you, whether you are worn out at the end of the working day, whether you are exhausted in the morning when you think of the next working day, whether every working hour is tiring, and whether you have enough energy left in your free time for family and friends. The last one is reverse-scored, so a lot of energy gives a low score. The first three items ask about degree (to a very low degree – to a very high degree), the others about frequency.
 
-The subscale was developed by the researchers of the Danish PUMA study (Borritz et al., 2006), on 2,391 people working in the human service sector. "Work" is understood broadly here: running a business, studying or your main occupation also count. I found no validation of the Hungarian version, and the band limits around 50 and 75 are a local convention.
+The CBI was described by Kristensen et al. (2005) and used in the Danish PUMA study, on 2,391 people working in the human service sector (Borritz et al., 2006). "Work" is understood broadly here: running a business, studying or your main occupation also count. I found no validation of the Hungarian version, and the band limits around 50 and 75 are a local convention.
 
 This scale does not tell you whether you are tired because of your work or for some other reason, only that you attribute it to work. It is not a diagnosis, and it does not replace an occupational health or medical examination.
 
@@ -29,7 +29,7 @@ This scale does not tell you whether you are tired because of your work or for s
 
 [kutatás] According to the study by Demerouti et al. (2001), carried out with 374 people in three occupational groups, job demands were associated mainly with exhaustion, and a lack of resources with disengagement, and this pattern was similar in human services, industry and transport.
 
-[kutatás] In the PUMA survey (Borritz et al., 2006), work-related burnout scored highest among midwives and home carers, and low among managers and office assistants. Those in the highest quarter reported an average of 13.9 sick days, those in the lowest 6.0.
+[kutatás] In the PUMA survey (Borritz et al., 2006), midwives and home carers showed high levels of both work-related and client-related burnout, while managers and office assistants showed low levels on both. Work-related burnout correlated most strongly with job satisfaction (r = −0.51) and quantitative demands (r = 0.48). Those in the highest work-burnout quarter reported 13.9 days of sick leave, those in the lowest quarter 6.0 days.
 
 [magyarázat] The results are group averages. They are not about your workplace, but they show that exhaustion can be tied to the nature and organization of work.
 
@@ -39,13 +39,13 @@ The questionnaire does not reveal the cause, and several factors may act togethe
 
 [modell] Possible routes: lasting overload and deadline pressure; an unpredictable schedule, night and shift work; role conflict; little autonomy; recognition that feels unfair; emotional work (clients, patients, students); the boundary between free time and work getting blurred; lack of support at work. Individual factors can also play a part: you find it hard to say no, you are a perfectionist, or burdens at home leave you with no reserve.
 
-[kutatás] Montgomery et al. (2021) found among 928 American nurses that the internal reliability of the work-related burnout subscale was 0.89, and the measure was moderately or strongly associated with the work environment, job satisfaction and intention to leave, in the expected direction.
+[kutatás] Montgomery et al. (2021) found among 928 nurses from hospitals in Alabama that the internal reliability (Cronbach's α) of the work-related burnout subscale was 0.89, and the CBI was moderately or strongly associated with the overall work environment, job satisfaction and intention to leave, in the expected direction. This rests on a single American sample of nurses.
 
 [magyarázat] So the question is which factor is at work for you: the volume, the unpredictability, the relationships or the lack of meaning.
 
 ## Unmet needs and inner conflict
 
-Commonly missing needs: control and a say, recognition, fairness, meaning, recovery. The inner conflict is often between loyalty and self-protection: you do not want to let the team down, but your own energy is no longer enough.
+[modell] Commonly missing needs may be: control and a say, recognition, fairness, meaning, recovery. The inner conflict may often be between loyalty and self-protection: you do not want to let the team down, but your own energy is no longer enough.
 
 ## Typical automatic thoughts
 
@@ -92,6 +92,10 @@ Maintaining cycle: tired attention produces mistakes, mistakes produce pressure,
 
 **Personal burnout.** If you are exhausted in your whole life, the personal subscale will be high too. See cbi.P.
 
+## The two subscales together
+
+[magyarázat] If the work-related score is high and the personal one lower, the exhaustion mainly sticks to work, and that is where change is worth seeking: workload, scheduling, support. If the personal score is high and the work-related one lower, the tiredness does not come mainly from work: sleep, physical state, burdens at home and mood may also play a part. If both are high, the exhaustion has spread to every area of life; then it is not enough to think about the work situation, and it is worth going through it with a professional too. If both are low, this measurement shows no marked exhaustion right now. These are four simplified pictures, not a diagnosis, and the bands are local divisions.
+
 ## Low, medium and high scores {d}
 
 The bands are this site's local groupings, not professional limits.
@@ -102,7 +106,7 @@ The bands are this site's local groupings, not professional limits.
 
 **High (75 or more).** Work exhausts you almost constantly. Talk to someone, and take stock of what can be changed at your workplace.
 
-[kutatás] Burnout thresholds differ greatly between studies. Rotenstein et al. (2018) reviewed 182 studies and found at least 142 different definitions of burnout, with the prevalence ranging from 0 to 80.5%. Aiello et al. (2022) found the value 69/90 optimal on the 19-item version of the CBI in their own sample of 915 Italian physicians. This does not confirm our band.
+[kutatás] Burnout thresholds differ greatly between studies. Rotenstein et al. (2018) reviewed 182 studies and found at least 142 different definitions of burnout, with prevalence ranging from 0 to 80.5%. Aiello et al. (2022), among 915 Italian physicians, measured against the PHQ-8, the GAD-7 and a self-efficacy scale, found a value of 69/90 on the CBI to be optimal in their own sample. The abstract does not say which subscale this refers to, so it cannot be carried over to this subscale, and it does not validate our bands either.
 
 ## Cases
 
@@ -201,12 +205,12 @@ Write down three early signs that tell you it is time to slow down, and what you
 
 ## When is it worth asking for help?
 
-It is worth turning to a family doctor, an occupational health professional or a psychologist if your work-related exhaustion has lasted for weeks, your sleep, appetite or mood are getting worse, you have physical symptoms because of work, or you can no longer manage even the daily tasks. If the thought of self-harm or of giving up on life comes up, tell someone right away. The Lelki Elsősegély Telefonszolgálat (Mental First Aid Helpline) can be reached at 116-123 (Hungary), and in immediate danger call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+See your family doctor, an occupational health professional or a psychologist if your work-related exhaustion has lasted for weeks, your sleep, appetite or mood is getting worse, you have physical symptoms because of work, or you can no longer cope even with daily tasks. Your family doctor can also point you in the right direction about the occupational health physician and about sick leave (incapacity for work). If thoughts of self-harm or of giving up on life arise, tell someone immediately. The 116-123 Lelki Elsősegély Telefonszolgálat (emotional first-aid helpline) can be called, and in immediate danger, 112.
 
 ## References and limitations {d}
 
-[kutatás] I relied on six sources. The origin of the subscale and the associations of work-related burnout: Borritz et al. (2006). The demands–resources model: Demerouti et al. (2001). The psychometrics of the CBI: Montgomery et al. (2021), Aiello et al. (2022). Differences in the measurement and thresholds of burnout: Rotenstein et al. (2018). The consequences of burnout: in the review of prospective studies by Salvagioni et al. (2017), burnout predicted, among other things, sleep disturbance, depressive symptoms and absence from work.
+[kutatás] I relied on seven sources. The description of the CBI: Kristensen et al. (2005). The correlates of work-related burnout and differences between groups: Borritz et al. (2006). The demands–resources model: Demerouti et al. (2001). The psychometrics of the CBI: Montgomery et al. (2021), Aiello et al. (2022). Differences in measuring burnout and in its thresholds: Rotenstein et al. (2018). The consequences of burnout: in the review of prospective studies by Salvagioni et al. (2017), burnout predicted, among other things, sleep disturbance, depressive symptoms and absence from work.
 
 [magyarázat] Most of the research concerns health and social care workers, describes associations at group level, and does not tell you what is true for you.
 
-On top of all this: you are reading a picture from seven items, I found no validation of the Hungarian version, and the bands are local. No professional has reviewed the chapter. It is not a diagnosis, and it does not replace an examination.
+You read a picture from seven items, I found no validation of the Hungarian version, and the bands are local. No professional has reviewed the chapter. It is not a diagnosis, and it does not replace an examination.

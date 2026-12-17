@@ -2,6 +2,16 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+### 10.68 – Lektori javítások (29. csomag)
+
+- Átnézett fejezetek (8): `cbi.W`, `gott.fond`, `ius12.total`, `mlq.S`, `pvq.SD`, `sisses.ses`, `tki.coll`, `via.spirituality`. A lektori jelentés tételeit javítottuk és a javasolt kiegészítéseket megírtuk; a vizuális javaslatok nem készültek el, azokat külön lista tartalmazza.
+- Biztonság: a `gott.fond` és a `tki.coll` segítség-szakasza már nem javasol párterápiát vagy mediációt bántalmazó, megfélemlítő helyzetben (áldozatsegítő vonal, háziorvos, egyéni segítség, 112; telefonszám nélkül, mert nem tudtuk ellenőrizni). A `mlq.S` segítség-szakasza konkrétabb (nem akarsz élni, önsértésre gondolsz; 116-123, 112); a `sisses.ses` fájdalomról, kényszerről, erőszakról és gyógyszerekről szóló kiegészítést kapott.
+- Források: 2 új forrás (`kristensen2005`: Crossref-rekord alapján; `cowden2022`: PubMed-absztrakt), 31 meglévő forráshoz `claimCheck` (a `content/sources.json` ellenőrzött bejegyzései 111-ről 144-re nőttek). Az absztraktok alapján pontosítottuk többek között: a CBI eredete (Kristensen 2005, nem Borritz 2006), az Aiello-féle 69/90-es határ (alskála nélkül), Gottman–Levenson 82,6% / 92,7% (besorolási pontosság, nem jóslat), Zercher 2015 (csak az univerzalizmus), Vecchione–Schwartz 2022 (PVQ-40 és PVQ-RR), Kulesa 2023, Sportsman–Hamilton 2007 (a TKI-normák nem alkalmazhatók a saját skálára), Park 2010.
+- Kérdőívfájlok (csak szöveg, pontozás nélkül): `content/ertelem.mjs` (az MLQ „szerző javasolta” 24-es határ helyett „helyi megállapodás”), `content/special.mjs` (komment a magyar fordítás státuszáról).
+- Új szakaszok: `cbi.W` „A két alskála együtt”, `gott.fond` „Ha a megbecsülés csak az egyik oldalról hiányzik”, `tki.coll` „Mikor nem az együttműködés a jó mód”, `via.spirituality` vallási/spirituális küzdelem és új 4. gyakorlat (veszteség, hit nélkül). Szereplők cseréje sztereotípia miatt: `gott.fond` (Szabolcs → Eszter), `sisses.ses` (Réka → Márk, a skála férfiakra készült).
+- Fordítások: a módosított blokkok en/de változata gépi fordítás, szerkesztői átnézés nélkül.
+- Nem változott: pontozás, mentésformátum, krízisblokk. Verziószám nem nőtt.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

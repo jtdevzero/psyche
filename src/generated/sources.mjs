@@ -1651,6 +1651,12 @@ export const sourcesData8={
   "30576360",
   2018
  ],
+ "kristensen2005": [
+  "Kristensen és mtsai · The Copenhagen Burnout Inventory: A new tool for the assessment of burnout",
+  "Mérőeszköz-fejlesztés (CBI)",
+  "https://doi.org/10.1080/02678370500297720",
+  2005
+ ],
  "borritz2006": [
   "Borritz és mtsai · Burnout among employees in human service work: design and baseline findings of the PUMA study",
   "Követéses vizsgálat alapfelmérése (2391 fő)",
@@ -2778,6 +2784,12 @@ export const sourcesData8={
   "Metaanalízis (97 vizsgálat)",
   "30221353",
   2018
+ ],
+ "cowden2022": [
+  "Cowden és mtsai · Religious/spiritual struggles and psychological distress: A test of three models in a longitudinal study of adults with chronic health conditions",
+  "Követéses vizsgálat (302 felnőtt, krónikus betegség)",
+  "34398979",
+  2022
  ],
  "balboni2022": [
   "Balboni és mtsai · Spirituality in Serious Illness and Health",

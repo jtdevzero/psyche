@@ -25,21 +25,21 @@ Der Wert zeigt nicht, wie „gut" du im Streit bist, und er sagt nicht, wie gut 
 
 Das Modell hat zwei Achsen: Durchsetzung und Kooperation. Der Kooperationsmodus ist auf beiden hoch. Dieser Modus achtet auf Interessen, nicht auf Positionen: Hinter dem „was ich verlange" sucht er das „warum es wichtig ist".
 
-Der momentane Ablauf kann so aussehen. Auslöser: eine Meinungsverschiedenheit mit jemandem, mit dem die Beziehung wichtig ist. Gedanke: „Es gibt einen Weg, der für uns beide passt." Gefühl: Neugier, manchmal Ungeduld. Im Körper: ruhigere Atmung, offene Haltung. Im Verhalten: Fragen stellen, Zusammenfassen („wenn ich richtig verstehe ..."), Ideen sammeln. Folge: oft eine stärkere Bindung an das Ergebnis, wenn der andere aber nicht mitzieht, Erschöpfung.
+[modell] Der augenblickliche Ablauf kann so aussehen. Auslöser: eine Meinungsverschiedenheit mit jemandem, bei dem die Beziehung wichtig ist. Der Gedanke: „Es gibt einen Weg, der für uns beide passt." Das Gefühl: Neugier, manchmal Ungeduld. Im Körper kann es ruhigeres Atmen und eine offenere Haltung geben. Im Verhalten: Fragen stellen, Zusammenfassen („wenn ich richtig verstehe …"), Ideen sammeln. Die Folge kann eine stärkere Bindung sein; zieht der andere jedoch nicht mit, Müdigkeit. Das ist eine mögliche Beschreibung eines Ablaufs, keine gemessene Abfolge.
 
-[kutatás] In der Untersuchung von Ogunyemi und Kollegen von 2010 mit 19 Assistenzärzten korrelierten die Kooperationswerte positiv mit mehreren Bereichen der Bewertungen durch die Fakultät (medizinisches Wissen, Kommunikation, Professionalität). In der „problematischen" Gruppe war der Kooperationswert niedriger. Die Stichprobe ist klein.
+[kutatás] In der Studie von Ogunyemi und Kollegen aus dem Jahr 2010 mit 19 Assistenzärztinnen und -ärzten korrelierten die Kooperationswerte positiv mit den Bewertungen durch die Fakultät in mehreren Bereichen (medizinisches Wissen, Kommunikation, problembasiertes Lernen, systembasierte Praxis, Professionalität). In der auffälligen Gruppe (jene, die wegen akademischer oder beruflicher Leistung in einem Förderprogramm waren) war der Kooperationswert niedriger. Die Stichprobe war klein, und sie arbeiteten mit dem offiziellen TKI.
 
-[kutatás] In einer Untersuchung von 2007 mit 126 Studierenden der Gesundheitsberufe (Sportsman und Hamilton) erreichten nur 9,8 % der Teilnehmenden bei der Kooperation das 75. Perzentil der TKI-Normen oder mehr. Dieser Stil ist also nicht selbstverständlich.
+[kutatás] In einer Studie von 2007 mit 126 Studierenden der Pflege und der Gesundheitsberufe (Sportsman und Hamilton) erreichten nur 9,8 % der Teilnehmenden bei der Kooperation das 75. Perzentil oder mehr der Normen des offiziellen TKI. Das zeigt nur etwas im Verhältnis zu den Normen des offiziellen TKI mit erzwungener Wahl und lässt sich auf diese eigene, fünfstufige Skala nicht anwenden.
+
+[kutatás] Kulesa und Kollegen (2023) maßen 45 amerikanische Kinderärztinnen und -ärzte im ersten Weiterbildungsjahr zweimal im Abstand von sechs Monaten. Bei der Hälfte der Teilnehmenden änderte sich der vorherrschende Konfliktmodus, die Verteilung der Modi blieb aber etwa gleich, und wenn er sich änderte, wechselte er typischerweise von einem Modus mit geringer Durchsetzung zum anderen (von Vermeiden zu Nachgeben oder umgekehrt). Nur der Einsatz des Kompromisses nahm bedeutsam ab. Diese Studie handelt nicht vom Ursprung der Kooperation, sondern davon, dass sich Stile nicht schnell ändern.
 
 ## Woher es kommen kann {d}
 
 Was bei dir diese Neigung hervorgebracht hat, verrät der Fragebogen nicht. Die folgenden Erklärungen können sich mischen, und möglicherweise ist keine davon deine.
 
-[modell] Die erste ist das Vorbild: Wenn du als Kind gesehen hast, dass sich Erwachsene nach einem Streit versöhnen und eine gemeinsame Lösung finden, kann sich das als selbstverständliches Muster festgesetzt haben. Die zweite ist die Erfahrung: ein, zwei Gelegenheiten, bei denen die gemeinsame Suche wirklich etwas gelöst hat, festigen die Gewohnheit.
+[magyarázat] Der erste Weg ist das Vorbild: Wenn du als Kind gesehen hast, dass die Erwachsenen sich nach einem Streit versöhnen und eine gemeinsame Lösung finden, kann sich das als natürliches Muster verfestigt haben. Der zweite ist die Erfahrung: Ein, zwei Gelegenheiten, bei denen die gemeinsame Suche wirklich etwas löste, können die Gewohnheit verstärken.
 
 [magyarázat] Die dritte ist Sicherheit: Wer sicher ist, dass die Beziehung einen Streit aushält, legt sein Bedürfnis ruhiger auf den Tisch. Wenn das nicht selbstverständlich war, kann Kooperation eine erlernte Fähigkeit sein. Die vierte ist die Rolle: Mediatoren, Eltern und Teamleiter üben oft eine solche Rolle aus.
-
-[kutatás] Kulesa und Kollegen begleiteten 2023 45 Assistenzärzte der Kinderheilkunde durch das erste Jahr: Der vorherrschende Stil änderte sich bei etwa der Hälfte, die Verteilung blieb aber ungefähr gleich. Den Autoren zufolge kann das Ausbleiben einer durchschnittlichen Veränderung auf die Notwendigkeit gezielter Schulungsmaßnahmen hinweisen. Diese Untersuchung handelt nicht von der Herkunft der Kooperation, sondern davon, dass sich Stile nicht schnell ändern.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -49,9 +49,9 @@ Eine weitere häufige Spannung liegt zwischen Zeit und Qualität: Die gemeinsame
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Die Sprache der Kooperation baut auf Fragen auf („was wäre dir am wichtigsten?"), verwendet oft die Mehrzahl („was können wir tun?") und benennt, was sie hört. Im Körper: ein ruhiges Tempo, eine tiefere Stimme, flexibler Blickkontakt.
+[modell] Kooperative Sprache baut auf Fragen („was wäre dir am wichtigsten?"), benutzt oft die Mehrzahl („was können wir tun?") und benennt, was sie hört. Im Körper kann es ein ruhiges Tempo, eine lockerere Stimme und flexiblen Blickkontakt geben.
 
-Es lohnt sich zu bemerken, wann Neugier in erzwungene Ruhe umschlägt: Ein fest zusammengepresster Kiefer oder schneller werdendes Sprechen kann zeigen, dass das keine Kooperation mehr ist, sondern zurückgehaltene Spannung.
+[modell] Es lohnt sich zu bemerken, wann Neugier in erzwungene Ruhe umschlägt: Ein zusammengebissener Kiefer oder beschleunigtes Sprechen kann ein Zeichen dafür sein, dass das nicht mehr Kooperation ist, sondern verhaltene Anspannung. Das sind keine gemessenen Zeichen, sondern Anhaltspunkte zur Beobachtung.
 
 ## Typische automatische Gedanken
 
@@ -73,7 +73,7 @@ Der aufrechterhaltende Kreislauf: Die Kooperation hat sich bewährt, also wähls
 
 **Partnerschaft.** Die Frage „was wollen wir wirklich?" macht es möglich, dass anstelle von „du oder ich" eine neue Möglichkeit zum Vorschein kommt.
 
-**Familie.** Hier kann es zeitaufwendig sein, aber die Kinder lernen, dass Streit nicht gefährlich ist.
+**Familie.** Hier kann es zeitaufwendig sein, aber Kinder können lernen, dass Streit nicht gefährlich ist.
 
 **Arbeit.** Bei komplexen Problemen und im Team am nützlichsten; bei kleinen Angelegenheiten und in dringenden Situationen kann es sich wie eine Last anfühlen.
 
@@ -87,6 +87,10 @@ Der aufrechterhaltende Kreislauf: Die Kooperation hat sich bewährt, also wähls
 
 *Blinde Flecken.* Zeitbedarf, Erschöpfung und die Annahme, dass es für beide immer eine gute Lösung gibt. Manchmal gibt es keine, und das auszusprechen ist auch eine Hilfe.
 
+## Wann Kooperation nicht der richtige Modus ist
+
+Kooperation setzt voraus, dass auch der andere dazu bereit ist und ihr ungefähr gleich stark seid. Besteht zwischen euch ein Machtgefälle (Vorgesetzter–Untergebener, Abhängigkeit), kann deine Offenheit ausgenutzt werden. Bei Drohung, Einschüchterung oder Misshandlung suche keine Kooperation: Gemeinsames Verhandeln kann dort gefährlich sein. In einer dringenden Lage (Gefahr, Frist) ist die schnelle, entschlossene Entscheidung die richtige, und wenn dich jemand regelmäßig ausnutzt, ist es berechtigt, eine Grenze zu ziehen. Auch Kooperation ist ein Werkzeug, keine Pflicht.
+
 ## Abgrenzung
 
 **Kooperierend und kompromisssuchend.** Beim Kompromiss geben beide Seiten nach, die Kooperation sucht eine neue Lösung. Der Kompromiss ist schneller, die Kooperation tiefer.
@@ -95,7 +99,9 @@ Der aufrechterhaltende Kreislauf: Die Kooperation hat sich bewährt, also wähls
 
 **Kooperierend und „höfliche Vermeidung".** Wer Fragen stellt, aber den eigenen Wunsch nicht ausspricht, kooperiert nicht, sondern vermeidet.
 
-**Modus des gesunden Erwachsenen.** Im Modusmodell kann dieser innere Zustand flexibel mit anderen in Verbindung treten; er kann das Verhaltensgegenstück der Kooperation sein, ist aber nicht mit ihr identisch.
+**Gesunder-Erwachsener-Schemamodus.** Im Schemamodus-Modell der Schematherapie kann dieser innere Zustand flexibel mit anderen in Verbindung treten; er kann das Verhaltensgegenstück der Kooperation sein, ist aber nicht dasselbe. (Das Wort „Modus" meint hier etwas anderes als der Konfliktmodus.)
+
+**Die anderen vier Konfliktmodi.** Der konkurrierende Modus verfolgt das eigene Interesse und schiebt das des anderen beiseite. Der kompromissorientierte Modus trifft sich in der Mitte, beide geben nach. Der vermeidende Modus schiebt auf oder bleibt dem Konflikt fern. Der nachgebende (anpassende) Modus stellt das Bedürfnis des anderen voran. Der kooperative Modus ist der einzige, der sowohl das eigene als auch das Bedürfnis des anderen auf den gemeinsamen Tisch legt.
 
 **Konfliktvermeidende Bindung.** Wer Nähe fürchtet, kann genauso „verständnisvoll" wirken; der Unterschied ist die Motivation.
 
@@ -170,9 +176,9 @@ Was lohnt es sich zu beobachten? Das bewusste Wechseln zwischen den Modi.
 Mögliche Sätze.
 
 - Fragen: „Was wäre dir dabei am wichtigsten?"
-- Zusammenfassen: „Wenn ich richtig verstehe, möchtest du, dass ... Ich dagegen möchte, dass ..."
-- Grenze: „Ich suche gern eine gemeinsame Lösung, aber heute Abend halte ich es nicht bis zum Ende durch."
-- Wenn du allein bleibst: „Ich würde gern gemeinsam darüber nachdenken. Wie siehst du das?"
+- Zusammenfassen: „Wenn ich richtig verstehe, möchtest du …, und ich möchte …"
+- Grenze: „Ich suche gern gemeinsam eine Lösung, aber heute Abend schaffe ich es nicht mehr bis zum Ende."
+- Wenn nur du die Lösung suchst: „Ich würde das gern gemeinsam durchdenken. Wie siehst du das?"
 
 ## Übungen
 
@@ -212,10 +218,10 @@ Wenn du fragst und der andere nicht, sage: „Ich habe das Gefühl, dass gerade 
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die Abstimmungen seit Monaten zu nichts führen, dich das Suchen erschöpft oder der andere deine Offenheit regelmäßig ausnutzt, ist es eine gute Idee, eine Psychologin, einen Mediator oder eine Paartherapeutin einzubeziehen. In Verzweiflung oder bei Gedanken, dir etwas anzutun, wartet die Nummer 116-123 (Ungarn) auf deinen Anruf; wenn du in akuter Gefahr bist, ist die 112 die richtige. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn die Absprachen seit Monaten zu nichts führen, das Suchen dich auslaugt oder der andere deine Offenheit regelmäßig ausnutzt, ist es eine gute Idee, eine Psychologin bzw. einen Psychologen oder einen Mediator einzubeziehen. Wenn der andere dich einschüchtert, bedroht oder misshandelt, suche keine Kooperation und fang nicht mit Mediation an: Hol dir individuelle Hilfe bei einer Psychologin oder einem Psychologen oder deiner Hausärztin bzw. deinem Hausarzt, erkundige dich bei der Opferhilfe-Telefonlinie und ruf bei Gefahr die 112 an. In Verzweiflung oder bei selbstverletzenden Gedanken wartet die Nummer 116-123 auf deinen Anruf; bei akuter Gefahr ist die 112 die richtige.
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Unsere Quellen: Ogunyemi 2010 (Profil und Bewertung im Assistenzjahr), Sportsman 2007 (Studierende der Gesundheitsberufe), Labrague 2018 (Übersicht aus der Pflege; der integrierende Stil war am häufigsten), Kulesa 2023 (Veränderung im ersten Assistenzjahr) und Zhang 2024 (Beschäftigte; der Depressionswert der Gruppe mit hoher Koordination war niedriger als der der Gruppe mit hohem Nachgeben, doch die Untersuchung ist eine Querschnittsstudie, daher lässt sich kein ursächlicher Schluss ziehen).
+[kutatás] Unsere Quellen: Ogunyemi 2010 (Profil und Bewertung von Assistenzärzten), Sportsman 2007 (Studierende der Gesundheitsberufe), Labrague 2018 (Übersicht zur Pflege, der integrierende Stil war der häufigste), Kulesa 2023 (Veränderung im ersten Weiterbildungsjahr) und Zhang 2024 (Online-Befragung von 1312 Beschäftigten; der Depressionswert der Gruppe mit hoher Koordination war niedriger als der der Gruppe mit hohem Nachgeben, doch das Ergebnis beruht auf einer Befragung, daher lässt sich kein ursächlicher Schluss ziehen).
 
 Zusammengefasst die Grenzen: ein kurzer, lokaler, nicht validierter Fragensatz, den keine Fachperson durchgesehen hat; das Ergebnis ist eine momentane Neigung, keine Eigenschaft. Wenn die Streitigkeiten dauerhaft unerträglich sind, such dir fachliche Hilfe.

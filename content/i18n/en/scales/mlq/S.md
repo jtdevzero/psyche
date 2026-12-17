@@ -5,7 +5,7 @@ title: Search for meaning (MLQ)
 
 ## In brief {r}
 
-[példa] The day after your fortieth birthday you are sitting on the train, and you are not scrolling through your to-do list, but wondering: is this it? Your life isn't bad, yet you don't know whether this is what you want. In the evenings you browse books, talk with someone about what gave your grandparents meaning, and you even think about a course.
+[példa] The day after your fortieth birthday you sit on the train, and instead of scrolling through your to-do list you wonder: "is this it?" Your life is not bad, yet you do not know whether this is what you want. In the evenings you browse books, talk with someone about what gave your grandparents meaning, and you think about a course.
 
 [modell] The second subscale of the MLQ asks how actively you are searching for the meaning and purpose of your life. You answer five statements on a 1–7 scale, the total can be between 5 and 35; a higher number means more intense searching. This is not yet dissatisfaction, and it is not evidence that nothing holds your life together either.
 
@@ -17,15 +17,19 @@ title: Search for meaning (MLQ)
 
 The five statements of the search subscale ask almost the same thing in different words: "I am always looking to find my life's purpose", "I am searching for meaning in my life", "I am seeking something that makes my life feel meaningful". There is no reversed item here. The answers run between "absolutely untrue" and "absolutely true", with the middle being "can't say true or false".
 
-The scale describes how much the question occupies you, not whether you are on the right track. A low value can signal several things: you found what you were looking for; the question doesn't interest you; or you gave up the search. The app also sorts the result into quarters (presence and search together), where a value above 24 is "high"; this boundary is a local agreement, not a validated band, and no source backs it up.
+The scale describes how much the question occupies you, not whether you are on the right track. A low value can mean several things: you found what you were looking for; the question does not interest you; or you gave up the search. The application also sorts the result into quadrants (presence and search together), where a value above 24 counts as "high"; this limit is a local convention, not a validated band. I could not check the source of the limit, for example the author's scoring guide, so I do not cite it.
 
-The original structure of the MLQ was also confirmed by Naghiyaee and colleagues in 301 people living with life-threatening illness. The Hungarian translation of the text is local and has not been studied in a Hungarian sample; the score is not a diagnosis, and it can be compared with other measures only cautiously. The questionnaire does not touch on religious faith, vocation or plans for the future, so these cannot be read from it either.
+The original two-factor structure of the MLQ was also confirmed by Naghiyaee and colleagues in 301 Iranian patients living with life-threatening illness (cancer, multiple sclerosis). The Hungarian translation of the text is local and has not been tested on a Hungarian sample, the score is not a diagnosis, and it should be compared with other measures only with caution. The questionnaire does not ask about religious faith, vocation or plans for the future, so these cannot be read from it either.
+
+[modell] Presence (mlq.P) and search together give four quadrants. These are simplified pictures; the application calls values above 24 high (a local limit), and it offers not a diagnosis but a conversation starter.
+
+**Presence high, search high.** You feel your life is meaningful, and you keep searching: this can be deepening, openness. **Presence high, search low.** You feel your life is meaningful and are not searching now: a calm, stable state, which can sometimes also come with rigidity. **Presence low, search high.** You have not found it yet and are actively searching: this can be constructive, but also restless and painful, especially if it has gone on for a long time. **Presence low, search low.** You do not feel your life is meaningful, and you are not searching either: this can be exhaustion, giving up or avoidance, and it is worth looking at your mood (phq9.total) and talking to someone.
 
 ## How it works {d}
 
 [modell] Searching sharpens when something disrupts the usual order: a change of life stage, a loss, emptiness after a success, a new role, or simply the feeling of "now what?". Then the usual answers are not convincing enough, and a person starts to search.
 
-[kutatás] Negru-Subtirica and colleagues followed 1062 adolescents at three time points over a school year. They found that the search for meaning has a dual nature: it was fed by both broad exploration and ruminative exploration, and it predicted every exploration process. Li and colleagues found in Chinese and Italian adolescents that searching went together with higher distress and presence with lower, through the mediation of self-control. The Chinese adolescents searched more than the Italians.
+[kutatás] Negru-Subtirica and colleagues followed 1,062 adolescents at three time points over one school year. In their view the search for meaning has a dual nature: both broad and ruminative exploration sustained it, and it positively predicted all exploration processes. Li and colleagues found in 270 Chinese and 279 Italian adolescents that search was associated with higher distress and presence with lower distress, through self-control, and that the Chinese adolescents searched more than the Italians.
 
 [magyarázat] This means that the direction and mood of the search matter, not only whether there is one. Broad, curious exploration and circling rumination can give the very same score on the same scale. Culture can also contribute to the level: from one sample it does not follow how much you "should" be searching.
 
@@ -33,15 +37,17 @@ The original structure of the MLQ was also confirmed by Naghiyaee and colleagues
 
 The questionnaire doesn't reveal why you are searching. There are several routes, and they can also act together.
 
-[modell] The first is developmental: in adolescence and young adulthood, forming an identity naturally involves searching. The second is situational: loss, illness, failure, or losing a role that used to give meaning (work, a child, a relationship). The third is personality: more open, curious, reflective people are more inclined to search (here bf.O is related). The fourth is lack: if presence is low, searching can be a groping toward a solution.
+[modell] The first is developmental: in adolescence and young adulthood, forming an identity naturally involves searching. The second is situational: loss, illness, failure, or losing a role that used to give meaning (work, children, relationship). The third is personality: more open, curious, brooding people are more likely to search (bf.O is relevant here). The fourth is lack: if presence is low, searching can be groping towards a solution.
 
-[kutatás] Park's theoretical review treats meaning-making efforts separately from the outcome, and according to the literature examined, the quality of the efforts is not incidental either. Naghiyaee and colleagues found a positive relationship between the two subscales in a patient sample, unlike earlier studies; Qiu and colleagues found that in children around age 11 searching and presence were positively related.
+[kutatás] Park's theoretical review treats meaning-making efforts separately from the outcome, and according to the literature examined, the quality of the efforts is not unimportant either. Naghiyaee and colleagues found a positive relationship between the two subscales in patients living with life-threatening illness, contrary to earlier studies; Qiu and colleagues found in 478 children and adolescents (mean age 11.3 years) that search and presence were positively related.
 
 [magyarázat] That is why searching should not be taken as evidence of lack. At the same time their relationship is not constant: it depends on age, situation and culture.
 
 ## Unmet needs and inner conflict
 
-Several needs can hide in searching: identity, belonging, significance and freedom. Someone who received little support often explores more; someone who was given many choices can be paralyzed by the abundance.
+Several needs can lurk in searching: identity, belonging, significance and freedom.
+
+[modell] It may be that someone who received little support searches more, and it may also be that someone surrounded by many options is paralysed by the abundance. This is a general idea, not a proven rule, and research on choice overload is not unambiguous either.
 
 The inner conflict stretches between "stay" and "set out": between the safe but empty and the meaningful but uncertain. At other times between "I should have known long ago" and "I still haven't found it".
 
@@ -67,6 +73,10 @@ A searching phase can be triggered by a grandparent's death, a child moving out,
 
 **Faith and worldview.** Many search here: among churches, philosophies, communities.
 
+**Age and culture.** The research in this chapter concerns adolescents and patients; I cite none on searching in adulthood and old age.
+
+[magyarázat] It may be that searching is more pronounced in young adulthood, grows with questions of change in midlife, and appears in looking back in old age; this is not a research finding but a question worth asking yourself. Culture also shapes how natural it is to search: in the Chinese and Italian sample of Li et al., the level of search differed.
+
 **Friendship.** Searching can lead to new people, but old friends sometimes don't understand the change.
 
 ## Strengths and blind spots
@@ -81,7 +91,7 @@ A searching phase can be triggered by a grandparent's death, a child moving out,
 
 ## Distinctions
 
-**Presence (mlq.P).** Presence says how meaningful you feel your life to be, search says how much you are exploring. The two together show the most.
+**Presence (mlq.P).** Presence says how meaningful you feel your life is, search says how much you are looking. The two together show the most.
 
 **Curiosity.** Curiosity is general openness, while search is aimed specifically at the meaning of your life.
 
@@ -93,7 +103,7 @@ A searching phase can be triggered by a grandparent's death, a child moving out,
 
 The bands below are only local agreements (the "high" is the interface's cut above 24); there are no norms behind them.
 
-**Lower (5–17).** You are searching little for your purpose right now. This can mean peace, lack of interest or exhaustion; the presence subscale helps tell them apart.
+**Lower (5–17).** You are searching little for your purpose now. This can mean calm, indifference or exhaustion; the presence subscale helps tell them apart.
 
 **Medium (18–24).** The search is moderate and comes up from time to time. Common in changing life stages.
 
@@ -115,7 +125,7 @@ His mentor asks:
 > "Nothing, I don't know yet what I want."
 > "What if for a week you looked at what a translator does?"
 
-Dani follows an acquaintance for a week. He comes home saying that this is not his path, but chemistry might be. The uncertainty didn't disappear, only his question became more concrete.
+Dani follows an acquaintance for a week. He comes home saying this is not his path: the translator sits alone over the text all day, while he is drawn to experimenting. So the following week he signs up for a visit to a chemistry lab. The uncertainty has not gone away, only his question has become more concrete.
 
 [kérdés] Which possibility could you look at and try out next week?
 
@@ -189,7 +199,7 @@ Ask someone older or more experienced than you what gave them direction in their
 
 ## When is it worth asking for help?
 
-If the pondering becomes more and more tormenting, your sleep and appetite change, your daily tasks slip out of your hands, or you feel that life is meaningless and you would like to stop, don't stay alone with it. A family doctor, a psychologist or the 116-123 (Hungary) emotional support line are all a good starting point; in immediate danger 112 is the first call. If you are outside Hungary, call your local emergency number (112 in the EU).
+If the brooding is becoming more and more tormenting, your sleep and appetite change, daily tasks slip out of your hands, or you feel that life is meaningless, and you no longer want to live or you think of self-harm, do not stay alone with it. Your family doctor, a psychologist or the 116-123 Lelki Elsősegély Telefonszolgálat (emotional first-aid helpline) is a good place to start; in immediate danger, 112 is the first call.
 
 ## Literature and limitations {d}
 

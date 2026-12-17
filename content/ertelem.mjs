@@ -31,7 +31,7 @@ makeTest({
 
 /* ═══════════ 2. MLQ — AZ ÉLET ÉRTELME ═══════════ */
 (function(){
-/* Steger (2006): jelenlét (P) és keresés (S), 5–35; a szerző által javasolt határ: 24 felett magas */
+/* Steger (2006): jelenlét (P) és keresés (S), 5–35; helyi megállapodás: 24 felett magas (nem validált sáv) */
 const hi=v=>v>24;
 const QUAD={
   PS:{l:'Megtalált és tovább kereső értelem',d:'Érzed, hogy van értelme az életednek, és közben nyitott vagy arra, hogy mélyítsd vagy továbbgondold. Ez gyakran az aktív, fejlődő élethelyzetek mintája.'},
@@ -45,7 +45,7 @@ makeTest({
     eyebrow:'Meaning in Life Questionnaire · Michael F. Steger',
     title:'Mennyire érzed <em style="color:#d4a017">értelmesnek</em> az életed',
     lead:'Az MLQ két dolgot külön mér: mennyire <strong>érzed jelen</strong> az értelmet az életedben, és mennyire <strong>keresed</strong> azt. A kettő független: lehet valaki egyszerre megtalálta és tovább kereső, és lehet, hogy egyik sem jellemző rá.',
-    intro:'<p><strong>Kitöltés:</strong> szánj egy pillanatot arra, mi teszi számodra fontossá az életed. Mennyire igazak rád az alábbi állítások? Egy állítás fordított pontozású.</p><p>Alskálánként 5–35. A szerző javaslata szerint 24 felett magas.</p>'},
+    intro:'<p><strong>Kitöltés:</strong> szánj egy pillanatot arra, mi teszi számodra fontossá az életed. Mennyire igazak rád az alábbi állítások? Egy állítás fordított pontozású.</p><p>Alskálánként 5–35. A 24 feletti érték megjelölése helyi megállapodás, nem validált sáv.</p>'},
   sections:[{title:'10 állítás',desc:'',items:[
     {s:'P',t:'Értem, mi az életem értelme.'},
     {s:'S',t:'Keresek valamit, amitől az életem értelmesnek érződik.'},
