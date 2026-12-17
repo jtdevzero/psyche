@@ -124,7 +124,7 @@ const M={
   ff:{name:'Tényfeltáró',en:'Fact Finder',color:'#60a5fa',
     init:'Kezdeményező: információgyűjtéssel indítasz. Adatok, háttér, precedens, pontos definíció nélkül nem mozdulsz.',
     acc:'Rugalmas: annyi információt gyűjtesz, amennyi a helyzethez kell, se többet, se kevesebbet.',
-    prev:'Ellenálló: egyszerűsítesz, a lényegre ugrasz, a részletek elvesznek. Mások túlkomplikáltnak látják a kérdéseidet.'},
+    prev:'Ellenálló: egyszerűsítesz, a lényegre ugrasz, a részletek elvesznek. Mások túl felületesnek vagy elhamarkodottnak találhatják a döntéseidet.'},
   ft:{name:'Rendszerező',en:'Follow Thru',color:'#34d399',
     init:'Kezdeményező: struktúrát, rendszert, sorrendet építesz. Egy dolgot végigviszel, mielőtt a következőbe kezdesz.',
     acc:'Rugalmas: alkalmazkodsz a meglévő rendszerekhez, és szükség esetén szervezel.',

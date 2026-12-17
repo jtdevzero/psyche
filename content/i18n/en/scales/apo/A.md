@@ -31,6 +31,8 @@ The sequence typically looks like this: a mistake or hurt happens, anger, a sens
 
 [kutatás] In four studies, Schumann and Dweck found that whether someone accepts responsibility for an offense is related to how they think about their personality: people who see personality as changeable were more likely to take responsibility, probably because for them the situation is more a chance to grow than a threat. In Schumann and Ross's 2010 study, women apologized more, but also reported more offenses, and the judged severity of the offense predicted the apology.
 
+[modell] Receiving and giving an apology are not the same thing: this score shows what makes you believe someone else's apology, and it does not follow that you apologize this way yourself. Read it together with the other four languages: an 8–0 profile rests on a single element, while a balanced one (around 4) accepts several signals. If the profile is lopsided, the missing languages may be the ones other people use.
+
 [magyarázat] This suggests that taking responsibility is not a simple matter of character flaw or virtue, but also depends on mindset and on the threshold for judging an offense. The studies, however, did not measure the category, but general processes.
 
 ## Where it may come from {d}
@@ -47,13 +49,13 @@ Why ownership became key for you, the scale cannot see. Four conceivable paths f
 
 ## Unmet needs and inner conflict
 
-Often what lies in the background here is that what happened be put into words, and that you not have to guard the truth alone. If this does not happen, the hurt can be joined by the nagging doubt that perhaps you misunderstood something after all.
+[magyarázat] Often what lies in the background here is that what happened be put into words, and that you not have to guard the truth alone. If this does not happen, the hurt can be joined by the nagging doubt that perhaps you misunderstood something after all.
 
-The inner tension consists of two sentences: "I wish they would acknowledge it" and "if I demand this, I seem cold." This is especially hard where the responsibility really is shared, but you would expect a one-sided admission.
+[modell] The inner tension consists of two sentences: "I wish they would acknowledge it" and "if I demand this, I seem cold." This is especially hard where the responsibility really is shared, but you would expect a one-sided admission.
 
 ## What the voice sounds like in the body and in language
 
-In the body there can be upper-body tension, a clenched jaw, fast speech when the other person deflects. The language is distinctive: "you always do this," "you too...," "that has nothing to do with it." The authentic version is simple: "I messed up," "this is my responsibility," "I can't let you carry this."
+[példa] In the body there can be upper-body tension, a clenched jaw, fast speech when the other person deflects. The language is distinctive: "you always do this," "you too...," "that has nothing to do with it." The authentic version is simple: "I messed up," "this is my responsibility," "I can't let you carry this."
 
 ## Typical automatic thoughts
 
@@ -75,7 +77,7 @@ The cycle can ease if the person who made the mistake first states their own par
 
 **Partnership.** Here acknowledgment is often emotionally charged: "you were right" carries more meaning than a promise.
 
-**Family.** If an adult says out loud that they made a mistake, the child also learns that this is survivable.
+[magyarázat] **Family.** If an adult says out loud that they made a mistake, the child also learns that this is survivable.
 
 **Work.** Clarifying responsibility precisely is often necessary and expected, though how safe it is to admit a mistake also depends on the organizational culture.
 
@@ -85,9 +87,9 @@ The cycle can ease if the person who made the mistake first states their own par
 
 ## Strengths and blind spots
 
-*Strengths.* Someone who looks for the taking of responsibility sees clearly, does not let the mistake blur, and is themselves inclined to admit it when they were wrong.
+[magyarázat] *Strengths.* Someone who looks for the taking of responsibility sees clearly, does not let the mistake blur, and is themselves inclined to admit it when they were wrong.
 
-*Blind spots.* The search for truth sometimes narrows rigidly into a question of guilt, and leaves no room for circumstances or reciprocity. In such cases demanding ownership can also become part of a power struggle.
+[magyarázat] *Blind spots.* The search for truth sometimes narrows rigidly into a question of guilt, and leaves no room for circumstances or reciprocity. In such cases demanding ownership can also become part of a power struggle.
 
 ## Distinctions
 
@@ -98,6 +100,8 @@ The cycle can ease if the person who made the mistake first states their own par
 **Taking responsibility and abuse.** In an abusive relationship, after repeated "it's my fault" the same behavior can return; then the sentence can mean not repair but part of the cycle.
 
 **Responsibility and guilt.** Guilt is a feeling, responsibility is an acknowledgment; both can be present, but they are not the same.
+
+**Forced and sincere apologies.** [magyarázat] When the sentence is extracted under pressure ("say you're sorry!"), the words are there but the ownership is not, and the other person often senses it. [modell] Norms of apology differ between cultures and families: in some places the spoken word counts, in others the deed or simply being present. This scale measures one preference, not the right culture.
 
 ## Low, medium and high scores {d}
 
@@ -168,6 +172,8 @@ Vilmos is silent at first, then nods. Moving the fence will already be part of m
 Notice: a concrete sentence in which the speaker owns the act can melt an old frost.
 
 [kérdés] Is there an old matter in which a single sentence would be enough to open things up?
+
+[példa] **When responsibility really is shared.** Two colleagues clash over a joint project: one sent the material late, the other did not say that the deadline had changed. A "partial admission" then goes in steps: first your own part ("I sent the material late"), then the request ("let's look at where the signal got lost"), and finally a separate conversation about the other person's part. A partial admission is not denial but precision, and it often gets further than mutual blame.
 
 **What do the three stories show together?** Péter peeled off the "but," Anita asked for the concrete actor, Vilmos heard an "it's my fault" said aloud. What they share is the simple, concrete form of ownership.
 

@@ -235,7 +235,12 @@
    "label": "Gable és mtsai · Will you be there for me when things go right? Supportive responses to positive event disclosures",
    "type": "Párokon végzett megfigyeléses vizsgálat",
    "ref": "17059309",
-   "year": 2006
+   "year": 2006,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "saggino2018": {
    "label": "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
@@ -3348,19 +3353,34 @@
    "label": "Janssen és mtsai · The Sexual Inhibition (SIS) and Sexual Excitation (SES) Scales: I. Measuring sexual inhibition and excitation proneness in men",
    "type": "Mérőeszköz-fejlesztés (408 férfi, két további minta: 459 és 313 fő)",
    "ref": "12476243",
-   "year": 2002
+   "year": 2002,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "janssen2002b": {
    "label": "Janssen és mtsai · The Sexual Inhibition (SIS) and Sexual Excitation (SES) Scales: II. Predicting psychophysiological response pattens",
    "type": "Laboratóriumi vizsgálat (40 férfi)",
    "ref": "12476244",
-   "year": 2002
+   "year": 2002,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bancroft2000": {
    "label": "Bancroft és Janssen · The dual control model of male sexual response: a theoretical approach to centrally mediated erectile dysfunction",
    "type": "Elméleti modell",
    "ref": "10880822",
-   "year": 2000
+   "year": 2000,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bancroft2009": {
    "label": "Bancroft és mtsai · The dual control model: current status and future directions",
@@ -3384,13 +3404,23 @@
    "label": "Nowosielski és mtsai · Sexual Inhibition and Sexual Excitation Scales in Men: Psychometric Properties of a Polish Adaptation",
    "type": "Mérőeszköz-vizsgálat (lengyel változat, 498 férfi)",
    "ref": "32964350",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "louizos2014": {
    "label": "Louizos és mtsai · Changes in sexual inhibition and excitation during PDE5I therapy",
    "type": "Követéses vizsgálat (PDE5-gátlóval kezelt férfiak)",
    "ref": "24451167",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "barlow1986": {
    "label": "Barlow · Causes of sexual dysfunction: the role of anxiety and cognitive interference",
@@ -3678,13 +3708,23 @@
    "label": "Ogunyemi és mtsai · The Associations Between Residents' Behavior and the Thomas-Kilmann Conflict MODE Instrument",
    "type": "Összehasonlító vizsgálat (19 rezidens)",
    "ref": "21975897",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "labrague2018": {
    "label": "Labrague és mtsai · An integrative review on conflict management styles among nursing professionals: implications for nursing management",
    "type": "Integratív áttekintés (25 vizsgálat)",
    "ref": "30155953",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "zhang2024": {
    "label": "Zhang és mtsai · The influence of different conflict management styles on depressive symptoms in employees: the mediating role of emotional exhaustion",
@@ -4080,7 +4120,12 @@
    "label": "Mesmer-Magnus és DeChurch · Information sharing and team performance: a meta-analysis",
    "type": "Metaanalízis",
    "ref": "19271807",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "sanfey2003": {
    "label": "Sanfey és mtsai · The neural basis of economic decision-making in the Ultimatum Game",
@@ -4104,7 +4149,12 @@
    "label": "Fehr és mtsai · The road to forgiveness: a meta-analytic synthesis of its situational and dispositional correlates",
    "type": "Metaanalízis",
    "ref": "20804242",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "wade2014": {
    "label": "Wade és mtsai · Efficacy of psychotherapeutic interventions to promote forgiveness: a meta-analysis",
@@ -4272,7 +4322,12 @@
    "label": "Levenson és mtsai · Long-term marriage: age, gender, and satisfaction",
    "type": "Párokon végzett megfigyeléses vizsgálat (156 házasság)",
    "ref": "8323733",
-   "year": 1993
+   "year": 1993,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gottman1999": {
    "label": "Gottman és Levenson · Rebound from marital conflict and divorce prediction",
@@ -4290,13 +4345,23 @@
    "label": "Carrère és mtsai · Predicting marital stability and divorce in newlywed couples",
    "type": "Követéses vizsgálat (95 újházas pár)",
    "ref": "10740681",
-   "year": 2000
+   "year": 2000,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gottman2002": {
    "label": "Gottman és Levenson · A two-factor model for predicting when a couple will divorce: exploratory analyses using 14-year longitudinal data",
    "type": "Feltáró követéses elemzés (14 év)",
    "ref": "11924092",
-   "year": 2002
+   "year": 2002,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "dekay2002": {
    "label": "DeKay és mtsai · Searching for a two-factor model of marriage duration: commentary on Gottman and Levenson",
@@ -4344,7 +4409,12 @@
    "label": "Parks-Leduc és mtsai · Personality traits and personal values: a meta-analysis",
    "type": "Metaanalízis (60 vizsgálat)",
    "ref": "24963077",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "sagiv2022": {
    "label": "Sagiv és Schwartz · Personal Values Across Cultures",
@@ -4374,7 +4444,12 @@
    "label": "Bardi és mtsai · Value stability and change during self-chosen life transitions: self-selection versus socialization effects",
    "type": "Három longitudinális vizsgálat",
    "ref": "24219783",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "zercher2015": {
    "label": "Zercher és mtsai · The comparability of the universalism value over time and across countries in the European Social Survey: exact vs. approximate measurement invariance",
@@ -4386,7 +4461,12 @@
    "label": "Fischer és Boer · Motivational Basis of Personality Traits: A Meta-Analysis of Value-Personality Correlations",
    "type": "Metaanalízis (14 ország, 9935 fő)",
    "ref": "25142346",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "schwartz2000": {
    "label": "Schwartz és mtsai · Worries and values",
@@ -5568,13 +5648,23 @@
    "label": "Dahlem és mtsai · The Multidimensional Scale of Perceived Social Support: a confirmation study",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "1757578",
-   "year": 1991
+   "year": 1991,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "canty2000": {
    "label": "Canty-Mitchell és Zimet · Psychometric properties of the Multidimensional Scale of Perceived Social Support in urban adolescents",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "10945123",
-   "year": 2000
+   "year": 2000,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "cohen1985": {
    "label": "Cohen és Wills · Stress, social support, and the buffering hypothesis",
@@ -5598,13 +5688,23 @@
    "label": "Rueger és mtsai · A meta-analytic review of the association between perceived social support and depression in childhood and adolescence",
    "type": "Metaanalízis",
    "ref": "27504934",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gariepy2016": {
    "label": "Gariépy és mtsai · Social support and protection from depression: systematic review of current findings in Western countries",
    "type": "Szisztematikus áttekintés",
    "ref": "27445355",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "lakey2011": {
    "label": "Lakey és Orehek · Relational regulation theory: a new approach to explain the link between perceived social support and mental health",
@@ -5628,25 +5728,45 @@
    "label": "Funk és Rogge · Testing the ruler with item response theory: increasing precision of measurement for relationship satisfaction with the Couples Satisfaction Index",
    "type": "Mérőeszköz-fejlesztés (CSI)",
    "ref": "18179329",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "robles2014": {
    "label": "Robles és mtsai · Marital quality and health: a meta-analytic review",
    "type": "Metaanalízis",
    "ref": "23527470",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "karney1995": {
    "label": "Karney és Bradbury · The longitudinal course of marital quality and stability: a review of theory, method, and research",
    "type": "Szisztematikus áttekintés",
    "ref": "7644604",
-   "year": 1995
+   "year": 1995,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "karney2020": {
    "label": "Karney és Bradbury · Research on Marital Satisfaction and Stability in the 2010s: Challenging Conventional Wisdom",
    "type": "Áttekintés",
    "ref": "34108739",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "whisman1999": {
    "label": "Whisman és Bruce · Marital dissatisfaction and incidence of major depressive episode in a community sample",
@@ -5658,13 +5778,23 @@
    "label": "Graham és mtsai · The reliability of relationship satisfaction: a reliability generalization meta-analysis",
    "type": "Metaanalízis",
    "ref": "21355645",
-   "year": 2011
+   "year": 2011,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "rogge2017": {
    "label": "Rogge és mtsai · Positive and negative evaluation of relationships: Development and validation of the Positive-Negative Relationship Quality (PN-RQ) scale",
    "type": "Mérőeszköz-fejlesztés (PN-RQ)",
    "ref": "27736125",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "csiItems": {
    "label": "Jitaru és mtsai · The Moderator Role of Interpersonal Emotion Regulation on the Associations between Commitment, Intimacy, and Couple Satisfaction",
@@ -5911,6 +6041,28 @@
    "type": "Az eredeti közlemény (RRS-10)",
    "ref": "https://doi.org/10.1023/A:1023910315561",
    "year": 2003
+  },
+  "schwartz2002": {
+   "label": "Schwartz és mtsai · Maximizing versus satisficing: happiness is a matter of choice",
+   "type": "Kérdőíves és kísérleti vizsgálatok (hét minta, négy vizsgálat)",
+   "ref": "12416921",
+   "year": 2002,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
+  },
+  "iyengar2006": {
+   "label": "Iyengar és mtsai · Doing better but feeling worse. Looking for the \"best\" job undermines satisfaction",
+   "type": "Követéses vizsgálat (végzős hallgatók álláskeresése)",
+   "ref": "16466422",
+   "year": 2006,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   }
  }
 }

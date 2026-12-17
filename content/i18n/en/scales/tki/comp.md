@@ -25,9 +25,11 @@ The score doesn't tell you whether you are tough, and it doesn't predict how the
 
 The model uses two axes: how much you pursue your own interest, and how much the other person's. The competing mode is the corner of "a lot of mine, little of yours." According to the model, everyone uses all five modes, just with different frequency and in different situations.
 
-The momentary sequence is easy to follow. Trigger: someone stands in your way, or asks for something you don't consider right. Thought: "I can't give way on this." Feeling: tension, momentum, sometimes anger or a wish to prove yourself. In the body: a straightening posture, a rising voice, a quickening heartbeat. In behavior: firm arguing, interrupting, pressure, deciding in advance. The consequence depends on the situation: if you were right and it was urgent, you gained time; if not, you may lose information and trust.
+[modell] The moment-to-moment sequence is easy to follow. Trigger: someone gets in your way or asks for something you do not think is right. The thought: "I can't give in on this." The feeling: tension, drive, sometimes anger or a wish to prove yourself. In the body there may be a straightening posture, a rising voice, a faster heartbeat. In behavior: firm arguing, interrupting, pressure, deciding ahead. The consequence depends on the situation: if you were right and it was urgent, you gained time; if not, you may lose information and trust.
 
 [kutatás] In 2010, Ogunyemi and colleagues examined 19 residents with the TKI. Among the "contributing" residents who also took on administrative tasks, the competing score was higher (58% versus 17%), while in the problematic group in need of remediation, avoiding and accommodating were higher. The sample is very small, and the study does not say that competing is "good."
+
+[kutatás] According to the integrative review of Labrague et al. (2018), summarizing 25 studies, nurses most often used the integrating (collaborating) mode, then accommodating, and avoiding and competing least often. This is a group-level, non-Hungarian result and does not describe your situation.
 
 [magyarázat] At most, this shows that firm stands in certain roles and situations can go together with effective functioning. What is cause and what is consequence does not become clear.
 
@@ -35,21 +37,19 @@ The momentary sequence is easy to follow. Trigger: someone stands in your way, o
 
 Where your toughness comes from, a questionnaire can't know. Four possible paths follow; they can combine, but none of them may be yours.
 
-[modell] The first is role: where the decision is your responsibility, decisiveness is expected, and over time it can become habit. Managers, paramedics and athletes often belong here.
+[modell] The first is role: where the decision is your responsibility, decisiveness is expected, and over time it can become habit. This may occur more often in leading or emergency roles, but it does not follow that everyone in them is like this.
 
 [magyarázat] The second is learned success. If persistence has often paid off (for example in the family or at school), the competing move becomes self-evident. The third is protection: someone who earlier experienced that if you don't fight, nobody takes you into account may choose the fight more easily. The fourth is temperament and culture.
 
-[kutatás] In 2002, in four studies, Gelfand and colleagues found that during a dispute, self-serving judgments about fairness are more common in individualist cultures (for example the United States) and less so in collectivist cultures (for example Japan). The sample is not Hungarian, and this is not about the origin of the competing mode.
-
 ## Unmet needs and inner conflict
 
-Behind competing there is often the need for efficiency, dignity, truth or safety. Someone who has learned that a mild voice gets lost doesn't dare use less.
+[magyarázat] Behind competing there may often be a need for effectiveness, dignity, justice or safety. Someone who has learned that a gentle voice gets lost may find it harder to use less of it.
 
-The inner tension usually runs between two sentences: "if I don't push, it won't happen" and "why don't they want to work with me?" Both can be true at once.
+[modell] The inner tension usually runs between two sentences: "if I don't push, it won't happen" and "why don't they want to work with me?" Both can be true at once.
 
 ## How the voice sounds in the body and in language
 
-The pace of the competing state is fast, the sentences are short, often declarative: "this is how it'll be," "there's nothing to discuss." The questions are rhetorical. In the body: muscle tension in the shoulders and jaw, a torso turning forward, few breaks in eye contact.
+[példa] The competing state has a fast tempo, the sentences are short, often declarative: "this is how it will be", "there is nothing to talk about". The questions are rhetorical. In the body there is muscle tension in the shoulders and jaw, a forward-leaning torso, sustained eye contact.
 
 Notice where you feel the "I have to win" first: in your chest, your hands, your throat? This early signal is also good for deciding, before the sentence, whether you really want to use this mode.
 
@@ -75,11 +75,11 @@ The maintaining cycle is simple: pressure, the other person withdraws or falls s
 
 **Family.** As a parent, a firm rule is useful, but if every argument ends in a command, the child doesn't learn to negotiate.
 
-**Work.** Here the useful range is the largest (crisis, deadline), and so is the risk: the team doesn't speak up when you make a mistake.
+**Work.** Here the useful range is the largest (crisis, deadline), and so is the risk: the team doesn't speak up when you make a mistake. With a power asymmetry (boss and subordinate), competitive behavior can also be a safety issue for the other party: if they do not dare to say no, silence is not agreement. It may happen that different assertiveness is expected of women and men; this depends on the situation and was not examined in this chapter.
 
 **Friendship.** In arguments between friends, victory is rarely worth as much as the friend.
 
-**Health and body.** Lasting competing tension can leave a mark on the body too: sleep, muscle tension, irritability.
+[magyarázat] **Health and body.** Lasting competing tension can leave a mark on the body too: sleep, muscle tension, irritability.
 
 ## Strengths and blind spots
 
@@ -99,15 +99,17 @@ The maintaining cycle is simple: pressure, the other person withdraws or falls s
 
 **Harassment, abuse.** The competing mode is not the same as someone threatening or intimidating. This scale is not suited to that.
 
+[magyarázat] **Together with the other four modes.** It is worth reading the competing score together with the collaborating, compromising, avoiding and accommodating modes (tki.coll, tki.compr, tki.avoid, tki.acc); the summary indices of the questionnaire, assertiveness (tki.assert) and cooperativeness (tki.coop), help with this too. High competing and high collaborating scores: a firm style that also takes the other person seriously; high competing and low cooperating scores: the habit of "having to win".
+
 ## Low, medium and high score {d}
 
-The value falls between 1 and 5. We drew the three ranges ourselves, with no measurement behind them: neither a norm nor a clinical threshold.
+The value lies between 1 and 5. We drew the three ranges ourselves (2.4 or less; 2.5–3.5; 3.6 or more); no measurement stands behind them: neither a norm nor a clinical threshold.
 
-**Low (below 2, and between 2 and 3).** You rarely assert your position openly. This can be peaceful too, but if an important stand is missing in the meantime, it's worth looking at who pays for it.
+**Low (2.4 or less).** You rarely assert your position openly. This can be peaceful, but if an important stand is missing along the way, it is worth looking at who pays for it.
 
-**Medium (3–4).** You switch depending on the situation: sometimes you stand up harder, sometimes you don't.
+**Medium (2.5–3.5).** You switch depending on the situation: sometimes you stand firmer, sometimes not.
 
-**High (above 4).** The competing mode is often your first reaction. That is not a flaw, but it's worth looking at how many arguments you chose it in deliberately.
+**High (3.6 or more).** The competing mode is often your first reaction. This is not a fault, but it is worth checking in how many arguments you chose it consciously.
 
 The ranges are not grades; the value of the mode depends on the situation.
 
@@ -117,9 +119,9 @@ Bence, Réka and Márta are invented characters; they show three different faces
 
 ### Bence, 34, site manager
 
-Bence notices a structural defect in the stairwell, and the matter can't wait: he stops the work. The foreman protests, but Bence doesn't give way. It later turns out that the defect was real.
+Bence notices a structural defect in the stairwell, and the danger can't wait: he stops the work. The foreman protests, but Bence doesn't give way. It later turns out that the defect was real.
 
-[példa] Here the competing mode saved lives: the stakes were high, the time short. The problem was what came afterwards: Bence handed out orders all week, and the crew fell silent.
+[példa] The stop was not competing in the TKI sense but a firm, mandatory stand on a safety matter: the stakes were high, the time short. The competing started afterwards: Bence handed out orders all week, and the crew fell silent.
 
 > "We couldn't say anything, because you'd have shut it down anyway."
 > "It was because of the defect."
@@ -161,6 +163,8 @@ Márta thinks about this for days, and at the next meeting she starts with a que
 What is worth observing? Staying away is feedback too.
 
 [kérdés] Who falls silent next to you, and what would they say if they felt safe?
+
+[példa] **From the other side.** Dani in the crew says: "By the time I open my mouth, they have already decided." He does not object because he fears dropping out of the team, but he does not report mistakes in time either. If Bence asked ("What do you see?"), Dani could bring up what he sees. The silence of the withdrawing party is information, not agreement.
 
 **What do the three stories show together?** Bence gave the team time alongside the mode, Réka practiced switching roles, Márta practiced asking. All three gains came with keeping the decisiveness.
 
@@ -209,12 +213,20 @@ After a strong argument, say: "I stand by the content, and I'm sorry for the ton
 
 *Careful:* only if you feel it that way.
 
+### 5. Time-out during an argument
+
+*Goal:* interrupting the heat in order to repair. *Time:* as occasion arises.
+
+Say: "I'm speaking too heatedly now, I need ten minutes, and I will come back." Step away, breathe slowly, then return and start with what you heard from the other person. A repair sentence: "My position stays, I regret the tone, let's look at it together."
+
+*Watch out:* a time-out is not running away: say when you will be back, and keep to it.
+
 ## When is it worth seeking help?
 
 If your arguments regularly turn rough, your relationships suffer because of it, or you are afraid of yourself or of others because of your anger, a psychologist, a mediator or a coach can help. If you have thoughts of harming yourself or someone else, you can talk to someone on 116-123 (Hungary), and in immediate danger 112 should be called. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## Literature and limits {d}
 
-[kutatás] References: the TKI and resident performance (Ogunyemi 2010), the distribution of styles among health-profession students (Sportsman 2007) and nurses (Labrague 2018; according to the review, nurses used competing the least often), the stability of the mode during the first residency year (Kulesa 2023, where the average styles barely changed), and the role of culture in disputes (Gelfand 2002). All are group-level and based on non-Hungarian samples.
+[kutatás] References: the TKI and resident performance (Ogunyemi 2010), nurses' conflict management styles (Labrague 2018) and the role of culture in disputes (Gelfand 2002). All are group-level and were done on non-Hungarian samples.
 
 Finally, the narrow frame: a compilation of five questions, made locally, not validated; no expert has read it through; the result shows a situation-dependent tendency, not a type.

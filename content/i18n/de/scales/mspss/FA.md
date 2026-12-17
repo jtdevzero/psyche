@@ -17,17 +17,19 @@ title: Familie (MSPSS-Subskala)
 
 ## Was die Skala misst und was nicht {d}
 
-Die ursprüngliche Beschreibung der Skala (Zimet und Kollegen, 1988) unterscheidet drei Quellen, von denen die Familie eine ist. Spätere Analysen an mehreren Stichproben stützten die dreiteilige Gruppierung der Items (Zimet und Kollegen, 1990). In einer Untersuchung an Jugendlichen hing die Familien-Subskala auch mit einer Skala zur familiären Fürsorge zusammen, was ihre inhaltliche Gültigkeit stützte (Canty-Mitchell und Zimet, 2000).
+Die ursprüngliche Beschreibung der Skala (Zimet und Kollegen, 1988) unterscheidet drei Quellen, von denen die Familie eine ist. Spätere Analysen an mehreren Stichproben stützten die dreiteilige Gruppierung der Items (Zimet und Kollegen, 1990). In einer Untersuchung an Jugendlichen stützten die Zusammenhänge mit einer Skala zur familiären Fürsorge die diskriminante Validität der Familien-Subskala (Canty-Mitchell und Zimet, 2000).
 
-Die vier Familien-Items handeln von zwei Arten der Unterstützung: praktischer und emotionaler Hilfe sowie davon, ob du über deine Schwierigkeiten sprechen kannst. Sie sagen nicht, wie ausgeglichen du mit deiner Familie bist, wie sehr dich eine Erwartung belastet oder ob es eine Beziehung gibt, von der du von vornherein nichts erbittest. Eine validierte ungarische Fassung ist mir nicht bekannt, ein Bereichsgrenzwert konnte anhand des Originaltextes nicht überprüft werden.
+Die vier Familien-Items handeln von zwei Arten der Unterstützung: praktischer und emotionaler Hilfe sowie davon, ob du über deine Schwierigkeiten sprechen kannst. Die vier Items lassen sich auch einzeln lesen: Hilfsbereitschaft, emotionale Stütze, Sprechen-Können und Verlässlichkeit bei Entscheidungen können voneinander abweichen. Die Subskala misst wahrgenommene Unterstützung, also wie erreichbar du Hilfe empfindest, nicht wie viel du tatsächlich erhalten hast: Neben einem Menschen können Verwandte viel tun, während er davon wenig wahrnimmt, und umgekehrt. Sie sagt nicht, wie ausgeglichen du mit deiner Familie bist, wie sehr dich eine Erwartung belastet oder ob es eine Beziehung gibt, von der du von vornherein nichts erbittest. Eine ungarischsprachige Validierungsarbeit habe ich in der verfügbaren Datenbank (PubMed) nicht gefunden; eine heimische Adaptation kann existieren, ich konnte sie aber nicht überprüfen. Ein Bereichsgrenzwert konnte anhand des Originaltextes nicht überprüft werden.
 
 ## Wie sie funktioniert {d}
 
-[kutatás] In Kindheit und Jugend zählt soziale Unterstützung vor allem von den Eltern. Nach der systematischen Übersichtsarbeit von Gariépy und Kollegen (2016) ist die elterliche Unterstützung in dieser Lebensphase der wichtigste Schutz vor Depression, während sich Erwachsene eher auf den Ehepartner und dann auf die Familie stützten. Laut der Metaanalyse von Rueger und Kollegen (2016) besteht zwischen der wahrgenommenen Unterstützung von Kindern und Jugendlichen und depressiven Symptomen ein mäßig schwacher Zusammenhang (r = 0,26); je nach Quelle der Unterstützung fanden sie unterschiedliche Muster.
+[kutatás] In Kindheit und Jugend zählt soziale Unterstützung vor allem von den Eltern. Nach der systematischen Übersichtsarbeit von Gariépy und Kollegen (2016) ist die elterliche Unterstützung in dieser Lebensphase der wichtigste Schutz vor Depression, während sich Erwachsene eher auf den Ehepartner und dann auf die Familie stützten. Die Metaanalyse von Rueger und Kollegen (2016) fand auf Grundlage von 341 Studien und 273.149 Teilnehmenden eine Gesamteffektgröße von r = 0,26 zwischen wahrgenommener Unterstützung und Depression bei Kindern und Jugendlichen (zugunsten des Modells der allgemeinen Vorteile: mehr Unterstützung, weniger Symptome); je nach Quelle der Unterstützung fanden sie unterschiedliche Muster.
 
 [modell] Nach dem Stresspuffer-Modell schützt Unterstützung vor allem bei großer Belastung (Cohen und Wills, 1985). Eine Studie an Studierenden bestätigte das teilweise: Unterstützung hing nur bei denen mit der Depression zusammen, die hohen Lebensstress erlebten (Dahlem und Kollegen, 1991).
 
-[magyarázat] Familiäre Unterstützung ist besonders, weil man sie nicht auswählen kann: Mit den Menschen, die man bekommen hat, muss man etwas anfangen. Das erklärt, warum Verbundenheit und Distanz gleichzeitig vorhanden sein können.
+[modell] Ein möglicher Kreislauf: Der Gedanke lautet „sie würden mich ohnehin nicht verstehen“, das Gefühl ist Angst oder Scham, der Körper spannt sich an, das Verhalten ist Schweigen oder Themenwechsel. Die Familie sieht daran, dass etwas nicht stimmt, und fragt mehr, und du ziehst dich noch weiter zurück. Der Kreislauf ist eine Abwehr, kein Fehler, und ein kleines, sicheres Aussprechen kann ihn lindern.
+
+[magyarázat] Die Herkunftsfamilie wählst du nicht: Mit den Menschen, die du bekommen hast, musst du etwas anfangen; eine gewählte Familie ist anders, dort entscheidest du. Das erklärt, warum Verbundenheit und Distanz gleichzeitig vorhanden sein können.
 
 ## Woher es kommen kann {d}
 
@@ -52,23 +54,23 @@ Familienfeiern, Fragen zur Arbeit oder zur Partnerschaft oder eine Entscheidung,
 
 ## Lebensbereiche
 
-**Partnerschaft:** Die Meinung der Familie kann sich auch in der Beurteilung deines Partners zeigen. **Arbeit:** Familiäre Erwartungen können Berufswahl oder Arbeitsgewohnheiten prägen. **Freundschaft:** Neben der Familie bieten Freunde oft eine andere Form der Unterstützung. **Gesundheit:** Bei Krankheit kann das Gleichgewicht zwischen familiärer Fürsorge und eigenständiger Entscheidung wichtig sein.
+**Partnerschaft:** Die Meinung der Familie kann sich auch in der Beurteilung deines Partners zeigen. **Arbeit:** Familiäre Erwartungen können Berufswahl oder Arbeitsgewohnheiten prägen. **Freundschaft:** Neben der Familie bieten Freunde oft eine andere Form der Unterstützung. **Gesundheit:** Bei Krankheit kann das Gleichgewicht zwischen familiärer Fürsorge und eigenständiger Entscheidung wichtig sein. Der Familienbegriff unterscheidet sich je nach Kultur und Lebenssituation: Mancherorts gehört die weitere Verwandtschaft zur Familie, anderswo die nächsten zwei, drei Menschen. Ist die Beziehung abgebrochen oder fern (getrennte Eltern, ein verlorenes Familienmitglied, im Ausland lebende Verwandte), fragt die Subskala dennoch, was du heute als erreichbar empfindest.
+
+[kérdés] Wer gehört bei dir zur „Familie“, und hat sich das in den letzten Jahren geändert, zum Beispiel durch Umzug, Scheidung oder Verlust?
 
 ## Stärken und blinde Flecken
 
 Bei hohem Mittelwert ist die Familie eine Ressource: Sie hilft bei praktischen wie emotionalen Schwierigkeiten. Der blinde Fleck: Unterstützung kann manchmal auch Lenkung bedeuten, und Fürsorge ist schwer von Einmischung zu unterscheiden. Bei niedrigerem Mittelwert kann Unabhängigkeit oder ein eigener Weg eine Stärke sein; der blinde Fleck ist, dass der Schmerz über das Fehlen der Familie unbemerkt bleiben kann.
 
-[magyarázat] Die vier Aussagen der Familien-Subskala fragen, wie erreichbar du die Hilfe deiner Familie empfindest: praktische Unterstützung, emotionale Hilfe, Verlässlichkeit bei Entscheidungen und ob du zu Hause über deine Probleme sprechen kannst. Wichtig ist, dass dies deine eigene Erfahrung dessen ist, was verfügbar ist, nicht die tatsächliche Leistung der Familie. Es kann sein, dass Verwandte viel tun und jemand davon dennoch wenig wahrnimmt, und umgekehrt.
-
-[kérdés] Wer gehört bei dir zur „Familie“, und hat sich das in den letzten Jahren geändert, zum Beispiel durch Umzug, Scheidung oder Verlust?
-
 ## Abgrenzung
 
 **Familie und besondere Person.** Ist das Familienmitglied zugleich der nächste Mensch, können sich die beiden Subskalen überschneiden. **Familie und Bindungsvermeidung.** Die Vermeidungsdimension des ECR-R beschreibt deine Distanz zur Nähe, die familiäre Unterstützung dagegen, wie zugänglich du deine Familie empfindest. **Unterstützung und missbrauchende Familie.** Waren oder sind in der Familie Misshandlung, Einschüchterung oder Kontrolle vorhanden, bekommt die Frage nach „Unterstützung“ ein anderes Gewicht; in dieser Lage hilft eine Fachperson sicher weiter.
 
+[magyarázat] **Die drei Subskalen zusammen.** Ist nur die Familie niedrig, kann Unterstützung von Freunden oder einer bedeutsamen Person sie ausgleichen; es lohnt sich zu schauen, was hinter dem Fehlen in der Familie steht. Sind alle drei niedrig, ist die Frage eher, was das Um-Hilfe-Bitten erschwert. Ist die Familie hoch, Freunde oder die bedeutsame Person aber niedrig, kann sich die Unterstützung auf eine einzige Quelle verengen. Alle drei siehst du zusammen im Gesamtmittelwert (mspss.total).
+
 ## Niedrige, mittlere und hohe Punktzahl {d}
 
-Die drei Beschreibungen beruhen nur auf der üblichen Einteilung des Bereichs 1–7; es ist kein veröffentlichter oder aus der Forschung übernommener Bereichsgrenzwert.
+Die drei Beschreibungen beruhen auf Dritteln des Bereichs 1–7: niedrigerer Mittelwert 1,0–3,0, mittlerer 3,1–5,0, höherer 5,1–7,0. Das ist die eigene beschreibende Festlegung dieses Kapitels, keine veröffentlichte oder aus Forschung übernommene Bereichsgrenze, und auch die Ergebnisansicht verwendet keine Bereiche.
 
 **Niedrigerer Mittelwert:** Deine Familie erscheint dir im Moment kaum als erreichbare Stütze. Der Grund kann Entfernung, Streit, Abwesenheit oder andere Erfahrung sein. **Mittlerer Mittelwert:** Die Unterstützung hängt von der Situation ab; bei manchen Themen kannst du mit ihr rechnen, bei anderen nicht. **Höherer Mittelwert:** Du zählst gern auf deine Familie. Das heißt nicht, dass ihr in jeder Frage einer Meinung seid.
 
@@ -100,6 +102,8 @@ Ilonas Mittelwert beträgt 4,4. Sie sorgt für ihre Mutter, während ihre Geschw
 
 > „Sie sehen nicht, wie viel ich tue.“
 > „Was würdest du konkret für nächste Woche von ihnen erbitten?“
+
+[példa] **Wenn die Fürsorge erschöpft.** Ilona schläft seit Monaten kaum, ist gereizt, und ihre alten Beschäftigungen tun ihr nicht mehr gut. Das können Zeichen anhaltender Belastung sein, keine Charakterfehler. Es kann helfen, die Geschwister um eine konkrete Aufgabe zu bitten (zum Beispiel einen Nachmittag pro Woche), beim Hausarzt oder der örtlichen Familienberatung nach Unterstützung für Pflegende zu fragen und mit jemandem zu sprechen, der nicht zur Familie gehört. Hält die Erschöpfung an oder verdüstern sich ihre Gedanken, lohnt es sich, Fachleute aufzusuchen; mit dem Lelki Elsősegély kannst du jederzeit unter 116-123 sprechen, bei unmittelbarer Gefahr kannst du die 112 anrufen.
 
 [kérdés] Welche Aufgabe würdest du abgeben, wenn ein Geschwister sie übernähme?
 

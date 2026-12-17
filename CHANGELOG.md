@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (00. csomag)
+
+- Kilenc fejezet átnézése a lektori jelentés alapján: apo.A, csi.total, gott.maps, kolbe.ff, mspss.FA, pvq.SE, sisses.sis1, tki.comp, via.teamwork. A pontozási kódhoz nem nyúltunk.
+- **Súlyos hibák:** csi.total: a fejezet sávokat adott („7 vagy kevesebb”, „14 vagy több”), miközben a kérdőív szándékosan nem használ sávot; a szakasz leíró, sávmentes szöveg lett (en/de is). gott.maps: a „DeKay 2002” tévesen szerepelt, a forrás Gottman és Levenson 2002 (az absztrakt szerint utólagos modell 21 elvált párral a 79-ből); a kapcsolat.mjs bevezetőjéből kikerült a „nagy pontossággal jelezte előre” állítás.
+- **Források:** 28 PubMed-rekord összevetve az absztraktokkal; az `sources.json`-ban 26 bejegyzés kapott `claimCheck`-et, két új ellenőrzött forrás (Schwartz 2002, Iyengar 2006) került a kolbe.ff-hez, a kulesa2023 és sportsman2007 kikerült a tki.comp-ból. Javítva: Carrère 2000 (87,4% a második mérési időpontnál, 81% a harmadiknál), Canty-Mitchell 2000 (diszkriminatív érvényesség), Rueger 2016 (341 vizsgálat, 273 149 fő), mspss.FA `dahlem1991` kulcs.
+- **Bővítés:** új szakaszok, bekezdések, esetek és gyakorlatok mind a három nyelven (az en/de gépi fordítás); új „Mikor érdemes segítséget kérni?” szakasz a via.teamwork-ben.
+- Mért állapot: 264/264 fejezet teljesíti a szint-minimumot, közös szöveg 7,7%.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

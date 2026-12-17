@@ -20,9 +20,9 @@ updated: 2026-12-16
 
 ## Mit mér a skála, és mit nem {d}
 
-A Couples Satisfaction Index-et Funk és Rogge (2007) fejlesztette ki: több mint ötezer online résztvevő válaszait elemezték, és a régebbi, hosszabb skálákat (például a Dyadic Adjustment Scale-t és a Marital Adjustment Test-et) hasonlították a tételkészlet elemzéséből kialakított új skálákhoz. A szerzők szerint az új skálák mérési pontossága nagyobb volt a régieknél, és ugyanazt a konstruktumot ragadták meg.
+A Couples Satisfaction Index-et Funk és Rogge (2007) fejlesztette ki. Több mint ötezer online résztvevő válaszait elemezték: nyolc régebbi, hosszabb mérőeszközt (például a Dyadic Adjustment Scale-t és a Marital Adjustment Test-et) és további 75 tételt vetettek össze, és ebből az elemzésből alakították ki az új skálákat. A szerzők szerint az új skálák mérési pontossága nagyobb volt a régieknél, és ugyanazt a konstruktumot ragadták meg.
 
-A CSI-4 a globális elégedettséget méri: egyetlen számot ad. Nem mutatja meg, miből áll össze az elégedettség vagy elégedetlenség (konfliktus, intimitás, közös célok), és azt sem, mit gondol a partnered. A kapcsolat jövőjét, a bántalmazás vagy a bizalom kérdéseit nem tárja fel. Magyar validált változatot nem találtam. A szakirodalomban terjedő határértéket az alapcikkből nem tudtam ellenőrizni, ezért sávot sem használunk.
+A CSI-4 a globális elégedettséget méri: egyetlen számot ad. Nem mutatja meg, miből áll össze az elégedettség vagy elégedetlenség (konfliktus, intimitás, közös célok), és azt sem, mit gondol a partnered. A kapcsolat jövőjét, a bántalmazás vagy a bizalom kérdéseit nem tárja fel. Magyar validált változatot nem találtam. A szakirodalomban terjedő határértéket az alapcikkből nem tudtam ellenőrizni, ezért sávot sem használunk. A négy tétel külön is olvasható: boldogság (0–6), melegség és kényelem, jutalmazó jelleg, összkép (mindhárom 0–5). Mivel az első tétel skálája hosszabb, az összeg nem négy egyenlő súlyú rész. Ugyanaz a 17 például 5+4+4+4 vagy 6+3+4+4 pontból is összejöhet, ezért az egyes tételeket is érdemes megnézned.
 
 ## Hogyan működik {d}
 
@@ -30,7 +30,9 @@ A CSI-4 a globális elégedettséget méri: egyetlen számot ad. Nem mutatja meg
 
 [modell] A kapcsolati elégedettség tehát lehet alacsony azért, mert kevés a jó, vagy azért, mert sok a nehéz. A két eset más-más lépést kíván: az elsőnél több közös jó élmény, a másodiknál a feszültség kezelése segíthet.
 
-[magyarázat] Mivel a CSI-4 egyetlen számot ad, ez a megkülönböztetés rád marad.
+[modell] Egy lehetséges kör: nehéz téma kerül elő („megint a pénz”), a gondolat: „úgysem értjük meg egymást”; az érzés elnehezülés, a test összehúzódik, a válasz csend vagy rövid mondat. A másik ezt távolságként olvassa, és ő is visszahúzódik. A következmény kevesebb közös beszélgetés, ami a következő kérdőívben alacsonyabb elégedettségként jelenhet meg.
+
+[magyarázat] Mivel a CSI-4 egyetlen számot ad, ez a megkülönböztetés rád marad. Egy kérdés segíthet: kevés a jó, vagy sok a nehéz? Ha mindkettő halvány, a kapcsolat inkább közömbös; ha a jó és a nehéz is erős, inkább ambivalens (Rogge és mtsai szerint a kettő eltérő). A közömbösnél a közös jó élmények hiányát, az ambivalensnél a feszültség kezelését érdemes először megnézni.
 
 ## Honnan alakulhat ki {d}
 
@@ -38,11 +40,11 @@ A CSI-4 a globális elégedettséget méri: egyetlen számot ad. Nem mutatja meg
 
 [kutatás] Egy 115 hosszmetszeti vizsgálatot összegző áttekintés rámutat, hogy a házassági minőség és stabilitás időbeli alakulását a kutatók többféle elmélettel magyarázzák (Karney és Bradbury, 1995). Egy későbbi áttekintés szerint sok pár elégedettsége hosszú ideig viszonylag stabil, nem csökken feltétlenül idővel (Karney és Bradbury, 2020).
 
-[magyarázat] Egy pillanatnyi pontszám tehát nem jósolja meg, merre tart a kapcsolat.
+[magyarázat] Egy pillanatnyi pontszám önmagában nem mutatja meg, merre tart a kapcsolat; legfeljebb a mostani állapotot írja le.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Összetartozásra, biztonságra és elismerésre van szükség. A belső ellentét gyakran ott feszül, hogy közelséget kérnél, de tartasz tőle, hogy a kérésből vita lesz, és inkább hallgatsz.
+[magyarázat] Összetartozásra, biztonságra és elismerésre van szükség. A belső ellentét gyakran ott feszül, hogy közelséget kérnél, de tartasz tőle, hogy a kérésből vita lesz, és inkább hallgatsz.
 
 ## Tipikus automatikus gondolatok
 
@@ -57,7 +59,7 @@ Hétköznapi fáradtság, egy félbehagyott beszélgetés, ünnepek, gyerekszül
 
 ## Életterületek
 
-**Intimitás:** a testi és érzelmi közelség elégedettségre is hat. **Munka és család:** a külső terhelés átszivárog a kapcsolatba. **Barátok és család:** a külső támogatás tehermentesítheti a kapcsolatot. **Egészség:** egy tartósan feszült kapcsolat az alvásra és a hangulatra is hatással lehet.
+[magyarázat] **Intimitás:** a testi és érzelmi közelség elégedettségre is hat. **Munka és család:** a külső terhelés átszivárog a kapcsolatba. **Barátok és család:** a külső támogatás tehermentesítheti a kapcsolatot. **Egészség:** egy tartósan feszült kapcsolat az alvásra és a hangulatra is hatással lehet.
 
 ## Erősségek és vakfoltok
 
@@ -69,9 +71,9 @@ Magasabb összegnél a kapcsolat támaszt ad. Vakfolt lehet, hogy a magas szám 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az összeg 0 és 21 közötti. A három tartomány a skála harmadaira épül; ez az app saját, tájékozódó felosztása, nem publikált határérték.
+Az összeg 0 és 21 közötti. Ennél a skálánál nem használunk sávokat: a publikált határértéket nem tudtam ellenőrizni, ezért a szám nem kerül az „elégedetlen” vagy „elégedett” kategóriába, és a fejezet sem minősít.
 
-**7 vagy kevesebb:** most inkább elégedetlen vagy a kapcsolattal. **8–13:** vegyes összkép. **14 vagy több:** összességében elégedett vagy. A szám pillanatkép, nem döntés a kapcsolatról.
+A szám a skálán csak elhelyezést ad: a 0 a lehető legkisebb, a 21 a lehető legnagyobb elégedettség, a köztes értékek leíró jellegűek. Pillanatkép, nem döntés a kapcsolatról. Ha ismételten kitöltöd, a tartós irányt nézd: egy-két pont különbség mérési ingadozás is lehet.
 
 ## Esetek
 
@@ -130,9 +132,13 @@ Ha egy feladat vitát vagy erős feszültséget szülne, tedd félre, és kérd 
 
 *Mire jó:* a pozitív kapcsolat erősítésére. *Mennyi:* egy este. Tervezzetek be valamit, amit mindketten vártok.
 
+### 5. Havi újramérés
+
+*Cél:* a változás követése, nem a kapcsolat megítélése. *Időigény:* tíz perc havonta. Töltsd ki újra a CSI-4-et hasonló napszakban, és a négy tételt külön is jegyezd fel. A kis eltérést ne értelmezd túl: a mérésnek ingadozása van. Ha a számot nem beszéled meg a partnereddel, ne használd érvként.
+
 ## Mikor érdemes segítséget kérni?
 
-Ha a kapcsolat tartósan szorongást, lehangoltságot vagy alvászavart okoz, vagy már nem tudtok egymással beszélni, keress pszichológust vagy pár- és családterapeutát. Ha félsz a partneredtől, mert bántalmaz, fenyeget vagy kontrollál, a biztonságod az első: keress bizalmas személyt vagy segítő szakembert. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t.
+Ha a kapcsolat tartósan szorongást, lehangoltságot vagy alvászavart okoz, vagy már nem tudtok egymással beszélni, keress pszichológust vagy pár- és családterapeutát. Ha félsz a partneredtől, mert bántalmaz, fenyeget vagy kontrollál, a biztonságod az első: keress bizalmas személyt vagy segítő szakembert. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t. A kontroll és a bántalmazás jelei lehetnek: a partnered megszabja, kivel találkozhatsz; ellenőrzi a telefonodat, a pénzedet vagy az útjaidat; megaláz, fenyeget, vagy félned kell a reakciójától, ha nemet mondasz. Ha ezek ismerősek, nem te vagy a hibás, és érdemes minél hamarabb bizalmas személytől vagy szakembertől segítséget kérni.
 
 ## Szakirodalom és korlátok {d}
 

@@ -13,9 +13,9 @@ title: Relationship satisfaction (CSI-4 total)
 
 ## What the scale measures, and what it does not {d}
 
-The Couples Satisfaction Index was developed by Funk and Rogge (2007): they analysed the answers of more than five thousand online participants and compared older, longer scales (for example the Dyadic Adjustment Scale and the Marital Adjustment Test) with new scales built from an analysis of the item pool. According to the authors, the new scales measured more precisely than the old ones and captured the same construct.
+The Couples Satisfaction Index was developed by Funk and Rogge (2007). They analysed the answers of more than five thousand online participants: eight older, longer measures (for example the Dyadic Adjustment Scale and the Marital Adjustment Test) and a further 75 items were compared, and the new scales were built from this analysis. According to the authors, the new scales measured more precisely than the old ones and captured the same construct.
 
-The CSI-4 measures global satisfaction: it gives a single number. It does not show what the satisfaction or dissatisfaction is made of (conflict, intimacy, shared goals), nor what your partner thinks. It does not explore the future of the relationship, or questions of abuse or trust. I did not find a validated Hungarian version. I could not verify the cutoff circulating in the literature from the basic paper, so we use no band either.
+The CSI-4 measures global satisfaction: it gives a single number. It does not show what the satisfaction or dissatisfaction is made of (conflict, intimacy, shared goals), nor what your partner thinks. It does not explore the future of the relationship, or questions of abuse or trust. I did not find a validated Hungarian version. I could not verify the cutoff circulating in the literature from the basic paper, so we use no band either. The four items can also be read separately: happiness (0–6), warmth and comfort, rewarding quality, overall view (the last three 0–5). Because the first item has a longer scale, the sum is not four parts of equal weight. The same 17 can come, for example, from 5+4+4+4 or 6+3+4+4 points, so it is worth looking at the individual items too.
 
 ## How it works {d}
 
@@ -23,7 +23,9 @@ The CSI-4 measures global satisfaction: it gives a single number. It does not sh
 
 [modell] Relationship satisfaction can thus be low because there is little that is good, or because there is a lot that is difficult. The two cases call for different steps: in the first, more shared good experiences can help; in the second, managing the tension.
 
-[magyarázat] Since the CSI-4 gives a single number, this distinction is left to you.
+[modell] One possible cycle: a difficult topic comes up ("money again"), the thought is "we will never understand each other"; the feeling is heaviness, the body tightens, the response is silence or a short sentence. The other person reads this as distance and withdraws too. The result is fewer shared conversations, which may show up as lower satisfaction on the next questionnaire.
+
+[magyarázat] Since the CSI-4 gives a single number, this distinction is left to you. One question may help: is there little that is good, or a lot that is hard? If both are faint, the relationship is rather indifferent; if both the good and the hard are strong, it is rather ambivalent (according to Rogge et al., the two differ). With indifference it is worth looking first at the lack of shared good experiences, with ambivalence at how the tension is handled.
 
 ## Where it can come from {d}
 
@@ -31,11 +33,11 @@ The CSI-4 measures global satisfaction: it gives a single number. It does not sh
 
 [kutatás] A review summarising 115 longitudinal studies points out that researchers explain the changes in marital quality and stability over time with several theories (Karney and Bradbury, 1995). According to a later review, the satisfaction of many couples stays relatively stable for a long time and does not necessarily decline with time (Karney and Bradbury, 2020).
 
-[magyarázat] A momentary score thus does not predict where the relationship is heading.
+[magyarázat] A momentary score on its own does not show where the relationship is heading; at most it describes the present state.
 
 ## Unmet needs and inner conflict
 
-Belonging, safety and recognition are needed. The inner contradiction often lies in wanting closeness but fearing that the request will turn into an argument, so you stay silent.
+[magyarázat] Belonging, safety and recognition are needed. The inner contradiction often lies in wanting closeness but fearing that the request will turn into an argument, so you stay silent.
 
 ## Typical automatic thoughts
 
@@ -50,7 +52,7 @@ Everyday tiredness, an unfinished conversation, holidays, the birth of a child, 
 
 ## Areas of life
 
-**Intimacy:** physical and emotional closeness also affect satisfaction. **Work and family:** external load seeps into the relationship. **Friends and family:** outside support can relieve the relationship. **Health:** a persistently tense relationship can affect sleep and mood too.
+[magyarázat] **Intimacy:** physical and emotional closeness also affect satisfaction. **Work and family:** external load seeps into the relationship. **Friends and family:** outside support can relieve the relationship. **Health:** a persistently tense relationship can affect sleep and mood too.
 
 ## Strengths and blind spots
 
@@ -62,9 +64,9 @@ With a higher sum, the relationship gives support. A blind spot can be that, eve
 
 ## Low, medium and high score {d}
 
-The sum lies between 0 and 21. The three ranges rest on thirds of the scale; this is the app's own orientation division, not a published cutoff.
+The sum lies between 0 and 21. For this scale we do not use bands: I could not verify a published cut-off, so the number is not placed in a "dissatisfied" or "satisfied" category, and the chapter does not label it either.
 
-**7 or less:** right now you are rather dissatisfied with the relationship. **8–13:** a mixed overall picture. **14 or more:** overall you are satisfied. The number is a snapshot, not a decision about the relationship.
+On the scale the number only gives a placement: 0 is the lowest possible satisfaction, 21 the highest, and the values in between are descriptive. It is a snapshot, not a decision about the relationship. If you fill it in repeatedly, look at the lasting direction: a difference of one or two points can also be measurement fluctuation.
 
 ## Cases
 
@@ -123,9 +125,13 @@ If a task would lead to an argument or strong tension, put it aside and ask the 
 
 *What it is good for:* strengthening the positive side of the relationship. *How much:* one evening. Plan something you both look forward to.
 
+### 5. Monthly re-measurement
+
+*Goal:* following change, not judging the relationship. *Time:* ten minutes a month. Fill in the CSI-4 again at a similar time of day and note the four items separately. Do not over-read small differences: measurement fluctuates. If you have not talked the number over with your partner, do not use it as an argument.
+
 ## When is it worth seeking help?
 
-If the relationship causes lasting anxiety, low mood or sleep problems, or you can no longer talk to each other, look for a psychologist or a couples and family therapist. If you are afraid of your partner because they abuse, threaten or control you, your safety comes first: look for a confidant or a professional helper. You can talk to someone at any time: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary. If your life is in immediate danger, call 112.
+If the relationship causes lasting anxiety, low mood or sleep problems, or you can no longer talk to each other, look for a psychologist or a couples and family therapist. If you are afraid of your partner because they abuse, threaten or control you, your safety comes first: look for a confidant or a professional helper. You can talk to someone at any time: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary. If your life is in immediate danger, call 112. Signs of control and abuse can include: your partner dictates whom you may meet; checks your phone, your money or your movements; humiliates or threatens you, or you have to fear their reaction if you say no. If these are familiar, you are not at fault, and it is worth seeking help as soon as possible from a trusted person or a professional.
 
 ## Literature and limitations {d}
 
