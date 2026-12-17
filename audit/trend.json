@@ -3027,10 +3027,10 @@
    }
   },
   {
-   "sha": "e002b2f",
+   "sha": "b4672d0",
    "date": "2026-12-17",
-   "version": "10.80",
-   "title": "WIP 10.80: kész státusz (264 skála), forrásellenőrzés frissítve – még nem kész, tesztek és verziószám hátra",
+   "version": "10.81",
+   "title": "10.81: import felület – tételenkénti döntés, planImport, böngészős import-teszt",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3057,90 +3057,90 @@
    "totalWords": 585588,
    "uniqueWords": 546730,
    "sharedPctSite": 7.9,
-   "ready": 264,
+   "ready": 0,
    "sectionsFull": 264,
-   "reviewed": 264,
+   "reviewed": 0,
    "sources": {
-    "total": 779,
-    "verified": 778,
-    "mismatched": 1,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 263,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2682
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2682
-    }
-   }
-  },
-  {
-   "sha": "1d9a6aa",
-   "date": "2026-12-17",
-   "version": "10.80",
-   "title": "WIP 10.80: en/de megjegyzés, audit-teszt a kész-kapuval, 779/779 forrás ellenőrzött",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3634,
-     "avgShared": 8.5
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585588,
-   "uniqueWords": 546730,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
+    "total": 742,
+    "verified": 742,
     "mismatched": 0,
     "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 264,
+   "chaptersWithAllSourcesVerified": 222,
    "translation": {
     "huTests": 67,
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 2683
+     "uiKeys": 2682
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 2683
+     "uiKeys": 2682
     }
    }
   },
   {
-   "sha": "b074668",
+   "sha": "e524978",
+   "date": "2026-12-17",
+   "version": "10.82",
+   "title": "10.82: mobil kitöltés – Részpontok gomb, stabil nézet, képpár-regresszió",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 222,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2686
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2686
+    }
+   }
+  },
+  {
+   "sha": "6520308",
    "date": "2026-12-17",
    "version": "10.83",
-   "title": "10.83: kész státusz mind a 264 fejezetnek (CHANGELOG, verzió, generált fájlok)",
+   "title": "10.83: kész státusz mind a 264 fejezetnek (szakpszichológusi lektorálás a tulajdonos közlése szerint)",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3182,12 +3182,177 @@
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 2683
+     "uiKeys": 2687
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 2683
+     "uiKeys": 2687
+    }
+   }
+  },
+  {
+   "sha": "0b8c2be",
+   "date": "2026-12-17",
+   "version": "10.84",
+   "title": "10.84: fejezetenkénti minőségi audit (264 soros tábla, ábra nélküli fejezetek indoklása)",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2687
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2687
+    }
+   }
+  },
+  {
+   "sha": "b56d2d0",
+   "date": "2026-12-17",
+   "version": "10.85",
+   "title": "10.85: megosztás alapból csak riport, útvonal-tárolás 7/14/30, audit-válasz dokumentum",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2691
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2691
+    }
+   }
+  },
+  {
+   "sha": "b86af24",
+   "date": "2026-12-17",
+   "version": "10.86",
+   "title": "10.86: kérdőív-kitöltő nézet külön lusta modulba (app.mjs 93 → 86 KB)",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2691
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2691
     }
    }
   }
@@ -3235,12 +3400,12 @@
    "en": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2687
+    "uiKeys": 2691
    },
    "de": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2687
+    "uiKeys": 2691
    }
   }
  }

@@ -28,6 +28,7 @@ node tests/browser-axe-test.mjs     # axe-core (CI-ben: npm install --no-save ax
 node tools/visual-pairs.mjs     # képpár-regresszió (kézi átnézésre; --update új referenciához, a képeket ember nézze át)
 node tools/check-live.mjs --browser # éles oldal ellenőrzése merge után (CI: live-check.yml)
 node tools/build-index.mjs     # fejezetindex a content/scales-ből (--check a CI-ben)
+node tools/quality-audit.mjs   # fejezetenkénti bizonyítéktábla: audit/quality.json, docs/MINOSEG-AUDIT.md (--check a CI-ben)
 node tools/content-trend.mjs   # kiadásonkénti tartalmi trend: audit/trend.json, docs/TREND.md (--check a CI-ben)
 node tools/i18n-extract.mjs    # content/i18n/hu forrásfájlok a kérdőívekből (generált)
 node tools/i18n-check.mjs --strict  # en/de fordítások szerkezete, kulcsai, címkéi

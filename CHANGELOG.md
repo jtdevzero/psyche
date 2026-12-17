@@ -2,6 +2,28 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.86 – app.mjs: a kérdőív-kitöltő nézet külön modulba (2026-12-17)
+
+- **Kódszerkezet:** a `question()` nézet (kérdés, válaszok, Eszközök, élő részpontok, automatikus továbblépés, visszavonás) az `app.mjs`-ből a lusta `src/features/question.mjs` modulba került; a viselkedés változatlan. Az állapot (`questionState`, `questionTimings`) az `app.mjs`-ben marad, mert a `previewTest` és a billentyűkezelő is használja.
+- **Méret:** `app.mjs` 93–94 KB → 86 KB (a 100 KB keretből), az indulási modulok száma változatlanul 60 (a modul az első kérdésnél töltődik, a service worker előre gyorsítótárazza, az önálló `PSYCHE.html`-ben benne van).
+- **Teszt:** nincs új viselkedés, a meglévő böngészős tesztek (kitöltés, fastfill, eszközmátrix, kérdés-UX, import, útvonalak, offline, axe, bundle) futottak.
+- Nem módosult: mentésformátum, pontozás, tartalom.
+
+## 10.85 – Megosztás: alapból csak a riport; útvonal-tárolás 7/14/30 napra (2026-12-17)
+
+- **Megosztás / e-mail:** a teljes profilmentés alapból nincs kipipálva; csak a riport (tételes válaszok nélkül) hagyja el az eszközt. Felirat mondja meg, mi megy el (riport / riport + teljes profilmentés), en/de fordítással. A jelszómező és a figyelmeztetés csak a mentésfájlnál jelenik meg.
+- **Útvonal-tárolás:** a `route-…` napló-bejegyzés hossza 7, 14 vagy 30 nap lehet (`ROUTE_LENS`); a 14 napos mentések változatlanul érvényesek. Azonos kezdőnapú, eltérő hosszú vagy azonosítójú útvonalat az import nem keveri össze (a helyi marad, a kész napok nem vesznek el). **A 7 és 30 napos útvonal tartalma és felülete még nincs meg**, csak a tárolás készült el.
+- **Dokumentáció:** `docs/AUDIT-10.78-VALASZ.md`: az audit minden pontja, a reprodukció és a bizonyíték, külön a nem elkészült részek.
+- **Tesztek:** `tests/browser-email-share-test.mjs` (alapértelmezés, felirat), `backup-test.mjs` (7/14/30, eltérő hossz).
+- Nem ellenőrzött: valódi eszköz megosztási lappal.
+
+## 10.84 – Fejezetenkénti minőségi audit (2026-12-17)
+
+- **Új:** `tools/quality-audit.mjs` → `audit/quality.json` és `docs/MINOSEG-AUDIT.md`: 264 soros bizonyítéktábla (szint, státusz, szószám, közös szöveg, forrás ellenőrzött/db, ábra, 15 szakasz, segítségkérő szakasz, en/de), külön az emberi lektorálás oszlopa. A CI `--check`-kel őrzi a frissességet; `tests/quality-audit-test.mjs`.
+- **Ábra nélküli 12 fejezet egyenként indokolva:** 9 szándékosan ábra nélküli (DES-II ×4, PHQ-9, AUDIT ×4: krízisblokkos nézetek közelében a tulajdonos szabálya szerint nincs ábra); 3 ábra-jelölt, még nem készült el (`ysq.fa`, `nsss.PA`, `mspss.total`).
+- **Lektorálási sor:** en/de anyanyelvi átnézés (0/264), a forrás-állításegyezés szúrópróbája emberi lektorral, az ábra-jelöltek.
+- **Nem állítjuk:** a forrásellenőrzés nem bizonyítja, hogy a hivatkozott kutatás minden állítást alátámaszt.
+
 ## 10.83 – „Kész” státusz mind a 264 fejezetnek (2026-12-17)
 
 - **Státusz:** a tulajdonos jóváhagyta a „kész” státuszt, és közölte, hogy a magyar szövegek jogi és szakmai átnézése megtörtént, szakpszichológus végezte, a 21 új „Mikor érdemes segítséget kérni?” szakaszt is beleértve. A `content/tiers.json` és mind a 264 fejezet frontmatterje: `status: kész`, `review: szakpszichológus`. Ez a tulajdonos közlése; a repóban lektori dokumentum nincs, a jogi átnézés a státuszsémában nem szerepel.

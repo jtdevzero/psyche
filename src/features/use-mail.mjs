@@ -120,7 +120,8 @@ export function mountMail(a){
  const backupOnly=a.kind==='backup',getRows=a.getRows||(()=>[])
  el.innerHTML=`<section class="pane mail70" aria-labelledby="mail70h"><h3 id="mail70h">${ml70Icon} Küldés e-mailben</h3>
  <p>A levélbe rövid, nem diagnosztikai összefoglaló kerül, tételes válaszok nélkül. A részletek a csatolt fájlokban vannak. Az alkalmazás nem küld hálózati kérést: a levelet a leveleződ küldi el.</p>
- ${backupOnly?'':'<label class="mail70-opt"><input type="checkbox" id="mail70Bk" checked><span>Mentésfájl is (a teljes profilod)</span></label>'}
+ ${backupOnly?'':'<label class="mail70-opt"><input type="checkbox" id="mail70Bk"><span>A teljes profilmentés is (minden mérésed, jegyzeted, naplód)</span></label>'}
+ <p id="mail70Leaves" role="status"></p>
  <div id="mail70Pw"><label>Jelszó a mentésfájlhoz (legalább ${ML70_MIN_PASSWORD} karakter)<input type="password" id="mail70P1" autocomplete="new-password"></label>
  <label>Jelszó ismét<input type="password" id="mail70P2" autocomplete="new-password"></label></div>
  <p id="mail70Warn" role="status"></p>
@@ -129,6 +130,8 @@ export function mountMail(a){
  const q=s=>el.querySelector(s),bk=()=>backupOnly||q('#mail70Bk').checked
  const warn=()=>{
   const on=bk(),pw=q('#mail70P1').value
+  // 10.85 · mi hagyhatja el az eszközt: alapból csak a riport; a teljes profil külön, tudatos választás
+  q('#mail70Leaves').textContent=backupOnly?'Az eszközt elhagyó fájl: a teljes profilmentés.':on?'Az eszközt elhagyó fájlok: a riport és a teljes profilmentés.':'Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el.'
   q('#mail70Pw').hidden=!on
   q('#mail70Warn').textContent=!on?'':pw?'A mentésfájl jelszóval titkosítva megy.':'Jelszó nélkül a csatolmány olvasható lesz. Adj meg jelszót a titkosított mentéshez.'
  }

@@ -23,6 +23,7 @@ function mergeStudio50(a,b){
  return res
 }
 // Pontozási verzió kérdőívenként: a kotodes 2-es verziója (10.71) javította a mentalizáció és a szerzett biztonság fordított pontozását.
+export const ROUTE_LENS=[7,14,30]
 export const scoringRevision=id=>id==='kotodes'?2:1
 export function migrate7(data){
  for(const r of data.history)if(r.revision==null)r.revision=1
@@ -106,7 +107,8 @@ export function readProfile(file){
    requireValid(!key.startsWith('wheel-')||x.values.length===8)
    requireValid(!key.startsWith('checkin-')||x.values.length===3)
    // 10.65 · 14 napos útvonal: `route-ÉÉÉÉ-HH-NN` (kezdőnap), values = 14 elem (0 = nincs kész, 1 = kész), text = útvonal-azonosító
-   requireValid(!key.startsWith('route-')||x.values.length===14&&x.values.every(v=>v<=1)&&/^[a-z0-9]{1,12}$/.test(x.text))
+   // 10.85 · az útvonal hossza 7, 14 vagy 30 nap lehet (a hossz a values hossza); a 14 napos mentések változatlanul érvényesek
+   requireValid(!key.startsWith('route-')||ROUTE_LENS.includes(x.values.length)&&x.values.every(v=>v<=1)&&/^[a-z0-9]{1,12}$/.test(x.text))
    if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')||key.startsWith('route-')){
     const day=key.slice(key.indexOf('-')+1)
     requireValid(/^\d{4}-\d\d-\d\d$/.test(day)&&Number.isFinite(Date.parse(day))&&new Date(day).toISOString().slice(0,10)===day)
@@ -125,6 +127,8 @@ function mergeLog(current={},incoming={}){
   if(!incoming[k]||!current[k])continue
   if(k.startsWith('route-')){
    // a két oldal kész napjai egyesülnek
+   // eltérő hosszú vagy azonosítójú útvonal ugyanazon a kezdőnapon: nem keverjük össze, a helyi marad (a fájl útvonala a fájlban megmarad)
+   if(current[k].values.length!==incoming[k].values.length||current[k].text!==incoming[k].text)continue
    log[k]={time:Math.max(current[k].time,incoming[k].time),text:current[k].text,values:current[k].values.map((v,i)=>Math.max(v,incoming[k].values[i]||0))}
    continue
   }

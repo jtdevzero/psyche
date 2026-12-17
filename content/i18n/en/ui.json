@@ -2685,5 +2685,9 @@
  "Mind a vitásnál: — válassz —": "All disputed: — choose —",
  "Mind a vitásnál a helyi": "All disputed: keep local",
  "Mind a vitásnál a fájlbeli": "All disputed: use file",
- "Szakpszichológus lektorálta. A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.": "The Hungarian original was reviewed by a professional psychologist; this translation is machine-generated and has not been reviewed. The examples are edited, fictional situations. A diagnosis cannot be derived from the result."
+ "Szakpszichológus lektorálta. A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.": "The Hungarian original was reviewed by a professional psychologist; this translation is machine-generated and has not been reviewed. The examples are edited, fictional situations. A diagnosis cannot be derived from the result.",
+ "A teljes profilmentés is (minden mérésed, jegyzeted, naplód)": "Include the full profile backup (all your measurements, notes and journal)",
+ "Az eszközt elhagyó fájl: a teljes profilmentés.": "File leaving this device: the full profile backup.",
+ "Az eszközt elhagyó fájlok: a riport és a teljes profilmentés.": "Files leaving this device: the report and the full profile backup.",
+ "Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el.": "File leaving this device: the report only (without item-level answers). Your full profile does not leave."
 }
