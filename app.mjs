@@ -346,7 +346,7 @@ function question(id){
  document.onfullscreenchange=label7
  fullScreen.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{notice('A böngésző nem engedte a teljes képernyőt.')}}
  // 10.82 · a nézetet csak akkor görgetjük vissza, ha a kérdés feje kicsúszott a látványból (rövid kérdésről rövidre nem ugrik a lap)
- const move=pos=>{d.pos=pos;d.updated=Date.now();save();question(id);main.focus({preventScroll:true});const r=$('.qhead').getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)scrollTo(0,0)}
+ const move=pos=>{d.pos=pos;d.updated=Date.now();save();question(id);main.focus({preventScroll:true});const r=$('.qhead').getBoundingClientRect();if(r.top<0||r.bottom>window.innerHeight)window.scrollTo(0,0)}
  $('#delay4').value=String(delay4)
  $('#delay4').onchange=e=>delay4=+e.target.value
  $('#undo4').onclick=()=>{
