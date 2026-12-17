@@ -30,7 +30,7 @@ A mondatok a tanulás iránti szeretetet tapintják, nem a tanulás hatékonysá
 
 ## Hogyan működik {d}
 
-[modell] A tanulás szeretete jellemzően egy kis nehézséget kereső, majd a megértés pillanatában jutalmat kapó kör. Ha a feladat túl könnyű, unalmas, ha túl nehéz, kedvetlen. A kedvelés akkor erősödik, ha a haladást látod.
+[modell] A tanulás szeretete lehet egy kis nehézséget kereső, majd a megértés pillanatában jutalmat kapó kör. Ha a feladat túl könnyű, unalmas lehet, ha túl nehéz, kedvetlen. A kedvelés erősödhet, ha a haladást látod. Ez a kör modell, nem mért összefüggés.
 
 [kutatás] Roediger és Karpicke (2006) kísérletében a szöveg újraolvasása rövid távon jobb eredményt adott, de egy hét múlva a közbeiktatott felidézéses tesztek hozták a nagyobb megtartást, miközben az újraolvasók magabiztosabbak voltak. A szerzők szerint a tesztelés nemcsak mérés, hanem a tanulás eszköze.
 
@@ -42,7 +42,7 @@ Hogy honnan jön a tanulás szeretete, azt három állításból nem lehet megmo
 
 [modell] Lehetséges útvonal az érdeklődés: a téma önmagában vonz. Másik az iskolai és otthoni élmény: ahol a tanulás sikerélménnyel, felfedezéssel járt, ott pozitív színezetet kaphatott; ahol szégyennel vagy összehasonlítással, ott az újabb tanulás elkerülendőnek tűnhetett, de felnőttként önként választott témában újra felfedezhető. A harmadik a hasznosság: sokan akkor szeretnek tanulni, ha érzik, mire jó.
 
-[kutatás] Park és mtsai (2014) idősebb felnőttekkel végeztek három hónapos kísérletet. Akik új, szellemileg megterhelő készséget tanultak (kvilt, digitális fotózás), azoknál az epizodikus memória javult azokhoz képest, akik csak társasági vagy kis terhelésű tevékenységet végeztek. Ez nem azt jelenti, hogy minden tanulás ugyanezt adja.
+[kutatás] Park és mtsai (2014) idősebb felnőttekkel végeztek három hónapos kísérletet. Akik új, szellemileg megterhelő készséget tanultak (foltvarrás, digitális fotózás), azoknál az epizodikus memória javult azokhoz képest, akik csak társasági vagy kis terhelésű tevékenységet végeztek. Ez nem azt jelenti, hogy minden tanulás ugyanezt adja.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -80,7 +80,7 @@ Fenntartó kör: a tanulás megnyugtat, a nyugalomtól a cselekvést halogatod, 
 
 *Erősségek:* szívósság az új anyagban, fejlődési nyitottság, a változásokhoz való alkalmazkodás, a belső motiváció.
 
-*Vakfoltok:* tudásgyűjtés cselekvés nélkül, a gyakorlati kipróbálás halogatása, elitizmus a „kevésbé tanult” emberekkel szemben, a felidézés helyett a kényelmes újraolvasás. A túl- és alulhasználat leírása modell, mérésből nem származik.
+*Vakfoltok:* tudásgyűjtés cselekvés nélkül, a gyakorlati kipróbálás halogatása, könnyen lekezelővé váló hang a „kevésbé tanult” emberekkel szemben, a felidézés helyett a kényelmes újraolvasás. A túl- és alulhasználat leírása modell, mérésből nem származik.
 
 ## Megkülönböztetés
 
@@ -94,7 +94,7 @@ Fenntartó kör: a tanulás megnyugtat, a nyugalomtól a cselekvést halogatod, 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Hivatalos határértéket ehhez sem találtam. A 3–15 közötti összeg három szeletét az olvasás kedvéért én jelöltem ki; közölt érték nincs mögötte.
+Ehhez a skálához nincs hivatalos határérték. A 3–15 közötti összeg három szeletét az olvasás kedvéért én jelöltem ki; közölt érték nincs mögötte.
 
 **Szerény összeg (3–7).** Kevésbé ismerősek a mondatok. Lehet, hogy a gyakorlatból, beszélgetésből, tapasztalatból tanulsz, nem könyvből vagy kurzusról.
 
@@ -102,11 +102,11 @@ Hivatalos határértéket ehhez sem találtam. A 3–15 közötti összeg három
 
 **Magas összeg (12–15).** A tanulás az életed természetes része. Érdemes időnként ellenőrizni, hogy mit csinálsz a megszerzett tudással.
 
-Az erősségek között elfoglalt helyed sokat elárul. A nyers szám önmagában kevés, az összehasonlítás saját magaddal (huszonnégy erősségeddel) a megbízhatóbb.
+Az erősségek között elfoglalt helyed sokat elárul. Egyetlen szám nem elég; érdemes a többi erősséggel együtt nézni, de ez is csak tájékozódás: a három tételes alskálák rangsora információt veszíthet. Az alacsony pontszám nem hiány: lehet, hogy más erősségeid vannak előrébb. A VIA 24 erőssége (például kíváncsiság, kreativitás, kitartás, kedvesség, hála, igazságosság, bölcsesség) más-más területeken adhat támaszt, és a tanulás szeretete csak egy közülük.
 
 ## Esetek
 
-Annát, Marcit és Józsit én találtam ki, nincs mögöttük valódi személy. Életed részletei másképp alakulhatnak.
+Anna, Marci és Józsi kitalált szereplők, nincs mögöttük valódi személy. Életed részletei másképp alakulhatnak.
 
 ### Anna, 52 éves, újrakezdő
 
@@ -166,9 +166,9 @@ Négy ötlet a kipróbáláshoz, nem teendőlista. Ha lehangolnak, túlterhelnek
 
 ### 1. Felidézés olvasás előtt
 
-*Cél:* a megtartás javítása. *Idő:* tíz perc.
+*Cél:* a megtartás javítása. *Idő:* tíz perc alkalmanként, három alkalom.
 
-Olvasás után csukd be a könyvet, és írd le, amire emlékszel. Csak utána nézd meg, mi maradt ki.
+Olvasás után csukd be a könyvet, és írd le, amire emlékszel. Csak utána nézd meg, mi maradt ki. Ismételd meg a felidézést egy, három, majd hét nap múlva, ugyanarra az anyagra: minden alkalommal előbb idézd fel, csak utána nézz bele. Roediger és Karpicke (2006) vizsgálata a felidézés előnyét mutatta; az 1–3–7 napos ütemezés gyakorlati ötlet, nem a vizsgálat beállítása.
 
 *Vigyázz:* nem teszt, hanem gyakorlás, ne ostorozd magad a hiányok miatt.
 

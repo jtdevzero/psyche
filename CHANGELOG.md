@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## Lektori javítások (22. csomag, a 10.68 kiadáshoz)
+
+- Kilenc fejezet lektori átolvasás alapján javítva és bővítve: `bpns.CF`, `fti.dir`, `imago.n54`, `maia2.not-distract`, `pulse.ucla`, `scs.MI`, `tas.total`, `via.learning`, `ysq.us`. Szószám (audit): 1579 · 1944 · 1791 · 1750 · 1435 · 4083 · 1801 · 1594 · 3431; közös szöveg legfeljebb 9,2% (tas.total).
+- Javítva: fordított értelmű hivatkozás (Gerlach 2018, `fti.dir`), jelöletlen rétegek és túlzó ténymondatok, elírások, a pontozási sáv és a fejezet ellentmondása (`tas.total`), nehézkes vagy ismétlődő szakaszok.
+- Forrásellenőrzés (PubMed-absztraktból): Liga 2020, Holden 2025, Huyghebaert-Zouaghi 2024, Gerlach 2018, Chapman 2006, Fisher 2015, Laurenceau 2005, Vaillancourt-Morel 2023, Colgan 2022, Haase 2016, Mehling 2018, Khalsa 2018, Hughes 2004, Curtis 2025, Deng 2023, Luminet 2001, Casale 2024, Curran 2026, Khossousi 2024, Pilkington 2021, Guo 2022, Raes 2011, Yamasaki 2024. A szövegek az absztrakthoz igazodtak (pl. Mehling 2018: az absztrakt nem nevezi meg a bővített skálákat; Khalsa 2018: a korábbi állítás nem szerepelt benne, kikerült). Új, ellenőrzött források: Franz 2008 (TAS-20 határérték, `content/sources.json`), Feng 2026, Shah 2016; a `check` és `claimCheck` mezők kitöltve.
+- `tas.total` és `content/terkepek.mjs`: a „Nincs alexitímia / Lehetséges alexitímia / Alexitímia” és „Klinikai küszöb felett” címkék nem diagnosztikus „Alacsonyabb / Átmeneti / Magasabb tartomány” címkékre cserélve (csak szöveg; a pontozás, a sávhatárok és a kulcsok változatlanok). A fejezet csak a Franz 2008 absztraktjában ellenőrzött 61-es értéket nevezi meg, „helyi fordítás nem validált” jelzéssel; az 51-es és az 52–60-as sáv forrását nem sikerült igazolni, helyi segédletként szerepel. `content/i18n/{hu,en,de}/results.json` igazítva.
+- Bővítések: kompetencia-kielégülés és -frusztráció együttolvasása, életterületi példák, a négy Fisher-dimenzió kapcsolata, Imágó kétszemélyes gyakorlat és kapcsolati erőszakra vonatkozó segítségkérés, MAIA-2 2×2 olvasat és sürgős testi jelek (112), magány és online kapcsolat (Feng 2026), MI–OI együttolvasás, TAS-20 alskálák, YSQ „Mit mér” kiegészítő mutatóval, Gergő-eset, a VIA felidézéses gyakorlat.
+- Nyelvek: a módosított szakaszok blokkszerkezete en/de nyelven igazítva, az új bekezdések gépi fordításúak; a javított mondatok en/de változata több fejezetben még a régi szöveg (elavult: mind a kilenc fejezet, kivéve a szerkezetileg érintetlen `via.learning` szövegét).
+- Nem változott: pontozás, mentésformátum, krízisblokk.
+- A kapcsolati erőszak elleni segélyvonal telefonszáma nincs a szövegben, mert hivatalos forrásból nem volt ellenőrizhető.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

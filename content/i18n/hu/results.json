@@ -2188,8 +2188,8 @@
  "Legkisebb lépés": "Legkisebb lépés",
  "Legutóbb · {n}. {n}. {n}. {n}:{n}": "Legutóbb · {n}. {n}. {n}. {n}:{n}",
  "Lehangoltság (PHQ-{n} összpontszám)": "Lehangoltság (PHQ-{n} összpontszám)",
- "Lehetséges alexitímia": "Lehetséges alexitímia",
- "Lehetséges alexitímia →": "Lehetséges alexitímia →",
+ "Átmeneti tartomány": "Átmeneti tartomány",
+ "Átmeneti tartomány →": "Átmeneti tartomány →",
  "Lehetséges alkoholfüggőség": "Lehetséges alkoholfüggőség",
  "Lehetséges alkoholfüggőség →": "Lehetséges alkoholfüggőség →",
  "Lehetséges végérték · -{n}–{n}": "Lehetséges végérték · -{n}–{n}",
@@ -2724,8 +2724,8 @@
  "Neuroticizmus: {n} mérés, {n} → {n}, a skála {n}–{n}": "Neuroticizmus: {n} mérés, {n} → {n}, a skála {n}–{n}",
  "Nincs PE": "Nincs PE",
  "Nincs PE →": "Nincs PE →",
- "Nincs alexitímia": "Nincs alexitímia",
- "Nincs alexitímia →": "Nincs alexitímia →",
+ "Alacsonyabb tartomány": "Alacsonyabb tartomány",
+ "Alacsonyabb tartomány →": "Alacsonyabb tartomány →",
  "Nincs közös, összevethető skála a két mérés között.": "Nincs közös, összevethető skála a két mérés között.",
  "Normál tartomány": "Normál tartomány",
  "Normál tartomány →": "Normál tartomány →",
@@ -4715,5 +4715,6 @@
  "✓ VIA-{n} · Karakter-erők": "✓ VIA-{n} · Karakter-erők",
  "✓ WHO-{n} · Jóllét": "✓ WHO-{n} · Jóllét",
  "✓ WIF/FIW · Munka–család konfliktus": "✓ WIF/FIW · Munka–család konfliktus",
- "✓ YSQ-L · Korai sémák": "✓ YSQ-L · Korai sémák"
+ "✓ YSQ-L · Korai sémák": "✓ YSQ-L · Korai sémák",
+ "Magasabb tartomány": "Magasabb tartomány"
 }

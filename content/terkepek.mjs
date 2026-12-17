@@ -215,9 +215,9 @@ function scoreItem(item){const raw=responses[item.n];if(raw==null)return null;re
 function scoreTotal(){return ITEMS.reduce((sum,it)=>sum+scoreItem(it),0);}
 function scoreSub(id){return ITEMS.filter(it=>it.sub===id).reduce((sum,it)=>sum+scoreItem(it),0);}
 function totalBand(score){
-  if(score<=51)return{key:'none',label:'Nincs alexitímia',color:'#065f46',desc:'A tipikus tartomány — érzelmi hozzáférés általában elérhető'};
-  if(score<=60)return{key:'possible',label:'Lehetséges alexitímia',color:'#b8912e',desc:'Határ menti tartomány — vannak érzelmi hozzáférési nehézségek'};
-  return{key:'yes',label:'Alexitímia',color:'#7c2d3c',desc:'Klinikai küszöb felett — jelentős érzelmi szótár-nehézség'};
+  if(score<=51)return{key:'none',label:'Alacsonyabb tartomány',color:'#065f46',desc:'Az érzelmek felismerése és megnevezése általában könnyen megy — helyi olvasási sáv, nem diagnózis'};
+  if(score<=60)return{key:'possible',label:'Átmeneti tartomány',color:'#b8912e',desc:'Helyzettől függően nehezebb lehet az érzelmek felismerése és megnevezése — helyi olvasási sáv, nem diagnózis'};
+  return{key:'yes',label:'Magasabb tartomány',color:'#7c2d3c',desc:'Gyakoribb nehézség az érzelmek felismerésében és megnevezésében — a 61-es határ a szakirodalomban használt érték, a helyi fordítás nem validált; nem diagnózis'};
 }
 function subBand(id, score){
   const cutoffs={DIF:{high:18,max:35},DDF:{high:13,max:25},EOT:{high:23,max:40}};

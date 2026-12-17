@@ -1596,8 +1596,8 @@
  "Legjobb, legrosszabb, legvalószínűbb": "Bestenfalls, schlimmstenfalls, am wahrscheinlichsten",
  "Legutóbb · {n}. {n}. {n}. {n}:{n}": "Zuletzt · {n}-{n}-{n} {n}:{n}",
  "Lehangoltság (PHQ-{n} összpontszám)": "Niedergedrückte Stimmung (PHQ-{n}-Gesamtwert)",
- "Lehetséges alexitímia": "Mögliche Alexithymie",
- "Lehetséges alexitímia →": "Mögliche Alexithymie →",
+ "Átmeneti tartomány": "Mittlerer Bereich",
+ "Átmeneti tartomány →": "Mittlerer Bereich →",
  "Lehetséges alkoholfüggőség": "Mögliche Alkoholabhängigkeit",
  "Lehetséges alkoholfüggőség →": "Mögliche Alkoholabhängigkeit →",
  "Lehetséges végérték · {n}–{n}": "Möglicher Endwert · {n}–{n}",
@@ -1978,8 +1978,8 @@
  "Neuroticizmus": "Neurotizismus",
  "Neuroticizmus: {n} mérés, {n} → {n}, a skála {n}–{n}": "Neurotizismus: {n} Messungen, {n} → {n}, die Skala reicht von {n} bis {n}",
  "Nincs PE →": "Kein vorzeitiger Samenerguss →",
- "Nincs alexitímia": "Keine Alexithymie",
- "Nincs alexitímia →": "Keine Alexithymie →",
+ "Alacsonyabb tartomány": "Niedrigerer Bereich",
+ "Alacsonyabb tartomány →": "Niedrigerer Bereich →",
  "Nincs közös, összevethető skála a két mérés között.": "Zwischen den beiden Messungen gibt es keine gemeinsame, vergleichbare Skala.",
  "Normál tartomány": "Normalbereich",
  "Normál tartomány →": "Normalbereich →",
@@ -4715,5 +4715,6 @@
  "összevetni, mit vártál, és mi történt.": "vergleichen, was du erwartet hast und was geschehen ist.",
  "öt perc. Fogalmazz meg egy konkrét, teljesíthető kérést a párodnak.": "fünf Minuten. Formuliere eine konkrete, erfüllbare Bitte an deine Partnerin oder deinen Partner.",
  "öt perc. Találj ki egy mondatot, amellyel jelzed, melyik döntést szeretnéd te meghozni.": "fünf Minuten. Denk dir einen Satz aus, mit dem du zeigst, welche Entscheidung du selbst treffen möchtest.",
- "öt perc. Válassz valakit, és kérj tőle valami aprót, amiben szívesen segít, például egy tanácsot, egy hívást vagy egy sétát.": "fünf Minuten. Wähle jemanden und bitte ihn um etwas Kleines, bei dem er gern hilft, zum Beispiel einen Rat, einen Anruf oder einen Spaziergang."
+ "öt perc. Válassz valakit, és kérj tőle valami aprót, amiben szívesen segít, például egy tanácsot, egy hívást vagy egy sétát.": "fünf Minuten. Wähle jemanden und bitte ihn um etwas Kleines, bei dem er gern hilft, zum Beispiel einen Rat, einen Anruf oder einen Spaziergang.",
+ "Magasabb tartomány": "Höherer Bereich"
 }

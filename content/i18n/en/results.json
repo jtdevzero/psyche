@@ -1594,8 +1594,8 @@
  "Legjobb, legrosszabb, legvalószínűbb": "Best, worst, most likely",
  "Legutóbb · {n}. {n}. {n}. {n}:{n}": "Latest · {n}-{n}-{n} {n}:{n}",
  "Lehangoltság (PHQ-{n} összpontszám)": "Low mood (PHQ-{n} total score)",
- "Lehetséges alexitímia": "Possible alexithymia",
- "Lehetséges alexitímia →": "Possible alexithymia →",
+ "Átmeneti tartomány": "Intermediate range",
+ "Átmeneti tartomány →": "Intermediate range →",
  "Lehetséges alkoholfüggőség": "Possible alcohol dependence",
  "Lehetséges alkoholfüggőség →": "Possible alcohol dependence →",
  "Lehetséges végérték · {n}–{n}": "Possible final value · {n}–{n}",
@@ -1976,8 +1976,8 @@
  "Neuroticizmus": "Neuroticism",
  "Neuroticizmus: {n} mérés, {n} → {n}, a skála {n}–{n}": "Neuroticism: {n} measurements, {n} → {n}, the scale is {n}–{n}",
  "Nincs PE →": "No PE →",
- "Nincs alexitímia": "No alexithymia",
- "Nincs alexitímia →": "No alexithymia →",
+ "Alacsonyabb tartomány": "Lower range",
+ "Alacsonyabb tartomány →": "Lower range →",
  "Nincs közös, összevethető skála a két mérés között.": "There is no common, comparable scale between the two measurements.",
  "Normál tartomány": "Normal range",
  "Normál tartomány →": "Normal range →",
@@ -4715,5 +4715,6 @@
  "összevetni, mit vártál, és mi történt.": "comparing what you expected with what happened.",
  "öt perc. Fogalmazz meg egy konkrét, teljesíthető kérést a párodnak.": "five minutes. Put into words one specific, achievable request to your partner.",
  "öt perc. Találj ki egy mondatot, amellyel jelzed, melyik döntést szeretnéd te meghozni.": "five minutes. Come up with a sentence that signals which decision you would like to make yourself.",
- "öt perc. Válassz valakit, és kérj tőle valami aprót, amiben szívesen segít, például egy tanácsot, egy hívást vagy egy sétát.": "five minutes. Choose someone and ask them for something small they'd be glad to help with, such as advice, a call or a walk."
+ "öt perc. Válassz valakit, és kérj tőle valami aprót, amiben szívesen segít, például egy tanácsot, egy hívást vagy egy sétát.": "five minutes. Choose someone and ask them for something small they'd be glad to help with, such as advice, a call or a walk.",
+ "Magasabb tartomány": "Higher range"
 }

@@ -22,7 +22,7 @@ A pontszám tíz állításra adott válaszaid összege. Nem azt mondja, hogy hi
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív tíz állítása elemző gondolkodásról, kertelés nélküli véleménynyilvánításról, népszerűtlen döntések vállalásáról, gépek-számok-struktúrák iránti érdeklődésről, versenyszellemről, tényekre építésről, egy téma mély feltárásáról, nehéz meghatódásról, a csevegés kerüléséről és az ütközés vállalásáról szól. Egytől ötig jelölöd őket; az összeg tíztől ötvenig terjed, fordított tétel nincs.
+A kérdőív tíz állítása elemző gondolkodásról, kertelés nélküli véleménynyilvánításról, népszerűtlen döntések vállalásáról, gépek-számok-struktúrák iránti érdeklődésről, versenyszellemről, tényekre építésről, egy téma mély feltárásáról, nehéz meghatódásról, a csevegés kerüléséről és az ütközés vállalásáról szól. Egytől ötig jelölöd őket; az összeg tíztől ötvenig terjed, fordított tétel nincs. A nők és a férfiak egyaránt pontoznak mind a négy vonáscsoporton, és a pontszám nem nemhez kötött: ugyanaz a szám bárkinél ugyanazt a stílust írja le, a nemi sztereotípia nem része az értelmezésnek.
 
 Ez nem az ötvenhat tételes, szerzői jogvédett FTI. Az itteni sor az oldal saját szövege, a hivatalossal való megfelelését nem állítom, és magyar mintán végzett érvényesítést nem találtam. A tételek egy része ráadásul két külön dolgot ölel fel: az „elemző gondolkodás” kognitív stílus, az „ütközés vállalása” viszont társas magatartás.
 
@@ -34,7 +34,7 @@ Ez nem az ötvenhat tételes, szerzői jogvédett FTI. Az itteni sor az oldal sa
 
 Egy lehetséges lánc: probléma vagy vita merül fel (kiváltó helyzet), a gondolat „mi a tény, mi a hiba?”, a testben feszes figyelem, a viselkedésben szűkszavú, pontos beszéd, döntés. A következmény gyorsaság és tisztaság, néha viszont a másik érzelmi szükségletének átugrása.
 
-[kutatás] Fisher és munkatársai (2015) leírták, hogy a vizsgált tételek négy külön halmazba rendeződnek; a skálák a nemmel és az iskolai végzettséggel, a vallási és politikai beállítottsággal és azzal is összefüggést mutattak, mennyire tartják lényegesnek a szexet a kapcsolatban. Az absztrakt nem részletezi, az Elemző/Kemény fejű skála melyik változóval hogyan függött össze, ezért irányt nem állítok.
+[kutatás] Fisher és munkatársai (2015) leírták, hogy a vizsgált tételek négy külön halmazba rendeződnek, és a négy temperamentum-dimenziót a nemmel, az iskolai végzettséggel, a vallási és politikai beállítottsággal, valamint azzal vetették össze, mennyire tartják lényegesnek a szexet a kapcsolatban. Az absztrakt nem részletezi, az Elemző/Kemény fejű skála melyik változóval hogyan függött össze, ezért irányt nem állítok.
 
 [kutatás] Brown és munkatársai (2013) két fMRI-vizsgálatban azt jelentették, hogy az Elemző/Kemény fejű pontszám a látási és matematikai gondolkodással társított occipitális és parietális területek aktivitásával járt együtt. A szerzők ezt a tesztoszteron-hipotézis mellett szólónak olvasták. Ennél többet nem tudunk: nem mértek tesztoszteront, hanem agyi aktivitást vetettek össze kérdőívpontszámmal.
 
@@ -44,21 +44,25 @@ Egy lehetséges lánc: probléma vagy vita merül fel (kiváltó helyzet), a gon
 
 A tíz mondat a hátterünkről nem vall; egyszerre több útvonal is lehet.
 
+[magyarázat] A temperamentum, vagyis a veleszületett hajlam is szerepet játszhat, ahogyan a jelenlegi körülmények is: egy stresszes időszak, egy új szerep vagy egy versengő munkahelyi légkör ideiglenesen felerősítheti a tényszerű, határozott stílust, és a pontszám így az aktuális helyzetet is tükrözi.
+
 [modell] Lehet, hogy kisgyerekként is inkább a „hogyan működik?” kérdés érdekelt, mint a „mit érez?”. Lehet, hogy a családban a tények és a teljesítmény számított, az érzelmek kimondása kevésbé. Lehet, hogy olyan szakmai környezetben dolgozol, ahol a pontosság és a versengés jutalmazott, és ez erősítette a vonást. Lehet, hogy védekezés is: aki sérülékenynek érezte magát, megtanulta, hogy az elemzés biztonságosabb, mint a közvetlen érzelem.
 
-[kutatás] A tesztoszteron és az empátia kapcsolatáról a legtöbb adat magzati hormonszintre vonatkozik. Chapman és munkatársai 193 gyermeknél (6–8 évesek) azt találták, hogy a magzatvízben mért magzati tesztoszteron negatívan korrelált az Empathy Quotient gyermekváltozatával és a „Reading the Mind in the Eyes” teszttel. A felnőttkori vagy napi tesztoszteronszintre ez nem vonatkozik, és a kérdőív sem azt mér.
+[kutatás] A tesztoszteron és az empátia kapcsolatáról a legtöbb adat magzati hormonszintre vonatkozik. Chapman és munkatársai 193, hat és nyolc év közötti gyermeknél vizsgálták ezt: az anyák kitöltötték az Empathy Quotient gyermekváltozatát, a gyerekek pedig a „Reading the Mind in the Eyes” feladatot, és a magzatvízből (a terhesség második harmadában végzett mintavételből) mért magzati tesztoszteron mindkét mérőszámmal negatívan korrelált. A felnőttkori vagy napi tesztoszteronszintre ez nem vonatkozik, és a kérdőív sem azt mér.
 
 [magyarázat] Az eredmény sem azt jelenti, hogy az Irányító vonásokkal rendelkezők kevésbé empatikusak: a vizsgálat gyermekekre, csoportszintre és egy másik kérdőívre vonatkozik. Nem alkalmas arra, hogy egyéni vonásodat megmagyarázza.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Az Irányító vonások mögött gyakran az önállóság, a kompetencia és az elismerés vágya áll. A belső ellentét tipikusan így hangzik: „legyek pontos és hatékony” kontra „legyek közel és meleg”. Aki egyiket választja, a másik kárára teheti.
+[magyarázat] Az Irányító vonások mögött állhat az önállóság, a kompetencia és az elismerés vágya. A belső ellentét tipikusan így hangzik: „legyek pontos és hatékony” kontra „legyek közel és meleg”. Aki egyiket választja, a másik kárára teheti.
 
 Másik konfliktus: az önállóság és a segítségkérés között. Aki mindent maga old meg, nehezebben mondja ki, hogy nem boldogul, és így magányosabb lehet, mint amennyire szeretne.
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-Irányító hangvétel: rövid mondatok, tények, számok, „a lényeg az, hogy…”, „ez nem működik”. A testben tömör mozdulatok, kevés díszítés, egyenes tekintet; feszültségben az állkapocs és a váll megfeszül. A hallgatónak ez gyakran keményebbnek tűnik, mint ahogy szánod.
+Irányító hangvétel: rövid mondatok, tények, számok, „a lényeg az, hogy…”, „ez nem működik”.
+
+[magyarázat] A testben tömör mozdulatok, kevés díszítés, egyenes tekintet jelenhet meg; feszültségben az állkapocs vagy a váll megfeszülhet, de ez egyénenként különböző. A hallgatónak a stílus gyakran keményebbnek tűnhet, mint ahogy szánod.
 
 ## Tipikus automatikus gondolatok
 
@@ -68,11 +72,11 @@ Irányító hangvétel: rövid mondatok, tények, számok, „a lényeg az, hogy
 - „Ezt én gyorsabban és jobban megcsinálom.”
 - „Az érzelmek nem érvek.”
 
-Az első kettő tisztánlátást jelez, az utolsó kettő a másik oldalnak szóló üzenetet is tartalmazhat: „nem vagy fontos”.
+Az első kettő segíthet a probléma megragadásában, az utolsó kettő a másik oldalnak szóló üzenetet is tartalmazhat: „nem vagy fontos”.
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Az Irányító vonások akkor erősödnek, ha versenyhelyzet, határidő, hiba vagy bizonytalan vezetés van, és gyors, tisztán indokolt döntés kell. Érzelmi nyomás, hosszú konszenzuskeresés és bizonytalan szabályok inkább türelmetlenséget váltanak ki.
+[magyarázat] Ilyen helyzetben a stílus hangsúlyosabban jelenhet meg: versenyhelyzet, határidő, hiba vagy bizonytalan vezetés mellett, ha gyors, tisztán indokolt döntés kell. Érzelmi nyomás, hosszú konszenzuskeresés és bizonytalan szabályok inkább türelmetlenséget váltanak ki.
 
 [modell] A kör: a tényszerű beszéd gyors eredményt hoz, így megerősödik; közben a másik visszahúzódik vagy védekezik, ezt pedig a következő alkalommal „érzelmi tehernek” látod, ami még tényszerűbb hangot hoz. A kapcsolat távolodik, a feladat jól halad.
 
@@ -84,7 +88,7 @@ Az Irányító vonások akkor erősödnek, ha versenyhelyzet, határidő, hiba v
 
 **Család.** A szülői határozottság hasznos lehet, de a gyerek érzelmi világa több időt kérhet.
 
-**Munka.** Mérnöki, jogi, pénzügyi, kutatói, vezetői szerepek: itt a logika és az egyenesség érték. Konfliktus akkor lehet, ha a csapat tagjai inkább kapcsolatot keresnek, mint megoldást.
+[magyarázat] **Munka.** Sokféle munkakörben előny lehet, ahol a pontosság, a logika és az egyenesség sokat számít; ez nem foglalkozáshoz kötött vonás. Konfliktus akkor lehet, ha a csapat tagjai inkább kapcsolatot keresnek, mint megoldást.
 
 **Egészség és test.** Teljesítmény- és versenyjellegű mozgás vonzhat; érdemes figyelni, hogy a fáradtságot és a fájdalmat ne tekintsd gyengeségnek.
 
@@ -96,7 +100,9 @@ Az Irányító vonások akkor erősödnek, ha versenyhelyzet, határidő, hiba v
 
 ## Megkülönböztetés
 
-**Irányító vonás és érzelmi elfojtás.** Aki a tényekre támaszkodik, még érezhet nagyon sokat; aki elfojt, annak viszont az érzése nem jut el a tudatig. A TAS-20 (alexitímia) ezt külön kérdezi.
+**Irányító vonás és érzelmi nehézség.** Aki a tényekre támaszkodik, még érezhet nagyon sokat. Más kérdés, ha valaki nehezen azonosítja az érzéseit (alexitímia, lásd TAS-20), vagy tudatosan visszatartja őket. A kérdőív egyiket sem méri, a TAS-20 az érzelmek felismerésének nehézségét kérdezi.
+
+**Irányító vonás és a másik három dimenzió.** Mindenkinek megvan mind a négy vonáscsoport valamilyen mértékben: az Irányítón kívül a Felfedező (fti.exp), az Építő (fti.bld) és a Közvetítő (fti.neg) is. A profilod a kombináció, nem egyetlen szám. Magas Irányító és magas Közvetítő pontszám például azt jelentheti, hogy egyszerre vagy tényszerű és közel hajló, magas Irányító és alacsony Közvetítő mellett pedig szembetűnőbb lehet a kemény hangvétel. Ezek az olvasatok vázlatosak, és nem validált tételsorra épülnek.
 
 **Irányító vonás és antiszociális vonások.** A határozottság nem azonos a mások figyelmen kívül hagyásával. A kérdőív nem mér empátiahiányt.
 
@@ -221,6 +227,6 @@ Ha a kapcsolataid újra meg újra a hűvösség miatt szakadnak meg, ha az indul
 
 [kutatás] A fejezet Fisher és mtsai (2015) modellleírására, Brown és mtsai (2013) képalkotó vizsgálatára és Chapman és mtsai (2006) magzati tesztoszteron–empátia vizsgálatára épül. Az első kettő a modell szerzői csoportjától jön, és az Irányító–tesztoszteron kapcsolat további, független megerősítésére nem találtam adatot.
 
-A típusokról szóló vita (Gerlach és mtsai 2018: a személyiségtípusok létezése kérdéses) miatt nem „Irányító típusról” beszélek, hanem erősebb vagy gyengébb vonásokról.
+A személyiségtípusok létezéséről régóta vita folyik. Gerlach és mtsai (2018) négy nagy adatbázison, adatvezérelt módszerrel legalább négy robusztus típust találtak, de maguk is megjegyzik, hogy a típusok kérdése továbbra is erősen vitatott; az ő típusaik nem azonosak Fisher dimenzióival. Ezért nem „Irányító típusról” beszélek, hanem erősebb vagy gyengébb vonásokról.
 
 A tíz tétel saját, nem validált szöveg; a pontszám nem diagnózis, nem vezetői alkalmassági teszt, és nem mond semmit a hormonszintedről. Ha hosszú ideje nehezen élsz át érzelmeket, vagy a kapcsolataid emiatt szenvednek, kérj szakmai segítséget.

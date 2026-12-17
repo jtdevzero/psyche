@@ -25,7 +25,7 @@ We drew bands only for easier orientation (around 2, 3 and 4); they do not come 
 
 ## How it works {d}
 
-According to the theory, frustration arises where the task keeps exceeding your resources, the feedback is humiliating, or the standard is unpredictable. The doubt first concerns the given situation ("this isn't working right now"), and then can generalize to the person themselves ("I don't work").
+[modell] According to the theory, frustration arises where the task keeps exceeding your resources, the feedback is humiliating, or the standard is unpredictable. The doubt first concerns the given situation ("this isn't working right now"), and then can generalize to the person themselves ("I don't work").
 
 Huyghebaert-Zouaghi and colleagues (2024) examined in two student samples (secondary school and college students) whether the non-fulfillment of needs explains burnout and the intention to drop out beyond satisfaction and frustration, and according to their results it does. This is a cross-sectional study made in a school setting; it does not apply to you directly. But it shows well that lasting doubt can also affect perseverance.
 
@@ -45,7 +45,7 @@ The four items do not reveal the cause. What follows are possibilities.
 
 ## Unmet needs and inner conflict
 
-Behind the frustration stands the need to be effective without judgment accompanying it. The inner conflict: one voice says "try again", the other says "you'll mess it up anyway". Meanwhile caution is also a protection: whoever does not try does not fail. The price is that the experience is missed too.
+[magyarázat] Behind the frustration stands the need to be effective without judgment accompanying it. The inner conflict: one voice says "try again", the other says "you'll mess it up anyway". Meanwhile caution is also a protection: whoever does not try does not fail. The price is that the experience is missed too.
 
 ## Typical automatic thoughts
 
@@ -75,7 +75,7 @@ The loop can be broken where you treat the mistake as information and break the 
 
 ## Strengths and blind spots
 
-*Strengths.* The frustration is a signal: it matters to you to do your work well, and you care about quality. *Blind spots.* If the feeling is lasting, it slowly narrows what you dare to try, and it also makes asking for help harder, though that is exactly what could help.
+[magyarázat] *Strengths.* The frustration is a signal: it matters to you to do your work well, and you care about quality. *Blind spots.* If the feeling is lasting, it slowly narrows what you dare to try, and it also makes asking for help harder, though that is exactly what could help.
 
 ## Telling it apart
 
@@ -84,6 +84,8 @@ The loop can be broken where you treat the mistake as information and break the 
 **Competence frustration and perfectionism.** In the APS-R, discrepancy resembles it (saps.D), but the question is different: there the subject is the gap between expectation and performance.
 
 **Competence frustration and depression.** The feeling of failure can also be part of low mood, but the scale is not a diagnostic tool.
+
+**Competence satisfaction (CS) and competence frustration (CF) together.** The two are not the ends of a single axis: CS and CF can both be high. For example, you may be proud of what you are good at and still be hurt by every mistake, or feel effective in one part of your work and wrestle with doubt in another. With high CS and low CF, competence is mostly a support for you; with low CS and high CF the unfavorable combination is most likely, and it is worth looking more closely at the sources of the insecurity. If both are low, the area may simply not matter much to you. This reading is a guide, not a classification.
 
 ## Low, medium and high score {d}
 

@@ -4446,6 +4446,18 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "franz2008": [
+  "Franz és mtsai · Alexithymia in the German general population",
+  "Reprezentatív felmérés (1859 fő, TAS-20 német változata)",
+  "17934682",
+  2008
+ ],
+ "feng2026": [
+  "Feng és mtsai · Exploring the relationship between social media use and loneliness in adolescents and young adults: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (59 vizsgálat)",
+  "42479167",
+  2026
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)
