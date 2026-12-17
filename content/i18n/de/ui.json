@@ -2680,5 +2680,9 @@
  "Nem sikerült előkészíteni a fájlokat. Titkosításhoz HTTPS-kapcsolatot támogató böngésző kell.": "Die Dateien konnten nicht vorbereitet werden. Für die Verschlüsselung ist ein Browser mit HTTPS-Unterstützung nötig.",
  "Küldés e-mailben (titkosított fájl)": "Per E-Mail senden (verschlüsselte Datei)",
  "Csak a jelszóval titkosított ügyfélfájl megy el. A levélszövegben nincs ügyféladat; a jelszót másik csatornán add át.": "Es wird nur die passwortverschlüsselte Klientendatei gesendet. Der E-Mail-Text enthält keine Klientendaten; gib das Passwort über einen anderen Kanal weiter.",
- "A küldés nem sikerült.": "Das Senden hat nicht funktioniert."
+ "A küldés nem sikerült.": "Das Senden hat nicht funktioniert.",
+ "Részpontok": "Teilpunkte",
+ "Mind a vitásnál: — válassz —": "Alle strittigen: — wählen —",
+ "Mind a vitásnál a helyi": "Alle strittigen: lokal",
+ "Mind a vitásnál a fájlbeli": "Alle strittigen: aus Datei"
 }
