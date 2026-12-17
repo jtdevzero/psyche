@@ -7,7 +7,7 @@ title: Self-transcendence (higher-order value dimension)
 
 [példa] On the bus someone drops their bag, and its contents roll all over. A few people look away; you are already bending down. At other times, though, you catch yourself having no time for your own things because of other people's troubles, and half hurt, half tired, you ask: who is looking out for me?
 
-[modell] Schwartz's value theory builds self-transcendence from two values: benevolence (the well-being of those close to you) and universalism (the well-being of all people and of nature, equality, understanding). This dimension stands opposite self-enhancement, which pays attention to your own status and success. The result does not reveal how good a person you are: it only shows where caring for others and for the world stands in your own value ranking, compared with the average. It is a snapshot; it does not show your actual behavior, nor how many hours of energy you have left for caring.
+[modell] Schwartz's value theory builds self-transcendence from two values: benevolence (the welfare of close people) and universalism (the welfare of all people and nature, equality, understanding). This dimension stands opposite self-enhancement, which attends to one's own status and success. The result does not tell you how good a person you are: only where caring for others and the world stands in your own value ranking relative to the mean of your own answers (not the population mean). It is a snapshot; it does not show your actual behavior, nor how many hours of energy you have left for caring.
 
 [kérdés] Whose well-being is it that you find hard to give up on?
 
@@ -15,9 +15,9 @@ title: Self-transcendence (higher-order value dimension)
 
 The dimension is calculated from five PVQ-21 items. Two are the content of benevolence: helping the people around you, and being loyal to your friends. Three belong to universalism: everyone should receive equal treatment, it is worth listening to those who differ from you, and nature must be looked after. For each statement you indicate on a six-point scale how much the described person resembles you. The final result is the average of the five items minus your own overall average.
 
-We translated the items from the short form of the European Social Survey; I have not found a Hungarian validation or norm. The two values are not covered equally: universalism is represented by three items, benevolence by two.
+The items were translated by the platform from the short form of the European Social Survey; Hungarian validation or norms are not established. The two values are not covered equally: universalism is represented by three items, benevolence by two.
 
-It does not show whether you actually help, how much other people's troubles drain you, or whether you would like to change someone. The band limits around −0.5 and +0.5 are set by this site; there is no published benchmark behind them.
+It does not show whether you actually help, how much others' troubles drain you, or whether you would like to change someone. The band limits around −0.5 and +0.5 are set by this site; no published standard stands behind them. Because the reference point is your own 21-item mean, the result is always about your own ranking: even a high "everything is important to me" answer pattern can give a result near zero.
 
 ## How it works {d}
 
@@ -27,29 +27,31 @@ It does not show whether you actually help, how much other people's troubles dra
 
 [kutatás] In 2000, Schwartz et al. found, in seven samples (N = 1441), that people who put self-transcendence in the foreground reported less personal concern (about their own lives) and more social concern, while self-enhancement showed the reverse pattern. According to the authors, values also affect what we pay attention to: we notice more readily what threatens an important goal.
 
-[magyarázat] That is why someone who ranks self-transcendence high may be more anxious about the news than their surroundings: not oversensitive, just closer to the world's affairs.
+[magyarázat] So it is conceivable that someone who ranks self-transcendence high worries more about world affairs than about their surroundings. The study measured the direction of worry (personal or social), not anxiety or sensitivity, so it cannot be used to claim that the person is "not oversensitive", nor that they are.
 
 ## Where it might come from {d}
 
 A single number does not reveal where your sensitivity comes from. Some conceivable paths follow, which may intertwine, or none may be yours.
 
-[modell] You may have grown up in a setting where help was taken for granted: neighbors, grandparents, community. Another possibility is that you experienced being at others' mercy, and since then you have been sensitive to others' plight. A third is the pattern given by relationships: you may follow the example of someone from whom you received love. A fourth is a profession or faith that asks every day what I give to others. All of this is an assumption at the [modell] level.
+[modell] You may have grown up in an environment where helping was self-evident: neighbors, grandparents, community. Another possibility is that you experienced vulnerability and, as a result, are more sensitive to others'. A third is the pattern given by relationships: you may follow the example of those from whom you received love. A fourth is a profession or faith that daily asks the question, what do I give to others. All of this is assumption, not an established cause.
 
-[kutatás] Fischer and Boer analyzed data from a total of 9935 people in 14 countries (2015). They found the strongest relationship between the trait of agreeableness and the value dimension of transcendence, but in environments with greater material, ecological and social threat these were weaker. That is, trait and value are connected, but not identical.
+[kutatás] Fischer and Boer analyzed data from a total of 9,935 people in 14 countries (2015). Between the trait of agreeableness and, among the values, the dimension the authors call "transcendence" (here: self-transcendence) they found one of the strongest links, but in environments with greater material, ecological and social threat the link between personality trait and value was generally weaker. So trait and value are connected, but not identical.
+
+[kutatás] Sagiv and Schwartz's review discusses personal values across cultures, including the origin of value priorities and their stability or change over time (Sagiv and Schwartz, 2022). [magyarázat] It follows that the average emphasis of values can differ by age, culture and environment, so your self-transcendence is not merely a personal merit or lack: part of it is where and in what milieu you live and have lived. The scale does not separate this environmental effect.
 
 [kutatás] In 2022, Russo et al. carried out a quasi-experimental study on 140 Italian adolescents. During the pandemic, after an online intervention activating self-transcendent values, the relationship between value and prosocial behavior became stronger in the intervention group, but only among those who reported a strong positive orientation. This shows that values may be shaped, but the effect is conditional, and it is the result of a small, young sample.
 
 ## Unmet needs and inner conflict
 
-Behind self-transcendence there is often a need for connection, meaning and justice. Someone who was abandoned, exploited or treated unjustly is often sensitive early on to this not happening to others.
+Behind self-transcendence there is often a need for connection, meaning and justice. [magyarázat] It may happen that someone who has experienced betrayal, vulnerability or injustice is more sensitive to others not going through it; but this is one important path among others, not a general rule. Self-transcendence can be high without such a history.
 
-The inner conflict breaks out in two places. One: "I have to help", while "I'm exhausted, and I'm owed something too". The other: caring for those near and far collides: you promised the family a weekend, and the community too. This is not weakness, two important values are straining against each other.
+Inner conflict can break out in two places. One: "I must help", while "I am exhausted, and I am owed something too". The other: caring for those near and far collides: you promised the family a weekend, and the community too. This is not weakness; two important values strain against each other.
 
 ## What the voice sounds like in the body and in language
 
-The voice of self-transcendence often speaks in "we": "what will become of them", "we can't let this happen", "we owe this much". In the body a more open posture, a warmer voice and attention turning toward the other may appear. When caring stretches too far, the voice is tired: "everyone is counting on me again".
+[példa] The following are illustrative, not measured descriptions; bodily and verbal expression varies greatly from person to person. The voice of self-transcendence may sometimes speak in "we": "what will happen to them", "we can't let this happen", "we owe this much". In the body an open posture, a warmer voice and attention turning toward the other may appear. If caring stretches too far, the voice may be tired: "again everyone counts on me".
 
-With low weight, language narrows to your own matter: "my business", "that's none of my concern". This can be a sober boundary, but also isolation.
+[példa] At a low weight, language may narrow to one's own matter: "my business", "I have nothing to do with this". This can be a sound boundary, but also isolation.
 
 ## Typical automatic thoughts
 
@@ -66,7 +68,7 @@ There is truth in these; the problem begins where caring comes at the expense of
 
 [modell] Self-transcendence gets stronger when someone nearby is in trouble, when a news item shows injustice, or when you yourself received help. It can also grow with becoming a parent, illness, grief.
 
-One recurring pattern: someone who gives a lot soon lands in the role of "the one who always helps", so others ask more and more, and they dare not say no. Another form is distance: someone who cares about the whole world pays less attention to their close relationships, which can bring loneliness.
+[magyarázat] One conceivable pattern: whoever gives a lot can easily slip into the "always helping" role, others may ask more and more of them, and they dare less to say no. Another conceivable form is distance: whoever cares about the whole world may pay less attention to close relationships, which can bring loneliness. Neither is inevitable, and the scale does not measure them.
 
 ## Areas of life
 
@@ -94,6 +96,8 @@ One recurring pattern: someone who gives a lot soon lands in the role of "the on
 
 **Benevolence and universalism.** One is for people close to you, the other for distant people and nature; each can be high or low separately.
 
+**Reading the two values separately.** Of the five items, two belong to benevolence (12 and 18) and three to universalism (3, 8 and 19), so in the average universalism has more weight. [magyarázat] If the benevolence items are high but the universalism ones low, it can mean commitment to close relationships with the larger community and nature matters being less important to you; in the reverse case the affairs of the wider world are close, while close relationships come less to the fore. Both pictures can be healthy, and each asks for something different: in the first the question may be opening toward the bigger picture, in the second toward those close. A single average of three items is, however, too little to judge the separate strength of the two values reliably; it is worth looking at your answers at item level too.
+
 **Value and behavior.** Even with a high number, self-sacrifice is not certain, and a low one does not mean selfishness.
 
 ## Low, medium and high score {d}
@@ -102,15 +106,15 @@ From the average of the five items, the system subtracts your average calculated
 
 **Low (below −0.5).** Caring for others is in the back half of your value ranking. This can be a healthy boundary, but also isolation; look at where you stay out of things you would like to belong to.
 
-**Medium (between −0.5 and +0.5).** Caring has an average emphasis for you; circumstances can strengthen or fade it.
+**Medium (between −0.5 and +0.5).** Caring stands near the mean of your own answers: not outstanding, but not at the back either; circumstances can strengthen or fade it.
 
-**High (above +0.5).** Caring has moved to the front of your values. It does not follow that you always help everyone; it rather calls attention to the fact that your own needs count too.
+**High (above +0.5).** Caring has moved to the front of your values. It does not follow that you always help everyone, nor that you neglect your own needs; the scale shows only your value ranking. If caring truly comes at the cost of your own needs, the number will not show it; that is worth examining with the "Care diary" exercise.
 
 Neither band is more advantageous; what matters is whether the value fits with your everyday life.
 
 ## Cases
 
-Dóra, Péter and Erzsébet are fictional characters; they give voice to three different sounds of caring.
+Dóra, Péter and Erzsébet are invented characters; they show three different ways of caring.
 
 ### Dóra, 31, special education teacher
 
@@ -127,7 +131,7 @@ Her friend asks:
 
 Dóra sets aside two evenings when she answers only in an emergency.
 
-What is the lesson? A boundary is not the end of caring, but its condition.
+What to watch for? The boundary is not the end of caring but its condition.
 
 [kérdés] Which is the evening you would keep for yourself?
 
@@ -135,7 +139,7 @@ What is the lesson? A boundary is not the end of caring, but its condition.
 
 According to Péter, the most important thing in his work is that the team performs precisely. His colleagues say he is insensitive. The other day a young worker told him that his child is sick, and Péter did not know what to say.
 
-[példa] Péter's self-transcendence is low; his sensitivity to the world is not missing, he just has no words for it.
+[példa] In Péter's value ranking caring stands further back, and this shows in his workplace style too. This does not mean he does not care about his surroundings: the question is how he shows that he can be counted on.
 
 An older colleague asks:
 
@@ -154,7 +158,7 @@ What to pay attention to? Caring is not necessarily a grand gesture, it can be a
 
 In her youth Erzsébet was a volunteer; now she organizes a smaller community in the village. According to her grandchild, she "helps everyone except herself". Erzsébet feels pain because of her knee, but puts off seeing the doctor.
 
-[példa] For Erzsébet, caring is also an identity. She does not pay attention to her own bodily signals, though, and it is legitimate to discuss this with a doctor.
+[példa] For Erzsébet caring is also identity. She does not attend to her own bodily signals, though; this is worth discussing with a doctor.
 
 Her grandchild says:
 
@@ -165,7 +169,7 @@ Her grandchild says:
 
 Erzsébet asks for an appointment and hands the program over to another volunteer.
 
-What is worth seeing? Paying attention to your own body is also thinking of the community.
+What to watch for? If you also attend to your own body, you do good for the community too, because you can keep helping longer.
 
 [kérdés] What are you pushing aside because other people's matters seem more pressing?
 
@@ -181,7 +185,7 @@ A few sentences to try out; feel free to rephrase them.
 
 ## Exercises
 
-Four experiments follow. If strong emotion or guilt hits you, or you feel threatened in your relationship, stop and ask for help.
+Five trials follow. If strong emotion or guilt overwhelms you, or you feel threatened in your relationship, stop and ask for help.
 
 ### 1. Caring journal
 
@@ -215,6 +219,14 @@ Draw two circles: those close and those far. In each, write what goes out from y
 
 *Remember:* do not judge yourself.
 
+### 5. When self-transcendence and self-enhancement collide
+
+*What it can give:* clarifying when your own need can be subordinated. *Time needed:* fifteen minutes, once.
+
+Choose a real situation where caring for others and your own interest collide (for example the weekend, money, rest). Write two columns: what caring would ask, and what your own interest, success or rest would ask. Then mark which need can be subordinated briefly or on a single occasion, and which should not be, because your physical or mental wellbeing depends on it. Finally write what you would do respecting both.
+
+*Remember:* there is no "right" side; the collision is the strain between two valuable things. If in such a situation you experience coercion, threat or abuse, do not try to solve it with the exercise: ask for help (112 in immediate danger, 116-123 emotional support line).
+
 ## When is it worth asking for help?
 
 If helping exhausts you and you cannot say no; if your health or your relationships suffer because of it; if other people's troubles weigh on you for a long time; or if you are being abused, tell a professional: a family doctor, a psychologist, a psychotherapist. In an emotional crisis the Lelki Elsősegély (Mental First Aid) line at 116-123 (Hungary) helps; in immediate danger, 112. If you are outside Hungary, call your local emergency number (112 in the EU).
@@ -223,4 +235,4 @@ If helping exhausts you and you cannot say no; if your health or your relationsh
 
 [kutatás] Their foundations: the refined value theory (Schwartz et al. 2012), the relationship between concerns and values (Schwartz et al. 2000), trait and value (Fischer and Boer 2015), the intervention among adolescents (Russo et al. 2022), two well-being studies (Bojanowska and Urbańska 2021; Chmiel and Kroplewski 2025), and an overview (Sagiv and Schwartz 2022).
 
-With all that said: the number rests on five items we translated ourselves, without Hungarian validation, we drew the bands ourselves, and there was no professional review. It indicates a direction of values; it says nothing about your character or your future actions.
+All that said: the number rests on five items translated by the platform, without domestic validation, the bands were drawn by the platform, and there was no professional review. It indicates a value direction; it says nothing about your character or future actions.

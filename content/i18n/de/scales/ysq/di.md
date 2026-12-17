@@ -19,6 +19,8 @@ Der Wert zeigt deine Unsicherheit, nicht deine Selbstständigkeit: Viele Mensche
 
 Die Items fragen, wie sehr du glaubst, alltägliche Angelegenheiten allein nicht gut erledigen zu können, und wie sehr du bei Entscheidungen das Bedürfnis nach jemand anderem spürst. Aus den sechsstufigen Antworten wird ein Durchschnitt gebildet. Die Grundlage ist Youngs Schematherapie-Theorie; der ungarische Text ist eine lokale Übersetzung, die noch nicht Item für Item mit dem englischen Original verglichen wurde.
 
+[modell] Neben dem Durchschnitt ist ein ergänzender Indikator, bei wie vielen der 15 Aussagen du mit 5 oder 6 geantwortet hast und welchen Anteil der Aussagen das ausmacht. Diese Zahl zeigt, wie viele Aussagen sich für dich sehr zutreffend anfühlen; hinter einem Durchschnitt von 3,5 können viele mittlere Antworten stehen, oder auch einige 6er. Sie ist kein Grenzwert, keine diagnostische Regel, und es steht kein veröffentlichter Schwellenwert dahinter: Sie sagt nur, welcher Teil des Durchschnitts von einigen markanten Aussagen kommt, und diese lohnt es sich auch einzeln anzusehen.
+
 Wichtig ist, was der Wert nicht behauptet. Er behauptet nicht, dass du hilflos bist, sondern handelt von deiner eigenen Einschätzung. Er ist nicht dasselbe wie die dependente Persönlichkeitsstörung: Das ist eine klinische Diagnose, die eine Fachperson stellt, und der Fragebogen eignet sich dafür nicht. Schließlich urteilt er nicht über das Sichverlassen auf andere im Allgemeinen: Gegenseitige Abhängigkeit, um Hilfe bitten und gemeinsame Entscheidungen sind ein natürlicher Teil menschlicher Beziehungen. Das Schema beginnt dort, wo das Sichverlassen keine Wahl ist, sondern ein Zwang, und aus fehlendem Selbstvertrauen entspringt.
 
 ## Wie es funktioniert {d}
@@ -27,15 +29,15 @@ Das Schema liefert eine innere Stimme, die in jeder neuen Situation fragt: „Sc
 
 [példa] Deine Hausratversicherung läuft ab. Du druckst die Angebote aus und legst sie dann in die Schublade. Zwei Wochen später rufst du deinen Vater an, der sagt, er kümmere sich darum. Du bist erleichtert, dann schämst du dich auch. Aus der müden Stimme deines Vaters hörst du heraus, dass du eine Last bist, und deshalb traust du dich das nächste Mal noch weniger zu fragen, entscheidest aber auch nicht.
 
-[kutatás] Bei Erwachsenen berichteten, gestützt auf einen Überblick über 57 Studien, Menschen mit einer affektiven Störung oder Angststörung über mehr Überbehütung und weniger Fürsorge in den Beziehungen zu ihren Eltern in der Kindheit als Menschen ohne eine solche Diagnose. Alle Studien sind Fall-Kontroll-Studien und beruhen auf der Erinnerung.
+[kutatás] Kidd und Kollegen überblickten 57 Studien (44 gingen in die Metaanalyse ein) zur elterlichen Bindung Erwachsener: Menschen mit Major Depression, Panikstörung oder anhaltender depressiver Störung berichteten über ihre Kindheit weniger elterliche Fürsorge und mehr Überbehütung als Menschen ohne eine solche Störung (Kidd et al., 2022). Die Studien beruhen auf der Erinnerung Erwachsener. Das berichtete Ergebnis handelt nicht vom Abhängigkeitsschema, sondern von affektiven und Angststörungen.
 
-[magyarázat] Das kann darauf hindeuten, dass Überbehütung und das Gefühl der Abhängigkeit zusammenhängen können, aber die Richtung ist nicht bekannt: Es kann sein, dass Überbehütung das selbstständige Sammeln von Erfahrungen verringert, und ebenso, dass die Eltern einem bereits ängstlichen Kind beschützender begegneten.
+[magyarázat] Über den Zusammenhang von Abhängigkeitsgefühl und Überbehütung sagt das nur indirekt etwas, nimm es also nicht als Beweis: Auch die Richtung ist nicht bekannt; Überbehütung kann das eigenständige Erfahrungensammeln verringern, und es kann auch sein, dass Eltern einem bereits ängstlichen Kind schützender begegneten.
 
 Es gibt zwei Stellen, an denen du eingreifen kannst: bei der Entscheidung, wenn du einen kleineren Schritt allein wagst, und beim Um-Hilfe-Bitten, wenn du ein echtes Bedürfnis von einem gewohnten Reflex unterscheidest.
 
-[modell] Im Alltag zeigt sich das Schema meist in drei Schritten. Erstens kommt vor einer Aufgabe oder Entscheidung eine schnelle Unsicherheit: „Ich vermassele es, ich überblicke nicht alle Folgen.“ Zweitens erscheint die Unsicherheit unerträglich, deshalb suchst du einen Halt: Du fragst, suchst, wartest auf jemanden oder gibst die ganze Sache ab. Drittens ist die Erleichterung nur vorübergehend, und die Erfahrung, die dein Gehirn daraus zieht, ist nicht „es war machbar“, sondern „gut, dass jemand geholfen hat“.
+[modell] Im Alltag kann das Schema oft in drei Schritten auftreten. Erstens kommt vor einer Aufgabe oder Entscheidung schnell Unsicherheit: „Ich verderbe es, ich überblicke nicht alle Folgen.“ Zweitens erscheint die Unsicherheit unerträglich, deshalb suchst du einen Halt: Du fragst, suchst, wartest auf jemanden oder gibst die ganze Sache ab. Drittens ist die Erleichterung vorübergehend, und die Erfahrung, die du daraus ziehst, ist nicht „es war lösbar“, sondern „gut, dass jemand da war, der geholfen hat“.
 
-[magyarázat] Deshalb steht das Schema nicht im Verhältnis zur Schwierigkeit. Dieselbe Unsicherheit kann vor der Eröffnung eines Bankkontos, dem Kauf eines Möbelstücks oder einer Entscheidung bei der Arbeit auftreten. Das objektive Gewicht der Aufgabe zählt weniger als der innere Satz „Das kann ich mir nicht allein anvertrauen“.
+[magyarázat] Das Schema ist also nicht unbedingt proportional zur Größe der Schwierigkeit. Dieselbe Unsicherheit kann vor der Eröffnung eines Bankkontos, einem Möbelkauf oder einer Entscheidung bei der Arbeit auftreten. Das objektive Gewicht der Aufgabe zählt weniger als der innere Satz „das kann ich mir nicht anvertrauen“.
 
 [példa] Ein Mann fragt immer seinen Vater, bevor er sein Auto in die Werkstatt bringt, obwohl auch sein Vater kein Mechaniker ist. Die Frage sucht keine Information: Sie teilt die Verantwortung für die Entscheidung. Wenn die Werkstatt am Ende teurer wird als erwartet, hat zumindest nicht er „allein den Fehler gemacht“.
 
@@ -43,17 +45,19 @@ Es gibt zwei Stellen, an denen du eingreifen kannst: bei der Entscheidung, wenn 
 
 Zur Herkunft gibt der Fragebogen keine Antwort. Was hier aufgezählt wird, sind mögliche Faktoren, keine Urteile.
 
+[kutatás] Die Metaanalyse von Pilkington und Kollegen, die 33 Studien zusammenfasst, untersuchte den Zusammenhang zwischen Schemata im Erwachsenenalter und ungünstigen Kindheitserfahrungen; das ist ein wichtiger Test der Schematherapie-Theorie; die Einzelheit zum Abhängigkeitsschema zitieren wir hier nicht. Der Zusammenhang ist korrelativ, nicht kausal, und bedeutet nicht, dass du ein solches Erlebnis hattest.
+
 [modell] Der Theorie nach kann sich das Schema aus Situationen speisen, in denen anstelle des Kindes die Erwachsenen entschieden und gehandelt haben, Versuche früh gestoppt wurden, ein Fehler als zu vermeidende Katastrophe galt oder das Kind zu der Überzeugung kommen konnte, dass es allein nicht zurechtkommt. Eine chronische Krankheit, ein ängstlicher Elternteil oder ein Umfeld, in dem „Schutz“ die Sprache der Liebe war, können eine Rolle spielen.
 
 [magyarázat] Die Wege können sich mischen. Ein besorgter Elternteil kann einem Kind auch in bester Absicht viele eigene Erfahrungen nehmen. Auch ein scheues oder sich langsamer anpassendes Kind kann öfter die Antwort „Ich mach das schon“ bekommen haben. Im Erwachsenenalter kann auch eine lange Krankheit, eine Trennung oder ein dominanter Partner das Muster verstärken. Und es kann auch sein, dass das Umfeld tatsächlich wenig Raum für Selbstständigkeit lässt.
 
-[kutatás] Nach einer Übersichtsarbeit zur Abhängigkeit ging hohe Eigenschaftsabhängigkeit (Trait-Abhängigkeit) und die dependente Persönlichkeitsstörung mit einem erhöhten Risiko für körperliche Erkrankungen, Partner- und Kindesmisshandlung und Suizid sowie mit Funktionsstörungen und höheren Gesundheitsausgaben einher. Das sind klinische Daten und Daten auf Eigenschaftsebene, sie betreffen nicht die Skala dieses Fragebogens und bedeuten nicht, dass ein Abhängigkeitsgefühl für sich genommen solche Folgen vorhersagen würde.
+Die Forschung zur Abhängigkeit lässt sich auch aus anderer Richtung überblicken: Im Abschnitt „Unterscheidung“ zitieren wir einen Überblick über Merkmalsabhängigkeit und die abhängige Persönlichkeitsstörung, weil er nicht von der Skala des Fragebogens handelt und nicht vom Ursprung.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
 Dahinter steht das Bedürfnis nach Selbstständigkeit und Kompetenz: die Erfahrung, dass du etwas erledigen kannst und dass du, wenn du um Hilfe bittest, das frei tust.
 
-**Eigene Erfahrung.** Ein Kind lernt durch selbstständige Schritte, dass die Welt beherrschbar ist. Wenn bei jedem Schritt eingegriffen wird, kann sich das Kompetenzgefühl nicht entwickeln.
+**Eigenständige Erfahrung.** Das Kind lernt durch eigenständige Schritte, dass die Welt beherrschbar ist. Wenn bei jedem Schritt eingegriffen wird, kann sich das Kompetenzgefühl schwerer bilden; das ist ein möglicher Weg, keine Regel.
 
 **Sicher Fehler machen.** Die Möglichkeit, dass du etwas verderben kannst und die Folge tragbar ist.
 
@@ -63,13 +67,13 @@ Dahinter steht das Bedürfnis nach Selbstständigkeit und Kompetenz: die Erfahru
 
 ## Wie sich das Gefühl der Abhängigkeit im Körper zeigt
 
-In Entscheidungssituationen spüren viele eine Enge in der Brust oder im Magen, und auch die Erleichterung ist körperlich: Wenn jemand die Sache übernimmt, sinken die Schultern. Diese Erleichterung ist der am schwersten zu bemerkende Aufrechterhalter des Schemas, weil sie sich gut anfühlt. Es lohnt sich, beides nebeneinander zu beobachten: die Anspannung vor der Entscheidung und die Beruhigung nach dem Delegieren. Die nächste Übung baut darauf auf.
+[példa] In Entscheidungssituationen spüren viele einen Druck in der Brust oder im Magen, ebenso ist auch die Erleichterung körperlich: Wenn jemand die Sache übernimmt, senken sich die Schultern. Diese Erleichterung ist der am schwersten bemerkbare Aufrechterhalter des Schemas, weil sie sich gut anfühlt. Es lohnt sich, beides nebeneinander zu beobachten: die Spannung vor der Entscheidung und die Beruhigung nach dem Delegieren. Die Übung Entscheidungstagebuch baut darauf auf.
 
 Auch die Unterscheidung zwischen Abhängigkeit und Vertrauen hilft. Wer einer Fachperson vertraut und ihrem Rat folgt, ist nicht abhängig: Er stützt sich auf einen gewählten Halt. Das Schema beginnt dort, wo das Sichverlassen automatisch ist, keine Wahl, und dein eigenes Urteil fast nie zählt. Es lohnt sich, dich zu fragen, ob du in einer bestimmten Situation um Rat fragst, weil das Wissen des anderen nützlich ist, oder damit du nicht selbst entscheiden musst. Die Antwort wird nicht immer eindeutig sein, aber die Frage selbst ist schon Übung.
 
 ## Entscheiden Schritt für Schritt
 
-Das Schema Abhängigkeit arbeitet meistens nicht im Moment der Entscheidung, sondern davor und danach. Es lohnt sich, die Entscheidung in kleinere Abschnitte zu zerlegen, damit du siehst, in welchem Abschnitt du das Steuer abgibst.
+[modell] Das Abhängigkeitsschema wirkt oft nicht im Moment der Entscheidung, sondern davor und danach. Die folgenden fünf Phasen sind eine veranschaulichende Einteilung, kein Modell aus der Forschung. Es lohnt sich, die Entscheidung in kleinere Phasen zu zerlegen, damit du siehst, in welcher Phase du das Steuer abgibst.
 
 **Der erste Abschnitt ist, die Frage zu formulieren.** Oft stockt der Prozess schon hier: Du weißt nicht, was du entscheiden willst, und fragst deshalb jeden etwas anderes. Wenn du in einem Satz aufschreibst: „Ich muss entscheiden, ob …“, wird die Frage kleiner und handhabbarer.
 
@@ -83,7 +87,7 @@ Das Schema Abhängigkeit arbeitet meistens nicht im Moment der Entscheidung, son
 
 ## Typische automatische Gedanken
 
-Es kommt der innere Text der unsicheren Selbstständigkeit, der oft überzeugend klingt und doch keine Tatsache ist.
+Dann spricht der innere Text der unsicheren Selbstständigkeit, der oft überzeugend klingt, aber keine Tatsache ist.
 
 - „Du weißt es besser, entscheide für mich.“
 - „Wenn ich falsch entscheide, kann ich es nicht wieder in Ordnung bringen.“
@@ -105,13 +109,15 @@ Am häufigsten setzt es bei neuen oder folgenreichen Aufgaben ein: Umzug, Finanz
 
 **Vermeidung.** Du schiebst verantwortungsvolle Situationen, Behördenangelegenheiten und Verpflichtungen auf oder meidest sie. Die Aufgaben häufen sich, und die Lage wird tatsächlich schwieriger.
 
-**Überkompensation.** Du willst alles selbst erledigen, nimmst keine Hilfe an, oder umgekehrt: Du bist übermäßig unabhängig, damit deine Unsicherheit nicht herauskommt. Das ist erschöpfend und verhindert auch das echte Sichverlassen.
+**Überkompensation.** Du willst alles selbst erledigen, nimmst keine Hilfe an, oder umgekehrt: Du bist übermäßig unabhängig, damit deine Unsicherheit nicht herauskommt. Das ist erschöpfend und verhindert auch echtes Sich-Stützen.
 
 Gemeinsam ist, dass alle drei Stile dein Selbstvertrauen davor schützen, überprüft zu werden. Wer immer delegiert, erfährt nicht, ob er es allein schaffen würde. Wer alles selbst macht, erfährt nicht, dass auch das Annehmen von Hilfe eine Stärke sein kann.
 
 ## Lebensbereiche
 
 **Partnerschaft.** Das abhängige Muster zeigt sich oft so, dass dein Partner die Entscheidungen trifft und du dich anpasst. Anfangs kann das bequem sein, später wird die Beziehung jedoch ungleich und belastet euch beide. Wenn Entscheidungen als Kontrolle oder Zwang auftreten, ist das bereits eine Sicherheitsfrage.
+
+[magyarázat] Wenn die andere Seite deine Selbstständigkeit zurückhält, etwa das Geld allein verwaltet und dir den Zugriff nicht erlaubt, kontrolliert, wofür du ausgibst, festlegt, wen du treffen darfst, oder wenn du ihre Reaktion fürchtest, kann das ein Zeichen für finanzielle Kontrolle und kontrollierenden Zwang sein; das ist kein Schemaproblem und nicht deine Schuld. Versuche es dann nicht allein zu lösen: Sprich mit einer Vertrauensperson, einem Hausarzt oder einer Psychologin, bei unmittelbarer Gefahr ruf die 112, bei seelischem Zusammenbruch die 116-123. Zu den heimischen Diensten, die sich mit Misshandlung befassen, helfen dir dein Hausarzt, der Familiendienst oder die 112 bei der weiteren Orientierung.
 
 **Freundschaft.** Viele Menschen holen sich bei ihren Freunden bei jedem Schritt Bestätigung. Die Freundschaft kann dann auf eine Beraterrolle schrumpfen.
 
@@ -121,11 +127,11 @@ Gemeinsam ist, dass alle drei Stile dein Selbstvertrauen davor schützen, überp
 
 **Geld und Behördenangelegenheiten.** Rechnungen, Verträge, Steuersachen sind ein häufiger Bereich. Hier können praktische Anleitung und kleine Schritte viel helfen.
 
-Alltägliche Selbstständigkeit aufzubauen besteht aus kleinen, wiederholbaren Einheiten. Einen Termin buchen, eine Rechnung bezahlen, eine Route mit öffentlichen Verkehrsmitteln planen, ein kleinerer Einkauf sind solche. Bei jeder lohnt es sich, vorher aufzuschreiben, was die Aufgabe ist, was das schlimmste mögliche Ergebnis wäre und was dein Plan dafür wäre. Diese drei Sätze genügen, damit sich die Entscheidung nicht mehr so diffus anfühlt. Und nach der Lösung lohnt es sich festzuhalten, was gelungen ist: Das Gedächtnis des Schemas ist selektiv, deshalb ersetzt eine äußere Notiz, was das innere Bild vergisst.
+Alltägliche Selbstständigkeit aufzubauen besteht aus kleinen, wiederholbaren Einheiten. Ein Terminbuchen, das Bezahlen einer Rechnung, das Planen einer Route mit öffentlichen Verkehrsmitteln, ein kleiner Einkauf sind solche. Bei jedem lohnt es sich, vorher aufzuschreiben, was die Aufgabe ist, was das schlimmstmögliche Ergebnis ist und was dein Plan dafür wäre. Diese drei Sätze genügen, damit sich die Entscheidung nicht so verschwommen anfühlt. Und nach der Lösung lohnt es sich festzuhalten, was gelungen ist: [magyarázat] Das Gedächtnis des Schemas kann selektiv sein, deshalb kann die äußere Notiz ersetzen, was das innere Bild vergisst.
 
 ## Grade der Selbstständigkeit
 
-Selbstständigkeit ist kein „Entweder hat man sie, oder man hat sie nicht“-Zustand. Du kannst sie dir auf einer Skala denken, an deren einem Ende steht, dass du alles fragst, am anderen, dass du nichts von niemandem fragen willst, und auch das Letztere ist nicht gesund. Das Ziel ist die flexible Mitte: Du weißt, wann du Rat brauchst und wann dein eigenes Urteil genügt.
+[modell] Die folgenden vier Stufen sind eine veranschaulichende Einteilung, keine gemessene Skala. Selbstständigkeit ist kein „entweder vorhanden oder nicht“-Zustand. Du kannst sie auf einer Skala denken, an deren einem Ende steht, dass du alles fragst, am anderen, dass du niemanden etwas fragen willst, und Letzteres ist auch nicht gesund. Das Ziel ist die flexible Mitte: Du weißt, wann du Rat brauchst und wann dein eigenes Urteil genügt.
 
 **Der erste Grad ist, wenn du entscheidest, aber Bestätigung einholst.** Du hast deine Wahl schon, möchtest nur, dass jemand zustimmend nickt. Das ist der kleinste Schritt hin zum eigenen Urteil, denn die Entscheidung hast du getroffen.
 
@@ -141,7 +147,7 @@ Selbstständigkeit ist kein „Entweder hat man sie, oder man hat sie nicht“-Z
 
 *Stärken.* Wer so funktioniert, ist oft kooperativ, hört auf andere, ist nicht stur und nimmt Rat leicht an. Er pflegt seine Beziehungen und kann sich auf andere stützen.
 
-*Blinde Flecken.* Am häufigsten ist Hilfe immer zur Hand, deshalb zeigt sich nicht, wozu du allein fähig bist. Ein weiterer: Das Aufschieben von Entscheidungen häuft Aufgaben an. Ein dritter: Wenn die geliebte Person verloren geht oder geht, fällt der Halt weg, und die Betroffenen stehen unerwartet allein da.
+*Blinde Flecken.* Am häufigsten ist, dass Hilfe immer zur Hand ist, deshalb zeigt sich nie, wozu du allein fähig bist. Ein anderer ist, dass das Aufschieben von Entscheidungen Aufgaben anhäuft. Der dritte, dass bei Verlust oder Weggang einer geliebten Person die Stütze wegfällt und du unerwartet allein dastehen kannst.
 
 ## Abgrenzung
 
@@ -157,15 +163,19 @@ Selbstständigkeit ist kein „Entweder hat man sie, oder man hat sie nicht“-Z
 
 **Andere Ursachen.** Auch Lern- oder Intelligenzschwierigkeiten, Angst und Depression können Unsicherheit bei Entscheidungen verursachen, und dann ist die Hilfe nicht nur seelischer Art.
 
+**Reale praktische Grenzen.** [magyarázat] Nicht jedes Sich-Stützen ist ein Schema. Im Alter, bei einer Bewegungs- oder anderen Behinderung, bei dauerhafter Krankheit, bei ADHS (wo Planen und Ausführen schwerer sind) oder in einer Gemeinschaft, in der Mehrgenerationenwohnen und gemeinsame Entscheidungen die Norm sind, ist das Bitten um und Annehmen von Hilfe vernünftige Anpassung. Dann lautet die Frage nicht „warum komme ich allein nicht zurecht“, sondern welche Stütze gewählt und angemessen ist. Das Schema ist dort zu vermuten, wo sich das Sich-Stützen auch dann wie Zwang anfühlt, wenn das praktische Hindernis es nicht rechtfertigen würde, oder wo dein eigenes Urteil nicht zählt.
+
+**Merkmalsabhängigkeit und abhängige Persönlichkeitsstörung.** [kutatás] Bornsteins Überblick untersuchte sechs Bereiche: das Risiko körperlicher Erkrankungen, Gesundheitskosten, Funktionsstörung, Gewalt gegen andere, das Opferwerden und Selbstschädigung. Hohe Merkmalsabhängigkeit und abhängige Persönlichkeitsstörung gingen davon mit einem erhöhten Risiko für körperliche Erkrankungen, Misshandlung von Partner und Kind und Suizid, mit Funktionsstörung und höheren Gesundheitskosten einher (Bornstein, 2012). [magyarázat] Die Zusammenfassung führt nicht an jedem Punkt aus, wer Täter und wer Opfer ist; lies sie also nicht, als wäre der abhängige Mensch misshandelnd oder umgekehrt. Es sind klinische und merkmalsbezogene Daten, nicht die Skala des Fragebogens, und sie bedeuten nicht, dass ein Abhängigkeitsgefühl allein solche Ausgänge vorhersagt. Wenn zum Abhängigkeitsgefühl Hoffnungslosigkeit, selbstverletzende Gedanken oder Misshandlung hinzukommen, hole dir Hilfe: 112 bei unmittelbarer Gefahr, 116-123 in seelischer Krise.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Das Ergebnis ist ein Durchschnitt zwischen 1 und 6. Was niedrig und was hoch ist, haben wir mit den äußeren Dritteln des Bereichs gekennzeichnet (2,7 und 4,3), ohne veröffentlichte Grundlage.
 
-**Niedrig.** Du vertraust grundsätzlich darauf, dass du die alltäglichen Angelegenheiten bewältigst, und bittest, wenn nötig, um Hilfe.
+**Niedrig (unter 2,7).** Du vertraust grundsätzlich darauf, die Alltagsangelegenheiten zu bewältigen, und bittest bei Bedarf um Hilfe.
 
-**Mittel.** In einigen Bereichen (Geld, Behördenangelegenheiten, große Entscheidungen) bist du unsicher, anderswo selbstsicher. Es lohnt sich herauszufinden, wo das Sichverlassen stärker ist.
+**Mittel (2,7–4,3).** In manchen Bereichen (Geld, Behördenangelegenheiten, große Entscheidungen) bist du unsicher, anderswo selbstsicher. Es lohnt sich herauszufinden, wo das Sich-Stützen stärker ist.
 
-**Hoch.** Die Unsicherheit tritt oft auf und beeinflusst, wie viel du allein entscheidest. Das ist keine Schwäche und keine Diagnose; es deutet darauf hin, dass es sich lohnt, selbstständiges Entscheiden Schritt für Schritt zu üben. Der Fragebogen misst den augenblicklichen Zustand: Eine frische Krise oder Trauer kann ihn vorübergehend erhöhen.
+**Hoch (über 4,3).** Unsicherheit tritt oft auf und beeinflusst, wie viel du allein entscheidest. Das ist keine Schwäche und keine Diagnose; es zeigt, dass es sich lohnt, eigenständiges Entscheiden Schritt für Schritt zu üben. Der YSQ versucht, ein merkmalsartiges, dauerhaftes Muster zu erfassen, aber auch Stimmung und Situation beim Ausfüllen wirken darauf: Eine frische Krise oder Trauer kann ihn vorübergehend erhöhen, deshalb lohnt es sich, ihn auch zu anderen Zeiten auszufüllen.
 
 ## Fallbeispiele
 
@@ -173,7 +183,7 @@ Die folgenden Personen und Situationen sind erfunden. Sie veranschaulichen, sie 
 
 ### Lilla, 29 Jahre, Grafikerin
 
-Lillas Partner kümmert sich seit Jahren um die Finanzen, die Verträge und die Wohnungsangelegenheiten. Lilla mag das, weil sie Zahlen nicht versteht und keine Fehler machen möchte. Ihr Partner wird jedoch immer müder und sagt eines Abends: „Manchmal wäre es gut, wenn auch du entscheiden würdest.“ Lilla erschrickt.
+Lillas Partner erledigt seit Jahren die Finanzen, Verträge und Wohnungsangelegenheiten. Lilla mag das, weil sie fürchtet, Fehler zu machen, und das Geld sie ängstigt. Ihr Partner wird aber immer müder und sagt eines Abends: „Manchmal wäre es gut, wenn du auch entscheiden würdest.“ Lilla erschrickt.
 
 [példa] Lilla ist auf dem Weg der Unterwerfung: Sie gibt die Verantwortung ab und nimmt die Führung des anderen an. Die Beziehung funktioniert, solange der andere es mitträgt. Die Erschöpfung ist ein Zeichen dafür, dass die Ungleichheit für beide eine Last ist.
 
@@ -185,7 +195,7 @@ Eine Freundin fragt sie:
 
 Lilla lernt die Online-Banking-Oberfläche kennen und fängt innerhalb eines Monats an, die monatlichen Rechnungen zu verwalten. Bei ihrem ersten Fehler erschrickt sie, aber ihr Partner sagt nur: „Lass es uns gemeinsam korrigieren.“
 
-Was lohnt sich zu beobachten? Der kleine, sichtbare Bereich und die Unterstützung der anderen Seite. Der Schritt von der Abhängigkeit in die gemeinsame Arbeit ist keine Trennung, sondern eine Neuordnung.
+Worauf achten? Das kleine, sichtbare Gebiet und die Unterstützung der anderen Seite. Der Schritt aus der Abhängigkeit in die gemeinsame Arbeit ist kein Bruch, sondern eine Neuordnung. In diesem Beispiel ist die Verwaltung der Finanzen eine gegenseitige Vereinbarung, und Lillas Partner möchte sie auch teilen. Wenn die andere Seite den finanziellen Zugriff zurückhielte, deine Ausgaben kontrollierte oder zur Abhängigkeit zwänge, wäre das keine Schemafrage, sondern finanzielle Kontrolle, und es braucht äußere Hilfe (siehe: Lebensbereiche, Partnerschaft).
 
 [kérdés] Welche kleine Angelegenheit würdest du heute zurücknehmen, wenn du wüsstest, dass die Hilfe immer daneben bleibt?
 
@@ -203,7 +213,7 @@ Ein Kollege fragt ihn:
 
 Eine Woche lang denkt István heimlich über eine neue berufliche Möglichkeit nach. Am Ende bewirbt er sich nach seiner eigenen Entscheidung. Seine Mutter macht sich zuerst Sorgen, dann fragt sie: „Kann ich dir bei etwas helfen?“ István sagt: „Ich sage Bescheid, wenn es nötig ist.“
 
-Was lohnt sich zu beobachten? Die eigene Entscheidung hatte eine Phase vor dem Eingreifen der anderen. Diese „geschützte Zeit“ lohnt es sich bewusst einzurichten.
+Worauf achten? Die eigene Entscheidung hatte eine Phase vor dem Eingreifen des anderen. Diese „geschützte Zeit“ lohnt es sich bewusst zu schaffen.
 
 [kérdés] Was wäre, wenn du über eine Entscheidung erst sprichst, wenn du sie getroffen hast?
 
@@ -221,7 +231,7 @@ Eines Tages sagt ihr Chef:
 
 In dieser Woche trifft Katalin drei kleinere Entscheidungen allein. Eine Sache würde sie im Nachhinein anders machen, aber die Folge ist klein. Am letzten Tag sagt sie sich: „Das war gar nicht so schlimm.“
 
-Was lohnt sich zu beobachten? Die kontrollierte Probe mit kleinerem Einsatz und das Vertrauen der anderen Seite. Die Erfahrung behandelt das Schema in der Regel als „Ausnahme“, deshalb ist es nützlich, wenn sie sich mehrmals wiederholt.
+Worauf achten? Der kontrollierte Versuch mit geringerem Einsatz und das Vertrauen der anderen Seite. Das Schema behandelt die Erfahrung meist als „Ausnahme“, deshalb hilft es, wenn sie sich mehrmals wiederholt.
 
 [kérdés] Welche wiederkehrende Aufgabe würdest du ohne Genehmigung erledigen, und was wäre die schlimmste Folge?
 
@@ -261,7 +271,7 @@ Wähle eine kleinere Entscheidung. Gib ihr 24 Stunden und sprich mit niemandem d
 
 *Ziel:* Kompetenzerfahrung. *Dauer:* eine Woche.
 
-Wähle eine Aufgabe, die bisher jemand anderes für dich erledigt hat (ein amtlicher Brief, eine Terminbuchung, ein kleinerer Einkauf). Erledige sie allein. Halte fest, was gut ging und was schwer war.
+Wähle eine Aufgabe, die bisher andere für dich erledigt haben (ein amtlicher Brief, eine Terminbuchung, ein kleiner Einkauf). Erledige sie allein. Halte fest, was gut ging und was schwer war.
 
 *Sicherheitshinweis:* Wenn du einen Fehler machst, ist das eine Information, kein Urteil. Bitte um Hilfe bei der Korrektur.
 
@@ -275,6 +285,6 @@ Nimm eine Angelegenheit, in der du zwischen zwei, drei Möglichkeiten wählen mu
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Das Kapitel stützt sich auf zwei Quellen: eine Übersichtsarbeit, die den Zusammenhang zwischen elterlicher Bindung und affektiven und Angststörungen im Erwachsenenalter untersucht (57 Studien), sowie eine Zusammenfassung, die die Folgen der Eigenschaftsabhängigkeit behandelt. Beide sind Daten auf Gruppenebene, größtenteils Querschnittsdaten oder auf Erinnerung beruhend, und lassen sich nicht auf einen individuellen Lebensweg übertragen.
+[kutatás] Das Kapitel beruht auf vier Quellen: der Schematherapie-Theorie (schema), einer Metaanalyse zum Zusammenhang ungünstiger Kindheitserfahrungen und Schemata (Pilkington et al., 2021), einem Überblick zum Zusammenhang elterlicher Bindung und affektiver und Angststörungen im Erwachsenenalter (Kidd et al., 2022; 57 Studien) sowie einer Zusammenfassung zu den Folgen der Merkmalsabhängigkeit (Bornstein, 2012). Das sind Daten auf Gruppenebene, überwiegend querschnittlich oder erinnerungsbasiert, nicht auf einen individuellen Lebensweg übertragbar.
 
 Grenzen. Der Text ist eine eigene Übersetzung, eine fachliche Gegenlesung hat nicht stattgefunden, die Bandgrenzen sind redaktionelle Festlegungen. Das Kapitel diagnostiziert nicht. Wenn zum Gefühl der Abhängigkeit anhaltende Hoffnungslosigkeit, ein selbstverletzender Gedanke oder Gewalt in der Beziehung hinzukommen, hol dir Hilfe bei einer Hausärztin oder einem Hausarzt, einer Psychologin oder einem Psychologen oder einer vertrauten Person. Die Lelki-Elsősegély-Linie (116-123, Ungarn) ist rund um die Uhr erreichbar; bei unmittelbarer Gefahr wähle die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).

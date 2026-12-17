@@ -7,7 +7,7 @@ title: "Teil A: der Sechser-Screener (ASRS v1.1)"
 
 [példa] Unter den sechs Fragen ist eine dazu, wie schwer es ist, die letzten Feinheiten einer Arbeit abzuschließen, und eine dazu, wie sehr du dich von einem inneren Motor getrieben fühlst. Auf den ersten Blick wirken sie wie gewöhnliche Alltagsdinge, und doch beruht der gesamte Screening-Teil des Fragebogens auf diesen sechs.
 
-[modell] Die sechs Fragen vom Anfang der ASRS v1.1 bilden den Teil A. Statt einer Punktsumme schauen wir hier bei jedem Item, ob deine Antwort die dem Item zugeordnete Stufe erreicht; die Zahl der markierten Items kann also zwischen 0 und 6 liegen. Er dient dem Screening, nicht der Diagnose, und eine Validierung der ungarischen Übersetzung habe ich nicht gefunden.
+[modell] Die sechs Fragen vom Anfang des ASRS v1.1 bilden Teil A. Statt einer Punktsumme prüfen wir hier bei jeder Aussage, ob deine Antwort die dieser Aussage zugeordnete Stufe erreicht; die Zahl der markierten Aussagen liegt so zwischen 0 und 6. Sie dient dem Screening, nicht der Diagnose, und eine Validierung der ungarischen Übersetzung ist nicht belegt.
 
 [kérdés] Bei welcher der sechs Fragen war es am schwersten, deine Antwort zu geben, und warum?
 
@@ -15,17 +15,22 @@ title: "Teil A: der Sechser-Screener (ASRS v1.1)"
 
 Auf der Plattform ist Teil A die Frage 1–6: vier Aufmerksamkeitsitems (die letzten Details abschließen, Organisation, Termine vergessen, eine Aufgabe, die Nachdenken verlangt, aufschieben) und zwei Items zu motorischer und innerer Anspannung (Zappeln im Sitzen, das Gefühl, „von einem Motor getrieben“ zu werden). Die Antwortskala lautet: nie, selten, manchmal, oft, sehr oft. Bei den ersten drei Items gilt eine Antwort ab „manchmal“, bei den letzten dreien ab „oft“ als markiert; bei mindestens vier markierten Items zeigt die Oberfläche ein „symptomkonsistentes“ Screeningergebnis.
 
-[kutatás] Die Autoren wählten die sechs Fragen aus, die dem verblindeten Urteil von Klinikern am nächsten kamen; in einer Stichprobe von 154 Personen ergab das eine Sensitivität von 68,7 % und eine Spezifität von 99,5 % und übertraf damit alle achtzehn Items (Kessler et al., 2005). In einer Stichprobe von 668 Personen einer Krankenversicherung betrug die AUC 0,90 (Kessler et al., 2007).
+[modell] Die Schwelle unterscheidet sich je Aussage, „markiert“ bedeutet also nicht bei jeder Aussage dasselbe. Warum die veröffentlichte Screening-Regel je Aussage eine andere Stufe festlegt, lässt sich hier nicht belegen; so wendet die Plattform die Regel an:
 
-Die Stufen pro Item und die Regel „vier markierte Items“ sind die Anwendung der Plattform; die Übereinstimmung mit der veröffentlichten WHO-Anleitung konnte ich hier mit keiner PubMed-Quelle prüfen, deshalb gehört das zur Schicht [modell]. Die ungarische Fassung wurde nicht validiert. Die Zahl hält nur fest, bei wie vielen Items du häufige Schwierigkeiten angegeben hast; über die Ursache sagt sie nichts.
+- Aussagen 1–3 (die letzten Details abschließen, Organisation, Termine vergessen): markiert, wenn deine Antwort „manchmal“ oder mehr lautet.
+- Aussagen 4–6 (eine anspruchsvolle Aufgabe aufschieben, Zappeln, getrieben sein): markiert, wenn deine Antwort „oft“ oder „sehr oft“ lautet.
+
+[kutatás] Die Autoren wählten die sechs Fragen aus, die der verblindeten Einschätzung von Klinikern am nächsten kamen; in einer Stichprobe von 154 Personen ergab das 68,7 % Sensitivität und 99,5 % Spezifität, wobei das ungewichtete Sechser-Screening das ungewichtete Achtzehner-Verfahren in Sensitivität, Spezifität und Genauigkeit übertraf (Kessler et al., 2005). In einer Stichprobe von 668 Personen einer Krankenversicherung lag die AUC für eine vierstufige Version des Screeners bei 0,90 (Kessler et al., 2007).
+
+Die Stufen je Aussage und die Regel „vier markierte Aussagen“ sind eine Anwendung der Plattform; ihre Übereinstimmung mit der veröffentlichten WHO-Anleitung ließ sich hier nicht mit einer PubMed-Quelle prüfen, deshalb liegt dies auf der [modell]-Ebene. Eine Validierung der ungarischen Fassung ist nicht belegt. Die Zahl hält nur fest, bei wie vielen Aussagen du häufige Schwierigkeiten angegeben hast; über die Ursache sagt sie nichts.
 
 ## Wie es funktioniert {d}
 
-Die Logik des Screeners ist, dass aus jeder Gruppe von Schwierigkeiten die sechs am besten trennenden Items für die Frage „Lohnt es sich, genauer hinzusehen?“ genügen. Deshalb ist Teil A schnell, aber schmal: Die Einzelheiten der zwölf weiteren Items enthält er nicht.
+Die Logik des Screenings: Die sechs Aussagen, die über jede Gruppe von Schwierigkeiten hinweg am besten trennen, genügen für die Frage „Lohnt es sich, genauer hinzusehen?“. Deshalb ist Teil A schnell, aber schmal: Die Einzelheiten der zwölf weiteren Aussagen enthält er nicht.
 
 [kutatás] Die sechs Items wurden aus den ursprünglichen achtzehn durch schrittweise logistische Regression ausgewählt, nicht aufgrund einer Theorie, sondern aufgrund der Übereinstimmung mit der klinischen Einstufung (Kessler et al., 2005). Die Folge ist, dass unter den ausgewählten Items motorische und Aufmerksamkeitsitems sind, aber nicht gesondert erkennbar ist, aus welcher Symptomgruppe die Markierung stammt; das schlüsseln die Kapitel asrs.inatt und asrs.hyper auf.
 
-[magyarázat] Die Zahl der „markierten Items“ ist deshalb eher ein Tor als ein Maßband: Zwischen vier und fünf gibt es keinen nachgewiesenen scharfen Bruch, nur die beiden Seiten einer Schwelle.
+[magyarázat] Die Zahl der „markierten Aussagen“ ist deshalb eher ein Tor als ein Maßband: Wir wissen nicht, ob es zwischen vier und fünf einen scharfen Bruch gibt; die beiden Seiten der Schwelle sind nur eine Regel, keine zwei getrennten Welten.
 
 ## Woher es kommen kann {d}
 
@@ -37,7 +42,7 @@ Warum du bei einem bestimmten Item häufig markiert hast, ist an der Zahl nicht 
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Oft stoßen das Bedürfnis nach Abschluss und das Bedürfnis nach Bewegung zusammen: Du möchtest die Dinge ordentlich beenden, gleichzeitig muss sich dein Körper bewegen, und der langweilige Teil überdeckt beides.
+[magyarázat] Oft können das Bedürfnis nach Abschluss und das Bedürfnis nach Bewegung aufeinanderprallen: Du möchtest die Dinge ordentlich beenden, spürst aber vielleicht, dass dein Körper sich bewegen muss, und der langweilige Teil übertönt beides.
 
 ## Typische automatische Gedanken
 
@@ -49,7 +54,9 @@ Oft stoßen das Bedürfnis nach Abschluss und das Bedürfnis nach Bewegung zusam
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
-Es häuft sich eher in langen, geregelten Sitzsituationen (Besprechung, Vortrag, Schlangestehen auf dem Amt) und an Tagen, die viele kleine Erledigungen verlangen. Der Kreislauf: Die aufgeschobene Aufgabe erzeugt Spannung, die Spannung drängt zur Bewegung, die Bewegung frisst die Zeit, und am Abend ist noch mehr unfertig. Wer das bewusst ausgleicht (vor der Besprechung spazieren geht), erlebt es oft als milder.
+Sie häufen sich eher in langen, geregelten Sitzsituationen (Besprechung, Vortrag, Warteschlange im Amt) und an Tagen mit vielen kleinen Aufgaben. Der Kreislauf: Die aufgeschobene Aufgabe erzeugt Spannung, die Spannung treibt zur Bewegung, die Bewegung frisst die Zeit, und am Abend ist noch mehr unerledigt.
+
+[magyarázat] Vielen kann es helfen, dem bewusst entgegenzuwirken (zum Beispiel vor der Besprechung spazieren zu gehen), und sie erleben es dann möglicherweise als milder; gemessene Daten dazu gibt es hier nicht.
 
 ## Lebensbereiche
 
@@ -63,11 +70,15 @@ Hinter den Items stehen oft Schwung, schnell kreisende Ideen und Interessen, die
 
 **Teil A und Teil B.** Der Sechser-Screener für sich ist die schnelle Frage, Teil B geht ins Detail; auch zusammen sind sie keine Diagnose (asrs.partB). **Symptome und Schlafmangel.** Ausgeruht erneut ausgefüllt, kann eine andere Zahl herauskommen. **Symptome und Angst.** Das Gefühl „ein Motor treibt mich“ kann auch aus Angst stammen. **ADHS und andere Zustände.** Für die Unterscheidung braucht es eine Fachperson mit einem längeren Interview und einer Durchsicht des Funktionierens in der Kindheit (Kooij et al., 2019).
 
+[kutatás] Laut der europäischen Stellungnahme ist die Erkennung von ADHS im Erwachsenenalter noch in wenigen Ländern etabliert, und zu Geschlechtsunterschieden sowie zu älteren Erwachsenen braucht es mehr Forschung (Kooij et al., 2019). [magyarázat] Das bedeutet, dass die Schwierigkeit lange unbemerkt bleiben kann, etwa bei jemandem, der gut kompensiert oder dessen Symptome weniger auffallen. Die Abklärung im Erwachsenenalter und eine mögliche medikamentöse Behandlung entscheidet stets eine Ärztin oder ein Arzt; dieses Screening sagt dazu nichts.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Zahl der markierten Items liegt zwischen 0 und 6. Es gibt zwei Ausgänge: Bei 0–3 markierten Items lautet die Beschriftung „nicht symptomkonsistent“, bei 4–6 „symptomkonsistent“. Die Schwelle ist die Anwendung der Screeningregel auf der Plattform; eine inländische Überprüfung habe ich nicht gefunden, und auch ein Ergebnis an der Grenze ist nur ein Hinweis.
+Die Zahl der markierten Aussagen liegt zwischen 0 und 6. Es gibt zwei Ergebnisse: Bei 0–3 markierten Aussagen lautet die Bezeichnung „nicht symptomkonsistent“, bei 4–6 „symptomkonsistent“. Die Schwelle ist die Anwendung der Screening-Regel durch die Plattform; ihre lokale Überprüfung ist nicht belegt, und ein Ergebnis an der Grenze ist nur ein Hinweis.
 
-**0–3 markierte Items.** Nach dem Sechser-Screener gibt es keinen Grund, dringend weiterzugehen; wenn dich trotzdem etwas stört, differenzieren Teil B und die ausführlichen Kapitel das Bild. **4–6 markierte Items.** Es kann sich lohnen, es mit einer Fachperson zu besprechen. Das ist keine Diagnose, und es zeigt nicht, ob die Schwierigkeit auch schon in der Kindheit bestand.
+**0–3 markierte Aussagen.** Das Sechser-Screening wertet dies nicht als symptomkonsistent, schließt ADHS aber nicht aus: Die Sensitivität lag in der oben genannten Studie bei 68,7 %, das heißt, in der untersuchten Stichprobe blieb rund ein Drittel der Fälle unentdeckt. Wenn die Schwierigkeit anhaltend ist und dich stört, lohnt sich ein Gespräch mit einer Fachperson trotzdem; Teil B und die ausführlichen Kapitel können das Bild verfeinern. **4–6 markierte Aussagen.** Es kann sich lohnen, das mit einer Fachperson zu besprechen. Das ist keine Diagnose und zeigt nicht, ob die Schwierigkeit schon in der Kindheit bestand.
+
+[kutatás] **Was 4–6 markierte Aussagen bedeuten und was nicht.** Die Genauigkeit des Sechser-Screenings wurde an einer Stichprobe gemessen, in der Personen mit gemeldeter ADHS in der Kindheit überrepräsentiert waren (Kessler et al., 2005); laut der schwedischen Bevölkerungsstudie hat das Screening auch in der Allgemeinbevölkerung eine angemessene Validität, doch die sechs Aussagen funktionieren nicht gleich gut, die Aufmerksamkeitsaussagen trennen besser (Lundin et al., 2019). [magyarázat] Daraus folgt: Ein symptomkonsistentes Ergebnis ist eher ein guter Anlass für ein weiteres Gespräch als die Benennung eines Zustands; es kann auch in Situationen auftreten, die durch Schlafmangel, Angst oder gedrückte Stimmung entstehen, und bei einem relativ seltenen Zustand können unter den markierten Ergebnissen in der Allgemeinbevölkerung viele Fehlalarme sein.
 
 ## Fallbeispiele
 
@@ -137,4 +148,4 @@ Wenn die von den sechs Fragen berührte Schwierigkeit schon lange besteht und di
 
 [kutatás] Die Quelle des Sechser-Screeners ist die Auswahlstudie von Kessler et al. (2005), die Kessler et al. (2007) an einer größeren Stichprobe überprüften. Als klinischer Hintergrund dienen zwei Konsensusveröffentlichungen (Kooij et al., 2019; Faraone et al., 2021); den Sechser-Screener hat auch eine schwedische Untersuchung analysiert (Lundin et al., 2019).
 
-Was fehlt: die Überprüfung der ungarischen Fassung, inländische Vergleichsdaten und eine fachliche Durchsicht; auch die Stufen pro Item sind Anwendungen der Plattform. Das Ergebnis ist eine Momentaufnahme mit Rückblick auf sechs Monate.
+Was fehlt: die Validierung der ungarischen Fassung, lokale Vergleichsdaten und eine fachliche Prüfung; auch die Stufen je Aussage sind Anwendungen der Plattform. Das Ergebnis ist eine Momentaufnahme mit Rückblick auf sechs Monate.

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "summary": {
   "scales": 264,
   "meetMinimum": 264,
@@ -8,32 +8,32 @@
    "A": {
     "scales": 55,
     "meetMinimum": 55,
-    "avgDeep": 3277,
+    "avgDeep": 3304,
     "avgShort": 173,
-    "avgDetailed": 1256,
+    "avgDetailed": 1266,
     "avgShared": 8
    },
    "B": {
     "scales": 169,
     "meetMinimum": 169,
-    "avgDeep": 1634,
+    "avgDeep": 1643,
     "avgShort": 132,
-    "avgDetailed": 772,
+    "avgDetailed": 776,
     "avgShared": 7.6
    },
    "C": {
     "scales": 40,
     "meetMinimum": 40,
-    "avgDeep": 1426,
+    "avgDeep": 1444,
     "avgShort": 109,
-    "avgDetailed": 634,
+    "avgDetailed": 645,
     "avgShared": 7.4
    }
   },
   "ready": 0,
   "sharedPctSite": 7.7,
-  "totalWords": 513393,
-  "uniqueWords": 479864,
+  "totalWords": 517209,
+  "uniqueWords": 483416,
   "sectionsFull": 264,
   "reviewed": 0
  },
@@ -234,10 +234,10 @@
     "deep": 3369,
     "essay": 0,
     "total": 3369,
-    "unique": 3098,
+    "unique": 3095,
     "readMinutes": 17
    },
-   "sharedPct": 8.9,
+   "sharedPct": 9,
    "sections": {
     "found": 15,
     "of": 15
@@ -425,10 +425,10 @@
     "deep": 3354,
     "essay": 0,
     "total": 3354,
-    "unique": 3117,
+    "unique": 3111,
     "readMinutes": 17
    },
-   "sharedPct": 7.8,
+   "sharedPct": 8,
    "sections": {
     "found": 15,
     "of": 15
@@ -608,14 +608,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 178,
-    "detailed": 1632,
-    "deep": 3637,
+    "detailed": 1781,
+    "deep": 4110,
     "essay": 0,
-    "total": 3637,
-    "unique": 3422,
-    "readMinutes": 19
+    "total": 4110,
+    "unique": 3853,
+    "readMinutes": 21
    },
-   "sharedPct": 6.9,
+   "sharedPct": 7.4,
    "sections": {
     "found": 15,
     "of": 15
@@ -927,10 +927,10 @@
     "deep": 3528,
     "essay": 0,
     "total": 3528,
-    "unique": 3323,
+    "unique": 3318,
     "readMinutes": 18
    },
-   "sharedPct": 6.6,
+   "sharedPct": 6.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -1495,10 +1495,10 @@
     "deep": 2353,
     "essay": 0,
     "total": 2353,
-    "unique": 2216,
+    "unique": 2218,
     "readMinutes": 12
    },
-   "sharedPct": 6.7,
+   "sharedPct": 6.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -2044,10 +2044,10 @@
     "deep": 2061,
     "essay": 0,
     "total": 2061,
-    "unique": 1892,
+    "unique": 1887,
     "readMinutes": 11
    },
-   "sharedPct": 8.6,
+   "sharedPct": 8.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -3576,10 +3576,10 @@
     "deep": 3055,
     "essay": 0,
     "total": 3055,
-    "unique": 2878,
+    "unique": 2879,
     "readMinutes": 16
    },
-   "sharedPct": 6.6,
+   "sharedPct": 6.5,
    "sections": {
     "found": 15,
     "of": 15
@@ -3690,10 +3690,10 @@
     "deep": 3052,
     "essay": 0,
     "total": 3052,
-    "unique": 2849,
+    "unique": 2844,
     "readMinutes": 16
    },
-   "sharedPct": 7.4,
+   "sharedPct": 7.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -4087,10 +4087,10 @@
     "deep": 1415,
     "essay": 0,
     "total": 1415,
-    "unique": 1300,
+    "unique": 1306,
     "readMinutes": 8
    },
-   "sharedPct": 9.2,
+   "sharedPct": 8.7,
    "sections": {
     "found": 15,
     "of": 15
@@ -4142,10 +4142,10 @@
     "deep": 1400,
     "essay": 0,
     "total": 1400,
-    "unique": 1327,
+    "unique": 1325,
     "readMinutes": 7
    },
-   "sharedPct": 6.9,
+   "sharedPct": 7,
    "sections": {
     "found": 15,
     "of": 15
@@ -4650,10 +4650,10 @@
     "deep": 1612,
     "essay": 0,
     "total": 1612,
-    "unique": 1506,
+    "unique": 1501,
     "readMinutes": 9
    },
-   "sharedPct": 8,
+   "sharedPct": 8.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -5143,22 +5143,22 @@
    "review": "nincs",
    "structure": "Markdown (content/scales)",
    "words": {
-    "short": 127,
-    "detailed": 905,
-    "deep": 1856,
+    "short": 128,
+    "detailed": 1141,
+    "deep": 2185,
     "essay": 0,
-    "total": 1856,
-    "unique": 1739,
-    "readMinutes": 10
+    "total": 2185,
+    "unique": 2062,
+    "readMinutes": 11
    },
-   "sharedPct": 7.5,
+   "sharedPct": 6.9,
    "sections": {
     "found": 15,
     "of": 15
    },
    "cases": 3,
    "exercises": 4,
-   "sources": 8,
+   "sources": 9,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
    "limits": {
@@ -5189,7 +5189,8 @@
     "clemente2020",
     "bingol2023",
     "hazan1987",
-    "neto2002"
+    "neto2002",
+    "acevedo2009"
    ]
   },
   {
@@ -5266,10 +5267,10 @@
     "deep": 1713,
     "essay": 0,
     "total": 1713,
-    "unique": 1613,
+    "unique": 1617,
     "readMinutes": 9
    },
-   "sharedPct": 6.9,
+   "sharedPct": 6.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -5382,10 +5383,10 @@
     "deep": 1866,
     "essay": 0,
     "total": 1866,
-    "unique": 1736,
+    "unique": 1731,
     "readMinutes": 10
    },
-   "sharedPct": 8.1,
+   "sharedPct": 8.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -6622,10 +6623,10 @@
     "deep": 1658,
     "essay": 0,
     "total": 1658,
-    "unique": 1575,
+    "unique": 1570,
     "readMinutes": 9
    },
-   "sharedPct": 6.6,
+   "sharedPct": 6.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -6678,10 +6679,10 @@
     "deep": 1462,
     "essay": 0,
     "total": 1462,
-    "unique": 1383,
+    "unique": 1378,
     "readMinutes": 8
    },
-   "sharedPct": 6.3,
+   "sharedPct": 6.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -6736,10 +6737,10 @@
     "deep": 1392,
     "essay": 0,
     "total": 1392,
-    "unique": 1308,
+    "unique": 1303,
     "readMinutes": 7
    },
-   "sharedPct": 6.9,
+   "sharedPct": 7.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -7247,10 +7248,10 @@
     "deep": 1652,
     "essay": 0,
     "total": 1652,
-    "unique": 1541,
+    "unique": 1538,
     "readMinutes": 9
    },
-   "sharedPct": 7.6,
+   "sharedPct": 7.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -7414,21 +7415,21 @@
    "review": "nincs",
    "structure": "Markdown (content/scales)",
    "words": {
-    "short": 129,
-    "detailed": 790,
-    "deep": 1897,
+    "short": 135,
+    "detailed": 966,
+    "deep": 2374,
     "essay": 0,
-    "total": 1897,
-    "unique": 1775,
-    "readMinutes": 10
+    "total": 2374,
+    "unique": 2228,
+    "readMinutes": 12
    },
-   "sharedPct": 7.5,
+   "sharedPct": 7.1,
    "sections": {
     "found": 15,
     "of": 15
    },
    "cases": 3,
-   "exercises": 4,
+   "exercises": 5,
    "sources": 7,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
@@ -7581,10 +7582,10 @@
     "deep": 1613,
     "essay": 0,
     "total": 1613,
-    "unique": 1504,
+    "unique": 1506,
     "readMinutes": 9
    },
-   "sharedPct": 8.1,
+   "sharedPct": 7.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -7797,7 +7798,7 @@
     "deep": 2115,
     "essay": 0,
     "total": 2115,
-    "unique": 1981,
+    "unique": 1980,
     "readMinutes": 11
    },
    "sharedPct": 7.9,
@@ -7902,10 +7903,10 @@
     "deep": 1607,
     "essay": 0,
     "total": 1607,
-    "unique": 1499,
+    "unique": 1494,
     "readMinutes": 9
    },
-   "sharedPct": 7.8,
+   "sharedPct": 8.1,
    "sections": {
     "found": 15,
     "of": 15
@@ -8006,20 +8007,20 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 167,
-    "detailed": 1335,
-    "deep": 3310,
+    "detailed": 1535,
+    "deep": 3802,
     "essay": 0,
-    "total": 3310,
-    "unique": 3066,
-    "readMinutes": 17
+    "total": 3802,
+    "unique": 3517,
+    "readMinutes": 20
    },
-   "sharedPct": 9.2,
+   "sharedPct": 9.3,
    "sections": {
     "found": 15,
     "of": 15
    },
    "cases": 3,
-   "exercises": 4,
+   "exercises": 5,
    "sources": 13,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
@@ -8280,7 +8281,7 @@
     "deep": 3087,
     "essay": 0,
     "total": 3087,
-    "unique": 2860,
+    "unique": 2859,
     "readMinutes": 16
    },
    "sharedPct": 8.4,
@@ -8347,10 +8348,10 @@
     "deep": 3530,
     "essay": 0,
     "total": 3530,
-    "unique": 3310,
+    "unique": 3304,
     "readMinutes": 18
    },
-   "sharedPct": 7.3,
+   "sharedPct": 7.5,
    "sections": {
     "found": 15,
     "of": 15
@@ -8416,10 +8417,10 @@
     "deep": 3286,
     "essay": 0,
     "total": 3286,
-    "unique": 3038,
+    "unique": 3043,
     "readMinutes": 17
    },
-   "sharedPct": 8.4,
+   "sharedPct": 8.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -8491,7 +8492,7 @@
     "deep": 3941,
     "essay": 0,
     "total": 3941,
-    "unique": 3622,
+    "unique": 3620,
     "readMinutes": 20
    },
    "sharedPct": 9.7,
@@ -8748,10 +8749,10 @@
     "deep": 3421,
     "essay": 0,
     "total": 3421,
-    "unique": 3191,
+    "unique": 3186,
     "readMinutes": 18
    },
-   "sharedPct": 8.1,
+   "sharedPct": 8.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -8950,10 +8951,10 @@
     "deep": 1791,
     "essay": 0,
     "total": 1791,
-    "unique": 1657,
+    "unique": 1667,
     "readMinutes": 9
    },
-   "sharedPct": 8.8,
+   "sharedPct": 8.2,
    "sections": {
     "found": 15,
     "of": 15
@@ -9127,14 +9128,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 101,
-    "detailed": 631,
-    "deep": 1278,
+    "detailed": 853,
+    "deep": 1579,
     "essay": 0,
-    "total": 1278,
-    "unique": 1220,
-    "readMinutes": 7
+    "total": 1579,
+    "unique": 1523,
+    "readMinutes": 8
    },
-   "sharedPct": 6.2,
+   "sharedPct": 5.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -9736,15 +9737,15 @@
    "review": "nincs",
    "structure": "Markdown (content/scales)",
    "words": {
-    "short": 148,
-    "detailed": 920,
-    "deep": 1835,
+    "short": 149,
+    "detailed": 1068,
+    "deep": 2410,
     "essay": 0,
-    "total": 1835,
-    "unique": 1706,
-    "readMinutes": 10
+    "total": 2410,
+    "unique": 2243,
+    "readMinutes": 13
    },
-   "sharedPct": 8.8,
+   "sharedPct": 8.5,
    "sections": {
     "found": 15,
     "of": 15
@@ -9905,10 +9906,10 @@
     "deep": 1457,
     "essay": 0,
     "total": 1457,
-    "unique": 1353,
+    "unique": 1358,
     "readMinutes": 8
    },
-   "sharedPct": 8.9,
+   "sharedPct": 8.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -10059,10 +10060,10 @@
     "deep": 1404,
     "essay": 0,
     "total": 1404,
-    "unique": 1309,
+    "unique": 1296,
     "readMinutes": 8
    },
-   "sharedPct": 7.8,
+   "sharedPct": 8.7,
    "sections": {
     "found": 15,
     "of": 15
@@ -10223,10 +10224,10 @@
     "deep": 1674,
     "essay": 0,
     "total": 1674,
-    "unique": 1599,
+    "unique": 1604,
     "readMinutes": 9
    },
-   "sharedPct": 7,
+   "sharedPct": 6.7,
    "sections": {
     "found": 15,
     "of": 15
@@ -10513,10 +10514,10 @@
     "deep": 1593,
     "essay": 0,
     "total": 1593,
-    "unique": 1508,
+    "unique": 1503,
     "readMinutes": 8
    },
-   "sharedPct": 7,
+   "sharedPct": 7.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -10684,10 +10685,10 @@
     "deep": 1699,
     "essay": 0,
     "total": 1699,
-    "unique": 1568,
+    "unique": 1563,
     "readMinutes": 9
    },
-   "sharedPct": 8.8,
+   "sharedPct": 9.1,
    "sections": {
     "found": 15,
     "of": 15
@@ -10743,10 +10744,10 @@
     "deep": 1563,
     "essay": 0,
     "total": 1563,
-    "unique": 1437,
+    "unique": 1438,
     "readMinutes": 8
    },
-   "sharedPct": 9.1,
+   "sharedPct": 9,
    "sections": {
     "found": 15,
     "of": 15
@@ -11010,14 +11011,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 103,
-    "detailed": 558,
-    "deep": 1251,
+    "detailed": 775,
+    "deep": 1674,
     "essay": 0,
-    "total": 1251,
-    "unique": 1188,
-    "readMinutes": 7
+    "total": 1674,
+    "unique": 1617,
+    "readMinutes": 9
    },
-   "sharedPct": 6.6,
+   "sharedPct": 5.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -11181,10 +11182,10 @@
     "deep": 1756,
     "essay": 0,
     "total": 1756,
-    "unique": 1627,
+    "unique": 1632,
     "readMinutes": 9
    },
-   "sharedPct": 8.2,
+   "sharedPct": 7.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -11237,10 +11238,10 @@
     "deep": 1243,
     "essay": 0,
     "total": 1243,
-    "unique": 1182,
+    "unique": 1163,
     "readMinutes": 7
    },
-   "sharedPct": 5.5,
+   "sharedPct": 7,
    "sections": {
     "found": 15,
     "of": 15
@@ -11286,14 +11287,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 124,
-    "detailed": 757,
-    "deep": 1597,
+    "detailed": 835,
+    "deep": 1820,
     "essay": 0,
-    "total": 1597,
-    "unique": 1489,
-    "readMinutes": 8
+    "total": 1820,
+    "unique": 1679,
+    "readMinutes": 10
    },
-   "sharedPct": 8,
+   "sharedPct": 8.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -11349,10 +11350,10 @@
     "deep": 1437,
     "essay": 0,
     "total": 1437,
-    "unique": 1356,
+    "unique": 1360,
     "readMinutes": 8
    },
-   "sharedPct": 7.2,
+   "sharedPct": 6.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -11734,10 +11735,10 @@
     "deep": 1957,
     "essay": 0,
     "total": 1957,
-    "unique": 1829,
+    "unique": 1831,
     "readMinutes": 10
    },
-   "sharedPct": 8,
+   "sharedPct": 7.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -13087,10 +13088,10 @@
     "deep": 3594,
     "essay": 0,
     "total": 3594,
-    "unique": 3328,
+    "unique": 3323,
     "readMinutes": 18
    },
-   "sharedPct": 8.2,
+   "sharedPct": 8.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -13505,10 +13506,10 @@
     "deep": 3022,
     "essay": 0,
     "total": 3022,
-    "unique": 2796,
+    "unique": 2793,
     "readMinutes": 16
    },
-   "sharedPct": 7.9,
+   "sharedPct": 8,
    "sections": {
     "found": 15,
     "of": 15
@@ -13557,14 +13558,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 155,
-    "detailed": 939,
-    "deep": 3016,
+    "detailed": 1103,
+    "deep": 3539,
     "essay": 0,
-    "total": 3016,
-    "unique": 2793,
-    "readMinutes": 16
+    "total": 3539,
+    "unique": 3307,
+    "readMinutes": 18
    },
-   "sharedPct": 7.7,
+   "sharedPct": 7.2,
    "sections": {
     "found": 15,
     "of": 15
@@ -13841,10 +13842,10 @@
     "deep": 3001,
     "essay": 0,
     "total": 3001,
-    "unique": 2742,
+    "unique": 2747,
     "readMinutes": 16
    },
-   "sharedPct": 9.4,
+   "sharedPct": 9.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -14008,10 +14009,10 @@
     "deep": 3005,
     "essay": 0,
     "total": 3005,
-    "unique": 2775,
+    "unique": 2769,
     "readMinutes": 16
    },
-   "sharedPct": 8.4,
+   "sharedPct": 8.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -14065,10 +14066,10 @@
     "deep": 3063,
     "essay": 0,
     "total": 3063,
-    "unique": 2836,
+    "unique": 2841,
     "readMinutes": 16
    },
-   "sharedPct": 8.2,
+   "sharedPct": 8.1,
    "sections": {
     "found": 15,
     "of": 15
@@ -14176,10 +14177,10 @@
     "deep": 3099,
     "essay": 0,
     "total": 3099,
-    "unique": 2869,
+    "unique": 2864,
     "readMinutes": 16
    },
-   "sharedPct": 8.3,
+   "sharedPct": 8.5,
    "sections": {
     "found": 15,
     "of": 15
@@ -14643,10 +14644,10 @@
     "deep": 1790,
     "essay": 0,
     "total": 1790,
-    "unique": 1709,
+    "unique": 1710,
     "readMinutes": 9
    },
-   "sharedPct": 5.8,
+   "sharedPct": 5.7,
    "sections": {
     "found": 15,
     "of": 15
@@ -14698,10 +14699,10 @@
     "deep": 1685,
     "essay": 0,
     "total": 1685,
-    "unique": 1647,
+    "unique": 1642,
     "readMinutes": 9
    },
-   "sharedPct": 3.9,
+   "sharedPct": 4.1,
    "sections": {
     "found": 15,
     "of": 15
@@ -14816,10 +14817,10 @@
     "deep": 1434,
     "essay": 0,
     "total": 1434,
-    "unique": 1384,
+    "unique": 1382,
     "readMinutes": 8
    },
-   "sharedPct": 4.8,
+   "sharedPct": 5,
    "sections": {
     "found": 15,
     "of": 15

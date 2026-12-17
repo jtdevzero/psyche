@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A hat kérdés között olyan is van, hogy mennyire nehéz egy munka utolsó simításait befejezni, és olyan is, hogy mennyire érzed magad hajtva egy belső motortól. Elsőre szokásos hétköznapi dolgoknak tűnnek, mégis erre a hatra épül az egész kérdőív szűrő része.
 
-[modell] Az ASRS v1.1 elejéről a hat kérdés adja az A részt. Pontösszeg helyett itt minden tételnél azt nézzük, eléri-e a válaszod a tételhez rendelt szintet; a jelzett tételek száma így 0 és 6 között lehet. Szűrésre való, diagnózisra nem, és a magyar fordítás validálását nem találtam.
+[modell] Az ASRS v1.1 elejéről a hat kérdés adja az A részt. Pontösszeg helyett itt minden tételnél azt nézzük, eléri-e a válaszod a tételhez rendelt szintet; a jelzett tételek száma így 0 és 6 között lehet. Szűrésre való, diagnózisra nem, és a magyar fordítás validálása nem igazolt.
 
 [kérdés] Melyik a hat közül az, amelyiknél a válaszodat a legnehezebb volt megadni, és miért?
 
@@ -22,17 +22,22 @@ updated: 2026-12-15
 
 A platformon az A rész az 1–6. kérdés: négy figyelmi (az utolsó részletek befejezése, a szervezés, az időpontok elfelejtése, a gondolkodást igénylő feladat halogatása) és két mozgásos-belső feszültségi tétel (fészkelődés ülés közben, „motor hajt” érzés). A válaszok skálája: soha, ritkán, néha, gyakran, nagyon gyakran. Az első három tételnél a „néha” vagy afölötti, a hátsó háromnál a „gyakran” vagy afölötti válasz számít jelzettnek; legalább négy jelzett tétel esetén a felület „tünetkonzisztens” szűrőeredményt ír ki.
 
-[kutatás] A szerzők azt a hat kérdést választották ki, amely a legközelebb állt a klinikusok vak megítéléséhez; 154 fős mintán ez 68,7% érzékenységet és 99,5% fajlagosságot adott, felülmúlva az egész tizennyolc tételt (Kessler és mtsai, 2005). Egy 668 fős egészségbiztosítói mintán az AUC 0,90 lett (Kessler és mtsai, 2007).
+[modell] A küszöb tételenként eltér, vagyis a „jelzett” nem ugyanazt jelenti minden tételnél. Hogy a közzétett szűrőszabály miért állít be tételenként különböző szintet, itt nem tudjuk igazolni; a platform a szabályt így alkalmazza:
 
-A tételenkénti szintek és a „négy jelzett tétel” szabály a platform alkalmazása; a közzétett WHO-útmutatóval való egyezést itt PubMed-forrással nem tudtam ellenőrizni, ezért [modell] rétegű. A magyar nyelvű változatot nem validálták. A szám csak azt rögzíti, hány tételnél jeleztél gyakori nehézséget; az okáról semmit sem mond.
+- 1–3. tétel (az utolsó részletek befejezése, a szervezés, az időpontok elfelejtése): jelzett, ha a válaszod „néha” vagy több.
+- 4–6. tétel (a nehéz feladat halogatása, fészkelődés, hajtott érzés): jelzett, ha a válaszod „gyakran” vagy „nagyon gyakran”.
+
+[kutatás] A szerzők azt a hat kérdést választották ki, amely a legközelebb állt a klinikusok vak megítéléséhez; 154 fős mintán ez 68,7% érzékenységet és 99,5% fajlagosságot adott, úgy, hogy a súlyozatlan hatos szűrő érzékenységben, fajlagosságban és pontosságban is felülmúlta a súlyozatlan tizennyolc tételes változatot (Kessler és mtsai, 2005). Egy 668 fős egészségbiztosítói mintán a szűrő négykategóriás változatára az AUC 0,90 lett (Kessler és mtsai, 2007).
+
+A tételenkénti szintek és a „négy jelzett tétel” szabály a platform alkalmazása; a közzétett WHO-útmutatóval való egyezés itt PubMed-forrással nem volt ellenőrizhető, ezért [modell] rétegű. A magyar nyelvű változat validálása nem igazolt. A szám csak azt rögzíti, hány tételnél jeleztél gyakori nehézséget; az okáról semmit sem mond.
 
 ## Hogyan működik {d}
 
-A szűrő logikája az, hogy a nehézségek bármely csoportja közül a legjobban elválasztó hat tétel elég a „érdemes-e tovább nézni” kérdéshez. Ezért az A rész gyors, de szűk: a tizenkét további tétel részleteit nem tartalmazza.
+A szűrő logikája az, hogy a nehézségek bármely csoportja közül a legjobban elválasztó hat tétel elég az „érdemes-e tovább nézni” kérdéshez. Ezért az A rész gyors, de szűk: a tizenkét további tétel részleteit nem tartalmazza.
 
 [kutatás] A hat tétel az eredeti tizennyolcból stepwise logisztikus regresszióval került ki, nem elmélet, hanem a klinikai besorolással való egyezés alapján (Kessler és mtsai, 2005). Ennek következménye, hogy a kiválasztott tételek között mozgásos és figyelmi is van, de külön nem látszik, melyik tünetcsoportból származik a jelzés; ezt az asrs.inatt és az asrs.hyper fejezet bontja szét.
 
-[magyarázat] A „jelzett tételek” szám ezért inkább kapu, mint mérőszalag: a négy és az öt között nincs kimutatott éles törés, csak a küszöb egyik és másik oldala.
+[magyarázat] A „jelzett tételek” szám ezért inkább kapu, mint mérőszalag: nem tudjuk, hogy a négy és az öt között lenne-e éles törés; a küszöb egyik és másik oldala csak szabály, nem két külön világ.
 
 ## Honnan alakulhat ki {d}
 
@@ -44,7 +49,7 @@ Hogy egy-egy tételnél miért jeleztél sűrűn, nem látszik a számból; töb
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Sokszor a lezárás szükséglete és a mozgás szükséglete ütközik egymással: szeretnéd rendben befejezni a dolgokat, közben a testednek mozognia kell, és az unalmas rész elnyomja a kettőt.
+[magyarázat] Sokszor a lezárás szükséglete és a mozgás szükséglete ütközhet egymással: szeretnéd rendben befejezni a dolgokat, közben érezheted úgy, hogy a testednek mozognia kell, és az unalmas rész elnyomja a kettőt.
 
 ## Tipikus automatikus gondolatok
 
@@ -56,7 +61,9 @@ Sokszor a lezárás szükséglete és a mozgás szükséglete ütközik egymáss
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Inkább a hosszú, szabályozott ülős helyzetekben (megbeszélés, előadás, hivatali sorban állás) és a sok apró teendőt kívánó napokon szokott sűrűsödni. A kör: a halogatott feladat feszültséget ad, a feszültség mozgásra ösztönöz, a mozgás elviszi az időt, és este még több a félbehagyott. Aki ezt tudatosan ellensúlyozza (sétál a megbeszélés előtt), gyakran enyhébbnek tapasztalja.
+Inkább a hosszú, szabályozott ülős helyzetekben (megbeszélés, előadás, hivatali sorban állás) és a sok apró teendőt kívánó napokon szokott sűrűsödni. A kör: a halogatott feladat feszültséget ad, a feszültség mozgásra ösztönöz, a mozgás elviszi az időt, és este még több a félbehagyott. 
+
+[magyarázat] Sokaknak segíthet, ha tudatosan ellensúlyozzák (például sétálnak a megbeszélés előtt), és ilyenkor enyhébbnek tapasztalhatják; erre itt nincs mért adat.
 
 ## Életterületek
 
@@ -70,11 +77,15 @@ A tételek mögött sokszor lendület, gyorsan pörgő ötletek és sokfelé hú
 
 **A rész és B rész.** A hatos szűrő önmagában a gyors kérdés, a B rész részletez; a kettő együtt sem diagnózis (asrs.partB). **Tünetek és kialvatlanság.** Pihent állapotban újra kitöltve más szám jöhet ki. **Tünetek és szorongás.** A „hajt egy motor” érzés szorongásból is származhat. **ADHD és más állapotok.** A szétválasztáshoz szakember kell, hosszabb interjúval és a gyerekkori működés áttekintésével (Kooij és mtsai, 2019).
 
+[kutatás] Az európai állásfoglalás szerint a felnőttkori ADHD felismerése még mindig kevés országban megoldott, és a nemi különbségekről, valamint az idősebb felnőttekről több kutatás kell (Kooij és mtsai, 2019). [magyarázat] Ez azt jelenti, hogy a nehézség sokáig észrevétlen maradhat, például olyannál, aki jól kompenzál vagy akinek a tünetei kevésbé feltűnőek. A felnőttkori kivizsgálás és az esetleges gyógyszeres kezelés kérdését mindig orvos dönti el; ez a szűrő erről nem szól.
+
 ## Alacsony, közepes és magas pontszám {d}
 
-A jelzett tételek száma 0 és 6 közé esik. Két kimenet létezik: 0–3 jelzett tételnél „nem tünetkonzisztens”, 4–6-nál „tünetkonzisztens” a felirat. A küszöb a szűrőszabály platformbeli alkalmazása; hazai ellenőrzését nem találtam, és a határon álló eredmény is csak jelzés.
+A jelzett tételek száma 0 és 6 közé esik. Két kimenet létezik: 0–3 jelzett tételnél „nem tünetkonzisztens”, 4–6-nál „tünetkonzisztens” a felirat. A küszöb a szűrőszabály platformbeli alkalmazása; hazai ellenőrzése nem igazolt, és a határon álló eredmény is csak jelzés.
 
-**0–3 jelzett tétel.** A hatos szűrő szerint nincs ok sürgős továbblépésre; ha mégis zavar valami, a B rész és a részletes fejezetek árnyalják. **4–6 jelzett tétel.** Érdemes lehet szakemberrel átbeszélni. Ez nem diagnózis, és nem mutatja, hogy a nehézség gyerekkorban is megvolt-e.
+**0–3 jelzett tétel.** A hatos szűrő ezt nem jelzi tünetkonzisztensnek, de ez nem zárja ki az ADHD-t: az érzékenység a fent idézett vizsgálatban 68,7% volt, vagyis a vizsgált mintában az esetek mintegy harmada kimaradt. Ha a nehézség tartós és zavar, akkor is érdemes beszélni szakemberrel; a B rész és a részletes fejezetek árnyalhatják a képet. **4–6 jelzett tétel.** Érdemes lehet szakemberrel átbeszélni. Ez nem diagnózis, és nem mutatja, hogy a nehézség gyerekkorban is megvolt-e.
+
+[kutatás] **Mit jelent, és mit nem a 4–6 jelzett tétel.** A hatos szűrő pontosságát olyan mintán mérték, amelyben a gyermekkori ADHD-t jelzők felül voltak reprezentálva (Kessler és mtsai, 2005); a svéd lakossági vizsgálat szerint a szűrő általános népességben is elfogadható érvényességű, de a hat tétel nem egyformán jól működik, a figyelmi tételek elkülönítenek jobban (Lundin és mtsai, 2019). [magyarázat] Ebből az következik, hogy egy tünetkonzisztens eredmény inkább jó ok a továbbbeszélésre, mint állapotmegnevezés: olyan helyzetekben is kijöhet, amelyeket alváshiány, szorongás vagy lehangoltság okoz, és egy viszonylag ritka állapotnál az általános népességben a jelzett eredmények között sok lehet a téves jelzés.
 
 ## Esetek
 
@@ -144,4 +155,4 @@ Ha a hat kérdés által érintett nehézség már régóta jelen van, és tart�
 
 [kutatás] A hatos szűrő forrása Kessler és mtsai (2005) kiválasztási vizsgálata, amelyet Kessler és mtsai (2007) egy nagyobb mintán ellenőriztek. Klinikai háttérként két konszenzusközlemény szolgál (Kooij és mtsai, 2019; Faraone és mtsai, 2021); a hatos szűrőt egy svéd vizsgálat is elemezte (Lundin és mtsai, 2019).
 
-Ami hiányzik: a magyar változat ellenőrzése, hazai viszonyítási adat és szakmai átnézés; a tételenkénti szintek is a platform alkalmazásai. Az eredmény a hat hónapra visszatekintő pillanatkép.
+Ami hiányzik: a magyar változat validálása, hazai viszonyítási adat és szakmai átnézés; a tételenkénti szintek is a platform alkalmazásai. Az eredmény a hat hónapra visszatekintő pillanatkép.

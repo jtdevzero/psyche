@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (07. csomag)
+
+Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.CI, las.eros, obgy.HA, pvq.ho_ST, smi.grandiose, uwes.total, ysq.di). A szószámok az `audit/content.json`-ból valók (előtte → utána): asrs.partA 1278 → 1579, ders.total 3310 → 3802, grit.CI 1597 → 1820, las.eros 1856 → 2185, obgy.HA 1835 → 2410, pvq.ho_ST 1897 → 2374, smi.grandiose 3637 → 4110, uwes.total 1251 → 1674, ysq.di 3016 → 3539. Közös szöveg mindegyiknél 10% alatt (legmagasabb: ders.total 9,3%).
+
+- Forrásokból ellenőrzött javítások (PubMed-/Crossref-absztrakt alapján): Aldao 2010, Roberts 2006, Kidd 2022, Knight, Rutten, Oliva állítása; új forrás: `acevedo2009` (DOI-rekord).
+- A mérőeszközök kódjában szereplő sávokhoz igazítva: LAS, SMI, UWES. A pontozás nem változott; a grit-kérdőív bevezetője (`content/munka.mjs`) tájékozódó sávjai pontosítva.
+- Új gyakorlatok és szakaszok: DERS 5. gyakorlat, PVQ 5. gyakorlat, SMI „Ha másban ismered fel”; bővített segítségkérési keretek (112, 116-123).
+- En/de fordítás: a megváltozott részek gépi fordítása, szakmai átnézés nélkül; a szerkezet és a rétegjelölők egyeznek a magyarral.
+- Nem ellenőrizhető: magyar ASRS-validáció, az UWES-kézikönyv (Schaufeli és Bakker, 2003); a szövegben ennek megfelelően jelölve.
+- Vizuális javaslatok csak gyűjtve, nem készültek el.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

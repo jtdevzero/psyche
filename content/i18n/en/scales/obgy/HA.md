@@ -9,7 +9,7 @@ title: Boundaries and saying no (Practical self-confidence)
 
 [modell] The four items of obgy.HA look at how well you can stand up for your own needs without damaging the relationship: whether you say no without explaining yourself at length, whether you signal when a boundary has been crossed, and how much guilt comes with taking yourself into account too. The questionnaire asks about behavior and habitual feeling, not about whether you are a good person.
 
-[magyarázat] The difficulty of saying no is rarely weakness of will. More often it is a calculated deal: in the short term we get away without the tension, in the long term suppressed resentment piles up. The scale shows how much this deal is working in your case right now.
+[magyarázat] For many people, difficulty saying no is not weakness of will. It is often a calculated deal: in the short term we get away with the tension, in the long term suppressed resentment may build up. The scale shows how hard this deal is working for you right now.
 
 [kérdés] When did you last say yes without there being a yes in your body?
 
@@ -17,17 +17,17 @@ title: Boundaries and saying no (Practical self-confidence)
 
 The obgy is the five-area scale of the practical self-confidence questionnaire, developed in-house; obgy.HA is the "Boundaries, saying no" area. Four statements belong to it, and you answer them from 1 (not at all true of me) to 5 (completely true of me). Two items are straightforward: "I can say no without explaining myself at length", "If someone crosses my boundary, I let them know". Two are reverse-scored: "I often take on things I don't really want, just so as not to disappoint anyone", "I feel guilty when I put my own needs first". The score of the area is the average of the four (reversed) answers, between 1 and 5.
 
-This is a self-reflection tool written to accompany a course: not the adaptation of a foreign scale into Hungarian, but a local development. I found no validation study or norm data for it. With four items a single answer moves the average by 0.25 points, so small differences (for example 3.0 and 3.25) do not mean a real change.
+This is a self-reflection tool written to accompany a course: not an adaptation of a foreign scale, but a local development. There is no validation study or normative data for it. With four items a single answer moves the average by 0.25 points, so small differences (for example 3.0 and 3.25) do not mean real change.
 
 It doesn't show whom you owe what, or when a yes is justified and when a no. Helpfulness is not a flaw: someone who gladly takes things on can also get a high score, if they do so from a free decision. It doesn't measure aggressive stances either, and it doesn't indicate how your environment would react. The bands (around 2.8 and 3.8) are local agreements, not published clinical values.
 
 ## How it works {d}
 
-[modell] In the view of the assertiveness literature, setting a boundary consists of three steps: you notice what you want or what bothers you; you phrase it in a way that also respects the other person's dignity; and you bear the momentary discomfort. The four items of the scale cross these: the saying out loud (items 1 and 3) and the guilt-and-compliance loop (items 2 and 4). Someone who scores lower doesn't necessarily not know what they want; they may know it, but the price of saying it seems too high.
+[modell] According to one possible, illustrative division, setting a boundary has three steps: you notice what you want or what bothers you; you phrase it in a way that also respects the other person's dignity; and you bear the momentary discomfort. This division is the platform's own simplification; the listed sources (Bandura, ElBarazi, Rutten) do not describe these three steps. The four items of the scale cross these: speaking out (items 1 and 3) and the guilt–compliance loop (items 2 and 4). If you score lower, it is not certain that you do not know what you want; you may know, but the price of saying it seems too high.
 
-The loop often closes like this: a request arrives, inside comes the no, but the vision of guilt or disappointment appears, you say yes, and later tension or resentment slowly comes, which you work off on the other person or on yourself. Meanwhile the other learns that they can count on you, so they count on you next time too. The behavior is reinforced.
+[magyarázat] The loop may often close like this: a request arrives, inside comes the no, but the vision of guilt or disappointment appears, you say yes, then tension or resentment slowly follows, which you discharge on the other or on yourself. Meanwhile the other may learn that they can count on you, so they count on you next time too. The behavior can thus be reinforced.
 
-[kutatás] In 2024, ElBarazi and colleagues randomly divided 100 students at a private university in Egypt into two groups (50 and 50 people). The experimental group took part in eight sessions of 90 minutes each of a program adapted from a DBT skills training, which contained mindfulness, assertiveness and problem solving. Compared with the control group, stress (d = 0.52), anxiety (d = 0.30) and depression (d = 0.21) decreased to a greater degree, and the score on the Rathus assertiveness scale rose (d = 0.38).
+[kutatás] In 2024, ElBarazi and colleagues randomly divided 100 students at a private university in Egypt into two groups (50 and 50). The experimental group took part in eight sessions of 90 minutes each of a program adapted from DBT skills training, which included mindfulness, assertiveness and problem solving. Compared with the control group, the measure of stress (d = 0.52), anxiety (d = 0.30) and depression (d = 0.21) decreased more, and the score on the Rathus assertiveness schedule increased more (d = 0.38). The effect sizes are small or medium and the groups are small (50 and 50), so the reliability of the smaller ones (depression and anxiety) should be treated with caution.
 
 [magyarázat] The program was a package, not a pure assertiveness exercise, so it cannot be determined which component brought the improvement. The authors themselves draw only a cautious conclusion: increasing assertiveness may perhaps help. The sample consisted of university students, without a short follow-up, so we know nothing about a long-term effect.
 
@@ -37,9 +37,9 @@ What lies in the background in your case, an average cannot tell you. Four conce
 
 [modell] The first route is learned conditional acceptance: if the relationship stayed safe by your being useful or not causing trouble, "yes" may have become the currency of closeness. This recalls the self-sacrifice and subjugation loop of schema therapy, but nothing follows with certainty from the family atmosphere. The second is the example: if the people around you did not say no, or lived through no as a fight, there was nothing for you to copy. The third is the situation: a hierarchical workplace, a small community where a "no" stands out quickly teaches silence.
 
-[magyarázat] The fourth cause is attunement: the more sharply someone perceives other people's faces and moods, the more emotionally expensive it is to say no.
+[magyarázat] A fourth possible cause is attunement: for someone who perceives others' faces and moods more sharply, saying no can be emotionally more expensive. This is an assumption; we cite no source for it here.
 
-[kutatás] Rutten and colleagues in 2016 examined cross-sectional data from 100 adults treated for anxiety and/or depression. They found that the relationship between autonomy–connectedness and symptoms was mediated primarily by a lack of emotional awareness (alexithymia), while assertiveness showed no mediating effect. [magyarázat] This calls for caution: "I should just stand up for myself" may be too little if it is not easy even to notice what you feel first.
+[kutatás] In 2016, Rutten and colleagues examined cross-sectional data of 100 adults struggling with anxiety and/or depression, testing whether alexithymia and assertiveness mediate the link between autonomy-connectedness and anxiety, depression. The relationship between self-awareness (access to oneself) and symptoms was mediated by alexithymia; assertiveness showed no mediating effect in this. [magyarázat] This calls for caution: "I should just stand up for myself" may not be enough if it is not easy first to notice what you feel; the study, however, does not claim that assertiveness is unimportant.
 
 ## Unmet needs and inner conflict
 
@@ -56,7 +56,7 @@ Each contains a grain of truth, since relationships really do ask for sacrifice.
 
 ## Triggering situations and maintaining loops
 
-Typical triggers: a direct request from a coworker or family member who stresses a shortage or urgency; the moment when "only you can help"; a request from someone higher in the hierarchy; the silence after a change of mood. In the maintaining loop the reward of the yes (immediate relief) comes early, its price (exhaustion, anger) later. The short-term gain is always stronger, which is why the pattern is stable.
+Typical triggers: a direct request from a coworker or family member who stresses a shortage or urgency; when "only you can help"; a request from someone higher in the hierarchy; the silence after a change of mood. In the maintaining loop the reward of the yes (immediate relief) comes early, its price (exhaustion, anger) later. For many people the short-term gain is stronger, so the pattern can remain stable.
 
 ## Areas of life
 
@@ -66,7 +66,7 @@ Typical triggers: a direct request from a coworker or family member who stresses
 
 **Relationship.** In a close relationship the boundary is often violated not in words but in quiet accommodation.
 
-**Friendship.** It is hard to refuse a friend's request, because at the same time we also say "you are not important". Yet a friend often prefers the precise answer.
+**Friendship.** It is hard to refuse a friend's request, because we easily feel that in doing so we are also saying: "you are not important". Yet a friend often rather wants the precise answer.
 
 ## Strengths and blind spots
 
@@ -84,6 +84,8 @@ Typical triggers: a direct request from a coworker or family member who stresses
 
 **Self-sacrifice schema (YSQ).** The schema is a lasting pattern, the practical self-confidence scale is current behavior. The two results may differ.
 
+**Four communication styles.** [modell] To understand assertiveness it is useful to place four styles side by side. *Passive:* you do not voice your need, you adapt, and afterwards tiredness or anger remains. *Assertive:* you say what you want or do not want, and also respect the other's dignity. *Aggressive:* you assert your own need at the other's expense, with threats, mockery or pressure. *Passive-aggressive:* you do not say it directly, but signal the no through delay, silence, half-yeses or digs. The scale measures the passive side (the guilty yes and the unspoken boundary); it does not measure the aggressive and passive-aggressive styles.
+
 ## Low, medium and high score {d}
 
 The three bands are the site's house division (the limits lie around 2.8 and 3.8); it does not compare you to others' results, and does not mean a medical threshold.
@@ -93,6 +95,8 @@ The three bands are the site's house division (the limits lie around 2.8 and 3.8
 **Medium (2.8–3.8).** There are people you stand up for yourself with, and people you don't. It is useful to find out who belongs to the one circle and who to the other.
 
 **High (above 3.8).** For the most part you signal your boundaries, and you bear the momentary discomfort. Even with a high score there can be exceptions: close people, those above you in the hierarchy, or painful situations.
+
+**External factors.** [magyarázat] Difficulty setting boundaries is not only a personal matter. In many environments the "nice", always-helping role is expected mainly of women, elsewhere collectivist communities or hierarchical workplaces make saying no unsayable. If this milieu is the background, a low score is not a character flaw but partly an adaptation to a harsh set of expectations; because of this, change can also be slower and riskier. The scale does not measure this environmental effect.
 
 ## Cases
 
@@ -112,7 +116,7 @@ His team leader asks in a conversation:
 
 Bence commits to being on call only one weekend every two weeks, and he also signals the opposite if he does want to after all.
 
-What is worth observing? Here there was no big stand, but a rule that made the no easier.
+What to watch for? Here there was no great stand, but a rule that made saying no easier.
 
 [kérdés] What rule of your own would protect you from forced, momentary yeses?
 
@@ -129,7 +133,7 @@ On a walk her friend says:
 
 Margit asks for two days when she doesn't look after them, and her daughter replies, astonished: "Why didn't you say so sooner?"
 
-What is worth observing? The fear that the no will be hurtful was shaken by reality.
+What to watch for? Margit's fear was that the no would be hurtful; her daughter's reaction called this fear into question.
 
 [kérdés] In whose interest are you keeping quiet right now, and what does this person lose through your silence?
 
@@ -145,11 +149,11 @@ A colleague suggests a sentence:
 
 Tamás sends it. The client is silent at first, then accepts.
 
-What should you pay attention to? Stated in business language, the boundary does not destroy the working relationship either.
+What to watch for? In this version the client accepted. This is not guaranteed: the client may even leave, and the fear is not unfounded for financial reasons. If that happened, it would not prove that the boundary was wrong; only that the price of the no is real. It is worth deciding in advance how much risk you take on and what your fallback plan is.
 
 [kérdés] When does a favor slip unnoticed into an obligation in your case?
 
-**What do the three stories show together?** A rule, a mirror question and a ready-made sentence: three tools with which the no can be said so that the relationship survives.
+**What do the three stories show together?** A rule, a mirror question and a ready-made sentence: three tools with which a no can be said so that the relationship may remain. All three stories end well, because we meant them as examples; in life the other's reaction is not certain, and neither is it certain that the relationship will remain. This is what the end of "Communication examples" is about.
 
 ## Communication examples
 
@@ -160,24 +164,30 @@ Ready-made phrases to borrow; adjust them to your own way of speaking.
 - A partial yes: "I can do this much of it, but not the rest."
 - When a boundary is crossed: "This bothers me, please don't do it this way."
 
+**If the other reacts badly.** Saying a boundary does not guarantee that the other accepts it. A few common situations:
+
+- *Persistent pressure* ("but only you can help"): repeat the same sentence without explaining: "I understand this is important to you, I can't take it on now." No new argument is needed, and no need to debate.
+- *Hierarchical workplace:* here instead of no, the question is often time and priority: "I can take this on with tomorrow's deadline; what should I set aside instead?" If even this does not work, it is worth recording the decision in writing, or letting someone else know about the load.
+- *Written message:* the tone disappears there, so put in a sentence of warmth ("Thank you for thinking of me"), but let the no be clear. Do not answer immediately if the message creates tension.
+- *Anger or silence as the answer:* give time, do not withdraw in a hurry. A cooler mood can also be temporary.
+
+**When not to practice alone.** If the other threatens, humiliates, controls whom you can spend your money on or when you may leave, or if you fear that the no will provoke violence, practicing setting boundaries can be dangerous. In that case do not try on your own; ask for a professional or someone who can help you. In immediate danger call 112.
+
 ## Exercises
 
-Four tasks to try. If any of them comes with great anxiety, or would take place in a relationship where a no would endanger your safety, don't force it; first talk with someone you trust.
+Four tasks to try follow. For every exercise: do not start with the hardest relationship. If one of them brings great anxiety, or would be in a relationship where saying no would endanger your safety, do not force it; first check with someone you trust.
 
 ### 1. One small no
 
-*Goal:* risk-free practice. *Time:* one week.
-Choose a tiny request (e.g. in a shop, in a restaurant), and say no or ask for something else. Note down what happened.
+*Aim:* risk-free practice. *Time:* one week. Choose a tiny request (e.g., in a shop, a restaurant), and say no or ask for something else. Note down what happened. *Watch out:* if the other's reaction would become tense or dangerous, do not force it, and do not continue alone.
 
 ### 2. The price of yes
 
-*Goal:* noticing the automatic yes. *Time:* two weeks.
-Before every yes ask yourself: "What am I giving up with this?" Write it down briefly.
+*Aim:* noticing the automatic yes. *Time:* two weeks. Before every yes ask yourself: "What am I giving up with this?" Write it down briefly. *Watch out:* do not judge yourself if the answer is "a lot"; this is data, not an accusation.
 
 ### 3. A sentence in advance
 
-*Goal:* preparing for a difficult situation. *Time:* one occasion.
-Write three nos that suit your style, and say them out loud.
+*Aim:* preparing for the difficult situation. *Time:* one occasion. Write three noes that fit your style, and say them out loud. *Watch out:* if saying the sentence overwhelms you, or you are preparing for an unsafe relationship, talk it over first with someone you trust.
 
 ### 4. The wave of guilt
 
@@ -188,10 +198,10 @@ If you said no, note down when the guilt came and when it passed.
 
 ## When is it worth asking for help?
 
-If constant accommodation exhausts you, leaves anxiety or suppressed anger behind, if your work or your relationships suffer for it, or if the fear of saying no keeps you trapped in an abusive situation, it is worth talking to a psychologist or therapist. If you are in immediate danger, 112 helps at once; if you feel you are falling apart emotionally, on the 116-123 (Hungary) Lelki Elsősegély (Emotional First Aid) line you can also find a person. If you are outside Hungary, call your local emergency number (112 in the EU).
+If constant adaptation exhausts you, leaves anxiety or suppressed anger behind, if your work or relationships suffer, or if fear of saying no keeps you trapped in an abusive situation, it is worth talking to a psychologist or therapist. In an abusive or coercive relationship, do not practice setting boundaries alone: in that case your safety comes first, and a professional (psychologist, family support worker, doctor) can help work out how you can proceed safely. If you are in immediate danger, 112 helps at once; if you feel you are falling apart emotionally, you can find a person on the 116-123 Lelki Elsősegély line too.
 
 ## Literature and limitations {d}
 
 [kutatás] The sources of the chapter: Bandura (1977) on self-efficacy as the theoretical framework of behavior change; ElBarazi and colleagues (2024) on the effects of brief assertiveness training in university students; Rutten and colleagues (2016) on the relationship between assertiveness and emotional awareness in a clinical sample. All three are group-level data, not about individual causes.
 
-What can't this chapter do? It rests on four questions that have not been validated, and I found no norms for it either. The division is arbitrary, and no professional review has yet been done on it. It gives no diagnosis, and in a concrete request it doesn't decide for you what the right answer is.
+What can this chapter not do? It rests on four questions that have not been validated, and no norms exist for them either. The division is arbitrary, and no professional has reviewed it yet. It gives no diagnosis, and in a specific request it does not decide for you what the right answer is.
