@@ -19,10 +19,10 @@ export function practice6({main,state,view,id,groups,C,save,esc,stamp,latest,rou
  const [name,question,keys,reflection]=groups[idx]
  const action=(path,text)=>'<a class="readChip" href="#'+esc(path)+'">'+esc(text)+'</a>'
  const add=text=>{state.notes.unshift({time:Date.now(),id:null,text});save()}
- const head='<div class="tabs50">'+action('portrait','Térkép')+action('plan6/'+idx,'Útvonal')+action('reflect6','Önreflexió')+action('journal6','Idővonal')+'</div>'
+ const head='<div class="tabs50">'+action('portrait','Térkép')+action('plan6/'+idx,'Útvonal')+action('reflect6','Önreflexió')+action('journal6','Időrendi napló')+'</div>'
  if(view==='journal6'){
   const rows=[...state.history.map(r=>({time:r.time,title:C[r.id].title,body:r.h,path:'result/'+r.time,type:'Mérés'})),...state.notes.map(n=>({time:n.time,title:n.id?C[n.id].n:'Saját jegyzet',body:n.text,path:'timeline',type:'Napló'})),...state.goals.map(g=>({time:g.time,title:C[g.id].n,body:g.text,path:'profile/'+g.id,type:'Cél'}))].sort((a,b)=>b.time-a.time)
-  main.innerHTML=head+'<section class="pane"><h1>Személyes idővonal</h1><input type="search" id="search6" aria-label="Keresés az idővonalon" placeholder="Keresés"><div id="events6"></div></section>'
+  main.innerHTML=head+'<section class="pane"><h1>Időrendi napló</h1><input type="search" id="search6" aria-label="Keresés az idővonalon" placeholder="Keresés"><div id="events6"></div></section>'
   const show=()=>{find('#events6').innerHTML=rows.filter(x=>[x.title,x.body,x.type].join(' ').toLowerCase().includes(find('#search6').value.toLowerCase())).map(x=>'<article class="event6"><small>'+x.type+' · '+esc(stamp(x.time))+'</small><h3>'+esc(x.title)+'</h3><p class="note">'+esc(x.body)+'</p>'+action(x.path,'Megnyitás')+'</article>').join('')||'<p>Nincs megjeleníthető bejegyzés.</p>'}
   find('#search6').oninput=show;show();return
  }
