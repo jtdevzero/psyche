@@ -17,7 +17,7 @@ title: Consistency of interests
 
 Four statements from the eight-item short grit scale belong to this chapter. Each asks how characteristic of you it is that new ideas distract you, that you flare up obsessively about a project and burn out, that you change goals, or that you lose focus on work that takes several months. You answer on a five-point scale of how characteristic it is of you; the interface reverses the four items and then averages them.
 
-In 2009, Duckworth and Quinn shortened the original twelve-item scale in a way that kept the two factors. The Hungarian sentences were translated by the interface; I know of no verified Hungarian version. The 3 and 4 cut-offs are an internal convention, not population data, so they do not tell you where you stand among others.
+Duckworth and Quinn shortened the original twelve-item scale in 2009 in such a way that the two factors remained. The Hungarian sentences were translated by the interface; no verified Hungarian version is known. The 3 and 4 boundaries are an internal convention, not population data, so they do not tell you where you stand among others.
 
 The scale does not show why you switch, nor whether the switch was a good or bad decision. It does not judge passion, talent, or tiredness either: all four statements are worded negatively, and your answer can vary with your mood and life situation.
 
@@ -25,7 +25,7 @@ The scale does not show why you switch, nor whether the switch was a good or bad
 
 [modell] The cycle looks roughly like this. A new opportunity appears and seems attractive. The excitement is strong, while the basic task suddenly feels boring. At such a moment tension or guilt creeps in, which the new direction relieves at once. In the short term, switching is a relief; in the longer term, results, practice, and skill do not accumulate.
 
-In the model, consistency is not willpower but how important the goal remains even after the initial novelty has passed. If the importance is in question, the new idea wins.
+[magyarázat] One possible interpretation is that consistency here is not willpower, but how important the goal remains even after the initial novelty has worn off. This is our own reading, not Duckworth's definition. If the importance is in question, the new idea wins more easily.
 
 [magyarázat] In the last stretch of a plan that has been going for months, most people naturally feel less excitement. The question is how you react to this: you wait it out, you reshape it, or you close it and, knowing that, choose something new.
 
@@ -39,7 +39,7 @@ The questionnaire does not show where it comes from, and several paths can run i
 
 [modell] One possible pathway is temperament, in which novelty attracts more strongly. Another is life situation: if, as a child, your years were accompanied by many moves, school changes, or shifting expectations, long-term commitment may have been a less practiced pattern. A third is the trial-and-error period, when switching is natural because you are still looking for what suits you.
 
-[kutatás] The meta-analysis by Roberts et al. (2006), across 92 samples, followed the average change in personality traits and found that conscientiousness rises mainly between the ages of twenty and forty; so the steadiness of interests, too, can shift.
+[kutatás] The 2006 meta-analysis by Roberts and colleagues followed the average change of personality traits across 92 samples, and found that traits shift by life stage, with most change falling in young adulthood. [magyarázat] There is no direct data here on consistency of interest; all we can say is that your score may change from one life stage to another.
 
 ## Unmet needs and inner conflict
 
@@ -70,9 +70,11 @@ Maintaining cycle: switching brings relief, relief reinforces switching, the num
 
 **Friendship.** New hobbies bring new company, but the old circle easily falls away.
 
-**Family.** For children, predictable parental interest gives security; at the same time, a parent who switches also shows a flexible pattern.
+**Family.** [magyarázat] Predictable parental interest may give children a sense of security, while a parent who keeps switching may also model flexibility; both depend on the family situation.
 
 **Work.** It can be good in a varied role and hard in long, monotonous projects. You can also build a career out of switches, if accumulating knowledge stands behind them.
+
+Not every switch is internal: a career change can also be forced by external causes, for example the company is closed down, the labor market is unstable, you have to move, or illness or family circumstances force a different job. The scale does not separate this; it can indicate such an interrupted path just as it indicates internal switching. That is why it is worth noting next to your own result which switch was your decision and which was not.
 
 ## Strengths and blind spots
 
@@ -85,6 +87,8 @@ Maintaining cycle: switching brings relief, relief reinforces switching, the num
 **Curiosity and a deliberate change of path.** If you weigh the switch and close the old thing, it can be an adaptive decision. The scale measures the pattern, not the reason behind it.
 
 **Perseverance (grit.PE).** Perseverance of effort asks how long and how disciplined your work is. Someone can work perseveringly on many different things as well.
+
+**The grit debate.** [kutatás] According to the meta-analysis by Credé and colleagues (88 samples, 66,807 people), the higher-order structure of grit was not confirmed, grit is very strongly related to conscientiousness, and perseverance of effort predicts performance better than consistency of interest (Credé et al., 2017). [magyarázat] This means you should not take your consistency score as a predictor of success: it cannot tell you whether your switching is a good or bad direction. At a younger age, switching is often a normal part of searching, not a trait deficit.
 
 **Attention difficulties.** Wandering attention can come from another cause, too. If you have had it since childhood and it hinders you in several areas of life, a professional can look into it.
 
@@ -130,7 +134,7 @@ Zsófi is successful, but in the middle of client orders a new professional idea
 > "And what should happen with the rest?"
 > "Maybe... I should let them go."
 
-Zsófi explicitly closes two half-finished ideas, and it brings relief.
+Zsófi deliberately closes two half-finished ideas, and this brings relief.
 
 [kérdés] Which unfinished thing would you close deliberately?
 
@@ -138,7 +142,7 @@ Zsófi explicitly closes two half-finished ideas, and it brings relief.
 
 Ilona has been doing the same job for three decades, and her score is high. Before retirement she feels she may have closed herself off, and she no longer knows what would awaken her interest.
 
-[példa] Here the high consistency shows the opposite trap: with steady interest, opening toward the other side is hard.
+[példa] Here high consistency shows the opposite side: with long attachment to the same field, it may be harder to open up to a new direction.
 
 > "What did you last do that you hadn't planned?"
 > "I went to a watercolor course because my neighbor invited me."
@@ -196,8 +200,8 @@ When a boring part comes, set a small, reachable level and do only that.
 
 ## Literature and limits {d}
 
-[kutatás] The chapter relies on six main sources: the original description of grit (Duckworth et al., 2007), the short scale (Duckworth and Quinn, 2009), the meta-analysis (Credé et al., 2017), a structural study of Chinese employees (Zhong et al., 2018; alpha = 0.70), the twin study (Rimfeld et al., 2016), and a review of heritability (Vukasović et al., 2015). According to Credé et al., the criterion validity of consistency of interests is weaker than that of perseverance of effort.
+[kutatás] The chapter relies on eight sources: the original description of grit (Duckworth et al., 2007), the short scale (Duckworth and Quinn, 2009), the meta-analysis (Credé et al., 2017), a Chinese employee structural study (Zhong et al., 2018; alpha for consistency of interest = 0.70, 2,363 people), the twin study (Rimfeld et al., 2016), a meta-analysis on age-related change in personality traits (Roberts et al., 2006), a paper on the role of passion (Jachimowicz et al., 2018) and a review of heritability (Vukasović et al., 2015); the latter's substantive role here is only background. According to Credé and colleagues the criterion validity of consistency of interest is weaker than that of perseverance of effort.
 
-[magyarázat] According to Jachimowicz et al. (2018), the Grit-S captures perseverance better than passion, so the interest subscale does not coincide with commitment either.
+[kutatás] According to Jachimowicz and colleagues (2018), the grit scale captures only perseverance, the degree of attained passion must be measured separately, and the performance-predicting effect of grit was larger in studies where participants were more passionate about their domain. [magyarázat] Therefore consistency of interest is not the same as commitment or passion.
 
-To sum up the limits: a fine-grained picture cannot be drawn from four statements, the Hungarian text has not been verified, the ranges are in-house divisions, and no professional has seen the chapter. It gives no diagnosis, and it does not decide whether switching is a problem for you. If your scattered attention or lack of motivation already disturbs your everyday life, see your family doctor or a psychologist. If you are having a very bad day, the 116-123 (Hungary) emotional first aid line is waiting for your call; in immediate danger, call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+To sum up the limits: a fine-grained picture cannot be drawn from four statements, the Hungarian text has not been verified, the ranges are house divisions, and no professional has seen the chapter. It gives no diagnosis, and does not decide whether your switching is a problem for you. If your scattered attention or lack of motivation already disturbs your everyday life, contact your family doctor or a psychologist. If you have a very bad day, the 116-123 Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) awaits your call; in immediate danger call 112.

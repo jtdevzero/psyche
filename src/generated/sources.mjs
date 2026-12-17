@@ -4063,6 +4063,12 @@ export const sourcesData8={
   "25526910",
   2015
  ],
+ "acevedo2009": [
+  "Acevedo és Aron · Does a long-term relationship kill romantic love?",
+  "Áttekintés és metaanalízis (25 vizsgálat)",
+  "https://doi.org/10.1037/a0014226",
+  2009
+ ],
  "campbell1996": [
   "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
   "Mérőeszköz-fejlesztés és validálás",

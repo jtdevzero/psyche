@@ -17,7 +17,7 @@ title: Konstanz der Interessen
 
 Von der achtteiligen Kurzskala zu Grit gehören vier Aussagen zu diesem Kapitel. Jede fragt, wie sehr es auf dich zutrifft, dass neue Ideen dich ablenken, dass du für ein Projekt wie besessen aufflammst und wieder erlischst, dass du Ziele wechselst oder dass du bei mehrmonatigen Arbeiten den Fokus verlierst. Du antwortest auf einer fünfstufigen Skala der Zutreffendheit, die Oberfläche kehrt die vier Aussagen um und bildet dann den Durchschnitt.
 
-Duckworth und Quinn kürzten 2009 die ursprüngliche zwölfteilige Skala so, dass die beiden Faktoren erhalten blieben. Die ungarischen Sätze hat die Oberfläche übersetzt; von einer geprüften ungarischen Fassung weiß ich nichts. Die Grenze bei 3 und 4 ist eine interne Vereinbarung, keine Bevölkerungsdaten, und sagt deshalb nicht, wo du im Vergleich zu anderen stehst.
+Duckworth und Quinn kürzten 2009 die ursprüngliche Skala mit zwölf Aussagen so, dass die beiden Faktoren erhalten blieben. Die ungarischen Sätze wurden von der Oberfläche übersetzt; eine geprüfte ungarische Fassung ist nicht bekannt. Die Grenzen 3 und 4 sind eine interne Festlegung, keine Bevölkerungsdaten, und sagen daher nicht, wo du im Vergleich zu anderen stehst.
 
 Die Skala zeigt nicht, warum du wechselst, und auch nicht, ob der Wechsel eine gute oder schlechte Entscheidung war. Sie beurteilt auch weder Leidenschaft noch Begabung noch Müdigkeit: Alle vier Aussagen sind negativ formuliert, und deine Antwort kann mit deiner Stimmung und Lebenssituation schwanken.
 
@@ -25,7 +25,7 @@ Die Skala zeigt nicht, warum du wechselst, und auch nicht, ob der Wechsel eine g
 
 [modell] Der Kreislauf sieht ungefähr so aus. Eine neue Möglichkeit taucht auf und wirkt anziehend. Die Aufregung ist stark, die Grundaufgabe dagegen wirkt plötzlich langweilig. In so einem Moment drängt sich Anspannung oder Schuldgefühl auf, die die neue Richtung sofort lindert. Kurzfristig ist der Wechsel eine Erleichterung, längerfristig häufen sich Ergebnis, Übung und Können nicht an.
 
-Im Modell ist Konstanz keine Willenskraft, sondern die Frage, wie wichtig das Ziel bleibt, auch wenn die anfängliche Neuheit vorbei ist. Wenn die Wichtigkeit fraglich ist, gewinnt die neue Idee.
+[magyarázat] Einer möglichen Deutung zufolge ist Konsistenz hier keine Willenskraft, sondern die Frage, wie wichtig das Ziel auch dann bleibt, wenn die anfängliche Neuheit verflogen ist. Das ist unsere eigene Lesart, nicht Duckworths Definition. Wenn die Wichtigkeit fraglich ist, gewinnt die neue Idee leichter.
 
 [magyarázat] Im letzten Abschnitt eines Plans, der seit Monaten läuft, lässt die Aufregung bei den meisten Menschen auf natürliche Weise nach. Die Frage ist, wie du darauf reagierst: Du wartest ab, du gestaltest es um, oder du schließt es ab und wählst im Wissen darum etwas Neues.
 
@@ -39,7 +39,7 @@ Woher es stammt, zeigt der Fragebogen nicht, und mehrere Wege können parallel b
 
 [modell] Ein möglicher Weg ist das Temperament, bei dem Neues stärker anzieht. Ein anderer ist die Lebenssituation: Wenn deine Jahre als Kind von vielen Umzügen, Schulwechseln oder wechselnden Erwartungen begleitet waren, war langfristige Bindung möglicherweise ein weniger geübtes Muster. Ein dritter ist die Zeit des Ausprobierens, in der der Wechsel natürlich ist, weil du noch suchst, was zu dir passt.
 
-[kutatás] Die Metaanalyse von Roberts u. a. (2006) verfolgte an 92 Stichproben die durchschnittliche Veränderung von Persönlichkeitsmerkmalen und fand, dass die Gewissenhaftigkeit vor allem zwischen zwanzig und vierzig Jahren steigt; so kann sich auch die Beständigkeit der Interessen verschieben.
+[kutatás] Die Metaanalyse von Roberts und Kollegen (2006) verfolgte an 92 Stichproben die durchschnittliche Veränderung von Persönlichkeitsmerkmalen und fand, dass sich die Merkmale je nach Lebensabschnitt verschieben, wobei die meiste Veränderung ins junge Erwachsenenalter fällt. [magyarázat] Direkte Daten zur Beständigkeit des Interesses gibt es hier nicht; wir können nur sagen, dass sich dein Wert je nach Lebensabschnitt ändern kann.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -70,9 +70,11 @@ Aufrechterhaltender Kreislauf: Der Wechsel bringt Erleichterung, die Erleichteru
 
 **Freundschaft.** Neue Hobbys bringen neue Gesellschaft, aber der alte Kreis fällt leicht weg.
 
-**Familie.** Für Kinder gibt berechenbares Interesse der Eltern Sicherheit; zugleich zeigt ein Elternteil, das wechselt, auch ein flexibles Muster.
+**Familie.** [magyarázat] Vorhersehbares elterliches Interesse kann Kindern Sicherheit geben, zugleich kann ein Elternteil, der häufig wechselt, auch Flexibilität vorleben; beides hängt von der Familiensituation ab.
 
 **Arbeit.** Es kann in einem abwechslungsreichen Aufgabenbereich gut sein und bei langen, eintönigen Projekten schwer. Aus Wechseln lässt sich auch eine Karriere aufbauen, wenn dahinter sich anhäufendes Wissen steht.
+
+Nicht jeder Wechsel ist innerlich bedingt: Ein Berufswechsel kann auch durch äußere Gründe erzwungen werden, zum Beispiel wird die Firma aufgelöst, der Arbeitsmarkt ist instabil, ein Umzug wird nötig, oder Krankheit beziehungsweise familiäre Umstände zwingen zu einer anderen Arbeit. Die Skala trennt das nicht; sie kann einen solchen unterbrochenen Weg ebenso anzeigen wie inneres Wechseln. Deshalb lohnt es sich, neben dein Ergebnis zu schreiben, welcher Wechsel deine Entscheidung war und welcher nicht.
 
 ## Stärken und blinde Flecken
 
@@ -85,6 +87,8 @@ Aufrechterhaltender Kreislauf: Der Wechsel bringt Erleichterung, die Erleichteru
 **Neugier und bewusster Richtungswechsel.** Wenn du den Wechsel abwägst und das Alte abschließt, kann es eine angepasste Entscheidung sein. Die Skala misst das Muster, nicht den Grund dahinter.
 
 **Beharrlichkeit (grit.PE).** Die Beharrlichkeit der Anstrengung fragt, wie lange und diszipliniert du arbeitest. Jemand kann auch an vielen verschiedenen Dingen beharrlich arbeiten.
+
+**Die Grit-Debatte.** [kutatás] Laut der Metaanalyse von Credé und Kollegen (88 Stichproben, 66 807 Personen) ließ sich die übergeordnete Struktur von Grit nicht bestätigen, Grit hängt sehr stark mit Gewissenhaftigkeit zusammen, und die Leistung wird durch die Ausdauer der Anstrengung besser vorhergesagt als durch die Beständigkeit des Interesses (Credé et al., 2017). [magyarázat] Das heißt: Nimm deinen Konsistenzwert nicht als Prädiktor für Erfolg; er kann nicht sagen, ob dein Wechseln eine gute oder schlechte Richtung ist. In jüngeren Jahren ist Wechseln oft ein normaler Teil der Suche, kein Mangel an Eigenschaft.
 
 **Aufmerksamkeitsstörung.** Das Abschweifen kann auch andere Ursachen haben. Wenn es seit deiner Kindheit besteht und dich in mehreren Lebensbereichen behindert, kann eine Fachperson es abklären.
 
@@ -130,7 +134,7 @@ Zsófi ist erfolgreich, aber mitten in den Aufträgen fällt ihr immer eine neue
 > „Und was soll mit dem Rest geschehen?“
 > „Vielleicht ... sollte ich sie loslassen.“
 
-Zsófi schließt zwei halb fertige Ideen ausdrücklich ab, und das bringt Erleichterung.
+Zsófi schließt zwei halbfertige Ideen bewusst ab, und das bringt Erleichterung.
 
 [kérdés] Welche abgebrochene Sache würdest du bewusst abschließen?
 
@@ -138,7 +142,7 @@ Zsófi schließt zwei halb fertige Ideen ausdrücklich ab, und das bringt Erleic
 
 Ilona macht seit drei Jahrzehnten dieselbe Arbeit, ihr Wert ist hoch. Vor der Rente hat sie das Gefühl, sich vielleicht abgeschottet zu haben, und weiß nicht mehr, was ihr Interesse wecken würde.
 
-[példa] Hier zeigt die hohe Konstanz die entgegengesetzte Falle: Bei beständigem Interesse fällt die Öffnung zur anderen Seite schwer.
+[példa] Hier zeigt hohe Konsistenz die Gegenseite: Bei langem Festhalten am selben Gebiet kann es schwerer sein, sich einer neuen Richtung zu öffnen.
 
 > „Was hast du zuletzt gemacht, was du nicht geplant hattest?“
 > „Ich bin in einen Aquarellkurs gegangen, weil die Nachbarin mich eingeladen hat.“
@@ -196,8 +200,8 @@ Wenn ein langweiliger Teil kommt, setz dir eine kleine, erreichbare Stufe und ma
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Das Kapitel stützt sich auf sechs Hauptquellen: die ursprüngliche Beschreibung von Grit (Duckworth u. a., 2007), die Kurzskala (Duckworth und Quinn, 2009), die Metaanalyse (Credé u. a., 2017), eine Strukturuntersuchung an chinesischen Beschäftigten (Zhong u. a., 2018; Alpha = 0,70), die Zwillingsstudie (Rimfeld u. a., 2016) und einen Überblick zur Erblichkeit (Vukasović u. a., 2015). Nach Credé u. a. ist die Kriteriumsvalidität der Konstanz der Interessen schwächer als die der Beharrlichkeit der Anstrengung.
+[kutatás] Das Kapitel stützt sich auf acht Quellen: die ursprüngliche Beschreibung von Grit (Duckworth et al., 2007), die Kurzskala (Duckworth und Quinn, 2009), die Metaanalyse (Credé et al., 2017), eine chinesische Strukturstudie an Beschäftigten (Zhong et al., 2018; Alpha der Beständigkeit des Interesses = 0,70, 2363 Personen), die Zwillingsstudie (Rimfeld et al., 2016), eine Metaanalyse zur altersbedingten Veränderung von Persönlichkeitsmerkmalen (Roberts et al., 2006), eine Veröffentlichung zur Rolle der Leidenschaft (Jachimowicz et al., 2018) und einen Überblick zur Erblichkeit (Vukasović et al., 2015); dessen inhaltliche Rolle ist hier nur der Hintergrund. Laut Credé und Kollegen ist die Kriteriumsvalidität der Beständigkeit des Interesses schwächer als die der Ausdauer der Anstrengung.
 
-[magyarázat] Nach Jachimowicz u. a. (2018) erfasst die Grit-S die Beharrlichkeit besser als die Leidenschaft, sodass auch die Interessen-Subskala nicht mit Hingabe übereinstimmt.
+[kutatás] Laut Jachimowicz und Kollegen (2018) erfasst die Grit-Skala nur die Ausdauer, das Ausmaß erreichter Leidenschaft muss gesondert gemessen werden, und die leistungsvorhersagende Wirkung von Grit war in Studien größer, in denen die Teilnehmenden leidenschaftlicher für ihr Gebiet waren. [magyarázat] Deshalb ist die Beständigkeit des Interesses nicht dasselbe wie Hingabe oder Leidenschaft.
 
-Zusammenfassend die Grenzen: Aus vier Aussagen lässt sich kein feines Bild zeichnen, der ungarische Text ist nicht geprüft, die Bereiche sind hausinterne Einteilungen, und das Kapitel hat keine Fachperson gesehen. Es stellt keine Diagnose und entscheidet auch nicht, ob das Wechseln für dich ein Problem ist. Wenn dein Aufmerksamkeitszerfall oder deine Unlust schon deinen Alltag stören, such dir eine Hausärztin oder einen Hausarzt oder eine Psychologin oder einen Psychologen. Wenn du einen sehr schlechten Tag hast, wartet die Nummer 116-123 (Ungarn) der Lelki Elsősegély auf deinen Anruf; bei unmittelbarer Gefahr ruf die 112 an. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Zusammenfassend die Grenzen: Aus vier Aussagen lässt sich kein feines Bild zeichnen, der ungarische Text wurde nicht überprüft, die Bereiche sind hauseigene Einteilungen, und das Kapitel hat keine Fachperson gesehen. Es stellt keine Diagnose und entscheidet auch nicht, ob dein Wechseln für dich ein Problem ist. Wenn deine zerstreute Aufmerksamkeit oder Lustlosigkeit schon deinen Alltag stört, wende dich an deine Hausärztin oder deinen Hausarzt oder an eine Psychologin oder einen Psychologen. Wenn du einen sehr schlechten Tag hast, wartet der Lelki Elsősegély Telefonszolgálat (Telefonseelsorge) unter 116-123 auf deinen Anruf; bei unmittelbarer Gefahr ruf die 112.

@@ -24,6 +24,8 @@ A mód pillanatnyi állapot, nem típus és nem címke. Akinek ritkán jön, és
 
 A kérdőív öt állítást tartalmaz erről a módról: „Jobb vagyok, mint a legtöbb ember”, „Megérdemlem a különleges bánásmódot”, „Lenézem a »gyengéket«”, „Mindent kontroll alatt akarok tartani” és „Nem érdekel, mit gondolnak rólam mások”. A válaszok hatfokozatúak (soha-tól mindig-ig), az eredmény az öt válasz átlaga, így 1 és 6 közé esik.
 
+[magyarázat] Az „önreklám”, a magabiztos kiállás és a versengés elfogadottsága kultúránként, szakmánként és közösségenként eltér: egyes környezetben (értékesítés, színpad, startup) elvárt, hogy hangosan képviseld a teljesítményedet, másutt ugyanez azonnal fölényesnek hat. A skála ezt a közegi normát nem veszi figyelembe, ezért ugyanaz a válasz más környezetben mást jelenthet; egy magas pont nem biztos, hogy a belső működésről szól, lehet, hogy a környezet elvárásáról.
+
 A tételek nem egyformán fedik le ugyanazt. Az első két mondat a fölény és a jogosultság érzését írja le. A harmadik a gyengeség elutasítását, a negyedik az irányítás igényét, az ötödik a külső vélemény iránti közömbösséget érinti. [magyarázat] Utóbbi kettő jelentésében a Követelő szülő vagy az Elszakadó védő mód felé is elmozdul, ezért egy átlagos pontszám nem mutatja meg, melyik tétel viszi fel az értéket. Érdemes megnézni a válaszaidat külön is.
 
 A kérdőív a sémamód-modell családjába tartozik, amelynek mérőeszközét Lobbestael és munkatársai vizsgálták; ők a módprofilok és a személyiségzavar-vonások összefüggéseit is tesztelték. A 2008-as vizsgálatuk szerint a legtöbb feltételezett összefüggés megerősítést nyert, ugyanakkor egyes zavarok sok módhoz kapcsolódtak, ami a mód-modell pontosságát kérdésessé teszi. A te kérdőíved ennél jóval rövidebb, magyar fordítása tételenként nem ellenőrzött, és az átlagnak nincs közzétett megbízhatósága.
@@ -32,7 +34,7 @@ Az eredmény nem mutatja meg, hogy narcisztikus személyiségzavarod volna-e, é
 
 ## Hogyan működik {d}
 
-A kutatásban két arc különül el, és ezt érdemes ismerni, mert a mód mindkettővel rokon. Cain és munkatársai áttekintése szerint a klinikai elméletek harmincöt éven át következetesen kétféle megjelenést írtak le: az egyik a nagyság, a másik a sérülékeny érzelmi állapotok hangsúlyával. A személyiséglélektani vizsgálatokban ugyanez két tényezőként bukkan fel (Grandiozitás-Exhibicionizmus és Sebezhetőség-Érzékenység-Kimerülés). Pincus és Lukowitsky ugyanezt a két témát kéri számon a diagnosztikai rendszerekben is.
+A kutatásban két arc különül el, és ezt érdemes ismerni, mert a mód mindkettővel rokon. [kutatás] Cain és munkatársai áttekintése szerint a klinikai elméletek harmincöt éven át következetesen kétféle megjelenést írtak le: az egyik a nagyság, a másik a sérülékeny érzelmi állapotok hangsúlyával. A személyiséglélektani vizsgálatokban ugyanez két tényezőként bukkan fel (Grandiozitás-Exhibicionizmus és Sebezhetőség-Érzékenység-Kimerülés). Pincus és Lukowitsky áttekintése azt kéri, hogy a diagnosztikai rendszerek mindkét témát, a nagyzolást és a sérülékenységet is vegyék figyelembe.
 
 [kutatás] Miller és munkatársai 858 fős, három önbeszámolós narcizmusmérőt vizsgáló mintán két viszonylag független tényezőt találtak: a grandiózust és a sérülékenyt. A két dimenzió hálózata (személyiségjegyek, kapcsolati viselkedés, pszichés tünetek) túlnyomórészt független volt egymástól, bár mindkettő ellenséges, antagonisztikus bánásmóddal járt együtt.
 
@@ -40,7 +42,7 @@ A kutatásban két arc különül el, és ezt érdemes ismerni, mert a mód mind
 
 [modell] Dieckmann és Behary (2015) a sématerápia nézőpontjából, narcisztikus személyiségzavarral élő páciensekről írva azt írja le, hogy a megsértett önképre sebezhető érzelmekkel reagálnak, ezeket azonban gyakran nem mutatják ki. Helyette megküzdési módba lépnek, ilyen az Önfelfújó és az Elterelő öncsillapító, amelyekben a fölényes önmegjelenítés és a kényszeres, függőségszerű viselkedés önszabályozó szerepet tölt be.
 
-Back és munkatársai (2013) két úton írták le, hogyan tartja fenn a nagy énképet az, akinek a fontos: az egyik a csodálat keresése, a másik a rivalizálás, vagyis a vetélytársak lehúzása. A két törekvés pozitívan összefügg, de eltérő következményei vannak, különösen a barátságokban és a párkapcsolatokban. [magyarázat] A mód kérdőívtételei közül a „lenézem a gyengéket” a második irányhoz áll közelebb, a „jobb vagyok, mint a legtöbb ember” inkább az elsőhöz; a kérdőív azonban nem különíti el a kettőt.
+[kutatás] Back és munkatársai (2013) két úton írták le, hogyan tartja fenn a nagy énképet az, akinek a fontos: az egyik a csodálat keresése, a másik a rivalizálás, vagyis a vetélytársak lehúzása. A két törekvés pozitívan összefügg, de eltérő következményei vannak, különösen a barátságokban és a párkapcsolatokban. [magyarázat] A mód kérdőívtételei közül a „lenézem a gyengéket” a második irányhoz áll közelebb, a „jobb vagyok, mint a legtöbb ember” inkább az elsőhöz; a kérdőív azonban nem különíti el a kettőt.
 
 [magyarázat] A modell azt sugallja, hogy a fölényes viselkedés nem a belső biztonság jele, hanem sokszor annak pótléka. Ezt a kutatás részben támogatja (a két arc összefügg), de nem bizonyítja, hogy minden fölényes viselkedés mögött rejtett szégyen áll. Az is lehet, hogy valakinek a fölénye viszonylag stabil, és alig van mögötte kimondott sebezhetőség. [kutatás] Rogoza és munkatársai 314 fős vizsgálatában a rivalizálás pozitívan kapcsolódott a sérülékeny narcizmushoz, és a sérülékeny narcizmus meg a rivalizálás is törékeny önértékelést jósolt, míg a csodálatkeresés az optimális önértékelést. [magyarázat] A fölényesnek látszó viselkedés tehát kétféle belső hátteret takarhat.
 
@@ -54,15 +56,15 @@ A kör nem áll meg a fölénynél. Aki lenéz és irányít, azt a környezet i
 
 [kutatás] Brummelman és munkatársai 565 gyerek és szüleik adatait követték négy, hat hónapos hullámban hét és tizenkét éves kor között. A narcizmust a szülői túlértékelés jósolta meg, a szülői melegség hiánya nem; az önbecsülést ezzel szemben a szülői melegség jósolta meg, a túlértékelés nem. A szerzők szerint a gyerekek részben azt internalizálják, amit a szüleik felfújt nézeteiként észleltek róluk (például hogy ők másoknál jobbak, és kiváltságokra jogosultak).
 
-[magyarázat] Ez egy fontos adat, de szűk: gyerekek önbeszámolójára épül, a gyermekkor egy rövid szakaszára vonatkozik, és csoportátlagot mutat. Nem következik belőle, hogy a te szüleid ezt vagy azt tették. A saját történetedben lehet nagy elvárás, hiány, kitüntetett szerep, kiközösítés, vagy egymás mellett több is, és lehet, hogy semmilyen konkrét emlékkép nincs mögötte. A mód akkor is kialakulhat, ha a kamaszkor vagy a felnőttkor hozott kudarcot, megaláztatást, és az önfelfújó állapot ekkor vált védelemmé.
+[magyarázat] Ez az adat értékes, de korlátozott: a gyerekek és a szüleik beszámolójára épül, a gyermekkor egy rövid szakaszára vonatkozik, és csoportátlagot mutat. Nem következik belőle, hogy a te szüleid ezt vagy azt tették. A saját történetedben lehet nagy elvárás, hiány, kitüntetett szerep, kiközösítés, vagy egymás mellett több is, és lehet, hogy semmilyen konkrét emlékkép nincs mögötte. A mód akkor is kialakulhat, ha a kamaszkor vagy a felnőttkor hozott kudarcot, megaláztatást, és az önfelfújó állapot ekkor vált védelemmé.
 
-Krizan és Herlache (2018) a narcizmus spektrum-modelljében a vonásokat az egyén és a társas környezet közti folyamatként értelmezi, nem elszigetelt tulajdonságként, és ezért hívja fel a figyelmet arra, hogy a fejlődési út sokféle lehet. Az Önfelfújó mód mögött lehet temperamentum (érzékenyebb, versengőbb alkat), a családi és iskolai környezet, kulturális hatások és későbbi élmények is.
+[kutatás] Krizan és Herlache (2018) a narcizmus spektrum-modelljében a vonásokat az egyén és a társas környezet közti folyamatként értelmezi, nem elszigetelt tulajdonságként, és ezért hívja fel a figyelmet arra, hogy a fejlődési út sokféle lehet. Az Önfelfújó mód mögött lehet temperamentum (érzékenyebb, versengőbb alkat), a családi és iskolai környezet, kulturális hatások és későbbi élmények is.
 
-Grijalva és munkatársai metaanalízise (2015) szerint amerikai főiskolai kohorszokban a férfiak átlagosan valamivel narcisztikusabbak voltak a nőknél, de ez a jogosultság- és vezetési aspektusok miatt volt így (d = 0,29 és 0,20), a nagyszerűség-exhibicionizmus alig különbözött (d = 0,04), a sérülékeny narcizmusban pedig nem volt különbség. A szerzők figyelmeztetnek, hogy a kis hatásméreteket nem szabad sztereotípiák táplálására használni. Ebből a kérdőívből a nemek összehasonlítására nem lehet következtetni.
+[kutatás] Grijalva és munkatársai metaanalízise (2015) szerint amerikai főiskolai kohorszokban a férfiak átlagosan valamivel narcisztikusabbak voltak a nőknél, de ez a jogosultság- és vezetési aspektusok miatt volt így (d = 0,29 és 0,20), a nagyszerűség-exhibicionizmus alig különbözött (d = 0,04), a sérülékeny narcizmusban pedig nem volt különbség. A szerzők figyelmeztetnek, hogy a kis hatásméreteket nem szabad sztereotípiák táplálására használni. Ebből a kérdőívből a nemek összehasonlítására nem lehet következtetni.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Az Önfelfújó mögött rendszerint a megbecsülés, az elfogadás, az értékesség és a biztonságos kapcsolódás szükséglete áll. A mód viszont éppen azt akadályozza, hogy ez megkapja a választ: a hiányzó dolog, amit szeretnél (valaki, aki a sebezhetőségedben is marad), sosem tud kifejezetten megérkezni, hiszen te a fölényedet mutatod.
+Az Önfelfújó mögött gyakran a megbecsülés, az elfogadás, az értékesség és a biztonságos kapcsolódás szükséglete áll. A mód viszont éppen azt akadályozza, hogy ez megkapja a választ: a hiányzó dolog, amit szeretnél (valaki, aki a sebezhetőségedben is marad), sosem tud kifejezetten megérkezni, hiszen te a fölényedet mutatod.
 
 A belső konfliktus az „elég vagyok, sőt több” és a „bármikor lelepleződhet, hogy kevés vagyok” között húzódik. Egy másik feszültség a közelség és a távolság között van: ahhoz, hogy szeressenek, látszódnod kell, de ahhoz, hogy ne bántsanak, takarnod kell. A harmadik: az irányítás és a kiszolgáltatottság. Aki mindent kontroll alatt tart, az nem kerül kiszolgáltatott helyzetbe, de arra sincs lehetősége, hogy valaki gondoskodjon róla.
 
@@ -104,13 +106,13 @@ Tipikus kiváltók: nyilvános bírálat, mások elismerése ott, ahol te is ér
 
 **Barátság.** A baráti kapcsolatban ritkán van ranglétra, ezért itt tűnik ki a mód: valaki mindig jobb történetet mesél, mindent jobban tud, nehéz hallgatni. A barátságok emiatt felszínesek maradhatnak.
 
-**Család.** A származási családban a régi szerepek (a „büszkeség”, a „zseni”, a „felelős”) gyorsan aktiválnak, ezért itt jön elő leginkább a lenézés és a durva gúny vagy az engedetlenség. A saját gyerekeknél a mód könnyen átadódhat: felfújt dicséret és csalódottság, ha nem teljesítenek.
+**Család.** A származási családban a régi szerepek (a „büszkeség”, a „zseni”, a „felelős”) gyorsan aktiválnak, ezért itt jön elő leginkább a lenézés és a durva gúny vagy az engedetlenség. [magyarázat] A saját gyerekekkel való viszonyban a mód megjelenhet például felfújt dicséretben vagy csalódottságban, ha a gyerek nem teljesít. Ez nem szükségszerű, és nem szülői hiba: Brummelman és munkatársai a gyerek narcizmusának előzményeit vizsgálták, nem a kérdőív módját, ezért erre a következtetésre ebből sincs adat.
 
 **Munka.** A munkahelyen a mód sok helyen jutalmat kap: határozottság, vezetői megjelenés, versenyszellem. Gyenge pontja a visszajelzés fogadása, a csapatmunka és a hibák bevallása. Szervezeti szinten az őszinte visszajelzés elapadása a veszély.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Elszántság, kezdeményezőkészség, kockázatvállalás, tárgyalási erő, szembenézés a támadással, a rivalizálásban való helytállás. [kutatás] Sedikides és munkatársai kultúrák közötti metaanalízise szerint a grandiózus narcizmus jobb jólléttel járt együtt, a sérülékeny gyengébb jólléttel, de ezek az összefüggések eltűntek, ha az önbecsülést kiszűrték: vagyis a jólléti előny nagyrészt az önértékelésből adódik.
+*Erősségek.* Elszántság, kezdeményezőkészség, kockázatvállalás, tárgyalási erő, szembenézés a támadással, a rivalizálásban való helytállás. [kutatás] Sedikides és munkatársai kultúrák közötti metaanalízise szerint a grandiózus narcizmus jobb jólléttel járt együtt, a sérülékeny gyengébb jólléttel, de ezek az összefüggések eltűntek, ha az önbecsülést kiszűrték: vagyis a jólléti összefüggést az önértékelés magyarázhatja.
 
 *Vakfoltok.* [kutatás] Grijalva és Zhang metaanalízise (36 vizsgálat, 6423 résztvevő) szerint a narcizmus összefügg azzal, hogy valaki kedvezőbbnek látja magát, mint amilyennek mások vagy objektív mércék látják (r = 0,21). Ez az önállóságot és teljesítményt érintő tulajdonságoknál erősebb volt (r = 0,29), a közösségi, kapcsolati tulajdonságoknál alig (r = 0,05). [magyarázat] Vagyis a torzulás főleg a „mennyire vagyok kiváló” kérdésben várható, kevésbé abban, hogy „mennyire vagyok kedves”. Ezért a saját megítélés különösen megbízhatatlan, és érdemes külső visszajelzést kérni.
 
@@ -122,25 +124,27 @@ Más vakfoltok: a mások érzéseinek elsiklása, a kapcsolódás szükségleté
 
 **Bántó, megfélemlítő viselkedés és Önfelfújó.** A Támadó mód nyílt fenyegetést, megfélemlítést és bosszút jelent. Az Önfelfújó inkább lenéz és kontrollál, de nem feltétlenül bánt. A kettő gyakran együtt jár, de külön is előfordulhat.
 
-**Követelő szülő.** A Követelő szülő belső hang: „soha nem vagy elég jó”. Az Önfelfújó a külső világra vetíti a mércét: „én jobb vagyok, ti kevesebbek.” A belső kritikus és a fölény gyakran ugyanabból a perfekcionista gyökérből táplálkozik.
+**Követelő szülő.** A Követelő szülő belső hang: „soha nem vagy elég jó”. Az Önfelfújó a külső világra vetíti a mércét: „én jobb vagyok, ti kevesebbek.” [magyarázat] Elképzelhető, hogy a követelő belső mérce és a fölényes hozzáállás ugyanabból a magas teljesítményelvárásból táplálkozik, de ezt itt forrás nem támasztja alá. A belső kritikus külön mód: a Büntető szülő (smi.punitive).
+
+**Csendes, „rejtett” fölény és sérülékeny narcizmus.** [modell] Magas pontnál nem mindig a hangos fölény áll a háttérben. Ha főleg az 5. tétel („Nem érdekel, mit gondolnak rólam”) és a 4. tétel (kontroll) viszi fel az átlagot, a kép lehet inkább lekapcsolt, védekező, vagy csendesen mindent kézben tartó állapot, nem látványos nagyzolás. A kutatás a nagyzoló és a sérülékeny arcot külön tényezőként írja le (Miller és mtsai, 2011), ezért a kérdőív átlaga önmagában nem dönti el, melyikről van szó. Ha a sérülékenység, a szégyen vagy a mások véleményétől való fájdalmas függés is ismerős, nézd meg a Sebezhető gyermek mód eredményét is (smi.vuln).
 
 **Elszakadó védő.** Aki azt írja, hogy nem érdekli, mit gondolnak róla, nem biztos, hogy fölényes. Lehet, hogy lekapcsolt, és az érzelmek nem érnek el hozzá. A közöny önmagában nem jogosultság.
 
-**Narcisztikus személyiségzavar.** A kérdőív nem diagnosztikai eszköz. A személyiségzavart szakember állapítja meg, a mód puszta jelenléte vagy hiánya nem dönt. Pincus és Lukowitsky áttekintése szerint a diagnosztikai kategória maga is vitatott: a személyiségzavar diagnózisának alacsony gyakorisága és a gyakorló szakemberek által a patológiás narcizmusnál megállapítottak magasabb aránya között eltérés van.
+**Narcisztikus személyiségzavar.** A kérdőív nem diagnosztikai eszköz. A személyiségzavart szakember állapítja meg, a mód puszta jelenléte vagy hiánya nem dönt. Pincus és Lukowitsky áttekintése szerint a diagnosztikai kategória maga is vitatott: a narcisztikus személyiségzavar diagnózisának alacsony előfordulási aránya és a szakemberek által a kóros narcizmusra megállapított jóval magasabb arány között eltérés van, vagyis a diagnosztikai leírás nem fedi le jól azt, amit a klinikai gyakorlat narcizmusként ír le.
 
 **Boldog gyermek és Egészséges felnőtt.** A büszkeség a saját munkád miatt, az öröm a sikeren és a határozott kiállás önmagadért nem önfelfújó. Ilyenkor a büszkeség mellett marad a kíváncsiság és a kapcsolat.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A négy sáv az oldal saját beosztása az átlag olvasásához. Közlemény nincs mögötte, normamintát sem ismerünk hozzá.
+Az öt sáv az oldal saját beosztása az átlag olvasásához: 2 alatt nagyon alacsony, 2–2,99 alacsony, 3–3,99 közepes, 4–4,99 magas, 5 vagy több nagyon magas. Közlemény nincs mögötte, normamintát sem ismerünk hozzá.
 
-**Alacsony (3 alatt).** Az öt állítás többségét ritkán vagy csak néha érzed igaznak. Ez általában azt jelenti, hogy a fölényes reakció nem jellemző rád, de arra is utalhat, hogy nehezen vallasz be ilyesmit, vagy hogy hajlamos vagy lefelé korrigálni magad. Ha a Büntető szülő is magas, lehet, hogy egy belső kritikus elnyomja a nagy gondolatokat.
+**Nagyon alacsony (2 alatt) és alacsony (2–2,99).** Az öt állítás többségét ritkán vagy csak néha érzed igaznak. Ez általában azt jelenti, hogy a fölényes reakció nem jellemző rád, de arra is utalhat, hogy nehezen vallasz be ilyesmit, vagy hogy hajlamos vagy lefelé korrigálni magad. Ha a Büntető szülő módnál is magas az érték, az is lehet, hogy a belső kritika szabja meg, mennyire mersz nagyot gondolni magadról.
 
 **Közepes (3–3,99).** Időnként, jellemzően feszült vagy megméretési helyzetben megjelenik. Sok embernek ez a mindennapok része: néha jól esik úgy érezni, hogy jobb vagy másoknál, és néha irányítani szeretnél. Érdemes megfigyelni, milyen helyzetek hozzák elő.
 
-**Magas (4–4,99).** Az elmúlt fél évben gyakran voltál fölényes, jogosultságot érző vagy lenéző állapotban, vagy erősen vágytál a kontrollra. Érdemes megnézni, mit hoz ez a kapcsolataidban, és mennyire dolgozik a hibáztatás, a harag vagy az üresség ellen.
+**Magas (4–4,99).** Az elmúlt fél évben az öt tétel átlagában gyakori válaszokat adtál. Ez jelezheti, hogy gyakran érezhettél fölényt, jogosultságot vagy lenézést, vagy erősen vágyhattál a kontrollra, de az átlag nem mutatja meg, melyik tétel viszi fel (a kontroll és a közöny nem azonos a fölénnyel). Érdemes megnézni, mit hoz ez a kapcsolataidban, és mennyire dolgozik a hibáztatás, a harag vagy az üresség ellen.
 
-**Nagyon magas (5 fölött).** Szinte állandó működésmód. Nem diagnózis, de jó ok arra, hogy szakemberrel átbeszéld, mi történik, főleg ha a környezeted gyakran jelzi, hogy távolodik, vagy ha emiatt fenyegetett a munkád, a kapcsolatod.
+**Nagyon magas (5 vagy több).** Az öt tétel szinte mindegyikét gyakran vagy szinte mindig jellemzőnek jelölted, ami azt jelzi, hogy ez az állapot a hétköznapjaid nagy részét átjárhatja. Nem diagnózis, de jó ok arra, hogy szakemberrel átbeszéld, mi történik, főleg ha a környezeted gyakran jelzi, hogy távolodik, vagy ha emiatt fenyegetett a munkád, a kapcsolatod.
 
 Ha az öt tétel közül az első kettő magas, a többi alacsony, az inkább a fölény és jogosultság érzésére utal. Ha a kontroll és a közöny viszi fel az átlagot, érdemes inkább a Követelő szülő és az Elszakadó védő eredményét is megnézni.
 
@@ -199,7 +203,7 @@ Az orvosa kérdezi:
 > „Beleőrülnék.”
 > „Lehet. Próbáljuk ki egy kicsivel.”
 
-Gyula egy beszállítói döntést átad a fiának, és egy hétig nem kérdezi meg. A fiú rosszul dönt, de megoldja. Gyula bevallja a feleségének, hogy a „beleőrülök” nem következett be, csak nyugtalan volt.
+Gyula egy beszállítói döntést átad a fiának, és egy hétig nem kérdezi meg. A fiú rosszul dönt, de megoldja. Gyula bevallja a feleségének, hogy a „beleőrülök” nem következett be, csak nyugtalan volt. Azt, hogy a szívinfarktus után mennyi munkát és terhelést vállalhat, Gyula a kezelőorvosával és a kardiológiai gondozással egyeztesse, ne egyedül döntse el.
 
 Mi látszik ebből? A kis, megmérhető átadás csökkentette a katasztrófa-jóslatot. Az orvos nem a fölényével vitatkozott, hanem egy kísérletet javasolt.
 
@@ -252,6 +256,10 @@ Mondd ki valakinek, hogy valamit nem tudsz, vagy hogy tévedtél. Jegyezd fel, h
 Egy beszélgetésben tegyél fel három kérdést a másikról úgy, hogy közben nem hasonlítod össze magaddal. Utána írd le, mit tanultál.
 
 *Vigyázz:* ha a másik védekezni kezd, ne vedd támadásnak, és ne erőltesd.
+
+## Ha másban ismered fel
+
+Gyakran nem magadnál, hanem a partnerednél, a főnöködnél vagy egy családtagodnál kérdezed meg, hogy ez nála fölény-e. [magyarázat] A kérdőív a saját állapotodat méri, mást nem lehet vele megítélni, és a „narcisztikus” szó sem diagnózis, ha egy kapcsolati vita közben kimondod. Ami fontosabb: az, hogy valaki fölényes vagy kritikus, még nem jelent bántalmazást. Ha viszont a másik tartósan megaláz, elszigetel a barátaidtól, ellenőrzi a pénzedet, a telefonodat vagy a mozgásodat, fenyeget, vagy félsz a reakciójától, az kényszerítő kontroll és bántalmazás jele lehet, akkor is, ha kívülről „sikeres, vonzó ember”. Ilyenkor ne a másik megfejtésén dolgozz: a saját biztonságod az első. Beszélj bizalmas emberrel, háziorvossal vagy pszichológussal, és közvetlen veszélyben hívd a 112-t; ha összeroppanóban vagy, a Lelki Elsősegély Telefonszolgálat (116-123) is hívható. Határokat és kilépést csak biztonsági terv mellett érdemes tervezni, nem egyedül.
 
 ## Mikor érdemes segítséget kérni?
 

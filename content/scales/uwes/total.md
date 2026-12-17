@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Két egymást követő hétfő. Az egyiken már a buszon azon jár az eszed, hogyan oldod meg a délelőtti feladatot. A másikon ugyanazt a munkát csak végigcsinálod, és fél tizenegykor már a hazamenetelt számolod.
 
-[modell] Az UWES-9 a munkához fűződő pozitív viszonyt méri három oldalról: lendület, elköteleződés, elmélyülés. Kilenc állításra felelsz hétfokú gyakorisági skálán (0–6), az összpontszám a kilenc válasz átlaga.
+[modell] Az UWES-9 a munkához fűződő pozitív viszonyt méri három oldalról: lendület, elkötelezettség, elmélyülés. Kilenc állításra felelsz hétfokú gyakorisági skálán (0–6), az összpontszám a kilenc válasz átlaga.
 
 Nagyobb szám többnyire több energiát, célt és elmerülést takar. Arról viszont nem szól, hogy a munka hosszú távon jót tesz-e neked, vagy hogy ügyes vagy-e benne. Néhány hónap alatt is elmozdulhat.
 
@@ -22,13 +22,13 @@ Nagyobb szám többnyire több energiát, célt és elmerülést takar. Arról v
 
 ## Mit mér a skála, és mit nem {d}
 
-A skála kilenc állítást ad, három hármas csoportban. A lendület (energia, erő, reggeli kedv) az 1., 2. és 5. tétel, az elköteleződés (lelkesedés, inspiráció, büszkeség) a 3., 4. és 7., az elmélyülés (boldog intenzív munka, elmerülés, elragadtatás) a 6., 8. és 9. tétel. A válaszok „soha”-tól „mindig, minden nap”-ig tartanak; fordított tétel nincs. Az összpontszám az összes átlaga.
+A skála kilenc állítást ad, három hármas csoportban. A lendület (energia, erő, reggeli kedv) az 1., 2. és 5. tétel, az elkötelezettség (lelkesedés, inspiráció, büszkeség) a 3., 4. és 7., az elmélyülés (boldog intenzív munka, elmerülés, elragadtatás) a 6., 8. és 9. tétel. A válaszok „soha”-tól „mindig, minden nap”-ig tartanak; fordított tétel nincs. Az összpontszám az összes átlaga.
 
-Az eszköz a Schaufeli, Bakker és Salanova-féle kilenctételes rövidítés. A mellékelt határok (2,88 és 4,66) külföldi adatokból valók, a magyar mondatok pedig ide készült fordítások, magyar hitelesítésüket nem találtam.
+Az eszköz a Schaufeli, Bakker és Salanova-féle kilenctételes rövidítés. A határok (2,88 és 4,66, valamint az 1,77 és az 5,50) a platform kódja szerint Schaufeli és Bakker 2003-as UWES-kézikönyvéből származó, külföldi mintára épülő tájékozódó értékek. A kézikönyv nem nyilvános folyóiratközlemény, ezért itt nem tudtuk ellenőrizni, és a forrásjegyzékben sem szerepel; a határok így [modell] szintű tájékozódó értékek, nem klinikai küszöbök. A magyar mondatok a platform saját fordításai, magyar hitelesítésük nem igazolt.
 
 Munkának számít itt az állás, a tanulás, a vállalkozás és a gondozás is.
 
-[kutatás] Kulikowski 21 vizsgálatot áttekintve azt találta, hogy az UWES három összetevőjét nem minden elemzés tudta egymástól elkülöníteni; több esetben az egy közös faktor illett jobban. Ezért érdemes az összpontszámot a három alskála előtt olvasni.
+[kutatás] Kulikowski 21 vizsgálatot tekintett át az UWES faktorszerkezetéről: hatban a három összetevős szerkezet bizonyult jobbnak, hatban az egy közös faktoros, nyolcban a kettő egyenértékűnek tűnt, egy vizsgálat egyiket sem erősítette meg. [magyarázat] Mivel a három összetevő nem mindig különül el, érdemes az összpontszámot a három alskála előtt olvasni.
 
 [magyarázat] A skála nem mond semmit a teljesítményről, a munkakörülményekről vagy a munkahely egészségéről, és nem különbözteti meg az energiát a fáradtságtól.
 
@@ -36,7 +36,7 @@ Munkának számít itt az állás, a tanulás, a vállalkozás és a gondozás i
 
 [modell] A munkahelyi bevonódás kutatásában a munka követelményei és erőforrásai teremtik meg a keretet: az erőforrások (visszajelzés, támogatás, önállóság) több bevonódást, a túlzott követelmények gyorsabban fogyó energiát hoznak.
 
-[kutatás] Mazzetti és munkatársai 113 független minta metaanalízisében (n = 119 420) a bevonódás a személyes erőforrásokkal (r = 0,48) és a fejlődési lehetőségekkel (r = 0,45) függött össze a legerősebben. Sonnentag 147 munkavállaló öt napos naplóvizsgálatában az előző esti pihentség a másnapi bevonódást jósolta.
+[kutatás] Mazzetti és munkatársai 113 független minta metaanalízisében (n = 119 420) a bevonódás a személyes erőforrásokkal (r = 0,48) és a fejlődési lehetőségekkel (r = 0,45) függött össze a legerősebben. Sonnentag 147 munkavállaló öt napos naplóvizsgálatában a szabadidőben megélt pihenés a másnapi bevonódással függött össze; Sonnentag és munkatársai 111 fős, egyhetes naplóvizsgálatában a reggeli frissesség előre jelezte a napközbeni bevonódást, a bevonódás pedig a munkanap végi pihentséget.
 
 [magyarázat] A bevonódás tehát nem fix jellemvonás, hanem a terhelés, a pihenés és a támogatás együttes terméke. A vizsgálatok zöme önbeszámoló és keresztmetszeti, ezért a „miért” itt is óvatos kérdés.
 
@@ -46,9 +46,11 @@ Több útvonal is lehetséges, együtt vagy külön.
 
 [modell] Az egyik a feladat és a személy illeszkedése: ha az, amit csinálsz, érdekel, értelmet ad, és van benne választási lehetőséged. A másik a környezet: vezető, kollégák, tisztességes terhelés. A harmadik az életszakasz és a testi-lelki tartalék.
 
-[kutatás] Húsz kontrollált vizsgálat áttekintésében Knight és munkatársai a bevonódásra irányuló beavatkozásoknál kicsi, de pozitív átlaghatást számoltak (g = 0,29).
+[kutatás] Húsz kontrollált vizsgálat áttekintésében Knight és munkatársai a bevonódásra irányuló beavatkozásoknál kicsi, de pozitív átlaghatást számoltak (g = 0,29; ez a metaanalízisbe bevont tizennégy vizsgálat adatából jött ki).
 
 [magyarázat] Egy alacsonyabb szám nem rólad szól feltétlenül; ugyanúgy mutathat a helyzetre, mint rád.
+
+**Követelmény–erőforrás ellenőrzőlista.** [modell] A munkahelyi bevonódás kutatásának követelmény–erőforrás (JD-R) keretére építve, ha az érték alacsony, érdemes két oszlopot vezetni. *Követelmények:* mennyi a határidő és a túlóra, mennyire tiszta a feladat, mennyi az érzelmi teher, van-e ellentmondó elvárás. *Erőforrások:* kapsz-e visszajelzést, támogatást, önállóságot, tanulási lehetőséget, van-e pihenőidőd. Ami rajtad múlik: a pihenés védelme, a prioritások tisztázása, egy konkrét kérés a vezetőnek, a feladat egy részének átalakítása. Ami a munkáltatón: a terhelés, a szerepek tisztázása, a visszajelzés rendszere, a támogatás. Ha a szám csak a munkáltatón múló dolgok miatt alacsony, az nem személyes hiba.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -96,15 +98,15 @@ Csökkenthetik a bevonódást: átszervezés, értelmetlen feladat, vezetői biz
 
 *Magas érték vakfoltjai.* Hajlam a túlvállalásra, a pihenés halogatására, a mások tempójának elfelejtésére.
 
-*Alacsonyabb érték erősségei.* Érzékeny jelzés a változtatás szükségességére; kritikus szem.
-
-*Alacsonyabb érték vakfoltjai.* Elszigetelődés, halogatás, a fáradtság normálisnak vétele.
+[magyarázat] Az alacsonyabb értéknek is lehetnek erősségei és vakfoltjai, de ezek a helyzettől függnek, nem tulajdonságok, és a skála nem mérte őket. *Elképzelhető erősség:* az alacsony érték érzékeny jelzés lehet a változtatás szükségességére, és a helyzet kritikus szemmel nézése is hasznos. *Elképzelhető vakfolt:* az elszigetelődés, a halogatás és a fáradtság normálisnak vétele, különösen tartósan rossz körülmények között.
 
 ## Megkülönböztetés
 
-**Munkafüggőség.** Shimazu és munkatársai 1967 japán munkavállalót követve azt találták, hogy a bevonódás és a munkafüggőség ellentétes irányban jósolta a jóllétet és a teljesítményt, bár gyenge pozitív kapcsolat köztük is volt.
+**Munkafüggőség.** [kutatás] Shimazu és munkatársai 1967 japán munkavállalót követve hét hónapon át azt találták, hogy a bevonódás és a munkafüggőség ellentétes irányban jósolta a jóllétet és a teljesítményt, bár gyenge pozitív kapcsolat köztük is volt.
 
 **Kiégés.** A CBI a kimerültséget méri; az UWES a pozitív pólust. Az alacsony UWES-érték nem azonos a kiégéssel.
+
+**UWES és CBI együtt.** [modell] A két mérőeszköz négy elképzelhető kombinációt ad (a CBI itt a Személyes kiégés és a Munkához kötött kiégés fejezet): *magas bevonódás, alacsony kiégés* a legegyszerűbb helyzet. *Magas bevonódás, magas kimerültség*: lendületesen, de nagy áron dolgozol, ez a túlvállalás és a munkafüggőség felé hajló minta (lásd fent). *Alacsony bevonódás, alacsony kiégés*: nem fáradsz ki, de a munka nem is tölt; inkább értelem- vagy illeszkedési kérdés. *Alacsony bevonódás, magas kimerültség*: a leginkább figyelmet kívánó minta, mert a lendület és a tartalék is fogy; itt érdemes szakemberrel is beszélni. Mivel a két skála külön méri a pólusokat, a kettő nem egymás tükörképe.
 
 **Depresszió.** Tartós energiavesztés és örömtelenség más hátteret is jelezhet.
 
@@ -112,11 +114,14 @@ Csökkenthetik a bevonódást: átszervezés, értelmetlen feladat, vezetői biz
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A kilenctételes átlaghoz a kézikönyv külföldi mintából származó, tájékoztató határait vettem át; magyar norma nincs mögötte.
+A kilenctételes átlaghoz a kézikönyv külföldi mintából származó, tájékoztató határait használja az oldal; magyar norma nincs mögötte.
 
-**Alacsony (2,88 alatt).** A munka ritkán tölt fel, a reggelek nehezek. Lehet átmeneti túlterheltség.
+A kód öt sávot különböztet meg: legfeljebb 1,77 nagyon alacsony, 1,78–2,88 alacsony, 2,89–4,66 átlagos, 4,67–5,50 magas, 5,50 fölött nagyon magas. A felületen ezek közül az alacsony, az átlagos és a magas fogalmát használjuk a magyarázathoz.
 
-**Közepes (2,88–4,66).** Vannak jó és nehéz napok.
+**Alacsony (2,88 vagy kevesebb).** A munka ritkán tölt fel, a reggelek nehezek. Lehet átmeneti túlterheltség.
+
+**Közepes (2,89–4,66).** Vannak jó és nehéz napok.
+
 **Magas (4,66 fölött).** A feladataid többnyire erőt és célt adnak. Érdemes megfigyelni, kibírod-e így a következő hónapokat is.
 
 Egyik sáv sem érdem vagy hiba.
@@ -127,7 +132,7 @@ Sára, Tamás és Rózsa kitalált alakok; az életük nem másolata senkinek, �
 
 ### Sára, 34 éves, szoftvertesztelő
 
-Sára pontszáma alacsony. A projektje három hónapja csúszik, és a csapat feszült.
+Sára pontszáma alacsony. A projektje három hónapja csúszik, és a csapat feszült. Az alskálákon azt látja, hogy az elmélyülés (a feladatba merülés) viszonylag magas maradt, a lendület viszont alacsony: a munka érdekli, de az energiája fogy.
 
 [példa] Sáránál az alacsony érték a környezetre és a terhelésre is utal, nem csak rá.
 
@@ -139,7 +144,7 @@ A csapatvezető megkérdezi:
 
 Sára és a vezető heti húsz percben átnézik a feladatsorrendet.
 
-Mire figyelj? Az érték a tisztázott prioritások után emelkedett.
+Mire figyelj? Ebben a példában az érték a prioritások tisztázása után emelkedett; ez nem garantált, de szemlélteti, hogy a környezet is számít.
 
 [kérdés] Melyik feltétel hiányzik most a legtöbbet?
 
@@ -147,7 +152,7 @@ Mire figyelj? Az érték a tisztázott prioritások után emelkedett.
 
 Tamás magas értéket ér el, de hetek óta éjjel is dolgozik, és a családja alig látja.
 
-[példa] Tamásnál a magas bevonódás mellett a határok elmosódnak.
+[példa] Tamásnál a magas bevonódás mellett a határok elmosódnak. Az éjszakai munka és a családi hiány inkább a munkafüggőség felé mutat, nem csupán a bevonódás magas fokára; a különbséget a „Megkülönböztetés” szakasz tárgyalja.
 
 A felesége mondja:
 

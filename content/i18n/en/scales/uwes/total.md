@@ -7,7 +7,7 @@ title: Work engagement (UWES-9 total score)
 
 [példa] Two Mondays in a row. On one, you are already thinking on the bus about how to handle the morning's task. On the other, you just get through the same work, and by half past ten you are counting the hours until you can go home.
 
-[modell] The UWES-9 measures your positive relationship with work from three sides: vigor, dedication and absorption. You respond to nine statements on a seven-point frequency scale (0–6), and the total score is the average of the nine answers.
+[modell] The UWES-9 measures a positive relationship to work from three sides: vigor, dedication, absorption. You answer nine statements on a seven-point frequency scale (0–6); the total score is the mean of the nine answers.
 
 A higher number usually means more energy, purpose and immersion. It says nothing, though, about whether the work is good for you in the long run, or whether you are good at it. It can shift within a few months.
 
@@ -15,13 +15,13 @@ A higher number usually means more energy, purpose and immersion. It says nothin
 
 ## What the scale measures, and what it does not {d}
 
-The scale gives nine statements in three groups of three. Vigor (energy, strength, morning motivation) is items 1, 2 and 5, dedication (enthusiasm, inspiration, pride) is items 3, 4 and 7, and absorption (happy intense work, immersion, being carried away) is items 6, 8 and 9. The answers run from "never" to "always, every day"; there are no reverse-scored items. The total score is the average of all of them.
+The scale gives nine statements in three groups of three. Vigor (energy, strength, morning mood) is items 1, 2 and 5, dedication (enthusiasm, inspiration, pride) items 3, 4 and 7, absorption (happy intense work, immersion, being carried away) items 6, 8 and 9. Answers run from "never" to "always, every day"; there are no reversed items. The total score is the mean of all.
 
-The instrument is the nine-item short form by Schaufeli, Bakker and Salanova. The cutoffs provided (2.88 and 4.66) come from foreign data, and the Hungarian sentences are translations made for this site; I found no Hungarian validation for them.
+The instrument is the nine-item short form by Schaufeli, Bakker and Salanova. According to the platform's code, the limits (2.88 and 4.66, as well as 1.77 and 5.50) are orienting values from the 2003 UWES manual by Schaufeli and Bakker, based on foreign samples. The manual is not a public journal article, so we could not check it here, and it is not in the source list; the limits are thus [modell]-level orienting values, not clinical thresholds. The Hungarian sentences are the platform's own translations; their Hungarian validation is not established.
 
 Work here includes a job, studying, running a business and caregiving.
 
-[kutatás] Reviewing 21 studies, Kulikowski found that not every analysis could separate the three components of the UWES from each other; in several cases a single common factor fit better. That is why it is worth reading the total score before the three subscales.
+[kutatás] Kulikowski reviewed 21 studies on the factor structure of the UWES: in six the three-component structure proved better, in six the one common factor, in eight the two seemed equivalent, one study confirmed neither. [magyarázat] Because the three components do not always separate, it is worth reading the total score before the three subscales.
 
 [magyarázat] The scale says nothing about performance, working conditions or the health of the workplace, and it doesn't distinguish energy from tiredness.
 
@@ -29,7 +29,7 @@ Work here includes a job, studying, running a business and caregiving.
 
 [modell] In research on work engagement, the demands and resources of the job set the frame: resources (feedback, support, autonomy) bring more engagement, while excessive demands bring faster-draining energy.
 
-[kutatás] In the meta-analysis by Mazzetti and colleagues of 113 independent samples (n = 119,420), engagement was most strongly related to personal resources (r = 0.48) and to opportunities for development (r = 0.45). In Sonnentag's five-day diary study of 147 employees, feeling recovered the previous evening predicted engagement the next day.
+[kutatás] In the meta-analysis of 113 independent samples by Mazzetti and colleagues (n = 119,420), engagement was most strongly related to personal resources (r = 0.48) and development opportunities (r = 0.45). In Sonnentag's five-day diary study of 147 employees, recovery experienced in free time was related to next-day engagement; in the one-week diary study of 111 people by Sonnentag and colleagues, morning freshness predicted engagement during the day, and engagement predicted feeling rested at the end of the workday.
 
 [magyarázat] So engagement is not a fixed trait, but the combined product of load, rest and support. Most of the studies are self-report and cross-sectional, so the question of "why" calls for caution here as well.
 
@@ -39,9 +39,11 @@ Several paths are possible, together or separately.
 
 [modell] One is the fit between task and person: whether what you do interests you, gives you meaning, and leaves you some choice. Another is the environment: a manager, colleagues, a fair workload. The third is your stage of life and your physical and mental reserves.
 
-[kutatás] In a review of twenty controlled studies, Knight and colleagues calculated a small but positive average effect for interventions aimed at engagement (g = 0.29).
+[kutatás] In a review of twenty controlled studies, Knight and colleagues calculated a small but positive average effect for interventions aimed at engagement (g = 0.29; this came from the data of fourteen studies included in the meta-analysis).
 
 [magyarázat] A lower number is not necessarily about you; it can point to the situation just as much as to you.
+
+**Demands–resources checklist.** [modell] Building on the job demands–resources (JD-R) framework of work engagement research, if the value is low it is worth keeping two columns. *Demands:* how much deadline and overtime, how clear the task is, how much emotional load, whether there are contradictory expectations. *Resources:* whether you get feedback, support, autonomy, learning opportunity, whether you have rest time. What depends on you: protecting rest, clarifying priorities, one concrete request to your manager, reshaping part of the task. What depends on the employer: the load, clarifying roles, the feedback system, support. If the number is low only because of things that depend on the employer, that is not a personal fault.
 
 ## Unmet needs and inner conflict
 
@@ -89,15 +91,15 @@ These can reduce engagement: reorganization, a meaningless task, a manager's dis
 
 *Blind spots of a high value.* A tendency to overcommit, to put off rest, to forget other people's pace.
 
-*Strengths of a lower value.* A sensitive signal that change is needed; a critical eye.
-
-*Blind spots of a lower value.* Isolation, procrastination, taking tiredness as normal.
+[magyarázat] A lower value too can have strengths and blind spots, but these depend on the situation, they are not traits, and the scale did not measure them. *Conceivable strength:* a low value can be a sensitive signal that change is needed, and looking at the situation critically is also useful. *Conceivable blind spot:* isolation, procrastination and taking fatigue as normal, especially under persistently poor conditions.
 
 ## Distinctions
 
-**Workaholism.** Following 1967 Japanese employees, Shimazu and colleagues found that engagement and workaholism predicted well-being and performance in opposite directions, although there was a weak positive relationship between them as well.
+**Workaholism.** [kutatás] Following 1,967 Japanese employees over seven months, Shimazu and colleagues found that engagement and workaholism predicted well-being and performance in opposite directions, although there was a weak positive relationship between them too.
 
 **Burnout.** The CBI measures exhaustion; the UWES measures the positive pole. A low UWES value is not the same as burnout.
+
+**UWES and CBI together.** [modell] The two instruments give four conceivable combinations (the CBI here is the chapter Personal and Work-Related Burnout): *high engagement, low burnout* is the simplest situation. *High engagement, high exhaustion*: you work with drive but at a great price; this is a pattern leaning toward overcommitment and workaholism (see above). *Low engagement, low burnout*: you do not tire out, but work does not fill you either; more a question of meaning or fit. *Low engagement, high exhaustion*: the pattern needing the most attention, because both drive and reserves are running down; here it is worth talking to a professional too. Because the two scales measure the poles separately, the two are not mirror images of each other.
 
 **Depression.** A lasting loss of energy and joylessness can point to a different background.
 
@@ -105,12 +107,15 @@ These can reduce engagement: reorganization, a meaningless task, a manager's dis
 
 ## Low, medium and high score {d}
 
-For the nine-item average I took over the informative cutoffs of the manual, which come from a foreign sample; there is no Hungarian norm behind them.
+For the nine-item mean the site uses the orienting limits of the manual derived from a foreign sample; no Hungarian norm stands behind it.
 
-**Low (below 2.88).** Work rarely recharges you, and mornings are hard. It can be temporary overload.
+The code distinguishes five bands: up to 1.77 very low, 1.78–2.88 low, 2.89–4.66 average, 4.67–5.50 high, above 5.50 very high. In the interface, for the explanation we use the concepts low, average and high among these.
 
-**Medium (2.88–4.66).** There are good days and hard days.
-**High (above 4.66).** Your tasks mostly give you strength and purpose. It is worth observing whether you can keep this up in the coming months too.
+**Low (2.88 or less).** Work rarely refills you, mornings are hard. It may be temporary overload.
+
+**Medium (2.89–4.66).** There are good and hard days.
+
+**High (above 4.66).** Your tasks mostly give strength and purpose. It is worth observing whether you can sustain this in the coming months too.
 
 Neither band is a merit or a fault.
 
@@ -120,7 +125,7 @@ Sára, Tamás and Rózsa are made-up characters; their lives are not a copy of a
 
 ### Sára, 34, software tester
 
-Sára's score is low. Her project has been delayed for three months, and the team is tense.
+Sára's score is low. Her project has been slipping for three months, and the team is tense. On the subscales she sees that absorption (immersion in the task) stayed relatively high, but vigor is low: the work interests her, but her energy is running out.
 
 [példa] In Sára's case, the low value points to the environment and the workload as well, not only to her.
 
@@ -132,7 +137,7 @@ The team leader asks:
 
 Sára and her manager go through the order of tasks for twenty minutes a week.
 
-What to notice? The value rose after the priorities were clarified.
+What to watch for? In this example the value rose after priorities were clarified; this is not guaranteed, but illustrates that the environment matters too.
 
 [kérdés] Which condition is missing the most right now?
 
@@ -140,7 +145,7 @@ What to notice? The value rose after the priorities were clarified.
 
 Tamás gets a high value, but for weeks he has been working at night too, and his family hardly sees him.
 
-[példa] In Tamás's case, alongside the high engagement the boundaries are blurring.
+[példa] With Tamás, alongside high engagement, boundaries blur. Night work and family absence point more toward workaholism, not merely a high degree of engagement; the difference is discussed in the "Distinguishing" section.
 
 His wife says:
 

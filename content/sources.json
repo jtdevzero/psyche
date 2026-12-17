@@ -5750,6 +5750,17 @@
    "ref": "25526910",
    "year": 2015
   },
+  "acevedo2009": {
+   "label": "Acevedo és Aron · Does a long-term relationship kill romantic love?",
+   "type": "Áttekintés és metaanalízis (25 vizsgálat)",
+   "ref": "https://doi.org/10.1037/a0014226",
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "Crossref-absztrakt (DOI-rekord)",
+    "result": "alátámasztott"
+   }
+  },
   "campbell1996": {
    "label": "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
    "type": "Mérőeszköz-fejlesztés és validálás",

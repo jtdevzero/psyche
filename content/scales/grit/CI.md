@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A nyolctételes rövid grit-skálából négy állítás tartozik ehhez a fejezethez. Mindegyik azt kérdezi, mennyire jellemző rád, hogy az új ötletek elterelik a figyelmed, hogy egy projekt iránt megszállottan fellángolsz és kialszol, hogy célt cserélsz, vagy hogy a több hónapos munkáknál elveszíted a fókuszt. Ötfokú jellemzőségi skálán válaszolsz, a négy tételt a felület megfordítja, majd átlagol.
 
-Duckworth és Quinn 2009-ben rövidítette le az eredeti tizenkét tételes skálát úgy, hogy a két faktor megmaradt. A magyar mondatokat a felület fordította, ellenőrzött magyar változatról nem tudok. A 3-as és 4-es határ belső megállapodás, nem népességi adat, ezért nem mondja meg, mások között hol állsz.
+Duckworth és Quinn 2009-ben rövidítette le az eredeti tizenkét tételes skálát úgy, hogy a két faktor megmaradt. A magyar mondatokat a felület fordította, ellenőrzött magyar változat nem ismert. A 3-as és 4-es határ belső megállapodás, nem népességi adat, ezért nem mondja meg, mások között hol állsz.
 
 A skála nem mutatja meg, miért váltasz, és azt sem, hogy a váltás jó vagy rossz döntés volt-e. Nem ítéli meg a szenvedélyt, a tehetséget és a fáradtságot sem: a négy állítás mindegyike negatívan fogalmaz, és a válaszod hangulatod és élethelyzeted szerint változhat.
 
@@ -32,7 +32,7 @@ A skála nem mutatja meg, miért váltasz, és azt sem, hogy a váltás jó vagy
 
 [modell] A kör nagyjából így néz ki. Új lehetőség jelenik meg, és vonzónak tűnik. Az izgalom erős, az alapfeladat viszont hirtelen unalmasnak hat. Ilyenkor feszültség vagy bűntudat tolakodik be, amit az új irány azonnal enyhít. Rövid távon a váltás megkönnyebbülés, hosszabb távon az eredmény, a gyakorlat és a készség nem halmozódik.
 
-A modellben a konzisztencia nem akaraterő, hanem az, hogy a cél mennyire marad fontos akkor is, amikor a kezdeti újdonság elmúlt. Ha a fontosság kérdéses, az új ötlet nyer.
+[magyarázat] Egy lehetséges értelmezés szerint a konzisztencia itt nem akaraterő, hanem az, hogy a cél mennyire marad fontos akkor is, amikor a kezdeti újdonság elmúlt. Ez saját olvasat, nem Duckworth meghatározása. Ha a fontosság kérdéses, az új ötlet könnyebben nyer.
 
 [magyarázat] Egy hónapok óta tartó terv utolsó szakaszában a legtöbb embernek természetesen csökken az izgalma. A kérdés az, hogy erre hogyan reagálsz: kivárod, átalakítod, vagy lezárod és ennek tudatában választasz újat.
 
@@ -46,7 +46,7 @@ Hogy honnan ered, azt a kérdőív nem mutatja, és több út is lehet párhuzam
 
 [modell] Lehetséges útvonal a temperamentum, amelyben az újdonság erősebben vonz. Egy másik az élethelyzet: ha gyerekként sok költözés, iskolaváltás vagy váltakozó elvárás kísérte az éveidet, a hosszú távú elköteleződés kevésbé lehetett gyakorolt minta. Egy harmadik a próbálgató korszak, amikor a váltás természetes, mert még keresed, mi illik hozzád.
 
-[kutatás] Roberts és mtsai (2006) metaanalízise 92 mintán követte a személyiségvonások átlagos változását, és azt találta, hogy a lelkiismeretesség főleg húsz és negyven éves kor között emelkedik; így az érdeklődés állandósága is elmozdulhat.
+[kutatás] Roberts és mtsai (2006) metaanalízise 92 mintán követte a személyiségvonások átlagos változását, és azt találta, hogy a vonások életszakaszonként elmozdulnak, a legtöbb változás a fiatal felnőttkorra esik. [magyarázat] Az érdeklődés állandóságára közvetlen adat itt nincs; annyit mondhatunk, hogy a pontszámod életszakaszonként változhat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -77,9 +77,11 @@ Fenntartó kör: a váltás megkönnyebbülést ad, a megkönnyebbülés megerő
 
 **Barátság.** Az új kedvtelések új társaságot hoznak, de a régi kör könnyen elmarad.
 
-**Család.** A gyerekeknek a kiszámítható szülői érdeklődés biztonságot ad, ugyanakkor a váltogató szülő rugalmas mintát is mutat.
+**Család.** [magyarázat] A gyerekeknek a kiszámítható szülői érdeklődés biztonságot adhat, ugyanakkor a váltogató szülő rugalmas mintát is mutathat; mindkettő a családi helyzettől függ.
 
 **Munka.** Lehet jó a változatos feladatkörben, nehéz a hosszú, egyhangú projektekben. Karriert is lehet építeni a váltásokból, ha azok mögött felhalmozódó tudás áll.
+
+Nem minden váltás belső: a pályaváltást külső okok is kikényszeríthetik, például a céget megszüntetik, instabil a munkaerőpiac, költözni kell, betegség vagy családi helyzet kényszerít más munkára. A skála ezt nem különíti el, ugyanúgy jelezheti az ilyen megszakított pályát is, mint a belső váltogatást. Ezért érdemes a saját eredményed mellé odaírni: melyik váltás volt a te döntésed, és melyik nem.
 
 ## Erősségek és vakfoltok
 
@@ -92,6 +94,8 @@ Fenntartó kör: a váltás megkönnyebbülést ad, a megkönnyebbülés megerő
 **Kíváncsiság és tudatos pályamódosítás.** Ha mérlegeled a váltást, és lezárod a régit, az adaptív döntés lehet. A skála a mintát méri, a mögötte álló okot nem.
 
 **Kitartás (grit.PE).** Az erőfeszítés kitartása azt kérdezi, mennyire dolgozol hosszan és fegyelmezetten. Valaki kitartóan dolgozhat sok különböző dolgon is.
+
+**A grit-vita.** [kutatás] Credé és mtsai metaanalízise szerint (88 minta, 66 807 fő) a grit magasabb rendű szerkezete nem igazolódott, a grit nagyon erősen összefügg a lelkiismeretességgel, és a teljesítményt jobban jósolja az erőfeszítés kitartása, mint az érdeklődés konzisztenciája (Credé és mtsai, 2017). [magyarázat] Ez azt jelenti, hogy a konzisztencia pontszámát ne vedd a siker előrejelzőjének: nem tudja megmondani, jó vagy rossz irány-e a váltásod. Fiatalabb korban a váltogatás gyakran a keresés normális része, nem tulajdonságbeli hiány.
 
 **Figyelemzavar.** Az elkalandozás más okból is jöhet. Ha gyerekkorod óta megvan, és több életterületen is gátol, szakember vizsgálhatja meg.
 
@@ -137,7 +141,7 @@ Zsófi sikeres, de a megrendelések közben mindig új szakmai ötlet jut eszéb
 > „És a többivel mi legyen?”
 > „Talán... el kellene engedni őket.”
 
-Zsófi két félkész ötletet kimondottan lezár, és ez megkönnyebbülést hoz.
+Zsófi két félkész ötletet tudatosan lezár, és ez megkönnyebbülést hoz.
 
 [kérdés] Melyik félbehagyott dolgot zárnád le tudatosan?
 
@@ -145,7 +149,7 @@ Zsófi két félkész ötletet kimondottan lezár, és ez megkönnyebbülést ho
 
 Ilona három évtizede ugyanazt a munkát végzi, a pontszáma magas. A nyugdíj előtt úgy érzi, talán bezárkózott, és már nem tudja, mi keltené fel az érdeklődését.
 
-[példa] Itt a magas konzisztencia az ellenkező csapdát mutatja: állandó érdeklődés mellett a másik felé nehéz a nyitás.
+[példa] Itt a magas konzisztencia az ellenkező oldalt mutatja: ugyanahhoz a területhez való hosszú ragaszkodás mellett nehezebb lehet új irányba nyitni.
 
 > „Mit csináltál utoljára, amit nem terveztél?”
 > „Elmentem egy akvarellkurzusra, mert a szomszéd hívott.”
@@ -203,8 +207,8 @@ Amikor unalmas rész jön, tűzz ki egy kicsi, elérhető szintet, és csak azt 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet hat fő forrásra támaszkodik: a grit eredeti leírására (Duckworth és mtsai, 2007), a rövid skálára (Duckworth és Quinn, 2009), a metaanalízisre (Credé és mtsai, 2017), egy kínai munkavállalói szerkezeti vizsgálatra (Zhong és mtsai, 2018; alfa = 0,70), az ikervizsgálatra (Rimfeld és mtsai, 2016) és az örökölhetőség áttekintésére (Vukasović és mtsai, 2015). Credé és mtsai szerint az érdeklődés konzisztenciájának kritériumérvényessége gyengébb, mint az erőfeszítés kitartásáé.
+[kutatás] A fejezet nyolc forrásra támaszkodik: a grit eredeti leírására (Duckworth és mtsai, 2007), a rövid skálára (Duckworth és Quinn, 2009), a metaanalízisre (Credé és mtsai, 2017), egy kínai munkavállalói szerkezeti vizsgálatra (Zhong és mtsai, 2018; az érdeklődés konzisztenciájának alfája = 0,70, 2363 fő), az ikervizsgálatra (Rimfeld és mtsai, 2016), a személyiségvonások életkori változását vizsgáló metaanalízisre (Roberts és mtsai, 2006), a szenvedély szerepét vizsgáló közleményre (Jachimowicz és mtsai, 2018) és az örökölhetőség áttekintésére (Vukasović és mtsai, 2015); utóbbi tartalmi szerepe itt csak háttér. Credé és mtsai szerint az érdeklődés konzisztenciájának kritériumérvényessége gyengébb, mint az erőfeszítés kitartásáé.
 
-[magyarázat] Jachimowicz és mtsai (2018) szerint a Grit-S a kitartást jobban megragadja, mint a szenvedélyt, így az érdeklődés-alskála sem egyezik meg az elköteleződéssel.
+[kutatás] Jachimowicz és mtsai (2018) szerint a grit-skála csak a kitartást ragadja meg, a szenvedély elérésének mértékét külön kell mérni, és a grit teljesítményt jósló hatása azokban a vizsgálatokban volt nagyobb, ahol a résztvevők szenvedélyesebbek voltak a területük iránt. [magyarázat] Ezért az érdeklődés konzisztenciája nem azonos az elköteleződéssel vagy a szenvedéllyel.
 
-Összefoglalva a korlátokat: négy állításból nem lehet finom képet rajzolni, a magyar szöveg nincs ellenőrizve, a tartományok házi beosztások, a fejezetet pedig nem látta szakember. Diagnózist nem ad, és azt sem dönti el, hogy a váltogatás neked gond-e. Ha a figyelmed szétesése vagy a kedvetlenség már a mindennapjaidat zavarja, keresd a háziorvost vagy egy pszichológust. Ha nagyon rossz napod van, a 116-123-as lelki segélyvonal várja a hívásodat; azonnali veszélynél hívd a 112-t.
+Összefoglalva a korlátokat: négy állításból nem lehet finom képet rajzolni, a magyar szöveg nincs ellenőrizve, a tartományok házi beosztások, a fejezetet pedig nem látta szakember. Diagnózist nem ad, és azt sem dönti el, hogy a váltogatás neked gond-e. Ha a figyelmed szétesése vagy a kedvetlenség már a mindennapjaidat zavarja, keresd a háziorvost vagy egy pszichológust. Ha nagyon rossz napod van, a Lelki Elsősegély Telefonszolgálat (116-123) fogadja a hívásodat; azonnali veszélynél hívd a 112-t.

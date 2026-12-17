@@ -7,7 +7,7 @@ title: "Part A: the six-item screener (ASRS v1.1)"
 
 [példa] Among the six questions there is one about how hard it is to finish the final touches of a project, and another about how driven you feel by an inner motor. At first they seem like ordinary everyday things, yet the entire screening part of the questionnaire rests on these six.
 
-[modell] The six questions from the beginning of the ASRS v1.1 make up Part A. Instead of a point total, for each item we look at whether your answer reaches the level assigned to that item; the number of flagged items can therefore be between 0 and 6. It is for screening, not for diagnosis, and I did not find a validation of the Hungarian translation.
+[modell] The six questions from the beginning of the ASRS v1.1 make up Part A. Instead of a point total, for each item we look at whether your answer reaches the level assigned to that item; the number of flagged items can therefore be between 0 and 6. It is for screening, not for diagnosis, and a validation of the Hungarian translation has not been established.
 
 [kérdés] Which of the six was the hardest to answer, and why?
 
@@ -15,9 +15,14 @@ title: "Part A: the six-item screener (ASRS v1.1)"
 
 On the platform, Part A is questions 1-6: four attention items (finishing the last details, organizing, forgetting appointments, putting off a task that requires thinking) and two items on motor and inner restlessness (fidgeting while seated, the feeling of being "driven by a motor"). The answer scale is: never, rarely, sometimes, often, very often. For the first three items an answer of "sometimes" or above counts as flagged, for the last three an answer of "often" or above; with at least four flagged items the interface shows a "symptom-consistent" screening result.
 
-[kutatás] The authors selected the six questions that came closest to the blind judgment of clinicians; in a sample of 154 people this gave 68.7% sensitivity and 99.5% specificity, outperforming the full eighteen items (Kessler et al., 2005). In a sample of 668 people from a health insurer, the AUC was 0.90 (Kessler et al., 2007).
+[modell] The threshold differs by item, so "flagged" does not mean the same thing for every item. Why the published screening rule sets a different level for each item cannot be verified here; this is how the platform applies the rule:
 
-The item-by-item levels and the "four flagged items" rule are the platform's application; I could not verify their agreement with the published WHO guidance here with a PubMed source, which is why this is [modell] layer. The Hungarian version has not been validated. The number only records on how many items you reported frequent difficulty; it says nothing about the cause.
+- Items 1–3 (finishing the last details, organizing, forgetting appointments): flagged if your answer is "sometimes" or more.
+- Items 4–6 (putting off a demanding task, fidgeting, feeling driven): flagged if your answer is "often" or "very often".
+
+[kutatás] The authors selected the six questions that came closest to the blind judgment of clinicians; in a sample of 154 people this gave 68.7% sensitivity and 99.5% specificity, with the unweighted six-item screener outperforming the unweighted eighteen-item version in sensitivity, specificity and accuracy (Kessler et al., 2005). In a sample of 668 people from a health insurer, the AUC for a four-category version of the screener was 0.90 (Kessler et al., 2007).
+
+The item-by-item levels and the "four flagged items" rule are the platform's application; their agreement with the published WHO guidance could not be verified here with a PubMed source, which is why this is [modell] layer. A validation of the Hungarian version has not been established. The number only records on how many items you reported frequent difficulty; it says nothing about the cause.
 
 ## How it works {d}
 
@@ -25,7 +30,7 @@ The logic of the screener is that the six items that separate best across any gr
 
 [kutatás] The six items were selected from the original eighteen by stepwise logistic regression, not on the basis of theory but on agreement with clinical classification (Kessler et al., 2005). The consequence is that the selected items include both motor and attention ones, but it is not visible separately which symptom group the flag comes from; the asrs.inatt and asrs.hyper chapters break this apart.
 
-[magyarázat] The number of "flagged items" is therefore more of a gate than a measuring tape: between four and five there is no demonstrated sharp break, only the two sides of a threshold.
+[magyarázat] The number of "flagged items" is therefore more of a gate than a measuring tape: we do not know whether there is a sharp break between four and five; the two sides of the threshold are just a rule, not two separate worlds.
 
 ## Where it may come from {d}
 
@@ -37,7 +42,7 @@ Why you flagged a given item often cannot be seen from the number; several backg
 
 ## Unmet needs and inner conflict
 
-Often the need for closure and the need for movement collide: you would like to finish things properly, meanwhile your body has to move, and the boring part overrides both.
+[magyarázat] Often the need for closure and the need for movement may collide: you would like to finish things properly, meanwhile you may feel that your body has to move, and the boring part overrides both.
 
 ## Typical automatic thoughts
 
@@ -49,7 +54,9 @@ Often the need for closure and the need for movement collide: you would like to 
 
 ## Triggering situations and maintaining cycles
 
-It tends to pile up in long, regulated sitting situations (a meeting, a lecture, standing in a line at an office) and on days that require many small tasks. The cycle: the postponed task creates tension, the tension prompts movement, the movement eats up the time, and by evening there is even more left unfinished. People who counter this deliberately (take a walk before the meeting) often find it milder.
+It tends to concentrate in long, regulated sitting situations (a meeting, a lecture, queuing at an office) and on days with many small tasks. The loop: the postponed task creates tension, the tension drives you to move, the movement eats up the time, and by evening there is even more left unfinished.
+
+[magyarázat] It may help many people to counteract this deliberately (for example by taking a walk before the meeting), and they may then experience it as milder; there is no measured data on this here.
 
 ## Life areas
 
@@ -63,11 +70,15 @@ Behind the items there is often momentum, quickly spinning ideas and interests p
 
 **Part A and Part B.** The six-item screener on its own is the quick question, Part B gives detail; even together they are not a diagnosis (asrs.partB). **Symptoms and sleep deprivation.** Filled in again when rested, a different number may come out. **Symptoms and anxiety.** The "driven by a motor" feeling can also come from anxiety. **ADHD and other conditions.** Telling them apart takes a professional, with a longer interview and a review of functioning in childhood (Kooij et al., 2019).
 
+[kutatás] According to the European statement, recognition of adult ADHD is still established in few countries, and more research is needed on gender differences and on older adults (Kooij et al., 2019). [magyarázat] This means that the difficulty can stay unnoticed for a long time, for example in someone who compensates well or whose symptoms are less conspicuous. Adult assessment and any medication are always decided by a doctor; this screener says nothing about them.
+
 ## Low, medium and high score {d}
 
-The number of flagged items falls between 0 and 6. There are two outcomes: with 0-3 flagged items the label is "not symptom-consistent", with 4-6 it is "symptom-consistent". The threshold is the platform's application of the screening rule; I found no domestic verification of it, and even a result right at the border is only an indication.
+The number of flagged items falls between 0 and 6. There are two outcomes: with 0–3 flagged items the label is "not symptom-consistent", with 4–6 it is "symptom-consistent". The threshold is the platform's application of the screening rule; its local verification is not established, and a result on the border is only an indication.
 
-**0-3 flagged items.** According to the six-item screener there is no reason to move on urgently; if something still bothers you, Part B and the detailed chapters add nuance. **4-6 flagged items.** It may be worth talking it over with a professional. This is not a diagnosis, and it does not show whether the difficulty was already present in childhood.
+**0–3 flagged items.** The six-item screener does not mark this as symptom-consistent, but that does not rule out ADHD: sensitivity in the study cited above was 68.7%, meaning that in the sample studied about a third of the cases were missed. If the difficulty is persistent and bothers you, it is worth talking to a professional anyway; Part B and the detailed chapters can refine the picture. **4–6 flagged items.** It may be worth discussing with a professional. This is not a diagnosis, and it does not show whether the difficulty was also present in childhood.
+
+[kutatás] **What 4–6 flagged items mean, and what they do not.** The accuracy of the six-item screener was measured in a sample in which people reporting childhood ADHD were over-represented (Kessler et al., 2005); according to the Swedish population study the screener has adequate validity in the general population too, but the six items do not work equally well, and the attention items discriminate better (Lundin et al., 2019). [magyarázat] It follows that a symptom-consistent result is rather a good reason to talk further than a naming of a condition: it can also come out in situations caused by lack of sleep, anxiety or low mood, and for a relatively rare condition in the general population there may be many false alarms among the flagged results.
 
 ## Cases
 
@@ -137,4 +148,4 @@ If the difficulty covered by the six questions has been present for a long time 
 
 [kutatás] The source of the six-item screener is the selection study by Kessler et al. (2005), which Kessler et al. (2007) checked on a larger sample. Two consensus statements serve as clinical background (Kooij et al., 2019; Faraone et al., 2021); the six-item screener was also analyzed in a Swedish study (Lundin et al., 2019).
 
-What is missing: verification of the Hungarian version, domestic reference data and professional review; the item-by-item levels are also the platform's applications. The result is a snapshot looking back over six months.
+What is missing: validation of the Hungarian version, local reference data and professional review; the item-by-item levels are also the platform's applications. The result is a snapshot looking back six months.
