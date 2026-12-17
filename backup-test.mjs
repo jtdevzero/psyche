@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import {tests} from './bank.mjs'
-import {readProfile,mergeProfile,seal,unpack,dryRestore,profileCounts,diffProfile} from './backup.mjs'
+import {readProfile,mergeProfile,seal,unpack,dryRestore,profileCounts,diffProfile,planImport} from './backup.mjs'
 const state={favorites:['bf'],goals:[{id:"bf",time:5,done:true,due:"2026-12-30",text:"Cél"}],drafts:{},notes:[{id:null,time:1,text:'Minta'}],history:[]}
 for(const [id,t] of Object.entries(tests)){
  state.drafts[id]={a:{1:0},pos:0,updated:1,flags:[1,t.items.length]}
@@ -118,5 +118,11 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
  const a=rd('s:0;e:'),b=m(a,rd('s:1;e:'))
  eq(diffProfile(a,b).modified,['log:read-ysq.ed'],'J2 olvasási haladás bővül')
  eq(diffProfile(b,m(b,rd('s:1;e:'))),{added:[],modified:[]},'J2 ismétlés')
+ {
+  const l=prof({1:0}),f=prof({1:1})
+  const open=planImport(l,f,{});assert.equal(open.open,1) // azonos számú válasz, azonos `updated`: nincs automatikus nyertes → nyitott
+  const p1=planImport(prof({1:0,2:1}),prof({1:1,3:1}),{});assert.equal(p1.open,1);assert.equal(p1.canApply,false)
+  const p2=planImport(prof({1:0,2:1}),prof({1:1,3:1}),{who5:{1:'file'}});assert.equal(p2.open,0);assert.deepEqual(p2.pending.drafts.who5.a,{1:1,2:1,3:1});assert.equal(p2.hasChanges,true)
+ }
  console.log('10.80 import-egyesítés (J1, J2, J3): rendben')
 }

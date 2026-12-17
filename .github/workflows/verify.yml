@@ -103,6 +103,7 @@ jobs:
           node tests/browser-kb-test.mjs
           node tests/browser-result-i18n-test.mjs
           node tests/browser-old-save-test.mjs
+          node tests/browser-import-test.mjs
           node tests/escape-fuzz-test.mjs
           node tests/browser-routes-test.mjs
           node tests/browser-readprefs-test.mjs

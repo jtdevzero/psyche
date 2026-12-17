@@ -9,6 +9,12 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Teszt:** új `tests/browser-question-ux-test.mjs` (CI-ben): 320–430 px, 44 px célpont, nincs vízszintes görgetés, látható kérdésfej, egy érintéses nyitás/zárás, 200 %-os betűméret (gyökér `font-size` közelítéssel).
 - **Képpár-regresszió:** új `tools/visual-pairs.mjs` + `tests/visual/*.png` (8 nézet, világos/sötét). Kézi átnézésre való, nem CI-kapu; a referenciaképeket a tulajdonos/ember nézze át, automatikusan nem frissülnek.
 - **Nem ellenőrzött:** valódi iOS/Android készülék, képernyőolvasó (VoiceOver/TalkBack), böngészőbeli betűméret-beállítás (csak közelítés), német felirat 200 %-nál. A kezdőlap-referencia a kiadás számát is tartalmazza, ezért minden kiadásnál eltér (várt). Ismert apróság: az élő részpont-kártya címsorában a „Kitöltöttség” és a skálanév közt szűk a térköz (korábbi stílus).
+## 10.81 – Import felület: tételenkénti döntés, böngészős próba (2026-12-17)
+
+- **J3 felület:** vitás piszkozatnál tételenként választható a helyi vagy a fájlbeli válasz (a tétel szövegével és a két válasz címkéjével), plusz „minden vitás tételnél” gyorsválasztó. A csak az egyik oldalon szereplő válaszok mindig megmaradnak; nyitott döntéssel nem menthető az egyesítés.
+- **Kódszerkezet:** az import számítása tiszta `planImport` függvény (`backup.mjs`): döntéslista, változáslista, nyitott döntések. A felület ezt hívja.
+- **Teszt:** új `tests/browser-import-test.mjs` (CI-ben): jelölés-bővülés, olvasási haladás, új gyakorlat, új kész nap, ismételt import (nincs változás), tételes döntés. `backup-test.mjs` a `planImport`-ot is fedi.
+- Nem módosult: mentésformátum, pontozás. Nem ellenőrzött: valódi eszköz, képernyőolvasó.
 
 ## 10.79 – Import: jelölések, olvasási haladás, tételenkénti egyesítés (2026-12-17)
 
