@@ -5,7 +5,7 @@ instrument: lotr
 tier: C
 status: mintafejezet
 review: nincs
-sources: [scheier1994, scheier2021, kim2017]
+sources: [scheier1994, scheier2021, kim2017, carrillo2019]
 related: [bf.N, scs.total, via.hope, gq6.total, swls.total, pss.total, ysq.ss, smi.vuln]
 updated: 2026-12-15
 ---
@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A LOT-R tíz állítása közül hat számít bele a pontszámba: három a jó kimenetel várását fogalmazza meg, három fordítva, a rossz várásáról szól. A többi négy csak töltelék. Az eredmény 0 és 24 között mozog, és azt mutatja, mennyire számítasz általában arra, hogy a dolgok jól alakulnak. Magasabb pont erősebb jó várakozást jelent.
 
-Ez nem a jókedv mérője, és nem is azt mondja meg, hogy a dolgok valóban jól fognak alakulni. Egy várakozási beállítódást ír le, amely ellenére vagy mellett is lehet nehéz időszakod.
+Ez nem a jókedv mérője, és nem is azt mondja meg, hogy a dolgok valóban jól fognak alakulni. Egy várakozási beállítódást ír le; nehéz időszakod ettől függetlenül is lehet.
 
 [kérdés] Ha holnap kiderülne, hogy egy tervedből semmi sem lesz, mi lenne az első gondolatod a jövőről?
 
@@ -24,9 +24,11 @@ Ez nem a jókedv mérője, és nem is azt mondja meg, hogy a dolgok valóban jó
 
 A tíz állításra ötfokú skálán felelsz (0 egyáltalán nem értek egyet, 4 teljesen egyetértek). A „Bizonytalan időkben általában a legjobbra számítok” és az „Összességében több jó dolgot várok, mint rosszat” típusú mondatok jó várakozást mérnek. A „Ha valami elromolhat, nálam el is romlik” fordított tétel: aki ezzel egyetért, az pesszimista irányba tér el. Három tétel fordított, három egyenes, ezért a hat érték összege 0 és 24 közé esik. A „Könnyen el tudok lazulni” és a „Nagyon élvezem a barátaim társaságát” típusú mondatok elterelő töltelékek, pontot nem adnak.
 
-A skála eredetijét, a Life Orientation Testet Scheier és Carver 1985-ben dolgozta ki. A revideált változatot Scheier, Carver és Bridges 1994-ben írta le: 4309 fős adatok alapján azt találták, hogy az optimizmus kapcsolata a depresszióval és a megküzdés egyes formáival akkor is megmarad, ha a neuroticizmus, a vonásszorongás, az önuralom-érzés (self-mastery) és az önértékelés hatását statisztikailag kiszűrik. Ez nem azt jelenti, hogy a konstruktum ezektől független, csak azt, hogy nem azonos velük.
+A skála eredetijét, a Life Orientation Testet Scheier és Carver 1985-ben dolgozta ki. A revideált változatot Scheier, Carver és Bridges 1994-ben írta le: 4309 fős minta adatai alapján azt találták, hogy az optimizmus kapcsolata a depresszióval és a megküzdés egyes formáival akkor is megmarad, ha a neuroticizmus, a vonásszorongás, az önuralom-érzés (self-mastery) és az önértékelés hatását statisztikailag kiszűrik. Ez nem azt jelenti, hogy a konstruktum ezektől független, csak azt, hogy nem azonos velük.
 
-[kutatás] Ebben a közleményben a szerzők a skála egy kisebb módosítását is bemutatták, ez a mai LOT-R.
+A közleményben a szerzők a skála egy kisebb módosítását is bemutatták, ez a mai LOT-R.
+
+[magyarázat] A diszpozicionális optimizmus nem azonos a tagadással vagy a naiv derűvel: nem azt jelenti, hogy nem látod a kockázatot, hanem azt, hogy általában jó kimenetelre számítasz. A realista, óvatos hozzáállás és az alacsony pont nem ugyanaz sem, a kérdőív a kettőt nem választja szét.
 
 Az itt használt magyar mondatok saját fordítások; magyar validációs vizsgálatot nem találtam hozzájuk. A kapott szám tehát irányt mutat, mérést nem.
 
@@ -36,7 +38,7 @@ Az itt használt magyar mondatok saját fordítások; magyar validációs vizsg�
 
 [kutatás] A skálával dolgozó kutatás fontos felismerése az, hogy az optimizmus és a pesszimizmus talán nem ugyanannak a vonalnak a két vége. Scheier és munkatársai 2021-ben 61 minta (összesen 221 133 fő) adatait elemezték újra: a pesszimizmus hiánya erősebben függött össze a testi egészség mutatóival, mint az optimizmus megléte. Az összefüggések mérete kicsi volt (r körülbelül 0,01–0,03).
 
-[magyarázat] Ezért érdemes külön megnézni, hogy a pontszámod a jó várakozásoktól vagy a rossz várakozások hiányától jön-e. A két alacsony pont ugyanaz a szám lehet, de nem ugyanaz az élmény.
+[magyarázat] Ezért érdemes külön megnézni, hogy a pontszámod a jó várakozásoktól vagy a rossz várakozások hiányától jön-e. A felület csak az összeget adja meg, részpontszámot nem, ezért kézzel is megteheted: a három jó várakozást kifejező állítás (1., 4. és 10. tétel) összege 0–12, a három fordított tételnél (3., 7., 9.) a megfordított pontok összege szintén 0–12. A kettő összege a teljes pontszámod. Ugyanaz a szám különböző élményt takarhat.
 
 ## Honnan alakulhat ki {d}
 
@@ -46,11 +48,13 @@ A pontszámodból az eredetre nem lehet következtetni, és az sem biztos, hogy 
 
 [magyarázat] Egy kérdőív egyetlen pillanatot rögzít. Ha ma alacsonyabb az eredmény, mint egy évvel ezelőtt lett volna, az lehet a mostani helyzet visszhangja, nem a „vagyok ilyen”.
 
+[magyarázat] Az optimizmus örökölhető hajlamára vonatkozó ikerkutatásokat itt nem idézzük, mert forrásból nem ellenőriztük őket. Annyi látszik, hogy a pontszám életszakaszok és élethelyzetek között változhat.
+
 ## Kielégítetlen szükségletek és belső konfliktus
 
 A magas és alacsony optimizmus mögött is lehet biztonság iránti vágy. Aki sokat vár a jóból, annak ez gyakran a bizalom és a remény szükségletét elégíti ki; aki keveset, az gyakran védi magát a csalódástól.
 
-A belső konfliktus egyik oldalán a „bízni szeretnék” áll, a másikon a „ha nem várok semmit, nem érhet csalódás”. Ez a védekező pesszimizmus rövid távon kímél, de hosszabb távon megspórolja a lehetőségeket is.
+A belső konfliktus egyik oldalán a „bízni szeretnék” áll, a másikon a „ha nem várok semmit, nem érhet csalódás”. Ez a védekező hozzáállás rövid távon kímél, de hosszabb távon a lehetőségeket is elveheti.
 
 ## Tipikus automatikus gondolatok
 
@@ -75,7 +79,7 @@ A várakozásaid leginkább akkor kerülnek előtérbe, ha bizonytalan a kimenet
 
 **Párkapcsolat.** A „majd megoldjuk” és az „úgyis szétmegyünk” nem csak hangulat, hanem kapcsolati viselkedés is.
 
-**Egészség.** Kim és munkatársai 70 021 nő adatai alapján azt találták, hogy a legoptimistább negyedbe tartozók mortalitási kockázata alacsonyabb volt a legkevésbé optimistákénál (HR = 0,71; az életmód, betegségek és depresszió figyelembevétele után 0,91). Ez megfigyeléses eredmény, nem azt bizonyítja, hogy az optimizmus védelmet ad.
+**Egészség.** Kim és munkatársai 70 021 nő (az amerikai Nurses' Health Study ápolónői) adatai alapján azt találták, hogy a legoptimistább negyedbe tartozók mortalitási kockázata alacsonyabb volt a legkevésbé optimistákénál (HR = 0,71; az életmód, betegségek és depresszió figyelembevétele után 0,91). Ez megfigyeléses eredmény, nem azt bizonyítja, hogy az optimizmus védelmet ad, és csak nőkre, egy foglalkozási csoportra vonatkozik, ezért férfiakra vagy más élethelyzetekre nem általánosítható egyszerűen.
 
 **Család és barátok.** A beállítódás ragadós: aki mindig a legrosszabbra számít, a környezetét is feszültté teheti.
 
@@ -83,7 +87,9 @@ A várakozásaid leginkább akkor kerülnek előtérbe, ha bizonytalan a kimenet
 
 *Erősségek.* Az optimista várakozás gyakran kitartásra, tervezésre és kapcsolatokra ad energiát. A mérsékelt pesszimizmus pedig realista óvatosságot, alapos felkészülést jelenthet.
 
-*Vakfoltok.* Az önbeszámoló nem mutatja meg, mennyire élsz is a várakozásod szerint. A magas pont mellett is lehet kerülő viselkedés, az alacsony mellett is lehet kemény munka. A skála emellett nem különbözteti meg a megalapozott bizakodást az alaptalantól.
+*Vakfoltok.* Az önbeszámoló nem mutatja meg, mennyire élsz is a várakozásod szerint. A magas pont mellett is lehet kerülő viselkedés, az alacsony mellett is lehet kemény munka. A skála emellett nem különbözteti meg a megalapozott bizakodást a megalapozatlantól.
+
+[magyarázat] Az optimizmus kifejezése kultúránként és családonként eltérhet: van, ahol a hangos derű, máshol a visszafogott, szerény megfogalmazás számít természetesnek. Ezért ugyanaz a belső várakozás különbözően fogalmazódhat meg, és a tételekre adott válasz is eltérhet.
 
 ## Megkülönböztetés
 
@@ -99,25 +105,25 @@ A várakozásaid leginkább akkor kerülnek előtérbe, ha bizonytalan a kimenet
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A felület három sávot használ, és ezek csak vágópontok a 14-nél meg a 19-nél; kutatásból átvett küszöbről szó sincs.
+A felület három sávot használ (14 és 19 a vágópont). Ezeket helyi megegyezésnek tekintjük: publikált, ellenőrzött forrást a 14-es és 19-es határra nem találtunk, a magyar fordításnak pedig nincs normatáblázata.
 
 **Pesszimista beállítódás (14 alatt).** A rossz kimenetel várása gyakoribb nálad. Érdemes megnézni, mely területeken érzed ezt a legerősebben, és hogy ez védekezés-e vagy tapasztalat.
 
-**Mérsékelt optimizmus (14–18).** A jóra és a rosszra is számítasz, attól függően, miről van szó. Ide esik a legtöbb ember.
+**Mérsékelt optimizmus (14–18).** A jóra és a rosszra is számítasz, attól függően, miről van szó. A sáv a skála középső szakasza, nem állítunk róla eloszlást.
 
 **Optimista beállítódás (19 vagy több).** Általában jó kimenetelre számítasz. Érdemes ellenőrizni, hogy a bizakodás mellett marad-e hely az óvatosságnak is.
 
-Az eredmény egyetlen szám. A hat pontozott tételből látszik, hogy a jó várakozások vagy a rossz várakozások hiánya viszi-e a pontot.
+Az eredmény egyetlen szám. A hat pontozott tételt kézzel szétbonthatod (lásd fent), hogy lásd, a jó várakozások vagy a rossz várakozások hiánya viszi-e a pontot.
 
 ## Esetek
 
-A három szereplő (Dóra, Ákos, Ilona) kitalált. A te utad eltérhet.
+A három szereplő (Vivien, Ákos, Rozália) kitalált. A te utad eltérhet.
 
-### Dóra, 26 éves, ügyfélszolgálatos
+### Vivien, 26 éves, ügyfélszolgálatos
 
-Dóra minden kérdést a legrosszabb forgatókönyvvel kezd. Egy belső pályázatnál nem jelentkezett, mert „úgysem engem választanak”. Utólag kiderült, hogy a helyet olyan kolléga kapta, akinek kevesebb tapasztalata volt.
+Vivien minden kérdést a legrosszabb forgatókönyvvel kezd. Egy belső pályázatnál nem jelentkezett, mert „úgysem engem választanak”. Utólag kiderült, hogy a helyet olyan kolléga kapta, akinek kevesebb tapasztalata volt.
 
-[példa] Dórának a „ha valami elromolhat, el is romlik” és a „ritkán számítok jóra” típusú állítások igazak. A kérdőív nem mondja meg, hogy mennyi ebből tanult védekezés.
+[példa] Viviennek a „ha valami elromolhat, el is romlik” és a „ritkán számítok jóra” típusú állítások igazak. A kérdőív nem mondja meg, hogy mennyi ebből tanult védekezés.
 
 A barátnője kérdezi:
 
@@ -126,9 +132,9 @@ A barátnője kérdezi:
 > „És most mi van?”
 > „Hogy meg sem próbáltam.”
 
-Dóra a következő hónapban jelentkezett egy kisebb feladatra, előtte pedig papírra tette, mitől fél.
+Vivien a következő hónapban jelentkezett egy kisebb feladatra, előtte pedig papírra tette, mitől fél.
 
-Mi látszik ebből? A rossz várakozás nem változott meg, de a cselekvés próbára tette.
+Mit érdemes megfigyelni? A rossz várakozás nem változott meg, de a cselekvés próbára tette.
 
 [kérdés] Mit nem próbáltál meg mostanában, mert előre tudtad, hogy nem sikerül?
 
@@ -147,15 +153,15 @@ A könyvelője hívja:
 
 Ákos készített egy B-tervet, amiben megnevezte, mikortól nem várja tovább a megrendelést.
 
-Mi látszik ebből? A terv nem csökkentette a lendületét, csak biztonsági hálót adott hozzá.
+Mit érdemes megfigyelni? A terv nem csökkentette a lendületét, csak biztonsági hálót adott hozzá.
 
 [kérdés] Melyik bizakodásod mellett nincs semmilyen tartalékterv?
 
-### Ilona, 67 éves, nyugdíjas tanárnő
+### Rozália, 67 éves, nyugdíjas tanárnő
 
-Ilona egy műtét után sokat gondol a jövőre. „Nem is tudom, érdemes-e még tervezni” – mondja. Régebben lelkes volt, most elbizonytalanodott.
+Rozália egy műtét után sokat gondol a jövőre. „Nem is tudom, érdemes-e még tervezni” – mondja. Régebben lelkes volt, most elbizonytalanodott.
 
-[példa] Ilonánál a pont lejjebb ment a betegség hatására. A kérdőív átmeneti állapotot is tükrözhet.
+[példa] Rozáliánál a pont lejjebb ment a betegség hatására. A kérdőív átmeneti állapotot is tükrözhet.
 
 A fizikoterapeutája mondja:
 
@@ -163,13 +169,13 @@ A fizikoterapeutája mondja:
 > „Elmenni a barátnőmhöz a Balatonra.”
 > „Akkor erre építsük a heti célokat.”
 
-Ilona heti két rövid sétával kezdett, és a harmadik héten már a barátnőjének is beszélt a tervéről.
+Rozália heti két rövid sétával kezdett, és a harmadik héten már a barátnőjének is beszélt a tervéről.
 
-Mi látszik ebből? Egy konkrét, közeli cél visszahozta a várakozást.
+Mit érdemes megfigyelni? Egy konkrét, közeli cél visszahozta a várakozást.
 
 [kérdés] Mi lehetne egy kicsi, de konkrét cél a következő két hétre?
 
-**Mit mutat a három történet együtt?** Dóra letesztelte a borús jóslatát, Ákos tartalékot épített a lendülete alá, Ilona egy közeli, kézzelfogható célra támaszkodott.
+**Mit mutat a három történet együtt?** Vivien letesztelte a borús jóslatát, Ákos tartalékot épített a lendülete alá, Rozália egy közeli, kézzelfogható célra támaszkodott.
 
 ## Kommunikációs példák
 
@@ -180,13 +186,13 @@ Mi látszik ebből? Egy konkrét, közeli cél visszahozta a várakozást.
 
 ## Gyakorlatok
 
-Négy apró kísérlet következik, terápia helyett nem szolgálnak. Ha valamelyik közben egyre lejjebb kerülsz, vagy a jövő teljesen reménytelennek tűnik, tedd le, és szólj egy bizalmasodnak.
+Öt apró kísérlet következik; kipróbálásra valók, terápiát nem helyettesítenek. Ha valamelyik közben egyre lejjebb kerülsz, vagy a jövő teljesen reménytelennek tűnik, tedd le, és szólj egy bizalmasodnak.
 
 ### 1. Három várakozás egy héten
 
 *Cél:* a várakozás tudatosítása. *Idő:* egy hét.
 
-Egy-egy előttünk álló helyzetnél írd le, mire számítasz, majd a nap végén, mi történt.
+Egy-egy előtted álló helyzetnél írd le, mire számítasz, majd a nap végén, mi történt.
 
 *Vigyázz:* ne pontozd magad, csak gyűjts adatot.
 
@@ -214,12 +220,20 @@ Egy dolgot, amit a rossz várakozás miatt halogatsz, vállalj kicsiben.
 
 *Vigyázz:* ha a félelem erős, kérj támaszt.
 
+### 5. A legjobb lehetséges jövőm
+
+*Cél:* a jövőkép megfogalmazása. *Idő:* tíz perc, hetente egyszer, három hétig.
+
+Írd le, milyen lenne az életed egy-két év múlva, ha a lehető legjobban alakulna, miután keményen dolgoztál érte. [kutatás] Ez a „Legjobb lehetséges én” gyakorlat; egy metaanalízis (29 vizsgálat, 2909 résztvevő) szerint a kontrollcsoporthoz képest átlagosan javította a jóllétet és az optimizmust, kis-közepes hatással (Carrillo és mtsai, 2019).
+
+*Vigyázz:* reális, elérhető kép legyen, ne kötelező lelkesedés. Ha írás közben inkább elkeseredés jön, hagyd abba, és kezdj kisebb léptékű céllal vagy beszélj valakivel.
+
 ## Mikor érdemes segítséget kérni?
 
 Ha hetek óta nem látsz semmi jót a jövőben, nem tudsz örülni semminek, vagy felmerül benned, hogy nem akarsz tovább élni, ne várj: ma beszélj a háziorvosoddal vagy egy pszichológussal. Éjjel is hívhatod a Lelki Elsősegély vonalat a 116-123-on; ha közvetlen veszélyben vagy, a 112-t tárcsázd. Egy borúlátóbb szakasz önmagában nem kórkép.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: a skála revíziója (Scheier és mtsai 1994), az optimizmus és a pesszimizmus külön hatása (Scheier és mtsai 2021), az egészségi kapcsolat (Kim és mtsai 2017). Mind csoportszintű és megfigyeléses.
+[kutatás] Források: a skála revíziója (Scheier és mtsai 1994), az optimizmus és a pesszimizmus külön hatása (Scheier és mtsai 2021), az egészségi kapcsolat (Kim és mtsai 2017), a „Legjobb lehetséges én” gyakorlat (Carrillo és mtsai 2019). Mind csoportszintű; az egészségi kapcsolat megfigyeléses.
 
-Az állítások magyarra átültetve helyben készültek, igazolt magyar változatot nem leltem. A 14 és a 19 az oldal saját vágása. Pszichológus nem nézte át; a pontszám sem jóslat, sem diagnózis, és nem is értékítélet.
+Az állítások magyarra átültetve helyben készültek, igazolt magyar változatot nem leltem. A 14 és a 19 az oldal saját vágása, publikált forrást nem találtunk hozzá. Pszichológus nem nézte át; a pontszám sem jóslat, sem diagnózis, és nem is értékítélet.

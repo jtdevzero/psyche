@@ -29,6 +29,8 @@ The core of the schema is an inner scale on which your own need weighs more than
 
 [kutatás] A 2016 review describes psychological entitlement as a personality trait characterized by a general sense of "I'm owed" and of being special, along with exaggerated expectations. The authors propose a three-step model: because of the exaggerated expectations, the entitled person often runs into unmet expectations; they interpret this as meaning that they experience disappointment, a threat to the self and a sense of injustice, which can lead to dissatisfaction, anger and fluctuating emotions; finally, after the injury, they reinforce the entitled self-image, and the cycle starts again. According to the authors, the empirical data tentatively support this model.
 
+[kutatás] A 2016 meta-analysis by Rasmussen covers the link between entitlement and retaliatory reaction: based on 84 independent samples (N = 11,297), narcissism was positively related to provoked aggression (ρ = 0.25), more strongly in child and adolescent samples (ρ = 0.36), and where entitlement or vulnerable narcissism was measured (ρ = 0.29). This is about the reaction after a slight, not about origin; the meta-analysis examined narcissism, not Young's schema directly, and it is group-level data.
+
 [magyarázat] This model suggests that entitlement is not a comfortable privilege but can also be a source of suffering: unmet expectations bring constant frustration. This does not mean that the harm done to the people around can be neglected, only that the person affected loses out as well.
 
 ## Where it can come from {d}
@@ -37,9 +39,7 @@ This questionnaire cannot tell you what led to this in your own life. Several of
 
 [modell] According to the theory, the schema can be strengthened in two opposite environments. In one, the child was raised with too few limits: they got everything, a "no" was rare, and they did not learn to wait, to give and take, or to consider other people's needs. In that case the expectation feels natural. In the other, the child experienced deprivation, humiliation or lack of attention, and the entitlement is compensation: "now I'm owed what I didn't get." A third possibility is that the environment gave the child privileges or a special role (the "wonder child", the "pride of the family"), and achievement or being special became the value.
 
-[kutatás] A 2016 meta-analysis based on 84 independent samples (N = 11,297) compared narcissism with provoked aggression. The association was positive (ρ = 0.25), but it was stronger in child and adolescent samples (ρ = 0.36), and where entitlement or vulnerable narcissism was measured (ρ = 0.29). This suggests that entitlement and an irritable, retaliatory response to a perceived slight can go together.
-
-[magyarázat] The meta-analysis examined narcissism, not Young's entitlement schema directly; the two overlap but are not identical. The data are at group level and do not tell you why the pattern develops in a particular person.
+[magyarázat] The Rasmussen meta-analysis (see How it works) is not about origin but about what happens after a slight; research offers no single certain answer to the question of origin.
 
 ## Unmet needs and inner conflict
 
@@ -55,7 +55,7 @@ The inner conflict is that demanding gives you temporary strength, while relatio
 
 ## What impatience looks like in the body
 
-A limit or a delay triggers a bodily reaction: a racing heart, a clenched jaw, heat in the face, a rising voice. The tension comes suddenly, and it can also be slow to subside. Sleep problems and headaches are common if you keep turning grievances over for a long time.
+[magyarázat] A limit or a delay triggers a bodily reaction in many people: a racing heart, a clenched jaw, heat in the face, a rising voice. The tension comes suddenly, and it can also be slow to subside. Sleep problems or headaches may occur if you keep turning grievances over for a long time; these are not evidence of the schema, they can have many other causes, and we have no source for this.
 
 If the outbursts of anger are lasting, dangerous, or come at the expense of your relationships, it is worth talking to a professional.
 
@@ -117,6 +117,10 @@ The maintaining cycle: the demand is met or is followed by offense, which confir
 
 **Healthy self-confidence.** Someone who can stand up for themselves but listens to the other person and accepts a no does not live in this schema.
 
+**Position of power, privilege and culture.** If you work in a high position or start from a privileged background, the feeling of "I am owed" can also be built differently: the environment confirms it repeatedly, so it meets a limit less often. What the culture treats as natural also matters (for example, in a hierarchical setting rank can give a legitimate advantage). The difference lies in whether the advantage rests on an agreed rule, and whether attention to the other person remains. This is an editorial explanation, not a measurement result.
+
+**Grandiose and vulnerable narcissism.** In research, narcissism has two faces: the confident, superior (grandiose) and the sensitive, easily offended (vulnerable). Entitlement can be linked to both; according to Rasmussen's (2016) meta-analysis, the association with retaliatory reaction was stronger in studies measuring entitlement or vulnerable narcissism. This does not mean that entitlement and narcissism are the same.
+
 **Real disadvantage.** Someone who has been at a disadvantage for a long time can rightfully demand fairness; this is not a schema but a legitimate need.
 
 **Narcissistic personality disorder.** This is a clinical diagnosis that only a trained professional can make. The entitlement schema on its own is not the same thing.
@@ -157,7 +161,7 @@ Not every demand is a schema. Someone who has been wronged or taken advantage of
 
 ## What is behind the anger?
 
-The anger of entitlement is often a defense. The message "you're not owed this" touches a wound: the old fear that you are not important, not visible, or won't get what you need.
+[magyarázat] The anger of entitlement can also be a defense. The message "you're not owed this" may touch, in some people, the fear that you are not important, not visible, or won't get what you need.
 
 **Anger as the first reaction.** Rage is fast, and it covers a deeper feeling: pain, shame, helplessness.
 
@@ -169,6 +173,8 @@ The anger of entitlement is often a defense. The message "you're not owed this" 
 
 If your relationships keep getting stuck in the same place, if the anger causes outbursts, or if seeing other people's perspective takes great effort, it is worth turning to a professional. Schema therapy and other methods work on exactly this pattern, in a protected setting. Talking does not mean you are a bad person, but that the pattern can be changed.
 
+If your anger endangers someone else, or you are afraid you will hurt someone, do not stay alone with it: step out of the situation, call 116-123, in immediate danger 112, and look for a professional the same day or the next.
+
 ## How do the people around you notice it?
 
 Often it is not you but the people around you who notice entitlement first. The feedback rarely sounds like "you're entitled"; it is more like: "you always have to be agreed with", "you can't argue with you", "you never ask back".
@@ -179,9 +185,13 @@ Often it is not you but the people around you who notice entitlement first. The 
 
 **How can the people close to you help?** If they signal clearly but warmly ("I can't do this right now, but I'm happy to talk about it"), that is the cleanest feedback. Someone who holds limits consistently does the greatest service.
 
+## For parents
+
+If you see a pattern in your child that looks like entitlement (demanding, not tolerating a no), it may also belong to a developmental stage. Consistent, predictable limits, a loving tone, and letting the child experience small frustrations that you get through alongside them can help. What is needed is practice, not blame: the fault is not the child's, and it is not yours either. This is editorial advice, not a research result. If the child's anger is dangerous, or the family situation stays stuck for a long time, a child psychologist or family support service can help.
+
 ## Shame and vulnerability
 
-Behind entitlement there is often shame. The demand is a protective shield: if you look big and important, you can't feel the inferiority that lives deep down.
+[magyarázat] Behind entitlement there may be shame in some people. The demand is a protective shield: if you look big and important, you can't feel the inferiority that lives deep down.
 
 **How can you recognize it?** After the anger, an empty, awkward feeling often comes, or behind the offense the thought "I'm not enough" appears.
 

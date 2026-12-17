@@ -17,7 +17,9 @@ title: Distracting Self-Soother
 
 You get five statements, and you rate each from one to six, between the poles of "never" and "always". The interface gives the average of the five answers. The items capture the four usual routes of escape: eating, screens, excessive work, and the more general feeling of getting lost in something just so you don't have to stay with yourself. The fifth statement, about things you later regret, is deliberately broad: it doesn't say what kind of action is meant, so the score doesn't reveal that either.
 
-The sentences start from Young's list of modes, in a shortened version translated locally into Hungarian. The full 118-item version was analyzed by Lobbestael and colleagues in 2010 on the answers of 863 people. The reliability and validity figures obtained there do not apply to these five questions, and nobody has compared the Hungarian wording with the original item by item.
+The sentences start from Young's list of modes, in a shortened version translated locally into Hungarian. The original Schema Mode Inventory is the work of Young, Arntz and Atkinson (2007). The shortened, 118-item version was analyzed by Lobbestael and colleagues in 2010 on a sample of 863 people (non-patients, and patients with Axis I and II disorders). The reliability and validity figures obtained there do not apply to these five questions, and nobody has compared the Hungarian wording with the original item by item.
+
+The five items do not cover every channel. Shopping, substance use, sex or pornography, gaming and social media can be different habit patterns, and the score may not capture them. If you have such a channel in mind, the score may underestimate.
 
 What you can't read from the number: it doesn't tell you how large your habit is, how much time or money it takes, or whether it is an addiction or simply a bad habit. Alcohol use, eating disorders, substance use and gambling are separate areas that need professional assessment, and the platform has screening questionnaires for these (for example the AUDIT) available separately. By comparison, this scale looks at the underlying pattern, the diversion of an unpleasant feeling.
 
@@ -25,7 +27,7 @@ The score is not a verdict. With a high average your habits may still not be cau
 
 ## How it works {d}
 
-The cycle of escape is worth watching in slow motion. First comes the trigger moment: an unpleasant call, a rejection, boredom, loneliness, tiredness, a postponed task. Then comes the inner signal, which most people don't even name, they just notice a sudden discomfort. The thought is often this short: "Not now." Then the bodily wave appears: anxiety in the chest, tension in the shoulders, a restless hand. The action takes place in three steps: you reach for the phone, the fridge or the next email. The consequence is twofold: the tension drops for a short while, but in the longer run the matter you avoided is still there, and guilt or shame come along with it.
+[modell] The cycle of escape is worth watching in slow motion. First comes the trigger moment: an unpleasant call, a rejection, boredom, loneliness, tiredness, a postponed task. Then comes the inner signal, which most people don't even name, they just notice a sudden discomfort. The thought is often this short: "Not now." Then the bodily wave appears: anxiety in the chest, tension in the shoulders, a restless hand. The action takes place in three steps: you reach for the phone, the fridge or the next email. The consequence is twofold: the tension drops for a short while, but in the longer run the matter you avoided is still there, and guilt or shame come along with it.
 
 The vicious circle closes because relief teaches. The brain remembers: that worked. Next time you reach for the same thing faster, and the distraction slowly becomes an automatic stimulus that kicks in before you notice what is happening inside you.
 
@@ -77,7 +79,7 @@ Most of these sentences are ordinary and understandable. The trouble begins when
 
 Typical triggers are an empty evening, weekend solitude, an unresolved conflict, a task that is unfinished or seems threatening, a feeling of failure, loneliness, tiredness, and the moment when you finally stop and what you pushed aside during the day comes up. Transitions are especially risky: arriving home after work, the first quiet after putting the children to bed, the end of the weekend on Sunday evening.
 
-The mode model distinguishes three coping directions, and the Distracting Self-Soother can pass through all three.
+According to the mode model, the Distracting Self-Soother belongs to the avoidant coping modes. [modell] As an editorial analogy, the three coping directions of schema therapy (avoidance, surrender, overcompensation) can also be observed around the habit, but this part is not the text of the model, only an aid to reading.
 
 **Avoidance.** This is the core of the mode: you don't deal with the inner state, you divert yourself. The tension doesn't disappear then, it accumulates, and it returns later in a bigger wave.
 
@@ -85,7 +87,7 @@ The mode model distinguishes three coping directions, and the Distracting Self-S
 
 **Overcompensation.** On the other side is the person who tries to keep the habit in check with strict rules: a strict diet, a total screen ban, perfect self-discipline. When the rule breaks, the punitive voice appears, and the shame that comes down often leads to even more distraction.
 
-[kutatás] The review by Chawla and Ostafin discusses experiential avoidance, that is, the unwillingness to stay in contact with painful thoughts and feelings, and sees that it may play a role in various psychological difficulties. They add that the measurement and theoretical clarification of the concept are still incomplete. The 2010 meta-analysis by Aldao and colleagues, based on 241 effect sizes from 114 studies, found a large association between rumination and symptoms of psychological disorders, a moderate to large one for avoidance, problem solving and suppression, and a small to moderate one for reappraisal and acceptance.
+[kutatás] The review by Chawla and Ostafin discusses experiential avoidance, that is, the lack of willingness to stay in contact with painful thoughts and feelings, and sees that it may play a role in several kinds of psychological difficulty. They add that the measurement and theoretical clarification of the concept are still incomplete. The 2010 meta-analysis by Aldao and colleagues, based on 241 effect sizes from 114 studies, found a large effect size between rumination and symptoms of psychological disorders, medium to large for avoidance, problem solving and suppression, and small to medium for reappraisal and acceptance. The abstract does not detail the direction of the relationship, so we give only the magnitude: we do not claim that every strategy listed is harmful.
 
 [magyarázat] Distraction is therefore short-term regulation, but over the longer run it keeps you away from understanding the unpleasant feeling and from a real solution. This is not a prohibition, but a reason to try another path from time to time.
 
@@ -114,6 +116,8 @@ The mode model distinguishes three coping directions, and the Distracting Self-S
 **Detached Protector.** In the Detached Protector the point is emotional shutdown, emptiness, distance. In the Distracting Self-Soother the feeling is there, you just don't want to stay with it, and you push it down with an external activity. The two can be present at once: one switches you off, the other fills the void.
 
 **Impulsive Child.** The Impulsive Child seeks immediate gratification, because it wants something now. The self-soother acts not out of desire but to get away from pain. The same action (for example eating) can be driven by desire or can be an escape.
+
+**Deliberate, temporary distraction.** Not all distraction is escape. When the emotion is very strong (for example acute grief, panic-like tension), a short, deliberate diversion of attention (a walk, music, a short task) can be a temporary, valid regulation strategy after which you return to the feeling. The difference is the intention, the duration and whether you return. This is an editorial consideration, not the result of a particular study: we cannot name a source for it.
 
 **Rest and leisure.** If afterward you get up refreshed and calm, and can stop freely, that is relaxation. If afterward you are exhausted, guilty, and couldn't stop, it is already distraction.
 
@@ -239,7 +243,15 @@ In three columns, write ideas: what soothes your body (a shower, a walk, warm te
 
 *Be careful:* the list is not a punishment. If the usual thing ends up winning once, you can start again the next evening.
 
-### 4. Saying the other side
+### 4. What should happen in place of the distraction?
+
+*Goal:* finding a response to the real need in place of the distraction. *Time:* two weeks.
+
+When you notice the urge, ask: what do I need right now? If the answer is calming, your body can be helped by stretching or slow breathing (inhale for four, exhale for six seconds, one or two minutes); if connection, by a message or a call. In the calm, gentle voice of the Healthy and the Wise Adult modes (smi.healthy, smi.wise) tell yourself: "This is hard right now, and I have other options too."
+
+*Careful:* slow breathing can cause anxiety or dizziness in some people; if so, stop. In a panic attack, strong anxiety or withdrawal symptoms during substance use, this exercise is not the solution: seek a doctor, in urgent cases call 112.
+
+### 5. Saying the other side
 
 *Goal:* to ease secrecy and shame. *Time:* one sentence a week, for four weeks.
 
@@ -249,7 +261,7 @@ Choose a person you trust, and tell them in one sentence what you tend to do whe
 
 ## References and limits {d}
 
-[kutatás] The chapter relies on twelve sources. The origin of the mode questionnaire comes from the 2010 study by Lobbestael and colleagues. The link between distraction and emotion regulation is illuminated by the analyses of Prefit et al. (2019), Borm et al. (2025) and Shahidin et al. (2022), the relation between substance use and emotional pain by Khantzian (1997), and drinking motives by Bresin and Mekawi (2021). According to the meta-analysis by Bresin and Mekawi, summing up 229 studies (130,705 participants), coping and enhancement motives both predicted drinking-related problems most strongly, but only enhancement predicted the amount of drinking. On the prevalence of work addiction see Andersen et al. (2023), on avoidance Chawla and Ostafin (2007), and on emotion regulation strategies the meta-analysis by Aldao et al. (2010). The 2026 study by Yakın and colleagues analyzed the modes of patients with borderline personality disorder, and among avoidant coping modes it also examined the Distracting Self-Soother.
+[kutatás] The chapter relies on twelve sources. The analysis of the shortened, 118-item mode questionnaire comes from the 2010 study by Lobbestael and colleagues; the original Schema Mode Inventory is the work of Young, Arntz and Atkinson (2007). The link between distraction and emotion regulation is illuminated by the analyses of Prefit et al. (2019), Borm et al. (2025) and Shahidin et al. (2022), the relation between substance use and emotional pain by Khantzian (1997), and drinking motives by Bresin and Mekawi (2021). According to the meta-analysis by Bresin and Mekawi, summing up 229 studies (130,705 participants), coping and enhancement motives both predicted drinking-related problems most strongly, but only enhancement predicted the amount of drinking. On the prevalence of work addiction see Andersen et al. (2023), on avoidance Chawla and Ostafin (2007), and on emotion regulation strategies the meta-analysis by Aldao et al. (2010). The 2026 study by Yakın and colleagues analyzed the modes of patients with borderline personality disorder, and among avoidant coping modes it also examined the Distracting Self-Soother.
 
 [kutatás] In the 2014 study by Bowen and colleagues, 286 people who had already completed treatment for a substance use disorder were divided into three aftercare groups. Mindfulness-based relapse prevention and cognitive behavioral relapse prevention carried a lower relapse risk than treatment as usual; after twelve months the mindfulness group reported fewer days of use and heavy drinking. We mention this because it shows that substance use difficulties have professional treatment, and that there is support after treatment too.
 

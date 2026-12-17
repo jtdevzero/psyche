@@ -17,17 +17,21 @@ title: Alkoholkonsum (AUDIT-Gesamtwert)
 
 Die zehn Items kreisen um drei Themen: Häufigkeit und Menge des Konsums, Anzeichen von Kontrollverlust und die Folgen des Trinkens, zum Beispiel Schuldgefühle, Erinnerungslücken, Verletzungen oder die Sorge anderer. Die meisten Antworten bringen 0–4 Punkte, bei den letzten beiden Fragen 0, 2 oder 4.
 
-Der AUDIT wurde in einer Zusammenarbeit der WHO mit mehreren Ländern entwickelt. Nach Saunders und Mitarbeitenden wurden die Fragen anhand der Daten von 1888 Menschen ausgewählt, die in Hausarztpraxen erschienen waren; von denen, bei denen schädlicher oder riskanter Alkoholkonsum festgestellt wurde, hatten 92 % 8 oder mehr Punkte, und von den Konsumenten ohne Risiko hatten 94 % weniger als 8. Nach dem Überblick von Reinert und Allen funktioniert der Fragebogen gut für das Screening, aber um riskantes Trinken und bei Frauen schädlichen Konsum zu erkennen, sollte die ursprünglich vorgeschlagene Grenze von 8 Punkten niedriger angesetzt werden.
+Der AUDIT wurde in einer Zusammenarbeit der WHO mit mehreren Ländern entwickelt. Nach Saunders und Mitarbeitenden wurden die Fragen aus einem 150 Punkte umfassenden Erhebungsbogen ausgewählt, der 1888 Personen in der Primärversorgung vorgelegt wurde; von denen mit riskantem oder schädlichem Konsum hatten 92 % einen Wert von 8 oder mehr, von denen mit unproblematischem Konsum 94 % weniger als 8. Nach dem Überblick von Reinert und Allen eignet sich der Fragebogen gut zum Screening, aber der ursprünglich empfohlene Grenzwert von 8 müsste für die Erkennung riskanten Trinkens und für die Identifikation von Abhängigkeit oder (bei Frauen) schädlichem Gebrauch gesenkt werden.
+
+Ein „Standardgetränk“ bedeutet in diesem Fragebogen etwa 10 Gramm reinen Alkohol: ungefähr 2,5 dl Bier, 1 dl Wein oder 3 cl Spirituosen. Ein großes Bier (5 dl) entspricht also etwa zwei Getränken. Wenn du aus Gläsern sehr unterschiedlicher Größe trinkst, lohnt es sich, mit dieser Umrechnung zu rechnen, sonst unterschätzt du die Menge leicht.
+
+Die zehn Fragen ergeben drei Teilskalen. Konsum (0–12) bildet ab, wie oft du trinkst, die übliche Menge und wie oft du sechs oder mehr Getränke bei einer Gelegenheit trinkst. Kontrollverlust (0–12) bildet die Schwierigkeit aufzuhören, wegen des Trinkens Unerledigtes und den morgendlichen „Muntermacher“ ab. Folgen (0–16) bilden Schuldgefühle, Erinnerungslücken, Verletzungen und die Sorge anderer ab. Lies sie zusammen mit der Summe: Dieselben 9 Punkte können viel Konsum ohne Folgen oder weniger Konsum mit vielen Schwierigkeiten bedeuten, und das erfordert unterschiedliche nächste Schritte.
 
 Der ungarische Text ist eine lokale Übersetzung, eine Validierung dafür habe ich nicht gefunden. Die im WHO-Handbuch veröffentlichten Bereiche (0–7, 8–15, 16–19, über 20) stehen hier nur mit diesem Vermerk. Der AUDIT diagnostiziert nicht: Das Wort „Abhängigkeit“ in den zusammenfassenden Beschriftungen deutet nur auf eine Möglichkeit hin, und die tatsächliche Feststellung trifft eine Fachperson im Interview.
 
 ## Wie es funktioniert {d}
 
-[modell] Alkoholkonsum bildet sich typischerweise allmählich aus. Zuerst steigt der Konsum oder wird häufiger, dann lockert sich die Kontrolle über die Gewohnheit, dann treten Folgen auf. Der Punktwert fasst diese Stufen zusammen, deshalb lohnt es sich nachzusehen, aus welchem Teil die meisten Punkte kommen.
+[modell] Bei vielen Menschen bildet sich der Alkoholkonsum allmählich aus: Das Trinken nimmt zu oder wird häufiger, die Kontrolle über die Gewohnheit lockert sich, und Folgen treten auf. Mehrere Verläufe sind möglich; bei manchen kommen die Folgen vor der Menge. Der Punktwert fasst diese Teile zusammen, deshalb lohnt es sich nachzusehen, aus welcher Teilskala die meisten Punkte kommen.
 
 Ein bekannter Kreislauf: Anspannung oder Müdigkeit, Trinken, vorübergehende Erleichterung, am nächsten Tag schlechterer Schlaf und schlechtere Stimmung, wieder Anspannung. Die Erleichterung lehrt die Gewohnheit, und die Folge gibt den Anlass für die nächste Runde.
 
-[kutatás] Nach der Experience-Sampling-Studie von Kashdan und Mitarbeitenden kann das genaue Unterscheiden von Emotionen ein Schutzfaktor gegen übermäßigen Konsum sein. Die Metaanalyse von Kotov und Mitarbeitenden untersuchte den Zusammenhang zwischen Persönlichkeitsmerkmalen und Störungen durch Substanzkonsum.
+[kutatás] In der Erlebnisstichproben-Studie von Kashdan und Mitarbeitenden mit 106 minderjährigen Gelegenheitstrinkern tranken Personen mit intensiven negativen Emotionen weniger, wenn sie ihre Emotionen besser benennen konnten. Das deutet darauf hin, dass die genaue Unterscheidung von Emotionen ein Schutzfaktor sein kann, aber die Stichprobe ist jung und nicht klinisch und lässt sich nicht einfach auf Erwachsene übertragen. Die Metaanalyse von Kotov und Mitarbeitenden untersuchte den Zusammenhang zwischen Persönlichkeitsmerkmalen und Substanzgebrauchsstörungen.
 
 [magyarázat] All das sind Zusammenhänge auf Gruppenebene. Daraus folgt nicht, dass emotionale Schwierigkeiten das Trinken verursachen oder umgekehrt.
 
@@ -92,6 +96,8 @@ Häufige Auslöser: Stress bei der Arbeit, gesellige Anlässe, Einsamkeit, Konfl
 Die im WHO-Handbuch veröffentlichten Bereiche lauten wie folgt; die ungarische Übersetzung ist nicht validiert, deshalb sind sie nur informative Leserahmen.
 
 **0–7: geringes Risiko.** Nach dem Fragebogen fällt dein Muster in die Zone mit geringem Risiko. Das heißt nicht, dass für alle dasselbe Maß sicher ist.
+
+[magyarázat] Die niedrige Zone ist in manchen Situationen keine „freie“ Zone: In der Schwangerschaft, bei bestimmten Medikamenten, vor dem Autofahren, im höheren Alter oder bei bestehender Erkrankung verlangt Alkohol eine andere Abwägung, und der Punktwert zeigt das nicht. Deine Hausärztin oder dein behandelnder Arzt kann dich persönlich beraten; dieses Kapitel ist ein allgemeiner Text und gibt keine Mengenempfehlung.
 
 **8–15: riskanter Konsum.** Es lohnt sich, deine Gewohnheiten zu überdenken, nachzusehen, in welchem Teilbereich du Punkte erhalten hast, und bei Bedarf mit deinem Hausarzt zu sprechen.
 

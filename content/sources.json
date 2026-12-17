@@ -913,6 +913,11 @@
         "pmid": "10707340",
         "doi": "10.1037//0022-3514.78.2.350",
         "journal": "J Pers Soc Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "fraley2003": {
@@ -926,6 +931,11 @@
         "pmid": "12760508",
         "doi": "10.1037/0012-1649.39.3.387",
         "journal": "Dev Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "fraley2011": {
@@ -939,6 +949,11 @@
         "pmid": "21707199",
         "doi": "10.1037/a0024150",
         "journal": "J Pers Soc Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "fraley2019": {
@@ -952,6 +967,11 @@
         "pmid": "29510301",
         "doi": "10.1016/j.copsyc.2018.02.008",
         "journal": "Curr Opin Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "mikulincer2012": {
@@ -978,6 +998,11 @@
         "pmid": "36201836",
         "doi": "10.1037/pspp0000437",
         "journal": "J Pers Soc Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "hadden2014": {
@@ -2517,6 +2542,11 @@
         "pmid": "20696854",
         "doi": "10.1177/0956797610379863",
         "journal": "Psychol Sci"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "preece2024": {
@@ -3314,7 +3344,12 @@
       "label": "Schönfeld és mtsai · Self-Efficacy as a Mechanism Linking Daily Stress to Mental Health in Students: A Three-Wave Cross-Lagged Study",
       "type": "Követéses vizsgálat (2160 egyetemista, 3 hullám)",
       "ref": "30235979",
-      "year": 2019
+      "year": 2019,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "maier2016": {
       "label": "Maier és Seligman · Learned helplessness at fifty: Insights from neuroscience",
@@ -3796,25 +3831,45 @@
       "label": "Rice és mtsai · The short form of the revised almost perfect scale",
       "type": "Mérőeszköz-vizsgálat (SAPS, 749 és 335 fő)",
       "ref": "24090303",
-      "year": 2014
+      "year": 2014,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "rice2024": {
       "label": "Rice és mtsai · The Even Shorter Almost Perfect Scale: Psychometric Evaluation and Cross-National Implications for Psychological Outcomes",
       "type": "Mérőeszköz-vizsgálat (1103 és 803 fő)",
       "ref": "38394446",
-      "year": 2024
+      "year": 2024,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "callaghan2024": {
       "label": "Callaghan és mtsai · The relationships between perfectionism and symptoms of depression, anxiety and obsessive-compulsive disorder in adults: a systematic review and meta-analysis",
       "type": "Metaanalízis (416 vizsgálat)",
       "ref": "37955236",
-      "year": 2024
+      "year": 2024,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "nakano2009": {
       "label": "Nakano · Perfectionism, self-efficacy, and depression: preliminary analysis of the Japanese version of the Almost Perfect Scale-Revised",
       "type": "Mérőeszköz-vizsgálat (japán egyetemisták)",
       "ref": "19708416",
-      "year": 2009
+      "year": 2009,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "clemente2024": {
       "label": "Clemente és mtsai · The relationship between self-reported interoception and anxiety: A systematic review and meta-analysis",
@@ -4387,13 +4442,23 @@
       "label": "Sanfey és mtsai · The neural basis of economic decision-making in the Ultimatum Game",
       "type": "Empirikus vizsgálat (fMRI)",
       "ref": "12805551",
-      "year": 2003
+      "year": 2003,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "paulus2015": {
       "label": "Paulus · Children's inequity aversion depends on culture: a cross-cultural comparison",
       "type": "Empirikus vizsgálat",
       "ref": "25626404",
-      "year": 2015
+      "year": 2015,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "judge2002": {
       "label": "Judge és mtsai · Personality and leadership: a qualitative and quantitative review",
@@ -4777,13 +4842,23 @@
       "label": "Rosen és mtsai · The international index of erectile function (IIEF): a multidimensional scale for assessment of erectile dysfunction",
       "type": "Mérőeszköz-fejlesztés",
       "ref": "9187685",
-      "year": 1997
+      "year": 1997,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "cappelleri1999": {
       "label": "Cappelleri és mtsai · Diagnostic evaluation of the erectile function domain of the International Index of Erectile Function",
       "type": "Mérőeszköz-vizsgálat (1151 férfi, 4 klinikai vizsgálat és 2 kontrollminta)",
       "ref": "10443736",
-      "year": 1999
+      "year": 1999,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "cappelleri2016": {
       "label": "Cappelleri és mtsai · Simplified Interpretation of the Erectile Function Domain of the International Index of Erectile Function",
@@ -5366,7 +5441,12 @@
       "label": "Saunders és mtsai · Development of the Alcohol Use Disorders Identification Test (AUDIT): WHO Collaborative Project on Early Detection of Persons with Harmful Alcohol Consumption--II",
       "type": "Kérdőív-fejlesztés",
       "ref": "8329970",
-      "year": 1993
+      "year": 1993,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "bush1998": {
       "label": "Bush és mtsai · The AUDIT alcohol consumption questions (AUDIT-C): an effective brief screening test for problem drinking. Ambulatory Care Quality Improvement Project (ACQUIP). Alcohol Use Disorders Identification Test",
@@ -5378,7 +5458,12 @@
       "label": "Reinert és Allen · The alcohol use disorders identification test: an update of research findings",
       "type": "Áttekintés",
       "ref": "17250609",
-      "year": 2007
+      "year": 2007,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "nadkarni2019": {
       "label": "Nadkarni és mtsai · Auditing the AUDIT: A systematic review of cut-off scores for the Alcohol Use Disorders Identification Test (AUDIT) in low- and middle-income countries",
@@ -5660,19 +5745,34 @@
       "label": "Scheier és mtsai · Distinguishing optimism from neuroticism (and trait anxiety, self-mastery, and self-esteem): a reevaluation of the Life Orientation Test",
       "type": "Mérőeszköz-vizsgálat",
       "ref": "7815302",
-      "year": 1994
+      "year": 1994,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "scheier2021": {
       "label": "Scheier és mtsai · Optimism versus pessimism as predictors of physical health: A comprehensive reanalysis of dispositional optimism research",
       "type": "Metaanalízis",
       "ref": "32969677",
-      "year": 2021
+      "year": 2021,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "kim2017": {
       "label": "Kim és mtsai · Optimism and Cause-Specific Mortality: A Prospective Cohort Study",
       "type": "Követéses kohorszvizsgálat",
       "ref": "27927621",
-      "year": 2017
+      "year": 2017,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "kwon2013": {
       "label": "Kwon és mtsai · The smartphone addiction scale: development and validation of a short version for adolescents",
@@ -6512,6 +6612,96 @@
       "claimCheck": {
         "on": "2026-12-17",
         "basis": "PubMed-absztrakt (a PDE5-gátlók és a nitrátok együttes adása súlyos értágulatot és vérnyomásesést okozhat, ezért tilos)",
+        "result": "alátámasztott"
+      }
+    },
+    "taylor2015": {
+      "label": "Taylor és mtsai · Changes in attachment representations during psychological therapy",
+      "type": "Szisztematikus áttekintés",
+      "ref": "24559454",
+      "year": 2015,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-17",
+        "pmid": "24559454",
+        "doi": "10.1080/10503307.2014.886791",
+        "journal": "Psychother Res"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
+    },
+    "yafi2016": {
+      "label": "Yafi és mtsai · Erectile dysfunction",
+      "type": "Áttekintés",
+      "ref": "27188339",
+      "year": 2016,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-17",
+        "pmid": "27188339",
+        "doi": "10.1038/nrdp.2016.3",
+        "journal": "Nat Rev Dis Primers"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
+    },
+    "carrillo2019": {
+      "label": "Carrillo és mtsai · Effects of the Best Possible Self intervention: A systematic review and meta-analysis",
+      "type": "Szisztematikus áttekintés és metaanalízis",
+      "ref": "31545815",
+      "year": 2019,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-17",
+        "pmid": "31545815",
+        "doi": "10.1371/journal.pone.0222386",
+        "journal": "PLoS One"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
+    },
+    "hewitt1991": {
+      "label": "Hewitt és Flett · Perfectionism in the self and social contexts: conceptualization, assessment, and association with psychopathology",
+      "type": "Mérőeszköz- és személyiségvizsgálat",
+      "ref": "2027080",
+      "year": 1991,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-17",
+        "pmid": "2027080",
+        "doi": "10.1037//0022-3514.60.3.456",
+        "journal": "J Pers Soc Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
+    },
+    "colquitt2001": {
+      "label": "Colquitt · On the dimensionality of organizational justice: a construct validation of a measure",
+      "type": "Mérőeszköz-vizsgálat",
+      "ref": "11419799",
+      "year": 2001,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-17",
+        "pmid": "11419799",
+        "doi": "10.1037/0021-9010.86.3.386",
+        "journal": "J Appl Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
       }
     }

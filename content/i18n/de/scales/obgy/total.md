@@ -21,15 +21,19 @@ Der Fragebogen ist eine Eigenentwicklung, entstanden für einen Selbsterkenntnis
 
 [kutatás] Eine Studie zu diesem Fragebogen habe ich nicht gefunden. Das Kapitel nutzt deshalb den allgemeinen theoretischen Hintergrund zum Verhältnis von Glauben und Handeln.
 
+Beispielaussagen zu den Bereichen: für sich einstehen („Wenn mir Unrecht geschieht, schlucke ich es lieber hinunter“, umgekehrt), Grenzen und Neinsagen, Initiative und Risiko, Umgang mit Fehlern und Misserfolg sowie Sichtbarkeit und Anerkennung (zum Beispiel, ob es unangenehm ist, wenn die Aufmerksamkeit auf dich gerichtet ist). Der Bereichsmittelwert zeigt, in welchen Situationen dein Verhalten am wenigsten sichtbar wird; es lohnt sich, mit dem niedrigsten Bereich zu beginnen und das Ergebnis an deinen eigenen Situationen zu messen.
+
 Die Skala misst nicht den Selbstwert, die Angst oder deine Fähigkeiten, und sie zeigt nicht, warum du dich so verhältst. Denselben Wert kann jemand erhalten, der gern im Hintergrund bleibt, und jemand, der Angst hat vorzutreten.
 
 ## Wie es funktioniert {d}
 
 [modell] Nach Banduras Theorie hängt das, was du erreichen kannst, zum Teil davon ab, wie sehr du glaubst, es zu können. Der Glaube baut sich aus Erfahrung auf: aus erfolgreichen, auch kleinen Versuchen, aus dem Beispiel anderer, aus Ermutigung und daraus, wie du deine Körpersignale deutest. Wenn du etwas nicht tust, bekommt dein Glaube auch keinen Beleg, deshalb bestätigt die Vermeidung sich selbst.
 
-Praktisches Selbstvertrauen ist in diesem Rahmen Verhalten: ein ausgesprochener Satz, eine übernommene Aufgabe, eine gezogene Grenze. Die Bereiche wirken aufeinander: Wer einen Fehler für ein Urteil über seinen Wert hält, geht vorsichtiger Risiken ein; wer Lob schwer annehmen kann, kann weniger für sich einstehen.
+Praktisches Selbstvertrauen ist in diesem Rahmen Verhalten: ein ausgesprochener Satz, eine übernommene Aufgabe, eine gezogene Grenze.
 
-[kutatás] In einer Dreiwellenstudie mit 2160 chinesischen Studierenden (Schönfeld u. a.) vermittelte die allgemeine Selbstwirksamkeit den Zusammenhang zwischen alltäglichem Stress und seelischen Symptomen. Das wurde mit einer eigenen Selbstwirksamkeitsskala gemessen, nicht mit diesem Fragebogen.
+[modell] Die Bereiche können einander beeinflussen: Wer einen Fehler für ein Urteil über seinen Wert hält, geht möglicherweise vorsichtiger Risiken ein; wer Lob schwer annehmen kann, kann möglicherweise weniger für sich einstehen. Das ist eine theoretische Vorstellung; zu diesem selbst entwickelten, nicht validierten Fragebogen gibt es keine Daten darüber, wie die Bereiche zusammenhängen.
+
+[kutatás] In einer Dreiwellenstudie mit 2160 chinesischen Studierenden (Schönfeld u. a., 2019) zeigte die allgemeine Selbstwirksamkeit eine vermittelnde Rolle zwischen alltäglichem Stress und seelischen Symptomen sowie Wohlbefinden. Das wurde mit einer eigenen Selbstwirksamkeitsskala gemessen, nicht mit diesem Fragebogen. Das Kapitel stützt Banduras Selbstwirksamkeitstheorie auf die Arbeit von 1977; die Beschreibung des Fragebogens verweist auch auf sein Buch von 1997.
 
 ## Woher es kommen kann {d}
 

@@ -69,6 +69,8 @@ Maintaining cycle: you notice the inequality, you speak up, others take offence,
 
 **Family.** Sibling inequality, inheritance and caregiving tasks are the terrain of emotional fairness.
 
+**Privilege and disadvantage.** [magyarázat] Injustice is not always personal: it can be institutional, material or rooted in social background. For someone who lives through this, "grievance proneness" is not an accurate description, because the grievance may be real. For someone who starts from an advantage, it is often less visible that an equal rule does not mean equal opportunity. The three-item scale cannot show this.
+
 **Work.** Pay, grading, promotions: here the responsibility of decision-makers is greatest, but colleagues' observations count too.
 
 ## Strengths and blind spots
@@ -81,7 +83,11 @@ Maintaining cycle: you notice the inequality, you speak up, others take offence,
 
 **Teamwork (via.teamwork).** Teamwork ties you to your own group, whereas fairness also applies to strangers.
 
-**Honesty (via.honesty).** Someone who always tells the truth may still treat people with unspoken exceptions; the two strengths are not identical.
+**Honesty (via.honesty).** Honesty asks whether you tell the truth; fairness asks whether you treat people equally and equitably. Someone who always tells the truth may still do some people a favour and others not: the two strengths are not identical.
+
+**Equality, equity, need.** Three different principles that mean different things in the phrase "the same standard". The equality principle gives everyone the same amount. The equity principle divides in proportion to contribution (whoever did more gets more). The need principle gives more where the lack is greater. In the same situation the three can give different divisions, and none of them is "the" fair one: the question is which one you choose, and whether you tell the other person. This is an editorial classification.
+
+**Distributive, procedural and interpersonal justice.** [kutatás] In research on organisational justice, Colquitt (2001) demonstrated four distinct dimensions in two workplace studies: distributive, procedural, interpersonal and informational justice. Distributive is who gets what; procedural is how the decision was made; interpersonal is how you were treated during the decision; informational is whether you received an explanation. This three-item scale is close mainly to the first.
 
 **Grievance proneness.** If the experience of injustice lastingly breeds bitterness and a desire for revenge, that is not a strength but pain, which is worth working on.
 

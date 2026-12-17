@@ -17,7 +17,9 @@ title: Ablenkender Selbstberuhiger
 
 Du bekommst fünf Aussagen und bewertest jede von eins bis sechs, zwischen den Polen „nie“ und „immer“. Die Oberfläche gibt den Durchschnitt der fünf Antworten an. Die Items greifen die vier gewohnten Fluchtwege auf: das Essen, den Bildschirm, übermäßige Arbeit und das allgemeinere Gefühl, in etwas zu versinken, nur um nicht mit dir allein zu bleiben. Die fünfte Aussage, die von Dingen handelt, die du später bereust, ist absichtlich weit gefasst: Sie sagt nicht, um welche Handlung es geht, daher verrät es auch der Wert nicht.
 
-Die Sätze gehen von Youngs Modusliste aus, in einer vor Ort ins Ungarische übersetzten Kurzfassung. Die vollständige Fassung mit 118 Items analysierten Lobbestael und Kollegen 2010 anhand der Antworten von 863 Personen. Die dort gewonnenen Reliabilitäts- und Validitätskennwerte gelten für die fünf Fragen nicht, und die ungarische Formulierung hat niemand Item für Item mit dem Original verglichen.
+Die Sätze gehen von Youngs Modusliste aus, in einer verkürzten, vor Ort ins Ungarische übersetzten Fassung. Das ursprüngliche Schema Mode Inventory stammt von Young, Arntz und Atkinson (2007). Die verkürzte Fassung mit 118 Items analysierten Lobbestael und Mitarbeitende 2010 an einer Stichprobe von 863 Personen (Nicht-Patienten sowie Patienten mit Störungen der Achse I und II). Die dort gewonnenen Reliabilitäts- und Validitätswerte gelten für diese fünf Fragen nicht, und die ungarische Formulierung hat niemand Item für Item mit dem Original verglichen.
+
+Die fünf Aussagen decken nicht jeden Kanal ab. Einkaufen, Substanzgebrauch, Sex oder Pornografie, Spielen und soziale Medien können andere Gewohnheitsmuster sein, und der Wert erfasst sie nicht unbedingt. Wenn du an einen solchen Kanal denkst, kann der Wert unterschätzen.
 
 Was sich aus der Zahl nicht ablesen lässt: Du erfährst daraus nicht, wie groß deine Gewohnheit ist, wie viel Zeit oder Geld sie kostet und ob es sich um eine Sucht oder eine einfache schlechte Gewohnheit handelt. Alkoholkonsum, Essstörungen, Substanzgebrauch und Spielsucht sind eigene Bereiche, die eine fachliche Abklärung brauchen, und die Plattform bietet dafür Screening-Fragebögen (zum Beispiel den AUDIT) gesondert an. Diese Skala dagegen betrachtet das zugrunde liegende Muster, das Ablenken eines unangenehmen Gefühls.
 
@@ -25,7 +27,7 @@ Der Wert ist kein Urteil. Auch bei einem hohen Durchschnitt kann es sein, dass d
 
 ## Wie es funktioniert {d}
 
-Der Kreislauf der Flucht lässt sich gut in Zeitlupe betrachten. Zuerst kommt der auslösende Moment: ein unangenehmer Anruf, eine Ablehnung, Langeweile, Einsamkeit, Müdigkeit, eine aufgeschobene Aufgabe. Darauf folgt das innere Signal, das die meisten nicht einmal benennen, sie nehmen nur plötzlich ein Unbehagen wahr. Der Gedanke ist oft nur so kurz: „Jetzt nicht.“ Dann erscheint die körperliche Welle: Angst in der Brust, Spannung in den Schultern, eine unruhige Hand. Die Handlung läuft in drei Schritten ab: Du greifst zum Handy, zum Kühlschrank oder zur nächsten E-Mail. Die Folge ist doppelt: Kurz sinkt die Anspannung, auf längere Sicht bleibt aber die Sache, der du ausgewichen bist, und dazu kommen Schuld oder Scham.
+[modell] Der Kreislauf der Flucht lässt sich gut in Zeitlupe betrachten. Zuerst kommt der auslösende Moment: ein unangenehmer Anruf, eine Ablehnung, Langeweile, Einsamkeit, Müdigkeit, eine aufgeschobene Aufgabe. Darauf folgt das innere Signal, das die meisten nicht einmal benennen, sie nehmen nur plötzlich ein Unbehagen wahr. Der Gedanke ist oft nur so kurz: „Jetzt nicht.“ Dann erscheint die körperliche Welle: Angst in der Brust, Spannung in den Schultern, eine unruhige Hand. Die Handlung läuft in drei Schritten ab: Du greifst zum Handy, zum Kühlschrank oder zur nächsten E-Mail. Die Folge ist doppelt: Kurz sinkt die Anspannung, auf längere Sicht bleibt aber die Sache, der du ausgewichen bist, und dazu kommen Schuld oder Scham.
 
 Der Teufelskreis schließt sich dadurch, dass die Erleichterung lehrt. Das Gehirn merkt sich: Das hat funktioniert. Beim nächsten Mal greifst du schneller zum Gleichen, und die Ablenkung wird langsam zum automatischen Reiz, der einsetzt, bevor du bemerkst, was in dir geschieht.
 
@@ -77,7 +79,7 @@ Die meisten dieser Sätze sind alltäglich und verständlich. Das Problem beginn
 
 Typische Auslöser sind ein leerer Abend, das Alleinsein am Wochenende, ein ungelöster Konflikt, eine unabgeschlossene oder bedrohlich wirkende Aufgabe, ein Misserfolgserlebnis, Einsamkeit, Müdigkeit und der Moment, in dem du endlich anhältst und hochkommt, was du tagsüber beiseitegeschoben hast. Besonders riskant sind die Übergänge: die Ankunft zu Hause nach der Arbeit, die erste Stille nach dem Zubettbringen der Kinder, das Ende des Wochenendes am Sonntagabend.
 
-Das Modusmodell unterscheidet drei Bewältigungsrichtungen, und der Ablenkende Selbstberuhiger kann alle drei durchlaufen.
+Nach dem Modusmodell gehört der Ablenkende Selbstberuhiger zu den vermeidenden Bewältigungsmodi. [modell] Als redaktionelle Analogie lassen sich die drei Bewältigungsrichtungen der Schematherapie (Vermeidung, Unterwerfung, Überkompensation) auch rund um die Gewohnheit beobachten, aber dieser Teil ist nicht der Text des Modells, nur eine Lesehilfe.
 
 **Vermeidung.** Das ist der Kern des Modus: Du beschäftigst dich nicht mit dem inneren Zustand, sondern lenkst dich ab. Die Anspannung verschwindet dabei nicht, sondern häuft sich an und kommt später in einer größeren Welle zurück.
 
@@ -85,7 +87,7 @@ Das Modusmodell unterscheidet drei Bewältigungsrichtungen, und der Ablenkende S
 
 **Überkompensation.** Auf der anderen Seite steht, wer die Gewohnheit durch strenge Regeln in Schach halten will: strenge Diät, völliges Bildschirmverbot, perfekte Selbstdisziplin. Wenn die Regel bricht, meldet sich die strafende Stimme, und die niedergehende Scham führt oft zu noch größerer Ablenkung.
 
-[kutatás] Die Übersichtsarbeit von Chawla und Ostafin behandelt die Erlebensvermeidung, also die fehlende Bereitschaft, mit schmerzhaften Gedanken und Gefühlen in Kontakt zu bleiben, und sieht, dass sie bei verschiedenen psychischen Schwierigkeiten eine Rolle spielen kann. Sie fügen hinzu, dass die Messung und theoretische Klärung des Begriffs noch lückenhaft sind. Die Metaanalyse von Aldao und Kollegen von 2010 fand anhand von 241 Effektstärken aus 114 Studien einen großen Zusammenhang zwischen Grübeln und Symptomen psychischer Störungen, einen mittleren bis großen bei Vermeidung, Problemlösen und Unterdrückung, einen kleinen bis mittleren bei Neubewertung und Akzeptanz.
+[kutatás] Der Überblick von Chawla und Ostafin behandelt Erlebensvermeidung, also die fehlende Bereitschaft, mit schmerzhaften Gedanken und Gefühlen in Kontakt zu bleiben, und sieht, dass sie bei mehreren Arten psychischer Schwierigkeiten eine Rolle spielen kann. Sie fügen hinzu, dass die Messung und theoretische Klärung des Konzepts noch unvollständig sind. Die Metaanalyse von Aldao und Mitarbeitenden von 2010 fand anhand von 241 Effektstärken aus 114 Studien eine große Effektstärke zwischen Grübeln und Symptomen psychischer Störungen, mittlere bis große bei Vermeidung, Problemlösen und Unterdrückung und kleine bis mittlere bei Neubewertung und Akzeptanz. Die Zusammenfassung nennt die Richtung des Zusammenhangs nicht, deshalb geben wir nur die Größe an: Wir behaupten nicht, dass jede genannte Strategie schädlich wäre.
 
 [magyarázat] Die Ablenkung ist also kurzfristige Regulation, hält aber auf längere Sicht vom Verstehen des unangenehmen Gefühls und von einer echten Lösung fern. Das ist kein Verbot, sondern ein Grund, ab und zu auch einen anderen Weg auszuprobieren.
 
@@ -114,6 +116,8 @@ Das Modusmodell unterscheidet drei Bewältigungsrichtungen, und der Ablenkende S
 **Distanzierter Beschützer.** Beim Distanzierten Beschützer geht es im Kern um emotionales Abschalten, Leere, Distanz. Beim Ablenkenden Selbstberuhiger ist das Gefühl da, du willst nur nicht bei ihm bleiben und drückst es mit einer äußeren Tätigkeit nieder. Beides kann gleichzeitig vorhanden sein: Der eine schaltet ab, der andere füllt die Lücke.
 
 **Impulsives Kind.** Das Impulsive Kind sucht sofortige Befriedigung, weil es jetzt etwas will. Der Selbstberuhiger handelt nicht aus Verlangen, sondern vor dem Schmerz. Dieselbe Handlung (zum Beispiel Essen) kann vom Verlangen getrieben sein und kann Flucht sein.
+
+**Bewusste, zeitweilige Ablenkung.** Nicht jede Ablenkung ist Flucht. Wenn das Gefühl sehr stark ist (zum Beispiel akute Trauer, panikartige Anspannung), kann eine kurze, bewusste Aufmerksamkeitsverlagerung (ein Spaziergang, Musik, eine kurze Aufgabe) eine vorübergehende, gültige Regulationsstrategie sein, nach der du zum Gefühl zurückkehrst. Der Unterschied liegt in der Absicht, der Dauer und darin, ob du zurückkehrst. Das ist eine redaktionelle Überlegung, kein Ergebnis einer bestimmten Studie: Eine Quelle dafür können wir nicht nennen.
 
 **Erholung und Freizeit.** Wenn du danach erfrischt und ruhig aufstehst und frei aufhören kannst, ist das Entspannung. Wenn du danach erschöpft und schuldbewusst bist und nicht aufhören konntest, ist es schon Ablenkung.
 
@@ -239,7 +243,15 @@ Schreib in drei Spalten Ideen auf: was deinen Körper beruhigt (Dusche, Spazierg
 
 *Pass auf:* Die Liste ist keine Strafe. Wenn einmal doch das Gewohnte das Ende war, kannst du am nächsten Abend neu beginnen.
 
-### 4. Die andere Seite aussprechen
+### 4. Was soll an die Stelle der Ablenkung treten?
+
+*Ziel:* anstelle der Ablenkung eine Antwort auf das eigentliche Bedürfnis finden. *Zeit:* zwei Wochen.
+
+Wenn du den Drang bemerkst, frage dich: Was brauche ich jetzt? Ist die Antwort Beruhigung, kann deinem Körper Dehnen oder langsames Atmen helfen (vier Sekunden ein, sechs Sekunden aus, ein bis zwei Minuten); ist es Verbindung, eine Nachricht oder ein Anruf. Sage dir in der ruhigen, sanften Stimme der Modi Gesunder und Weiser Erwachsener (smi.healthy, smi.wise): „Das ist gerade schwer, und ich habe auch andere Möglichkeiten.“
+
+*Achtung:* Langsames Atmen kann bei manchen Angst oder Schwindel auslösen; dann hör auf. Bei einer Panikattacke, starker Angst oder Entzugssymptomen beim Substanzgebrauch ist diese Übung nicht die Lösung: Such ärztliche Hilfe, in dringenden Fällen ruf die 112 an.
+
+### 5. Die andere Seite aussprechen
 
 *Ziel:* Heimlichkeit und Scham lindern. *Dauer:* ein Satz pro Woche, vier Wochen lang.
 
@@ -249,7 +261,7 @@ Wähle einen Menschen, dem du vertraust, und sag ihm in einem Satz, was du tust,
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Das Kapitel stützt sich auf zwölf Quellen. Den Ursprung des Modusfragebogens liefert die Untersuchung von Lobbestael und Kollegen von 2010. Den Zusammenhang von Ablenkung und Emotionsregulation beleuchten die Analysen von Prefit u. a. (2019), Borm u. a. (2025) und Shahidin u. a. (2022), das Verhältnis von Substanzgebrauch und emotionalem Schmerz Khantzian (1997), die Trinkmotive Bresin und Mekawi (2021). Nach der Metaanalyse von Bresin und Mekawi, die 229 Studien (130 705 Teilnehmende) zusammenfasst, sagten Bewältigungs- und Verstärkungsmotive beide trinkbezogene Probleme am stärksten voraus, die Trinkmenge dagegen nur die Verstärkungsmotive. Zur Häufigkeit der Arbeitssucht siehe Andersen u. a. (2023), zur Vermeidung Chawla und Ostafin (2007), zu Strategien der Emotionsregulation die Metaanalyse von Aldao u. a. (2010). Die Untersuchung von Yakın und Kollegen von 2026 analysierte die Modi von Patientinnen und Patienten mit Borderline-Persönlichkeitsstörung und untersuchte unter den vermeidenden Bewältigungsmodi auch den Ablenkenden Selbstberuhiger.
+[kutatás] Das Kapitel stützt sich auf zwölf Quellen. Die Analyse des verkürzten Modusfragebogens mit 118 Items liefert die Untersuchung von Lobbestael und Kollegen von 2010; das ursprüngliche Schema Mode Inventory stammt von Young, Arntz und Atkinson (2007). Den Zusammenhang von Ablenkung und Emotionsregulation beleuchten die Analysen von Prefit u. a. (2019), Borm u. a. (2025) und Shahidin u. a. (2022), das Verhältnis von Substanzgebrauch und emotionalem Schmerz Khantzian (1997), die Trinkmotive Bresin und Mekawi (2021). Nach der Metaanalyse von Bresin und Mekawi, die 229 Studien (130 705 Teilnehmende) zusammenfasst, sagten Bewältigungs- und Verstärkungsmotive beide trinkbezogene Probleme am stärksten voraus, die Trinkmenge dagegen nur die Verstärkungsmotive. Zur Häufigkeit der Arbeitssucht siehe Andersen u. a. (2023), zur Vermeidung Chawla und Ostafin (2007), zu Strategien der Emotionsregulation die Metaanalyse von Aldao u. a. (2010). Die Untersuchung von Yakın und Kollegen von 2026 analysierte die Modi von Patientinnen und Patienten mit Borderline-Persönlichkeitsstörung und untersuchte unter den vermeidenden Bewältigungsmodi auch den Ablenkenden Selbstberuhiger.
 
 [kutatás] In der Untersuchung von Bowen und Kollegen von 2014 wurden 286 Personen, die bereits eine Behandlung wegen einer Substanzgebrauchsstörung abgeschlossen hatten, in drei Nachsorgegruppen eingeteilt. Die achtsamkeitsbasierte Rückfallprävention und die kognitiv-verhaltenstherapeutische Rückfallprävention gingen mit einem geringeren Rückfallrisiko einher als die übliche Versorgung; nach zwölf Monaten berichtete die Achtsamkeitsgruppe weniger Konsumtage und weniger Tage mit starkem Trinken. Wir erwähnen das, weil daraus hervorgeht: Für Schwierigkeiten mit Substanzgebrauch gibt es eine fachliche Behandlung, und auch nach der Behandlung gibt es Unterstützung.
 

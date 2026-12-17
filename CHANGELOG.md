@@ -197,6 +197,17 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - **Fordítások:** a módosított fejezetek en/de változatának blokk-szerkezete igazítva (42 új blokk gépi fordítással mindkét nyelven); a szövegében módosított, de szerkezetében azonos bekezdések fordítása elavult, lásd a PR-leírást.
 - **Nem változott:** pontozás, kérdőívfájlok, mentésformátum.
 
+## 10.68 – Lektori javítások (12. csomag)
+
+- 9 fejezet átdolgozva a lektori jelentés alapján: audit.total, ecr.anx, iief.IS, lotr.total, obgy.total, saps.S, smi.soother, via.fairness, ysq.et.
+- A sávok a kódban lévő határokhoz igazítva (iief.IS 5 sáv, ecr.anx 5 sáv, saps.S 2 határ és 4 profil, via.fairness csak összeg); a pontozás nem változott.
+- smi.soother: a 118 tételes változat a rövid SMI (Lobbestael és mtsai, 2010), az eredeti Young, Arntz és Atkinson 2007; javítva.
+- content/sources.json: 5 új forrás (taylor2015, yafi2016, carrillo2019, hewitt1991, colquitt2001), 25 `claimCheck` bejegyzés PubMed-absztraktból.
+- content/eroforras.mjs: csak a LOT-R bevezető szövege (a 14/19 határ „helyi megegyezés”); pontozás érintetlen.
+- Új szakaszok és bővítések: ecr.anx „Merre lehet elmozdulni?”, saps.S „Perfekcionizmus és lelki nehézségek”, ysq.et „Szülőként”, lotr.total 5. gyakorlat, smi.soother 4. gyakorlat; segítségkérési keretek (116-123, 112) a kényes témáknál.
+- en/de fordítások: a szerkezet igazítva (264/264 fejezet), az új bekezdések gépi fordítással; az egyes bekezdéseken belüli kisebb magyar módosítások (nevek, finomított mondatok) az en/de szövegben még nem szerepelnek.
+- Mért: szint-minimum 264/264, közös szöveg az oldalon 7,7%, a fejezetek közös szöveg aránya mind 10% alatt.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

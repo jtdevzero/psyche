@@ -17,15 +17,19 @@ title: Zufriedenheit mit dem Geschlechtsverkehr
 
 Drei Aussagen: die Zahl der Versuche (0 = nicht versucht, 5 = elf oder mehr Gelegenheiten), die Häufigkeit befriedigender Gelegenheiten und das Maß des Genusses (0 = es gab keinen Geschlechtsverkehr, 5 = ich habe ihn außerordentlich genossen). Geschlechtsverkehr bezieht sich hier auf ein Zusammensein mit Eindringen. Andere Formen der Nähe, zum Beispiel Streicheln, Oralverkehr oder Befriedigung mit der Hand, kommen in den Fragen nicht vor, ihr Erleben ist deshalb auch in der Zahl nicht sichtbar.
 
-Was die Skala nicht wissen kann: warum es wenige oder viele Gelegenheiten gab, wie der Beziehungshintergrund war und was du für befriedigend hältst. Wer im letzten Monat mit niemandem zusammen war, bekommt eine niedrige Summe, die nicht von Unzufriedenheit, sondern von fehlenden Gelegenheiten spricht. Cappelleri u. a. (1999) verglichen den EF-Wert mit der Aussage zur Zufriedenheit beim Geschlechtsverkehr, als sie die Schweregrade der ED festlegten; das zeigt, dass Zufriedenheit ein eigenständiger Maßstab ist, nicht nur ein Spiegel der Funktion.
+Für wen ist sie gedacht? Der IIEF ist ein Fragebogen für Männer, entwickelt zur Untersuchung der erektilen Dysfunktion (ED) und zur Verlaufskontrolle ihrer Behandlung (Rosen und Mitarbeitende, 1997). Deshalb fragen seine Aussagen nach penetrativem Geschlechtsverkehr im Beziehungskontext. Wenn du nicht als Mann lebst, wenn dein sexuelles Erleben nicht penetrativ ist oder du derzeit keinen Partner hast, sieht der Fragebogen dein Leben nur durch einen engen Rahmen: Dann zeigt der Wert die Diskrepanz zwischen den Fragen und deiner Situation, nicht Unzufriedenheit. Das ist kein Mangel an dir.
 
-Die drei Bereiche, die die Oberfläche verwendet, sind eine lokale Vereinbarung. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, und eine Gleichwertigkeit mit dem offiziellen Instrument behaupte ich nicht.
+Was die Skala nicht wissen kann: warum es wenige oder viele Gelegenheiten gab, wie der Beziehungshintergrund war und was du als befriedigend empfindest. Wer im letzten Monat mit niemandem zusammen war, erhält eine niedrige Summe, die auf fehlende Gelegenheiten hinweist, nicht auf Unzufriedenheit. Cappelleri und Mitarbeitende (1999) bildeten die Schweregrade der ED, indem sie den EF-Wert mit der Aussage zur Befriedigung beim Geschlechtsverkehr verglichen. Das zeigt, dass Zufriedenheit und erektile Funktion zusammenhängen; daraus folgt nicht, dass Zufriedenheit ein eigenständiges Maß wäre.
+
+Der Wert 0 bedeutet bei jeder Aussage etwas anderes. Bei der ersten (Versuche) heißt 0, dass du es nicht versucht hast. Bei den beiden anderen heißt 0, dass es keinen Geschlechtsverkehr gab, zu dem du dich äußern könntest, also keine Information über Zufriedenheit vorliegt. Sind alle drei Aussagen 0, erfasst der Fragebogen fehlende Gelegenheiten, nicht Unzufriedenheit.
+
+Die Plattform ordnet die Summe fünf Bändern zu und zieht die Grenzen bei 20, 40, 60 und 80 Prozent des möglichen Maximums (15), also 0–2, 3–5, 6–8, 9–11 und 12–15 Punkte (sehr niedrig, niedrig, mittel, gut, hoch). Das ist eine lokale Konvention, kein veröffentlichter Grenzwert. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, und eine Identität mit dem offiziellen Instrument behaupte ich nicht. Für ein breiteres Verständnis sexueller Gesundheit kann der Begriffsrahmen der WHO Orientierung bieten.
 
 ## Wie es funktioniert {d}
 
 [modell] Zufriedenheit ist nicht bloß das Ergebnis der körperlichen Funktion. Sie wird davon beeinflusst, was du erwartet hast, womit du es vergleichst, wie anwesend du warst, wie sicher du dich gefühlt hast und ob auch der andere Nähe empfunden hat. Eine technisch problemlose Gelegenheit kann leer sein, eine unsichere dagegen warm und befriedigend.
 
-Ein häufiger Kreislauf: Wenn das Zusammensein zur Pflicht oder zum Beweis wird, übernimmt die Aufmerksamkeit für das Genügen den Platz der Freude. Dann kann sich auch das Zählen einschalten: „wie oft, wie lange, war es gut“. Davon wird weder das Erleben besser noch die Beziehung stärker.
+[modell] Ein häufiger Kreislauf: Wenn das Zusammensein zur Pflicht oder zum Beweis wird, übernimmt die Aufmerksamkeit für das Genügen den Platz der Freude. Dann kann sich auch das Zählen einschalten: „wie oft, wie lange, war es gut“. Davon wird weder das Erleben besser noch die Beziehung stärker.
 
 [kutatás] Rosen und Kollegen (1997) beschrieben die Zufriedenheit mit dem Geschlechtsverkehr als einen der fünf mit einer Hauptkomponentenanalyse nachgewiesenen Faktoren des IIEF, neben Erektionsfunktion, Orgasmusfunktion, Verlangen und allgemeiner Zufriedenheit. Laut der Veröffentlichung waren alle fünf Bereiche in der auf das Medikament ansprechenden Gruppe empfindlich für behandlungsbedingte Veränderungen, bei den Nichtansprechenden nicht.
 
@@ -36,6 +40,10 @@ Ein häufiger Kreislauf: Wenn das Zusammensein zur Pflicht oder zum Beweis wird,
 Die Skala sagt nicht, warum dein Wert niedrig oder hoch ist. Mehrere Möglichkeiten lohnt es sich abzuwägen.
 
 [modell] Die körperliche Funktion: Wenn die Erektion oder der Orgasmus unsicher ist, kann auch die Zufriedenheit sinken. Das ist nicht zwangsläufig, denn viele finden auch in anderen Formen Freude.
+
+[kutatás] Die erektile Dysfunktion ist ein mehrdimensionales Phänomen: Körperliche, partnerschaftliche und psychische Faktoren können alle eine Rolle spielen, und sie hängt stark mit dem metabolischen Syndrom und Herz-Kreislauf-Erkrankungen zusammen (Yafi und Mitarbeitende, 2016). Auch Medikamentennebenwirkungen, Schlaf, Alkohol oder hormonelle Veränderungen können die Funktion beeinflussen; sie lassen sich ärztlich abklären.
+
+[magyarázat] Wenn die Veränderung anhält, plötzlich auftritt oder mit anderen körperlichen Beschwerden (Druck auf der Brust, Müdigkeit, Durst) einhergeht, lohnt sich eine Abklärung bei der Hausärztin oder beim Urologen. Der Fragebogen weiß darüber nichts.
 
 [modell] Das Beziehungsklima: Vertrauen, Kommunikation, ungelöste Kränkung oder wie sehr wir uns trauen zu bitten und nein zu sagen. Dieselbe körperliche Funktion ergibt in anderer Stimmung ein ganz anderes Erleben.
 
@@ -55,7 +63,7 @@ Im Hintergrund stehen oft das Bedürfnis nach Verbindung, emotionaler Sicherheit
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
-Die Zufriedenheit mindern Hast, Müdigkeit, ein ungelöster Streit, anhaltende Anspannung, Erwartungen und seltener werdende Gelegenheiten. Aufrechterhalten wird es durch Schweigen, unausgesprochene Erwartung, Vergleiche und dadurch, dass das „so ist es eben“ statt Beruhigung zur Resignation wird. Wenn die niedrige Zufriedenheit zu weniger Gelegenheiten führt, kann das Routine und Vertrauen noch weiter verringern.
+[modell] Die Zufriedenheit mindern Hast, Müdigkeit, ein ungelöster Streit, anhaltende Anspannung, Erwartungen und seltener werdende Gelegenheiten. Aufrechterhalten wird es durch Schweigen, unausgesprochene Erwartung, Vergleiche und dadurch, dass das „so ist es eben“ statt Beruhigung zur Resignation wird. Wenn die niedrige Zufriedenheit zu weniger Gelegenheiten führt, kann das Routine und Vertrauen noch weiter verringern.
 
 ## Lebensbereiche
 
@@ -81,11 +89,13 @@ Eine Stärke kann sein, dass dir die Qualität des Zusammenseins wichtig ist und
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-**0–5.** Wenige oder kaum befriedigende Gelegenheiten. Auch wenn es gar kein Zusammensein gab, informiert dieser Wert, bewertet aber nicht. Wenn es eines gab und du unzufrieden bist, lohnt es sich zu schauen, was gefehlt hat.
+Die Plattform verwendet fünf Bänder (bei 20, 40, 60 und 80 Prozent der möglichen 15 Punkte). Die Bänder sind lokale Einteilungen, keine veröffentlichten Werte.
 
-**6–10.** Ein gemischtes Erleben: Manche Gelegenheiten sind gut, andere weniger. Es kann helfen zu bemerken, was sie unterscheidet.
+**Sehr niedrig (0–2) und niedrig (3–5).** Wenige oder kaum befriedigende Gelegenheiten. Wenn es kein Zusammensein gab, informiert dieser Wert, ohne zu bewerten. Wenn es eines gab und du unzufrieden bist, lohnt sich der Blick darauf, was gefehlt hat. Sieh dir auch die drei Aussagen einzeln an: Eine niedrige Zahl kann aus der Seltenheit der Gelegenheiten oder aus einem schwachen Erleben kommen, und beides verlangt Unterschiedliches.
 
-**11–15.** Häufiges und befriedigendes Zusammensein. Das ist kein verpflichtendes Ziel; wenn du anders lebst, kann auch das ein erfülltes Leben sein. Die Bereiche sind lokale Einteilungen, keine veröffentlichten Werte.
+**Mittel (6–8).** Ein gemischtes Erleben: Manche Gelegenheiten sind gut, andere weniger. Es kann helfen zu bemerken, was sie unterscheidet.
+
+**Gut (9–11) und hoch (12–15).** Häufiges und befriedigendes Zusammensein. Das ist kein verpflichtendes Ziel; wenn du anders lebst, kann auch das ein erfülltes Leben sein.
 
 ## Fallbeispiele
 

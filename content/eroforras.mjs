@@ -42,7 +42,7 @@ makeTest({
     eyebrow:'Life Orientation Test – Revised · Michael F. Scheier & Charles S. Carver',
     title:'Mennyire <em style="color:#d4a017">várod a jót</em>',
     lead:'A LOT-R a diszpozicionális optimizmust méri: azt az általános várakozást, hogy a jövőben inkább jó dolgok történnek veled, mint rosszak. A kutatások szerint az optimizmus nem naivitás: aktívabb megküzdéssel és jobb egészséggel jár.',
-    intro:'<p><strong>Kitöltés:</strong> mennyire értesz egyet az alábbi állításokkal? A tíz állításból négy csak töltelék (a valódi kérdések elfedésére szolgál, nem számít bele), három fordított pontozású.</p><p>Összpontszám: 0–24. Gyakran használt tájékozódó sávok: 0–13 alacsony, 14–18 közepes, 19–24 magas.</p>'},
+    intro:'<p><strong>Kitöltés:</strong> mennyire értesz egyet az alábbi állításokkal? A tíz állításból négy csak töltelék (a valódi kérdések elfedésére szolgál, nem számít bele), három fordított pontozású.</p><p>Összpontszám: 0–24. Tájékozódó sávok (helyi megegyezés, nem publikált határértékek): 0–13 alacsony, 14–18 közepes, 19–24 magas.</p>'},
   sections:[{title:'10 állítás',desc:'',items:[
     {s:'O',t:'Bizonytalan időkben általában a legjobbra számítok.'},
     {s:'F',t:'Könnyen el tudok lazulni.'},

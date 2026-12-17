@@ -5,7 +5,7 @@ instrument: via
 tier: B
 status: mintafejezet
 review: nincs
-sources: [sanfey2003, paulus2015, positive]
+sources: [sanfey2003, paulus2015, positive, colquitt2001]
 related: [via.teamwork, via.leadership, via.honesty, via.kindness, via.forgiveness, bf.A]
 updated: 2026-12-15
 ---
@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A szülői értekezlet után két anya vitatkozik a folyosón, mert az egyik gyerek megint nem kapta meg ugyanazt a lehetőséget, mint a többi. Te nem vagy szülő a vitában, mégis te vagy az, aki félrehívja a tanárt, és szelíden megkérdezi: „Hogyan döntöttétek el, ki jön sorra?”
 
-[modell] Az igazságosság a VIA-ban erénycsoport és erősség is: olyan döntéseket hozol, ahol mindenkire ugyanaz a mérce vonatkozik, akkor is, ha az egyik fél közelebb áll hozzád. A helyi változatban három állítás ezt méri, mindegyikre egytől ötig válaszolsz, az összeg 3 és 15 között van, és a nagyobb szám azt jelenti, hogy a mérlegelés tudatosabban vezeti a döntéseidet.
+[modell] Az igazságosság a VIA-ban erénycsoport és erősség is: olyan döntéseket hozol, ahol mindenkire ugyanaz a mérce vonatkozik, akkor is, ha az egyik fél közelebb áll hozzád. A helyi változatban három állítás ezt méri, mindegyikre egytől ötig válaszolsz, az összeg 3 és 15 között van, és a nagyobb szám azt jelenti, hogy fontosabb elvként vallod az egyenlő elbánást.
 
 [magyarázat] Az összeg nem bizonyítja, hogy igazságos ember vagy, és nem is cáfolja. Csak azt tükrözi, hogyan látod magad ebben a három állításban, egy adott időszakban, a saját mércéiddel.
 
@@ -24,13 +24,13 @@ updated: 2026-12-15
 
 A három tétel: igyekszel mindenkivel igazságosan bánni, az egyenlő elbánás elv számodra, és, a magyar szövegben kicsit furcsán megfogalmazva, nem „tervezel elfogultan”. Ötfokú jellemzőségi válaszok összege adja az eredményt, fordított tétel nincs.
 
-A skála rövidített, helyi változat. A hivatalos VIA-IS egyezését nem állítom, ellenőrzött magyar validációt nem találtam. Arra nem kérdez rá, mikor indokolt eltérni az egyformaságtól a szükséglet miatt.
+A skála a felület VIA-72 kérdőívének része, amely saját, modellalapú tételkészlet, és nem a hivatalos VIA-IS tételeit használja. A VIA-IS-szel való egyezést nem állítjuk, ellenőrzött magyar validációt nem találtam. Arra nem kérdez rá, mikor indokolt eltérni az egyformaságtól a szükséglet miatt.
 
 Nem mutatja meg, hogy mások szerint igazságos vagy-e. Az önbevallás hajlamos a kedvezőbb kép felé, és az „elfogulatlanság” szándékát nem lehet a tényleges viselkedéssel összekeverni. Az igazságosság fogalma kultúránként és helyzetenként is eltérő lehet, ezt három állítás nem fedi le.
 
 ## Hogyan működik {d}
 
-[modell] Az igazságos mérlegelés három lépésből áll. Először észreveszed, hogy valakivel másként bánnak. Aztán megkérdezed, miért: van-e észszerű ok, vagy csak szimpátia. Végül ha az ok nem áll meg, cselekszel, akár kellemetlenül is.
+[modell] Szerkesztői modell, nem forrásból átvett leírás: az igazságos mérlegelés három lépésből állhat. Először észreveszed, hogy valakivel másként bánnak. Aztán megkérdezed, miért: van-e észszerű ok, vagy csak szimpátia. Végül ha az ok nem áll meg, cselekszel, akár kellemetlenül is.
 
 [kutatás] Egy kísérleti vizsgálatban (Sanfey és mtsai, 2003) agyi képalkotással figyelték az ultimátumjáték résztvevőit, akik pénzfelosztási ajánlatokról döntöttek. A méltánytalan ajánlatok az érzelemhez (elülső inzula) és a gondolkodáshoz (dorzolaterális prefrontális kéreg) köthető területeket is aktiválták, az inzulában erősebben azoknál az ajánlatoknál, amelyeket elutasítottak.
 
@@ -40,7 +40,7 @@ Nem mutatja meg, hogy mások szerint igazságos vagy-e. Az önbevallás hajlamos
 
 A pontszámból nem látszik, hová nyúlnak vissza a gyökerek; egyszerre több szál is szerepet játszhat.
 
-[kutatás] Gyerekek méltányossági döntéseit vizsgálva Paulus (2015) azt találta, hogy az amerikai gyerekekkel ellentétben a 6–7 éves ugandai gyerekek inkább egyenlőtlenül osztották el az erőforrást, mintsem eldobták a maradékot. Ebből a szerző a méltányossági döntések kulturális különbségére következtetett.
+[kutatás] Paulus (2015) ugandai 6–7 éves gyerekeket vizsgált. A korábbi vizsgálatokban szereplő amerikai kortársaikkal ellentétben ők inkább egyenlőtlenül osztották el az erőforrást, mintsem eldobták a maradékot. Ebből a szerző a méltányossági döntések kulturális különbségére következtetett.
 
 [modell] Lehetséges útvonal a családi minta: ha gyerekként igazságtalanságot láttál vagy tapasztaltál, kiéleződhetett az érzékenységed. Egy másik útvonal a szerepek: ha te voltál a döntőbíró a testvérek között, korán megtanultál mérlegelni. A harmadik a közösségi értékrend, amely megmondta, mi számít méltányosnak.
 
@@ -76,7 +76,9 @@ Fenntartó kör: észreveszed az egyenlőtlenséget, szólsz, mások sértődnek
 
 **Család.** A testvéri egyenlőtlenség, az örökség és a gondozási feladatok az érzelmi igazságosság terepei.
 
-**Munka.** Bérek, osztályozás, előléptetések: itt a döntéshozók felelőssége a legnagyobb, de a kollégák észrevételei is számítanak.
+**Kiváltság és hátrányos helyzet.** [magyarázat] Az igazságtalanság nem mindig személyes: lehet intézményi, anyagi vagy társadalmi háttérből fakadó. Aki ilyet él át, annak a „sérelmi hajlam” nem pontos leírás, mert a sérelem valós is lehet. Aki előnyből indul, annak sokszor kevésbé látszik, hogy az egyenlő szabály nem egyenlő esélyt jelent. A három tételes skála ezt nem tudja megmutatni.
+
+**Munka.** Bérek, osztályozás, előléptetések: itt a döntéshozók felelőssége a legnagyobb, de a kollégák észrevételei is számítanak. Az eljárási igazságosság itt gyakran többet számít, mint az eredmény: ha érted, hogyan döntöttek, van lehetőséged elmondani a véleményed, és indoklást kapsz, a kedvezőtlen döntést is könnyebb elfogadni (lásd Colquitt, 2001, a dimenziók elkülönüléséről).
 
 ## Erősségek és vakfoltok
 
@@ -88,7 +90,11 @@ Fenntartó kör: észreveszed az egyenlőtlenséget, szólsz, mások sértődnek
 
 **Csapatmunka (via.teamwork).** A csapatmunka a saját társaságodhoz köt, az igazságosság viszont az idegenekre is vonatkozik.
 
-**Őszinteség (via.honesty).** Aki mindig igazat mond, még bánhat ki nem mondott kivételekkel; a két erősség nem azonos.
+**Őszinteség (via.honesty).** Az őszinteség azt kérdezi, igazat mondasz-e; az igazságosság azt, hogy egyformán méltányosan bánsz-e az emberekkel. Aki mindig igazat mond, még lehet, hogy egyeseknek szívességet tesz, másoknak nem: a két erősség nem azonos.
+
+**Egyenlőség, méltányosság, szükséglet.** Három különböző elv, amely mást jelent az „ugyanaz a mérce” kifejezésben. Az egyenlőség elve mindenkinek ugyanannyit ad. A méltányosság elve a hozzájárulás arányában oszt (aki többet tett, többet kap). A szükséglet elve ott ad többet, ahol nagyobb a hiány. Ugyanabban a helyzetben a három más felosztást adhat, és egyik sem „az” igazságos: a kérdés az, melyiket vállalod, és megmondod-e a másiknak. Ez szerkesztői rendszerezés.
+
+**Elosztási, eljárási és személyközi igazságosság.** [kutatás] A szervezeti igazságosság kutatásában Colquitt (2001) két munkahelyi vizsgálatban négy elkülönülő dimenziót mutatott ki: elosztási, eljárási, személyközi és információs igazságosságot. Az elosztási az, hogy ki mit kap; az eljárási az, hogyan döntöttek; a személyközi az, hogyan bántak veled a döntéskor; az információs az, kaptál-e magyarázatot. Ez a három tételes skála főleg az elsőhöz áll közel.
 
 **Sérelmi hajlam.** Ha az igazságtalanság-élmény tartósan keserűséget és bosszúvágyat szül, az nem erősség, hanem fájdalom, amelyen érdemes dolgozni.
 
@@ -96,11 +102,11 @@ Fenntartó kör: észreveszed az egyenlőtlenséget, szólsz, mások sértődnek
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv a háromtételes összeg helyi felosztása (3–15), nem publikált norma.
+Az eredmény a háromtételes összeg (3–15). Az eredményoldalon nem jelenik meg sáv; az alábbi három szakasz csak a fejezet olvasási kerete, nem publikált norma.
 
-**Alacsony (3–7).** Nem érzed úgy, hogy a mindenkire egyformán érvényes mérce vezetne. Lehet, hogy helyzet szerint mérlegelsz, vagy hogy a rokonszenv nagyobb szerepet kap.
+**Alacsony (3–7).** Az egyenlő elbánást kevésbé vallod vezérelvnek. Ez nem hiba: lehet, hogy helyzet szerint, szükséglet vagy méltányosság alapján mérlegelsz, és ezt a három tétel nem érzékeli.
 
-**Közepes (8–11).** Többnyire méltányosan döntesz, de bizonyos helyzetekben (család, barátok) engedsz a kedvezményezésnek.
+**Közepes (8–11).** Többnyire az egyenlő elbánás felé hajlasz, de bizonyos helyzetekben (család, barátok) másként döntesz.
 
 **Magas (12–15).** Az egyenlő bánásmód fontos vezérelved. Nézd meg, merre lehet rugalmas, amikor a szükséglet különbözik.
 
@@ -123,7 +129,7 @@ Márta megérti, hogy az igazságos nem mindig ugyanaz, mint az egyforma. Marad 
 
 [kérdés] Mikor volt az egyenlő bánásmód valójában kényelmes elkerülése valaminek?
 
-### Bálint, 27 éves, lakótárs
+### Bálint, 27 éves, programozó, albérletben él
 
 Bálint három hónapja ő mosogat és vásárol, mert a másik két lakótárs mindig elfelejti. Ő szóvá tenné, de fél, hogy kicsinyesnek látszik.
 
@@ -198,7 +204,7 @@ Mondd ki egy kérdés formájában azt, amit igazságtalannak érzel: „Hogyan 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet két kísérleti tanulmányra épül: az ultimátumjáték idegrendszeri hátterére (Sanfey és mtsai, 2003) és gyerekek méltányossági döntéseinek kulturális különbségére (Paulus, 2015). A pozitív pszichológiai beavatkozások áttekintése a tágabb hátteret adja, az igazságosság-erősségre külön eredményt nem közöl.
+[kutatás] A fejezet két kísérleti tanulmányra épül: az ultimátumjáték idegrendszeri hátterére (Sanfey és mtsai, 2003) és gyerekek méltányossági döntéseinek kulturális különbségére (Paulus, 2015). A pozitív pszichológiai beavatkozások áttekintése a tágabb hátteret adja (positive), az igazságosság-erősségre külön eredményt nem közöl. A szervezeti igazságosság dimenzióit Colquitt (2001) alapján írtuk le.
 
 [magyarázat] Mindkét tanulmány laboratóriumi helyzetet vizsgál, és nem az életbeli döntéseket. Az igazságosság mindennapi arcát (előítélet, kapcsolatok, intézmények) nem fedik le, ezért itt nem jósolnak semmit rólad.
 

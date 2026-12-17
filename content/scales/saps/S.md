@@ -5,7 +5,7 @@ instrument: saps
 tier: B
 status: mintafejezet
 review: nincs
-sources: [rice2014, rice2024, stoeber2006, callaghan2024, hill2016, nakano2009, limburg2017]
+sources: [rice2014, rice2024, stoeber2006, callaghan2024, hill2016, nakano2009, limburg2017, hewitt1991]
 related: [saps.D, bf.C, smi.demanding, ysq.us, ysq.ss, bpns.CS, bpns.CF, scs.SJ]
 updated: 2026-12-15
 ---
@@ -28,13 +28,15 @@ A rövid, nyolctételes változat Rice, Richardson és Tueller (2014) munkája, 
 
 A skála azt nem mutatja meg, mennyire jól teljesítesz valójában, miért teszel magasra egy mércét, és milyen áron tartod. A magas mérce ugyanúgy jöhet belső örömből, mint félelemből vagy elvárásból.
 
-A profilhatárok (magas mérce 20 és fölötte) a felület tájékozódó határai, nem a kutatók által megadott küszöbök és nem klinikai értékek.
+A profilhatárok (magas mérce 20 vagy több) a felület tájékozódó határai, nem a kutatók által megadott küszöbök és nem klinikai értékek.
 
 ## Hogyan működik {d}
 
 A magas mérce önmagában célt, irányt és erőfeszítést ad. A kérdés az, mi történik, amikor a mérce és a valóság eltér. Stoeber és Otto (2006) áttekintésükben két lehetséges megközelítést vizsgáltak: a dimenziós (törekvés és aggodalom elkülönítése) és a csoportalapú (egészséges és egészségtelen perfekcionisták). Eredményük szerint az önmagunkra irányuló törekvés pozitív jellemzőkkel járhat együtt, amennyiben az ember nem túlzottan aggódik a hibák és mások értékelése miatt.
 
-Rice és munkatársai (2014) háromosztályos modellt találtak: nem perfekcionisták, adaptív és maladaptív perfekcionisták. Az adaptív csoportban a magas mérce alacsonyabb diszkrepanciával társul.
+A SAPS kidolgozásakor Rice és munkatársai (2014) a két tényező mellett háromosztályos modellt támasztottak alá: a csoportokat nem perfekcionistákként, adaptív és maladaptív perfekcionistákként nevezték el. Ez a SAPS közleményében szerepel; a három osztály az alapul szolgáló perfekcionizmus-kutatás (az APS-R) hagyományát követi.
+
+[kutatás] Nakano (2009) a skála japán változatát vizsgálta egyetemistákon (249 és 206 fő): az adaptív perfekcionisták (magas mérce és rend, alacsony diszkrepancia) csoportjában az önhatékonyság magasabb, a depresszió alacsonyabb volt, mint a maladaptív perfekcionistáknál és a nem perfekcionistáknál is. Ez ugyanolyan irányú mintázat, mint a nyugati mintákban; a szerző a japán kultúra hatását is tárgyalja. Kisebb, egyetemisták körében végzett vizsgálat.
 
 [magyarázat] Ennek hétköznapi lényege: a mérce olyan, mint egy iránytű, a diszkrepancia pedig az, hogy mit kezdesz a távolsággal a célig. Ugyanaz a magas mérce lehet inspiráló vagy nyomasztó.
 
@@ -46,9 +48,9 @@ A négy tételből nem derül ki, honnan a mércéd. Az alábbi útvonalak lehet
 
 [modell] Lehet tanult minta: ha kiváló teljesítményért jártak jutalmak, vagy ha a családban, iskolában, munkahelyen a jó teljesítmény volt a megbecsülés alapja.
 
-[magyarázat] Lehet kulturális hatás: Nakano (2009) a japán egyetemistáknál azt találta, hogy az adaptív perfekcionisták csoportja magasabb önhatékonyságot és kisebb depressziót mutatott, ami arra utal, hogy a mérce hatása a kulturális közegtől és a kísérő mintáktól is függhet. Ez egy kisebb, egyetemisták körében végzett vizsgálat.
+[magyarázat] A kulturális közeg is számíthat: a mérce hatása függhet attól, mit tekint a környezeted megbecsülésre méltónak. Erre ebben a fejezetben nem hivatkozunk egyetlen vizsgálatra sem.
 
-[magyarázat] És lehet egy hiányérzet kompenzálása: aki valahonnan azt tanulta, hogy értéke teljesítményhez kötött, a mércét védelemként is használhatja.
+[magyarázat] És lehet egy hiányérzet kompenzálása: aki valahonnan azt tanulta, hogy értéke teljesítményhez kötött, a mércét védelemként is használhatja. Ez az út feltételes: a feltételes elfogadás tapasztalata (a „csak akkor vagy rendben, ha teljesítesz” üzenet) lehetséges háttér, de nem mindenkinél van meg, és egyetlen eset sem bizonyít semmit.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -59,30 +61,32 @@ A magas mérce mögött állhat a kiválóság, a mestersége iránti szeretet, 
 - „Ha vállalom, jól kell csinálnom.”
 - „A közepes nem opció.”
 - „Ez jó lesz, de lehetne jobb.”
-- „Szeretem, ha rend van és minden a helyén.”
+- „Ha nem lesz tökéletes, jobb el sem küldeni.”
 - „Ha ez nem sikerül, mit szólnak?”
 
-Az első két gondolat a magas mérce természetes hangja; az utolsó már a diszkrepancia és a külső megfelelés felé hajlik.
+Az első két gondolat a magas mérce természetes hangja; az utolsó kettő már a diszkrepancia és a külső megfelelés felé hajlik.
 
 ## Aktiváló helyzetek és fenntartó körök {d}
 
 [modell] A mérce olyan helyzetekben szokott megjelenni, ahol a teljesítményed látszik, új szerepet kapsz, vagy valami neked fontos. A kedvező kör: kitűzöl egy célt, erőfeszítést teszel, eléred vagy közel kerülsz, és a haladás is örömöt ad. A kedvezőtlen kör: a mérce egyre feljebb csúszik, minden elért cél „természetes” lesz, és a következő már nagyobb feszültséggel jár.
 
-Hill és Curran (2016) kiégési metaanalízise szerint a perfekcionista törekvés kicsi negatív vagy nem szignifikáns kapcsolatban állt a kiégéssel, az aggodalom oldal viszont közepes-nagy pozitívban. Ebből az látszik, hogy a mérce önmagában nem a kiégés oka, a kísérő aggodalom viszont fontos.
+[kutatás] Hill és Curran (2016) kiégési metaanalízise szerint a perfekcionista törekvés kicsi negatív vagy nem szignifikáns kapcsolatban állt a kiégéssel, az aggodalom oldal viszont közepes-nagy pozitívban. Ebből az látszik, hogy a mérce önmagában nem a kiégés oka, a kísérő aggodalom viszont fontos.
 
 ## Életterületek
 
 **Munka és tanulás.** Gyakran itt a leglátványosabb: lelkiismeretesség, minőség, vállalt feladatok.
 
-**Párkapcsolat és család.** Ha a mérce másokra is kivetül, feszültség lehet; ha te rendezett otthont szeretnél, de a partnered mást, tárgyalni kell.
+**Párkapcsolat és család.** Ha rendezett otthont szeretnél, de a partnered mást, tárgyalni kell. A SAPS csak az önmagaddal szembeni elvárást méri; azt, hogy másoktól is tökéletességet várnál-e, nem.
 
 **Barátság és szabadidő.** Ahol a fejlődés önmagában örömet ad, például egy hangszeren vagy sportban, a magas mérce különösen jól elfér.
 
 **Egészség.** A következetes mozgás vagy étkezés célja lehet jó, de ha merev, könnyen kudarcélményt szül.
 
+**Halogatás és kudarckerülés.** A nem adaptív oldal jele lehet, ha a mérce miatt nem kezdesz el valamit, mert nem lehetne elég jó, vagy ha a hibázás kockázata miatt kerülöd az új feladatot. Ilyenkor a magas mérce nem hajt, hanem akadályoz.
+
 ## Erősségek és vakfoltok
 
-*Erősségek.* Kitartás, minőségérzék, megbízhatóság. Stoeber és Otto (2006) szerint a törekvés dimenzió pozitív jellemzőkkel járhat együtt. *Vakfoltok.* A mérce kényelmetlenül kitolódhat; a pihenés, a „jó elég” nehezebben megy, és a közös munkában a többiek tempója frusztráló lehet.
+*Erősségek.* Kitartás, minőségérzék, megbízhatóság. Stoeber és Otto (2006) szerint a törekvés dimenzió pozitív jellemzőkkel járhat együtt. *Vakfoltok.* A mérce könnyen feljebb csúszhat; a pihenés, a „jó elég” nehezebben megy, és a közös munkában a többiek tempója frusztráló lehet.
 
 ## Megkülönböztetés
 
@@ -90,21 +94,23 @@ Hill és Curran (2016) kiégési metaanalízise szerint a perfekcionista törekv
 
 **Magas mérce és lelkiismeretesség.** A Big Five lelkiismeretessége szélesebb vonás (rendszeresség, kitartás), a mérce ennek egy szűk rétege lehet.
 
+**Önmagadra, másokra és a társas környezetre irányuló perfekcionizmus.** Hewitt és Flett (1991) három dimenziót írt le: önmagaddal szemben támasztott (self-oriented), mások felé irányuló (other-oriented) és a környezeted által elvártnak érzett (socially prescribed) perfekcionizmust. A SAPS Magas mérce alskálája az elsőhöz kapcsolódik; a másokkal szembeni és a környezet által elvárt perfekcionizmust nem méri.
+
 **Magas mérce és követelő szülő mód.** A sématerápia belső szülői hangja (smi.demanding) nyomást gyakorol, a mérce viszont lehet a saját választásod is.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A határok helyi konvenciók. Az alskála 4 és 28 közötti összeg.
+A határok helyi konvenciók. Az alskála 4 és 28 közötti összeg. A felület két vágást használ: a Magas mérce alskálánál 20, a Diszkrepanciánál 16 a határ, és a kettő kombinációjából négy profilt ad. Ezen a fejezeten kívül további sávot nem ad, ezért a fejezet sem talál ki újat.
 
-**Alacsony (12 alatt).** Kevésbé hajt a kiválóság. Lehet rugalmas, lazább hozzáállás, de akár a tétek hiánya vagy a motiváció csökkenése is.
+**20 alatt (Magas mérce).** A mércéd nem kiemelkedően magas. Lehet rugalmas, lazább hozzáállás, de akár a tétek hiánya vagy a motiváció csökkenése is. Ha a diszkrepancia magas (16 vagy több), a felület az „Elégedetlenség magas mérce nélkül” profilt mutatja: ilyenkor az elégedetlenség forrása inkább az önértékelés, mint az elvárás.
 
-**Közepes (12–19).** Egyes területeken magas mércéd van, másokon nem. Ez rugalmas profil.
+**20 vagy több (Magas mérce).** A mércéd magas. Hogy ez erőforrás vagy teher, a diszkrepancia dönti el (saps.D): 16 alatt a felület a „Magas mérce, elégedettséggel”, 16 vagy több mellett a „Megterhelő perfekcionizmus” profilt adja. A kutatások szerint alacsony diszkrepanciával kedvezőbb a kép.
 
-**Magas (20 fölött).** A mércéd magas. Hogy ez erőforrás vagy teher, a diszkrepancia dönti el (saps.D): alacsony diszkrepanciával a kutatások szerint kedvezőbb a kép.
+A negyedik profil, a „Nem perfekcionista”, mindkét alskálán a határ alatt jelenik meg.
 
 ## Esetek
 
-Anita, Péter és Ilka képzeletbeli alakok, a példák kedvéért.
+Anita, Mihály és Ilka képzeletbeli alakok, a példák kedvéért.
 
 ### Anita, 31 éves, fogorvos
 
@@ -119,17 +125,17 @@ Mit érdemes megfigyelni? Anitánál a regeneráció a terv beépített eleme.
 
 [kérdés] Mi tartja a te mércédet élve: öröm vagy félelem?
 
-### Péter, 44 éves, könyvelő
+### Mihály, 44 éves, könyvelő
 
-Péter mércéje a munkában kimagasló, otthon azonban nem engedi, hogy a gyerekei „csak úgy” legyenek rendetlenek.
+Mihály mércéje a munkában kimagasló, otthon azonban nem engedi, hogy a gyerekei „csak úgy” legyenek rendetlenek.
 
 > „Apa, miért kell mindent tökéletesen csinálni?”
 > „Nem kell tökéletesnek lennie, csak rendesnek.”
 > „De mi az a rendes?”
 
-[példa] A magas mérce kivetül másokra.
+[példa] Mihálynál a magas mérce a családi helyzetekben is megjelenik; a SAPS ezt a kivetülést nem mérné, csak az önmagával szembeni elvárást.
 
-Mit érdemes megfigyelni? Péter számára a tanulság a határ: a saját mércéje nem a gyerekeké.
+Mit érdemes megfigyelni? Mihály számára a tanulság a határ: a saját mércéje nem a gyerekeké.
 
 [kérdés] Hol várod el másoktól azt, amit magadtól?
 
@@ -146,7 +152,7 @@ Mit érdemes megfigyelni? Ilka válasza azt mutatja, hogy a mérce nála az önk
 
 [kérdés] Ki vagy te a mércéd nélkül?
 
-**Mit mutat a három történet együtt?** A mérce Anitánál hajtóerő és öröm, Péternél a környezetére is rátelepszik, Ilkánál az önazonosságot kezdi kiszorítani. A szám ugyanaz lehet, a hatás nem.
+**Mit mutat a három történet együtt?** A mérce Anitánál hajtóerő és öröm, Mihálynál a környezetére is rátelepszik, Ilkánál az önazonosságot kezdi kiszorítani. A szám ugyanaz lehet, a hatás nem.
 
 ## Kommunikációs példák
 
@@ -164,11 +170,15 @@ Négy próbálkozás. Ha a feszültséged vagy az önítéleted nő tőlük, sza
 
 Sorold fel a teendőidet, és mindegyikhez írd: kiváló, jó vagy elég.
 
+*Vigyázz:* ne az „elég” kategóriát használd a magad büntetésére; ha a lista szorongást kelt, rövidítsd három tételre.
+
 ### 2. Az öröm és a félelem
 
 *Cél:* a motiváció felismerése. *Idő:* két hét.
 
 Jegyezd, mikor hajt öröm, és mikor aggodalom.
+
+*Vigyázz:* a jegyzet megfigyelés, nem ítélet; ha minden sor „aggodalom”, az jelzés, de nem baj, hanem információ.
 
 ### 3. Pihenés a terv része
 
@@ -176,18 +186,28 @@ Jegyezd, mikor hajt öröm, és mikor aggodalom.
 
 Tervezz be pihenést, ugyanúgy, mint a feladatot.
 
+*Vigyázz:* a pihenés ne váljon újabb teljesítendő feladattá; ha bűntudatot kelt, kezdj tíz perccel.
+
 ### 4. Elég jó kísérlet
 
 *Cél:* a „jó elég” kipróbálása. *Idő:* egy hét.
 
 Válassz egy kis feladatot, és szándékosan hagyd 80 százalékon.
 
+*Vigyázz:* ne olyat válassz, amelyben biztonsági vagy egészségügyi tét van, és ne a vizsga-, munkahelyi határidőt.
+
 ## Mikor érdemes segítséget kérni?
 
-Ha a magas mérce miatt tartósan kimerült vagy, kerülöd a kapcsolatokat, a hangulatod vagy az evésed megváltozott, vagy önbántó gondolatok jelennek meg, beszélj szakemberrel. Veszély esetén 112; lelki támaszért 116-123.
+Ha a magas mérce miatt tartósan kimerült vagy, kerülöd a kapcsolatokat, a hangulatod vagy az evésed megváltozott, vagy önbántó gondolatok jelennek meg, beszélj szakemberrel. Ha a rend, az ellenőrzés vagy az ismétlés kényszerűvé válik, és órákat vesz el a napodból, vagy ha az étkezésed és a testedhez való viszonyod merevvé, kényszeressé vált, szintén érdemes pszichológushoz vagy orvoshoz fordulni; ez nem diagnózis, csak jelzés, hogy a mérce már teher. Veszély esetén 112; lelki támaszért 116-123.
+
+## Perfekcionizmus és lelki nehézségek {d}
+
+[kutatás] A kutatás a perfekcionizmust nem egyetlen zavar jellemzőjének, hanem több nehézségben is megjelenő mintának látja. Limburg és munkatársai (2017) 284 vizsgálat 2047 hatásmérete alapján azt találták, hogy a törekvés és az aggodalom is összefügg többféle lelki nehézséggel. Callaghan és munkatársai (2024) 416 vizsgálat (113 118 résztvevő) adatát összesítették. Az aggodalom oldalán a szorongással, a kényszeres tünetekkel és a depresszióval közepes erősségű volt a kapcsolat (r = 0,38–0,43), a törekvés oldalán gyenge (r = 0,10–0,21). A szociális szorongásnál egyik oldalon sem találtak összefüggést.
+
+[magyarázat] Ez csoportszintű, nagyrészt keresztmetszeti kép, nem mutatja az okok irányát, és nem diagnózis. Azt jelenti, hogy a magas mérce sem mindig „ártalmatlan”, különösen az aggodalom és a diszkrepancia mellett.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A skála forrásai: Rice 2014, Rice 2024. A perfekcionizmus és a pszichopatológia kapcsolatáról: Limburg 2017 és Callaghan 2024; pozitív megközelítés: Stoeber 2006; kiégés: Hill 2016; a japán APS-R: Nakano 2009. Csoportszintű, nagyrészt keresztmetszeti adatok.
+[kutatás] A skála forrásai: Rice 2014, Rice 2024. A perfekcionizmus és a pszichopatológia kapcsolatáról: Limburg 2017 és Callaghan 2024; pozitív megközelítés: Stoeber 2006; kiégés: Hill 2016; a japán APS-R: Nakano 2009; a perfekcionizmus dimenziói: Hewitt és Flett 1991. Csoportszintű, nagyrészt keresztmetszeti adatok.
 
 Végül a határok: ez egy négytételes, a felületen lefordított alskála, magyar validáció és norma nélkül. A sávokat házilag húztuk, a szöveget nem nézte át szakember, és semmit nem diagnosztizál.
