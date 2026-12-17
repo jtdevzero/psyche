@@ -130,14 +130,15 @@ try{
  await view('periods','#periodTable')
  for(const id of Object.keys(catalog))await view('info/'+id,'a[href="#test/'+id+'"]')
  await view('test/ysq','[data-opt]')
+ await page.click('#qtools>summary')
  await page.click('#zen7')
  await page.waitForSelector('body.zen7')
  await page.click('#zen7')
  for(let i=1;i<=2;i++){
-  await page.waitForFunction(n=>document.querySelector('main small')?.textContent.includes('· '+n+' / 244'),i)
+  await page.waitForFunction(n=>document.querySelector('.qhead small')?.textContent.startsWith(n+' / 244'),i)
   await page.locator('[data-opt]').nth(1).click()
  }
- await page.waitForFunction(()=>document.querySelector('main small')?.textContent.includes('· 3 / 244'))
+ await page.waitForFunction(()=>document.querySelector('.qhead small')?.textContent.startsWith('3 / 244'))
  await view('preview/ysq','#resume')
  await page.click('[data-scale="ed"] summary')
  await page.waitForSelector('.readBody .readIntro')
@@ -156,7 +157,7 @@ try{
  await page.waitForSelector('.readArticle .chapter[open]')
  await view('test/who5','[data-opt]')
  for(let i=1;i<=5;i++){
-  await page.waitForFunction(n=>document.querySelector('main small')?.textContent.includes('· '+n+' / 5'),i)
+  await page.waitForFunction(n=>document.querySelector('.qhead small')?.textContent.startsWith(n+' / 5'),i)
   await page.locator('[data-opt]').first().click()
  }
  await page.click('#finish')
