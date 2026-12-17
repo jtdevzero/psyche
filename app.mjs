@@ -81,7 +81,7 @@ async function open(){
  route()
 }
 let persistAsked=false
-// 11.0: az első sikeres mentéskor egyszer kérjük a tartós tárat (csak kérés, nincs hatása a mentésformátumra; hiba vagy hiány esetén csendben kimarad)
+// 10.72: az első sikeres mentéskor egyszer kérjük a tartós tárat (csak kérés, nincs hatása a mentésformátumra; hiba vagy hiány esetén csendben kimarad)
 async function askPersist(){
  if(persistAsked)return;persistAsked=true
  try{const st=globalThis.navigator?.storage;if(st?.persist&&st.persisted&&!(await st.persisted()))await st.persist()}catch{}

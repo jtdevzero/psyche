@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.72 – Integrációs kiadás (2026-12-17)
+
+- Beolvasztva egy kiadásba: 10.63 (DES-II krízisblokk), 10.64 (jelszó NFC), 10.65 (14 napos útvonal, menü), 10.66 (h1, radar, érintési célpontok), 10.67 (terapeutamód rev), 10.69 (gyors kitöltés mobilon), 10.70 (e-mailes küldés), 10.71 (kötődés fordított pontozás, pontozási revízió 2), a mentési hibák javítása (P1, P2) és a 30 lektori csomag (10.68).
+- **Visszafelé nem kompatibilis irány:** a 10.65-ös `route-YYYY-MM-DD` napló-kulcsot és a 2-es pontozási revíziójú kötődés-mérést a korábbi kiadások elutasítják (az új kiadás a régi mentéseket olvassa).
+- A számozás a külön ágakon elkészült 10.63–10.71-es bejegyzéseket követi; a VERSION az integrációs kiadásé.
+- A fordítások (en/de) a módosított magyar fejezetekhez gépi úton igazodnak, részben elavultak; szakmai és anyanyelvi átnézés nincs.
+
 ## 10.63 – DES-II krízisblokk (2026-12-16)
 
 - **Hiba (docs/AUDIT-BIZTONSAG.md, 3. tétel, D2):** a szabályzat felsorolta a disszociációt, de a DES-II eredménye nem váltott ki támogatási blokkot (`crisisKinds` csak a PHQ-9-et és az AUDIT-ot ismerte).
@@ -26,7 +33,7 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Pontozási verzió:** a `kotodes` mérései mostantól `revision: 2` jelölést kapnak (`scoringRevision` a `backup.mjs`-ben); a többi kérdőív 1-es marad. A régi (1-es, vagy jelölés nélküli) kotodes-mérések változatlanul olvashatók, de az idősor és az összevetés nem kapcsolja őket az újakhoz. A régi mérések mentalizáció- és szerzettbiztonság-mutatója fordított irányú, ezért nem összevethető.
 - **Teszt:** új `tests/kotodes-reverse-test.mjs` (arany esetek, régi mentés, verzió), felvéve a `verify.yml`-be; az aranyfixture a fordított tételek jegyzékét és a verzióleírást frissíti.
 
-## 11.0 – Mentési hibák javítása (P1, P2)
+## 10.72 – Mentési hibák javítása (P1, P2)
 
 - **P1 (reprodukálva a mainen):** újranyitás után az első helyben módosítás nem íródott ki, mert a `connectStore().read()` az élő rekordobjektumokat adta vissza, és a `write` eltérésvizsgálata ezért azonos értéket látott. A `read()` mostantól minden ágon (`profile` rekord, összeállított profil) strukturált mélymásolatot ad. A rev-ellenőrzés, a sorba állított írás és a BroadcastChannel-védelem változatlan; a tárolóformátum nem változott.
 - **P2:** a piszkozat-egyesítés tartalom szerint történik. Azonos válaszok: nincs duplikálás, a helyi marad. Ellentmondás nélküli eltérés: a két oldal válaszai egyesülnek. Ellentmondó válasz: a több válaszú, azonos számnál a (mindkét oldalon megadott, eltérő) frissebb `updated` az automatikus nyertes, egyébként az import-előnézetben választani kell (megtartom a helyit / a fájlét); a Hozzáadás addig le van tiltva. A nem választott változat eltérő válaszai nem kerülnek a profilba (a fájlban megmaradnak).
@@ -178,7 +185,7 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - **Szószám (tools/content-audit.mjs):** mind a 264 skála teljesíti a szint minimumát; a Mélyebben szint: audit.C 1996, des.AMN 1877, grit.total 1509 (C-szint, Részletesen 655 a 600-as sáv fölött), las.mania 1975, obgy.KE 1844, rrs.reflect 1779, via.bravery 1613, smi.healthy 3293, ysq.ed 3509.
 - **en/de:** a szerkezet (blokkok, szakaszok) igazítva, az újonnan beszúrt szakaszok gépi fordítással; a módosított mondatok en/de változata több helyen elavult (lásd a PR-ben).
 
-## Függőben: 10.68 – Lektori javítások (10. csomag; a VERSION-t az integráció emeli)
+## 10.68 – Lektori javítások (10. csomag)
 
 - **Érintett fejezetek (9):** `audit.D`, `des.DPD`, `gse.total`, `las.pragma`, `obgy.KI`, `rses.total`, `smi.impulsive`, `via.creativity`, `ysq.ei` (10. lektori jelentés: 31 közepes, 47 kisebb, 32 ellenőrzendő, 30 bővítendő tétel). A pontozási kód és a VERSION változatlan.
 - **Tartalom:** sávhatárok egyeztetve a kóddal (las.pragma: <2 / 2–3 / 3–4 / ≥4; smi.impulsive: 4–4,99 magas, ≥5 nagyon magas), az audit.D és a YSQ 2,7/4,3 beosztás szerkesztői beosztásként jelölve; a DES teljes skálás 30-as szűrési határa és az alskála 15/30-as olvasási segédlete szétválasztva; forrásállítások az absztraktok szerint javítva (Lyssenko, Soffer-Dudek, Schönfeld, Orth, Chen, Ben Cherifa, Muris, Kim, Huang, Arntz/Lobbestael); párbeszédek `>` idézetblokkban, megnevezett beszélőkkel; ismétlődő nevek és tartalmak cserélve.
@@ -292,7 +299,7 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - **en/de:** a kilenc fejezet blokkszerkezete és rétegjelölői követik a magyart (`build-index`: en 264, de 264; `i18n-check --strict`: 138/138). Egyes finomabb magyar módosítások szövegszinten még nincsenek lefordítva.
 - Nem változott: pontozás, kérdések, `VERSION`. A vizuális javaslatok listája külön készült (nem implementálva).
 
-## Lektori javítások (22. csomag, a 10.68 kiadáshoz)
+## 10.68 – Lektori javítások (22. csomag)
 
 - Kilenc fejezet lektori átolvasás alapján javítva és bővítve: `bpns.CF`, `fti.dir`, `imago.n54`, `maia2.not-distract`, `pulse.ucla`, `scs.MI`, `tas.total`, `via.learning`, `ysq.us`. Szószám (audit): 1579 · 1944 · 1791 · 1750 · 1435 · 4083 · 1801 · 1594 · 3431; közös szöveg legfeljebb 9,2% (tas.total).
 - Javítva: fordított értelmű hivatkozás (Gerlach 2018, `fti.dir`), jelöletlen rétegek és túlzó ténymondatok, elírások, a pontozási sáv és a fejezet ellentmondása (`tas.total`), nehézkes vagy ismétlődő szakaszok.
@@ -360,7 +367,7 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - A nyolc fejezet en/de változata szerkezetileg követi a magyart (gépi fordítású részekkel, ellenőrizetlen).
 - Nem ellenőrizhető, ezért nem állítjuk: a „24 felett magas” MLQ-határ, az SDI 6 tételes magányos szerkezete tételenként, a Schwartz 2012 hatalom-alfaktorai, magyar bántalmazás-segélyvonalak.
 
-### 10.68 – Lektori javítások (29. csomag)
+## 10.68 – Lektori javítások (29. csomag)
 
 - Átnézett fejezetek (8): `cbi.W`, `gott.fond`, `ius12.total`, `mlq.S`, `pvq.SD`, `sisses.ses`, `tki.coll`, `via.spirituality`. A lektori jelentés tételeit javítottuk és a javasolt kiegészítéseket megírtuk; a vizuális javaslatok nem készültek el, azokat külön lista tartalmazza.
 - Biztonság: a `gott.fond` és a `tki.coll` segítség-szakasza már nem javasol párterápiát vagy mediációt bántalmazó, megfélemlítő helyzetben (áldozatsegítő vonal, háziorvos, egyéni segítség, 112; telefonszám nélkül, mert nem tudtuk ellenőrizni). A `mlq.S` segítség-szakasza konkrétabb (nem akarsz élni, önsértésre gondolsz; 116-123, 112); a `sisses.ses` fájdalomról, kényszerről, erőszakról és gyógyszerekről szóló kiegészítést kapott.

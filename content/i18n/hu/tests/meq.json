@@ -5,7 +5,7 @@
  "header.statusText": "Az eredeti skála validált · Horne & Östberg (1976) · a helyi fordítás nem validált",
  "header.eyebrow": "Morningness–Eveningness Questionnaire · Horne & Östberg (1976)",
  "header.title": "Mikor vagy a <em style=\"color:#818cf8\">csúcson</em>",
- "header.lead": "A MEQ a kronobiológia legtöbbet használt önkitöltős eszköze. Megmutatja, hová esik a <strong>belső órád</strong> a reggeli–esti skálán. A kronotípus erősen genetikai: nem akarat kérdése, hanem biológiai adottság, amihez a munkarendet érdemes igazítani, nem fordítva.",
+ "header.lead": "A MEQ a kronobiológia legtöbbet használt önkitöltős eszköze. Megmutatja, hová esik a <strong>belső órád</strong> a reggeli–esti skálán. A kronotípusban az örökletes hajlam is szerepet játszik, de a fény, a rutin és az életkor is alakítja: nem pusztán akarat kérdése, ezért érdemes a munkarendet, ahol lehet, a saját ritmusodhoz is igazítani.",
  "header.intro": "<p><strong>Kitöltés:</strong> arra gondolj, hogyan érezted magad <strong>az elmúlt néhány hétben</strong>, és hogyan döntenél, ha teljesen szabad lennél. Ne a jelenlegi kötelező napirended alapján válaszolj.</p><p>Összpontszám: 16–86. A magasabb érték reggelibb típust jelez.</p>",
  "sections.0.title": "19 kérdés",
  "sections.0.desc": "Egy válasz kérdésenként.",

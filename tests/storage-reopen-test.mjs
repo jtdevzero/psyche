@@ -1,4 +1,4 @@
-// 11.0 · P1 regresszió: újranyitás után az első helyben módosítás is kiíródik (a read() nem adhat élő objektumot).
+// 10.72 · P1 regresszió: újranyitás után az első helyben módosítás is kiíródik (a read() nem adhat élő objektumot).
 // A STORAGE_ROOT környezeti változóval másik gyökér (pl. a régi main) is ellenőrizhető.
 import assert from 'node:assert/strict'
 import {pathToFileURL} from 'node:url'

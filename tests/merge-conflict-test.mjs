@@ -1,4 +1,4 @@
-// 11.0 · P2: piszkozat-egyesítés tartalom szerint, idő szerinti elemek ütközése, próbavisszaállítás. Fiktív adat.
+// 10.72 · P2: piszkozat-egyesítés tartalom szerint, idő szerinti elemek ütközése, próbavisszaállítás. Fiktív adat.
 import assert from 'node:assert/strict'
 import {ensureTest} from '../loader.mjs'
 import {mergeProfile,dryRestore,draftConflicts,readProfile,seal,unpack} from '../backup.mjs'

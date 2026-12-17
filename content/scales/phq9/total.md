@@ -129,7 +129,7 @@ Ha a 9. kérdésre bármi mást jelöltél, mint az „egyáltalán nem” vála
 
 ## Esetek
 
-Az alábbi három ember kitalált, nincs valódi megfelelőjük. Nem minta, amelyhez magadat mérned kellene.
+Az alábbi három ember kitalált: egyikük sem valódi személy. Nem minta, amelyhez magadat mérned kellene.
 
 ### Bence, 34 éves, logisztikai munkatárs
 

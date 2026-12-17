@@ -211,8 +211,8 @@
       }
     },
     "positive": {
-      "label": "Cebolla és mtsai · A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews",
-      "type": "Randomizált vizsgálatok szintézise (162 RCT, 15 jellemerő)",
+      "label": "Cebolla és mtsai · Interventions fostering strengths and virtues",
+      "type": "Szisztematikus áttekintés RCT-kről (162 RCT, 33 032 fő)",
       "ref": "40825671",
       "year": 2025,
       "claimCheck": {
@@ -4553,7 +4553,7 @@
       "claimCheck": {
         "on": "2026-12-17",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott",
+        "result": "részben alátámasztott",
         "note": "az önszabályozás összefüggése a többszörös összehasonlítás korrekciója után nem maradt szignifikáns"
       }
     },
@@ -8247,7 +8247,7 @@
       "claimCheck": {
         "on": "2026-12-17",
         "basis": "PubMed-rekord",
-        "result": "nem alátámasztott",
+        "result": "visszavont",
         "note": "Visszavont közlemény (PubMed: RETRACTED ARTICLE; visszavonás: Front Psychol 2023;14:1339783). Egyik fejezet sem hivatkozik rá."
       }
     },
