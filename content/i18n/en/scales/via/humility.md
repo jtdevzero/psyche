@@ -25,11 +25,15 @@ The questionnaire is not the official VIA-IS but a short local version; I did no
 
 The scale does not tell you where your humility comes from, how others see you, or whether your restraint is sincere or a defense. It does not examine shame, inhibitions, or deeper injuries to self-esteem.
 
+[magyarázat] The meaning of humility differs by culture and religion. In some communities humility means quiet, background behaviour, elsewhere the open admission of mistakes or respect toward the community. Expectations of women also influence what counts as "humble": where reserve is expected of women, staying in the background is not necessarily humility, it can be adaptation. In the study by Bai and colleagues (2017), the experience of the "small self" appeared in both collectivist and individualist cultures, but differed in magnitude and content. So it is worth reading your score within your own milieu, according to your own values.
+
 ## How it works {d}
 
 [modell] Humility is put together from several small observations. One is that you see accurately what you know and what you do not. Another is that besides your results you also notice luck, the environment and the contribution of others. The third is that your own importance does not fill the whole space next to others.
 
 Davis and colleagues (2011) described relational humility as a personality judgment that others can also form about you. Their model has three subscales: global humility, superiority (its absence) and an accurate view of yourself. In the five studies, humility went together with empathy, forgiveness and other virtues, and gave separate information beyond the Honesty-Humility dimension of the HEXACO.
+
+[kutatás] Intellectual humility, that is, acknowledging that your convictions may be mistaken, is a related but different concept from the three items. In the four studies of Leary and colleagues (2017), the intellectually more humble were more open, more curious, tolerated uncertainty better, were less dogmatic and were more sensitive to the strength of arguments. The study did not examine the origin of humility, and it was not based on this short scale.
 
 [magyarázat] From this it follows that humility is more a relational concept than an inner feeling: it shows in the relationship whether you can listen, ask, request and say thank you. That is why a quiet, withdrawn person may not be humble, and a talkative, confident person may be.
 
@@ -37,7 +41,7 @@ Davis and colleagues (2011) described relational humility as a personality judgm
 
 With this scale the origin cannot be read off, and several paths are conceivable.
 
-[kutatás] Intellectual humility, that is, acknowledging that your convictions may also be mistaken, was analyzed in four studies (Leary et al., 2017). The intellectually more humble are more open, more curious, tolerate uncertainty better and are less dogmatic, and are also more sensitive to the strength of arguments.
+[magyarázat] We know of no study on the origin aimed at these three items. The possibilities below are assumptions, not measured causes.
 
 [modell] A possible path is that as a child you saw from adults that a mistake does not have to be hidden. Another is that you were allowed to make mistakes without being punished cruelly for it. The third path is experience: a failure, an illness or joining a larger community may turn your attention to your own limits.
 

@@ -23,9 +23,19 @@ Eine Veröffentlichung zur Validierung unserer Übersetzung habe ich nicht gefun
 
 Der Gesamtwert ist eine Art Thermometer: Er zeigt, wie viel Grad der innere Druck hat, aber nicht, woher er kommt. Bei einer hohen Summe sind zwei Bilder möglich. Im einen ist die Belastung wirklich groß und dein Mitspracherecht klein. Im anderen ist die Belastung mittel, aber dein Vertrauen in die eigene Bewältigung ist erschüttert.
 
-[modell] Die beiden verlangen unterschiedliche Antworten. Im ersten Fall muss sich die Lage ändern, im zweiten hilft es, mit kleinen, machbaren Schritten wieder zu erfahren, dass du auf die Dinge Einfluss hast. Deshalb lohnt es sich, neben der Summe auch die beiden Subskalen anzuschauen.
+[modell] Zusammen können die beiden Subskalen drei Bilder ergeben:
 
-[kutatás] In einem Experiment, in dem die Versuchspersonen vorab die Erklärung bekamen, dass die Stressreaktion auch eine leistungsfördernde Ressource sein kann, entwickelten sich ihre Herz- und Denkindikatoren günstiger (Jamieson u. a., 2012).
+**Hohe Hilflosigkeit, hoher E-Wert (geringes Bewältigungsvertrauen).** Die Last ist groß, und du vertraust auch deiner eigenen Kraft nicht. Hier sind Entlastung und Unterstützung der erste Schritt.
+
+**Hohe Hilflosigkeit, niedriger E-Wert (erhaltenes Vertrauen).** Die Lage ist wirklich übermäßig, doch dein Bewältigungsvertrauen ist vorhanden. Dann lohnt es sich, die äußeren Bedingungen zu ändern.
+
+**Mittlere Hilflosigkeit, hoher E-Wert.** Die Belastung ist nicht extrem, trotzdem ist dein Vertrauen erschüttert. Hier passen kleine, machbare Schritte.
+
+Die beiden verlangen unterschiedliche Antworten. Im ersten Fall muss sich die Lage ändern, im zweiten hilft es, durch kleine, machbare Schritte wieder zu erfahren, dass du Einfluss auf die Dinge hast. Deshalb lohnt es sich, neben der Summe auch die beiden Subskalen anzusehen.
+
+[kutatás] In einem Experiment, in dem die Versuchspersonen vorab die Erklärung bekamen, dass die Stressreaktion auch eine leistungsfördernde Ressource sein kann, fielen ihre Herz-Kreislauf-Werte günstiger aus, und ihre Aufmerksamkeitsverzerrung gegenüber negativen Informationen war geringer (Jamieson und Kollegen, 2012).
+
+[kutatás] Nach einer Übersicht über Mediationsanalysen achtsamkeitsbasierter Programme (MBSR, MBCT) spielen Achtsamkeit, Grübeln und Sorgen eine Rolle dabei, dass diese Programme den seelischen Zustand verbessern (Gu und Kollegen, 2015). Die Autoren betonen, dass dies wegen methodischer Mängel der Studien noch keine endgültige Schlussfolgerung ist. Es ist kein direktes Versprechen für den PSS-Wert, sondern zeigt nur, dass der Umgang mit Aufmerksamkeit und Sorgen ein möglicher Ansatz ist.
 
 ## Woher es kommen kann {d}
 
@@ -107,23 +117,47 @@ Máté erreicht 22 Punkte, weil sein Wert bei den Bewältigungsitems schwach, be
 
 ## Übungen
 
-Wenn dich eine der Aufgaben beunruhigt, erzwing sie nicht; sprich mit jemandem darüber, dem du vertraust.
+Wenn dich eine Aufgabe beunruhigt, dränge dich nicht; besprich es mit jemandem, dem du vertraust.
 
 ### 1. Tägliche Belastungsbewertung
 
-*Ziel:* ein Muster erkennen. *Zeit:* 2 Minuten täglich. Bewerte deinen Tag von 0 bis 10, zwei Wochen lang.
+*Ziel:* ein Muster erkennen. *Zeit:* 2 Minuten täglich, zwei Wochen lang.
+
+Bewerte deinen Tag von 0 bis 10 und schreibe daneben, was am meisten belastet hat.
+
+*Achte darauf:* Beurteile nicht die Zahlen, sieh nur das Muster an: an welchen Tagen ist mehr Last.
 
 ### 2. Eine abgebbare Aufgabe
 
-*Ziel:* Entlastung. *Zeit:* 10 Minuten. Wähle eine Aufgabe, die du abgeben, verschieben oder weglassen kannst.
+*Ziel:* Entlastung. *Zeit:* 10 Minuten.
+
+Wähle eine Aufgabe, die du abgeben, verschieben oder weglassen kannst.
+
+*Achte darauf:* Wenn es niemanden gibt, dem du sie übergeben kannst, ist auch Verschieben oder eine kleinere Version gut; beginne keine neue Verpflichtung.
 
 ### 3. Fester Punkt
 
-*Ziel:* Berechenbarkeit. *Zeit:* täglich 15 Minuten. Eine immer gleiche, angenehme Tätigkeit, ohne Handy.
+*Ziel:* Verlässlichkeit. *Zeit:* täglich 15 Minuten.
+
+Mache eine immer gleiche, angenehme Tätigkeit, ohne Telefon.
+
+*Achte darauf:* Es soll keine Leistung werden: Wenn ein Tag ausfällt, muss er nicht nachgeholt werden.
 
 ### 4. Rückblick am Wochenende
 
-*Ziel:* die Erkenntnisse der Woche. *Zeit:* 10 Minuten. Halte fest, was dich erschöpft und was dir Kraft gegeben hat.
+*Ziel:* die Lehren der Woche. *Zeit:* 10 Minuten.
+
+Halte fest, was dich ausgelaugt und was dir Kraft gegeben hat.
+
+*Achte darauf:* Sammle nicht nur die Fehler, schreibe auch die Energie auf.
+
+### 5. Langes Ausatmen
+
+*Ziel:* die körperliche Anspannung beruhigen. *Zeit:* drei Minuten, ein- bis zweimal täglich.
+
+Setze dich bequem hin. Atme vier Sekunden lang durch die Nase ein und lass die Luft langsam in sechs bis acht Sekunden aus, als würdest du eine Kerze nur zum Flackern bringen. Lass dabei Schultern und Kiefer los.
+
+*Achte darauf:* Wenn dir schwindlig wird oder die Atembeobachtung Angst bringt, hör auf und sieh dich im Raum um; die Übung ersetzt nicht die Entlastung von der Last.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

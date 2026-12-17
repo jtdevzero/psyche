@@ -245,6 +245,16 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - **Fordítás:** az en/de fájlok szerkezete egyezik (264/264), az új bekezdések gépi fordítással készültek; a helyben módosított magyar mondatok fordítása nem frissült, ezért a kilenc fejezet en/de változata részben elavult.
 - A VERSION nem változott. Generált fájlok újragenerálva (`build-index`, `content-audit`, `content-trend`, `stamp-sw`).
 
+## 10.68 – Lektori javítások (17. csomag)
+
+- Kilenc fejezet átnézése a 17. lektori jelentés alapján: `bf.N`, `ft.O`, `imago.n49`, `love.E`, `pss.total`, `sas.total`, `ssss.PL`, `via.humility`, `ysq.pu`. Pontozási kódhoz, kérdőívfájlhoz és tesztekhez nem nyúltunk.
+- Pontosítva a jelentés ellenőrizendő tételei a PubMed-rekordok szerint: Toli 2016 (29 kísérlet, egy kiugró értéket kihagyva k = 28, N = 1636), Assor 2004 (két vizsgálat, nincs „harmadik”), Holt-Lunstad 2008 (68 fő, férjek és feleségek, vérnyomás a férjeknél), Cohen 2015 (14 este, fertőzéskockázat), Koğar 2024 (57 vizsgálatból 76 minta), Wakelin 2022 (20 vizsgálat, 19 közlemény), Kirk 2017 (szerzők: Rubin, a modell megalkotója), Hill 2007, Davis 2011 (Kapcsolati Alázat Skála).
+- Javított sávleírások (bf.N: 30 vagy kevesebb, sas.total: 33 vagy több), a pss.total E-alskála értelmezése (magas pont = alacsony megküzdési bizalom), jelöletlen rétegek jelölése, esetek nemi sztereotípiáinak cseréje (bf.N: Zita, Márton; via.humility: Dániel), gyermekkori okot állító mondatok feltételessé tétele.
+- Új vagy bővített részek: életkor és nem szerinti átlagok (bf.N), kiégés és Kötelességtudó (ft.O), emlékezeti torzítás és kulturális különbség (imago.n49), érzékenység és erőszak esetén segítségkérés (love.E), alskála-együttolvasat, terhelési példák és kilégítés (pss.total), nem és vágópont, szülői minta (sas.total), férfi skála korlátja és aszexualitás (ssss.PL), kultúra és vallás (via.humility), 5–6-os válaszok aránya, módok és fiatal eset (ysq.pu).
+- `content/sources.json`: 28 forrás kapott `check` és `claimCheck` bejegyzést (PubMed-rekord szerint); a `positive` forrás címkéje a szerzővel egészült ki.
+- en/de fordítás: a szerkezeti változások (új szakaszok, bekezdések, rétegjelölők) mindkét nyelven követve; a szövegen belüli módosítások nagy része még nincs átvezetve (lásd a PR-leírást).
+- Mért: a 9 fejezet szószáma (Részletesen/Mélyebben) bf.N 1063/3349, ft.O 878/1847, imago.n49 1170/2314, love.E 953/2353, pss.total 684/1296, sas.total 795/1768, ssss.PL 1029/1904, via.humility 957/1779, ysq.pu 1029/3513; közös szöveg 6–9,2%.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

@@ -95,6 +95,8 @@ Jeder dieser Sätze enthält Wahres, und jeder überschreitet auch eine Grenze. 
 
 **Berührung und Zwang.** Wenn Berührung unter Druck, Zwang oder in Angst geschieht, ist sie keine Sprache der Liebe, sondern eine Grenzverletzung.
 
+[magyarázat] **Niedriger Berührungswert und Empfindlichkeit.** Ein niedriger Wert muss keinen Mangel bedeuten. Für manche Menschen ist Berührung sinnlich zu viel: Kleidung, der Druck einer Umarmung oder eine unerwartete Berührung stört sie. Das kann eine natürliche Variante des Nervensystems sein; sensorische Empfindlichkeit ist zum Beispiel bei Menschen im Autismus-Spektrum häufig. Anderswo meidet jemand Berührung wegen Schmerzen, einer Krankheit oder einer früheren verletzenden Erfahrung. Dann kann auch „andere Zeichen sind wichtiger“ ein Schutz sein, keine Wahl. Wenn dir das bekannt vorkommt, ist es kein Fehler und kein Mangel: Die eigene Grenze zu kennen ist auch ein Wert, und man kann sie mit einer Fachperson sicher besprechen.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Bereiche 0–3, 4–7 und 8–12 haben wir der Lesbarkeit halber eingeführt; dahinter stehen keine Bevölkerungs- oder klinischen Daten. Die Zahl ist die Anzahl deiner zwölf Berührungsentscheidungen.

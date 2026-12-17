@@ -26,7 +26,7 @@ A kérdőív harminc kényszerválasztásos párból áll: mindegyikben két mon
 
 A mérés ipszatív: a harminc választásod összesen mindig harminc pont, ezért ha az érintés nő, valami másé csökken. Ha mind az öt kategóriát egyformán választanád, 6 körüli értéket kapnál. Az alacsony szám nem azt jelenti, hogy a testi közelség nem számít, csak azt, hogy a párosításokban többször döntöttél más mellett.
 
-A szám nem árulja el az érintési igényed nagyságát, az érzékenységedet, és azt sem, kitől esik jól. A mondatok partnerre szólnak; párkapcsolat nélkül gondolj egy közeli emberre. Nem szexuális kérdőív, és nem pótolja azt a beszélgetést, amelyben elmondod, mit szeretsz és mit nem. A magyar változat validációját nem találtam, a sávok helyi megállapodások.
+A szám nem árulja el az érintési igényed nagyságát, az érzékenységedet, és azt sem, kitől esik jól. A mondatok partnerre szólnak; párkapcsolat nélkül gondolj egy közeli emberre. Nem szexuális kérdőív, és nem pótolja azt a beszélgetést, amelyben elmondod, mit szeretsz és mit nem. A magyar változat validációja nem ismert, a sávok helyi megállapodások.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,7 @@ A szám nem árulja el az érintési igényed nagyságát, az érzékenységedet
 
 A sor egy helyzettel indul: nehéz nap, vita, búcsú, öröm. A test már jelez: a vállad felhúzódik, vagy közelebb húzódsz. Ha jön a mozdulat, biztonság vagy megkönnyebbülés követi, ha nem, üresség. A viselkedésben az eltérő igények összeakadhatnak: az egyik fél keres, a másik hátrébb lép, mert számára a jelenlét máshol van. A keresőt így elutasítottnak, a másikat sürgetettnek érezheti.
 
-[kutatás] A kutatás nem a szeretetnyelv-modellt, hanem magát az affektív érintést vizsgálta. Jakubiak és Feeney 2017-es elméleti áttekintése szerint a felnőtt közeli kapcsolatokban kapott szeretetteljes érintés összefügg a kapcsolati, lelki és testi jólléttel, részben a stressz csökkentésén, részben attól függetlenül ható mechanizmusokon keresztül. Cohen és munkatársai 404 egészséges felnőttnél azt találták, hogy a gyakoribb ölelés mérsékelte a mindennapi konfliktusok és a megfázásra való fogékonyság kapcsolatát. Holt-Lunstad és munkatársai 34 házaspárnál négyhetes „meleg érintés” beavatkozás után magasabb nyálbeli oxitocinszintet és alacsonyabb alfa-amiláz szintet mértek a kontrollcsoporthoz képest.
+[kutatás] A kutatás nem a szeretetnyelv-modellt, hanem magát az affektív érintést vizsgálta. Jakubiak és Feeney 2017-es elméleti áttekintése szerint a felnőtt közeli kapcsolatokban kapott szeretetteljes érintés összefügg a kapcsolati, lelki és testi jólléttel, részben a stressz csökkentésén, részben attól függetlenül ható mechanizmusokon keresztül. Cohen és munkatársai 404 egészséges felnőttnél, 14 estén át gyűjtött napi adatok és egy szándékos megfázásvírus-expozíció után azt találták, hogy a gyakoribb ölelés mérsékelte a konfliktusok miatt megnövekedő fertőzéskockázatot, és a fertőzött résztvevők közt a gyakoribb ölelés enyhébb betegségjelekkel járt. Holt-Lunstad és munkatársai 34 egészséges házaspárnál (68 fő, 20–39 évesek) négyhetes „meleg érintés” beavatkozás után a kontrollcsoporthoz képest magasabb nyálbeli oxitocinszintet és mindkét házastársnál alacsonyabb alfa-amiláz szintet mértek; a férjeknél a 24 órás szisztolés vérnyomás is alacsonyabb volt. Jakubiak és Feeney 2019-es kísérletei szerint a konfliktus előtti és alatti érintés javította a párok viselkedését a vitában, és csökkentette a stresszt.
 
 [magyarázat] Ezek a vizsgálatok az érintés általános hatását írják le, nem azt, hogy az érintés-nyelvű emberek profitálnak belőle jobban. A mi kérdőívünk ezt nem is vizsgálja.
 
@@ -48,7 +48,7 @@ Hogy az érintéshez fűződő viszonyod hogyan formálódott, nem tudhatjuk. N�
 
 [modell] A harmadik a kapcsolati tapasztalat: egy korábbi kapcsolatban az érintés lehetett az egyetlen biztos pont, vagy épp olyan helyzet jele, amiben nem volt választási lehetőséged. Ezért ugyanaz a gesztus két embernek egészen mást jelenthet.
 
-[magyarázat] A negyedik a kultúra és az élethelyzet: mennyi testi közelség természetes a közösségedben, a munkádban, a környezetedben, és mennyi jut abból az időből, amikor magadra vagy hagyatkozva.
+[magyarázat] A negyedik a kultúra és az élethelyzet: mennyi testi közelség természetes a közösségedben, a munkádban, a környezetedben, és mennyi jut abból az időből, amikor magadra vagy hagyatkozva. Kultúránként és generációnként is más a köszöntés, az ölelés és a nyilvános érintés szabálya: ami az egyik családban természetes, a másikban tolakodó lehet. Előfordulhat, hogy az egyik generáció kevésbé szokott hozzá a testi szeretetkifejezéshez, mint a másik. Ezért a különbség a ti szabályaitok között lehet, nem biztos, hogy valamelyikőtök hibája.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -56,9 +56,9 @@ Ha az érintés a legfontosabb jel, mögötte gyakran a biztonság, a megnyugvá
 
 A belső vita gyakran két mondat között zajlik: „kérnem kellene, de nem akarok tolakodni” és „ha tényleg törődne velem, nem kellene mondanom”. Aki közelséget szeretne, de fél az elutasítástól, kivár, és a vágyból idővel elégedetlenség lesz.
 
-## Hogyan hangzik a hang a testben és a nyelvben
+## Hogyan jelenik meg a testben és a szavakban
 
-Érintésnyelv esetén a testi jelek hamar megmutatkoznak: nyugodtabb légzés egy ölelésnél, ellazuló váll, ágyban a távolság okozta feszülés. Aki érintés nélkül marad, olykor bizonytalannak vagy fáradtnak érzi magát, és nem mindig tudja, miért.
+Érintésnyelv esetén a testi jelek hamar megmutatkoznak: nyugodtabb légzés egy ölelésnél, ellazuló váll, ágyban a távolság okozta feszülés. Előfordulhat, hogy aki érintés nélkül marad, bizonytalannak vagy fáradtnak érzi magát, és nem mindig tudja, miért.
 
 A szavak is árulkodnak: „miért nem ér hozzám?”, „mintha csak szobatársak lennénk”, vagy a másik oldalon „most ne”, „hagyj egy kicsit”. Érdemes megfigyelni, kérés-e a mondat vagy vád: az első teret ad, a második védekezést vált ki.
 
@@ -101,6 +101,8 @@ Mindegyik mondat tartalmaz igazságot, és mindegyik át is lép egy határt. Az
 **Érintés és elkerülő kötődés.** Elkerülő kötődési stílusnál az érintés zavaró lehet. Ha az ECR-skálán magas az elkerülés, és mégis erős érintésvágyat jelzel, az feszültséget jelenthet: közelséget akarsz, miközben a közelség fenyegető is lehet.
 
 **Érintés és kényszer.** Ha az érintés nyomásként, kényszerként vagy félelemben történik, az nem szeretetnyelv, hanem határsértés.
+
+[magyarázat] **Alacsony érintéspontszám és érzékenység.** Az alacsony szám mögött nem kell hiánynak lennie. Egyes embereknek az érintés érzékszervileg túl sok: a ruha, az ölelés nyomása vagy a váratlan érintés zavarja őket. Ez az idegrendszer természetes változata lehet; az autizmus spektrumán élő embereknél például gyakori az érzékszervi érzékenység. Máshol a fájdalom, egy betegség vagy egy korábbi bántó tapasztalat miatt kerüli valaki az érintést. Ilyenkor a „más jelek fontosabbak” mondat is lehet védelem, nem választás. Ha ez ismerős, nem hiba vagy hiány: a saját határod ismerete is érték, és szakemberrel biztonságosan lehet átbeszélni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -223,7 +225,7 @@ Gyűjts három dolgot, ami testi megnyugvást ad érintés nélkül: meleg zuhan
 
 ## Mikor érdemes segítséget kérni?
 
-A közelség iránti vágy nem kóros. Segítséget akkor érdemes keresni, ha a hiány hosszan tartó szomorúságot hoz, ha az érintés ijesztő emlékeket idéz, ha emiatt állandó a feszültség köztetek, vagy ha erőszak történt. Pszichológus, pszichoterapeuta, párterapeuta, első lépésként háziorvos is jó cím. Azonnali veszélynél 112; ha egyszerűen nehéz, a 116-123-on a Lelki Elsősegély munkatársai meghallgatnak.
+A közelség iránti vágy nem kóros. Segítséget akkor érdemes keresni, ha a hiány hosszan tartó szomorúságot hoz, ha az érintés ijesztő emlékeket idéz, ha emiatt állandó a feszültség köztetek, vagy ha erőszak történt. Ha valaki testi vagy lelki erőszakot, kényszerítést alkalmaz veled, vagy félsz otthon, ez nem kapcsolati nehézség, hanem biztonsági kérdés: közvetlen veszélyben hívd a 112-t, és keress áldozatsegítő szolgálatot vagy családon belüli erőszakkal foglalkozó segélyvonalat; ezek ingyenesek, és nem kell mindent elmondanod az első beszélgetésen. Pszichológus, pszichoterapeuta, párterapeuta, első lépésként háziorvos is jó cím. Azonnali veszélynél 112; ha egyszerűen nehéz, a 116-123-on a Lelki Elsősegély munkatársai meghallgatnak.
 
 ## Szakirodalom és korlátok {d}
 

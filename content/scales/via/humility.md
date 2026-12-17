@@ -28,23 +28,27 @@ Az Alázat a helyi, rövidített karaktererő-lista egyik eleme. Három állít�
 
 Fontos a tétel szerkezete. Mindhárom pozitívan fogalmaz, tehát aki kényelmesebben válaszol „nagyon”-ra, könnyen magas számot ad, akkor is, ha a mindennapokban ez nehezebben megy. Az alázatnál ez különösen éles dilemma: az önjellemzés és a viselkedés eltérhet, és maga a „nagyon alázatos vagyok” mondat is gyanús.
 
-A kérdőív nem hivatalos VIA-IS, hanem rövid helyi változat; a magyar nyelvű validációját nem találtam. A kutatásban használt eszközök, például Davis és munkatársai Relatív Alázat Skálája, tizenhat tételesek, és három részre bontják a fogalmat. Itt ennek a hármas szerkezetnek csak halvány lenyomata van.
+A kérdőív nem hivatalos VIA-IS, hanem rövid helyi változat; a magyar nyelvű validációja nem ismert. A kutatásban használt eszközök, például Davis és munkatársai Kapcsolati Alázat Skálája (Relational Humility Scale), tizenhat tételesek, és három részre bontják a fogalmat. Itt ennek a hármas szerkezetnek csak halvány lenyomata van.
 
 A skála nem mondja meg, honnan jön az alázatod, hogy mások hogyan látnak, és azt sem, hogy a visszafogottságod őszinte-e, vagy védekezés. Nem vizsgálja a szégyent, a gátlásokat vagy az önértékelés mélyebb sérülését.
+
+[magyarázat] Az alázat értelme kultúránként és vallásonként eltér. Egyes közösségekben az alázat a csendes, háttérben maradó viselkedést jelenti, máshol a hibák nyílt vállalását vagy a közösség előtti tiszteletet. A női szerepelvárások is befolyásolják, mi számít „alázatosnak”: ahol a nőktől a visszafogottságot várják, ott a háttérbe húzódás nem biztos, hogy alázat, lehet alkalmazkodás is. Bai és munkatársai (2017) vizsgálatában a „kicsi én” élménye kollektivista és individualista kultúrákban is megjelent, de a mértékében és tartalmában különbözött. Ezért a pontszámodat érdemes a saját közegedben, a saját értékeid szerint olvasni.
 
 ## Hogyan működik {d}
 
 [modell] Az alázat több apró megfigyelésből áll össze. Az egyik az, hogy pontosan látod, mit tudsz és mit nem. A másik, hogy az eredményeid mellett a szerencsét, a környezet és a mások hozzájárulását is észreveszed. A harmadik, hogy a saját fontosságod nem tölti ki a teret mások mellett.
 
-Davis és munkatársai (2011) a relatív alázatot személyiségítéletként írták le, amelyet mások is megformálhatnak rólad. Modelljükben három alskála szerepel: globális alázat, felsőbbrendűség (ennek hiánya) és a saját magadról alkotott pontos kép. Az öt tanulmányban az alázat együtt járt az empátiával, a megbocsátással és más erényekkel, és külön információt adott a HEXACO Őszinteség–Alázat dimenziója mellett is.
+Davis és munkatársai (2011) a kapcsolati alázatot személyiségítéletként írták le, amelyet mások is megformálhatnak rólad. Modelljükben három alskála szerepel: globális alázat, felsőbbrendűség (ennek hiánya) és a saját magadról alkotott pontos kép. Az öt vizsgálat közül a negyedikben az alázat együtt járt az empátiával, a megbocsátással és más erényekkel, az ötödikben pedig a skála többlet-információt adott a HEXACO Őszinteség–Alázat dimenziója mellett is.
 
-[magyarázat] Ebből az következik, hogy az alázat inkább kapcsolati fogalom, mint belső érzés: a kapcsolatban látszik meg, hogy tudsz-e hallgatni, kérdezni, kérni és köszönetet mondani. Ezért lehet, hogy egy csendes, visszahúzódó ember nem alázatos, és egy beszédes, magabiztos ember igen.
+[kutatás] Az intellektuális alázat, vagyis annak elismerése, hogy a meggyőződéseid tévesek is lehetnek, rokon, de más fogalom, mint a három tétel. Leary és munkatársai (2017) négy vizsgálatában az intellektuálisan alázatosabbak nyitottabbak, kíváncsibbak, jobban viselték a bizonytalanságot, kevésbé voltak dogmatikusak, és érzékenyebbek voltak az érvek erejére. A vizsgálat nem az alázat eredetét kutatta, és nem erre a rövid skálára épült.
+
+[magyarázat] Ebből az következik, hogy az alázat inkább kapcsolati fogalom, mint belső érzés: a kapcsolatban látszik meg, hogy tudsz-e hallgatni, kérdezni, kérni és köszönetet mondani. Ezért nem minden csendes, visszahúzódó ember alázatos, és előfordulhat, hogy egy beszédes, magabiztos ember is az.
 
 ## Honnan alakulhat ki {d}
 
 Az eredet ennél a skálánál nem olvasható le, és több útvonal is elképzelhető.
 
-[kutatás] Az intellektuális alázatot, vagyis annak elismerését, hogy a meggyőződéseid tévesek is lehetnek, négy vizsgálat elemezte (Leary és mtsai, 2017). Az intellektuálisan alázatosabbak nyitottabbak, kíváncsibbak, jobban viselik a bizonytalanságot és kevésbé dogmatikusak, érzékenyebbek az érvek erejére is.
+[magyarázat] Az eredetre vonatkozó, erre a három tételre irányuló vizsgálatot nem ismerünk. Az alábbi lehetőségek feltevések, és nem mért okok.
 
 [modell] Lehetséges útvonal az, ha gyerekként olyan felnőttektől láttad, hogy a hibát nem kell elrejteni. Egy másik az, ha hibázhattál úgy, hogy nem büntettek érte kegyetlenül. A harmadik útvonal a tapasztalat: egy kudarc, egy betegség vagy egy nagyobb közösségbe kerülés ráirányíthatja a figyelmet saját határaidra.
 
@@ -87,13 +91,13 @@ Fenntartó kör: a dicséretet elhárítod, a környezet kevesebbet dicsér, te 
 
 ## Erősségek és vakfoltok
 
-*Erősségek:* tanulékonyság, hiteles kapcsolatok, kisebb versengési kényszer, a visszajelzés elfogadása.
+*Erősségek:* tanulékonyság, hiteles kapcsolatok, kisebb versengési kényszer, a visszajelzés elfogadása. Például az, aki egy értekezleten meg tudja mondani, hogy „ezt nem tudom, nézzük meg együtt”, gyakran bizalmat épít a csapatban; aki a hibáját időben bevallja, azt kevésbé terheli a leleplezéstől való félelem.
 
 *Vakfoltok:* a saját eredmények alulértékelése, a nehezen kimondott igények, a háttérbe húzódás, az önbecsmérlés alázatnak álcázva.
 
 ## Megkülönböztetés
 
-**Alázat és alacsony önértékelés.** Az alázatos ember tud elfogadni egy dicséretet is; az alacsony önértékelés ezt elutasítja.
+**Alázat és alacsony önértékelés.** Az alázatos ember gyakran el tud fogadni egy dicséretet is; az alacsony önértékelés ezt inkább elutasítja.
 
 **Alázat és szégyen.** A szégyen azt súgja, hogy értéktelen vagy; az alázat azt, hogy tévedhetsz, és ez rendben van.
 
@@ -113,11 +117,11 @@ Az alábbi három sáv a felület saját felosztása az összegen; mások eredm�
 
 ## Esetek
 
-Dorka, Péter és Margit nem valódi emberek. Amit róluk olvasol, egy-egy elképzelhető út, nem előrejelzés.
+Dániel, Péter és Margit nem valódi emberek. Amit róluk olvasol, egy-egy elképzelhető út, nem előrejelzés.
 
-### Dorka, 29 éves, fejlesztő
+### Dániel, 29 éves, fejlesztő
 
-Dorka csapatmunkában ragyog, de ha a vezetője dicséri, mindig valaki másnak adja át az elismerést. Évértékelőn azt mondták neki, láthatatlan marad.
+Dániel csapatmunkában ragyog, de ha a vezetője dicséri, mindig valaki másnak adja át az elismerést. Évértékelőn azt mondták neki, láthatatlan marad.
 
 [példa] Itt az alázat és a szerénység mögött az a félelem is megjelenhet, hogy a dicséret felelősséggel jár.
 
@@ -126,7 +130,7 @@ Dorka csapatmunkában ragyog, de ha a vezetője dicséri, mindig valaki másnak 
 > „És ha csak a tényt mondod?”
 > „Hogy három hétig dolgoztam rajta? Az tény.”
 
-Dorka kipróbálja, hogy a megbeszélésen két mondatban elmondja, mit csinált, aztán megköszöni a segítséget.
+Dániel kipróbálja, hogy a megbeszélésen két mondatban elmondja, mit csinált, aztán megköszöni a segítséget.
 
 [kérdés] Mit tudnál tényként elmondani a munkádról, anélkül hogy dicsekednél?
 
@@ -205,7 +209,7 @@ Egy vitában két kérdést tegyél fel, mielőtt a saját álláspontodat elmon
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet Davis és munkatársai (2011) kapcsolati alázatmodelljére, Leary és munkatársai (2017) intellektuális alázat vizsgálatára, valamint Bai és munkatársai (2017) csodálatról szóló kutatására épül. Egy 2025-ös összegző áttekintés (Cebolla és mtsai) kiemelte az erősségfejlesztő beavatkozások közül a kedvességet, a humort, a reményt, a perspektívát és a hálát; az alázat nem szerepelt ezek között, ezért a gyakorlatok kipróbálási ötletek, nem bizonyított módszerek.
+[kutatás] A fejezet Davis és munkatársai (2011) kapcsolati alázatmodelljére, Leary és munkatársai (2017) intellektuális alázat vizsgálatára, valamint Bai és munkatársai (2017) csodálatról szóló kutatására épül. Egy 2025-ös összegző áttekintés (Cebolla és mtsai, 21 jellemerő, 162 randomizált vizsgálat) kiemelte az erősségfejlesztő beavatkozások közül a kedvességet, a humort, a reményt, a perspektívát és a hálát; az alázat nem szerepelt ezek között, ezért a gyakorlatok kipróbálási ötletek, nem bizonyított módszerek.
 
 [magyarázat] Az alázatnál az önbeszámoló különösen korlátos, hiszen aki nagyon alázatosnak tartja magát, éppen ezzel ellentmondásba kerül.
 

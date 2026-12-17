@@ -27,7 +27,7 @@ Er ist kein Diagnoseinstrument: Er stellt nicht fest, ob du eine Angststörung o
 
 Das Wesen des Neurotizismus ist eine empfindliche und langsam abklingende Stressreaktion. Dieselbe Situation (Kritik, Unsicherheit, eine Verspätung) löst bei einem höheren Wert eine stärkere innere Reaktion aus, die länger dauert und mehr Grübeln, Sorgen oder Selbstkritik in Gang setzt.
 
-Die Reaktivität ist nicht nur das Gefühl: Auch die Aufmerksamkeit wendet sich der möglichen Gefahr zu, und das Gedächtnis bewahrt negative Ereignisse besser. Deshalb sieht ein Mensch mit hohem Wert oft besser voraus, bereitet sich vor und nimmt feine Signale wahr, aber dieselben Fähigkeiten sind auch erschöpfend.
+[modell] Die Reaktivität ist nicht nur das Gefühl: Theoretischen Beschreibungen zufolge kann sich auch die Aufmerksamkeit auf mögliche Gefahren richten, und negative Ereignisse können besser im Gedächtnis bleiben. Das könnte erklären, warum viele Menschen mit hohem Wert sich gründlich vorbereiten und feine Signale bemerken, aber dieselben Neigungen können auch erschöpfend sein. Diese Beschreibung ist ein Modell, kein gemessenes Ergebnis über dich.
 
 [példa] Zwei Menschen verspäten sich gleichzeitig auf dem Weg zum Flughafen. Der eine sagt: „Es wird einen anderen Flug geben.“ Der andere spielt schon die schlimmsten Szenarien durch und sagt sogar den Plan fürs Abendessen ab. Beide erleben dieselbe Situation, aber der innere Alarm klingt in unterschiedlicher Lautstärke.
 
@@ -46,6 +46,10 @@ Die Reaktivität ist nicht nur das Gefühl: Auch die Aufmerksamkeit wendet sich 
 [magyarázat] Das sind Daten auf Gruppenebene. Das bedeutet nicht, dass jemand mit einem hohen Wert sicher ein Trauma erlebt hat, und auch nicht, dass jedes Trauma zu Neurotizismus führt. Auf eine konkrete Lebensgeschichte kannst du daraus nicht schließen.
 
 [modell] Den Theorien zufolge kann Neurotizismus durch hohe emotionale Belastung, ein unberechenbares oder kritisches Umfeld, anhaltenden Stress, fehlende Sicherheit oder ein Vorbild verstärkt werden, bei dem das Umfeld selbst ängstlich war. Verringern können ihn eine stabile, unterstützende Beziehung, verlässliche Bindung und eine Reihe bewältigbarer Herausforderungen. Mehrere Wege sind möglich, und nicht alle entstehen in der Kindheit.
+
+[kutatás] Auch die Lebenssituation im Erwachsenenalter spielt eine Rolle: Nach der Übersichtsarbeit von Jeronimus und Kollegen (2016) bleibt der Zusammenhang zwischen Neurotizismus und späteren Angst- und depressiven Symptomen langfristig bestehen, das Merkmal ist also auch inmitten erwachsener Belastungen und Risiken vorhanden. Langer Druck bei der Arbeit, Trauer, Krankheit oder eine Krise können den Wert daher vorübergehend erhöhen, ohne dass in der Kindheit etwas Außergewöhnliches geschehen wäre.
+
+[magyarázat] Das heißt nicht, dass Stress im Erwachsenenalter das Merkmal erzeugt. Es zeigt, dass dein Wert nicht nur ein Abdruck deiner Vergangenheit ist, sondern auch der gegenwärtigen Zeit.
 
 [kutatás] Die Lebensverlaufs-Metaanalyse von Roberts und Kollegen (2006), die auf 92 Stichproben beruht, verortete den Zuwachs an emotionaler Stabilität vor allem im Alter von 20 bis 40 Jahren. Der durchschnittliche Neurotizismus sinkt also, individuelle Verläufe können jedoch abweichen.
 
@@ -97,13 +101,13 @@ Die Reaktion wird durch Unsicherheit, Kritik, Verlust, Zeitdruck, Konflikt und K
 
 **Partnerschaft.** Hohe emotionale Reaktivität kann tiefere Verbundenheit, aber auch häufigere Spannungen bringen. Die beruhigende Anwesenheit des Partners hilft viel. Das Aussprechen des Gefühls hinter den Reaktionen verringert Missverständnisse.
 
-**Familie.** Die Angst eines Elternteils kann auf das Kind übergehen, wenn es seine Gefühle nicht bespricht. Eine ruhige, vorhersehbare Atmosphäre und die Akzeptanz von Gefühlen wirken schützend.
+[magyarázat] **Familie.** Es ist möglich, dass die Angst eines Elternteils das Kind beeinflusst, wenn über Gefühle nicht gesprochen wird. Nach der Erfahrung vieler Familien helfen eine ruhige, vorhersehbare Atmosphäre und die Annahme der Gefühle.
 
 **Arbeit.** Empfindlichkeit kann Voraussicht, Gründlichkeit und Empathie geben. Druck, Kritik und Unsicherheit können besonders belastend sein, und das Burnout-Risiko steigt.
 
-**Freundschaft.** Menschen mit hohem Wert pflegen oft tiefe, unterstützende Freundschaften, aber es kann schwerfallen, um Hilfe zu bitten, weil sie sich als Last fühlen.
+[magyarázat] **Freundschaft.** Bei hohem Wert kann es vorkommen, dass dich auch Freundschaften tief berühren, zugleich kann es schwerfallen, um Hilfe zu bitten, weil du dich als Last empfindest.
 
-**Gesundheit.** Anhaltende Anspannung kann Schlafstörungen, Verdauungsbeschwerden und Kopfschmerzen verursachen. Bewegung, Schlaf und Ruhe sind Schutzfaktoren.
+[magyarázat] **Gesundheit.** Anhaltende Anspannung kann mit Schlafstörungen, Verdauungsbeschwerden oder Kopfschmerzen zusammenhängen; dahinter können auch andere Ursachen stehen, daher sollte bei anhaltenden Beschwerden ein Arzt hinsehen. Bewegung, Schlaf und Ruhe helfen vielen.
 
 **Wohlbefinden.** Neurotizismus erwies sich in der Metaanalyse von 2020, die 462 Studien (n = 334 567) zusammenfasst, als einer der wichtigsten Persönlichkeitsprädiktoren des Wohlbefindens; auch Extraversion und Gewissenhaftigkeit spielten dort eine herausgehobene Rolle (Anglim und Kollegen). Es ist eine Korrelation und zeigt keine Richtung.
 
@@ -142,6 +146,13 @@ Eine höhere Gesamtsumme (12–60) bedeutet größere Reaktivität. Die Bereiche
 **Hoch (über 43).** Erhöhte emotionale Reaktivität: Sorge, Wut oder Traurigkeit sind stärker und bleiben länger. Das ist kein Fehler und keine Diagnose, dennoch lohnt es sich, sich bewusst damit zu beschäftigen.
 
 Wenn neben einem hohen Wert auch anhaltend gedrückte Stimmung, Erschöpfung, Schlafstörung oder Hoffnungslosigkeit vorhanden sind, lohnt es sich, mit einer Fachperson zu sprechen.
+
+## Durchschnitte nach Alter und Geschlecht
+
+Dein Wert ist nicht nach Alter oder Geschlecht normiert: Die Plattform zeigt nicht, wo du im Vergleich zu Menschen ähnlichen Alters oder Geschlechts stehst.
+
+[kutatás] Nach der Lebensverlaufs-Übersicht von Roberts und Kollegen (2006) steigt die durchschnittliche emotionale Stabilität vor allem zwischen 20 und 40 Jahren, und Geschlecht sowie der Anteil der Ausgeschiedenen beeinflussten das Muster der Veränderung kaum. Daraus folgt nicht, dass das Niveau des Werts bei allen Geschlechtern gleich wäre; dazu sagt diese Quelle nichts. Auch deshalb lohnt es sich, dich mit deinen eigenen früheren Werten zu vergleichen statt mit denen anderer.
+
 
 ## Die sechs Facetten des Neurotizismus
 
@@ -225,7 +236,7 @@ Ein hoher Wert gibt für sich genommen keinen Anlass zur Sorge. Es lohnt sich, H
 
 ## Fallbeispiele
 
-Dalma, Zoltán und Mária sind erfundene Figuren und verweisen nicht auf reale Menschen. Dein Weg kann sich anders entwickeln.
+Dalma, Zita und Márton sind erfundene Figuren und verweisen nicht auf reale Menschen. Dein Weg kann sich anders entwickeln.
 
 ### Dalma, 29 Jahre, Juristin
 
@@ -245,43 +256,43 @@ Was lohnt sich zu beobachten? Der Plan hat das Gefühl des Kontrollverlusts verr
 
 [kérdés] Was wären deine drei Schritte, wenn deine größte Befürchtung einträte?
 
-### Zoltán, 47 Jahre, Führungskraft
+### Zita, 47 Jahre, Führungskraft
 
-Zoltán gerät schnell in Wut, wenn etwas nicht nach seinem Plan läuft. Danach hat er Schuldgefühle und erklärt sich tagelang. Sein Team nähert sich ihm vorsichtig. Zu Hause formuliert seine Frau es so: „Ich fühle mich, als ginge ich auf Eierschalen.“ Zoltán steht ratlos da: Seiner Meinung nach verlangt er nur einen hohen Maßstab.
+Zita gerät schnell in Wut, wenn etwas nicht nach ihrem Plan läuft. Danach hat sie ein schlechtes Gewissen und rechtfertigt sich tagelang. Ihr Team nähert sich ihr vorsichtig. Zu Hause sagt ihr Mann: „Ich habe das Gefühl, auf Eierschalen zu gehen.“ Zita ist ratlos: Ihrer Ansicht nach verlangt sie nur hohe Maßstäbe.
 
-[példa] Bei Zoltán wendet sich die Reaktivität der Wut zu. Die äußere Kontrolle (Fordern) ist auch ein Abführen der inneren Anspannung.
+[példa] Bei Zita wendet sich die Reaktivität der Wut zu. Das Fordern kann auch ein Abführen innerer Anspannung sein.
 
-Seine Frau sagt in einem ruhigen Moment:
+Ihr Mann sagt in einem ruhigen Moment:
 
 > „Ich möchte, dass du weißt: Ich habe nicht Angst vor Fehlern, sondern vor deiner Stimme.“
-> „Ich will nicht so reden.“
+> „Ich will nicht so sprechen.“
 > „Was würde dir helfen, es zu bemerken, bevor deine Stimme lauter wird?“
 
-Zoltán lernt die körperlichen Zeichen: Er spürt die Anspannung im Nacken, bevor er ausbricht. In diesem Moment atmet er fünfmal langsam aus und sagt: „Ich brauche eine Minute Pause.“ Sein Team und seine Familie bemerken die Veränderung.
+Zita beobachtet ihre körperlichen Zeichen: Sie spürt die Anspannung im Nacken, bevor sie ausbricht. Dann atmet sie fünfmal langsam aus und sagt: „Ich brauche eine Minute Pause.“ Ihr Team und ihre Familie bemerken die Veränderung.
 
-Was lohnt sich zu beobachten? Das erste Zeichen war der Körper, nicht der Gedanke. Der Satz, mit dem er um eine Pause bittet, unterdrückt die Wut nicht, sondern gibt Zeit für die Wahl.
+Dieses Beispiel handelt von Anspannung durch Wut, die sich noch mit einer Pause und einem Gespräch handhaben lässt. Wenn dir nahestehende Menschen Angst vor dir haben, wenn jemand wegen der Wut verletzt wird oder wenn deine Wut nicht mehr beherrschbar erscheint, ist das keine Aufgabe für eine Selbsthilfeübung mehr: Hole dir professionelle Hilfe. Rufe bei unmittelbarer Gefahr die 112 an, und wenn du um dich oder jemand anderen fürchtest, ist auch die 116-123 erreichbar.
 
-[kérdés] Welches körperliche Zeichen meldet sich zuerst, wenn du angespannt wirst?
+[kérdés] Welches körperliche Signal meldet sich zuerst, wenn du angespannt wirst?
 
-### Mária, 54 Jahre, Lehrerin
+### Márton, 54 Jahre, Lehrer
 
-Mária hat Angst vor Veränderungen, und wegen des an der Schule eingeführten neuen Systems schläft sie seit Monaten nicht gut. Bei der Arbeit sagt sie, dass es ihr „gut geht“, zu Hause weint sie aber. Ihrem Mann zufolge zieht sie sich immer mehr zurück. Mária denkt, dass sie „schwach“ ist, weil andere es bewältigen können.
+Márton hat Angst vor Veränderungen, und wegen des an der Schule eingeführten neuen Systems schläft er seit Monaten schlecht. Bei der Arbeit sagt er, es gehe ihm „gut“, doch zu Hause wird er still und sitzt immer öfter allein in der Küche. Seine Frau sagt, er ziehe sich immer mehr zurück. Márton denkt, er sei „schwach“, weil andere damit zurechtkommen.
 
-[példa] Bei Mária vermischt sich die hohe Reaktivität mit dem Stress der Veränderung und mit dem Rückzug. Wenn die gedrückte Stimmung anhält, lohnt es sich, sich mit einer Fachperson abzustimmen.
+[példa] Bei Márton vermischt sich die hohe Reaktivität mit dem Stress der Veränderung und mit Rückzug. Wenn die gedrückte Stimmung anhält, lohnt es sich, mit einer Fachperson zu sprechen.
 
-Ihr Mann fragt am nächsten Tag:
+Am nächsten Tag fragt ihn seine Frau:
 
-> „Meinst du, wir sollten mit jemandem sprechen?“
+> „Meinst du, wir sollten mit jemandem reden?“
 > „Mit einem Psychologen?“
-> „Oder mit der Ärztin. Nicht weil du schwach bist, sondern weil du seit Monaten nicht schläfst.“
+> „Oder mit dem Arzt. Nicht weil du schwach bist, sondern weil du seit Monaten nicht schläfst.“
 
-Mária geht zur Hausärztin, die eine Schlafuntersuchung und eine psychologische Beratung empfiehlt. Nach dem ersten Gespräch bemerkt Mária: „Ich hätte nicht gedacht, dass es so viel hilft, wenn jemand einem zuhört.“
+Márton geht zum Hausarzt, der eine Schlafuntersuchung und eine psychologische Beratung empfiehlt. Nach dem ersten Gespräch bemerkt Márton: „Ich hätte nicht gedacht, dass es so viel hilft, wenn jemand einfach zuhört.“
 
-Was lohnt sich zu beobachten? Monatelange Schlafstörung und Rückzug sind ein Signal, bei dem Hilfe von außen nötig ist. Um Hilfe zu bitten ist keine Schwäche.
+Monatelange Schlafstörungen und Rückzug können ein Zeichen sein, dass Hilfe von außen gut wäre. Um Hilfe zu bitten ist keine Schwäche.
 
 [kérdés] Seit wann spürst du die Anspannung, und wem hast du davon erzählt?
 
-**Was zeigen die drei Geschichten zusammen?** Dalma hat einen Plan gemacht, Zoltán hat das Zeichen des Körpers und eine Pause genutzt, Mária hat um Hilfe gebeten. Die Reaktivität verschwand bei keinem von ihnen, wurde aber handhabbar, weil jemand ihre Gefühle ernst genommen hat.
+**Was zeigen die drei Geschichten zusammen?** Dalma hat einen Plan gemacht, Zita hat das Zeichen des Körpers und eine Pause genutzt, Márton hat um Hilfe gebeten. Die Reaktivität verschwand bei keinem von ihnen, wurde aber leichter tragbar, weil jemand ihre Gefühle ernst nahm.
 
 ## Beispiele für die Kommunikation
 
