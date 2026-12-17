@@ -2,7 +2,6 @@
 id: via.beauty
 title: Sinn für das Schöne
 ---
-
 ## Kurz gesagt {r}
 
 [példa] An einem Novembernachmittag siehst du aus dem Zugfenster ein nebliges Tal und vergisst für eine halbe Minute, wohin du unterwegs bist. Ein andermal läuft dir bei einem Konzert ein Schauer über den Rücken, oder du wirst gerührt, wenn du das außergewöhnliche Geschick eines ganz gewöhnlichen Menschen siehst. Und dann gibt es Momente, in denen du dieselbe Landschaft nicht einmal bemerkst, weil du auf dein Handy schaust.
@@ -39,13 +38,13 @@ Der Wert zeigt den Ursprung nicht, und mehrere Wege können zusammenhängen.
 
 [kutatás] Bratman und Kolleginnen und Kollegen (2015) zeigten mit gesunden Teilnehmenden, dass ein neunzigminütiger Spaziergang in der Natur das selbstberichtete Grübeln und die Aktivität des damit in Verbindung gebrachten Hirnareals, des subgenualen präfrontalen Kortex, verringerte, ein Spaziergang in der Stadt dagegen nicht.
 
-[magyarázat] Die Studie bezog sich nicht auf das Schöne, sondern auf die in der Natur verbrachte Zeit, und sie sagt nichts darüber, wie viel Zeit ein bestimmter Mensch braucht oder was er dabei fühlt. Sie deutet aber darauf hin, dass auch das Umfeld mitprägt, wie stark du die Wirkung des Schönen spürst.
+[magyarázat] Die Studie betraf die in der Natur verbrachte Zeit, nicht die Schönheit, und sagt nichts über einen bestimmten Menschen aus. Sie deutet an, dass auch die Umgebung formen kann, wie sehr dich Schönheit berührt.
 
 [magyarázat] Auch ein Weg in die Gegenrichtung ist möglich: In Zeiten anhaltender Überlastung, Trauer oder gedrückter Stimmung erreicht dich das Schöne weniger, und das ist kein Charakterfehler.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter der Sehnsucht nach dem Schönen steht oft das Bedürfnis nach Sinn, Verbundenheit und Beruhigung. Wenn der Alltag diese nicht gibt, kann der Anblick der Natur, Musik oder eine herausragende Leistung ein zeitweiliger Ersatz sein, in anderen Fällen eine echte Quelle.
+[modell] Hinter der Sehnsucht nach dem Schönen steht oft das Bedürfnis nach Sinn, Verbundenheit und Beruhigung. Wenn der Alltag diese nicht gibt, kann der Anblick der Natur, Musik oder eine herausragende Leistung ein zeitweiliger Ersatz sein, in anderen Fällen eine echte Quelle.
 
 Die innere Spannung zieht sich oft zwischen „Ich habe keine Zeit, innezuhalten“ und „Es fehlt mir, dass mich etwas berührt“. Ein andermal steht die Stimme „Das ist doch nur überflüssige Rührseligkeit“ gegen die Sehnsucht.
 
@@ -72,6 +71,8 @@ Aufrechterhaltender Kreislauf: Wegen der Eile bemerkst du das Schöne nicht, des
 
 **Freundschaft.** Ein gemeinsam erlebtes Naturerlebnis oder Konzert hinterlässt eine längere Erinnerung als viele kleinere Unternehmungen.
 
+**Zugang.** Natur oder ein Konzert sind nicht für alle erreichbar: Es hängt auch von Wohnort, Geld, Zeit, Gesundheit und Arbeitszeiten ab. Wenn du an solche Erlebnisse nicht herankommst, ist ein niedrigerer Wert kein Mangel an Empfänglichkeit; Schönheit kann auch in kleineren Formen erscheinen (ein Fenster, ein im Radio gehörtes Lied, ein gut geschriebener Satz, die geschickte Arbeit einer Kollegin oder eines Kollegen).
+
 **Familie.** Kinder lernen, auf das Schöne zu achten, wenn du es ihnen auch zeigst; zugleich kann das „Schau mal, wie schön“ für sie manchmal eine Last sein.
 
 **Arbeit.** Der Sinn für Vortrefflichkeit stärkt das Qualitätsbewusstsein. Übertrieben kann er allerdings zu einem Perfektionszwang führen.
@@ -90,17 +91,19 @@ Aufrechterhaltender Kreislauf: Wegen der Eile bemerkst du das Schöne nicht, des
 
 **Schönheit und Neugier (via.curiosity).** Neugier fragt und erkundet; der Sinn für das Schöne hält inne und nimmt auf.
 
-**Empfänglichkeit und gedrückte Stimmung.** Wenn nichts schön ist, nichts dich berührt und das seit Wochen anhält, ist das etwas anderes als ein niedriger Wert. Das verdient ein Gespräch mit einer Fachperson.
+**Empfänglichkeit und gedrückte Stimmung.** Wenn nichts schön ist, nichts dich berührt und das seit Wochen anhält, ist das etwas anderes als ein niedriger Wert. Emotionale Taubheit oder die Unfähigkeit, Freude zu empfinden (wenn früher gern Gemachtes nicht mehr wirkt), kann auch Begleiter gedrückter Stimmung, von Burnout oder Trauer sein und ist kein Charakterfehler. Wenn das länger als zwei Wochen anhält oder auch Schlaf, Appetit oder Arbeit leiden, sprich mit einer Hausärztin oder einem Hausarzt oder mit einer Psychologin oder einem Psychologen; wenn dir der Gedanke kommt, dass das Leben nicht lebenswert ist, ruf 116-123 an, bei unmittelbarer Gefahr 112.
+
+**Natürliche, künstlerische und moralische Schönheit.** Das dritte Item fragt nach hervorragender menschlicher Leistung, und das steht der moralischen Schönheit nahe: der Ergriffenheit, die die Güte, der Mut oder das Können eines anderen Menschen auslöst. [modell] Dieses erhebende Gefühl kann sich vom Erleben natürlicher oder künstlerischer Schönheit unterscheiden: Es richtet sich nicht auf den Anblick, sondern auf eine menschliche Tat und weckt oft den Wunsch „ich könnte auch besser sein". Die Skala von Diessner et al. (2008), die sich auch auf Haidts Arbeit stützt, misst die drei Arten von Schönheit getrennt; wenn du beim dritten Item des Fragebogens hoch und bei den anderen niedrig angekreuzt hast, bedeutet das nicht weniger Empfänglichkeit, sondern eine andere Quelle.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die folgenden drei Bereiche sind die eigene Einteilung der App für die Summe von 3 bis 15; sie lassen sich mit den Ergebnissen anderer nicht vergleichen.
+Die drei Bereiche unten sind die orientierende Einteilung dieses Kapitels für die Summe von 3–15 (die App bildet bei diesem Maß keine Bereiche, sondern erstellt nur eine Rangfolge); mit den Ergebnissen anderer sind sie nicht vergleichbar.
 
 **Niedrig (3–7).** Du fühlst dich selten von Natur, Kunst oder Vortrefflichkeit berührt. Vielleicht erreicht dich etwas anderes (zum Beispiel Gespräch oder Bewegung), oder es bleibt gerade wenig Raum dafür.
 
 **Mittel (8–11).** In manchen Bereichen bist du empfänglich, in anderen weniger; bei vielen sticht eine der drei Quellen hervor.
 
-**Hoch (12–15).** Natur, Kunst und Vortrefflichkeit berühren dich leicht. Es lohnt sich darauf zu achten, dass das Schöne nicht die Lösung der schwierigeren, weniger schönen Dinge ersetzt.
+**Hoch (12–15).** Natur, Kunst und Exzellenz berühren dich leicht. Das ist eine Stärke; wenn du merkst, dass du vor Schwererem ins Schöne flüchtest, verdient das eine Frage, ist aber keine Regel.
 
 ## Fallbeispiele
 
@@ -172,9 +175,9 @@ Nimm jeden Tag eine einzige schöne Sache wahr und schreib sie in einem Satz auf
 
 ### 2. Neunzig Minuten in der Natur
 
-*Ziel:* das Grübeln zu lösen. *Dauer:* einmal pro Woche, einen Monat lang.
+*Ziel:* Zeit in der Natur ausprobieren. *Zeit:* einmal pro Woche, einen Monat lang.
 
-Geh ohne Handy oder mit leise gestelltem Ton in grüner Umgebung spazieren. Achte darauf, was du hörst und siehst.
+Geh in grüner Umgebung ohne Handy oder mit leisem Ton spazieren. Achte darauf, was du hörst und siehst. Bratman et al. untersuchten einen einzelnen 90-minütigen Spaziergang; über die Wirkung wöchentlicher Wiederholung sagt das nichts; das ist eine Idee, keine bewiesene Methode.
 
 *Pass auf:* Wenn dich in der Natur Trauer oder Angst überkommt, kürze den Spaziergang ab und ruf jemanden an.
 
@@ -196,7 +199,7 @@ Wähle ein Musikstück, ein Bild oder ein Gedicht und zeig es jemandem ohne Erkl
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Das Kapitel stützt sich auf die Skala zum Schönheitserleben von Diessner und Kolleginnen und Kollegen (2008), die Ehrfurchtsstudien von Piff und Kolleginnen und Kollegen (2015) sowie Bai und Kolleginnen und Kollegen (2017) und das Naturspaziergang-Experiment von Bratman und Kolleginnen und Kollegen (2015). Die zusammenfassende Übersicht von 2025 (Cebolla et al.) hob für den Sinn für das Schöne keine gut belegte Intervention hervor, deshalb sind die Übungen Ideen, keine erprobten Methoden.
+[kutatás] Das Kapitel stützt sich auf die Skala zum Schönheitserleben von Diessner und Kollegen (2008), die Bewunderungsstudien von Piff und Kollegen (2015) sowie Bai und Kollegen (2017) und das Naturspaziergang-Experiment von Bratman und Kollegen (2015). Der zusammenfassende Review von 2025 (Cebolla et al.: 162 randomisierte Studien, 33 032 Teilnehmende) fand die beste Evidenz für die Förderung von Freundlichkeit, Humor, Hoffnung, Perspektive und Dankbarkeit; die Wertschätzung von Schönheit gehört nicht dazu, daher sind die Übungen Ideen, keine erprobten Methoden.
 
 [magyarázat] Die Forschung zu Ehrfurcht und Naturerleben misst die Empfänglichkeit für das Schöne nicht direkt, die hier beschriebenen Zusammenhänge sind also Hypothesen.
 

@@ -2,7 +2,6 @@
 id: smi.happy
 title: Glückliches Kind
 ---
-
 ## Kurz gesagt {r}
 
 [példa] Es ist ein regnerischer Nachmittag, vor der Bushaltestelle liegt eine riesige Pfütze. Mit sechs Jahren wärst du hineingesprungen, mit beiden Füßen, laut. Jetzt gehst du drum herum, aber für einen Moment lächelst du, und in dir regt sich etwas, das gern hineinspringen würde. Dann kommt der Bus, und der Moment verfliegt.
@@ -17,7 +16,7 @@ title: Glückliches Kind
 
 Die lokale Version des SMI untersucht dreizehn Modi mit insgesamt fünfundsechzig Aussagen. Beim Glücklichen Kind hast du fünf Aussagen bewertet: dass du dich glücklich fühlst, dass du dich verspielt und spontan fühlst, dass du auch die kleinen Dinge genießt, dass du dich in der Welt sicher fühlst und dass du neugierig auf das Leben bist. Bei jeder Aussage konntest du zwischen „nie“ und „immer“ aus sechs Stufen wählen; das Ergebnis ist der Durchschnitt der fünf Antworten. Weil es nur fünf Items sind, verschiebt eine um eine Stufe veränderte Antwort den Durchschnitt um 0,2, deshalb haben die Dezimalstellen keine Bedeutung.
 
-Die ursprünglichen Autoren, Lobbestael und Kollegen, haben das 118 Items umfassende kurze Schema Mode Inventory an einer gemischten Stichprobe von 863 Personen untersucht: Sie fanden vierzehn Faktoren, die interne Reliabilität der Subskalen lag zwischen 0,79 und 0,96, die Konstruktvalidität war mäßig. Diese Angaben gelten für die lange Version. Dein Fragebogen ist der Auszug mit fünf Items in lokaler Übersetzung, für den es keine Normdaten und keine Reliabilitätskennwerte gibt, und die ungarische Formulierung der Aussagen wurde nicht unabhängig überprüft. Die Messung positiver Modi ist auch in der Fachliteratur weniger ausgereift: Nach dem explorativen Überblick von 2026 über die positiven Konzepte der Schematherapie (van Donzel und Kollegen, 47 Publikationen) werden diese am häufigsten mit dem SMI und dem Young Positive Schema Questionnaire erfasst, die empirische Evidenz für positive schematherapeutische Interventionen fehlt jedoch noch.
+Das Modusmodell und das ursprüngliche Schema Mode Inventory sind mit Young, Arntz und Atkinson (2007) verbunden; die 118-Item-Kurzform untersuchten Lobbestael und Kollegen (2010) an einer Stichprobe von 863 Personen aus Nicht-Patienten- und Patientengruppen: Sie fanden vierzehn Faktoren, die interne Reliabilität der Subskalen lag zwischen 0,79 und 0,96, die Konstruktvalidität war mäßig. Diese Angabe betrifft die lange Version. Dein Fragebogen besteht aus fünf von der Plattform formulierten Aussagen, die dem Inhalt des Modus Glückliches Kind folgen; welchem ursprünglichen SMI-Item jede entspricht, wurde nicht geprüft, daher gilt er nicht als Übersetzung der Originalskala. Normdaten und ein Reliabilitätskennwert liegen nicht vor. Auch die Messung positiver Modi ist in der Literatur weniger ausgereift: Laut einem Scoping Review von 2026 zu positiven Konzepten der Schematherapie (van Donzel und Kollegen, 47 Publikationen) werden sie meist mit dem SMI und dem Young Positive Schema Questionnaire gemessen, während empirische Belege für positive schematherapeutische Interventionen noch fehlen.
 
 Dieses Ergebnis ist nicht das Maß deines Glücks in dem Sinne, wie Lebenszufriedenheits- oder Wohlbefindensfragebögen es messen. Vier Items decken Stimmung, Verspieltheit und Offenheit ab, „Ich fühle mich in der Welt sicher“ handelt dagegen eher davon, wie du dich zu deiner Umgebung verhältst, und im Durchschnitt verschwimmen die beiden. Der Durchschnitt verrät nicht, was ein hohes oder niedriges Niveau verursacht, und auch nicht, was in deiner Kindheit geschehen ist. Er zeigt nicht an, ob „bei dir alles in Ordnung ist“, und ersetzt keine Untersuchung auf Stimmungs- oder Angstprobleme.
 
@@ -27,11 +26,11 @@ Dieses Ergebnis ist nicht das Maß deines Glücks in dem Sinne, wie Lebenszufrie
 
 Einfacher gesagt: Das Sicherheitsgefühl gibt dem Spiel Raum, das Spiel schafft Verbundenheit und Freude, und die Freude steigert wiederum das Sicherheitsgefühl. Der Kreislauf läuft selten durchgehend; ein vorwurfsvoller Gedanke oder ein kleiner Misserfolg kann ihn unterbrechen.
 
-[kutatás] Nach Fredricksons Theorie erweitern positive Emotionen das Spektrum deiner momentanen Denk- und Handlungsmöglichkeiten und bauen dadurch mit der Zeit dauerhafte Ressourcen auf: körperliche, intellektuelle, soziale und seelische. Laut der Veröffentlichung der Autorin von 2001 lag dafür vorläufige empirische Evidenz vor, viele Fragen blieben jedoch offen. Der Überblick von Garland und Kollegen von 2010 ergänzt, dass positive Emotionen die Bewältigung stärken können und dass Achtsamkeit und die Meditation liebevoller Güte zwei Wege sein können, solche Emotionen hervorzurufen.
+[kutatás] Nach Fredricksons Theorie erweitern positive Emotionen dein momentanes Spektrum an Gedanken und Handlungen und bauen dadurch mit der Zeit dauerhafte Ressourcen auf: körperliche, intellektuelle, soziale und seelische. Laut Garland et al. (2010) können positive Emotionen die Bewältigung stärken.
 
 [kutatás] Zur Verspieltheit: In der explorativen Untersuchung von Farley und Kollegen mit 175 australischen Erwachsenen zeigte die Verspieltheit den stärksten positiven Zusammenhang mit positiven Emotionen, mit dem Aufgehen in anderen Menschen und in Tätigkeiten, mit Beziehungen, mit dem Sinnerleben und mit dem Wohlbefinden insgesamt. Carey und Kollegen fanden bei 345 jungen australischen Erwachsenen, dass verspielte Bewegung über größere Freude und bessere Emotionsregulationsfähigkeit mit mehr positiven und weniger negativen Emotionen zusammenhängt. Mit dem Selbstwert und mit der bewegungsbezogenen Selbstwirksamkeit fand sich dagegen kein Zusammenhang.
 
-[magyarázat] Beide Studien sind einmalige Querschnitte per Fragebogen, daher lässt sich nicht entscheiden, ob Verspieltheit das Wohlbefinden steigert oder ob Menschen, denen es besser geht, mehr spielen. Wahrscheinlich stimmt beides. Sie legen aber nahe, dass Spiel kein Luxus ist: Es kann auch Teil der Emotionsregulation sein. In der qualitativen Untersuchung von Yakın und Arntz mit zehn Teilnehmenden, die durch einen relativ starken Modus Gesunder Erwachsener gekennzeichnet waren, erfüllten die Kindmodi den Erwachsenenteil mit Spontaneität und Glück, und der Erwachsene gab ihnen Schutz und Fürsorge. Diese Wechselwirkung könnte der wichtigste Gedanke dazu sein, wie der Modus funktioniert.
+[magyarázat] Beide Studien sind einmalige Fragebogen-Querschnitte, daher lässt sich nicht entscheiden, ob Verspieltheit das Wohlbefinden steigert oder ob es denen, die sich besser fühlen, leichter fällt zu spielen. Wahrscheinlich stimmt beides. Sie legen nahe, dass Spiel kein Luxus ist: Es kann auch Teil der Emotionsregulation sein. Die Wechselwirkung ist ein möglicher Gedanke über die Funktionsweise des Modus, lässt sich aber aus einer qualitativen Stichprobe von zehn Personen nicht verallgemeinern.
 
 ## Woher er kommen kann und wie er sich stärken kann {d}
 
@@ -43,7 +42,7 @@ Was bei dir hinter der Zahl steht, sagt die Skala nicht. Es sind mehrere Wege de
 
 Das Umgekehrte kann ebenfalls stimmen. In einem sehr liebevollen Zuhause kann das Spiel fehlen, wenn Fürsorge dort Arbeit, Leistung und Pflicht bedeutete. Für jemand anderen boten neben einer schweren Kindheit gerade Fantasie und Spiel Zuflucht, und diese Fähigkeit hat er oder sie auch als Erwachsener bewahrt. Deshalb bedeutet ein niedriger Wert keinen Schaden, und ein hoher beweist nicht, dass alles gut war.
 
-Zur Stärkung des Modus gehört auch die Gegenwart. Ein ausgebranntes Jahr, ein Umzug, eine Trauer oder eine zu dichte Phase lässt ihn verblassen, eine unterstützende Beziehung, Erholung und ein Neuanfang können ihn wieder hervorrufen. Dazu braucht es auch nicht immer eine große Veränderung: Die Verspieltheit kehrt oft in kleinen Dosen zurück.
+Auch die Gegenwart zählt: Ein ausgebranntes Jahr, ein Umzug oder Trauer können ihn verblassen lassen, eine unterstützende Beziehung und Erholung können ihn wieder hervorholen. Die Verspieltheit kehrt oft in kleinen Dosen zurück.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -108,7 +107,11 @@ Die Bewältigungsstile können hier so aussehen. Unterordnung: Du spielst nur, w
 
 **Verletzliches Kind.** Die beiden Modi sind kein Gegensatzpaar: Derselbe Mensch kann innerhalb eines Tages beide erleben, und ein hoher Wert beim Glücklichen Kind schließt einen hohen Wert beim Verletzlichen Kind nicht aus.
 
-**Lebenszufriedenheit und Wohlbefinden.** Der WHO-5 oder die Lebenszufriedenheitsskala misst ein anderes Konstrukt, und deren Punktwerte lassen sich mit diesem Durchschnitt nicht vergleichen.
+**Lebenszufriedenheit und Wohlbefinden.** Der WHO-5 (who5.total) oder die Lebenszufriedenheitsskala (swls.total) messen ein anderes Konstrukt, und ihre Werte lassen sich mit diesem Mittelwert nicht vergleichen. Ein hoher Mittelwert beim Glücklichen Kind kann mit gutem Befinden einhergehen, ist aber keine Regel: Befinden und Modus stellen unterschiedliche Fragen.
+
+**Verwandte Stärken.** Drei Stärken des VIA-Profils liegen dem Modus nahe: Begeisterung (via.zest) bedeutet Energie und Loslegen, Neugier (via.curiosity) die Zuwendung zum Neuen, Humor (via.humor) die spielerische Stimme. Sie messen auf der Ebene von Charakterzügen, während das Glückliche Kind ein momentaner innerer Zustand ist; zusammen gelesen können sie zeigen, ob Verspieltheit zu deiner Veranlagung gehört oder eher an eine Situation gebunden ist. Ob beides bei dir zusammenhängt, lässt sich aus den Zahlen nicht sagen.
+
+**Glückliches Kind und Gesunder Erwachsener.** Der Modus Gesunder Erwachsener (smi.healthy) gibt Schutz, Grenzen und Fürsorge, das Glückliche Kind Spiel und Spontaneität. In der Interviewstudie von Yakın und Arntz (2023) mit zehn Teilnehmenden füllten die Kindmodi den Erwachsenenanteil mit Spontaneität und Glück, und der Erwachsene gab ihnen Schutz. Ist das Glückliche Kind hoch, der Gesunde Erwachsene aber niedrig, kann Spiel leicht in Risiko oder Aufschieben umschlagen; im umgekehrten Fall bleibt neben verantwortungsvollem Funktionieren womöglich wenig Heiterkeit. Das ist eine Lesehilfe, kein gemessener Zusammenhang.
 
 **Ungewöhnlich gehobene Stimmung.** Wenn über Wochen ungewöhnlich viel Schwung da ist, kaum Schlaf nötig ist und rasende Gedanken und riskante Entscheidungen dich prägen, geht es nicht mehr um den Modus Glückliches Kind. Davon weiß der Fragebogen nichts, und dann ist es sinnvoll, mit einem Arzt zu sprechen.
 
@@ -122,7 +125,7 @@ Die Bereichsgrenzen (2, 3, 4 und 5) hat die Oberfläche selbst festgelegt; dahin
 
 **Hoch und sehr hoch (über 4).** Du erlebst oft Freude, Verspieltheit und Neugier. Das ist für sich genommen keine Garantie, dass alles andere in Ordnung ist, und auch kein Pflichtzustand. Es lohnt sich zu prüfen, ob neben der Fröhlichkeit auch Platz für schwierige Gefühle bleibt.
 
-Auch das Muster der fünf Items verrät viel. Wer bei den meisten Items hoch gewählt hat, beim Sicherheitsgefühl aber niedrig, kann verspielt sein und dabei trotzdem wachsam bleiben. Wer bei der Sicherheit hoch, bei der Verspieltheit aber niedrig liegt, bei dem zeigt sich die Freude vielleicht nicht an der Oberfläche, sondern leiser. Das sind nur Vermutungen, die deine eigene Erfahrung bestätigen oder widerlegen kann.
+Auch das Muster der fünf Items zählt. Wenn du bei den meisten Items hoch angekreuzt hast, beim Sicherheitsgefühl aber niedrig, bist du vielleicht verspielt und hältst dabei Wache; es lohnt sich, dieses Item gesondert anzusehen und, wenn der Mangel an Sicherheit dich im Alltag belastet, mit einer Fachperson darüber zu sprechen. Ist deine Antwort bei der Sicherheit hoch, bei der Verspieltheit aber niedrig, zeigt sich die Freude vielleicht leiser. Das sind Vermutungen.
 
 ## Fallbeispiele
 
@@ -240,7 +243,7 @@ Wenn die Verspieltheit selten kommt, ist damit nichts verkehrt. Eine Fachperson 
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Alle zitierten Veröffentlichungen habe ich in PubMed überprüft und ihre Abstracts gelesen. Das der Skala zugrunde liegende Messinstrument wurde von Lobbestael et al. (2010) vorgestellt. Die positiven schematherapeutischen Konzepte und die Rolle der Kindmodi behandeln van Donzel et al. (2026), Yakın und Arntz (2023) sowie Videler et al. (2020). Zu Verspieltheit und Wohlbefinden: Farley et al. (2021), Carey et al. (2026). Zur Rolle positiver Emotionen: Fredrickson (2001), Garland et al. (2010). Zu den Interventionen: Chen et al. (2026), Bolier et al. (2013). Zur Neugier: Kashdan et al. (2009), Lydon-Staley et al. (2020). Die meisten sind Querschnitts- oder Gruppenstudien und entscheiden daher nicht über die Richtung der Ursachen.
+[kutatás] Die PubMed-Kennungen und Abstracts der zitierten Veröffentlichungen wurden geprüft; der Inhalt der Webseite, die als Quelle der Modusbeschreibungen dient (Schema Therapy Institute), ist nicht überprüft. Das kurze SMI: Lobbestael et al. (2010). Positive Konzepte und Kindmodi: van Donzel et al. (2026), Yakın und Arntz (2023), Videler et al. (2020). Verspieltheit: Farley et al. (2021), Carey et al. (2026). Positive Emotionen: Fredrickson (2001), Garland et al. (2010). Interventionen: Chen et al. (2026), Bolier et al. (2013). Neugier: Kashdan et al. (2009), Lydon-Staley et al. (2020). Die meisten sind Querschnitts- oder Gruppenstudien und entscheiden nicht über die Richtung der Ursachen.
 
 [magyarázat] Die Metaanalyse von Bolier und Kollegen fand auf der Grundlage von 39 Studien und 6139 Teilnehmenden einen kleinen Effekt der positiv-psychologischen Interventionen (0,34 beim subjektiven Wohlbefinden, 0,23 bei Depression) und wies auch auf Anzeichen eines Publikationsbias hin. Das mahnt zur Vorsicht: Das Üben von Freude kann eine nützliche Ergänzung sein, ist aber kein Wundermittel.
 

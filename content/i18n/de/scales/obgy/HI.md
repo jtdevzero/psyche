@@ -2,7 +2,6 @@
 id: obgy.HI
 title: Fehler und der Umgang mit Misserfolg (Praktisches Selbstvertrauen)
 ---
-
 ## Kurz gefasst {r}
 
 [példa] Bei einer Präsentation bleibst du auf der dritten Folie hängen, auf eine Frage hast du keine Antwort, im Raum ist es still. Auf dem Heimweg in der Straßenbahn spielst du die Szene noch einmal durch: das Zittern deiner Stimme, die hochgezogene Augenbraue eines Kollegen. Am Abend ist der Fehler kein Satz unter vielen mehr, sondern ein „Beweis“, dass du nicht gut genug bist. An solchen Abenden schmerzt nicht der Zwischenfall am meisten, sondern das, was er deiner Meinung nach über dich aussagt.
@@ -19,11 +18,11 @@ title: Fehler und der Umgang mit Misserfolg (Praktisches Selbstvertrauen)
 
 In einen einzigen Mittelwert fließen zwei verschiedene Dinge ein: wie lange du brauchst, bis du wieder aufstehst, und als was du den Fehltritt ansiehst. Eine gute Zahl kann jemand bekommen, der wirklich belastbar ist, aber auch jemand, der sich selten auf Unsicheres einlässt und deshalb kaum auf Fehler stößt. Der Fragebogen ist nicht validiert, es gibt keine Normdaten, und eine Validierung der ungarischen Fassung habe ich nicht gefunden; bei vier Items verschiebt eine Antwort den Mittelwert um 0,25 Punkte, deshalb solltest du in kleine Unterschiede keine Bedeutung hineinlesen.
 
-Das ist kein Perfektionismus-Test, kein Stimmungsmaß, und es gibt kein Bild deiner tatsächlichen Leistung. Es eignet sich auch nicht dafür zu entscheiden, ob du wirklich einen Fehler gemacht hast und wie schwer er wog. Die Bandgrenzen um 2,8 und 3,8 sind lokale Vereinbarungen, keine veröffentlichten klinischen Werte.
+Das ist kein Perfektionismus-Test, kein Stimmungsmesser und gibt kein Bild deiner tatsächlichen Leistung. Die Bereichsgrenzen um 2,8 und 3,8 sind lokale Festlegungen, keine veröffentlichten klinischen Werte.
 
 ## Wie es funktioniert {d}
 
-[modell] Der Umgang mit Fehlern besteht aus zwei getrennten Prozessen. Der eine ist das Lernen: Was ist passiert, was davon lag bei uns, was würden wir anders machen. Der andere ist die selbstbewertende Reaktion: Was bedeutet das über mich. Der erste blickt nach vorn, der zweite zurück und nach innen. Je zwei Items von obgy.HI berühren diese beiden getrennt.
+[modell] Der Umgang mit Fehlern besteht aus zwei getrennten Prozessen. Der eine ist das Lernen: was geschah, was daran unser Anteil war, was wir anders machen würden. Der andere ist die Reaktion des Selbstwerts: was das über mich bedeutet. Der erste blickt nach vorn, der zweite zurück und nach innen. Die Items von obgy.HI berühren beides: die ersten beiden betreffen Zeit und Erholung (erneut versuchen, tagelanges Wiederholen im Kopf), die letzten beiden die Bedeutung des Fehlers (Information oder Urteil, „ich bin nicht gut genug"). Tagelanges Wiederholen ist eher Grübeln als Lernen.
 
 Der Kreislauf, in dem der Misserfolg bestehen bleibt: Der Fehler passiert, ein unangenehmes Gefühl entsteht, ein Gedanke verallgemeinert („das mache ich immer“), das Grübeln beginnt, und währenddessen entsteht kein neuer Schritt, der die Lage in Ordnung bringen würde. Das Grübeln gibt ein vorübergehendes Gefühl von Kontrolle, verzögert aber die eigentliche Korrektur.
 
@@ -37,9 +36,9 @@ Woher das Nachbeben nach einem Fehler bei dir kommt, lässt sich nicht aus der Z
 
 [modell] Die erste ist das Erlernen der Bedeutung von Fehlern: Wenn ein Fehler als kleines Kind eine peinliche Szene, Spott oder Abwendung mit sich brachte, können Fehler und Scham sich verbunden haben. Die zweite ist die Kultur in Schule oder Arbeitsumfeld: In einem Umfeld, in dem Fehler bestraft werden, lohnt es sich, sie zu verheimlichen. Die dritte ist das Temperament: Wer empfindlicher auf Kritik reagiert, erlebt Rückmeldungen tiefer. Die vierte ist die erlebte Erfolgserfahrung: Wer früh nur leichte Erfolge hatte, konnte nicht lernen, dass ein Misserfolg auszuhalten ist.
 
-[kutatás] Die Metaanalyse von Burnette und Kolleginnen und Kollegen aus dem Jahr 2023 umfasste 53 unabhängige Stichproben, in denen mit zufälliger Zuteilung eine Intervention zur Stärkung eines „Wachstumsdenkens“ eingesetzt wurde, also der Auffassung, dass sich Fähigkeiten entwickeln lassen. In den gezielten Untergruppen ergab sich bei guter Umsetzung ein Effekt von d = 0,14 auf die schulischen Leistungen und von d = 0,32 auf die psychische Gesundheit, die Streuung war jedoch groß: Nach dem Bericht kann sich die Wirkung künftiger Interventionen in einem weiten Bereich bewegen.
+Die Metaanalyse von Burnette und Kolleginnen und Kollegen aus dem Jahr 2023 umfasste 53 unabhängige Stichproben, in denen mit zufälliger Zuteilung eine Intervention zur Stärkung eines „Wachstumsdenkens“ eingesetzt wurde, also der Auffassung, dass sich Fähigkeiten entwickeln lassen. In den gezielten Untergruppen ergab sich bei guter Umsetzung ein Effekt von d = 0,14 auf die schulischen Leistungen und von d = 0,32 auf die psychische Gesundheit, die Streuung war jedoch groß: Nach dem Bericht kann sich die Wirkung künftiger Interventionen in einem weiten Bereich bewegen.
 
-[magyarázat] Daraus folgt, dass ein Wandel der Denkweise kein Wundermittel ist: Der Effekt ist bescheiden und schwankt von Situation zu Situation stark. Dein Verhältnis zu Fehlern lässt sich trotzdem verändern, nur in kleinen Schritten.
+[magyarázat] Ein Wandel der Denkweise ist kein Wundermittel: Der Effekt ist bescheiden und schwankend. Das Verhältnis zu Fehlern lässt sich dennoch formen, in kleinen Schritten.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -78,15 +77,13 @@ Typische Situationen: nach einem öffentlichen Auftritt, Rückmeldung in kritisc
 
 **Fehlertoleranz und Gleichgültigkeit.** Einen Fehler ernst zu nehmen und es schnell wieder zu versuchen, schließen sich nicht aus; Gleichgültigkeit ist es, wenn du dich auch mit den Folgen nicht befasst.
 
-**Selbstkritik und strafende Stimme.** Präzise, korrigierende Selbstkritik handelt von etwas anderem als eine vernichtende Stimme; Letztere steht dem Modus des Strafenden Elternteils näher.
+**Selbstkritik und strafende Stimme.** Genaue, korrigierende Selbstkritik ist etwas anderes als die vernichtende Stimme; [modell] Letztere kann dem Modus „Strafender Elternteil" der Schematherapie ähneln (siehe smi.punitive). **Perfektionismus.** Laut der Metaanalyse von Limburg et al. (2017), die 284 Studien zusammenfasste, hängen sowohl perfektionistisches Streben als auch perfektionistische Sorgen mit verschiedenen psychischen Symptomen zusammen (Depression, Angst, Zwang, Essstörungen), Perfektionismus ist also ein übergreifender (transdiagnostischer) Faktor; von beiden steht die Sorge der Angst vor Fehlern näher. Ob dein Verhältnis zu Fehlern Perfektionismus ist, entscheidet diese Skala nicht.
 
 **Grübeln und Lösungssuche.** Grübeln dreht sich im Kreis, Lösungssuche macht einen Schritt.
 
-**Perfektionismus.** Hohe Maßstäbe sind an sich kein Problem; das Problem entsteht, wenn der Fehler etwas über deinen Wert aussagt.
-
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Grenzen (etwa 2,8 und 3,8) dienen nur der Orientierung innerhalb der Seite.
+Die Grenzen (2,8 und 3,8) dienen nur der Orientierung auf dieser Seite; die App nennt das Ergebnis „Entwicklungsfähige", „Mittlere" und „Starke" praktische Selbstsicherheit.
 
 **Niedrig (unter 2,8).** Fehler begleiten dich derzeit lange und können auch deinen Wert berühren. Das ist keine Schwäche; es ist möglich, dass die Strenge rund um Fehler eine alte Gewohnheit ist, die sich langsam verändern lässt.
 
@@ -151,7 +148,7 @@ Was auffällt: Der erste Schritt zur Verarbeitung war ein Telefonanruf, kein Ged
 
 [kérdés] Wessen Hilfe meidest du gerade deshalb, weil du vor ihm keinen „Fehler machen“ willst?
 
-**Zusammenfassung.** Eine konkrete Aufgabe, eine Geschichte eines Kollegen und ein Telefonanruf: drei Schritte, die aus einem einsamen Urteil eine gemeinsame, handhabbare Angelegenheit machen.
+Was sie verbindet: Das einsame Urteil wird zu einer gemeinsamen, bewältigbaren Sache.
 
 ## Kommunikationsbeispiele
 
@@ -178,15 +175,15 @@ Nimm dir täglich zehn Minuten für den Fehler, wechsle danach zu einer Tätigke
 
 ### 3. Zu dir selbst wie zu einem Freund
 
-*Ziel:* die freundlichere Stimme. *Zeit:* drei Wochen.
-Schreib dir einen Brief über einen Fehler, so als würdest du an einen Freund schreiben.
+*Ziel:* eine freundlichere Stimme. *Zeit:* drei Wochen.
+Schreibe dir einen Brief über einen Fehler, als würdest du einer Freundin oder einem Freund schreiben. Den Experimenten von Breines und Chen (2012) zufolge kann Selbstmitgefühl nach einem Misserfolg die Motivation zur Selbstverbesserung steigern.
+
+*Vorsicht:* Wenn auch im Brief die strenge Stimme spricht, passiert das; bemerke es und geißle dich nicht dafür.
 
 ### 4. Kleines Experiment
 
 *Ziel:* Fehlertoleranz trainieren. *Zeit:* einmal pro Woche.
 Nimm dir ein kleineres Experiment ohne Einsatz vor, bei dem auch ein Scheitern Platz hat.
-
-*Vorsicht:* Wenn auch im Brief die strenge Stimme spricht, passiert das; bemerke es und geißle dich nicht dafür.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
@@ -195,5 +192,3 @@ Wenn dich die Bilder eines Misserfolgs seit Wochen nicht schlafen oder essen las
 ## Literatur und Grenzen {d}
 
 [kutatás] Die Quellen dieses Kapitels: Burnette und Kolleginnen und Kollegen (2023) zu Interventionen für Wachstumsdenken, Breines und Chen (2012) zum Zusammenhang von Selbstmitgefühl und Motivation zur Selbstverbesserung (in vier Experimenten verbrachte die Selbstmitgefühl-Gruppe nach einem Misserfolg mehr Zeit mit Lernen), Flynn und Yoon (2025) zur Verarbeitung nach dem Ereignis, Limburg und Kolleginnen und Kollegen (2017) zum Perfektionismus. Alles sind Daten auf Gruppenebene und sagen nichts über individuelle Wege aus.
-
-Unsicherheiten: Es handelt sich um ein vor Ort entwickeltes Instrument aus vier Fragen, zu dem ich keine Validierung gefunden habe und das keine Fachperson geprüft hat. Die Zahl ist keine Diagnose.

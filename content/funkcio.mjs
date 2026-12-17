@@ -222,9 +222,9 @@ function scoreSub(sub){
   return vals.reduce((a,b)=>a+b,0)/vals.length;
 }
 function totalBand(score){
-  if(score<15)return{key:'typical',label:'Tipikus',color:'#065f46',desc:'Nem klinikai tartomány — enyhe disszociatív élmények normálisak'};
-  if(score<30)return{key:'elevated',label:'Emelt',color:'#b8912e',desc:'Emelt tartomány — érdemes megfigyelni, ha distresszt okoz'};
-  return{key:'clinical',label:'Klinikailag jelentős',color:'#7c2d3c',desc:'Klinikai küszöb felett — szakmai konzultáció ajánlott'};
+  if(score<15)return{key:'typical',label:'Tipikus',color:'#065f46',desc:'Tájékozódó sáv (a 15 helyi megegyezés, nem publikált határérték) — enyhe disszociatív élmények széles körben előfordulnak'};
+  if(score<30)return{key:'elevated',label:'Emelt',color:'#b8912e',desc:'Tájékozódó sáv — érdemes megfigyelni, ha zavar vagy distresszt okoz'};
+  return{key:'clinical',label:'Klinikailag jelentős',color:'#7c2d3c',desc:'A 30-as szűrőértéket publikált vizsgálat használta (Carlson és mtsai, 1993); a helyi fordítás nem validált, az eredmény nem diagnózis — szakmai konzultáció javasolt'};
 }
 function subBand(score){
   if(score<15)return{key:'low',label:'Alacsony',color:'#065f46'};

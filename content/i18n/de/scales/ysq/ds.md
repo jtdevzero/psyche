@@ -2,7 +2,6 @@
 id: ysq.ds
 title: Fehlerhaftigkeit / Scham
 ---
-
 ## Kurz gesagt {r}
 
 [példa] Jemand lobt dich nach einem Vortrag, und du denkst schon beim nächsten Satz darüber nach, was er wohl bemerkt hat, das du auch an dir siehst. Das Lob legst du beiseite, aber du glaubst es nicht. Auf dem Heimweg spielst du im Kopf die zwei Stellen noch einmal durch, an denen du ins Stocken geraten bist. Die anderen beschäftigen sich längst mit etwas anderem.
@@ -17,8 +16,6 @@ Die Zahl, die du auf der Skala erhältst, zeigt, wie vertraut dir dieses Selbstb
 
 Die Aussagen fragen danach, wie sehr du dich für fehlerhaft, nicht liebenswert oder geringer als andere hältst und wie sehr du fürchtest, dass dein „wahres“ Selbst ans Licht kommt. Die sechsstufigen Antworten werden gemittelt. Im Hintergrund steht das schematherapeutische Modell von Jeffrey Young; der ungarische Text ist eine lokale Übersetzung, die nicht Zeile für Zeile mit dem Original verglichen wurde.
 
-[kutatás] An einer italienischen Befragung zur Langversion nahmen fast tausend nichtklinische und hundertfünfzig klinische Personen teil. Die einzelnen Skalen maßen konsistent, die Struktur des gesamten Modells ergab sich jedoch nur teilweise. Eine ähnliche Überprüfung an einer ungarischen Stichprobe haben wir nicht gefunden.
-
 Nützlich ist zu wissen, was sie nicht misst. Sie misst nicht deine tatsächliche Leistung oder deinen Wert: Der Zusammenhang zwischen Scham und realen Fähigkeiten ist viel lockerer, als du denkst. Sie misst auch nicht deine Vergangenheit, nur wie du dich heute beurteilst. Und sie entscheidet nicht, ob ein bestimmtes Schamgefühl aus berechtigter Schuld oder aus einem Irrtum stammt: Wer wirklich Schaden angerichtet hat, dessen Schuldgefühl kann angemessen sein, die Scham aber bezieht sich auf die ganze Person und hilft selten dabei, etwas wiedergutzumachen.
 
 ## Wie es funktioniert {d}
@@ -29,7 +26,7 @@ Das Schamschema arbeitet wie ein inneres Überwachungssystem. Es misst ständig,
 
 [kutatás] Ein großer Überblick über die Schamforschung fasste 108 Studien mit 22.411 Teilnehmenden zusammen. Scham hing stärker mit depressiven Symptomen zusammen (r = 0,43) als Schuld (r = 0,28), und äußere Scham, bei der du dich durch die Augen anderer als schlecht siehst, zeigte einen stärkeren Zusammenhang (r = 0,56) als innere (r = 0,42). Die Daten sind korrelativ, und die Autorinnen und Autoren äußern sich zur Kausalität vorsichtig.
 
-[magyarázat] Daraus könnte folgen, dass nicht der Fehler selbst, sondern der Blick des anderen den größten Schmerz verursacht. Wenn das so ist, versteht man, warum es so schwer ist, das auszusprechen, wofür wir uns schämen: Das Teilen fühlt sich wie ein Risiko an, und das Geheimnis hält die Scham gerade am Leben.
+[magyarázat] Das könnte nahelegen, dass der Blick von außen bei Scham eine wichtige Rolle spielen kann, aus einer Korrelation lässt sich aber keine Ursache ablesen. Wenn es so ist, wird verständlich, warum es schwer ist, auszusprechen, wofür wir uns schämen: Teilen scheint ein Risiko, und das Geheimnis hält die Scham gerade aufrecht.
 
 Der Kreis lässt sich an zwei Stellen durchbrechen: beim inneren Satz (wenn du das Urteil bemerkst) und beim Verhalten (wenn du statt des Rückzugs einen kleinen Schritt machst).
 
@@ -39,7 +36,7 @@ Woher deine Scham stammt, verrät der Fragebogen nicht. Alle folgenden Wege sind
 
 [modell] Der Theorie zufolge verfestigt sich das Schamschema oft in einem Umfeld, in dem der Wert des Kindes an Leistung, angemessenes Verhalten oder äußere Regeln geknüpft war, in dem es häufig kritisiert, beschämt oder abgelehnt wurde oder in dem die Familie wegen eines Familiengeheimnisses, einer Sucht, einer Krankheit oder finanzieller Sorgen von Scham umgeben war. Auch der Ausschluss durch eine Gleichaltrigengruppe, Mobbing oder Spott können eine Wirkung haben, wenn das Kind sie als Urteil über sich selbst erlebt.
 
-[kutatás] Ein umfangreicher Überblick, der Stichproben von Erwachsenen zusammenfasst, fand einen Zusammenhang zwischen schädlichen Kindheitserfahrungen und frühen maladaptiven Schemata. Einer Metaanalyse von Studien an Jugendlichen zufolge hing emotionaler Missbrauch mit den Schemawerten zusammen, mit der Skala Emotionale Entbehrung bei r = 0,33. Diese Ergebnisse gelten auf Gruppenebene und sind meist Querschnittsbefunde, daher sagen sie nichts über einen individuellen Lebensweg aus.
+[kutatás] Ein umfangreicher Review, der Stichproben Erwachsener zusammenfasst, fand einen Zusammenhang zwischen schädlichen Kindheitserfahrungen und frühen maladaptiven Schemata. Laut einer Metaanalyse von Jugendstudien (12 Studien) hing emotionaler Missbrauch in kleinem bis mittlerem Maß mit Schemawerten zusammen (zum Beispiel r = 0,33 mit dem Schema Emotionale Entbehrung; May et al., 2022); für das Schema Unzulänglichkeit / Scham nennt die Zusammenfassung keinen eigenen Wert, deshalb zitieren wir hier keinen. Diese Ergebnisse sind gruppenbezogen und meist Querschnitte, sagen also nichts über einen individuellen Lebensweg aus.
 
 [magyarázat] Diese Wege können auch zusammenwirken. Ein sensibles Kind erlebt schon eine kleinere Kritik tief, und ein Kind mit herausragenden Leistungen kann lernen, dass es so viel wert ist, wie es leistet. Im Erwachsenenalter kann eine demütigende Beziehung oder ein demütigender Arbeitsplatz das Schema weiter verstärken. Und es ist auch möglich, dass die Scham gar nicht aus der Vergangenheit stammt, sondern aus einem gegenwärtigen Umfeld, das wirklich kritisch ist.
 
@@ -61,7 +58,7 @@ Der Unterschied zwischen Scham und gesunder Selbsterkenntnis ist, dass die Selbs
 
 ## Wie Scham sich im Körper anfühlt
 
-Scham ist eines der körperlichsten Gefühle. Viele erleben sie als Erröten, gesenkten Blick, zusammengekrümmte Haltung oder als Leere im Magen, dazu der instinktive Wunsch zu verschwinden oder von niemandem gesehen zu werden. Manche werden in solchen Momenten zu laut oder zu witzig, weil sie die Anspannung lösen wollen. Andere erstarren und erinnern sich danach kaum an das Gespräch. Die körperlichen Zeichen sind nützlich, weil sie schneller kommen als der Gedanke. Wenn du bemerkst, dass dein Blick sich schon gesenkt hat, kannst du fragen: Was ist gerade passiert, und was davon stimmt?
+[magyarázat] Scham ist eines der körperlichsten Gefühle. Viele erleben sie als Erröten, gesenkten Blick, zusammengekrümmte Haltung oder als Leere im Magen, dazu der instinktive Wunsch zu verschwinden oder von niemandem gesehen zu werden. Manche werden in solchen Momenten zu laut oder zu witzig, weil sie die Anspannung lösen wollen. Andere erstarren und erinnern sich danach kaum an das Gespräch. Die körperlichen Zeichen sind nützlich, weil sie schneller kommen als der Gedanke. Wenn du bemerkst, dass dein Blick sich schon gesenkt hat, kannst du fragen: Was ist gerade passiert, und was davon stimmt?
 
 ## Typische automatische Gedanken
 
@@ -75,7 +72,7 @@ So spricht der innere Richter, wenn Scham da ist. Es sind Stimmen, keine Festste
 - „Ich habe es nicht verdient, dass man sich um mich kümmert.“
 - „Es ist besser, nichts zu sagen, denn es kommt sowieso heraus, wie wenig ich davon verstehe.“
 
-Der vierte Gedanke verdient besondere Aufmerksamkeit: Das Schema kann selbst positive Rückmeldungen so umdeuten, dass sie ihm nie widersprechen. So bekommt das innere Bild keine Korrektur, egal wie viel Lob du erhältst.
+[magyarázat] Der vierte Gedanke verdient besondere Aufmerksamkeit: Das Schema kann selbst positive Rückmeldungen so umdeuten, dass sie ihm nie widersprechen. So bekommt das innere Bild keine Korrektur, egal wie viel Lob du erhältst.
 
 ## Auslösende Situationen und aufrechterhaltende Kreise
 
@@ -119,6 +116,10 @@ Den aufrechterhaltenden Kreisen ist gemeinsam, dass die Abwehr verhindert, dass 
 
 **Misstrauen / Missbrauch.** Dort ist die Gefahr die schlechte Absicht des anderen, hier die eigene Fehlerhaftigkeit.
 
+**Soziale Unerwünschtheit (ysq.su) und Unterwerfung (ysq.ss).** Soziale Unerwünschtheit bedeutet die Überzeugung, nicht dazuzupassen, unter anderen ein Außenseiter zu sein; beim Schamschema ist es eher der Glaube, innerlich fehlerhaft zu sein. Unterwerfung bedeutet, dem Willen des anderen nachzugeben, um Konflikt oder Strafe zu vermeiden; auch aus Scham kann Unterwerfung entstehen, aber der Kern des Schemas ist das Abgeben der Kontrolle, nicht das Gefühl, fehlerhaft zu sein. Die drei treten oft zusammen auf, deshalb lohnt es sich, die Items getrennt zu lesen.
+
+**Echte Benachteiligung und Minderheitenstress.** Nicht jede Scham ist innerlich entstanden. Wenn dein Umfeld dich tatsächlich herabsetzt, ausgrenzt oder Vorurteile hat (wegen deiner Herkunft, deines Geschlechts, deiner sexuellen Orientierung, deines Körpers, einer Krankheit oder Behinderung), ist die Scham zum Teil eine Reaktion auf die äußere Behandlung, nicht bloß eine verzerrte innere Stimme. Dann lautet die Frage, was das Umfeld tun kann, nicht nur, was du über dich denkst. Das Schema kann dennoch vorhanden sein, aber das Anerkennen der realen Benachteiligung gehört auch zur Verringerung der Selbstanklage. Wenn du anhaltende Diskriminierung erlebst, kannst du neben seelischer Unterstützung auch rechtliche oder interessenvertretende Hilfe suchen.
+
 **Versagen.** Das Versagensschema handelt von Leistung, das Schamschema vom Wert. Sie treten oft gemeinsam auf und unterscheiden sich doch: Auch ein erfolgreicher Mensch kann sich schämen.
 
 **Lang anhaltende Niedergeschlagenheit.** Wenn zur Scham über Wochen Leere, Interessenverlust, Aussichtslosigkeit oder Gedanken an Selbstverletzung kommen, geht die Frage über das Schema hinaus. Sprich mit deiner Hausärztin, deinem Hausarzt oder einer Psychologin bzw. einem Psychologen; in dringenden Fällen kannst du 116-123 (Ungarn) anrufen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
@@ -128,6 +129,8 @@ Den aufrechterhaltenden Kreisen ist gemeinsam, dass die Abwehr verhindert, dass 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Der Wert ist ein einfacher Mittelwert. Die Bandgrenzen um 2,7 und 4,3 ergeben sich aus der Drittelung der Skala; sie sind eine lokale Festlegung, kein Wert aus der Fachliteratur.
+
+Im YSQ ist neben dem Mittelwert die Anzahl und der Anteil der Antworten 5–6 eine ergänzende Kennzahl: Sie zeigt, bei wie vielen Items du die beiden höchsten Stufen angekreuzt hast. Zwei Personen können denselben Mittelwert erhalten, wobei bei der einen wenige Items sehr stark sind, bei der anderen viele mittel. Diese Kennzahl ist ebenfalls kein Grenzwert und nicht diagnostisch; sie hilft zu sehen, welche Aussagen für dich schwer wiegen, und bei den Items zu Unzulänglichkeit / Scham lohnt es sich auch anzusehen, wo du eine 5 oder 6 angekreuzt hast, und diese Situation dann zu durchdenken.
 
 **Niedrig.** Die meisten Aussagen sind weit von dir entfernt. Du fühlst dich im Grunde in Ordnung und kannst auch deine Fehler aushalten. In einzelnen Situationen kann natürlich Scham auftauchen, das ist normal.
 
@@ -234,7 +237,7 @@ Nimm einen Fehler. Schreibe auf, was die konkrete Tat war und was sich davon wie
 
 Wähle einen Menschen, mit dem deine Beziehung sicher ist, und eine kleine, nicht zu heikle Sache über dich. Teile sie mit ihm. Beobachte deine eigene körperliche Reaktion und die Antwort des anderen.
 
-*Pass auf:* Fang nicht mit dem heikelsten Thema an. Wenn die Antwort verletzend ist, sagt das etwas über die Beziehung aus, nicht über dich.
+*Pass auf:* Beginne nicht mit dem heikelsten Thema. Wenn die Antwort verletzend ist, sagt das etwas über die Beziehung aus, nicht über dich. Scham, die mit Trauma oder Misshandlung zusammenhängt, verarbeite nicht allein, sondern mit einer Psychologin, einem Psychologen oder einer Psychotherapeutin bzw. einem Psychotherapeuten; als erster Schritt können deine Hausärztin oder dein Hausarzt oder die von der Krankenversicherung getragene psychiatrische Ambulanz helfen, und auch der Telefondienst für seelische Erste Hilfe unter 116-123 kann angerufen werden, wenn deine Unterstützung dünn ist.
 
 ### 4. Ein mitfühlender Brief
 
@@ -246,9 +249,11 @@ Schreibe dir einen Brief, als würdest du einer guten Freundin oder einem guten 
 
 ## Scham und Sichtbarkeit
 
+Der letzte Teil des Kapitels handelt vom Zusammenhang von Scham und Verbergen; er berührt ein sensibles Thema, geh in deinem eigenen Tempo.
+
 Es liegt in der Natur der Scham, dass sie zum Verbergen drängt, das Verstecken aber den Glauben aufrechterhält, der verborgene Teil sei nicht annehmbar. Veränderung beginnt selten mit vollständiger Offenlegung. Eine kleinere Schwierigkeit, die du einer vertrauenswürdigen Person anvertraust, zeigt schon, dass die Beziehung die Wirklichkeit aushält, und diese Erfahrung zeichnet die Überzeugung „wenn sie mich sähen, würden sie sich abwenden“ langsam um.
 
-[kérdés] Was ist das, was du schon lange verbirgst, und wessen Reaktion stellst du dir vor, wenn du an die Vertrautheit des Versteckens denkst? Es lohnt sich auch zu prüfen, wie sehr die vorgestellte Reaktion deine tatsächliche Erfahrung widerspiegelt und wie sehr die alte Stimme des Schemas.
+[kérdés] Was ist das, was du seit langem verbirgst, und wessen Reaktion stellst du dir vor, wenn du es erzähltest? Es lohnt sich auch zu sehen, wie sehr die vorgestellte Reaktion deine reale Erfahrung widerspiegelt und wie sehr die alte Stimme des Schemas. Wenn dieses Geheimnis schmerzhaft ist oder mit Missbrauch oder Gewalt zusammenhängt, versuche nicht, es allein zu verarbeiten: Es lohnt sich, es gemeinsam mit einer Fachperson anzugehen. Wenn dir dabei das Weiterleben unmöglich erscheint, ruf 116-123 an, bei unmittelbarer Gefahr 112.
 
 ## Literatur und Grenzen {d}
 

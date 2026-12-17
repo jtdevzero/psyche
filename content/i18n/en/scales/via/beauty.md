@@ -2,7 +2,6 @@
 id: via.beauty
 title: Appreciation of beauty
 ---
-
 ## In brief {r}
 
 [példa] On a November afternoon you catch sight of a misty valley from the train window, and for half a minute you forget where you are going. At other times a chill runs through you at a concert, or you are moved on seeing an ordinary person's exceptional skill. And then there are times when you don't even notice the same landscape, because you are looking at your phone.
@@ -39,13 +38,13 @@ The score does not show the origin, and several routes can be connected.
 
 [kutatás] With healthy participants, Bratman and colleagues (2015) showed that a ninety-minute walk in nature reduced self-reported rumination and the activity of the brain area linked to it, the subgenual prefrontal cortex, while a walk in an urban setting did not.
 
-[magyarázat] The study was about time spent in nature, not about beauty, and it says nothing about how much time a given person needs or what that person feels. Still, it indicates that the environment also shapes how much you feel the effect of beauty.
+[magyarázat] The study concerned time spent in nature, not beauty, and says nothing about a given person. It indicates that the environment can also shape how much beauty affects you.
 
 [magyarázat] A route in the opposite direction is possible too: during lasting overload, grief or low mood, beauty reaches you less, and this is not a character flaw.
 
 ## Unmet needs and inner conflict
 
-Behind the longing for beauty there is often a need for meaning, connection and calm. If everyday life doesn't provide these, the sight of nature, music or an excellent performance can be an occasional substitute, and in other cases a real source.
+[modell] Behind the longing for beauty there is often a need for meaning, connection and calm. If everyday life doesn't provide these, the sight of nature, music or an excellent performance can be an occasional substitute, and in other cases a real source.
 
 The inner tension often stretches between "I have no time to stop" and "I miss being touched by something". At other times the voice "this is just useless sentimentality" stands against the longing.
 
@@ -72,6 +71,8 @@ Maintaining cycle: because of hurry you don't notice what is beautiful, so you h
 
 **Friendship.** A nature experience or a concert you live through together leaves a longer memory than many smaller activities.
 
+**Access.** Nature or a concert is not available to everyone: it also depends on where you live, money, time, health and work schedule. If you do not get such experiences, a lower number is not a lack of sensitivity; beauty can also appear in smaller forms (a window, a song heard on the radio, a well-written sentence, a colleague's skilful work).
+
 **Family.** Children learn to pay attention to beauty if you show it to them too; at the same time, "look how beautiful" can sometimes be a burden for them.
 
 **Work.** A sense of excellence strengthens quality awareness. Taken too far, though, it can lead to a compulsion for perfection.
@@ -90,17 +91,19 @@ Maintaining cycle: because of hurry you don't notice what is beautiful, so you h
 
 **Beauty and curiosity (via.curiosity).** Curiosity asks and explores; the sense of beauty stops and takes in.
 
-**Sensitivity and low mood.** If nothing is beautiful, nothing touches you, and this has lasted for weeks, that is a different matter from a low score. It deserves a conversation with a professional.
+**Sensitivity and low mood.** If nothing is beautiful, nothing moves you, and this has lasted for weeks, that is a different matter from a low score. Emotional numbness or the inability to feel pleasure (when things you used to like no longer affect you) can accompany low mood, burnout or grief, and is not a character flaw. If this lasts more than two weeks, or your sleep, appetite or work also deteriorate, talk to a GP or a psychologist; if the thought comes to you that life is not worth living, call 116-123, and in immediate danger 112.
+
+**Natural, artistic and moral beauty.** The third item asks about excellent human performance, and this is close to moral beauty: the stirring that another person's goodness, courage or skill evokes. [modell] This uplifting feeling may differ from the experience of natural or artistic beauty: it is directed not at the sight but at a human deed, and it often awakens the wish "I could be better too". The scale of Diessner et al. (2008), which also builds on Haidt's work, measures the three kinds of beauty separately; if you marked high on the third item of the questionnaire and low on the others, that means not less sensitivity but a different source.
 
 ## Low, medium and high scores {d}
 
-The three ranges below are the app's own division of the 3–15 sum; they cannot be compared with other people's results.
+The three ranges below are this chapter's orientation grouping for the 3–15 sum (the app does not band this measure, it only ranks), and they cannot be compared with others' results.
 
 **Low (3–7).** You rarely feel touched by nature, art or excellence. It may be that something else reaches you (for example conversation or movement), or that there is little room for it right now.
 
 **Medium (8–11).** You are sensitive in some areas and less so in others; for many people one of the three sources stands out.
 
-**High (12–15).** Nature, art and excellence easily touch you. It is worth watching that beauty does not stand in for solving the harder, less beautiful things.
+**High (12–15).** Nature, art and excellence easily move you. This is a strength; if you notice that you escape into the beautiful from harder things, that deserves one question, but it is not a rule.
 
 ## Cases
 
@@ -172,9 +175,9 @@ Every day notice a single beautiful thing, and write it down in one sentence.
 
 ### 2. Ninety minutes in nature
 
-*Aim:* easing rumination. *Time:* once a week, for a month.
+*Goal:* trying out time in nature. *Time:* once a week, for a month.
 
-Walk in a green environment without your phone, or with it turned low. Notice what you hear and see.
+Walk in a green environment without a phone or with the sound low. Notice what you hear and see. Bratman et al. studied a single 90-minute walk; it says nothing about the effect of weekly repetition; this is an idea, not a proven method.
 
 *Careful:* if grief or anxiety wells up in nature, shorten the walk and call someone.
 
@@ -196,7 +199,7 @@ Choose a piece of music, a picture or a poem, and show it to someone without exp
 
 ## Literature and limits {d}
 
-[kutatás] The chapter relies on the scale of beauty experience by Diessner and colleagues (2008), the awe studies by Piff and colleagues (2015) and Bai and colleagues (2017), and the nature-walk experiment by Bratman and colleagues (2015). The 2025 summary review (Cebolla et al.) did not single out a well-evidenced intervention for appreciation of beauty, so the exercises are ideas, not tested methods.
+[kutatás] The chapter draws on the beauty-experience scale of Diessner and colleagues (2008), the admiration studies of Piff and colleagues (2015) and Bai and colleagues (2017), and the nature-walk experiment of Bratman and colleagues (2015). The 2025 summarising review (Cebolla et al.: 162 randomised trials, 33,032 participants) found the best evidence for developing kindness, humor, hope, perspective and gratitude; the appreciation of beauty is not among them, so the exercises are ideas, not tested methods.
 
 [magyarázat] Research on awe and nature experience does not measure sensitivity to beauty directly, so the relationships described here are hypotheses.
 

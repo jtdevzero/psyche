@@ -2,7 +2,6 @@
 id: obgy.HI
 title: Mistakes and handling failure (Practical self-confidence)
 ---
-
 ## In brief {r}
 
 [példa] You get stuck on the third slide of a presentation, you can't answer a question, and the room goes quiet. On the tram home you replay the scene again: the tremor in your voice, one colleague's raised eyebrow. By evening the mistake is no longer one sentence among many but "proof" that you are not good enough. On evenings like this, what hurts most is not the mishap itself but what you think the mishap says about you.
@@ -19,11 +18,11 @@ title: Mistakes and handling failure (Practical self-confidence)
 
 Two different things go into a single average: how long it takes you to get back up, and what you take the stumble to mean. A good number can go to someone who is truly resilient, but also to someone who rarely ventures into anything uncertain and therefore hardly ever runs into mistakes. The questionnaire is not validated, there are no norm data, and I did not find a validation of the Hungarian version; with four items, one answer shifts the average by 0.25 points, so do not read meaning into small differences.
 
-This is not a perfectionism test, not a mood measure, and it gives no picture of your actual performance. Nor can it decide whether you really made a mistake, or how serious it was. The band boundaries around 2.8 and 3.8 are local conventions, not published clinical values.
+This is not a perfectionism test, not a mood meter, and gives no picture of your real performance. The band limits around 2.8 and 3.8 are local conventions, not published clinical values.
 
 ## How it works {d}
 
-[modell] Dealing with mistakes consists of two separate processes. One is learning: what happened, what part of it was ours, what we would do differently. The other is the self-evaluative reaction: what does this mean about me. The first looks forward, the second looks backward and inward. Two items each of obgy.HI touch on these two separately.
+[modell] Handling mistakes consists of two separate processes. One is learning: what happened, what part of it was ours, what we would do differently. The other is the self-worth reaction: what this means about me. The first looks ahead, the second backwards and inwards. The obgy.HI items touch on both: the first two concern time and recovery (trying again, replaying for days), the last two the meaning of the mistake (information or verdict, "I am not good enough"). Replaying for days is more rumination than learning.
 
 The loop in which failure sticks: the mistake happens, an unpleasant feeling arises, a thought generalizes ("I always do this"), rumination starts, and meanwhile no new step emerges that would fix the situation. Rumination gives a temporary sense of control, but it delays the actual repair.
 
@@ -37,9 +36,9 @@ Where the aftershock of a mistake comes from in your case cannot be read out of 
 
 [modell] The first is learning what mistakes mean: if as a small child a mistake brought an embarrassing scene, mockery or someone turning away, mistake and shame may have become linked. The second is school or workplace culture: in an environment where mistakes are punished, hiding them pays off. The third is temperament: someone who is more sensitive to criticism experiences feedback more deeply. The fourth is experienced success: someone who only had easy successes early on could not learn that failure is bearable.
 
-[kutatás] The 2023 meta-analysis by Burnette and colleagues took 53 independent samples in which an intervention strengthening a "growth mindset", that is, the view that abilities can be developed, was applied with random assignment. In the targeted subgroups, with good implementation, the effect was d = 0.14 on academic outcomes and d = 0.32 on mental health, but the variation was large: according to the report, the effect of future interventions may fall within a wide range.
+The 2023 meta-analysis by Burnette and colleagues took 53 independent samples in which an intervention strengthening a "growth mindset", that is, the view that abilities can be developed, was applied with random assignment. In the targeted subgroups, with good implementation, the effect was d = 0.14 on academic outcomes and d = 0.32 on mental health, but the variation was large: according to the report, the effect of future interventions may fall within a wide range.
 
-[magyarázat] It follows that a change of mindset is not a magic cure: the effect is modest and varies a great deal from situation to situation. Even so, your relationship to mistakes can be shaped, only in small steps.
+[magyarázat] A change of mindset is no magic bullet: the effect is modest and variable. Your relationship to mistakes can still be shaped, in small steps.
 
 ## Unmet needs and inner conflict
 
@@ -78,15 +77,13 @@ Typical situations: after speaking in public, feedback in a critical tone, the f
 
 **Tolerance of mistakes and indifference.** Taking a mistake seriously and trying again quickly do not exclude each other; indifference is when you do not deal with the consequences either.
 
-**Self-criticism and a punishing voice.** Precise, corrective self-criticism is about something different from an annihilating voice; the latter is closer to the Punitive Parent mode.
+**Self-criticism and the punitive voice.** Accurate, corrective self-criticism is a different thing from the crushing voice; [modell] the latter may resemble the Punitive Parent mode of schema therapy (see smi.punitive). **Perfectionism.** According to the meta-analysis of Limburg et al. (2017), which pooled 284 studies, both perfectionistic strivings and perfectionistic concerns are related to various psychological symptoms (depression, anxiety, obsessive-compulsive symptoms, eating disorders), so perfectionism is a broad (transdiagnostic) factor; of the two, concern is closer to fear of mistakes. Whether your relationship to mistakes is perfectionism is not decided by this scale.
 
 **Rumination and looking for solutions.** Rumination goes in circles, looking for solutions takes a step.
 
-**Perfectionism.** High standards are not a problem in themselves; the problem is when a mistake is about your worth.
-
 ## Low, medium and high score {d}
 
-The boundaries (about 2.8 and 3.8) serve only for orientation within the page.
+The limits (2.8 and 3.8) serve only for orientation within the page; the app calls the result "Developable", "Medium" and "Strong" practical self-confidence.
 
 **Low (below 2.8).** Mistakes stay with you for a long time these days, and they may touch your worth as well. This is not weakness; it is possible that the strictness around mistakes is an old habit that can slowly be modified.
 
@@ -151,7 +148,7 @@ What stands out: the first step toward processing was a phone call, not a though
 
 [kérdés] Whose help are you avoiding precisely because you do not want to "make a mistake" in front of them?
 
-**Summary.** One concrete task, one story from a colleague and one phone call: three steps that turn a lonely verdict into a shared, manageable matter.
+What they have in common: the lonely verdict becomes a shared, manageable matter.
 
 ## Communication examples
 
@@ -179,14 +176,14 @@ Set aside ten minutes a day for the mistake, then switch to an activity.
 ### 3. To yourself as a friend
 
 *Goal:* a kinder voice. *Time:* three weeks.
-Write yourself a letter about a mistake as if you were writing to a friend.
+Write yourself a letter about a mistake as if you were writing to a friend. According to the experiments of Breines and Chen (2012), self-compassion after failure can increase the motivation for self-improvement.
+
+*Caution:* if the strict voice speaks in the letter too, that happens; notice it, and do not flog yourself for it.
 
 ### 4. Small experiment
 
 *Goal:* training tolerance of mistakes. *Time:* once a week.
 Take on a smaller experiment with nothing at stake, one that has room for failure too.
-
-*Caution:* if the strict voice speaks in the letter too, that happens; notice it, and do not flog yourself for it.
 
 ## When is it worth seeking help?
 
@@ -195,5 +192,3 @@ If the images of a failure have been keeping you from sleeping or eating for wee
 ## Literature and limits {d}
 
 [kutatás] The sources of this chapter: Burnette and colleagues (2023) on growth mindset interventions, Breines and Chen (2012) on the relationship between self-compassion and self-improvement motivation (in four experiments, after failure the self-compassion group spent more time learning), Flynn and Yoon (2025) on post-event processing, Limburg and colleagues (2017) on perfectionism. All of it is group-level data and does not speak about individual paths.
-
-Uncertainties: this is a local instrument of four questions, for which I found no validation and which has not been checked by a professional. The number is not a diagnosis.
