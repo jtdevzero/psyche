@@ -19,6 +19,13 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Teszt:** új `tests/password-nfc-test.mjs` (a CI-ben is fut): a 10.63-as kulcsképzés önálló másolatával készült régi mentés és tároló nyers NFC, NFD és vegyes alakú jelszóval is megnyílik; az új mentés NFC és NFD beírással is; hibás jelszó elutasít; rövid jelszó elutasít.
 - A `sw.js` gyorsítótár-neve a fájlok hash-éből újraszámolva (`tools/stamp-sw.mjs`, 170 asset). VERSION nem változott.
 
+## 10.71 – Kötődés: fordított pontozás javítása (2026-12-17)
+
+- **Hiba (reprodukálva a mainen):** a Kötődési mélytérkép (`kotodes`) mentalizáció (§ 05) és szerzett biztonság (§ 06) szakaszának mind a 20, pozitívan megfogalmazott tételén hibásan `r: true` volt, ezért az egyetértés *csökkentette* a `mental`, `otherMind`, `interoception`, `earned` és `repairScore` mutatót (minden válasz 7 → 0; minden válasz 1 → 100), miközben a leírások (`bands.mjs`, `readings-0.mjs`) a magasabb értéket tekintették jobbnak.
+- **Javítás:** a 20 tételről leveszi a fordítást (`content/special.mjs`). Az elkerülés két „open" tétele (15., 18.) továbbra is fordított. A szorongás és az elkerülés pontszáma nem változik.
+- **Pontozási verzió:** a `kotodes` mérései mostantól `revision: 2` jelölést kapnak (`scoringRevision` a `backup.mjs`-ben); a többi kérdőív 1-es marad. A régi (1-es, vagy jelölés nélküli) kotodes-mérések változatlanul olvashatók, de az idősor és az összevetés nem kapcsolja őket az újakhoz. A régi mérések mentalizáció- és szerzettbiztonság-mutatója fordított irányú, ezért nem összevethető.
+- **Teszt:** új `tests/kotodes-reverse-test.mjs` (arany esetek, régi mentés, verzió), felvéve a `verify.yml`-be; az aranyfixture a fordított tételek jegyzékét és a verzióleírást frissíti.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

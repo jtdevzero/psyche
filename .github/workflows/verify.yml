@@ -48,6 +48,7 @@ jobs:
           node tests/states-test.mjs
           node tests/reader-test.mjs
           node tests/scoring-golden-test.mjs
+          node tests/kotodes-reverse-test.mjs
           node tests/band-limit-test.mjs
           node tests/crisis-matrix-test.mjs
           node tests/contrast-test.mjs
