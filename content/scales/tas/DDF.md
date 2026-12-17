@@ -24,15 +24,19 @@ Nem azt mutatja, hogy hiányzik belőled az érzelem, és nem is hideg természe
 
 A DDF öt tételből áll (2., 4., 11., 12., 17.), ötfokú skálán, 1-től („egyáltalán nem”) 5-ig („teljesen”). Egyetlen tétel fordított: a „Könnyen le tudom írni az érzéseimet” értékét a rendszer megfordítja, így minden tétel ugyanabba az irányba mutat. Az összeg 5 és 25 közé esik. A tételek két csoportra oszlanak: a szavak keresésére („Nehéz megtalálnom a megfelelő szavakat”) és a megosztásra („még közeli barátokkal is nehéz”, „azt mondják, jobban le kellene írnom”). Utóbbi kettő a kapcsolati oldalt is érinti, nem csak a nyelvit.
 
-[kutatás] Bagby, Parker és Taylor 25 évet áttekintő cikke szerint a TAS-20 a nehézség azonosítását és leírását, valamint a kifelé fordulást méri, és a bizonyítékok összességében támogatják megbízhatóságát és érvényességét, bár vita is van róla. Honkalampi és mtsai szerint a szerhasználattal a DDF mérsékelt kapcsolatot mutatott (d = 0,44), a DIF-nél kisebbet.
+[kutatás] Bagby, Parker és Taylor 25 évet áttekintő cikke szerint a TAS-20 a nehézség azonosítását és leírását, valamint a kifelé fordulást méri, és a bizonyítékok összességében támogatják megbízhatóságát és érvényességét, bár vita is van róla. Honkalampi és mtsai metaanalízise (52 TAS-20-at használó közlemény) szerint a szerhasználattal a DDF d = 0,44 összefüggést mutatott: ez kisebb, mint a DIF-é (d = 0,64), és nagyobb, mint a kifelé orientált gondolkodásé (d = 0,19). Szinte csak keresztmetszeti vizsgálatokról van szó, ezért ok-okozatra nem lehet következtetni.
 
-[magyarázat] A szám ezért inkább beszélgetés kiindulópontja, mint ítélet. Az oldalon használt szöveg házi fordítás (magyar validációt nem találtam), és az öt tételes alskála eleve érzékenyebb, mint egy hosszabb mérőeszköz. A kérdőív azt méri, hogyan értékeled magad: nem azt, mennyire érthető vagy a másiknak.
+[modell] A DDF a TAS-20 három alskálájának egyike: a DIF az érzések azonosításának nehézségét, az EOT a kifelé fordult gondolkodást méri. Ezért a DDF-et a másik kettővel együtt érdemes olvasni (tas.DIF, tas.EOT, tas.total). A teljes TAS-20 közölt vágópontjai az egész, húsz tételes skálára vonatkoznak, nem erre az öt tételes alskálára; a DDF-hez nincs publikált határérték, és a magyar fordítás nem validált.
+
+[magyarázat] A szám ezért inkább beszélgetés kiindulópontja, mint ítélet. Az oldalon használt szöveg házi fordítás (magyar validációt nem ismerünk), és az öt tételes alskála eleve érzékenyebb, mint egy hosszabb mérőeszköz. A kérdőív azt méri, hogyan értékeled magad: nem azt, mennyire érthető vagy a másiknak.
 
 ## Hogyan működik {d}
 
 [modell] Egy érzelem kifejezése legalább három rétegből áll. Kell hozzá egy szókészlet (mi a különbség a csalódottság és a harag között), kell hozzá az a belső engedély, hogy az érzés elmondható, és kell valaki, akinek a jelenlétében ez nem kockázatos. A DDF magas értéke bármelyik réteg gyengeségéből fakadhat, és nálad ezek valószínűleg másképp keverednek, mint másnál.
 
-[kutatás] Lieberman és munkatársai négy kísérletében a negatív képeket nézők kevesebb distresszt jelentettek, amikor szavakkal megnevezték az érzést, mintha csak nézték volna őket; a résztvevők ezt előre mégsem hitték. Seah és Coifman 17 vizsgálatot összegző metaanalízise szerint a negatív érzelmek finomabb elkülönítése gyenge, de következetes kapcsolatban állt a kártékony viselkedések ritkábbságával (r = −0,15).
+[kutatás] Lieberman és munkatársai négy kísérletében a negatív képeket nézők kevesebb distresszt jelentettek, amikor szavakkal megnevezték az érzést, mintha csak nézték volna őket; a résztvevők ezt előre mégsem hitték. Seah és Coifman 17 vizsgálatot összegző metaanalízise szerint a negatív érzelmek finomabb elkülönítése gyenge negatív összefüggésben állt a problémás, a distressz kezelésére szolgáló viselkedésekkel (például az epizodikus túlzott ivással vagy a kezelés be nem tartásával; r = −0,15): aki pontosabban különböztet, annál ritkábban fordult ilyenhez.
+
+[kutatás] Gaggero és mtsai három országból (Olaszország, USA, Szingapúr) 814 emberrel töltettek ki kérdőíveket: az alexitímia a belső testi jelek észlelésének pontosságával és figyelmével kapcsolatos nehézségekkel járt együtt, főleg az érzések azonosításának és leírásának nehézségén keresztül. Ez önbeszámoló, nem mért testi pontosság.
 
 [magyarázat] Ezek alapján a pontosabb szóhasználat lehet hasznos eszköz, de nem csodaszer. Mindkét eredmény átlag, és egy tapasztalati helyzetből nem következik, hogy neked mi fog segíteni.
 
@@ -79,11 +83,11 @@ A leírási nehézség a legerősebben közeli kapcsolatokban, számonkérő pil
 
 **Barátság.** Aki jól hallgat, de keveset beszél magáról, hosszabb távon egyoldalúnak érezheti a kapcsolatot.
 
-**Testi egészség.** Berenguer és mtsai 340 portugál felnőttnél azt találták, hogy a nagyobb alexitímia a férfiaknál több merevedési nehézséggel járt együtt, a nőknél több szexuális elégedetlenséggel és distresszel. Ez összefüggés, nem ok.
+**Testi egészség.** Berenguer és mtsai 340 portugál felnőttnél (228 nő, 112 férfi) azt találták, hogy a nagyobb alexitímia a férfiaknál több merevedési nehézséggel járt együtt, a nőknél több szexuális elégedetlenséggel és distresszel. Ez korrelációs eredmény, nem ok. Ha szexuális működéssel kapcsolatos panasz zavar, azt érdemes orvossal vagy szexuálterapeutával is átbeszélni.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki nehezen beszél az érzéseiről, gyakran kiválóan hallgat, megfigyel és cselekszik. Sokan a tettek nyelvén fejezik ki törődésüket, és ez sokaknak többet ér a szavaknál.
+*Erősségek.* Sokan, akik nehezen beszélnek az érzéseikről, jól hallgatnak, megfigyelnek és cselekednek; a tettek nyelvén fejezhetik ki törődésüket, ami másoknak is sokat jelenthet. Ez nem szabály, és a kérdőív nem mér ilyen erősséget.
 
 *Vakfoltok.* A másik oldalról ez kimondatlan szükségletekhez vezethet. A partner nem tudja, mire van szükséged, és ha nem érti, könnyen a saját hibájának érzi. Hajlamos lehetsz a „nem mondom, ezért nem is számít” csapdájába is esni.
 
@@ -175,7 +179,7 @@ A következő feladatok kisebb önismereti lépések, nem pótolják a szakember
 
 *Cél:* a szókincs bővítése. *Idő:* két hét.
 
-Minden este írj le három szót a napodról, amely nem a „jó” vagy a „rossz”.
+Minden este írj le három szót a napodról, amely nem a „jó” vagy a „rossz”. Segítségül egy árnyalatlista (saját összeállítás, nem validált): ingerült, bosszús, dühös; csalódott, kiábrándult, megbántott; aggódó, feszült, rettegő; szomorú, elárvult, gyászos; fáradt, kimerült, kiégett; megkönnyebbült, nyugodt, elégedett; büszke, hálás, megható. A sorokon belül az első szó a halkabb, az utolsó az erősebb árnyalat; válaszd azt, amelyik a legközelebb áll.
 
 *Vigyázz:* ha nem jön szó, a „még nem tudom” is megfelel.
 
@@ -191,7 +195,7 @@ Egészítsd ki: „Olyan, mintha…” Az érzést tetszés szerint hasonlíthat
 
 *Cél:* nyomás csökkentése. *Idő:* egy beszélgetés.
 
-Kérd meg a partnered vagy barátod, hogy egy témát előre jelezzen, vagy te jelezd előre. Készíts két-három kulcsszót.
+Kérd meg a partnered vagy barátod, hogy a beszélgetés témáját előre mondja meg, vagy mondd meg te előre. Készíts hozzá két-három kulcsszót.
 
 *Vigyázz:* a megbeszélés tartson rövid ideig, ne fárasszon ki.
 

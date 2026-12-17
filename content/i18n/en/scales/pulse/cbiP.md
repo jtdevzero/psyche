@@ -17,6 +17,8 @@ title: Exhaustion in the monthly snapshot (CBI personal, short use)
 
 The exhaustion block of the monthly survey borrows its personal part from the Copenhagen Burnout Inventory: six questions, each with five possible answers between "never" and "always", and you get the average rounded to one decimal. The instrument was developed alongside the Danish PUMA study (Borritz et al. 2006, 2,391 participants). I did not find a Hungarian validation paper.
 
+The six questions: do you feel tired, physically exhausted, emotionally exhausted, do you think "I can't take this anymore", do you feel worn out, do you feel weak and prone to illness. For each you choose one of five answers: never or almost never (0), rarely (25), sometimes (50), often (75), always (100). The monthly number is the average of the six answers, between 0 and 100; the higher it is, the more often exhaustion is felt.
+
 The scale feels out how lasting your exhaustion is, not what causes it. Behind tiredness there can be overload, lack of sleep, illness, grief or low mood. In the monthly snapshot there is no diagnosis next to the number and no clinical cut-off.
 
 ## How it works {d}
@@ -97,15 +99,15 @@ The following three ranges only help you read the number; there is no profession
 
 The three characters are fictional and not tied to any real person; your situation may unfold differently.
 
-### Dóra, 38, hospital nurse
+### Szabina, 38, hospital nurse
 
-Dóra fills in the survey every month. Over the last three months her exhaustion went to 40, 52, then 64, ever since the ward has been short-staffed.
+Szabina fills in the survey every month. Over the last three months her exhaustion went to 40, 52, then 64, ever since the ward has been short-staffed.
 
 > "When was the last time you had two days off in a row?"
 > "Months ago. I don't even mind, I'd just sleep anyway."
 > "This number isn't your weakness, it's that the load is heavy."
 
-Dóra talks to her manager about the schedule and asks for a rest day this week.
+Szabina talks to her manager about the schedule and asks for a rest day this week.
 
 [példa] It was the monthly trend, not the single number, that carried the conversation.
 

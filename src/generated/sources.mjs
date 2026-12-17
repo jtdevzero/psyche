@@ -171,7 +171,7 @@ export const sourcesData8={
  ],
  "saggino2018": [
   "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
-  "Mérőeszköz-vizsgálat (olasz változat)",
+  "Mérőeszköz-vizsgálat (148 klinikai és 918 nem klinikai fő)",
   "29636710",
   2018
  ],
@@ -4446,6 +4446,12 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "schmitt2014": [
+  "Schmitt és mtsai · The consequences of perceived discrimination for psychological well-being: a meta-analytic review",
+  "Metaanalízis (328 hatásméret, N = 144 246)",
+  "24547896",
+  2014
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

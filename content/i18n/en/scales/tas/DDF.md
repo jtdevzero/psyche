@@ -17,7 +17,9 @@ It does not show that emotion is missing in you, and it does not mean a cold nat
 
 The DDF consists of five items (2, 4, 11, 12, 17), on a five-point scale from 1 ("not at all") to 5 ("completely"). One item is reverse-scored: the value of "I am able to describe my feelings easily" is flipped by the system, so that all items point in the same direction. The sum falls between 5 and 25. The items divide into two groups: searching for words ("It is difficult for me to find the right words") and sharing ("even with close friends it is hard," "people tell me I should describe my feelings more"). The latter two also touch the relational side, not only the linguistic one.
 
-[kutatás] According to Bagby, Parker and Taylor's article reviewing 25 years, the TAS-20 measures difficulty identifying and describing feelings and externally oriented thinking, and the evidence as a whole supports its reliability and validity, although there is also debate about it. According to Honkalampi and colleagues, the DDF showed a moderate association with substance use (d = 0.44), a smaller one than the DIF.
+[kutatás] According to Bagby, Parker and Taylor's article reviewing 25 years, the TAS-20 measures difficulty identifying and describing feelings and externally oriented thinking, and the evidence as a whole supports its reliability and validity, although there is also debate about it. According to the meta-analysis by Honkalampi and colleagues (52 publications using the TAS-20), the DDF showed an association of d = 0.44 with substance use: smaller than that of the DIF (d = 0.64) and larger than that of externally oriented thinking (d = 0.19). Almost all studies were cross-sectional, so no causal conclusion can be drawn.
+
+[modell] The DDF is one of the three subscales of the TAS-20: the DIF measures difficulty identifying feelings, the EOT externally oriented thinking. So read the DDF together with the other two (tas.DIF, tas.EOT, tas.total). The published cut-offs of the full TAS-20 refer to the whole twenty-item scale, not to this five-item subscale; there is no published cut-off for the DDF, and the Hungarian translation is not validated.
 
 [magyarázat] The number is therefore more a starting point for conversation than a verdict. The text used on this page is a home-made translation (I found no Hungarian validation), and a five-item subscale is by its nature more sensitive than a longer instrument. The questionnaire measures how you rate yourself: not how understandable you are to the other person.
 
@@ -26,6 +28,8 @@ The DDF consists of five items (2, 4, 11, 12, 17), on a five-point scale from 1 
 [modell] Expressing an emotion consists of at least three layers. It needs a vocabulary (what is the difference between disappointment and anger), it needs the inner permission that the feeling may be spoken, and it needs someone in whose presence this is not risky. A high DDF value can stem from a weakness in any one of these layers, and in you they probably mix differently than in someone else.
 
 [kutatás] In Lieberman and colleagues' four experiments, people looking at negative images reported less distress when they put the feeling into words than when they merely looked at them; yet the participants did not believe this beforehand. According to Seah and Coifman's meta-analysis summarising 17 studies, finer differentiation of negative emotions was weakly but consistently associated with less frequent harmful behaviours (r = −0.15).
+
+[kutatás] Gaggero and colleagues had questionnaires completed by 814 people from three countries (Italy, the USA, Singapore): alexithymia went along with difficulties in the accuracy of, and attention to, internal bodily signals, mainly through difficulty identifying and describing feelings. This is self-report, not measured bodily accuracy.
 
 [magyarázat] On this basis more precise wording can be a useful tool, but not a miracle cure. Both results are averages, and from one experimental situation it does not follow what will help you.
 
@@ -168,7 +172,7 @@ The following tasks are small steps in self-knowledge; they do not replace the w
 
 *Aim:* expanding vocabulary. *Time:* two weeks.
 
-Every evening write down three words about your day that are not "good" or "bad."
+Every evening write down three words about your day that are not "good" or "bad." As a help, a shade list (our own compilation, not validated): irritated, annoyed, furious; disappointed, disillusioned, hurt; worried, tense, terrified; sad, forlorn, grieving; tired, exhausted, burnt out; relieved, calm, content; proud, grateful, moved. Within each row the first word is the quieter and the last the stronger shade; choose the one that is closest.
 
 *Be careful:* if no word comes, "I don't know yet" is fine too.
 

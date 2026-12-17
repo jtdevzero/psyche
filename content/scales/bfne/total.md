@@ -22,11 +22,13 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
+Az eredeti BFNE-ben (Leary) fordított megfogalmazású tételek is voltak; Rodebaugh és mtsai vizsgálata szerint ezek külön, főként módszertani tényezőt alkottak. A BFNE-II ezeket írta át egyenes irányúra, így a skála egy tengelyen mér.
+
 A tizenkét állítás mind egy irányba mutat: aggódsz a benyomás miatt, zavar a kedvezőtlen megítélés, félsz, hogy nem fogadnak el, vagy hogy hibát találnak benned. Öt fokon (0–4) mondod meg, mennyire jellemző rád. Fordított tétel nincs.
 
 Ez a BFNE-II lényege. Rodebaugh és mtsai, majd Weeks és mtsai szerint az eredeti BFNE-nél a fordított tételek külön, módszertani tényezőt alkottak, ezért az egyik javaslat az volt, hogy csak az egyenes tételeket érdemes használni. Carleton és mtsai (2006) 385 egyetemistán megmutatták, hogy a fordított tételek egyenes változatával a skála elfogadható egydimenziós szerkezetet ad, tételvesztés nélkül.
 
-A skála nem mutatja meg, hogy a félelem mit vált ki benned, mennyire nehezíti a mindennapjaidat, és nem dönt a szociális szorongásos zavar kérdésében. A magyar fordítás helyi, validációját nem találtam.
+A skála nem mutatja meg, hogy a félelem mit vált ki benned, mennyire nehezíti a mindennapjaidat, és nem dönt a szociális szorongásos zavar kérdésében. Magas pontnál nem a szám a fontos jel, hanem ami mögötte van: elhalasztasz-e fontos megszólalást, kerülsz-e olyan helyzetet, amelyet szeretnél vállalni, vagy napokig kísér egy-egy rossz visszajelzés. Ha igen, az a mindennapokban is látszik. Alacsony pont nem jelenti, hogy sosem aggódsz: azt jelenti, hogy a kérdezett állítások ritkán igazak rád. A magyar fordítás helyi, validációját nem ismerjük.
 
 ## Hogyan működik {d}
 
@@ -34,7 +36,7 @@ A skála nem mutatja meg, hogy a félelem mit vált ki benned, mennyire nehezít
 
 Egy tipikus kör: vendégség, belső figyelem, „unalmas vagyok”, rövid mondatok, kevesebb visszajelzés, az, amitől féltél, megerősödik.
 
-[kutatás] Peng és munkatársai a negatív megítéléstől való félelem és a szociális szorongás összefüggését gyűjtötték össze, Dryman és Heimberg pedig a szociális szorongás és a depresszió érzelemszabályozását. Ezeket csak a cím alapján említem.
+[kutatás] Peng és munkatársai a negatív megítéléstől való félelem és a szociális szorongás összefüggését gyűjtötték össze, Dryman és Heimberg pedig a szociális szorongás és a depresszió érzelemszabályozását. Peng és mtsai 2026-os metaanalízise 143 vizsgálat, 146 független minta (N = 80 285) alapján a két jelenség között közepes pozitív összefüggést talált (r = 0,53); Dryman és Heimberg áttekintése szerint a szociális szorongásra az elfojtás túlzott használata és a kognitív újraértékelés hatástalan alkalmazása jellemző. Mindkettőt a PubMed-absztrakt alapján ellenőriztük.
 
 ## Honnan alakulhat ki {d}
 
@@ -69,7 +71,7 @@ Bemutatkozás, felszólalás, első randi, közösségi poszt, vizsga, szerepvá
 
 ## Életterületek
 
-**Munka.** Megszólalás, kérés, szerepvállalás. Aki fél az ítélettől, gyakran rejtve dolgozik.
+**Munka.** Megszólalás, kérés, szerepvállalás. Aki fél az ítélettől, sokszor inkább rejtve dolgozik.
 
 **Párkapcsolat.** Az elutasítás kockázata miatt nehezebb kinyilvánítani a vágyakat; sokszor csak a „jó” oldalt mutatod.
 
@@ -83,7 +85,7 @@ Bemutatkozás, felszólalás, első randi, közösségi poszt, vizsga, szerepvá
 
 *Erősségek.* Aki figyel a másikra, gyakran udvarias, körültekintő, jól előkészített és érzékeny a társas helyzetekre. A mérsékelt aggódás tapintatot adhat.
 
-*Vakfoltok.* A félelem tévedésre késztet: túl sokat magyarázunk bele másokba, miközben mások nagyrészt a saját magukkal vannak elfoglalva. Aki ritkán mutat gyengeséget, annak mások nehezebben tudnak segíteni. A magas pontszám mögött a kerülés miatt kimaradhat az életed fontos része.
+*Vakfoltok.* A félelem tévedésre késztet: túl sokat magyarázhatsz bele másokba, miközben mások sokszor a saját benyomásukkal vannak elfoglalva. Ez a gyakran leírt „reflektorfény-hatás” gondolata; itt hétköznapi megfigyelésként, nem mért eredményként szerepel. Aki ritkán mutat gyengeséget, annak mások nehezebben tudnak segíteni. A magas pontszám mögött a kerülés miatt kimaradhat az életed fontos része.
 
 ## Megkülönböztetés
 
@@ -91,7 +93,7 @@ Bemutatkozás, felszólalás, első randi, közösségi poszt, vizsga, szerepvá
 
 **Félelem és önbecsülés.** Az RSES az értékességre kérdez; a BFNE az ítéletre. Lehet valaki elfogadó magával, és mégis zavarja a kedvezőtlen megítélés (rses.total).
 
-**Félelem és introverzió.** Az introvertált ember szívesen van egyedül, anélkül hogy félne. A BFNE nem a társasági igényt, hanem a megítéléstől való rettegést méri.
+**Félelem és introverzió.** Az introvertált ember szívesen van egyedül, anélkül hogy félne. A BFNE nem a társasági igényt, hanem a megítélés miatti aggodalmat méri.
 
 **Félelem és perfekcionizmus.** A kimagasló mérce mögött lehet „nehogy kiderüljön” is, de a kettő nem ugyanaz.
 
@@ -101,7 +103,7 @@ Bemutatkozás, felszólalás, első randi, közösségi poszt, vizsga, szerepvá
 
 A skálát három egyenlő részre osztottuk (0–16, 17–32, 33–48). Hivatalos határérték nincs, magyar mintán nem mérték: csak segéd.
 
-**Enyhébb (0–16).** Az állítások ritkán igazak rád. A megítélés nem foglalkoztat sokat. Nézd meg, nem kerülsz-e olyan helyzeteket, ahol erre rádöbbennél.
+**Enyhébb (0–16).** Az állítások ritkán igazak rád. A megítélés nem foglalkoztat sokat. Ha ez nem zavar, nincs teendő; a pont a mostani állapotodat mutatja, nem a jellemedet.
 
 **Közepes (17–32).** Néhány állítás gyakran igaz rád; ez a leggyakoribb tartomány. Figyeld, melyik helyzetben nő meg a félelem.
 
@@ -160,7 +162,7 @@ A felesége odaszól:
 > „És a többi ezerháromszáz?”
 > „Nem tudom, ki ők.”
 
-Mihály hetente kétszer néz rá a csoportra, napközben. A bírálatot kinyomtatja, és a szerkesztőségi megbeszélésen elmondja a tanácsadójának.
+Mihály hetente kétszer néz rá a csoportra, napközben. A bírálatot kinyomtatja, és a testületi ülés előtt átbeszéli a tanácsadójával.
 
 Mi látszik ebből? A mennyiség és az idő szabályozása csökkentette az ítélet súlyát.
 
@@ -189,7 +191,7 @@ Beszélgetés közben vedd észre három dolgot a másikról: ruha, hang, szavak
 
 *Cél:* a jóslat próbája. *Idő:* négy hét.
 
-Írd le, mit vársz (például „ha kérek, mindenki megsértődik”), kérj kicsit, majd írd le, mi történt.
+Írd le, mit vársz (például „ha kérek, mindenki megsértődik”), kérj kicsit, majd írd le, mi történt. Készíts három szintű tét-listát, és a legkisebbel indulj. Minta: 1. szint: megkérdezed a kollégát, hány óra; 2. szint: egy értekezleten egy rövid kérdést teszel fel; 3. szint: nemet mondasz egy kérésre. A következő szintre akkor lépj, ha az előzőt már nem érzed ijesztőnek.
 
 *Vigyázz:* kezdj kisebb téttel.
 
@@ -215,8 +217,8 @@ A „mit szólnak” érzés sokaknak ismerős. Szakember segítsége akkor kell
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A PubMedben absztrakttal ellenőrzött munkák: Carleton és mtsai (2006), Carleton és mtsai (2007) és Weeks és mtsai (2005) a skála szerkezetére; Rodebaugh és mtsai (2004) munkáját csak a Carleton-absztrakt leírása alapján említem. Peng, Hofmann, Swee, Dryman és Heimberg munkáit a cím alapján idézem.
+[kutatás] A PubMedben absztrakttal ellenőrzött munkák: Carleton és mtsai (2006), Carleton és mtsai (2007) és Weeks és mtsai (2005) a skála szerkezetére; Rodebaugh és mtsai (2004) munkáját a PubMed-absztrakt alapján említem. Peng és Dryman munkáját a PubMed-absztrakt alapján ellenőriztük; Hofmann és Swee munkáit a cím alapján idézem.
 
 [magyarázat] Egyetemisták és kezelést kérők átlagairól van szó, főleg angol nyelvterületről; a te félelmednek az okát ezek nem mutatják.
 
-Tizenkét állítás, helyi fordításban; magyar vizsgálatot nem találtam. A három sáv egyszerű harmadolás, olvasási segéd. Szakmai lektor még nem látta, és a szám nem diagnózis.
+Tizenkét állítás, helyi fordításban; magyar vizsgálatot nem ismerünk. A három sáv egyszerű harmadolás, olvasási segéd. Szakmai lektor még nem látta, és a szám nem diagnózis.

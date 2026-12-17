@@ -15,11 +15,13 @@ title: Fear of negative evaluation (BFNE-II)
 
 ## What the scale measures, and what it does not {d}
 
+The original BFNE (Leary) also contained reverse-worded items; according to the study by Rodebaugh and colleagues these formed a separate, mainly methodological factor. The BFNE-II rewrote them in the straightforward direction, so the scale measures along a single axis.
+
 The twelve statements all point in one direction: you worry about the impression, unfavorable judgment bothers you, you fear that you will not be accepted, or that fault will be found in you. On five steps (0-4) you say how characteristic it is of you. There is no reverse-scored item.
 
 This is the essence of the BFNE-II. According to Rodebaugh and colleagues, and then Weeks and colleagues, in the original BFNE the reverse-scored items formed a separate, methodological factor, which is why one proposal was that only the straightforwardly worded items are worth using. Carleton and colleagues (2006) showed in 385 university students that with a straightforward version of the reversed items, the scale gives an acceptable one-dimensional structure, without loss of items.
 
-The scale does not show what the fear triggers in you, how much it makes your everyday life harder, and it does not decide the question of social anxiety disorder. The Hungarian translation is local, and I did not find a validation for it.
+The scale does not show what the fear triggers in you, how much it makes your everyday life harder, and it does not decide the question of social anxiety disorder. With a high score the number itself is not the important signal but what lies behind it: do you postpone speaking up when it matters, avoid situations you would like to take on, or does one bad piece of feedback stay with you for days? If so, it shows in everyday life as well. A low score does not mean you never worry: it means the statements asked about are rarely true of you. The Hungarian translation is local, and no validation is known for it.
 
 ## How it works {d}
 
@@ -27,7 +29,7 @@ The scale does not show what the fear triggers in you, how much it makes your ev
 
 A typical cycle: a visit, inner attention, "I'm boring", short sentences, less feedback, and what you feared is strengthened.
 
-[kutatás] Peng and colleagues collected the association between fear of negative evaluation and social anxiety, and Dryman and Heimberg the emotion regulation of social anxiety and depression. I mention these on the basis of the title only.
+[kutatás] Peng and colleagues collected the association between fear of negative evaluation and social anxiety, and Dryman and Heimberg the emotion regulation of social anxiety and depression. The 2026 meta-analysis by Peng and colleagues, covering 143 studies and 146 independent samples (N = 80,285), found a moderate positive association between the two (r = 0.53); according to Dryman and Heimberg's review, social anxiety is characterized by overreliance on expressive suppression and ineffective use of cognitive reappraisal. Both were checked against the PubMed abstract.
 
 ## Where it may come from {d}
 
@@ -62,7 +64,7 @@ Introducing yourself, speaking up, a first date, a social media post, an exam, t
 
 ## Life areas
 
-**Work.** Speaking up, asking, taking on a role. Someone who fears judgment often works in hiding.
+**Work.** Speaking up, asking, taking on a role. Someone who fears judgment is often more inclined to work in hiding.
 
 **Relationship.** Because of the risk of rejection it is harder to express desires; often you show only the "good" side.
 
@@ -76,7 +78,7 @@ Introducing yourself, speaking up, a first date, a social media post, an exam, t
 
 *Strengths.* Someone who pays attention to the other is often polite, considerate, well prepared and sensitive to social situations. Moderate worry can give tact.
 
-*Blind spots.* The fear leads into error: we read too much into others, while others are largely occupied with themselves. For someone who rarely shows weakness, it is harder for others to help. Behind a high score, because of avoidance, an important part of your life can be left out.
+*Blind spots.* The fear leads into error: we read too much into others, while others are often occupied with their own impression. This is the often-described "spotlight effect"; here it appears as an everyday observation, not a measured result. For someone who rarely shows weakness, it is harder for others to help. Behind a high score, because of avoidance, an important part of your life can be left out.
 
 ## Distinctions
 
@@ -84,7 +86,7 @@ Introducing yourself, speaking up, a first date, a social media post, an exam, t
 
 **Fear and self-esteem.** The RSES asks about worth; the BFNE about judgment. Someone can be accepting of themselves and still be bothered by unfavorable evaluation (rses.total).
 
-**Fear and introversion.** An introverted person is glad to be alone without being afraid. The BFNE measures not the need for company but the dread of being judged.
+**Fear and introversion.** An introverted person is glad to be alone without being afraid. The BFNE measures not the need for company but the worry about being judged.
 
 **Fear and perfectionism.** Behind a very high standard there can also be "lest it come out", but the two are not the same.
 
@@ -94,7 +96,7 @@ Introducing yourself, speaking up, a first date, a social media post, an exam, t
 
 We divided the scale into three equal parts (0-16, 17-32, 33-48). There is no official cutoff, and it has not been measured in a Hungarian sample: it is only an aid.
 
-**Milder (0-16).** The statements are rarely true of you. Judgment does not preoccupy you much. Check whether you avoid situations where you would realize this.
+**Milder (0-16).** The statements are rarely true of you. Judgment does not preoccupy you much. If this does not bother you, there is nothing to do; the score shows your present state, not your character.
 
 **Medium (17-32).** Some statements are often true of you; this is the most common range. Watch in which situation the fear grows.
 
@@ -153,7 +155,7 @@ His wife calls over:
 > "And the other thirteen hundred?"
 > "I don't know who they are."
 
-Mihály looks at the group twice a week, during the day. He prints out the criticism and tells his adviser about it at the editorial meeting.
+Mihály looks at the group twice a week, during the day. He prints out the criticism and talks it over with his adviser before the council meeting.
 
 What can be seen from this? Regulating the amount and the time reduced the weight of judgment.
 
@@ -182,7 +184,7 @@ During a conversation notice three things about the other person: clothes, voice
 
 *Goal:* testing the prediction. *Time:* four weeks.
 
-Write down what you expect (for example "if I ask, everyone will be offended"), ask for something small, then write down what happened.
+Write down what you expect (for example "if I ask, everyone will be offended"), ask for something small, then write down what happened. Make a three-level list of stakes and start with the smallest. Example: level 1: you ask a colleague what time it is; level 2: you ask one short question at a meeting; level 3: you say no to a request. Move to the next level only when the previous one no longer feels frightening.
 
 *Be careful:* start with a smaller stake.
 
@@ -208,8 +210,8 @@ The "what will they say" feeling is familiar to many. A professional's help is n
 
 ## Literature and limits {d}
 
-[kutatás] Works checked in PubMed with an abstract: Carleton et al. (2006), Carleton et al. (2007) and Weeks et al. (2005) for the structure of the scale; I mention the work of Rodebaugh et al. (2004) only on the basis of the description in the Carleton abstract. I cite the works of Peng, Hofmann, Swee, Dryman and Heimberg on the basis of the title.
+[kutatás] Works checked in PubMed with an abstract: Carleton et al. (2006), Carleton et al. (2007) and Weeks et al. (2005) for the structure of the scale; I mention the work of Rodebaugh et al. (2004) on the basis of its PubMed abstract. The works of Peng and of Dryman and Heimberg were checked against the PubMed abstract; I cite Hofmann and Swee on the basis of the title.
 
 [magyarázat] These are averages of university students and people seeking treatment, mainly from English-speaking regions; they do not show the cause of your fear.
 
-Twelve statements, in local translation; I found no Hungarian study. The three bands are a simple division into thirds, a reading aid. No professional reviewer has seen it yet, and the number is not a diagnosis.
+Twelve statements, in local translation; no Hungarian study is known to us. The three bands are a simple division into thirds, a reading aid. No professional reviewer has seen it yet, and the number is not a diagnosis.

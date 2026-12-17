@@ -15,21 +15,25 @@ title: Rebel
 
 In the twelve situations (new year, deadline, medical advice, team rule, to-do list and others), you choose from four sentences, and each one marks a tendency. The Rebel score is the number of times you chose the sentences that belong to it. Because the four tendencies add up to twelve, the Rebel value is not independent of the other three: if this one is high, one of the others is necessarily lower.
 
-[kutatás] For the model, I found a single article on PubMed, from 2017, with Rubin herself as a co-author: it is about patients' adherence to treatment and names the response to expectations as a possible key, but it only calls for research (Kirk et al., 2017).
+[kutatás] For the model, we know of a single PubMed-indexed article, in the 2017 volume of Biomed Hub, with Rubin herself as fifth author: it is about patients' adherence to treatment and names the response to expectations as a possible key, but according to its abstract it only calls for research (Kirk et al., 2017).
 
 [magyarázat] So the classification isn't backed by psychometric research. The questionnaire is our own development, not the official quiz, and I found no Hungarian validation of it.
 
 It doesn't measure defiance, disobedience or any pathological trait. It also doesn't reveal where your resistance comes from, or whether something else lies behind a long stretch of procrastination: exhaustion, low mood, difficulty with attention. Your answers may also look different from one week to the next.
 
+[modell] The Rebel pattern is described by two "switches" together: do you respond to outer expectations (the boss, the doctor, the deadline) and to inner ones (your own New Year's resolution, your own to-do list)? For the Rebel both tend to trigger resistance; the Upholder accepts both, the Obliger meets outer expectations easily, and the Questioner acts when they understand the reason. Because the four numbers add up to twelve, read the Rebel score against the other three: if the Questioner is also high, the reason probably matters more than the request itself.
+
 ## How it works {d}
 
-The Rebel pattern is characterized by an inner voice that experiences the sentence "you have to do this" as a constraint in itself. The exception is when you are the one who decides. If you experience the task as a choice, the momentum arrives; if you experience it as an expectation, it flies away. This is not necessarily a conscious decision, more of a fast, instinctive reaction.
+The Rebel pattern is characterized by an inner voice that experiences the sentence "you have to do this" as a constraint in itself. The exception is when you are the one who decides. If you experience the task as a choice, the momentum arrives; if you experience it as an expectation, it fades away.
+
+[magyarázat] It is possible that this reaction is not a conscious decision but a fast, instinctive response; the questionnaire does not measure this.
 
 One possible loop: someone asks or prescribes, the feeling of freedom decreases, this triggers resistance, because of the resistance the task is left undone, the pressure from your surroundings grows, which creates more resistance. The loop can break open if the wording shifts from expectation to possibility or choice.
 
 [kutatás] A review of psychological reactance starts from Brehm's 1966 theory and examines reactions to situations that threaten freedom; it notes that many questions are still unclear (Steindl et al., 2015).
 
-[kutatás] In two student experiments (N = 88 and 51), a prohibiting rule triggered reactance, and in the free-eating phase, those people ate more than the ones who had only been given a suggestion (Stok et al., 2015).
+[kutatás] In two student experiments (N = 88 and 51), a prohibiting rule triggered reactance, and in the free-eating phase, those given the prohibition ate more than those who had only been given a suggestion or no rule (Stok et al., 2015).
 
 [magyarázat] The experiment is a chocolate-eating situation with university students, so it can't be said to confirm the Rebel pattern. It only suggests that the tone of a prohibition can backfire.
 
@@ -67,7 +71,7 @@ In the background there is often a need for freedom, self-determination and the 
 
 **Friendship.** Spontaneous meetups are appealing, long programs agreed far in advance less so.
 
-**Health.** What motivates is your own decision rather than a medical "prescription": that you choose the form of exercise and the diet.
+**Health.** What motivates is your own decision rather than a medical "prescription": that you choose the form of exercise and the diet. Careful: medication or prescribed treatment should not be dropped or changed "out of autonomy". If the "must" triggers resistance, discuss with the doctor what is the mandatory core and what you can choose (timing, form, order); resistance to a prohibition is no reason to ignore contraindications.
 
 ## Strengths and blind spots
 

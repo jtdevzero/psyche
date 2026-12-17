@@ -17,7 +17,9 @@ Er zeigt nicht, dass dir Gefühl fehlt, und bedeutet auch keine kalte Natur. Oft
 
 Der DDF besteht aus fünf Items (2, 4, 11, 12, 17) auf einer fünfstufigen Skala von 1 („überhaupt nicht“) bis 5 („völlig“). Ein Item ist umgekehrt gepolt: Der Wert von „Ich kann meine Gefühle leicht beschreiben“ wird vom System umgedreht, sodass alle Items in dieselbe Richtung zeigen. Die Summe liegt zwischen 5 und 25. Die Items gliedern sich in zwei Gruppen: das Suchen nach Worten („Es fällt mir schwer, die richtigen Worte zu finden“) und das Teilen („selbst mit engen Freunden fällt es schwer“, „andere sagen, ich sollte meine Gefühle besser beschreiben“). Die letzten beiden berühren auch die Beziehungsseite, nicht nur die sprachliche.
 
-[kutatás] Nach dem Artikel von Bagby, Parker und Taylor, der 25 Jahre zusammenfasst, misst der TAS-20 die Schwierigkeit, Gefühle zu identifizieren und zu beschreiben, sowie das nach außen gerichtete Denken, und die Belege stützen insgesamt seine Zuverlässigkeit und Gültigkeit, wenn es auch Streit darüber gibt. Nach Honkalampi und Kollegen zeigte der DDF einen mäßigen Zusammenhang mit Substanzgebrauch (d = 0,44), einen kleineren als der DIF.
+[kutatás] Nach dem Artikel von Bagby, Parker und Taylor, der 25 Jahre zusammenfasst, misst der TAS-20 die Schwierigkeit, Gefühle zu identifizieren und zu beschreiben, sowie das nach außen gerichtete Denken, und die Belege stützen insgesamt seine Zuverlässigkeit und Gültigkeit, wenn es auch Streit darüber gibt. Nach Honkalampi und Kollegen (52 Veröffentlichungen mit der TAS-20) zeigte der DDF einen Zusammenhang von d = 0,44 mit Substanzgebrauch: kleiner als beim DIF (d = 0,64) und größer als beim außenorientierten Denken (d = 0,19). Fast alle Studien waren Querschnittsstudien, daher lässt sich nichts über Ursache und Wirkung sagen.
+
+[modell] Der DDF ist eine der drei Subskalen der TAS-20: Der DIF misst die Schwierigkeit, Gefühle zu erkennen, der EOT das außenorientierte Denken. Lies den DDF daher gemeinsam mit den beiden anderen (tas.DIF, tas.EOT, tas.total). Die veröffentlichten Trennwerte der vollständigen TAS-20 beziehen sich auf die gesamte Skala mit zwanzig Items, nicht auf diese Subskala mit fünf Items; für den DDF gibt es keinen veröffentlichten Trennwert, und die ungarische Übersetzung ist nicht validiert.
 
 [magyarázat] Die Zahl ist daher eher ein Ausgangspunkt für ein Gespräch als ein Urteil. Der auf dieser Seite verwendete Text ist eine selbst angefertigte Übersetzung (eine ungarische Validierung habe ich nicht gefunden), und eine Subskala mit fünf Items ist von vornherein empfindlicher als ein längeres Messinstrument. Der Fragebogen misst, wie du dich einschätzt: nicht, wie verständlich du für den anderen bist.
 
@@ -26,6 +28,8 @@ Der DDF besteht aus fünf Items (2, 4, 11, 12, 17) auf einer fünfstufigen Skala
 [modell] Das Ausdrücken eines Gefühls besteht aus mindestens drei Schichten. Es braucht einen Wortschatz (was ist der Unterschied zwischen Enttäuschung und Wut), es braucht die innere Erlaubnis, dass das Gefühl ausgesprochen werden darf, und es braucht jemanden, in dessen Gegenwart das nicht riskant ist. Ein hoher DDF-Wert kann aus der Schwäche jeder einzelnen Schicht stammen, und bei dir mischen sie sich wahrscheinlich anders als bei anderen.
 
 [kutatás] In vier Experimenten von Lieberman und Kollegen berichteten Menschen, die negative Bilder betrachteten, weniger Distress, wenn sie das Gefühl in Worte fassten, als wenn sie nur hinsahen; die Teilnehmenden glaubten das vorher trotzdem nicht. Nach der Metaanalyse von Seah und Coifman, die 17 Studien zusammenfasst, stand eine feinere Unterscheidung negativer Gefühle in einem schwachen, aber konsistenten Zusammenhang mit selteneren schädlichen Verhaltensweisen (r = −0,15).
+
+[kutatás] Gaggero und Kollegen ließen 814 Menschen aus drei Ländern (Italien, USA, Singapur) Fragebögen ausfüllen: Alexithymie ging mit Schwierigkeiten bei der Genauigkeit und Aufmerksamkeit für innere Körpersignale einher, vor allem über die Schwierigkeit, Gefühle zu erkennen und zu beschreiben. Das ist Selbstbericht, keine gemessene körperliche Genauigkeit.
 
 [magyarázat] Demnach kann genauere Wortwahl ein nützliches Werkzeug sein, aber kein Wundermittel. Beide Ergebnisse sind Durchschnittswerte, und aus einer Erfahrungssituation folgt nicht, was dir helfen wird.
 
@@ -168,7 +172,7 @@ Die folgenden Aufgaben sind kleinere Schritte der Selbsterkenntnis, sie ersetzen
 
 *Ziel:* den Wortschatz erweitern. *Zeit:* zwei Wochen.
 
-Schreib jeden Abend drei Wörter über deinen Tag auf, die nicht „gut“ oder „schlecht“ sind.
+Schreib jeden Abend drei Wörter über deinen Tag auf, die nicht „gut“ oder „schlecht“ sind. Als Hilfe eine Schattierungsliste (eigene Zusammenstellung, nicht validiert): gereizt, verärgert, wütend; enttäuscht, ernüchtert, gekränkt; besorgt, angespannt, verängstigt; traurig, verlassen, trauernd; müde, erschöpft, ausgebrannt; erleichtert, ruhig, zufrieden; stolz, dankbar, gerührt. Innerhalb jeder Zeile ist das erste Wort die leisere, das letzte die stärkere Schattierung; wähle die, die am nächsten liegt.
 
 *Pass auf:* Wenn kein Wort kommt, passt auch „Ich weiß es noch nicht“.
 

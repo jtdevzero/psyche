@@ -19,6 +19,8 @@ In der lokalen Fassung des VIA-72 gehören hierher drei Aussagen: Du denkst die 
 
 Die Items sind keine Zeilen des offiziellen VIA-Inventars; die Oberfläche selbst kennzeichnet sie als modellbasierte, kurze Fassung. Eine ungarische Validitätsstudie habe ich nicht gefunden, miss die Zahl also nicht an offiziellen Ergebnissen.
 
+[modell] Drei Items messen keine Fähigkeit: In der VIA-Systematik ist die Urteilskraft mit den Begriffen kritisches Denken und Offenheit verwandt, hier erfährst du aber nur, wie du deine eigenen Gewohnheiten vor einer Entscheidung siehst. Die Offenheit für Erfahrungen der Big Five (bf.O) ist etwas anderes: Sie beschreibt das Interesse an neuen Erlebnissen und Ideen, nicht die Gründlichkeit des Abwägens.
+
 Drei Aussagen auf Basis von Selbstauskunft sind etwas anderes als ein Denktest. Toplak und Kollegen (2011) fanden zum Cognitive Reflection Test (CRT), dass er als Leistungsmaß bei Aufgaben zu Heuristiken und Verzerrungen die Ergebnisse besser vorhersagte als Selbstberichte über Denkgewohnheiten und als Messungen exekutiver Funktionen. Die Skala zeigt also, wofür du dich hältst, nicht, wie du in einer konkreten Entscheidungssituation abschneidest.
 
 ## Wie es funktioniert {d}
@@ -171,7 +173,12 @@ Schreibe bei einer zu entscheidenden Frage die drei besten Argumente für die Se
 
 *Ziel:* deine eigenen Urteile rückblickend zu messen. *Zeit:* ein Monat.
 
-Schreibe deine wichtigeren Entscheidungen auf, wie sicher du dir dabei warst und was später daraus wurde.
+Schreibe deine wichtigeren Entscheidungen auf, wie sicher du dir dabei warst und was später daraus wurde. Führe drei Spalten: die Entscheidung, wie sicher du dir warst (in Prozent) und was später daraus wurde. Zwei fiktive Beispielzeilen:
+
+- Ich nehme die neue Arbeitsaufgabe an; 70 %; nach drei Monaten fühlte es sich wie eine gute Entscheidung an, das Lernen brachte mehr als erwartet.
+- Ich kaufe das Gebrauchtauto nicht; 80 %; eine in der Anzeige nicht genannte Reparatur kam beim nächsten Besitzer tatsächlich vor.
+
+Schau nach einem halben Jahr zurück: Gehen die Entscheidungen, bei denen du dir zu etwa 90 % sicher warst, meist gut aus?
 
 *Achtung:* Ziel darf nicht nachträgliches Klugreden sein.
 

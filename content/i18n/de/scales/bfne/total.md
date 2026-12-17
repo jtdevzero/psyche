@@ -15,6 +15,8 @@ title: Angst vor negativer Bewertung (BFNE-II)
 
 ## Was die Skala misst und was nicht {d}
 
+In der ursprünglichen BFNE (Leary) gab es auch umgepolt formulierte Items; nach der Untersuchung von Rodebaugh und Mitarbeitenden bildeten sie einen eigenen, vor allem methodischen Faktor. Die BFNE-II hat sie in die geradlinige Richtung umgeschrieben, sodass die Skala auf einer Achse misst.
+
 Die zwölf Aussagen zeigen alle in eine Richtung: Du sorgst dich um den Eindruck, ungünstige Beurteilung stört dich, du fürchtest, nicht akzeptiert zu werden oder dass man Fehler an dir findet. Auf fünf Stufen (0–4) gibst du an, wie typisch es für dich ist. Ein umgepoltes Item gibt es nicht.
 
 Das ist der Kern der BFNE-II. Nach Rodebaugh und Mitarbeitenden, später Weeks und Mitarbeitenden bildeten bei der ursprünglichen BFNE die umgepolten Items einen eigenen, methodischen Faktor, weshalb ein Vorschlag lautete, nur die geradlinig formulierten Items zu verwenden. Carleton und Mitarbeitende (2006) zeigten an 385 Studierenden, dass die Skala mit einer geradlinigen Fassung der umgepolten Items eine akzeptable eindimensionale Struktur ergibt, ohne Itemverlust.
