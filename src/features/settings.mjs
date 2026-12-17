@@ -3,7 +3,7 @@
 // így a viselkedés megegyezik azzal, amikor a kód még az app.mjs-ben volt. A mentés, titkosítás és ütközéskezelés logikája változatlan.
 import {$,main} from '../core/dom.mjs'
 import {stateView} from '../ui/states.mjs'
-import {seal,unpack,mergeProfile,migrate7,dryRestore,draftConflicts} from '../../backup.mjs'
+import {seal,unpack,mergeProfile,migrate7,dryRestore,draftConflicts,diffProfile} from '../../backup.mjs'
 import {i18nLang} from '../../loader.mjs'
 import {markBackup} from './reminders.mjs'
 export function createSettings(ctx){
@@ -80,9 +80,9 @@ export function createSettings(ctx){
       return false
      }
      const added=count(pending)-count(ctx.state)
-     const changed=Object.keys(pending.drafts).filter(id=>ctx.state.drafts[id]&&JSON.stringify(ctx.state.drafts[id])!==JSON.stringify(pending.drafts[id])).length
+     const delta=diffProfile(ctx.state,pending),changed=delta.modified.length+delta.added.length // 10.80 · közös változáslista: a módosult jelölés és olvasási haladás is változás
      const open=found.filter(c=>c.needsChoice&&!choices[c.id]).length
-     preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(ctx.state.log||{}).length} · Új kedvenc: ${pending.favorites.length-ctx.state.favorites.length} · Új cél: ${pending.goals.length-ctx.state.goals.length} · Új mérés: ${pending.history.length-ctx.state.history.length} · Új jegyzet: ${pending.notes.length-ctx.state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(ctx.state.drafts).length} · Bővülő vagy cserélődő piszkozat: ${changed} · Azonos piszkozat, kihagyva: ${sameIds} · Kihagyva: ${count(data)-added}`
+     preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(ctx.state.log||{}).length} · Új kedvenc: ${pending.favorites.length-ctx.state.favorites.length} · Új cél: ${pending.goals.length-ctx.state.goals.length} · Új mérés: ${pending.history.length-ctx.state.history.length} · Új jegyzet: ${pending.notes.length-ctx.state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(ctx.state.drafts).length} · Bővülő vagy cserélődő piszkozat (válasz vagy jelölés): ${delta.modified.filter(x=>x.startsWith('draft:')).length} · Bővülő meglévő megfigyelés (pl. olvasási haladás, útvonal): ${delta.modified.filter(x=>x.startsWith('log:')).length} · Azonos piszkozat, kihagyva: ${sameIds} · Kihagyva: ${count(data)-added}`
      apply.hidden=!(added||changed)
      apply.disabled=open>0
      message.textContent=open?`Piszkozat-ütközés: ${open} esetben válassz, mielőtt hozzáadod.`:added||changed?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'

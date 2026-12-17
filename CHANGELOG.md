@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.79 – Import: jelölések, olvasási haladás, tételenkénti egyesítés (2026-12-17)
+
+Külső audit (PSYCHE 10.78 – ismételt audit) megállapításainak önálló ellenőrzése és javítása. Az audit R1/R2 pontjai (újranyitás utáni írás, rövidülő piszkozat jelzése) a megismételt próbán rendben voltak, megőrizve.
+
+- **J1 – jelölések (reprodukálva, javítva):** azonos válaszoknál a fájlban lévő jelölés (`flags`) elveszett az egyesítéskor (`mergeProfile` → `[]`). Most a jelölések rendezett, ismétlésmentes uniója marad; hiányzó `flags` mezős régi mentés olvasható; ismételt importnál nincs változás.
+- **J2 – olvasási haladás (a mentési eredmény helyes volt, a gomb nem):** új, tiszta `diffProfile(current,pending)` közös változáslista (új / módosult piszkozat, jelölés, napló-kulcs). Az „Hozzáadás” gomb és az előnézet ezt használja, így az azonos elemszámú, de bővülő `read-…` és `route-…` bejegyzés is alkalmazható változás; puszta időbélyeg- vagy pozícióeltérés nem.
+- **J3 – egy vitás tétel miatt kieső válaszok (reprodukálva, javítva):** a vitás piszkozatnál eddig az egész egyik oldal maradt; most a csak egy oldalon szereplő válaszok mindig megmaradnak, a döntés csak a vitás tételekre vonatkozik. Az API a tételenkénti döntést (`{tételszám:'local'|'file'}`) is fogadja; a felület egyelőre piszkozatonkénti választót mutat (a tételes felület a következő lépés).
+- **dryRestore:** a csak jelölésben/pozícióban eltérő piszkozat nem számít „elvesző válasznak”.
+- **Tesztek:** új szakaszok a `backup-test.mjs`-ben (J1 négy eset, J2 diff és ismétlés, J3 három eset). Nincs mentésformátum-változás, nincs migráció.
+- **Nem ellenőrzött:** böngészős UI-próba a tételenkénti választóra (még nincs ilyen felület); valódi eszközös teszt.
+
 ## 10.78 – Segítségkérő szakasz a hiányzó 21 fejezetben (2026-12-17)
 
 - **Tartalom:** a „Mikor érdemes segítséget kérni?” szakasz 21 fejezetből hiányzott (ysq ma, ds, su, di, em, sb, is, pu; smi impulsive, soother; pvq SD, HE; grit CI; via perseverance, honesty, zest, love, fairness, humility, self_regulation, beauty). Mindegyik kapott egy, a skála témájához kötött bekezdést hu/en/de nyelven a „Szakirodalom és korlátok” szakasz elé. Tegező, diagnózis és módszerleírás nélkül; megnevezi a tartós (hetek óta fennálló), életvitelt érintő jeleket, kimondja, hogy egyetlen kérdőív nem dönt, és tartalmazza a Lelki Elsősegély Telefonszolgálatot (116-123) és a 112-t. Az erősség-skálákon (via, pvq, grit) a szöveg a téma valós kockázatához kötődik, nem tünetként kezeli az erősséget.
