@@ -137,11 +137,11 @@ cím: The bands of the Healthy Adult average
 leírás: A local grouping, not a clinical threshold: on the 1–6 average the bands are drawn at 2, 3, 4 and 5.
 min: 1
 max: 6
-sáv: 2 | Very low | up to 2
-sáv: 3 | Low | 2–3
-sáv: 4 | Medium | 3–4
-sáv: 5 | High | 4–5
-sáv: 6 | Very high | above 5
+sáv: 2 | Very low | below 2
+sáv: 3 | Low | 2–2.99
+sáv: 4 | Medium | 3–3.99
+sáv: 5 | High | 4–4.99
+sáv: 6 | Very high | from 5
 ~~~
 
 **Very low and low (below 3).** The caring, boundary-keeping inner voice has hardly spoken in half a year. This is not a sign of a deficiency in you: the period may have been too hard, your roles may demand a lot, or familiar patterns may have stood in the way of learning. The item-by-item pattern is more useful than the average here: you may know your needs but be unable to say no.

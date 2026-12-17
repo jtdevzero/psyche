@@ -106,12 +106,13 @@ Die Bereiche hat die Seite festgelegt; wir verstehen sie weder als Norm noch als
 
 ~~~ábra bands
 cím: Die Bänder des Storge-Durchschnitts
-leírás: Die eigene Einteilung der Seite, keine Norm und keine klinische Grenze: auf dem Durchschnitt von 1 bis 5 ist unter 3 niedrig, zwischen 3 und 4 mittel, ab 4 hoch.
+leírás: Eine lokale Einteilung, keine Norm und kein veröffentlichter Grenzwert: auf dem Durchschnitt von 1 bis 5 ist unter 2 sehr niedrig, 2–3 niedrig, 3–4 mäßig, ab 4 stark.
 min: 1
 max: 5
-sáv: 3 | Niedrig | unter 3
-sáv: 4 | Mittel | 3–4
-sáv: 5 | Hoch | ab 4
+sáv: 2 | Sehr niedrig | unter 2
+sáv: 3 | Niedrig | 2–3
+sáv: 4 | Mäßig | 3–4
+sáv: 5 | Stark | ab 4
 ~~~
 
 **Sehr niedrig oder niedrig (unter 3).** Deine Beziehung ist nicht von einer langsamen, auf Freundschaft aufgebauten Geschichte geprägt. Möglicherweise begann sie mit schnellem Feuer oder mit praktischer Überlegung.

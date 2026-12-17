@@ -113,7 +113,7 @@ Die folgenden Bänder sind nur lokale Vereinbarungen (das „hoch“ ist der Sch
 
 ~~~ábra bands
 cím: Drei Bereiche der Summe von 5–35
-leírás: Eine lokale Festlegung, keine Norm: niedriger 5–17, mittel 18–24, höher 25–35 Punkte.
+leírás: Eine lokale Festlegung, kein veröffentlichter Grenzwert und keine Norm: niedriger 5–17, mittel 18–24, höher 25–35 Punkte.
 min: 5
 max: 35
 sáv: 17 | Niedriger | 5–17

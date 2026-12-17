@@ -113,7 +113,7 @@ The bands below are only local agreements (the "high" is the interface's cut abo
 
 ~~~ábra bands
 cím: Three ranges of the 5–35 total
-leírás: A local convention, not a norm: lower 5–17, medium 18–24, higher 25–35 points.
+leírás: A local convention, not a published cut-off and not a norm: lower 5–17, medium 18–24, higher 25–35 points.
 min: 5
 max: 35
 sáv: 17 | Lower | 5–17

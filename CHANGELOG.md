@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.74 – Ábraátnézés és sávhatár-ellenőrzés (2026-12-17)
+
+- **Képi és geometriai átnézés:** mind a 251 ábrás fejezet betöltve mobil (390 px) és asztali (1100 px) nézetben, világos és sötét témában (4 variáns). Túlcsordulást, levágott vagy szó közepén törő szöveget, üres ábrát automatikusan kerestem; hibát nem találtam. Az ábrák egy részét képen is átnéztem (összes ábra mobil/világos, a sáv-, rács-, körcikk- és oszlopábrák asztali/sötét). Egy hibát találtam és javítottam: a kiemelt körcikk és kör számjegye sötét háttéren alig látszott (kontraszt).
+- **Sávhatárok ellenőrzése a kódban lévő sávozással** (51 sávábra). Javítva: `iief/IS`, `iief/OF`, `las/storge` (a kód sávjai szerint), `saps/D` (10-ig alacsony, 11–15 közepes, 16-tól magas; a fejezet törzse is igazítva), `smi/healthy`, `smi/impulsive` (a szélek). A többinél a kód vagy a fejezet saját szövege igazolja a határt; a leírásban ott van a „helyi beosztás / nem publikált határérték” jelzés. Publikált forrású határ csak a `sci/total` 16-os és a `tas/total` 61-es értéke; az uwes határai külföldi kézikönyvből származnak, a kézikönyv nincs a `content/sources.json`-ban.
+- **Ismert kód–fejezet eltérések (nem javítva, döntést igényel):** az eredményoldal a `cut` nélküli skáláknál (via, smi, tas/DDF, sdi/S) a tartomány harmadait használja, a fejezetek és ábrák a saját beosztásukat; a `readings-3.mjs` UWES-határa 4,67, a `munka.mjs`-é 4,66; a `readings-4.mjs` az RRS-nél „nem közlünk sávhatárt”, a fejezet házi sávot ad; az `iief` `subBand` és a `las` `band5` függvényt nem hívja semmi; a `las/storge` törzs címkéi (Közepes/Magas) eltérnek a kódétól (Mérsékelt/Erős).
+
 ## 10.73 – Fejezetábrák (2026-12-17)
 
 - **Ábramotor:** `src/ui/figures.mjs`, hat típus (lépéssor, kör, 2×2 rács, sávok, vízszintes oszlopok, körcikkek), saját SVG-vonalikonokkal, emoji nélkül. A fejezetfájlban `~~~ábra <típus>` blokk írja le; a szintaxist a `docs/ABRAK.md` rögzíti. Minden szöveg escape-elve jelenik meg, a kör és a körcikk SVG-je képernyőolvasó elől rejtett, mellette számozott szöveges lista áll.

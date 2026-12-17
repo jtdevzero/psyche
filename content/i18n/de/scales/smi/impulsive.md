@@ -143,11 +143,11 @@ cím: Die Bänder des Durchschnitts „Impulsives Kind“
 leírás: Eine lokale Vereinbarung, keine klinische Schwelle: auf dem Durchschnitt von 1 bis 6 verlaufen die Bänder bei 2, 3, 4 und 5.
 min: 1
 max: 6
-sáv: 2 | Sehr niedrig | bis 2
-sáv: 3 | Niedrig | 2–3
-sáv: 4 | Mittel | 3–4
-sáv: 5 | Hoch | 4–5
-sáv: 6 | Sehr hoch | über 5
+sáv: 2 | Sehr niedrig | unter 2
+sáv: 3 | Niedrig | 2–2,99
+sáv: 4 | Mittel | 3–3,99
+sáv: 5 | Hoch | 4–4,99
+sáv: 6 | Sehr hoch | ab 5
 ~~~
 
 **Sehr niedrig und niedrig (unter 3).** Es ist selten oder nur manchmal charakteristisch, dass der momentane Wunsch steuert. Das ist nicht unbedingt eine gute Nachricht: Wer nie der Spontaneität nachgibt, sollte sich auch den Modus Glückliches Kind ansehen. Ein niedriger Punktwert kann besonnene Selbstbeherrschung sein, aber auch starres Regelbefolgen.

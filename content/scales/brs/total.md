@@ -131,7 +131,7 @@ A kérdőív három sávot használ: 3,00 alatt alacsony, 3,00–4,30 átlagos, 
 
 ~~~ábra bands
 cím: A BRS három tájékozódó sávja
-leírás: A kérdőív tájékozódó sávjai az 1–5 átlagon; a határokat forrásból nem igazoltuk, magyar norma nincs.
+leírás: Helyi, tájékozódó beosztás az 1–5 átlagon; nem publikált határérték: a határokat forrásból nem igazoltuk, magyar norma nincs.
 min: 1
 max: 5
 sáv: 3 | Alacsony | 3 alatt

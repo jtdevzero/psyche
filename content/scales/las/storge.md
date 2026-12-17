@@ -113,12 +113,13 @@ A sávokat az oldal állapította meg; sem normának, sem klinikai határnak nem
 
 ~~~ábra bands
 cím: A Storge átlagának sávjai
-leírás: Az oldal saját beosztása, nem norma és nem klinikai határ: az 1–5-ös átlagon 3 alatt alacsony, 3 és 4 között közepes, 4-től magas.
+leírás: Helyi beosztás, nem norma és nem publikált határérték: az 1–5-ös átlagon 2 alatt nagyon alacsony, 2–3 alacsony, 3–4 mérsékelt, 4-től erős.
 min: 1
 max: 5
-sáv: 3 | Alacsony | 3 alatt
-sáv: 4 | Közepes | 3–4
-sáv: 5 | Magas | 4-tól
+sáv: 2 | Nagyon alacsony | 2 alatt
+sáv: 3 | Alacsony | 2–3
+sáv: 4 | Mérsékelt | 3–4
+sáv: 5 | Erős | 4-tól
 ~~~
 
 **Nagyon alacsony vagy alacsony (3 alatt; a 2 alatti nagyon alacsony).** Kapcsolatodat nem a lassú, barátságból épülő történet jellemzi. Lehet, hogy gyors tűzzel indult, vagy gyakorlati megfontolással.

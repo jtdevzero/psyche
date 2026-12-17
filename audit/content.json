@@ -32,7 +32,7 @@
   },
   "ready": 0,
   "sharedPctSite": 7.9,
-  "totalWords": 583940,
+  "totalWords": 583939,
   "uniqueWords": 545489,
   "sectionsFull": 264,
   "reviewed": 0
@@ -11486,10 +11486,10 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 134,
-    "detailed": 921,
-    "deep": 1761,
+    "detailed": 920,
+    "deep": 1760,
     "essay": 0,
-    "total": 1761,
+    "total": 1760,
     "unique": 1653,
     "readMinutes": 9
    },

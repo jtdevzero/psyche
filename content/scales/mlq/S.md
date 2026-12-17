@@ -120,7 +120,7 @@ Az alábbi sávok csak helyi megállapodások (a „magas” a felület 24 föl�
 
 ~~~ábra bands
 cím: Az 5–35 pontos összeg három tartománya
-leírás: Helyi megállapodás, nem norma: alacsonyabb 5–17, közepes 18–24, magasabb 25–35 pont.
+leírás: Helyi megállapodás, nem publikált határérték és nem norma: alacsonyabb 5–17, közepes 18–24, magasabb 25–35 pont.
 min: 5
 max: 35
 sáv: 17 | Alacsonyabb | 5–17

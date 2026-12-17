@@ -144,11 +144,11 @@ cím: Az Egészséges felnőtt átlagának sávjai
 leírás: Helyi beosztás, nem klinikai küszöb: az 1–6-os átlagon a 2-es, 3-as, 4-es és 5-ös határnál húzódnak a sávok.
 min: 1
 max: 6
-sáv: 2 | Nagyon alacsony | 2-ig
-sáv: 3 | Alacsony | 2–3
-sáv: 4 | Közepes | 3–4
-sáv: 5 | Magas | 4–5
-sáv: 6 | Nagyon magas | 5 fölött
+sáv: 2 | Nagyon alacsony | 2 alatt
+sáv: 3 | Alacsony | 2–2,99
+sáv: 4 | Közepes | 3–3,99
+sáv: 5 | Magas | 4–4,99
+sáv: 6 | Nagyon magas | 5-től
 ~~~
 
 **Nagyon alacsony és alacsony (3 alatt).** A gondoskodó, határtartó belső hang az utóbbi időben ritkán szólalt meg. Ez nem hiányosságod jele: lehet, hogy túl nehéz volt az időszak, a szerepeid sokat követelnek, vagy a megszokott minták útját állták a tanulásnak. A tételenkénti mintázat itt hasznosabb az átlagnál: lehet, hogy a szükségleteidet ismered, de a nemet nem tudod kimondani.

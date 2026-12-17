@@ -1047,6 +1047,7 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 .fig-node.on,.fig-seg.on{fill:var(--jade6,var(--blue));stroke:var(--jade6,var(--blue))}
 .fig-nt{fill:currentColor;font:700 12px/1 system-ui,sans-serif;color:inherit}
 .fig-cyc svg .fig-nt{fill:var(--text-on-fig,currentColor)}
+.fig-cyc svg .on+.fig-nt{fill:#fff}body.dark .fig-cyc svg .on+.fig-nt{fill:#0d1928}
 .fig-leg{flex:1 1 220px;display:flex;flex-direction:column;gap:8px;counter-reset:fl;font-size:15px;line-height:1.4}
 .fig-leg li{counter-increment:fl;padding-left:28px;position:relative}
 .fig-leg li::before{content:counter(fl);position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;border:1px solid var(--blue);display:grid;place-items:center;font-size:12px;font-weight:700}

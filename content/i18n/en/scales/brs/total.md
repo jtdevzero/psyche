@@ -124,7 +124,7 @@ The questionnaire uses three bands: below 3.00 low, 3.00–4.30 average, above 4
 
 ~~~ábra bands
 cím: The three orienting bands of the BRS
-leírás: The questionnaire's orienting bands on the 1–5 mean; the limits were not verified against a source, and there is no Hungarian norm.
+leírás: A local, orienting grouping on the 1–5 mean, not a published cut-off: the limits were not verified against a source, and there is no Hungarian norm.
 min: 1
 max: 5
 sáv: 3 | Low | below 3

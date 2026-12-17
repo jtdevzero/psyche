@@ -102,17 +102,17 @@ A határok helyi megegyezések, a pontszám összeg (4–28).
 
 ~~~ábra bands
 cím: A Diszkrepancia-összeg sávjai
-leírás: Helyi megegyezés, nem publikált határérték: a 4–28-as összegen 12 alatt alacsony, 12–15 közepes, 16-tól magas.
+leírás: Helyi megegyezés, nem publikált határérték: a 4–28-as összegen 10-ig alacsony, 11–15 közepes, 16-tól magas.
 min: 4
 max: 28
-sáv: 11 | Alacsony | 4–11
-sáv: 15 | Közepes | 12–15
+sáv: 10 | Alacsony | 4–10
+sáv: 15 | Közepes | 11–15
 sáv: 28 | Magas | 16–28
 ~~~
 
-**Alacsony (12 alatt).** Ritkán érzed, hogy nem vagy elég jó a teljesítményed. [kutatás] Nakano (2009) japán egyetemistákon végzett vizsgálatában a magas mérce és alacsony diszkrepancia a kedvezőbb önhatékonysággal és kisebb depresszióval járt együtt. [magyarázat] Ritkábban az alacsony érték a hibák elkerülésére vagy tagadására is utalhat.
+**Alacsony (10-ig).** Ritkán érzed, hogy nem vagy elég jó a teljesítményed. [kutatás] Nakano (2009) japán egyetemistákon végzett vizsgálatában a magas mérce és alacsony diszkrepancia a kedvezőbb önhatékonysággal és kisebb depresszióval járt együtt. [magyarázat] Ritkábban az alacsony érték a hibák elkerülésére vagy tagadására is utalhat.
 
-**Közepes (12–15).** Néha érzed a „nem elég” nyomását, de ez nem tartós.
+**Közepes (11–15).** Néha érzed a „nem elég” nyomását, de ez nem tartós.
 
 **Magas (16 vagy több).** A csalódás és a „nem elég” érzése gyakori. Betegséget ez önmagában nem jelent, a kutatások mégis azt mutatják, hogy a lelki megterheléshez ez az oldal áll közelebb. Ha tartósan elnyom, beszélj valakivel.
 

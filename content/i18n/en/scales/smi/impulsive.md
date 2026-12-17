@@ -143,11 +143,11 @@ cím: The bands of the Impulsive Child average
 leírás: A local agreement, not a clinical threshold: on the 1–6 average the bands are drawn at 2, 3, 4 and 5.
 min: 1
 max: 6
-sáv: 2 | Very low | up to 2
-sáv: 3 | Low | 2–3
-sáv: 4 | Medium | 3–4
-sáv: 5 | High | 4–5
-sáv: 6 | Very high | above 5
+sáv: 2 | Very low | below 2
+sáv: 3 | Low | 2–2.99
+sáv: 4 | Medium | 3–3.99
+sáv: 5 | High | 4–4.99
+sáv: 6 | Very high | from 5
 ~~~
 
 **Very low and low (below 3).** It is rarely or only sometimes characteristic that the momentary desire steers. This is not necessarily good news: someone who never gives in to spontaneity may also want to look at their Happy Child mode. A low score can be sober self-control, but it can also be rigid rule-following.

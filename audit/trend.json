@@ -2642,10 +2642,10 @@
    }
   },
   {
-   "sha": "9a93b8c",
+   "sha": "8d6910d",
    "date": "2026-12-17",
    "version": "10.73",
-   "title": "10.73: fejezetábra-motor (~~~ábra blokk, 6 típus, saját ikonok), első két ábra (tki.avoid)",
+   "title": "10.73 – Fejezetábrák",
    "scales": 264,
    "tiers": {
     "A": {
@@ -2722,7 +2722,7 @@
   },
   "meetMinimum": 264,
   "coveragePct": 100,
-  "totalWords": 583940,
+  "totalWords": 583939,
   "uniqueWords": 545489,
   "sharedPctSite": 7.9,
   "ready": 0,

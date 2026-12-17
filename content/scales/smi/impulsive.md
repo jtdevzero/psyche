@@ -150,11 +150,11 @@ cím: Az Impulzív gyermek átlagának sávjai
 leírás: Helyi megállapodás, nem klinikai küszöb: az 1–6-os átlagon a sávok a 2, 3, 4 és 5 pontnál húzódnak.
 min: 1
 max: 6
-sáv: 2 | Nagyon alacsony | 2-ig
-sáv: 3 | Alacsony | 2–3
-sáv: 4 | Közepes | 3–4
-sáv: 5 | Magas | 4–5
-sáv: 6 | Nagyon magas | 5 fölött
+sáv: 2 | Nagyon alacsony | 2 alatt
+sáv: 3 | Alacsony | 2–2,99
+sáv: 4 | Közepes | 3–3,99
+sáv: 5 | Magas | 4–4,99
+sáv: 6 | Nagyon magas | 5-től
 ~~~
 
 **Nagyon alacsony és alacsony (3 alatt).** Ritkán vagy csak néha jellemző, hogy a pillanatnyi vágy irányít. Ez nem feltétlenül jó hír: aki sosem enged a spontaneitásnak, annak a Boldog gyermek módját is érdemes megnézni. Az alacsony pontszám lehet józan önuralom, de lehet merev szabálykövetés is.

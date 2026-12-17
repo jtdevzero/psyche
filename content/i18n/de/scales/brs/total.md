@@ -124,7 +124,7 @@ Der Fragebogen verwendet drei Bereiche: unter 3,00 niedrig, 3,00–4,30 durchsch
 
 ~~~ábra bands
 cím: Die drei Orientierungsbereiche der BRS
-leírás: Die Orientierungsbereiche des Fragebogens auf dem Mittelwert 1–5; die Grenzen wurden nicht anhand einer Quelle überprüft, und es gibt keine ungarische Norm.
+leírás: Eine lokale Orientierungseinteilung auf dem Mittelwert 1–5, kein veröffentlichter Grenzwert: Die Grenzen wurden nicht anhand einer Quelle überprüft, und es gibt keine ungarische Norm.
 min: 1
 max: 5
 sáv: 3 | Niedrig | unter 3

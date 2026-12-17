@@ -142,7 +142,7 @@ A 12–60-as összpontszám öt sávja (12–22, 23–30, 31–42, 43–50, 51�
 
 ~~~ábra bands
 cím: Az extraverzió összpontszáma
-leírás: A 12–60 pontos összeg öt sávja (12–22, 23–30, 31–42, 43–50, 51–60) belső megállapodás, norma nem áll mögötte.
+leírás: A 12–60 pontos összeg öt sávja (12–22, 23–30, 31–42, 43–50, 51–60) helyi beosztás, nem publikált határérték, norma nem áll mögötte.
 min: 12
 max: 60
 sáv: 22 | Nagyon alacsony | 12–22

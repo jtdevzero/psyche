@@ -135,7 +135,7 @@ The five bands of the 12–60 total (12–22, 23–30, 31–42, 43–50, 51–60
 
 ~~~ábra bands
 cím: The total score for extraversion
-leírás: The five bands of the 12–60 total (12–22, 23–30, 31–42, 43–50, 51–60) are an internal convention with no norm behind them.
+leírás: The five bands of the 12–60 total (12–22, 23–30, 31–42, 43–50, 51–60) are a local convention, not a published cut-off, with no norm behind them.
 min: 12
 max: 60
 sáv: 22 | Very low | 12–22

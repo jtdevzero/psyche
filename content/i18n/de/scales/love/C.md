@@ -105,7 +105,7 @@ Die Bereiche sind willkürlich, keine Normen, keine klinischen Werte.
 
 ~~~ábra bands
 cím: Anzahl der Paare, in denen du das Geschenk gewählt hast
-leírás: Die drei Bereiche des Bereichs 0–12 (0–3, 4–8, 9–12) sind eine willkürliche lokale Einteilung, keine Norm und kein klinischer Wert.
+leírás: Die drei Bereiche des Bereichs 0–12 (0–3, 4–8, 9–12) sind eine willkürliche lokale Einteilung, kein veröffentlichter Grenzwert, keine Norm und kein klinischer Wert.
 max: 12
 sáv: 3 | Selten | 0–3
 sáv: 8 | Mittel | 4–8

@@ -78,7 +78,7 @@ Die Zahl der markierten Aussagen liegt zwischen 0 und 6. Es gibt zwei Ergebnisse
 
 ~~~ábra bands
 cím: Anzahl der markierten Items
-leírás: Die Zahl der markierten Items liegt zwischen 0 und 6: Bei 0–3 Items lautet die Bezeichnung „nicht symptomkonsistent“, bei 4–6 „symptomkonsistent“. Die Schwelle ist die Anwendung der Screeningregel durch die Plattform; sie ist ein Hinweis, keine Diagnose.
+leírás: Die Zahl der markierten Items liegt zwischen 0 und 6: Bei 0–3 Items lautet die Bezeichnung „nicht symptomkonsistent“, bei 4–6 „symptomkonsistent“. Die Schwelle ist die Anwendung der Screeningregel durch die Plattform; die Übereinstimmung mit der veröffentlichten Regel wurde nicht überprüft (lokaler, nicht belegter Grenzwert); sie ist ein Hinweis, keine Diagnose.
 min: 0
 max: 6
 sáv: 3 | Nicht symptomkonsistent | 0–3
