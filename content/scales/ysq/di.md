@@ -301,6 +301,10 @@ Vegyél egy ügyet, amelyben két-három lehetőség közül választanod kell. 
 
 *Biztonsági megjegyzés:* ha a döntés biztonságot vagy egészséget érint, kérj szakmai tanácsot.
 
+## Mikor érdemes segítséget kérni?
+
+Ha hetek óta még apró döntésekhez is mások jóváhagyására van szükséged, és ettől a munkád, a pénzügyeid vagy az önállóságod megsínyli, vagy rettegsz attól, hogy egyedül maradsz a felelősséggel, érdemes pszichológus vagy a háziorvosod segítségét kérni. A kérdőív azt mutatja, mennyire támaszkodsz másokra, azt viszont nem, hogy ez nálad most gond-e. Ha kilátástalannak érzed a helyzetet, vagy eszedbe jut, hogy véget vetnél az életednek, hívd a 116-123-at, a Lelki Elsősegély vonalát, bármikor, ingyen; azonnali veszély esetén a 112 a számod.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet négy forrásra épül: a sématerápiás elméletre (schema), a gyermekkori kedvezőtlen élmények és a sémák összefüggését vizsgáló metaanalízisre (Pilkington és mtsai, 2021), a szülői kötődés és a felnőttkori hangulati, szorongásos zavarok kapcsolatát vizsgáló áttekintésre (Kidd és mtsai, 2022; 57 vizsgálat), valamint a vonásfüggőség következményeit tárgyaló összefoglalóra (Bornstein, 2012). Ezek csoportszintű, nagyrészt keresztmetszeti vagy emlékezetre épülő adatok, egyéni életútra nem vonatkoztathatók.

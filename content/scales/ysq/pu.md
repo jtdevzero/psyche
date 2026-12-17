@@ -335,6 +335,10 @@ Vegyél egy hibát (a sajátodat vagy másét). Írd le, mi volt a kár, mit leh
 
 [kérdés] Ha a hibára adott legközelebbi válaszod ugyanolyan határozott, de egy fokkal kevésbé ítélkező lenne, mit mondanál, és mit nyernél vele?
 
+## Mikor érdemes segítséget kérni?
+
+Ha hetek óta nem hagy nyugodni a belső bíró, egy kisebb hiba után napokig büntetnéd magad, vagy másokkal szemben is egyre keményebb, elnézhetetlenebb vagy, érdemes pszichológussal megbeszélni, honnan ez a mérce. Különösen, ha mellette étkezési, alvási vagy hangulati gondok is jelentkeztek. A kérdőív a gondolkodásmódod egy részletét méri, a hátterét nem. Ha az önbüntetés már testi bántásig vagy az élet feladásának gondolatáig fajul, a 116-123-as Lelki Elsősegély vonal éjjel-nappal ingyen hívható; azonnali veszélyben a 112.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Három összefoglaló munka adja a tudományos hátteret: az önkritika és a terápiás kimenetel összefüggése (49 vizsgálat), az önegyüttérzésen alapuló beavatkozások hatása az önkritikára (19 vizsgálat) és az önegyüttérzés és a tünetek kapcsolata (14 vizsgálat). Mindhárom csoportszintű adatot közöl, ezekből az okok iránya nem olvasható ki, és magyar mintán nem ellenőrizték őket.

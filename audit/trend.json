@@ -2860,6 +2860,61 @@
      "uiKeys": 2682
     }
    }
+  },
+  {
+   "sha": "a4fc0c1",
+   "date": "2026-12-17",
+   "version": "10.77",
+   "title": "10.77: rendrakás (iief/las, axe-útvonalak, eszközmátrix, leltár, mentés-üzenet)",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3620,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1879,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 583948,
+   "uniqueWords": 545479,
+   "sharedPctSite": 7.9,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 222,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
   }
  ],
  "current": {
@@ -2869,14 +2924,14 @@
    "A": {
     "scales": 55,
     "meetMinimum": 55,
-    "avgDeep": 3620,
-    "avgShared": 8.4
+    "avgDeep": 3634,
+    "avgShared": 8.5
    },
    "B": {
     "scales": 169,
     "meetMinimum": 169,
-    "avgDeep": 1879,
-    "avgShared": 7.6
+    "avgDeep": 1884,
+    "avgShared": 7.7
    },
    "C": {
     "scales": 40,
@@ -2887,8 +2942,8 @@
   },
   "meetMinimum": 264,
   "coveragePct": 100,
-  "totalWords": 583948,
-  "uniqueWords": 545479,
+  "totalWords": 585588,
+  "uniqueWords": 546730,
   "sharedPctSite": 7.9,
   "ready": 0,
   "sectionsFull": 264,

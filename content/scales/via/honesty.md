@@ -216,6 +216,10 @@ Jegyezd fel, mikor mondasz valótlant vagy kihagysz valamit, és mi indította.
 
 *Vigyázz:* ne váljon önostorozássá.
 
+## Mikor érdemes segítséget kérni?
+
+Ha az őszinteség körül hetek óta feszültség van benned: titkot cipelsz, amely miatt nem tudsz aludni, a kimondott igazságaid miatt egyre többen fordulnak el tőled, vagy a hazugságok hálójából nem látod a kiutat, érdemes szakemberrel beszélned. Egy önbeszámolós kérdőív éppen az őszinteségről nem ad hibátlan képet, ezért a pontszám legfeljebb a beszélgetés kiindulópontja. Ha a szégyen elviselhetetlenné válik, és önsértés jut eszedbe, a 116-123-on a Lelki Elsősegély Telefonszolgálat bármikor fogad, ingyen; közvetlen életveszélyben tárcsázd a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet DePaulo és mtsai (1996) naplóvizsgálatára, Zettler és mtsai (2020) HEXACO-metaanalízisére, a VIA szerkezetét elemző két nagymintás tanulmányra (McGrath, 2014; Ng és mtsai, 2017) és Ockerman és mtsai (2024) sebészvizsgálatára épül. Utóbbiban 94 sebész válaszai szerint a magasabb hiteles élet pontszám kevesebb kiégéssel (r = −0,21) és depresszióval (r = −0,37) járt együtt.

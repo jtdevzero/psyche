@@ -214,6 +214,10 @@ Set aside a defined time in which you do not have to accomplish anything.
 
 *Be careful:* guilt can tag along with rest; when that happens, tell someone.
 
+## When is it worth seeking help?
+
+Enthusiasm is not an illness, but if weeks of overdrive are followed by deep burnout, if you hardly sleep yet crackle with energy, or if it is the other way round and nothing brings you any desire and even mornings are hard, tell your family doctor or a psychologist. The vitality score does not reveal what lies behind it, so the measurement alone gives no answer. If exhaustion is joined by endless emptiness and a loss of zest for life, or you want to harm yourself, call 116-123: the Lelki Elsősegély (Mental First Aid) service in Hungary is free and works around the clock; in an emergency, 112 is faster.
+
 ## Literature and limits {d}
 
 [kutatás] The classification of strengths and positive practices is covered by the review of Seligman and colleagues (2005), the revised version of the VIA instrument by McGrath and Wallace (2021); in addition there is the study of zest and hope by Soria-Reyes and colleagues (2023), Fredrickson's (2004) theory, the review by Cebolla and colleagues (2025), and the review by Yan and Chan (2020), according to which studies of strengths-based interventions among people living with chronic illness are still few and heterogeneous.

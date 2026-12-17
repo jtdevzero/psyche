@@ -283,6 +283,10 @@ For every larger decision, ask: "What would my yesterday self and my tomorrow se
 
 *Be careful:* do not let it become a punishment of yourself: if you missed it, that is not a failure, just data.
 
+## When is it worth seeking help?
+
+If over recent weeks it keeps happening that you say, buy or send something on the spur of the moment and regret it the next day, and if this strains your relationships, causes mistakes at work or drains your money, it is worth visiting your surgery or a mental health professional. This scale describes an inner urge; whether you need outside help cannot be read out of a few answers. If hopelessness overwhelms you, or it occurs to you that you might harm yourself, the Lelki Elsősegély (Mental First Aid) service answers 116-123 around the clock; in immediate danger, 112 will help. If you are outside Hungary, call your local emergency number (112 in the EU).
+
 ## Literature and limitations {d}
 
 [kutatás] Nine verified publications stand in the background: the mode questionnaire (Lobbestael 2010), two clinical mode studies (Arntz 2005; Lobbestael 2005), one treatment study (Yakın 2026), the urgency trait (Cyders and Smith 2008), the discounting meta-analysis (Amlung 2019), the follow-up study of childhood self-control (Moffitt 2011), the meta-analysis of trait self-control (de Ridder 2012) and the emotion regulation meta-analysis (Aldao 2010). According to the Amlung meta-analysis, in 43 studies discounting was steeper in, among others, major depression, borderline personality disorder and binge eating disorders, but flatter in anorexia; a correction (erratum) and critical commentaries were later published for the original article, so the result is best read with caution. The de Ridder meta-analysis summarized 102 studies, and found a small to medium positive association between trait self-control and behavior. All of it is group-level data, and it does not settle the direction of causes.

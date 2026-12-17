@@ -315,6 +315,10 @@ Recall a situation in which you were quietly angry. Write down what was importan
 
 *Caution:* if the memory brings too strong an emotion or pain, stop, and find someone you trust or a professional.
 
+## When is it worth seeking help?
+
+If for weeks you have almost always decided according to other people's wishes, swallowed your anger, and feel the tension in your body, for example as headaches, cramps or poor sleep, talk to a psychologist or ask your doctor for an opinion. The same applies if you fear that saying no will cost you someone. Whether your relationship is hurtful is not something a questionnaire decides; it is better for someone to hear you out. If you see no way out, or you might harm yourself, the Lelki Elsősegély (Mental First Aid) service on 116-123 (Hungary) answers at night too, and the call is free; in immediate danger, dial 112.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter rests on five reviews: on the link between difficult childhood experiences and schemas (33 studies), on the link between overprotective parenting and early schemas (16 articles), on the relationship between intrusive parenting and young people's symptoms (231 studies), on the link between parental psychological control and social anxiety (36 studies), and on the relationship between early schemas and depression (24 studies). All of them are group-level data, mostly cross-sectional or based on recollection, and they do not settle the direction of causes.

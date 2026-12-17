@@ -211,6 +211,10 @@ Mondd ki egy kérdés formájában azt, amit igazságtalannak érzel: „Hogyan 
 
 *Vigyázz:* ha a válasz fenyegető, lépj vissza, és keress támaszt.
 
+## Mikor érdemes segítséget kérni?
+
+Ha egy sérelem hetek óta nem ereszt: éjszaka azon pörögsz, ki mit tett veled, a dühöd a munkahelyi vagy családi kapcsolataidat is megmérgezi, vagy már mindenkiben csak a méltánytalanságot látod, érdemes kívülálló segítőhöz fordulni. A méltányosság iránti érzékenységet mérő kérdőív nem mondja meg, jogos-e a haragod, ezért a pontszámot ne tekintsd ítéletnek. Ha a düh vagy a kilátástalanság önsértés felé húz, hívd a 116-123-as számot: Lelki Elsősegély, díjtalan és mindig elérhető. Közvetlen életveszélynél a 112 a megoldás.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet két kísérleti tanulmányra épül: az ultimátumjáték idegrendszeri hátterére (Sanfey és mtsai, 2003) és gyerekek méltányossági döntéseinek kulturális különbségére (Paulus, 2015). A pozitív pszichológiai beavatkozások áttekintése a tágabb hátteret adja (positive), az igazságosság-erősségre külön eredményt nem közöl. A szervezeti igazságosság dimenzióit Colquitt (2001) alapján írtuk le.

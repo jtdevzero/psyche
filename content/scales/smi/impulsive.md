@@ -290,6 +290,10 @@ Minden nagyobb döntésnél kérdezd meg: „Mit szólna ehhez a tegnapi és a h
 
 *Vigyázz:* ne legyen belőle önmagad büntetése: ha elmulasztottad, ez nem kudarc, csak adat.
 
+## Mikor érdemes segítséget kérni?
+
+Ha hetek óta újra meg újra hirtelen felindulásból mondasz, veszel vagy küldesz el valamit, amit másnap megbánsz, és ez feszültséget szül otthon, hibát a munkában vagy lyukat a pénztárcádban, érdemes felkeresned a rendelőt vagy egy lélekkel foglalkozó szakembert. A skála egy belső késztetést ír le; hogy kell-e külső segítség, nem olvasható ki pár válaszból. Ha elönt a kilátástalanság, vagy eszedbe jut, hogy kárt teszel magadban, a Lelki Elsősegély éjjel-nappal felveszi a 116-123-at; közvetlen életveszélyben tárcsázd a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Tíz ellenőrzött közlemény áll a háttérben (a „mode” forrás egy weboldal, nem közlemény): a módkérdőív (Lobbestael 2010), két klinikai módvizsgálat (Arntz 2005; Lobbestael 2005), egy kezeléskutatás (Yakın 2026), a sürgetés-vonás (Cyders és Smith 2008), a diszkontálási metaanalízis (Amlung 2019), a gyerekkori önkontroll követéses vizsgálata (Moffitt 2011), a vonásönkontroll metaanalízise (de Ridder 2012), az érzelemszabályozási metaanalízis (Aldao 2010) és a késztetés-hullám technika kísérlete (Bowen és Marlatt 2009). Az Amlung-féle metaanalízis szerint 43 vizsgálatban a diszkontálás meredekebb volt többek között major depresszióban, borderline személyiségzavarban és falászavarokban, anorexiában viszont laposabb; a közleményhez később javítás (erratum) és kritikai hozzászólások is megjelentek, ezért az eredményt óvatosan érdemes olvasni. A de Ridder-féle metaanalízis 102 vizsgálatot összegzett, és kis-közepes pozitív összefüggést talált a vonásönkontroll és a viselkedés között. Mind csoportszintű adat, az okok irányát nem döntik el.

@@ -202,6 +202,10 @@ Denk an etwas, das du losgelassen hast, und schreib auf, was es dir gegeben und 
 
 *Achte darauf:* Wenn Scham oder Schmerz aufsteigt, sprich mit jemandem.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn deine Ausdauer eher zu einem Zwang geworden ist, wenn du seit Monaten nicht mehr ausruhst, weil jede Pause Schuldgefühle weckt, wenn dich auch Kopfschmerzen und Schlafstörungen nicht bremsen oder schon der Gedanke ans Aufgeben Panik auslöst, sag es deiner Hausärztin, deinem Hausarzt oder einer psychotherapeutischen Fachperson. Der Fragebogen ist eine Momentaufnahme; er zeigt nicht, wo Beständigkeit endet und Selbstzermürbung beginnt. Wenn du erschöpft spürst, dass es nicht weitergeht, oder dir Selbstverletzung durch den Kopf geht, kannst du das Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) zu jeder Stunde kostenlos anrufen; wenn du nicht warten kannst, hilft die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf die Grit-Forschung (Duckworth und Kollegen, 2007; Duckworth und Quinn, 2009), ihre metaanalytische Bewertung (Credé und Kollegen, 2017; Jachimowicz und Kollegen, 2018), den anlagebedingten Hintergrund (Vukasović und Bratko, 2015; Rimfeld und Kollegen, 2016), den Zusammenhang zwischen Zielablösung und Wohlbefinden (Wrosch und Kollegen, 2003) und die Strukturuntersuchung des VIA (McGrath, 2014).

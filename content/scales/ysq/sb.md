@@ -322,6 +322,10 @@ Idézz fel egy helyzetet, amelyben csendben dühös voltál. Írd le, mi volt fo
 
 *Óvatosság:* ha az emlék túl erős indulatot vagy fájdalmat hoz, állj le, és keress valakit, akiben megbízol, vagy szakembert.
 
+## Mikor érdemes segítséget kérni?
+
+Ha hetek óta szinte mindig mások akarata szerint döntesz, a haragot lenyeled, és a testeden is érzed a feszültséget, például fejfájásban, görcsben vagy rossz alvásban, beszélj egy pszichológussal, vagy kérd ki az orvosod véleményét. Akkor is, ha attól félsz, hogy a nemmondással elveszítesz valakit. Hogy bántó-e a kapcsolatod, azt egy kérdőív nem dönti el, jobb, ha valaki végighallgat. Ha kiút nélkülinek látod a helyzetet, vagy bántanád magad, éjjel is felveszik a 116-123-as Lelki Elsősegélyt, hívásuk költségmentes; azonnali veszélyben tárcsázd a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet öt áttekintésre épül: a gyermekkori nehéz élmények és a sémák kapcsolatáról (33 vizsgálat), a túlvédő nevelés és a korai sémák kapcsolatáról (16 cikk), az intruzív nevelés és a fiatalok tüneteinek összefüggéséről (231 vizsgálat), a szülői pszichológiai kontroll és a szociális szorongás kapcsolatáról (36 vizsgálat) és a korai sémák és a depresszió összefüggéséről (24 vizsgálat). Mindegyik csoportszintű, nagyrészt keresztmetszeti vagy visszaemlékezésen alapuló adat, és az okok irányát nem döntik el.

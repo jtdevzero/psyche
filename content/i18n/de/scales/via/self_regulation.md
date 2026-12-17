@@ -211,6 +211,10 @@ Bau jede Woche eine Zeit ein, die nichts belastet: weder Leistung noch Nützlich
 
 *Achte darauf:* Wenn die Ruhe Schuldgefühle weckt, lohnt es sich, darüber mit jemandem zu sprechen.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn Gewohnheiten, die du zügeln möchtest, etwa Essen, Trinken, Einkaufen, das Handy oder deine Wutausbrüche, dir seit Wochen entgleiten und deshalb deine Arbeit, deine Gesundheit oder deine Beziehung leiden, vereinbare einen Termin bei einer Hausärztin, einem Hausarzt oder einer Psychologin bzw. einem Psychologen. Dasselbe gilt, wenn strenge Selbstdisziplin dich von innen zermürbt. Neben dem Wert zählt deine Alltagssituation, und die sieht der Fragebogen nicht. Wenn du dir aus Scham oder Aussichtslosigkeit etwas antun möchtest, ruf 116-123 an: Das Lelki Elsősegély (seelische Erste Hilfe) in Ungarn ist rund um die Uhr und kostenlos für dich da; bei unmittelbarer Gefahr hilft die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf die Selbstkontrollstudie von Tangney und Kollegen (2004), die Metaanalyse von de Ridder und Kollegen (2012), die Kohortenstudie von Moffitt und Kollegen (2011), die Forschung zur Emotionsregulation von Gross und John (2003) sowie die Arbeiten von Hagger und Kollegen (2010, 2016) zur Ego-Depletion. Die beiden letztgenannten Veröffentlichungen zeigen gerade die Infragestellung des Modells, deshalb sollte der Gedanke „Kraft erschöpft sich“ mit Vorsicht behandelt werden.

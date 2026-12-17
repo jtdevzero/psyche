@@ -273,6 +273,10 @@ A szégyen természete, hogy elrejtésre késztet, a rejtőzködés viszont fenn
 
 [kérdés] Mi az a dolog, amelyet régóta rejtegetsz, és kinek a reakcióját képzeled el, ha elmondanád? Érdemes azt is megnézni, mennyire tükrözi a képzelt reakció a valódi tapasztalatodat, és mennyire a séma régi hangját. Ha ez a titok fájdalmas, vagy bántalmazáshoz, erőszakhoz kapcsolódik, ne egyedül próbáld feldolgozni: szakemberrel együtt érdemes elővenni. Ha közben azt érzed, hogy nem bírod tovább, a 116-123 felé fordulhatsz; közvetlen veszélyben a 112 az elérhető szám.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a szégyen hetek óta visszatart attól, hogy megszólalj, jelentkezz, vagy bárkinek megmutasd magad, és emiatt elmaradnak a számodra fontos dolgok, beszélj erről pszichológussal vagy a háziorvosoddal. Már az is jó jel, ha elég volt a rejtőzködésből. A pontszám csak irányt mutat: azt, hogy mit hordozol belül és miért, nem árulja el. Ha az az érzés tör rád, hogy nem érdemes élned, vagy bántani akarod magad, a 116-123-as Lelki Elsősegély éjjel-nappal, ingyen elérhető; közvetlen életveszélyben hívd a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Az idézett munkák témái: a szégyen és a depresszió összefüggése (108 vizsgálatot összegző elemzés), az önegyüttérzés és a lelki tünetek kapcsolata (14 vizsgálat, 20 minta, r = −0,54; MacBeth és Gumley, 2012), az önkritika és a szégyen szerepe az evészavarokban, az elutasításhoz és kapcsolatvesztéshez kötődő sémák és a serdülőkori nehézségek kapcsolata, végül az együttérzés-alapú beavatkozások hatása.

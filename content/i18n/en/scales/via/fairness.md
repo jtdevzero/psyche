@@ -204,6 +204,10 @@ Say in the form of a question what you feel to be unjust: "How did we arrive at 
 
 *Careful:* if the answer is threatening, step back and look for support.
 
+## When is it worth seeking help?
+
+If a grievance has not let go of you for weeks, if you lie awake going over who did what to you, if your anger poisons your relationships at work or in the family, or if you now see only unfairness in everyone, it is worth turning to an outside helper. A questionnaire measuring sensitivity to fairness cannot tell you whether your anger is justified, so do not treat the score as a verdict. If anger or hopelessness pulls you toward self-harm, call 116-123: the Lelki Elsősegély (Mental First Aid) service in Hungary is free and always available. In immediate danger to life, 112 is the answer.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter builds on two experimental studies: the neural background of the ultimatum game (Sanfey et al., 2003) and the cultural differences in children's fairness decisions (Paulus, 2015). The review of positive psychological interventions gives the broader background, and does not report a separate result for the fairness strength.

@@ -5,7 +5,7 @@ import {readFileSync,statSync,existsSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
 const root=fileURLToPath(new URL('..',import.meta.url))
 const KB=1024
-const BUDGET={startupJs:1100*KB,startupModules:60,appMjs:100*KB,singleModule:150*KB,html:6,bundle:7600*KB}
+const BUDGET={startupJs:1100*KB,startupModules:60,appMjs:100*KB,singleModule:150*KB,html:6,bundle:7700*KB} // bundle: 10.78 · 7600 → 7700 KB: az önálló PSYCHE.html mind a 264 fejezetet három nyelven tartalmazza; a 21 új segítségkérő bekezdés (63 fájl) 4 KB-tal átlépte a régi keretet. A kezdőtöltés keretei (startupJs, appMjs) nem változtak.
 const seen=new Map(),queue=['app.mjs']
 while(queue.length){
  const f=queue.shift();if(seen.has(f))continue

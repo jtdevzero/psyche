@@ -210,6 +210,10 @@ Válassz egy ésszerű szabályt, és kövesd úgy, hogy közben tudod: te vála
 
 *Vigyázz:* itt az alkalmazkodás nem cél, a megértés az.
 
+## Mikor érdemes segítséget kérni?
+
+A függetlenség fontossága még nem baj. Egy szakemberrel, például a háziorvosoddal érdemes végigbeszélni, ha hetek óta úgy érzed, mindent egyedül kell megoldanod, mert a segítségkérés kudarcnak tűnik, ha a tartós túlhajtás kimerít, vagy ha a szabadságvágyad és a környezeted elvárásai közt nem találsz kiutat. Az értékskála azt mutatja, mi számít, azt nem, mennyi terhet bírsz. Ha elviselhetetlen a helyzet, vagy bántanád magad, a Lelki Elsősegély 116-123-as száma ingyen hívható, bármikor; közvetlen veszély esetén 112.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet Schwartz és mtsai (2012) finomított értékelméletére, Bardi és Schwartz (2003) érték–viselkedés vizsgálatára, Sagiv és Schwartz (2022) áttekintésére és Parks-Leduc és mtsai (2015) 60 vizsgálatot összegző metaanalízisére épül. Vecchione és Schwartz (2022) két olasz középiskolás mintában (PVQ-40, illetve PVQ-RR, vagyis nem a PVQ-21) azt találta, hogy a gondolati önirányítás az osztályzatokkal pozitívan függött össze, a cselekvési önirányítás nem. Zercher és mtsai (2015) az ESS-ben csak az univerzalizmus értékét mérő PVQ-tételek összehasonlíthatóságát vizsgálták 15 országban és hat fordulón át (173 071 válaszadó): a hagyományos módszerrel a 90 csoportból csak 37-nél, a közelítő (Bayes-féle) módszerrel 73-nál lehetett az átlagokat összevetni. Ez az önirányításra nem vonatkozik közvetlenül, de óvatosságra int a kultúrák közötti összevetésben.

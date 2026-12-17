@@ -297,6 +297,10 @@ Schreib einen Satz auf, mit dem du in einer kleineren Situation eine Grenze mark
 
 **Praktischer Hinweis zur Deutung der Messung.** Ein hoher Wert auf der Skala bedeutet nicht, dass deine Beziehungen schädlich sind. In vielen kulturellen und familiären Umfeldern ist enge Zusammengehörigkeit ein Wert, und das Schema beginnt dort, wo die Nähe keine Wahl mehr ist, sondern Zwang oder Angst.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn du seit Wochen kaum noch spürst, wo du aufhörst und wo dein Partner, deine Eltern oder dein Freund beginnen, und schon ein wenig Abstand Panik auslöst, ist es gut, mit einer Psychologin oder einem Psychologen darüber zu sprechen. Das gilt auch, wenn deine eigenen Pläne, dein Geschmack oder deine Meinung hinter einer engen Beziehung fast verschwunden sind. Aus dem Ergebnis geht nicht hervor, ob deine Bindung gut oder schlecht ist; dafür braucht es deine eigene Geschichte. Wenn dir der Gedanke an Trennung solche Schmerzen bereitet, dass du dir etwas antun könntest, kannst du den Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 (Ungarn) Tag und Nacht gratis anrufen; bei unmittelbarer Gefahr die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf Forschung zum Zusammenhang von Enmeshment-Schema und sozialer Angst (Cohen et al.), zu familiärer Verstrickung und Emotionsregulation Jugendlicher (64 junge Menschen) sowie zur kulturell unterschiedlichen Bedeutung enger Familienbeziehungen (98 koreanische Einwandererfamilien), ergänzt durch Übersichtsarbeiten zur elterlichen Einbindung. Es handelt sich um kleine und mittlere Stichproben, die meisten davon Querschnittsstudien.

@@ -211,6 +211,10 @@ Write down when you felt connected, even with a stranger or an animal.
 
 *Be careful:* do not force a positive ending; you can also write that today there was nothing.
 
+## When is it worth seeking help?
+
+If love has been causing you pain for weeks, if loneliness is unbearable, if fear of closeness or of loss rules your days, or if jealousy or hurtful cycles keep repeating in your relationships, talk to a professional who can help you sort things out in person. This scale measures the tendency to give and receive love, not the quality of your relationship, so do not base decisions on it. If you want to harm yourself, or you are afraid of the person you live with, call 116-123: the Lelki Elsősegély (Mental First Aid) service in Hungary is free and answers around the clock. In immediate danger, 112 is the first step.
+
 ## Literature and limits {d}
 
 [kutatás] Fredrickson (2004) places love within the theory of positive emotions. The cost of lacking relationships is shown by the meta-analysis of Holt-Lunstad and colleagues (2015) and the five-year follow-up of Cacioppo and colleagues (2010), and the development of attachment is analyzed by Fraley and colleagues (2011) and Fraley and Roisman (2019). In two follow-up studies (1209 and 495 people), Weziak-Bialowolska and colleagues (2021) found that an orientation toward the good of others went together over time with better life satisfaction, less anxiety and less loneliness; this is observational data and does not prove cause and effect.

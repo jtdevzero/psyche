@@ -208,6 +208,10 @@ When a boring part comes, set a small, reachable level and do only that.
 
 *Take care:* if anxiety hits you instead of boredom, ask for help.
 
+## When is it worth seeking help?
+
+Being interested in many things is not a flaw. Turn to a family doctor or a psychologist if for weeks you have been hopping from one thing to another only because nothing holds you, if scattered attention is hurting your performance or breaking up your plans, or if after abandoned ventures you keep blaming yourself and your days feel empty. The perseverance questionnaire measures your habits; it cannot show what lies behind them. If you feel you see no way out, or you might harm yourself, call the Lelki Elsősegély (Mental First Aid) service on 116-123, free around the clock; in immediate danger, call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+
 ## Literature and limits {d}
 
 [kutatás] The chapter relies on eight sources: the original description of grit (Duckworth et al., 2007), the short scale (Duckworth and Quinn, 2009), the meta-analysis (Credé et al., 2017), a Chinese employee structural study (Zhong et al., 2018; alpha for consistency of interest = 0.70, 2,363 people), the twin study (Rimfeld et al., 2016), a meta-analysis on age-related change in personality traits (Roberts et al., 2006), a paper on the role of passion (Jachimowicz et al., 2018) and a review of heritability (Vukasović et al., 2015); the latter's substantive role here is only background. According to Credé and colleagues the criterion validity of consistency of interest is weaker than that of perseverance of effort.

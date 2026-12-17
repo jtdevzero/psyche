@@ -203,6 +203,10 @@ Choose a sensible rule and follow it while knowing that you are the one choosing
 
 *Take care:* here adapting isn't the goal, understanding is.
 
+## When is it worth seeking help?
+
+Valuing your independence is not a problem in itself. It is worth talking things through with a professional, for example your family doctor, if for weeks you have felt you must handle everything alone because asking for help feels like failure, if constant overdriving is wearing you out, or if there seems to be no way out between your longing for freedom and the expectations around you. The values scale shows what matters to you, but not how much load you can bear. If the situation feels unbearable or you might hurt yourself, the Lelki Elsősegély (Mental First Aid) service on 116-123 can be called at any time, free of charge; if the danger is immediate, call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+
 ## Literature and limitations {d}
 
 [kutatás] The chapter rests on the refined value theory of Schwartz et al. (2012), the value–behaviour study of Bardi and Schwartz (2003), the review of Sagiv and Schwartz (2022) and the meta-analysis of Parks-Leduc et al. (2015) summarizing 60 studies. Vecchione and Schwartz (2022), in two Italian high-school samples (PVQ-40 and PVQ-RR respectively, that is, not the PVQ-21), found that self-direction of thought was positively associated with grades, while self-direction of action was not. Zercher et al. (2015) examined in the ESS only the comparability of the PVQ items measuring the universalism value, across 15 countries and six rounds (173,071 respondents): with the traditional method, means could be compared in only 37 of the 90 groups, with the approximate (Bayesian) method in 73. This does not apply directly to self-direction, but it urges caution in cross-cultural comparison.

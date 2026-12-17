@@ -274,6 +274,10 @@ Wichtig ist auch, deinen Fortschritt nicht an den schwersten Situationen zu mess
 
 Eine Gruppe kann auch schaden. In einem kritischen, spöttischen oder ausgrenzenden Umfeld kann die Erfahrung die Angst bestätigen, und nicht das Schema „irrt“, sondern das Umfeld ist verletzend; dann besteht die Lösung teilweise im Wechsel des Umfelds. Schaden kann auch eine Gruppe, in der dein Selbstvertrauen in der Vermeidung bleibt: Wenn du dich immer im selben sicheren Kreis bewegst, in dem niemand etwas anderes von dir erwartet, wird die Vorhersage des Schemas nie auf die Probe gestellt. Ein Maßstab: Nach der Gruppe bist du eher neugierig als gedemütigt und hast eine neue, echte Erfahrung.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn du dich seit Monaten fühlst, als sähest du die Menschen nur von außen, und ihr Fehlen schon schmerzt, oder du Einladungen regelmäßig absagst, weil du sicher bist, nicht dazuzugehören, kann es sich lohnen, mit einer Therapeutin oder einem Therapeuten zu sprechen oder es deinem Arzt zu erzählen. Einsamkeitsgefühle sind häufig und gut behandelbar. Der Skalenwert ist eine Momentaufnahme; auf die Frage nach dem Warum gibt er keine Antwort. Wenn neben der Einsamkeit Todeswünsche oder der Drang, dich zu verletzen, auftauchen, kannst du sofort die Nummer des Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) 116-123 (Ungarn) anrufen (kostenlos, rund um die Uhr), bei unmittelbarer Gefahr die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf das kognitive Aufrechterhaltungsmodell der sozialen Angst (Hofmann), die Metaanalyse zur Angst vor negativer Bewertung (143 Studien), die Zusammenfassung, die den Zusammenhang zwischen Scham und sozialer Angst überblickt (60 Artikel), und die Scham-Depressions-Metaanalyse (108 Studien). Die Untersuchungen sind auf Gruppenebene, die meisten davon Querschnittsstudien.

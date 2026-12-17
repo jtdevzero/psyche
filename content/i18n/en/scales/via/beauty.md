@@ -206,6 +206,10 @@ Choose a piece of music, a picture or a poem, and show it to someone without exp
 
 *Careful:* if the other person doesn't feel the same, that's fine.
 
+## When is it worth seeking help?
+
+Sensitivity to beauty is a treasure, but if nothing has moved you for weeks, if music, nature or art no longer speak to you and the world looks grey, or if the pursuit of perfection means nothing is ever good enough, it is worth telling someone who understands this. The score shows aesthetic sensitivity, not your mood, so only a conversation can decide this. If in the greyness even life itself seems too little, or you think of self-harm, dial the Lelki Elsősegély (Mental First Aid) number, 116-123 (Hungary); they answer free of charge, without a break. In acute danger to life, 112.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter draws on the beauty-experience scale of Diessner and colleagues (2008), the admiration studies of Piff and colleagues (2015) and Bai and colleagues (2017), and the nature-walk experiment of Bratman and colleagues (2015). The 2025 summarising review (Cebolla et al.: 162 randomised trials, 33,032 participants) found the best evidence for developing kindness, humor, hope, perspective and gratitude; the appreciation of beauty is not among them, so the exercises are ideas, not tested methods.

@@ -218,6 +218,10 @@ Hagyd, hogy valaki segítsen neked valamiben, vagy fogadj el egy dicséretet an�
 
 *Vigyázz:* ne kényszerítsd magad pozitív végkicsengésre; írhatod azt is, hogy ma semmi.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a szeretet körül hetek óta fájdalmat érzel: elviselhetetlen a magány, a közelségtől vagy az elveszítéstől való félelem uralja a napjaidat, féltékenység vagy bántó körök ismétlődnek a kapcsolataidban, beszélj szakemberrel, aki személyesen segít rendet tenni. Ez a skála a szeretet adásának és fogadásának hajlamát méri, nem a kapcsolatod minőségét, ezért ne alapozz rá döntést. Ha bántani akarod magad, vagy félsz attól, akivel élsz, hívd a 116-123-at: a Lelki Elsősegély ingyenes és éjjel-nappal fogad. Közvetlen veszélyben a 112 az első lépés.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Fredrickson (2004) a szeretetet a pozitív érzelmek elméletébe illeszti. A kapcsolatok hiányának árát Holt-Lunstad és mtsai (2015) metaanalízise, illetve Cacioppo és mtsai (2010) öt éves követése mutatja, a kötődés alakulását pedig Fraley és mtsai (2011), valamint Fraley és Roisman (2019) elemzi. Weziak-Bialowolska és mtsai (2021) két követéses vizsgálatban (1209 amerikai és 495 mexikói munkavállaló) azt találták, hogy a jó előmozdítására irányuló beállítottság, amely a karaktererősségek egy csoportja és nem a szeretet-erősség külön, az idővel jobb életelégedettséggel, kevesebb szorongással és kisebb magánnyal járt együtt; ez megfigyeléses adat, nem bizonyítja az ok-okozatot, és a szeretet-erősségre külön nem érvényes.

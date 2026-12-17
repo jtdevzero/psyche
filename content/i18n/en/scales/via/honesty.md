@@ -209,6 +209,10 @@ Note when you say something untrue or leave something out, and what triggered it
 
 *Be careful:* do not let it turn into self-flagellation.
 
+## When is it worth seeking help?
+
+If tension around honesty has been building in you for weeks, because you carry a secret that keeps you from sleeping, because the truths you speak make more and more people turn away, or because you cannot see a way out of a web of lies, it is worth talking to a professional. A self-report questionnaire gives a flawed picture of honesty in particular, so the score is at most a starting point for a conversation. If shame becomes unbearable and self-harm crosses your mind, the Lelki Elsősegély (Mental First Aid) service on 116-123 (Hungary) takes your call at any time, free of charge; in immediate danger to life, dial 112.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter builds on the diary study of DePaulo and colleagues (1996), the HEXACO meta-analysis of Zettler and colleagues (2020), the two large-sample studies analyzing the structure of the VIA (McGrath, 2014; Ng et al., 2017) and the surgeon study of Ockerman and colleagues (2024). In the latter, according to the responses of 94 surgeons, a higher authentic living score went together with less burnout (r = −0.21) and depression (r = −0.37).
