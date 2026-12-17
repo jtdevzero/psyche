@@ -4446,6 +4446,18 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "kristensen2005": [
+  "Kristensen és mtsai · The Copenhagen Burnout Inventory: A new tool for the assessment of burnout",
+  "Mérőeszköz-fejlesztés",
+  "https://doi.org/10.1080/02678370500297720",
+  2005
+ ],
+ "martos2012": [
+  "Martos és Konkolÿ Thege · Those who search and those who find – Assessing the presence of and search for the meaning in life with the Hungarian version of the Meaning in Life Questionnaire",
+  "Mérőeszköz-adaptáció (magyar MLQ, négy minta, 1290 fő)",
+  "https://doi.org/10.1556/mpszle.67.2012.1.8",
+  2012
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

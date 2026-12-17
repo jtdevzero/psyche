@@ -32,9 +32,9 @@ Az állítások a Gottman-féle gondolatmenetből kiindulva, helyben készültek
 
 [modell] A Gottman-féle „négy lovas” harmadik tagja a védekezés: a panaszra a másik felelősségének kijelentése vagy elhárítása a válasz. A célja a védelem, a hatása ezzel szemben gyakran az, hogy a panasz nem hangzik el érdemben, és a másik még erősebben fogalmaz.
 
-[kutatás] Gottman és Levenson 1992-es követéses vizsgálatában 73 házaspárt hasonlítottak össze. A szabályozatlan, azaz sok negatív és kevés pozitív érzelmet mutató párok nagyobb védekezést, makacsságot és kivonulást mutattak, és később magasabb volt a válás kockázata. Gottman 1993-ban 73 pár két, négy évvel eltolt felmérése alapján ötféle párt különített el; a két instabil csoport, a „hostile” és a „hostile/detached” különbözött a negatív és pozitív érzelmeikben, a három stabil pedig a konfliktuskezelésükben.
+[kutatás] Gottman és Levenson 1992-es követéses vizsgálatában 73 házaspárt hasonlítottak össze. A szabályozatlan párok, vagyis amelyek érzelmi kifejezése több negatív és kevesebb pozitív volt, a vizsgálat szerint elégedetlenebbek voltak, és több makacsságot, a beszélgetésből való visszahúzódást és védekezést mutattak. A válás kockázata náluk később magasabb volt. Gottman 1993-ban 73 pár két, négy évvel eltolt felmérése alapján ötféle párt különített el; a két instabil csoport, a „hostile” és a „hostile/detached” különbözött a negatív és pozitív érzelmeikben, a három stabil pedig a konfliktuskezelésükben.
 
-[kutatás] Walker és munkatársai 2011-ben 10 061 pár kérdőíves adatát elemezték. Akik egyikének vagy mindkettejüknek volt gyermekkori szexuális bántalmazás a múltjában, náluk a megvetés és a védekezés nagyobb volt, mint azoknál, akik nem számoltak be ilyenről.
+[kutatás] Walker és munkatársai 2011-ben 10 061 pár kérdőíves adatát elemezték. Ha az egyik vagy mindkét félnek volt gyermekkori szexuális bántalmazás a múltjában, náluk az észlelt megvetés és védekezés a kapcsolatban nagyobb volt, mint azoknál, akik nem számoltak be ilyenről.
 
 [magyarázat] A kutatások párokról szólnak, mintázatokat és összefüggéseket mutatnak, nem azt, hogy egy védekező válasz tönkretenné a kapcsolatot. A Walker-féle adat nem ok-okozati, és nem jelenti, hogy védekezésből a múltra lehetne következtetni.
 
@@ -44,7 +44,7 @@ Hogy miért ez a reakciód, az a három válaszból nem látszik. Négy lehetsé
 
 [modell] Az első a tanult minta: ha otthon a panaszt támadásnak vették, vagy mindig valakit kellett hibáztatni, a felelősség elismerése veszélyesnek tűnhet. A második a szégyenre érzékenység: aki hibázva szégyent érez, a felelősséget nem tudja elbírni, ezért elhárítja. A harmadik a tényleges igazságtalanság: ha a kapcsolatban sok a valódi vád, a védekezés alapvetően védelem. A negyedik a kimerültség, mert fáradtan kevés a türelem a második mondathoz.
 
-[magyarázat] Ezek közül egyik sem hiba vagy jellemhiba. Ahol a kritika sok, ott a védekezés érthető, és a páros mintán belül mindkét fél hozzájárul.
+[magyarázat] Ezek közül egyik sem hiba vagy jellemhiba. Ahol a kritika sok, ott a védekezés érthető. Ahol a kritika kölcsönös, ott mindkét fél hozzájárulhat a körhöz; megalázás vagy erőszak mellett ez nem érvényes, ott a felelősség nem oszlik meg így.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -99,21 +99,21 @@ Az alábbi három sáv a felület saját kényelmi beosztása, forrásból átve
 
 **2,5–3,4.** Nyugodtabb napokon meghallgatsz, fáradtan vagy feszülten viszont előbújik a reflex.
 
-**3,5–5,0.** A védekezés a jellemző válaszod. Ez még nem minősít. Elképzelhető, hogy a kapcsolatban valóban sok a vád, és a védekezés tulajdonképpen védelem; figyeld meg, mikor tudsz meghallgatni valakit, és mikor nem.
+**3,5–5,0.** Most gyakran ez a reakciód. Ez még nem minősít. Elképzelhető, hogy a kapcsolatban valóban sok a vád, és a védekezés tulajdonképpen védelem; figyeld meg, mikor tudsz meghallgatni valakit, és mikor nem.
 
 ## Esetek
 
-Az alábbi három ember nem létezik; Zsolt, Petra és Kornél története csak szemléltet, a tiéd másként is folyhat.
+Az alábbi négy ember nem létezik; Gergő, Petra, Kornél és Dalma története csak szemléltet, a tiéd másként is folyhat.
 
-### Zsolt, 40 éves, raktárvezető
+### Gergő, 40 éves, raktárvezető
 
-Zsolt felesége szóvá teszi, hogy ismét nem hívta fel az anyósát. Zsolt azonnal sorolja, mennyit dolgozott a héten.
+Gergő felesége szóvá teszi, hogy ismét nem hívta fel az anyósát. Gergő azonnal sorolja, mennyit dolgozott a héten.
 
 > „Nem hívtad fel anyát.”
 > „Egész héten túlóráztam, nem volt időm.”
 > „Nem ezt kérdeztem.”
 
-Zsolt később, nyugodtabban azt mondja: „Igazad van, elfelejtettem. Hétvégén hívom.”
+Gergő később, nyugodtabban azt mondja: „Igazad van, elfelejtettem. Hétvégén hívom.”
 
 [kérdés] Mi lett volna az első mondatod, ha nem védekezel?
 
@@ -141,15 +141,28 @@ Itt a védekezés mögött egy kapcsolati minta áll, nem csak Kornél hajlama. 
 
 [kérdés] Mikor válik a magyarázkodásból segítségkérés?
 
+### Dalma, 33 éves, könyvelő
+
+Dalma főleg üzenetben vitatkozik a párjával. Az egyik este a párja ezt írja: „A múlt héten sem válaszoltál időben.” Dalma tíz perc alatt megírja a hosszú választ, amelyben három pont a másik hibája.
+
+[magyarázat] Írásban a védekezés könnyen hosszabbra nyúlik, mert az üzenet visszaolvasható, és a hangnem nem látszik.
+
+> „Persze, én nem válaszoltam, miközben te…”
+> (Dalma nem küldi el, inkább ezt írja:) „Igazad van, a múlt héten késtem. Ha jó neked, ma este telefonon megbeszélnénk?”
+
+[kérdés] Melyik üzenetet írnád át, mielőtt elküldöd?
+
 ## Kommunikációs példák
 
 - Ehelyett: „Te se vagy különb.” Próbáld így: „Igazad van ebben a részben, és mondom, mit tudnék másképp.”
 - Ehelyett: „Ez nem így volt.” Próbáld így: „Én másképp emlékszem; először hallgassuk meg egymást.”
 - Ehelyett: „Mindig engem hibáztatsz.” Próbáld így: „Most bántva érzem magam, kérlek, mondd lassabban.”
 
+A védekezés gyakran akkor jön, ha a panasz élesen indult (gott.crit). A szelíd indítás ezt megkönnyíti. Éles: „Megint nem vitted le a szemetet, rád semmi nem számíthat.” Szelídebb: „Tele van a szemetes, és ez engem idegesít. Le tudnád vinni ma este?” A válaszod is lehet szelíd javítás (gott.repair): „Igazad van, elfelejtettem. Most megyek.” A két mondatpár nem varázsmondat, csak megmutatja, hogy a panasz és a válasz hangneme kölcsönösen alakul.
+
 ## Gyakorlatok
 
-Négy apró próba a válaszreflex lelassítására; vitát tiltani nem akarnak. Ha otthon félelmet, fenyegetést vagy kényszert élsz át, ezeket hagyd, és keress segítséget.
+Négy apró próba a válaszreflex lelassítására; nem a vitát akarják kiiktatni. Ha otthon félelmet, fenyegetést vagy kényszert élsz át, ezeket hagyd, és keress segítséget.
 
 ### 1. Az öt százalék
 
@@ -163,7 +176,7 @@ Vegyél egy konkrét panaszt, és keresd meg benne a rád vonatkozó, akár csak
 
 *Cél:* a reflex lassítása. *Idő:* egy hét.
 
-Vita előtt ismételd el a másik mondatát, mielőtt válaszolsz.
+Vita közben, a válaszod előtt ismételd el a másik mondatát.
 
 *Vigyázz:* ne gúnyos hangnemben.
 
@@ -185,7 +198,9 @@ Egy mondatban ismerd el a rád eső részt, egyben kérdezd meg, mire van szüks
 
 ## Mikor érdemes segítséget kérni?
 
-Megaláztatás, fenyegetés, folyamatos ellenőrzés vagy erőszak mellett a védekezés nem rossz kommunikáció, hanem önvédelem, és ilyenkor a biztonság az első. Szakemberhez vagy megbízható emberhez érdemes fordulni; a 116-123-as Lelki Elsősegély számon beszélgetni lehet, közvetlen veszélyben a 112 a tennivaló. Aki saját magán észleli, hogy bánt valakit, annak is szakember segítsége kell.
+Megaláztatás, fenyegetés, folyamatos ellenőrzés vagy erőszak mellett a védekezés nem rossz kommunikáció, hanem önvédelem, és ilyenkor a biztonság az első. Szakemberhez vagy megbízható emberhez érdemes fordulni; a 116-123-as Lelki Elsősegély számon beszélgetni lehet, közvetlen veszélyben a 112 a tennivaló. Aki saját magán észleli, hogy bánt valakit, annak is érdemes szakember segítségét kérnie.
+
+A párterápia akkor segíthet, ha mindketten szeretnétek változtatni, és a vitákban nincs félelem. Ha az egyikőtök fél a másiktól, kontrollálják, megalázzák vagy bántják, akkor nem a párterápia az első lépés: egyéni segítség és biztonsági terv kell, és ebben a háziorvos, a Lelki Elsősegély (116-123) vagy a családsegítő szolgálat tud elindítani. Ha a védekezésed mögött tartós szégyen, régi sérelem vagy szorongás áll, egyéni terápia is jó kiindulás lehet.
 
 ## Szakirodalom és korlátok {d}
 

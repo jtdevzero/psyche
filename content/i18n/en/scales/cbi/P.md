@@ -17,7 +17,7 @@ title: Personal burnout
 
 The personal burnout subscale has six questions: how often you are tired, physically exhausted, emotionally exhausted, think "I can't take it anymore", feel worn out, and feel weak and prone to illness. The five response options run from "never or almost never" to "always" (0, 25, 50, 75, 100), and the result is the average.
 
-The CBI was developed by Borritz and colleagues for a Danish follow-up study of 2,391 people, and it covers three areas: personal, work-related and client-related burnout. This platform uses the personal and the work-related subscale. I found no report that the Hungarian wording has been validated. The 50 and 75 cut-offs are a grouping we use ourselves, and they must not be taken as clinical thresholds.
+The CBI was developed by Kristensen and colleagues (2005). Borritz and colleagues (2006) used it in the Danish PUMA study, a follow-up study of 2,391 employees. It covers three areas: personal, work-related and client-related burnout. This platform uses the personal and the work-related subscale. I found no report that the Hungarian wording has been validated. The 50 and 75 cut-offs are a grouping we use ourselves, and they must not be taken as clinical thresholds.
 
 The scale makes no diagnosis, and it does not show what causes the exhaustion. Lasting tiredness can also have a physical cause (a sleep disorder, anemia, a thyroid condition), or it can come from depression or grief, and only a medical examination can sort that out.
 
@@ -43,7 +43,7 @@ The questionnaire cannot find the cause of the exhaustion, and often several fac
 
 ## Unmet needs and inner conflict
 
-Behind exhaustion there is most often a need for rest, safety and recognition. When these are missing, the body signals, but the inner voice keeps pushing.
+[modell] Behind exhaustion there may be an unmet need for rest, safety or recognition. When these are missing, the body signals, but the inner voice keeps pushing.
 
 The inner conflict typically sits between "I should" and "I can't": the wish to perform collides with the body's signal.
 
@@ -86,13 +86,15 @@ Maintaining cycle: tiredness worsens sleep quality and concentration, mistakes c
 
 **Everyday tiredness.** It gets better with rest, sleep and a few days off. With burnout, rest helps very little.
 
-**Depression.** Lasting low mood, loss of joy and hopelessness are a different area. The relationship has been studied: in a meta-analysis (Koutsimani et al., 2019), burnout was associated with depression at r = 0.52 and with anxiety at r = 0.46, but no clear overlap was found. According to the review by Bianchi et al. (2015), the distinction is conceptually fragile, which is why the question is disputed.
+**Depression.** Lasting low mood, loss of joy and hopelessness are a different area. The relationship has been studied: in a meta-analysis (Koutsimani et al., 2019), burnout was associated with depression at r = 0.52 and with anxiety at r = 0.46, but according to the authors there is no clear overlap, and burnout is a distinct, robust concept. According to the review by Bianchi et al. (2015), the distinction is conceptually fragile, which is why the question is disputed.
 
-**Work-related burnout.** The work-related subscale asks specifically about exhaustion caused by work.
+**Work-related burnout.** The work-related subscale asks specifically about exhaustion caused by work. It has seven items, and the seventh is reversed (whether you still have energy left for family and friends), so the two subscales do not measure the same thing.
+
+**What the personal score means and what it does not.** It shows how exhausted you feel lately. It does not show the cause, does not predict the future, and does not pass judgement on you. If the personal score is high and the work-related one low, it is worth looking for the load outside work, and the other way round. The change between two occasions says more than a single number.
 
 **Physical illness.** Lasting tiredness can be caused by many illnesses. A doctor can investigate this.
 
-**Sleep deprivation.** Someone who regularly sleeps too little can show symptoms resembling burnout.
+**Sleep deprivation.** Someone who regularly sleeps too little can show symptoms resembling burnout. If, besides tiredness, there is low mood, loss of interest or hopelessness, it is worth filling in the PHQ-9 questionnaire (phq9.total) too, and taking the result to a doctor.
 
 ## Low, medium and high scores {d}
 
@@ -104,7 +106,7 @@ The three bands of the 0–100 average are this site's own grouping and cannot b
 
 **High (75 or more).** Exhaustion is almost constant. At this point it is good to tell someone, your family doctor too, and not carry it alone.
 
-Thresholds differ between studies: Li et al. (2024) used a CBI average of 50 as the burnout marker, and this gave 44.2% among Canadian emergency physicians. It does not follow from this that our grouping is correct.
+Thresholds differ between studies: Li et al. (2024) used a CBI average of 50 as the burnout marker, and this gave 44.2% among 147 Canadian emergency physicians and trainees. It does not follow from this that our grouping is correct.
 
 ## Cases
 
@@ -112,22 +114,22 @@ Anna, Tamás and Mari are fictional characters, and they show three possible rou
 
 ### Anna, 34, mother of three
 
-Anna is on parental leave. Her husband works a lot, and her grandmother lives far away. Anna cannot rest, because there is always something to do, and by evening she is standing in the kitchen like a zombie.
+[példa] Anna is on parental leave. Her husband works a lot, and her grandmother lives far away. Anna cannot rest, because there is always something to do, and by evening she is standing in the kitchen exhausted.
 
-[példa] In Anna's case the exhaustion comes not from work but from caregiving and lack of sleep.
+[példa] In Anna's case the exhaustion may come more from caregiving and lack of sleep than from work.
 
 > "When did you last spend an hour when nobody wanted anything from you?"
 > "I don't know. Maybe during my pregnancy."
 > "What would you give for that?"
 > "That my husband came home by six on two evenings."
 
-Anna agrees with her husband that two evenings a week he takes over bedtime. Three weeks later Anna feels less worn out.
+Anna agrees with her husband that two evenings a week he takes over bedtime. This does not solve everything: the weekends are still hard, but the evenings no longer drain her in the same way.
 
 [kérdés] Which is the burden, one piece of which you could hand over to someone?
 
 ### Tamás, 47, company director
 
-For months Tamás has hardly slept, and by Sunday evening he is already anxious. He refuses to talk about it, because he "has no time to stop". His pulse speeds up at night.
+[példa] For months Tamás has hardly slept, and by Sunday evening he is already anxious. He refuses to talk about it, because he "has no time to stop". His pulse speeds up at night.
 
 [példa] In Tamás's case personal and work-related exhaustion merge, and the physical signs already suggest that he would need a doctor.
 
@@ -142,15 +144,19 @@ Tamás finally goes. The doctor orders a blood test and suggests that he talk to
 
 ### Mari, 63, retired
 
-Mari is caring for her husband, who is recovering from a stroke. Mari does not complain, but her daughter notices that she has lost weight and hardly sleeps. Mari says: "Sometimes I just can't go on."
+[példa] Mari is caring for her husband, who is recovering from a stroke. Mari does not complain, but her daughter notices that she has lost weight and hardly sleeps. Mari says: "Sometimes I just can't go on."
 
 [példa] In Mari's case the long-term burden of caregiving shows, and the words "I can't go on" may signal both exhaustion and despair.
 
 > "What do you mean by not being able to go on?"
 > "That I'm tired. That I'm a burden to everyone."
-> "You are not a burden. Let's talk to the family doctor, and let's ask for help at home."
+> "I take that seriously. Have you ever thought that you don't want to live?"
+> "No... I just wish I could rest. But sometimes it crosses my mind that it would be better if I weren't here."
+> "Thank you for telling me. Please don't stay alone with this: the 116-123 helpline is open day and night, and tomorrow we'll call the family doctor together. In immediate danger, call 112."
 
-Mari accepts the help. Her daughter takes over the caregiving two days a week.
+Mari finally accepts the help, and her daughter takes over the caregiving two days a week. One conversation does not solve everything, but Mari is no longer carrying this burden alone.
+
+[magyarázat] If someone says they are a burden to others, or that it would be better if they were not here, it is worth asking directly and calmly. Asking does not plant the idea; it can bring relief.
 
 [kérdés] Whom could you ask for help if you told them how tired you are?
 
@@ -175,6 +181,8 @@ Small experiments, not a compulsory program. If the tiredness gets stronger whil
 Three times a day, note an energy value between 1 and 10 and what you were doing before it.
 
 *Be careful:* the diary should not become one more obligation.
+
+[példa] One possible routine: in the half hour before bed there is no screen and no to-do list, the alarm always rings at the same time, and in the middle of the day there are five minutes of sitting without a phone. This is not a cure and not a promise, only an experiment: after two weeks your diary shows whether anything has changed.
 
 ### 2. One rest window
 
@@ -206,7 +214,7 @@ Talk to your family doctor or a psychologist if the exhaustion has lasted for we
 
 ## References and limitations {d}
 
-[kutatás] The chapter builds on nine reviews and studies. The origin of the CBI: Borritz et al. (2006). Psychometrics: Montgomery et al. (2021), among 928 American nurses the alpha of personal burnout was 0.91. The concept of burnout: Maslach et al. (2001), Maslach and Leiter (2016). Consequences: according to Salvagioni et al. (2017), burnout predicted, among other things, sleep disturbance, depressive symptoms, heart disease and absence from work. Relationship with depression: Koutsimani (2019), Bianchi (2015). Agreement between measures: Li (2024), where the difference between the CBI and the Maslach single-item measure was 21.1%.
+[kutatás] The chapter builds on ten reviews and studies. The origin of the CBI: Kristensen et al. (2005); the description of the PUMA study: Borritz et al. (2006). Psychometrics: Montgomery et al. (2021), among 928 American nurses the alpha of personal burnout was 0.91. The concept of burnout: Maslach et al. (2001), Maslach and Leiter (2016). Consequences: according to Salvagioni et al. (2017), burnout predicted, among other things, sleep disturbance, depressive symptoms, heart disease and absence from work. Relationship with depression: Koutsimani (2019), Bianchi (2015). Agreement between measures: Li (2024), where the CBI and the Maslach single-item measure gave opposite results for 21.1% of respondents.
 
 [magyarázat] Most of the research concerns burnout at work and describes group-level associations. Of these, the personal subscale touches only exhaustion.
 

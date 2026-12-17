@@ -5874,7 +5874,13 @@
    "label": "Vadivel és mtsai · Intolerance of Uncertainty Scale-12: Psychometric Properties of This Construct Among Iranian Undergraduate Students",
    "type": "Nyílt hozzáférésű közlemény (az IUS-12 tételei és validitása)",
    "ref": "35756321",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-rekord",
+    "result": "visszavont",
+    "note": "A PubMed 'Retracted Publication' jelzéssel látja el (PMID 35756321); fejezet nem hivatkozhat rá."
+   }
   },
   "broos2024": {
    "label": "Broos és mtsai · Trait and situation-specific intolerance of uncertainty predict affective symptoms during the COVID-19 pandemic",
@@ -5911,6 +5917,18 @@
    "type": "Az eredeti közlemény (RRS-10)",
    "ref": "https://doi.org/10.1023/A:1023910315561",
    "year": 2003
+  },
+  "kristensen2005": {
+   "label": "Kristensen és mtsai · The Copenhagen Burnout Inventory: A new tool for the assessment of burnout",
+   "type": "Mérőeszköz-fejlesztés",
+   "ref": "https://doi.org/10.1080/02678370500297720",
+   "year": 2005
+  },
+  "martos2012": {
+   "label": "Martos és Konkolÿ Thege · Those who search and those who find – Assessing the presence of and search for the meaning in life with the Hungarian version of the Meaning in Life Questionnaire",
+   "type": "Mérőeszköz-adaptáció (magyar MLQ, négy minta, 1290 fő)",
+   "ref": "https://doi.org/10.1556/mpszle.67.2012.1.8",
+   "year": 2012
   }
  }
 }

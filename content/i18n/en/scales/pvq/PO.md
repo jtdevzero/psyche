@@ -15,7 +15,7 @@ title: Power
 
 Two short portraits speak about this value. In one, someone longs for wealth and would like a lot of money and expensive things. In the other, what matters to someone is being respected and having others do what they say. For each you mark from 1 to 6 how much you recognize yourself; the result is the difference from your own average.
 
-This version is not the official Hungarian edition: it is a local translation of the 21-item form of the European Social Survey. I did not find out whether a Hungarian validation exists for it, and I know of no norm table. Two items give little for one value; rewriting even a single answer noticeably shifts the number, so treat it as a direction.
+This version is not the official Hungarian edition: it is a local translation of the 21-item form of the European Social Survey. I found no Hungarian validation paper for it, and I know of no norm table. Two items give little for one value; rewriting even a single answer noticeably shifts the number, so treat it as a direction.
 
 What falls outside the scale: how much you chase rank in your everyday actions, how others see you, whether you are suited to be a leader, and how much you care about the fate of others alongside influence. The limits of the three ranges below (−0.5 and +0.5) are an in-house convention, not a published value.
 
@@ -23,11 +23,11 @@ What falls outside the scale: how much you chase rank in your everyday actions, 
 
 [modell] According to Schwartz's theory, values are arranged around a circle: the motivations of neighboring values are compatible, those of opposite values are in tension. Power, together with achievement, forms the self-enhancement group, that is, it pulls toward your own status and success. Opposite it stands self-transcendence: benevolence and universalism, which turn toward the well-being of others and the world. For someone who gives power a lot of weight, it is often somewhat harder to also hold the other in high regard, but the two don't exclude each other.
 
-[kutatás] Schwartz and colleagues (2012) collected data from fifteen samples in ten countries, 6059 people in total, and found that values draw a continuous circle on which nineteen values can be distinguished instead of the original ten. Power breaks into parts here, and the parts are linked separately to different external variables.
+[kutatás] Schwartz and colleagues (2012) collected data from fifteen samples in ten countries, 6059 people in total, and found that values draw a continuous circle on which nineteen values can be distinguished instead of the original ten. Each of the nineteen values correlated uniquely with external variables.
 
 [magyarázat] The two items point in different directions: one toward wealth, the other toward respect and influence. If you mark one high and the other low, that is a more nuanced picture than the average.
 
-[kutatás] Bardi and Schwartz found in 2003 that the value of power predicts the matching everyday behavior moderately, unlike tradition, which does so strongly. So values motivate, but behavior is shaped by norms as well: many people don't do what they consider important because it isn't proper.
+[kutatás] Bardi and Schwartz found in 2003 that the value of power was moderately related to the matching everyday behavior (as were hedonism, universalism and self-direction), while stimulation and tradition were related strongly. According to the authors, values motivate, but behavior is partly obscured by norms.
 
 ## Where it may come from {d}
 
@@ -37,7 +37,7 @@ Where does the weight of rank, influence or money come from in your case? Four l
 
 [modell] The second is culture and profession, the third is temperament: some people naturally seek a leadership role.
 
-[kutatás] According to three longitudinal studies by Bardi and colleagues from 2014, people's values already fit the life stages they choose at the very beginning, and change appeared rather at major life changes, such as moving. Values are thus not fixed, but they don't fluctuate weekly either.
+[kutatás] According to three longitudinal studies by Bardi and colleagues from 2014, people's values already fit the life stages they choose at the very beginning, and the change of values was clearest in the biggest life change, migration from Poland to Britain. Values are thus not fixed, but they don't fluctuate weekly either.
 
 ## Unmet needs and inner conflict
 
@@ -47,7 +47,7 @@ The inner tension shows up in two places. On one hand: "I want to be listened to
 
 ## What the voice sounds like in the body and in language
 
-In everyday life this value often speaks in the language of organizing: "it has to be kept in hand", "I have to decide", "nothing without me". In the body it may be accompanied by straightening posture, a quicker pace, a firmer voice. When the desire for power is frustrated, the language can get sharper: "they aren't listening to me again."
+In everyday life this value often speaks in the language of organizing: "it has to be kept in hand", "I have to decide", "nothing without me". For some people posture or voice changes too, for others nothing is noticeable; this is individual. When the desire for power is frustrated, the language can get sharper: "they aren't listening to me again."
 
 At low weight the voice is quieter: "it doesn't matter what they decide". That can be indifference, but also a conscious letting go.
 
@@ -68,17 +68,17 @@ Each has a small kernel of truth; the trouble begins where influence becomes the
 
 One form of the maintaining cycle: striving for control creates order in the short term, but pushes others back, so you get less feedback and become even more reliant on yourself. The other form is withdrawal: someone who fears power doesn't speak up, so others decide for them, and that strengthens the feeling of being at others' mercy.
 
-[kutatás] According to a 2000 study by Schwartz and colleagues based on seven samples (N = 1441), those who put the values of power and hedonism in the foreground reported more worries about their own lives, and fewer about society, than those who put self-transcendence in the foreground. So values influence what we pay attention to.
+[kutatás] According to a 2000 study by Schwartz and colleagues based on seven samples (N = 1441), those who put the values of power and hedonism in the foreground reported more worries about their own lives, and fewer about society, than those who put self-transcendence in the foreground. According to the authors, values may influence what we pay attention to, but the study measured co-occurrence.
 
 ## Areas of life
 
 **Relationship.** How the right to decide is shared is one of the quiet themes of a relationship: who says where we go, what we spend on. If the value of power is high, it is worth taking care that taking the initiative doesn't turn into control. If you experience threats, intimidation or violence in the relationship, that is not a difference of values but danger: seek help.
 
-**Family.** The parental role requires boundaries and authority, but a child also needs a voice of their own. Alongside aging parents, the question of who decides is sensitive.
+**Family.** The parental role requires boundaries and authority, but a child also needs a voice of their own.
 
 **Work.** Leadership, negotiation, entrepreneurship: here the value is directly usable; a blind spot is when the team goes silent.
 
-**Health.** Someone who keeps everything in hand bears the loss of control (illness, aging) with more difficulty.
+**Health.** If your security rests on control, the loss of control (illness, aging) can be harder.
 
 ## Strengths and blind spots
 
@@ -94,11 +94,13 @@ One form of the maintaining cycle: striving for control creates order in the sho
 
 **Power and self-direction.** The two desires point in different directions: self-direction seeks freedom over your own life, power seeks weight over others. Someone who wants to be independent doesn't yet want to rule.
 
-**Score and deed.** A high value doesn't make a person a tyrant: deeds are shaped by norms, the situation and experience as well, not only by the value.
+**Score and deed.** A high value doesn't make a person a tyrant: deeds are shaped by norms, the situation and experience, not only by the value.
+
+**The two faces of power.** The two items do not ask the same thing: one is about wealth, the other about respect and about others doing what you say. Someone can long for wealth without wanting to steer, or the other way round. The refined theory (Schwartz et al. 2012) distinguishes nineteen values instead of ten; the PVQ-21 cannot tell this apart with two items.
 
 ## Low, medium and high score {d}
 
-How to read it: take the average of your two power items and subtract from it your average over all 21 items. The limits of the three ranges are an in-house convention.
+How to read it: take the average of your two power items and subtract from it your average over all 21 items. For example, if your answers to the power items are 3 and 4 (average 3.5) and your average over all 21 items is 4.2, the value is −0.7: power is now below your other values. If your own average is 3.0, the same 3.5 is +0.5: the importance of power is measured against your other values, not against your habit of answering. The limits of the three ranges are an in-house convention.
 
 **Low (below −0.5).** For you rank and wealth play a more modest role. It often means calm toward status, but sometimes that your own voice doesn't come forward.
 
@@ -106,11 +108,9 @@ How to read it: take the average of your two power items and subtract from it yo
 
 **High (above +0.5).** You count rank and influence among the important things. That isn't a problem; what is worth thinking through is how much of what you take on your relationships can bear.
 
-It isn't one range or another that is good: it is worth something if the value fits your life.
-
 ## Cases
 
-Réka, Tamás and Margit are not real people; three situations for how varied the value of power can be.
+Réka, Ferenc and Margit are not real people; three situations for how varied the value of power can be.
 
 ### Réka, 34, startup founder
 
@@ -127,15 +127,13 @@ Her friend asks:
 
 Réka picks one area to hand over, and for two weeks only asks about the result at the end.
 
-What is worth noticing? She didn't let go of power but shared it.
-
 [kérdés] Which decision do you keep for yourself, though you shouldn't have to?
 
-### Tamás, 52, electrician
+### Ferenc, 52, electrician
 
-Tamás never wanted to be a boss. At the small company, though, he is at the head of the team, and the client often talks down to him. Tamás doesn't speak up, goes home, and is silent there.
+Ferenc never wanted to be a boss. At the small company, though, he is at the head of the team, and the client often talks down to him. Ferenc doesn't speak up, goes home, and is silent there.
 
-[példa] Tamás's value of power is low, but the need for respect is there, it just isn't voiced. Silence protects the peace, but what he would need is missing: a boundary.
+[példa] Ferenc's value of power is low, but the need for respect is there, it just isn't voiced. Silence protects the peace, but what he would need is missing: a boundary.
 
 At dinner his wife asks:
 
@@ -144,9 +142,7 @@ At dinner his wife asks:
 > "Why don't you say it?"
 > "Because I don't want to lecture anyone."
 
-Tamás formulates a short, matter-of-fact sentence, and says it the next time.
-
-What is worth noticing? A boundary isn't a desire for power but self-respect.
+Ferenc formulates a short, matter-of-fact sentence, and says it the next time.
 
 [kérdés] Where does your voice go missing because you fear coming across as too big?
 
@@ -164,11 +160,7 @@ A former colleague asks:
 
 Margit starts a volunteer mentoring program, where she gives advice but doesn't decide.
 
-What is worth noticing? The value of power can transform into influence, into mentoring.
-
 [kérdés] In what new form could you live out what you really love about power?
-
-**The thread that connects them.** Réka shared the decision, Tamás said out loud where his boundary is, Margit found a new form for her influence.
 
 ## Communication examples
 
@@ -216,10 +208,12 @@ Write down one situation where you used your influence and another where you hel
 
 ## When is it worth asking for help?
 
-It is not a problem that rank or money is important to you. It is worth asking for professional help if, because of the desire for control or the feeling of being at others' mercy, your relationships are suffering lastingly; if you or someone else is going through coercion or intimidation; or if the lack of recognition has been weighing on you for months. With mental crises in mind too: 116-123 (Hungary) is the Emotional First Aid line, and 112 is for immediate danger. If you are outside Hungary, call your local emergency number (112 in the EU). A family doctor, a psychologist, a psychotherapist can also be a point of turning.
+It is not a problem that rank or money is important to you. It is worth asking for professional help if, because of the desire for control or the feeling of being at others' mercy, your relationships are suffering lastingly; if you or someone else is going through coercion or intimidation; or if the lack of recognition has been weighing on you for months. With mental crises in mind too: 116-123 (Hungary) is the Emotional First Aid line, and 112 is for immediate danger. If you are outside Hungary, call your local emergency number (112 in the EU). A family doctor, a psychologist, a psychotherapist can also be a point of contact.
+
+A controlling or abusive relationship may be indicated if the other person regularly checks where you go and whom you talk to, you have no access to your money, they humiliate you in front of others, threaten you, or you fear that saying your opinion brings trouble. This is not a "difference of values", and it is not your fault. In immediate danger call 112; on 116-123 you can start a conversation and ask where else to turn. Let a trusted person know.
 
 ## Literature and limitations {d}
 
 [kutatás] Note on sources: the refined 19-value model comes from the 2012 paper by Schwartz et al., the relationship between value and everyday behavior from the 2003 work of Bardi and Schwartz, the link with worries from the 2000 Worries and values study, stability across life stages from the 2014 follow-up by Bardi et al., and the overview framework from the 2022 article by Sagiv and Schwartz.
 
-Please read this text as a prompt for thinking: two items, a local translation, in-house ranges, without professional review. It is not a diagnosis, not a prediction.
+A text meant as a prompt for thinking: two items, a local translation, in-house ranges, without professional review. It is not a diagnosis, not a prediction.

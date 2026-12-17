@@ -17,7 +17,7 @@ title: Persönliche Erschöpfung (Burnout)
 
 Die Subskala zur persönlichen Erschöpfung hat sechs Fragen: wie oft du müde bist, körperlich erschöpft, emotional erschöpft, wie oft du denkst „Ich kann nicht mehr", dich zermürbt fühlst und dich schwach und anfällig für Krankheiten fühlst. Die fünf Antwortmöglichkeiten reichen von „nie oder fast nie" bis „immer" (0, 25, 50, 75, 100), das Ergebnis ist der Durchschnitt.
 
-Das CBI wurde von Borritz und Kolleg:innen für eine dänische Längsschnittstudie mit 2391 Personen entwickelt und deckt drei Bereiche ab: persönliche, arbeitsbezogene und klientenbezogene Erschöpfung. Die Plattform verwendet die persönliche und die arbeitsbezogene Subskala. Ich habe keine Angabe gefunden, dass die ungarischen Formulierungen validiert wären. Die Grenzen 50 und 75 sind eine bei uns verwendete Einteilung und dürfen nicht als klinische Schwellenwerte verstanden werden.
+Das CBI wurde von Kristensen und Kolleg:innen entwickelt (2005). Borritz und Kolleg:innen (2006) setzten es in der dänischen PUMA-Studie ein, einer Längsschnittstudie mit 2391 Beschäftigten. Es deckt drei Bereiche ab: persönliche, arbeitsbezogene und klientenbezogene Erschöpfung. Die Plattform verwendet die persönliche und die arbeitsbezogene Subskala. Ich habe keine Angabe gefunden, dass die ungarischen Formulierungen validiert wären. Die Grenzen 50 und 75 sind eine bei uns verwendete Einteilung und dürfen nicht als klinische Schwellenwerte verstanden werden.
 
 Die Skala stellt keine Diagnose und zeigt auch nicht, was die Erschöpfung verursacht. Hinter anhaltender Müdigkeit können auch körperliche Ursachen stehen (Schlafstörung, Blutarmut, Schilddrüsenerkrankung), ebenso Depression oder Trauer; das kann ausschließlich eine ärztliche Abklärung klären.
 
@@ -43,7 +43,7 @@ Die Ursache der Erschöpfung findet der Fragebogen nicht, und oft kommen mehrere
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter Erschöpfung stehen am häufigsten das Bedürfnis nach Ruhe, nach Sicherheit und nach Anerkennung. Fehlen sie, meldet sich der Körper, aber die innere Stimme treibt weiter an.
+[modell] Hinter der Erschöpfung kann ein unerfülltes Bedürfnis nach Ruhe, Sicherheit oder Anerkennung stehen. Fehlen sie, meldet sich der Körper, aber die innere Stimme treibt weiter an.
 
 Der innere Konflikt liegt typischerweise zwischen „Ich sollte" und „Ich kann nicht mehr": Der Wunsch zu leisten stößt auf das Signal des Körpers.
 
@@ -86,13 +86,15 @@ Aufrechterhaltender Kreislauf: Die Müdigkeit verschlechtert die Schlafqualität
 
 **Alltägliche Müdigkeit.** Sie legt sich mit Ruhe, Schlaf und ein paar freien Tagen. Bei Burnout hilft Ausruhen kaum.
 
-**Depression.** Anhaltende gedrückte Stimmung, Verlust der Freude und Hoffnungslosigkeit sind ein anderer Bereich. Der Zusammenhang wurde untersucht: In einer Metaanalyse (Koutsimani u. a., 2019) hing Burnout mit Depression bei r = 0,52 und mit Angst bei r = 0,46 zusammen, eine eindeutige Überlappung fand man aber nicht. Nach dem Überblick von Bianchi u. a. (2015) ist die Unterscheidung begrifflich brüchig, deshalb ist die Frage umstritten.
+**Depression.** Anhaltende gedrückte Stimmung, Verlust der Freude und Hoffnungslosigkeit sind ein anderer Bereich. Der Zusammenhang wurde untersucht: In einer Metaanalyse (Koutsimani u. a., 2019) hing Burnout mit Depression bei r = 0,52 und mit Angst bei r = 0,46 zusammen, nach Ansicht der Autor:innen gibt es aber keine eindeutige Überlappung, Burnout ist ein eigenständiges, robustes Konzept. Nach dem Überblick von Bianchi u. a. (2015) ist die Unterscheidung begrifflich brüchig, deshalb ist die Frage umstritten.
 
-**Arbeitsbezogene Erschöpfung.** Die arbeitsbezogene Subskala fragt ausdrücklich nach der Erschöpfung durch die Arbeit.
+**Arbeitsbezogene Erschöpfung.** Die arbeitsbezogene Subskala fragt ausdrücklich nach der Erschöpfung durch die Arbeit. Sie hat sieben Items, und das siebte ist umgekehrt (ob du noch Energie für Familie und Freunde hast), deshalb messen die beiden Subskalen nicht dasselbe.
+
+**Was der persönliche Wert bedeutet und was nicht.** Er zeigt, wie erschöpft du dich in letzter Zeit fühlst. Er zeigt nicht die Ursache, sagt die Zukunft nicht voraus und fällt kein Urteil über dich. Ist der persönliche Wert hoch und der arbeitsbezogene niedrig, lohnt es sich, die Belastung außerhalb der Arbeit zu suchen, und umgekehrt. Die Veränderung zwischen zwei Zeitpunkten sagt mehr als eine einzelne Zahl.
 
 **Körperliche Krankheit.** Anhaltende Müdigkeit können zahlreiche Krankheiten verursachen. Das kann ein Arzt oder eine Ärztin abklären.
 
-**Schlafmangel.** Wer regelmäßig zu wenig schläft, kann Symptome zeigen, die einem Burnout ähneln.
+**Schlafmangel.** Wer regelmäßig zu wenig schläft, kann Symptome zeigen, die einem Burnout ähneln. Kommen zur Müdigkeit gedrückte Stimmung, Interessenverlust oder Hoffnungslosigkeit hinzu, lohnt es sich, auch den PHQ-9 (phq9.total) auszufüllen und das Ergebnis mit einer Ärztin oder einem Arzt zu besprechen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -104,7 +106,7 @@ Die drei Bereiche des Durchschnitts von 0 bis 100 sind die eigene Einteilung die
 
 **Hoch (75 oder mehr).** Die Erschöpfung ist fast durchgehend da. Hier ist es gut, mit jemandem zu sprechen, auch mit deiner Hausärztin oder deinem Hausarzt, und es nicht allein zu tragen.
 
-In verschiedenen Studien liegen die Schwellen unterschiedlich: Li u. a. (2024) verwendeten einen CBI-Durchschnitt von 50 als Burnout-Indikator, und damit ergaben sich 44,2 % bei kanadischen Notfallärzt:innen. Daraus folgt nicht, dass unsere Einteilung richtig ist.
+In verschiedenen Studien liegen die Schwellen unterschiedlich: Li u. a. (2024) verwendeten einen CBI-Durchschnitt von 50 als Burnout-Indikator, und damit ergaben sich 44,2 % bei 147 kanadischen Notfallärzt:innen und Ärzt:innen in Weiterbildung. Daraus folgt nicht, dass unsere Einteilung richtig ist.
 
 ## Fallbeispiele
 
@@ -112,22 +114,22 @@ Anna, Tamás und Mari sind erfundene Figuren und zeigen drei mögliche Wege in d
 
 ### Anna, 34, Mutter von drei Kindern
 
-Anna ist in Elternzeit. Ihr Mann arbeitet viel, die Großmutter wohnt weit weg. Anna kann sich nicht ausruhen, weil immer etwas ansteht, und abends steht sie nur noch wie ein Zombie in der Küche.
+[példa] Anna ist in Elternzeit. Ihr Mann arbeitet viel, die Großmutter wohnt weit weg. Anna kann sich nicht ausruhen, weil immer etwas ansteht, und abends steht sie nur noch erschöpft in der Küche.
 
-[példa] Bei Anna kommt die Erschöpfung nicht von der Arbeit, sondern von der Fürsorge und vom Schlafmangel.
+[példa] Bei Anna kann die Erschöpfung eher von der Fürsorge und vom Schlafmangel kommen als von der Arbeit.
 
 > „Wann hattest du zuletzt eine Stunde, in der niemand etwas von dir wollte?"
 > „Ich weiß nicht. Vielleicht während der Schwangerschaft."
 > „Was würdest du dafür geben?"
 > „Dass mein Mann an zwei Abenden um sechs zu Hause wäre."
 
-Anna spricht mit ihrem Mann ab, dass er an zwei Abenden pro Woche das Zubettbringen übernimmt. Nach drei Wochen fühlt sich Anna weniger zermürbt.
+Anna spricht mit ihrem Mann ab, dass er an zwei Abenden pro Woche das Zubettbringen übernimmt. Das löst nicht alles: Die Wochenenden bleiben schwer, aber die Abende zehren sie nicht mehr gleich stark aus.
 
 [kérdés] Welche Last ist es, von der du ein Stück jemand anderem übergeben könntest?
 
 ### Tamás, 47, Geschäftsführer
 
-Tamás schläft seit Monaten kaum, und am Sonntagabend ist er schon voller Angst. Er will nicht darüber sprechen, weil er „keine Zeit hat, anzuhalten". Nachts beschleunigt sich sein Puls.
+[példa] Tamás schläft seit Monaten kaum, und am Sonntagabend ist er schon voller Angst. Er will nicht darüber sprechen, weil er „keine Zeit hat, anzuhalten". Nachts beschleunigt sich sein Puls.
 
 [példa] Bei Tamás gehen persönliche und arbeitsbezogene Erschöpfung ineinander über, und die körperlichen Zeichen deuten bereits darauf hin, dass er zum Arzt müsste.
 
@@ -142,15 +144,19 @@ Tamás geht schließlich hin. Der Arzt ordnet eine Blutabnahme an und schlägt v
 
 ### Mari, 63, Rentnerin
 
-Mari pflegt ihren Mann, der sich von einem Schlaganfall erholt. Mari klagt nicht, aber ihre Tochter bemerkt, dass sie abgenommen hat und kaum schläft. Mari sagt: „Manchmal kann ich einfach nicht mehr."
+[példa] Mari pflegt ihren Mann, der sich von einem Schlaganfall erholt. Mari klagt nicht, aber ihre Tochter bemerkt, dass sie abgenommen hat und kaum schläft. Mari sagt: „Manchmal kann ich einfach nicht mehr."
 
 [példa] Bei Mari zeigt sich die langfristige Last der Pflege, und die Worte „Ich kann nicht mehr" können sowohl Erschöpfung als auch Verzweiflung anzeigen.
 
 > „Was meinst du damit, dass du nicht mehr kannst?"
 > „Dass ich müde bin. Dass ich allen eine Last bin."
-> „Du bist keine Last. Lass uns mit der Hausärztin sprechen und Hilfe für zu Hause anfragen."
+> „Das nehme ich ernst. Hast du schon einmal daran gedacht, dass du nicht mehr leben möchtest?"
+> „Nein … ich wünschte nur, ich könnte mich ausruhen. Aber manchmal denke ich, es wäre besser, wenn ich nicht da wäre."
+> „Danke, dass du es sagst. Bleib damit bitte nicht allein: Die Telefonseelsorge 116-123 ist Tag und Nacht erreichbar, und morgen rufen wir gemeinsam die Hausärztin an. Bei akuter Gefahr wähle 112."
 
-Mari nimmt die Hilfe an. Ihre Tochter übernimmt an zwei Tagen pro Woche die Pflege.
+Mari nimmt die Hilfe schließlich an, und ihre Tochter übernimmt an zwei Tagen pro Woche die Pflege. Ein Gespräch löst nicht alles, aber Mari trägt diese Last nicht mehr allein.
+
+[magyarázat] Sagt jemand, er sei anderen eine Last oder es wäre besser, er wäre nicht da, ist es sinnvoll, direkt und ruhig nachzufragen. Das Nachfragen pflanzt die Idee nicht ein, es kann Erleichterung bringen.
 
 [kérdés] Wen könntest du um Hilfe bitten, wenn du ihm oder ihr sagen würdest, wie müde du bist?
 
@@ -175,6 +181,8 @@ Kleine Experimente, kein Pflichtprogramm. Wenn die Müdigkeit dabei stärker wir
 Notiere dreimal täglich einen Energiewert zwischen 1 und 10 und was du davor getan hast.
 
 *Pass auf:* Das Tagebuch sollte nicht zur nächsten Verpflichtung werden.
+
+[példa] Eine mögliche Routine: In der halben Stunde vor dem Schlafen gibt es keinen Bildschirm und keine To-do-Liste, der Wecker klingelt immer zur selben Zeit, und mitten am Tag gibt es fünf Minuten Sitzen ohne Handy. Das ist keine Heilung und kein Versprechen, nur ein Versuch: Nach zwei Wochen zeigt dein Tagebuch, ob sich etwas verändert hat.
 
 ### 2. Ein Ruhefenster
 
@@ -206,7 +214,7 @@ Sprich mit deiner Hausärztin oder deinem Hausarzt oder mit einer Psychologin od
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Das Kapitel stützt sich auf neun Übersichtsarbeiten und Studien. Der Ursprung des CBI: Borritz u. a. (2006). Psychometrie: Montgomery u. a. (2021), bei 928 amerikanischen Pflegekräften lag das Alpha der persönlichen Erschöpfung bei 0,91. Das Konzept von Burnout: Maslach u. a. (2001), Maslach und Leiter (2016). Folgen: Nach Salvagioni u. a. (2017) sagte Burnout unter anderem Schlafstörungen, depressive Symptome, Herzkrankheit und Fehlzeiten bei der Arbeit voraus. Zusammenhang mit Depression: Koutsimani (2019), Bianchi (2015). Übereinstimmung von Messinstrumenten: Li (2024), wo zwischen dem CBI und dem Ein-Item-Maß nach Maslach 21,1 % Abweichung bestanden.
+[kutatás] Das Kapitel stützt sich auf zehn Übersichtsarbeiten und Studien. Der Ursprung des CBI: Kristensen u. a. (2005); die Beschreibung der PUMA-Studie: Borritz u. a. (2006). Psychometrie: Montgomery u. a. (2021), bei 928 amerikanischen Pflegekräften lag das Alpha der persönlichen Erschöpfung bei 0,91. Das Konzept von Burnout: Maslach u. a. (2001), Maslach und Leiter (2016). Folgen: Nach Salvagioni u. a. (2017) sagte Burnout unter anderem Schlafstörungen, depressive Symptome, Herzkrankheit und Fehlzeiten bei der Arbeit voraus. Zusammenhang mit Depression: Koutsimani (2019), Bianchi (2015). Übereinstimmung von Messinstrumenten: Li (2024), wo das CBI und das Ein-Item-Maß nach Maslach bei 21,1 % der Befragten zu gegensätzlichen Ergebnissen führten.
 
 [magyarázat] Der größte Teil der Forschung betrifft Burnout bei der Arbeit und beschreibt Zusammenhänge auf Gruppenebene. Die persönliche Subskala berührt davon nur die Erschöpfung.
 

@@ -37,7 +37,7 @@ Warum das deine Reaktion ist, lässt sich aus den drei Antworten nicht erkennen.
 
 [modell] Der erste ist das gelernte Muster: Wenn zu Hause eine Beschwerde als Angriff aufgefasst wurde oder immer jemand schuld sein musste, kann es gefährlich wirken, Verantwortung zuzugeben. Der zweite ist die Empfindlichkeit für Scham: Wer bei einem Fehler Scham spürt, kann die Verantwortung nicht tragen und wehrt sie deshalb ab. Der dritte ist tatsächliches Unrecht: Wenn es in der Beziehung viele echte Vorwürfe gibt, ist Abwehr im Grunde Schutz. Der vierte ist Erschöpfung, denn wer müde ist, hat für den zweiten Satz kaum Geduld.
 
-[magyarázat] Nichts davon ist ein Fehler oder ein Charaktermangel. Wo es viel Kritik gibt, ist Abwehr verständlich, und innerhalb des Paarmusters tragen beide Seiten dazu bei.
+[magyarázat] Nichts davon ist ein Fehler oder ein Charaktermangel. Wo es viel Kritik gibt, ist Abwehr verständlich. Wo die Kritik gegenseitig ist, können beide zum Kreislauf beitragen; bei Demütigung oder Gewalt gilt das nicht, dort verteilt sich die Verantwortung nicht so.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -92,21 +92,21 @@ Die folgenden drei Bereiche sind die eigene Bequemlichkeitseinteilung dieser Sei
 
 **2,5–3,4.** An ruhigeren Tagen hörst du zu, müde oder angespannt kommt der Reflex jedoch hervor.
 
-**3,5–5,0.** Abwehr ist deine typische Antwort. Das ist noch keine Bewertung. Es ist denkbar, dass es in der Beziehung wirklich viele Vorwürfe gibt und die Abwehr eigentlich Schutz ist; achte darauf, wann du jemandem zuhören kannst und wann nicht.
+**3,5–5,0.** Im Moment ist das oft deine Reaktion. Das ist noch keine Bewertung. Es ist denkbar, dass es in der Beziehung wirklich viele Vorwürfe gibt und die Abwehr eigentlich Schutz ist; achte darauf, wann du jemandem zuhören kannst und wann nicht.
 
 ## Fallbeispiele
 
-Die drei Menschen unten gibt es nicht; die Geschichten von Zsolt, Petra und Kornél dienen nur der Veranschaulichung, deine kann anders verlaufen.
+Die vier Menschen unten gibt es nicht; die Geschichten von Gergő, Petra, Kornél und Dalma dienen nur der Veranschaulichung, deine kann anders verlaufen.
 
-### Zsolt, 40, Lagerleiter
+### Gergő, 40, Lagerleiter
 
-Zsolts Frau merkt an, dass er seine Schwiegermutter wieder nicht angerufen hat. Zsolt zählt sofort auf, wie viel er diese Woche gearbeitet hat.
+Gergős Frau merkt an, dass er seine Schwiegermutter wieder nicht angerufen hat. Gergő zählt sofort auf, wie viel er diese Woche gearbeitet hat.
 
 > „Du hast Mama nicht angerufen.“
 > „Ich habe die ganze Woche Überstunden gemacht, ich hatte keine Zeit.“
 > „Das habe ich nicht gefragt.“
 
-Später, ruhiger, sagt Zsolt: „Du hast recht, ich habe es vergessen. Am Wochenende rufe ich an.“
+Später, ruhiger, sagt Gergő: „Du hast recht, ich habe es vergessen. Am Wochenende rufe ich an.“
 
 [kérdés] Was wäre dein erster Satz gewesen, wenn du dich nicht verteidigt hättest?
 
@@ -134,11 +134,24 @@ Hinter der Abwehr steht hier ein Beziehungsmuster, nicht nur Kornéls Neigung. W
 
 [kérdés] Wann wird aus dem Erklären eine Bitte um Hilfe?
 
+### Dalma, 33, Buchhalterin
+
+Dalma streitet mit ihrem Partner meist per Nachricht. An einem Abend schreibt er: „Du hast auch letzte Woche nicht rechtzeitig geantwortet.“ In zehn Minuten schreibt Dalma eine lange Antwort, in der drei Punkte Fehler des anderen sind.
+
+[magyarázat] Schriftlich wird die Abwehr leicht länger, weil man die Nachricht wieder lesen kann und der Ton nicht zu sehen ist.
+
+> „Klar, ich habe nicht geantwortet, während du …“
+> (Dalma schickt es nicht ab und schreibt stattdessen:) „Du hast recht, letzte Woche war ich spät dran. Wenn es dir passt, könnten wir das heute Abend telefonisch besprechen?“
+
+[kérdés] Welche Nachricht würdest du umschreiben, bevor du sie abschickst?
+
 ## Beispiele für die Kommunikation
 
 - Statt: „Du bist auch nicht besser.“ Versuch es so: „In diesem Teil hast du recht, und ich sage dir, was ich anders machen könnte.“
 - Statt: „So war es nicht.“ Versuch es so: „Ich erinnere mich anders; hören wir uns erst gegenseitig an.“
-- Statt: „Du gibst immer mir die Schuld.“ Versuch es so: „Ich fühle mich gerade verletzt, bitte sag es langsamer.“
+- Statt: „Du gibst immer mir die Schuld.“ Versuch es so: „Ich fühle mich gerade verletzt, bitte sprich langsamer.“
+
+Abwehr kommt oft, wenn die Beschwerde scharf begann (gott.crit). Ein sanfter Start erleichtert das. Scharf: „Du hast den Müll wieder nicht runtergebracht, auf dich ist nie Verlass.“ Sanfter: „Der Eimer ist voll, und das ärgert mich. Könntest du ihn heute Abend runterbringen?“ Auch deine Antwort kann eine sanfte Reparatur sein (gott.repair): „Du hast recht, ich habe es vergessen. Ich gehe jetzt.“ Die beiden Satzpaare sind keine Zauberformeln; sie zeigen nur, dass der Ton der Beschwerde und der Antwort sich gegenseitig prägen.
 
 ## Übungen
 
@@ -178,7 +191,9 @@ Erkenne in einem Satz den Teil an, der bei dir liegt, und frag zugleich, was der
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wo Demütigung, Drohung, ständige Kontrolle oder Gewalt im Spiel sind, ist Abwehr keine schlechte Kommunikation, sondern Selbstschutz, und dann geht die Sicherheit vor. Es lohnt sich, sich an eine Fachperson oder einen vertrauten Menschen zu wenden; unter der Nummer der Telefonseelsorge Lelki Elsősegély 116-123 (Ungarn) kann man sprechen, und bei unmittelbarer Gefahr ist die 112 zu wählen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Wer an sich bemerkt, dass er oder sie jemanden verletzt, braucht ebenfalls die Hilfe einer Fachperson.
+Wo Demütigung, Drohung, ständige Kontrolle oder Gewalt im Spiel sind, ist Abwehr keine schlechte Kommunikation, sondern Selbstschutz, und dann geht die Sicherheit vor. Es lohnt sich, sich an eine Fachperson oder einen vertrauten Menschen zu wenden; unter der Nummer der Telefonseelsorge Lelki Elsősegély 116-123 (Ungarn) kann man sprechen, und bei unmittelbarer Gefahr ist die 112 zu wählen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Wer an sich bemerkt, dass er oder sie jemanden verletzt, sollte ebenfalls fachliche Hilfe in Betracht ziehen.
+
+Paartherapie kann helfen, wenn ihr beide etwas ändern wollt und es in den Streitigkeiten keine Angst gibt. Hat einer von euch Angst vor dem anderen, wird kontrolliert, gedemütigt oder verletzt, ist Paartherapie nicht der erste Schritt: Es braucht individuelle Unterstützung und einen Sicherheitsplan, und dabei können Hausärzt:innen, die Nummer 116-123 oder ein Familienhilfsdienst den Anfang machen. Steckt hinter deiner Abwehr dauerhafte Scham, eine alte Verletzung oder Angst, kann auch eine Einzeltherapie ein guter Ausgangspunkt sein.
 
 ## Literatur und Grenzen {d}
 

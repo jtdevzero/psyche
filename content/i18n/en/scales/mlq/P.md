@@ -19,13 +19,15 @@ The presence subscale contains five statements, for example "I understand my lif
 
 The MLQ was developed by Steger and colleagues, with two separate dimensions: presence and search. Naghiyaee and colleagues confirmed the two-factor structure in 301 people living with life-threatening illness, and according to the authors the questionnaire is usable there too. In the same study the two subscales were positively related to each other, so they do not have to move in opposite directions.
 
-This Hungarian text is a local translation and has not been studied in a Hungarian sample. The "high" band above 24 is a local agreement, not a validated band, and no source backs it up, so don't treat it as a norm. The scale does not show whether your life objectively has meaning, and it does not measure happiness, religiosity or success. Your answers are more about how right your own path feels to you than about what you think of the big questions.
+A Hungarian version of the MLQ was found reliable and valid in four samples (1,290 people; Martos and Konkolÿ Thege 2012); the text here is a local translation independent of that, which has not been studied separately. The "high" band above 24 is mentioned by the questionnaire page, but we could not confirm it from a source, so treat it as a local agreement, not a norm. The scale does not show whether your life objectively has meaning, and it does not measure happiness, religiosity or success. Your answers are more about how right your own path feels to you than about what you think of the big questions.
 
 ## How it works {d}
 
-[modell] The sense of meaning can be woven from three strands: your goals (where you are headed), comprehension (whether the story of your life holds together) and significance (whether what you do matters). If all three are present, the presence subscale will be high. Li and colleagues found in Chinese and Italian adolescents that presence went together with less psychological distress. If one drops out, for example you know what you want but don't see what is at stake, the value of all five items can fall as well.
+[modell] The sense of meaning can be woven from three strands: your goals (where you are headed), comprehension (whether the story of your life holds together) and significance (whether what you do matters). If all three are present, the presence subscale will be high. If one drops out, for example you know what you want but don't see what is at stake, the value of all five items can fall as well.
 
 [példa] Ágnes is a teacher and likes her work, but for a month she hasn't understood why she does it. The classes are the same as last year. When a former student thanks her for one of her old lessons, significance suddenly returns, while the goals have stayed the same.
+
+[kutatás] Li and colleagues found in Chinese (N = 270) and Italian (N = 279) adolescents that presence of meaning went together with less psychological distress, while search for meaning went together with more distress, with similar magnitude in both samples.
 
 [kutatás] According to the review by Heintzelman and King, in different samples people typically rate the meaning of their lives above the midpoint of the scale. Czekierda and colleagues, analyzing 66 studies (73,546 people in total), found a weak to moderate relationship between sense of meaning and physical health, the strongest one with subjective health indicators. According to the meta-analysis by Boreham and Schutte covering 99 samples, the sense of purpose in life is strongly and negatively related to depression, around r = −0.49, and around r = −0.36 to anxiety. This is a related but not exactly identical concept to MLQ presence.
 
@@ -37,7 +39,7 @@ Why you have just this much meaning, the questionnaire doesn't reveal. Several r
 
 [modell] One route is relationships: someone who was surrounded by reliable adults as a child and experienced that they mattered may find it easier to feel their own life is significant. Another is activity: a long-held task, vocation, role, community or faith gives purpose. A third is understanding: the events of life can be arranged into a coherent story.
 
-[kutatás] Negru-Subtirica and colleagues followed 1062 adolescents over a school year. They found that committed attachments and the presence of meaning reinforced each other, and that ruminative exploration reduced the chance of a clear sense of meaning.
+[kutatás] Negru-Subtirica and colleagues followed 1062 adolescents over a school year. They found that commitments and the presence of meaning reinforced each other, and that ruminative exploration reduced the chance of a clear sense of meaning.
 
 [kutatás] Park's theoretical review separates "meaning made" from the search for meaning, and takes the view that the quality of the meaning made may matter at least as much as its quantity.
 
@@ -79,6 +81,8 @@ The sense of meaning moves especially at transitions: a new job, moving, the bir
 
 *Blind spots of higher presence.* Meaning narrowing to one role, a rigid goal, suppressing doubt.
 
+[modell] The stage of life matters too: in young adulthood search often comes to the foreground (career, relationship, where I belong); later in life the questions of losses, changing roles, remaining relationships and looking back. Sources of meaning can shift with age, but this is not a rule, and it cannot be read off the score. In adolescents, Negru-Subtirica and colleagues found that commitment and presence of meaning reinforced each other.
+
 *Strengths of lower presence.* Openness to starting over, a critical view of the roles you were given.
 
 *Blind spots of lower presence.* A sense of helplessness, procrastination, withdrawal from relationships.
@@ -89,7 +93,12 @@ The sense of meaning moves especially at transitions: a new job, moving, the bir
 
 **Mood (phq9.total).** In a low period the sense of meaning is often fainter too, but the two are separate things, and no diagnosis follows from a feeling of meaninglessness.
 
-**Search (mlq.S).** Someone who searches a lot may still feel a lot of meaning. The two subscales are independent, so it is worth looking at them together.
+**Search (mlq.S).** Someone who searches a lot may still feel a lot of meaning. The two subscales are fairly separate dimensions, and their relationship depends on the sample (in the sample of Naghiyaee and colleagues, for example, it was positive), so it is worth looking at them together. Four arrangements are conceivable, each only an indication:
+
+- *High presence, low search:* your life makes sense, and you are not asking the question again right now.
+- *High presence, high search:* you have direction and keep exploring.
+- *Low presence, high search:* a sense of lack and active searching, common in transitions.
+- *Low presence, low search:* you do not feel meaning and are not looking for it; this can be a practical outlook on life, or a sign of exhaustion or low mood.
 
 **Happiness.** A meaningful life is not always pleasant: hard commitments can be meaningful too.
 
@@ -111,7 +120,7 @@ The bands do not rank you: they reflect how much the story of your life holds to
 
 ### Ágota, 33, health visitor
 
-Ágota loves her work, and she scored high on the MLQ presence subscale. At the same time she has been exhausted for three years. One day a mother thanks her, and Ágota bursts into tears.
+[példa] Ágota loves her work, and she scored high on the MLQ presence subscale. At the same time she has been exhausted for three years. One day a mother thanks her, and Ágota bursts into tears.
 
 Her colleague asks:
 
@@ -125,7 +134,7 @@ Her colleague asks:
 
 ### Béla, 52, entrepreneur
 
-Béla's business went bankrupt. His score is now lower than a year ago. He says: "Everything I built is lost."
+[példa] Béla's business went bankrupt. His score is now lower than a year ago. He says: "Everything I built is lost."
 
 His son asks:
 
@@ -138,7 +147,7 @@ Béla starts helping with his son's football team once a week. Half a year later
 
 ### Teréz, 71, widow
 
-Teréz says she has no reason to get up since her husband died. Her score is low, and lately she hardly eats.
+[példa] Teréz says she has no reason to get up since her husband died. Her score is low, and lately she hardly eats.
 
 Her daughter calls:
 
@@ -146,7 +155,9 @@ Her daughter calls:
 > "I didn't feel like it."
 > "I'll come over and cook."
 
-Her daughter also takes Teréz to the doctor, where besides grief low mood is discussed too. After the conversations Teréz starts going to church weekly again.
+When her daughter arrives, she asks gently: "Mom, have you ever thought that you don't want to go on living?" Teréz is silent for a long time, then says that sometimes it occurs to her what she is here for. Her daughter does not panic and does not argue. She says: "Thank you for telling me. You won't be alone with this." Together they call the family doctor; the daughter also gives her mother the 116-123 number and adds that in immediate danger she should call 112.
+
+At the doctor's, low mood is discussed besides grief. In the following weeks Teréz moves forward slowly, not in a straight line: some weeks she goes to church, some weeks she doesn't.
 
 [kérdés] Who would you tell if meaning ran out?
 

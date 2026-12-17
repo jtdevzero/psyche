@@ -17,9 +17,9 @@ title: Vermeidungsmodus
 
 ## Was die Skala misst und was nicht {d}
 
-Die fünf Aussagen der Skala werden von 1 bis 5 bewertet, das Ergebnis ist der Mittelwert. Die Aussagen drehen sich darum, angespannte Themen zu meiden, einen Streit aufzuschieben, eine offene Meinungsverschiedenheit nur schwer auszuhalten, sich zurückzuziehen und ein Problem „sich von selbst lösen" zu lassen. Umgekehrt gepolte Aussagen gibt es nicht.
+Die fünf Aussagen der Skala werden von 1 bis 5 bewertet, das Ergebnis ist der Mittelwert. Die Aussagen drehen sich darum, angespannte Themen zu meiden, einen Streit aufzuschieben, eine offene Meinungsverschiedenheit nur schwer auszuhalten, sich zurückzuziehen und ein Problem „sich von selbst lösen" zu lassen. Umgekehrt gepolte Aussagen gibt es nicht. Beispiele: „Wenn möglich, meide ich angespannte Themen“ und „Entsteht ein Konflikt, ziehe ich mich lieber aus der Situation zurück.“ Auf den beiden Achsen des Modells (Durchsetzung und Kooperation) liegt die Vermeidung unten links: Du trägst weder dein eigenes Anliegen vor noch nimmst du das des anderen auf; die Items können daher bewusste Entscheidungen ebenso sein wie Fluchten.
 
-Das TKI ist ein geschütztes kommerzielles Testverfahren im Forced-Choice-Format. Was du hier findest, ist eine eigene, kurze Likert-Liste, die keine Übereinstimmung mit dem offiziellen Test beansprucht und für die ich keine ungarische Validierung gefunden habe. Die Studien entstanden teils mit dem ursprünglichen TKI, teils mit anderen Instrumenten.
+Das TKI ist ein geschütztes kommerzielles Testverfahren im Forced-Choice-Format. Was du hier findest, ist eine eigene, kurze Likert-Liste, die nicht mit dem offiziellen TKI identisch ist und für die ich keine ungarische Validierung gefunden habe. Die Studien entstanden teils mit dem ursprünglichen TKI, teils mit anderen Instrumenten.
 
 Der Wert sagt nicht, ob du Angst hast, ob du feige bist oder was hinter deinem Rückzug steht: Es kann ruhige Einsicht sein, aber auch Angst. Der Fragebogen kann auch nicht wissen, ob dein Rückzug eine Lösung oder eine Flucht war. Er diagnostiziert keine Angststörung und ersetzt keinen Bindungsfragebogen.
 
@@ -27,11 +27,13 @@ Der Wert sagt nicht, ob du Angst hast, ob du feige bist oder was hinter deinem R
 
 Auf den beiden Achsen des Modells ist Vermeidung auf beiden niedrig: weder Durchsetzung noch Kooperation. Es heißt nicht „ich tue nichts", es kann auch eine aktive Entscheidung sein: Ich verschiebe, ich warte ab, ich steige aus.
 
-Die Abfolge sieht so aus. Auslöser: Du gerätst in ein angespanntes Thema, oder jemand schlägt einen scharfen Ton an. Gedanke: „Dafür ist jetzt keine Zeit" oder „Daraus wird nur Ärger". Gefühl: Unruhe, beim Ausstieg Erleichterung. Im Körper: Zusammenziehen, ein verkrampfter Magen, kurze Atmung, dann das Nachlassen durch die Flucht. Verhalten: Themenwechsel, Schweigen, Davonschleichen, Aufschieben des Tagesordnungspunkts. Folge: Kurzfristig lässt die Spannung nach; langfristig kehrt das Thema zurück, und die Vermeidung wird stärker.
+[modell] Der Kreislauf sieht so aus. Auslöser: Du gerätst in ein angespanntes Thema, oder jemand schlägt einen scharfen Ton an. Gedanke: „Dafür ist jetzt keine Zeit" oder „Daraus wird nur Ärger". Gefühl: Unruhe, beim Ausstieg Erleichterung. Im Körper kann es Zusammenziehen, einen verkrampften Magen, kurze Atmung und dann das Nachlassen durch die Flucht geben, das ist aber von Mensch zu Mensch verschieden. Verhalten: Themenwechsel, Schweigen, Davonschleichen, Aufschieben des Tagesordnungspunkts. Folge: Kurzfristig lässt die Spannung nach; langfristig kehrt das Thema zurück, und die Vermeidung wird stärker.
 
 [kutatás] Bruce und Kollegen fanden 2024 bei 1471 erwachsenen Amerikanern, dass die Gruppen mit höherer Konfliktvermeidung bei einem Maß für psychische Belastung höhere Werte zeigten als die mit niedrigerer, bei Männern wie Frauen. In der Gruppe mit hoher Konfliktlösung war die Belastung niedriger. Die Untersuchung war eine Querschnittsstudie und entscheidet daher nicht über die Richtung; außerdem nutzte sie andere (familiäre) Konfliktinstrumente als das TKI.
 
-[kutatás] Einer Befragung von 126 Studierenden der Gesundheitsberufe aus dem Jahr 2007 zufolge lag etwa die Hälfte der Teilnehmenden in zwei oder mehr Stilen im oberen Normbereich, am häufigsten bei Vermeidung und Anpassung; bei den nicht-pflegerischen Fächern stand die Vermeidung an erster Stelle.
+[kutatás] Einer Befragung von 126 Studierenden der Gesundheitsberufe aus dem Jahr 2007 zufolge (Sportsman und Hamilton, mit dem offiziellen TKI) lag etwas mehr als die Hälfte der Teilnehmenden in zwei oder mehr Modi über dem 75. Perzentil der Normen, typischerweise bei Vermeidung und Anpassung. Bei den Pflegestudierenden stand der Kompromiss an erster Stelle, dann die Vermeidung; in den übrigen Gesundheitsberufen war die Vermeidung am häufigsten, gefolgt von Kompromiss und Anpassung.
+
+[kutatás] Kulesa und Kolleg:innen begleiteten 2023 57 Assistenzärzt:innen der Pädiatrie im ersten Jahr (45 zum zweiten Zeitpunkt) über sechs Monate. Die Hälfte der Befragten wechselte ihren vorherrschenden Konfliktmodus, und wer wechselte, ging meist von einem Modus mit geringer Durchsetzung (Vermeidung oder Anpassung) in den anderen über. Wegen der kleinen Stichprobe ist das nur ein Hinweis.
 
 ## Woher es kommen kann {d}
 
@@ -40,8 +42,6 @@ Was bei dir dahin geführt hat, kann ein Fragebogen nicht sagen; die folgenden E
 [modell] Die erste ist der Schutz: Wer früher erlebt hat, dass Streit gefährlich war (laut, demütigend oder unberechenbar), kann Vermeidung als Sicherheitsstrategie gelernt haben. Zwingend ist das aber nicht, und es hat nicht ausschließlich familiäre Wurzeln.
 
 [magyarázat] Die zweite ist das Umfeld: An vielen Orten gilt offener Widerspruch als unhöflich, und Harmonie ist ein Wert. Die dritte ist die Einstimmung: Wer Spannung empfindlicher wahrnimmt, steigt früher aus. Die vierte ist die Machtposition: Wo du wenig Spielraum hast, kann Schweigen auch vernünftig sein.
-
-[kutatás] In einer Nachbefragung von Assistenzärzten aus dem Jahr 2023, die zu zwei Zeitpunkten gemessen wurden, wechselte die Hälfte der jungen Ärztinnen und Ärzte ihren vorherrschenden Modus, und wer wechselte, ging meist von einem Modus mit geringer Durchsetzung (Vermeidung oder Anpassung) in den anderen über. Das deutet auf die Verwandtschaft dieser beiden Modi hin, nicht auf ihre Herkunft.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -93,7 +93,7 @@ Der aufrechterhaltende Kreislauf: Vermeidung, Erleichterung, das Problem bleibt,
 
 **Vermeidend und anpassend.** Der Anpassende lässt dem anderen, was er möchte; der Vermeidende lässt das Thema fallen.
 
-**Vermeidend und auf Abkühlung wartend.** Das „jetzt nicht, morgen schon" ist bewusstes Timing, keine Vermeidung.
+**Vermeidend und auf Abkühlung wartend.** Das „jetzt nicht, morgen schon" ist bewusstes Timing, keine Vermeidung. Einige Fragen helfen beim Unterscheiden: Kann ich sagen, auf wann ich es verschiebe? Komme ich darauf zurück, auch wenn es unangenehm ist? Bleibt nach dem Aufschieben Erleichterung oder Beklemmung in mir? Lauten die meisten Antworten nein, ist es eher Vermeidung. Beim bewussten Timing bleibt das Thema offen, verschwindet aber nicht.
 
 **Vermeidend und Bindungsvermeidung.** In der Bindung ist Vermeidung der Rückzug vor Nähe (siehe ECR/Bindungsvermeidung); hier ist es der Rückzug vor dem Konflikt.
 
@@ -115,11 +115,11 @@ Kein Bereich ist eine Tugend oder ein Fehler.
 
 ## Fälle
 
-Erfundene Figuren: Zsolt, Mónika und Gyula.
+Erfundene Figuren: Dénes, Mónika und Gyula.
 
-### Zsolt, 29, Sachbearbeiter in der Logistik
+### Dénes, 29, Sachbearbeiter in der Logistik
 
-Zsolts Chef überträgt ihm seit Jahren mehr, als in seinem Vertrag steht. Zsolt sagt nichts und antwortet immer mit „okay". Eines Abends kann er nicht schlafen.
+Dénes' Chef überträgt ihm seit Jahren mehr, als in seinem Vertrag steht. Dénes sagt nichts und antwortet immer mit „okay". Eines Abends kann er nicht schlafen.
 
 [példa] Die Vermeidung hat hier einen konkreten Preis: mehr Arbeit, weniger Erholung, Groll.
 
@@ -127,31 +127,27 @@ Zsolts Chef überträgt ihm seit Jahren mehr, als in seinem Vertrag steht. Zsolt
 > „Ja, aber ich wollte nichts sagen."
 > „Was wäre, wenn du nur darum bittest, dass jemand eine Sache übernimmt?"
 
-In der folgenden Woche gibt Zsolt eine einzige Aufgabe ab, und das reicht schon.
-
-Worauf lohnt es sich zu achten? Schon eine kleine Bitte ist ein Aussprechen.
+In der folgenden Woche gibt Dénes eine einzige Aufgabe ab. Das ist ein Schritt; mit seinem Chef hat er noch nicht darüber gesprochen, wie viel er übernimmt.
 
 [kérdés] Welche Bitte hast du nicht ausgesprochen, weil du keine Unruhe stiften wolltest?
 
 ### Mónika, 44, Lehrerin
 
-Mónika bespricht die Finanzen nicht mit ihrem Mann, weil daraus jedes Mal ein lauter Streit wird. Seit Monaten beginnt das Schweigen an derselben Stelle.
+Mónika bespricht die Finanzen nicht mit ihrem Mann, weil ihr Mann dabei meist die Stimme erhebt und das Gespräch in Streit kippt. Seit Monaten beginnt das Schweigen an derselben Stelle.
 
 [példa] Hier erfüllt die Vermeidung eine Schutzfunktion: Mónika will den lauten Streit vermeiden. Das ist keine Schwäche, aber das Thema bleibt unberührt.
 
-> „Lass uns über die Rechnungen reden, aber in Ruhe."
-> „Und wenn du wieder schreist?"
-> „Dann bitte ich um eine Pause."
+> Mónika: „Lass uns über die Rechnungen reden, aber in Ruhe."
+> Ihr Mann: „Gut, aber wenn ich laut werde, sag es mir."
+> Mónika: „Dann bitte ich um eine Pause."
 
-Sie vereinbaren, dass jeder von ihnen eine Pause von zehn Minuten verlangen kann.
-
-Worauf lohnt es sich zu achten? Ein vorher abgesprochener Rückzug ist keine Flucht mehr.
+Sie vereinbaren, dass jeder von ihnen eine Pause von zehn Minuten verlangen kann. Das funktioniert, wenn das Lautwerden selten und nicht bedrohlich ist. Schreit der Mann regelmäßig, demütigt oder droht er, ist das keine Frage der Kommunikation mehr, sondern der Sicherheit: Dann reicht eine Pause nicht, und der erste Schritt ist, Hilfe zu suchen (siehe letzter Abschnitt).
 
 [kérdés] Was würde dieses Gespräch für dich weniger bedrohlich machen?
 
 ### Gyula, 67, Rentner
 
-Gyula meint, die Ursache des Konflikts sei die „freudlose" Welt, er wolle nicht mehr streiten. Sein Sohn besucht ihn selten, und Gyula fragt nicht, warum.
+Gyula meint, heutzutage seien alle gereizt, und er wolle nicht mehr streiten. Sein Sohn besucht ihn selten, und Gyula fragt nicht, warum.
 
 [példa] Wo die unausgesprochene Frage sein sollte, ist Distanz. Möglicherweise ist der Sohn gar nicht böse.
 
@@ -160,13 +156,9 @@ Gyula meint, die Ursache des Konflikts sei die „freudlose" Welt, er wolle nich
 > „Wirklich?"
 > „Du fehlst mir."
 
-Gyula konnte das aussprechen.
-
-Worauf lohnt es sich zu achten? Hinter dem Schweigen kann auch eine Sehnsucht wohnen.
+Gyula konnte das aussprechen, auch wenn die Antwort seines Sohnes nicht alles klärte.
 
 [kérdés] Wem würdest du sagen, was dir fehlt?
-
-**Was zeigen die drei Geschichten zusammen?** Zsolt sprach eine kleine Bitte aus, Mónika regelte den Rückzug, Gyula benannte seine Sehnsucht. Alle drei waren kleine Schritte.
 
 ## Beispiele für die Kommunikation
 
@@ -215,10 +207,10 @@ Bemerke, wo sich der Fluchtimpuls meldet, und atme dreimal langsam, bevor du han
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die Vermeidung deine Arbeit oder wichtige Beziehungen beeinträchtigt, wenn dich anhaltende Angst oder gedrückte Stimmung begleiten oder wenn der Streit Kränkung oder Drohung bedeutet, können Psychologen oder Psychotherapeuten helfen. Bei Gedanken, dir etwas anzutun, bekommst du unter der Telefonnummer 116-123 (Ungarn) ein offenes Ohr, bei unmittelbarer Gefahr kannst du die 112 anrufen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Wenn du Misshandlung erlebst, ist Rückzug kein Fehler: Hol dir Schutz.
+Wenn die Vermeidung deine Arbeit oder wichtige Beziehungen beeinträchtigt, wenn dich anhaltende Angst oder gedrückte Stimmung begleiten oder wenn der Streit Kränkung oder Drohung bedeutet, können Psychologen oder Psychotherapeuten helfen. Bei Gedanken, dir etwas anzutun, bekommst du unter der Telefonnummer 116-123 (Ungarn) ein offenes Ohr, bei unmittelbarer Gefahr kannst du die 112 anrufen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Wenn du Misshandlung erlebst, ist Rückzug kein Fehler: Hol dir Schutz. Rückzug ist Selbstschutz, wenn du fürchtest, dass der Streit in Gewalt, Demütigung oder Bestrafung umschlägt. Auf eine erzwingende oder kontrollierende Beziehung kann hindeuten, wenn die andere Person überwacht, mit wem du sprichst und wofür du Geld ausgibst, dich für Streit mit Demütigung bestraft, dir droht oder du den Frieden nur wahrst, indem du alles tust, was sie sagt. Dann ist die Aufgabe nicht, besser zu kommunizieren. Sprich mit einer vertrauten Person, und bei unmittelbarer Gefahr wähle die 112; unter 116-123 kannst du dir auch Rat holen.
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Grundlagen: Bruce 2024 (Konfliktvermeidung und Belastung), Sportsman 2007 (Studierende), Labrague 2018 (Pflegende; Vermeidung und Wettbewerb waren am seltensten), Ogunyemi 2010 (der negative Zusammenhang der Vermeidung mit der Bewertung von Kommunikation und Professionalität durch die Fakultät) und Kulesa 2023 (Stilwechsel). Daten auf Gruppenebene, nicht aus Ungarn.
+[kutatás] Grundlagen: Bruce 2024 (Konfliktvermeidung und Belastung), Sportsman 2007 (Studierende), Labrague 2018 (Pflegende; Vermeidung und Wettbewerb waren am seltensten, was von den Ergebnissen bei Studierenden, Sportsman 2007, abweicht: andere Gruppen und Instrumente), Ogunyemi 2010 (der negative Zusammenhang der Vermeidung mit der Bewertung von Kommunikation und Professionalität durch die Fakultät) und Kulesa 2023 (Stilwechsel). Daten auf Gruppenebene, nicht aus Ungarn.
 
 Der enge Rahmen: eine kurze, hier erstellte, nicht validierte Liste; keine Diagnose, kein Typ; keine Fachperson hat sie durchgesehen; eine Übereinstimmung mit dem offiziellen Test behaupten wir nicht.
