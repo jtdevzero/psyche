@@ -9,6 +9,7 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Változás:** új `dissociation` krízisfajta: DES-II tételátlag (0–100) ≥ 30 esetén ugyanaz a nem kikapcsolható blokk jelenik meg, mint a többi fajtánál, minden nézetben (eredmény, részeredmény teljes piszkozatnál, Eredményeim, Összehasonlítás, idősor, profilkártya, riport, terapeutamód). Szöveg: nyugodt hangú, 116-123 és 112, szakember felkeresése, „nem diagnózis”, „a magyar fordítás nem validált”, módszerleírás nélkül; hu/en/de. Hiányos piszkozatnál nem jelez.
 - **Nem változott:** a DES-II pontozása, a pontozási verzió, a mentésformátum.
 - **Tesztek:** `tests/crisis-test.mjs` (határ: 29,9 nem, 30 igen), `tests/crisis-matrix-test.mjs` (8 feltétel × 8 felület, 3 nyelv, 967 ellenőrzés; DES-II 30 és 100 jelez, 29,6 és 0 nem), `tests/browser-crisis-views-test.mjs` (DES-II 31 → blokk az Eredményeim és Összehasonlítás nézeten, 29 → nincs).
+
 ## 10.64 – Jelszó Unicode-normalizálása (NFC) (2026-12-16)
 
 **Titkosítást érint, visszafelé kompatibilis.** A `docs/AUDIT-BIZTONSAG.md` B1 pontja (K): az NFC és NFD alakú ékezetes jelszó eltérő kulcsot adott (a `árvíztűrő-tükörfúrógép` jelszó 22, illetve 31 UTF-16 egység, az NFD-vel a visszafejtés `OperationError`-ral bukott).
