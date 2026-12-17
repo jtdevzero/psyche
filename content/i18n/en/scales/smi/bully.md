@@ -25,7 +25,7 @@ It is also important that self-report can be especially distorted in this area: 
 
 ## How it works {d}
 
-To an outside observer the functioning of the Bully and Attack mode often looks sudden, but from the inside it is a sequence of steps that is easy to follow. First comes the triggering situation: criticism, contradiction, a moment felt as humiliation, loss of control, or the suspicion that the other wants to cheat you. The inner interpretation is lightning-fast: "This is an attack." "If I give in now, it's over." "I have to make the first move." The feeling seems like anger or rage, but under it there is often fear, shame or helplessness. In the body it may show as tension, a racing heart, raised shoulders, narrower vision. The action: raising your voice, mockery, threat, a sharp personal remark, silencing the other or taking control of the situation.
+[modell] To an outside observer the functioning of the Bully and Attack mode often looks sudden, but from the inside it can be a sequence of steps that is easy to follow. First comes the triggering situation: criticism, contradiction, a moment felt as humiliation, loss of control, or the suspicion that the other wants to cheat you. The inner interpretation is lightning-fast: "This is an attack." "If I give in now, it's over." "I have to make the first move." The feeling seems like anger or rage, but under it there is often fear, shame or helplessness. In the body it may show as tension, a racing heart, raised shoulders, narrower vision. The action: raising your voice, mockery, threat, a sharp personal remark, silencing the other or taking control of the situation.
 
 The consequence is twofold. In the short run the tension drops, the other backs down, and it seems as if you win: this reinforces the mode. In the longer run the relationship deteriorates, the other doesn't tell you the truth because they are afraid, and as a result you develop the feeling that nobody is honest with you. This feeds the original suspicion, and the cycle goes on.
 
@@ -36,6 +36,8 @@ The consequence is twofold. In the short run the tension drops, the other backs 
 [kutatás] The 2007 meta-analysis by Polman and colleagues examined 51 studies (17,965 children and adolescents) and found a significant association between reactive and proactive aggression, but one that varied greatly from study to study. The questionnaires that separated the two by observation and by form–function were best at telling them apart.
 
 [magyarázat] Attacking behaviour is thus either defensive, arising from impulse (reactive), or instrumental, goal-driven (proactive), and the two may mix. In practice you can translate this for yourself like this: is there more fear or more gain behind your attack?
+
+[kutatás] The 2024 meta-analysis by Xu and colleagues (118 studies) found that hostile attribution bias, the tendency to read another person's neutral behaviour as hostile, was positively associated with aggression (ρ = 0.30), more strongly with reactive than with proactive aggression; insecure parent–child attachment was also associated with greater aggression. These are associations, not causes, and they are not about you.
 
 ## Where it may come from {d}
 
@@ -99,15 +101,13 @@ Typical triggers: public criticism, having your competence questioned, being exc
 
 **Relationship.** The attacking pattern does the most damage here. The partner doesn't contradict, doesn't share feelings, and slowly goes quiet, while you see it as keeping the peace. If the other person is afraid of you, that endangers the safety of the relationship. If threats, intimidation or any physical force are used, immediate outside help is needed, not practice at home.
 
-**Family.** A parenting style gives the child a model, and if the child is afraid, they learn to lie, to keep silent or to attack in the same way. This role can also develop among siblings.
+**Family and parenting.** A parenting style gives the child a model, and if the child is afraid, they may learn to lie, to keep silent or to attack in the same way. This role can also develop among siblings. If the Bully and Attack mode appears as a parenting style, the child's safety may be endangered; in that case parent counselling or psychological help is an important step.
 
 **Work.** At work, dominance may seem effective in the short run, but in the longer run the team goes silent, mistakes are hidden, and good people leave. A leadership role amplifies this, because feedback from subordinates becomes distorted.
 
 **Friendship.** Real friendship stands on reciprocity. Someone who always wins is left with few friends, or with people who accommodate them.
 
 **Public life and the internet.** In the online space intimidation may seem easy, anonymous and without consequences. This too can be regarded as one of the arenas of the mode.
-
-**Parenting.** If the Bully and Attack mode appears as a parenting style, the child's safety may be endangered. In that case parent counselling or psychological help is an important step.
 
 ## Strengths and blind spots
 
@@ -126,6 +126,8 @@ Typical triggers: public criticism, having your competence questioned, being exc
 **Reactive and proactive aggression.** Reactive aggression is defensive, driven by impulse, proactive aggression is instrumental, planned in advance. The Bully and Attack mode may appear in both. The questionnaire does not tell them apart.
 
 **Violent relationship pattern.** If threat or force is repeated, the other person has to be afraid, or physical abuse takes place, then it is no longer a mode but a situation that affects safety. In that case immediate professional and official help is needed.
+
+**Anger and a controlling relationship.** An occasional or rare shouting after which you can both return to the conversation is different from an asymmetry of power in which one person is afraid of the other. Signal questions: Is the other afraid to say what they think? Do they change their decisions because they fear your reaction? Do you check whom they meet or what they spend, or cut them off from friends? Do you threaten that they will be left or harmed? If the answer to any of these is yes, this is not only about anger management, and professional help is needed, putting the other person's safety first.
 
 ## Low, medium and high score {d}
 
@@ -256,7 +258,9 @@ When you feel attacked, write down three possible explanations that are not ill 
 
 It is worth asking for a professional's help if those around you are afraid of you, if after shouting or threats regret regularly remains, if your relationships have deteriorated, if your anger is already at the edge of physical force, or if afterwards unbearable shame, heaviness or a self-harming thought comes. This doesn't mean that you are a dangerous person: it means that the pattern is learned, and therefore can be changed. You can start with a family doctor, a psychologist or an anger management group. If you are endangering someone's physical safety right now, or you fear that you will, call 112.
 
-If, however, you are the one being treated this way: pay attention first to your own safety. You didn't cause it, and you don't have to get out of it alone. You can talk on the 116-123 (Hungary) crisis line (free, around the clock), and in case of immediate danger 112 can be called. If you are outside Hungary, call your local emergency number (112 in the EU).
+If, however, you are the one being treated this way: pay attention first to your own safety. You didn't cause it, and you don't have to get out of it alone. You can talk on the 116-123 (Hungary) crisis line (free, around the clock); as a victim of relationship violence you can also call the free Victim Support Line (116-006, Hungary), and women and children the helpline of the NANE Association (06 80 505 101, Hungary; hours may vary). If you are a child or young person experiencing this, the Kék Vonal child and youth line is 116-111 (Hungary). In case of immediate danger 112 can be called. If you are outside Hungary, call your local emergency number (112 in the EU).
+
+If you are the one who behaves this way and want to change, your family doctor, a psychologist or the local family support service can point you in the right direction; it is worth asking where an anger or aggression management group or individual therapy is available nearby.
 
 ## References and limitations {d}
 

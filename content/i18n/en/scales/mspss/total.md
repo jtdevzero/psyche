@@ -21,9 +21,11 @@ The total mean gives the general level of perceived support. It sums up three se
 
 [kutatás] There are two main explanations for the beneficial effect of support: the main effect (support is generally good for you) and the stress-buffering theory (it protects mainly under heavy strain, see Cohen and Wills, 1985). A meta-analysis on children and adolescents supported the main effect and found the buffering effect mainly among chronically ill young people (Rueger and colleagues, 2016).
 
-[modell] In a large meta-analysis, people richer in relationships had a one-and-a-half times higher chance of survival (Holt-Lunstad, 2010), but this refers to broader measures of social embeddedness, not to the MSPSS.
+[kutatás] In a large meta-analysis (148 studies, 308,849 participants), people with stronger social relationships had a one-and-a-half times higher chance of survival (OR = 1.50; Holt-Lunstad et al., 2010), but this refers to broader measures of social embeddedness, not to the MSPSS.
 
 [magyarázat] The total mean shows what you expect; it does not show whether you are able to accept the help that is offered.
+
+[modell] Perceived and received support can differ: the former is trust in the availability of help, the latter is what you actually get, and the two do not always go together. Someone who counts on others a lot but rarely asks them may feel a lack even though the network is there; someone who receives a lot but does not feel it is secure may feel the same. Asking for help also differs by culture: in some places support within the family is natural, elsewhere asking carries the fear of becoming a burden, and the questionnaire does not ask about this.
 
 ## Where it can come from {d}
 
@@ -56,6 +58,8 @@ With a high total mean, support is a resource. The blind spot is that a high num
 ## Distinctions
 
 **Support and loneliness.** The UCLA-3 asks about the lack of company; the MSPSS asks about the sense that help is available. **Perceived and received support.** The two can differ, because they have different backgrounds. **Support and need satisfaction.** The relatedness scale of the BPNSFS asks how much belonging you experience.
+
+**The three subscales separately.** Besides the total mean it is worth looking at the means of the significant other (mspss.SO), family (mspss.FA) and friends (mspss.FR). A few examples, not rules: if the significant other is low and family and friends are high, the closest, confiding relationship may be missing while the wider network lives. If family is low and friends are high, support may come from chosen relationships. If friends are low but significant other and family are high, your support rests on few people and may be fragile. The subscales have three items each, so even a single answer moves them noticeably.
 
 ## Low, medium and high score {d}
 

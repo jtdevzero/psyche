@@ -23,7 +23,7 @@ Die Idee stammt aus dem Buch von Chapman und Thomas, aber diese Fassung ist ein 
 
 ## Wie es funktioniert {d}
 
-Die Logik der Reue-Sprache ist zeitbasiert. Gehörte die Kränkung zu einem wiederkehrenden Muster, reicht ein ausgesprochenes „Es tut mir leid“ nicht aus: Die gekränkte Person beobachtet in den folgenden Wochen, was geschieht. Viele benennen dieses Beobachten gar nicht, sie merken nur, dass das Vertrauen langsam zurückkehrt oder ausbleibt.
+[modell] Die Logik der Reue-Sprache kann zeitbasiert sein. Gehörte die Kränkung zu einem wiederkehrenden Muster, reicht ein ausgesprochenes „Es tut mir leid“ nicht aus: Die gekränkte Person beobachtet in den folgenden Wochen, was geschieht. Viele benennen dieses Beobachten gar nicht, sie merken nur, dass das Vertrauen langsam zurückkehrt oder ausbleibt.
 
 Der Kreislauf, den man sich im Zusammenhang mit dem Modell vorstellen kann: Kränkung, Entschuldigung, Hoffnung, dann entweder Wiederholung oder Veränderung. Kommt die Wiederholung, trifft die nächste Entschuldigung schon auf Misstrauen, und es muss mehr dafür getan werden. Kommt die Veränderung, wird die Zeit selbst zum Beweis. Wer diese Sprache spricht, möchte oft einen konkreten Plan hören („Was mache ich anders?“) und tut sich schwer damit, ein allgemeines Versprechen anzunehmen.
 

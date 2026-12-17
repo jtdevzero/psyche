@@ -22,9 +22,9 @@ updated: 2026-12-16
 
 ## Mit mér a skála, és mit nem {d}
 
-Netemeyer és mtsai (1996) két külön skálát fejlesztettek ki: az egyik a munka → család, a másik a család → munka irányú konfliktust méri. Az itt szereplő öt állítás az elsőhöz tartozik. Az angol tételszöveget két nyílt hozzáférésű közlemény táblázatából vetettem össze (Min és mtsai, 2025; Cataldo és mtsai, 2025).
+Netemeyer és mtsai (1996) két külön skálát fejlesztettek ki: az egyik a munka → család, a másik a család → munka irányú konfliktust méri. Az itt szereplő öt állítás az elsőhöz tartozik. Az angol tételszöveget két nyílt hozzáférésű közlemény táblázatából vetettük össze (Min és mtsai, 2025; Cataldo és mtsai, 2025).
 
-A skála az ütközést mérő számot ad, a munka vagy a család értékéről nem mond semmit, és az okot sem mutatja: lehet hosszú munkaidő, kiszámíthatatlan beosztás, nehéz otthoni helyzet vagy egyszerűen nagy terhelés. Ez az eszköz más, mint a Carlson-féle konfliktusskála, amelynek publikált magyar validációja van (Ádám és Konkoly Thege, 2017); erre a tíz tételre magyar validálást nem találtam. Ellenőrizhető sávhatár az alapcikkből nem állt rendelkezésre.
+A skála az ütközést mérő számot ad, a munka vagy a család értékéről nem mond semmit, és az okot sem mutatja: lehet hosszú munkaidő, kiszámíthatatlan beosztás, nehéz otthoni helyzet vagy egyszerűen nagy terhelés. Ez az eszköz más, mint a Carlson-féle konfliktusskála, amelynek publikált magyar validációja van (Ádám és Konkoly Thege, 2017); erre a tíz tételre magyar validálás nem ismert. Ellenőrizhető sávhatár az alapcikkből nem állt rendelkezésre.
 
 ## Hogyan működik {d}
 
@@ -34,11 +34,17 @@ A skála az ütközést mérő számot ad, a munka vagy a család értékéről 
 
 [modell] Egy egyszerű elképzelés szerint a munka és az otthon ugyanabból az idő- és energiakeretből táplálkozik: ami az egyiknél elfogy, a másiknál hiányzik. Aki munka közben feszült, a feszültséget haza is viheti.
 
+[magyarázat] A munka felől érkező konfliktus lehet időbeli ütközés, hazahozott feszültség vagy az otthoni tervek átszervezése; az öt tétel ezek közül többet is érint, ezért két ember azonos átlaga mögött eltérő helyzet állhat: az egyiknél a hosszú műszak, a másiknál a hazavitt gond. Ez a felosztás szemléltető, nem mért alskála.
+
+[kérdés] Melyik a te esetedben a jellemzőbb: az, hogy nincs elég időd otthonra, vagy az, hogy a fejedben még a munka van?
+
 ## Honnan alakulhat ki {d}
 
 [kutatás] Egy áttekintés szerint a munka → család konfliktus következményeit három csoportba lehet sorolni: munkával, nem munkával és stresszel összefüggő kimenetek (Allen és mtsai, 2000). Az előzményeket külön metaanalitikus áttekintések foglalták össze (Michel és mtsai, 2011; Byron, 2005).
 
 [modell] Az egyik útvonal a munka szerkezete: hosszú és kiszámíthatatlan munkaidő, folyamatos elérhetőség, nehezen megszakítható feladatok. A másik útvonal a határok hiánya: ha a munka otthon is jelen van, az otthoni idő sosem teljesen szabad. A harmadik a belső mérce: aki úgy érzi, hogy a munkában mindig többet kell nyújtania, annak az otthoni idejét bűntudat színezi.
+
+[modell] A negyedik útvonal a családi oldal: a háztartási és a gondozási teher megoszlása, kisgyerek vagy idős hozzátartozó ellátása, egyedülálló szülőség, vagy az, hogy távmunkában a munka és az otthon ugyanabban a térben zajlik. A kutatások egy része a nők és a férfiak terheltsége között is talált eltérést, de ez kultúrától és munkától függ, egy átlag nem mond semmit arról, nálad hogyan alakul.
 
 [magyarázat] Ezek lehetséges magyarázatok. Hogy rád melyik érvényes, a saját helyzetedből derülhet ki.
 
@@ -59,19 +65,15 @@ Határidő előtti hetek, váratlan munkahelyi kérések, home office, késő es
 
 ## Életterületek
 
-**Párkapcsolat:** a kimaradt közös idő és a türelmetlenség feszültséget kelt. **Gyerekek:** a rendszeresen elmaradó esti vagy hétvégi közös programok hiányérzetet okoznak. **Egészség:** kevesebb alvás és mozgás, több feszültség. **Munka:** az elfáradás minőségromláshoz vezethet.
+**Párkapcsolat:** a kimaradt közös idő és a türelmetlenség feszültséget kelt. **Gyerekek:** a rendszeresen elmaradó esti vagy hétvégi közös programok hiányérzetet okoznak. **Egészség:** előfordulhat kevesebb alvás és mozgás, több feszültség. **Munka:** az elfáradás minőségromláshoz vezethet.
 
 ## Erősségek és vakfoltok
 
-Alacsony pontszámnál a munka és az otthon viszonylag jól elhatárolt, ami védőfaktor. A vakfolt, hogy a kis pontszám mögött lehet túlzott elhatárolás is, vagy hogy a konfliktus a másik irányból jön. Magasabb pontszámnál erősség lehet a nagy elkötelezettség; a vakfolt a kimerülés és a kapcsolatok elhanyagolása.
-
-[magyarázat] A munka felől érkező konfliktus fajtái közé tartozik az időbeli ütközés, a hazahozott feszültség és az, hogy a munkahelyi kötelezettségek miatt át kell szervezni az otthoni terveket. A tételek ezek közül többet is érintenek, ezért két ember azonos átlaga mögött eltérő helyzet állhat: az egyiknél a hosszú műszak, a másiknál a hazavitt gond.
-
-[kérdés] Melyik a te esetedben a jellemzőbb: az, hogy nincs elég időd otthonra, vagy az, hogy a fejedben még a munka van?
+Alacsony pontszámnál a munka és az otthon viszonylag jól elhatárolt, ami védőfaktor lehet. A vakfolt, hogy a kis pontszám mögött lehet túlzott elhatárolás is, vagy hogy a konfliktus a másik irányból jön. Magasabb pontszámnál erősség lehet a nagy elkötelezettség; a vakfolt a kimerülés és a kapcsolatok elhanyagolása.
 
 ## Megkülönböztetés
 
-**Munka → család és család → munka.** Az irányok külön számítanak: az egyik lehet magas, a másik alacsony. **Konfliktus és kiégés.** A CBI munkához kötött alskálája a kimerültséget méri, a WIF az ütközést; egymás okai és következményei is lehetnek. **Konfliktus és munkahelyi bevonódás.** Magas bevonódás mellett is lehet nagy konfliktus, ha a munka sok időt és figyelmet visz el.
+**Munka → család és család → munka (wfc.FIW).** Az irányok külön számítanak: az egyik lehet magas, a másik alacsony, és a kettő együtt érthető meg: ha a családi gondok szivárognak a munkába, az a másik irány. **Konfliktus és kiégés.** A CBI munkához kötött alskálája a kimerültséget méri, a WIF az ütközést; egymás okai és következményei is lehetnek. **Konfliktus és munkahelyi bevonódás.** Magas bevonódás mellett is lehet nagy konfliktus, ha a munka sok időt és figyelmet visz el.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -81,7 +83,7 @@ Az alábbi leírások az 1–7 tartomány harmadaihoz kötődnek, és az alkalma
 
 ## Esetek
 
-Bálint, Edit és Kriszta kitalált szereplők; különböző munkahelyi és családi helyzetben vannak.
+Bálint, Edit, Kriszta és Lilla kitalált szereplők; különböző munkahelyi és családi helyzetben vannak.
 
 ### Bálint, 36 éves, projektmenedzser
 
@@ -110,6 +112,15 @@ Kriszta átlaga 3,0. A munkaidejét maga állítja be, de a családja szerint gy
 
 [kérdés] Melyik munkahelyi feladatot tudnád átadni vagy elhalasztani egy este kedvéért?
 
+### Lilla, 34 éves, részmunkaidős könyvelő (a másik irányra utaló eset)
+
+Lilla munka → család átlaga alacsony, 2,4, mégis kimerült: beteg édesanyját gondozza, és gyakran a munka közben kell elintéznie a vizitet, a gyógyszereket.
+
+> „A munka rendben van, csak mindig máshol jár a fejem.”
+> „Lehet, hogy ez nem a munka akadályozza az otthont, hanem fordítva.”
+
+[példa] Lilla helyzetét inkább a család → munka irány (wfc.FIW) írná le; a WIF önmagában félrevezető lehetne.
+
 ## Kommunikációs példák
 
 - Vezetőnek: „Este hat után szeretném, hogy ne érkezzenek sürgős kérések, kivéve ha tényleg szükséges.”
@@ -134,14 +145,14 @@ Ha egy gyakorlat inkább a bűntudatot erősíti benned, hagyd abba, és beszél
 
 ### 4. Átvezető rituálé
 
-*Mire jó:* a munka és az otthon közti átmenet. *Mennyi:* tíz perc. Találj ki egy kis szokást hazaérkezés után, például egy séta vagy egy zuhany, ami jelzi, hogy vége a munkanapnak.
+*Cél:* a munka és az otthon közti átmenet. *Időigény:* tíz perc. Találj ki egy kis szokást hazaérkezés után, például egy séta vagy egy zuhany, ami jelzi, hogy vége a munkanapnak.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a munka miatti tartós feszültség kimerültséget, alvászavart, szorongást vagy lehangoltságot okoz, és a pihenés sem segít, fordulj háziorvoshoz vagy pszichológushoz. Ha úgy érzed, nincs kiút, vagy az élet értelmét kérdőjelezed meg, ne maradj egyedül. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t.
+Ha a munka miatti tartós feszültség kimerültséget, alvászavart, szorongást vagy lehangoltságot okoz, és a pihenés sem segít, fordulj háziorvoshoz vagy pszichológushoz. Ha a megoldás nem személyes, hanem szervezeti (rendszeres túlóra, ki nem adott pihenőidő, folyamatos rendelkezésre állás vagy készenlét), érdemes a munkaidő és a pihenőidő szabályairól tájékozódni: ezeket a Munka törvénykönyve (2012. évi I. törvény) rendezi, a részletekről pedig a munkavállalói érdekképviselet vagy egy munkajogász tud pontos választ adni, a konkrét szabályt mindig az aktuális szövegben nézd meg. Ha úgy érzed, nincs kiút, vagy az élet értelmét kérdőjelezed meg, ne maradj egyedül. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A skála alapcikke Netemeyer és mtsai (1996). A következményeket Allen és mtsai (2000) tekintették át, a területek szerinti mintázatot Amstad és mtsai (2011), a feszültséggel való kölcsönös kapcsolatot Nohe és mtsai (2015) elemezték. Az előzményekről Michel és mtsai (2011) és Byron (2005) metaanalízise szól, a két terület közti átjárásról Ford és mtsai (2007). A Carlson-féle skála magyar validálása: Ádám és Konkoly Thege (2017). A tételek angol szövegét Min és mtsai (2025) és Cataldo és mtsai (2025), a hétfokozatú válaszskálát Coşkuner Aktaş és mtsai (2026) közleménye alapján egyeztettem.
+[kutatás] A skála alapcikke Netemeyer és mtsai (1996). A következményeket Allen és mtsai (2000) tekintették át, a területek szerinti mintázatot Amstad és mtsai (2011), a feszültséggel való kölcsönös kapcsolatot Nohe és mtsai (2015) elemezték. Az előzményekről Michel és mtsai (2011) és Byron (2005) metaanalízise szól, a két terület közti átjárásról Ford és mtsai (2007). A Carlson-féle skála magyar validálása: Ádám és Konkoly Thege (2017). A tételek angol szövegét Min és mtsai (2025) és Cataldo és mtsai (2025), a hétfokozatú válaszskálát Coşkuner Aktaş és mtsai (2026) közleménye alapján egyeztettük.
 
-Nem tudtam ellenőrizni a magyar fordítást, az alapcikk teljes szövegét és az eredeti válaszfokozat-feliratokat. Az eredmény leíró jellegű, nem diagnózis.
+Nem ellenőriztük a magyar fordítást, az alapcikk teljes szövegét és az eredeti válaszfokozat-feliratokat. Az eredmény leíró jellegű, nem diagnózis.

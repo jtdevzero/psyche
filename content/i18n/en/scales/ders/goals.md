@@ -45,7 +45,7 @@ The origin of the difficulty cannot be told from three items. Several routes com
 
 [magyarázat] Soberly, all that can be said is that attention and emotion are connected, but "depletion" as a mechanism is uncertain. From a disadvantaged past, or even from childhood events, it does not follow that this is so for you. You may know nothing about the early years, and the present period may be to blame.
 
-According to the 2026 meta-analysis by Sloan, built on 188 studies, difficulties in emotion regulation exceed those of healthy controls in many psychological groups. From this one can think that attention disturbance in an upset state can appear against many backgrounds; the questionnaire, however, does not separate the causes.
+[kutatás] According to the 2026 meta-analysis by Sloan and colleagues, built on 188 studies, difficulties in emotion regulation exceed those of healthy controls in many psychological groups. From this one can think that attention disturbance in an upset state can appear against many backgrounds; the questionnaire, however, does not separate the causes.
 
 ## Unmet needs and inner conflict
 
@@ -112,6 +112,8 @@ The most common maintaining cycle: upset, attention narrows, the work doesn't pr
 **Impulse control.** This is a question of the control of behavior (see Difficulty with impulse control). Someone can control their actions well and at the same time be unable to concentrate, and the other way around.
 
 **Anxiety.** Anxiety can direct attention to the threat (Eysenck and colleagues). The DERS does not separate whether the difficulty stems from anxiety, anger or grief.
+
+**The other DERS subscales.** The Goals subscale is about work and attention. Lack of acceptance (ders.nonacc) is about how you relate to your own feelings, lack of strategies (ders.strat) about whether you believe there is anything to do when you are upset, and impulse control (ders.impulse) about your actions. Perhaps only this one area is high and the others are not: then work is where being upset shows most, not necessarily that all of your emotion regulation is difficult. The full picture is in the ders.total chapter.
 
 **Striving for perfection.** Excessive expectation often spreads tension to the work. The Goals subscale does not measure expectations.
 

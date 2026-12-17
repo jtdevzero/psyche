@@ -25,7 +25,7 @@ Wichtig ist auch, dass die Selbstauskunft in diesem Bereich besonders verzerrt s
 
 ## Wie es funktioniert {d}
 
-Die Funktionsweise des Angreifer-Modus wirkt auf einen Außenstehenden oft plötzlich, von innen ist sie jedoch eine gut nachvollziehbare Schrittfolge. Zuerst kommt die auslösende Situation: Kritik, Widerspruch, ein als Demütigung empfundener Moment, Kontrollverlust oder der Verdacht, dass der andere dich übers Ohr hauen will. Die innere Deutung ist dann blitzschnell: „Das ist ein Angriff.“ „Wenn ich jetzt nachgebe, ist es vorbei.“ „Ich muss zuerst handeln.“ Das Gefühl erscheint als Zorn oder Erregung, darunter liegen jedoch oft Angst, Scham oder Ohnmacht. Im Körper können Anspannung, schneller Herzschlag, hochgezogene Schultern und ein engeres Sehfeld darauf hinweisen. Die Handlung: die Stimme heben, Spott, Drohung, eine scharfe persönliche Bemerkung, den anderen zum Schweigen bringen oder die Kontrolle über die Situation an sich reißen.
+[modell] Die Funktionsweise des Angreifer-Modus wirkt auf einen Außenstehenden oft plötzlich, von innen kann sie jedoch eine gut nachvollziehbare Schrittfolge sein. Zuerst kommt die auslösende Situation: Kritik, Widerspruch, ein als Demütigung empfundener Moment, Kontrollverlust oder der Verdacht, dass der andere dich übers Ohr hauen will. Die innere Deutung ist dann blitzschnell: „Das ist ein Angriff.“ „Wenn ich jetzt nachgebe, ist es vorbei.“ „Ich muss zuerst handeln.“ Das Gefühl erscheint als Zorn oder Erregung, darunter liegen jedoch oft Angst, Scham oder Ohnmacht. Im Körper können Anspannung, schneller Herzschlag, hochgezogene Schultern und ein engeres Sehfeld darauf hinweisen. Die Handlung: die Stimme heben, Spott, Drohung, eine scharfe persönliche Bemerkung, den anderen zum Schweigen bringen oder die Kontrolle über die Situation an sich reißen.
 
 Die Folge ist doppelt. Kurzfristig sinkt die Anspannung, der andere weicht zurück, und es scheint, als würdest du gewinnen: Das verstärkt den Modus. Längerfristig verschlechtert sich die Beziehung, der andere sagt dir nicht die Wahrheit, weil er Angst hat, und daraufhin entsteht bei dir das Gefühl, dass niemand ehrlich zu dir ist. Das nährt den ursprünglichen Verdacht, und der Kreislauf geht weiter.
 
@@ -36,6 +36,8 @@ Die Folge ist doppelt. Kurzfristig sinkt die Anspannung, der andere weicht zurü
 [kutatás] Die Metaanalyse von Polman und Kollegen von 2007 untersuchte 51 Studien (17.965 Kinder und Jugendliche) und fand einen signifikanten, aber von Studie zu Studie sehr unterschiedlichen Zusammenhang zwischen reaktiver und proaktiver Aggression. Die Fragebögen, die beides nach Beobachtung und nach Form und Funktion trennten, konnten am besten zwischen beiden unterscheiden.
 
 [magyarázat] Angreifendes Verhalten ist also entweder abwehrend, aus Impuls entstehend (reaktiv), oder instrumentell, zielgesteuert (proaktiv), und beides kann sich mischen. In der Praxis kannst du dir das so übersetzen: Steht hinter deinem Angriff eher Angst oder eher Nutzen?
+
+[kutatás] Die Metaanalyse von Xu und Kolleginnen und Kollegen aus dem Jahr 2024 (118 Studien) fand, dass die feindselige Zuschreibung, also die Neigung, neutrales Verhalten anderer als feindselig zu deuten, positiv mit Aggression zusammenhing (ρ = 0,30), stärker mit reaktiver als mit proaktiver Aggression; auch unsichere Eltern-Kind-Bindung ging mit mehr Aggression einher. Das sind Zusammenhänge, keine Ursachen, und sie handeln nicht von dir.
 
 ## Woher es kommen kann {d}
 
@@ -99,15 +101,13 @@ Typische Auslöser: öffentliche Kritik, das Infragestellen der Kompetenz, der A
 
 **Partnerschaft.** Das angreifende Muster richtet hier den größten Schaden an. Der Partner widerspricht nicht, teilt keine Gefühle mit und wird langsam leiser, während du es als Frieden halten siehst. Wenn der andere Angst vor dir hat, gefährdet das die Sicherheit der Beziehung. Bei Drohung, Einschüchterung oder jeder Anwendung körperlicher Gewalt ist sofortige Hilfe von außen nötig, nicht Üben zu Hause.
 
-**Familie.** Der Erziehungsstil gibt dem Kind ein Vorbild, und wenn das Kind Angst hat, lernt es zu lügen, zu schweigen oder genauso anzugreifen. Auch unter Geschwistern kann sich diese Rolle herausbilden.
+**Familie und Kindererziehung.** Der Erziehungsstil gibt dem Kind ein Vorbild, und wenn das Kind Angst hat, lernt es zu lügen, zu schweigen oder genauso anzugreifen. Auch unter Geschwistern kann sich diese Rolle herausbilden.
 
 **Arbeit.** Am Arbeitsplatz kann Dominanz kurzfristig erfolgreich wirken, längerfristig verstummt jedoch das Team, Fehler werden versteckt, und gute Leute gehen. Eine Führungsrolle verstärkt das, weil die Rückmeldungen der Mitarbeitenden verzerrt werden.
 
 **Freundschaft.** Echte Freundschaft beruht auf Gegenseitigkeit. Wer immer gewinnt, hat wenige Freunde oder solche, die sich ihm anpassen.
 
 **Öffentlichkeit und Internet.** Im Netz kann Einschüchterung anonym und folgenlos leicht erscheinen. Auch das kann man als einen der Schauplätze des Modus betrachten.
-
-**Kindererziehung.** Wenn der Angreifer als Erziehungsstil auftritt, kann die Sicherheit des Kindes in Gefahr geraten. In diesem Fall ist Elternberatung oder psychologische Hilfe ein wichtiger Schritt.
 
 ## Stärken und blinde Flecken
 
@@ -126,6 +126,8 @@ Typische Auslöser: öffentliche Kritik, das Infragestellen der Kompetenz, der A
 **Reaktive und proaktive Aggression.** Reaktive Aggression ist abwehrend, impulsgesteuert, proaktive instrumentell, im Voraus geplant. Der Angreifer-Modus kann in beiden auftreten. Der Fragebogen unterscheidet das nicht.
 
 **Gewalttätiges Beziehungsmuster.** Wenn Drohung oder Gewalt sich wiederholen, der andere Angst haben muss oder körperliche Misshandlung geschieht, ist das kein Modus mehr, sondern eine Situation, die die Sicherheit betrifft. Dann sind sofort fachliche und behördliche Hilfe nötig.
+
+**Wut und kontrollierende Beziehung.** Ein einmaliges oder seltenes Schreien, nach dem ihr beide zum Gespräch zurückkehren könnt, ist etwas anderes als ein Machtgefälle, in dem der eine vor dem anderen Angst hat. Signalfragen: Hat der andere Angst, auszusprechen, was er denkt? Ändert er Entscheidungen, weil er deine Reaktion fürchtet? Kontrollierst du, wen er trifft oder was er ausgibt, oder schneidest du ihn von Freunden ab? Drohst du damit, dass er verlassen wird oder Schaden erleidet? Wenn eine dieser Fragen mit Ja zu beantworten ist, geht es nicht nur um Ärgerbewältigung, und es braucht fachliche Hilfe, wobei die Sicherheit des anderen Vorrang hat.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -256,7 +258,9 @@ Wenn du dich angegriffen fühlst, schreib drei mögliche Erklärungen auf, die n
 
 Fachliche Hilfe ist sinnvoll, wenn dein Umfeld Angst vor dir hat, wenn nach Schreien oder Drohen regelmäßig Reue bleibt, wenn sich deine Beziehungen verschlechtert haben, wenn deine Wut schon an der Grenze zu körperlicher Gewalt ist oder wenn danach unerträgliche Scham, Niedergedrücktheit oder ein selbstverletzender Gedanke kommt. Das heißt nicht, dass du ein gefährlicher Mensch bist: Es heißt, dass das Muster erlernt ist und sich deshalb verändern lässt. Du kannst mit einer Hausärztin oder einem Hausarzt, einer Psychologin oder einem Psychologen oder einer Gruppe zur Impulskontrolle beginnen. Wenn du gerade jemandes körperliche Unversehrtheit gefährdest oder fürchtest, dass du es tun wirst, ruf die 112 an.
 
-Wenn du hingegen die- oder derjenige bist, mit der oder dem so umgegangen wird: Achte zuerst auf deine eigene Sicherheit. Du hast es nicht verursacht, und du musst nicht allein herauskommen. Du kannst dich auf dem Krisentelefon Lelki Elsősegély (116-123, Ungarn; kostenlos, rund um die Uhr) aussprechen, und bei unmittelbarer Gefahr kann die 112 angerufen werden. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn du hingegen die- oder derjenige bist, mit der oder dem so umgegangen wird: Achte zuerst auf deine eigene Sicherheit. Du hast es nicht verursacht, und du musst nicht allein herauskommen. Du kannst dich auf dem Krisentelefon Lelki Elsősegély (116-123, Ungarn; kostenlos, rund um die Uhr) aussprechen; als Opfer von Beziehungsgewalt kannst du auch die kostenlose Opferhilfe-Hotline (116-006, Ungarn) anrufen, Frauen und Kinder zudem die Helpline des Vereins NANE (06 80 505 101, Ungarn; die Zeiten können wechseln). Als Kind oder junger Mensch erreichst du die Kinder- und Jugendlinie Kék Vonal unter 116-111 (Ungarn). Bei unmittelbarer Gefahr kann die 112 angerufen werden. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+
+Wenn du diejenige oder derjenige bist, die oder der sich so verhält, und etwas ändern möchtest, können dich dein Hausarzt, eine Psychologin oder der örtliche Familienhilfedienst weiterleiten; frag nach, wo in der Nähe eine Ärger- oder Aggressionsbewältigungsgruppe oder eine Einzeltherapie angeboten wird.
 
 ## Literatur und Grenzen {d}
 

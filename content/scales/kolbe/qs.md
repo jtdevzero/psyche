@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Kapsz egy félig kész ötletet péntek délután: egy rendezvény, amit jövő héten kell megszervezni, kevés információval. Van, akinek ilyenkor összeszorul a gyomra, és lista nélkül nem mozdul. Másnak épp ekkor indul be az agya: ki hívható, mi van kéznél, miből lehet kihozni valamit. Ő a helyszínen dönt, nem a táblázatban.
 
-[modell] A Gyorsindító (angolul Quick Start) a négy cselekvési mód egyike, és azt tükrözi, mennyire otthonos számodra a kiszámíthatatlan, az új és a félkész. Hat állítás tartozik hozzá, a végeredmény egy 1–10-es érték. Minél feljebb áll, annál inkább a kísérletezés és a helyszíni rögtönzés áll közel hozzád; minél lejjebb, annál inkább a stabil, előre ismert keret.
+[modell] A Gyorsindító (angolul Quick Start) a négy cselekvési mód egyike, és azt tükrözi, mennyire otthonos számodra a kiszámíthatatlan, az új és a félkész. Hat állítás tartozik hozzá, a végeredmény egy 1–10-es érték: feljebb a kísérletezés és a rögtönzés, lejjebb a stabil, ismert keret áll közelebb hozzád.
 
 [magyarázat] A kettő egyike sem erény vagy hiba. Ugyanaz a bizonytalanság egyik embernek üzemanyag, másiknak akadály; a csapatokban épp az a hasznos, ha mindkét típus jelen van.
 
@@ -24,29 +24,29 @@ updated: 2026-12-15
 
 A skála a „Cselekvési módok” helyi, 24 tételes kérdőív hat tételét használja a Gyorsindító módhoz. Négy tétel egyenes (belevágsz új dolgokba, ha a végét nem is látod; improvizálsz; határidő-nyomás alatt dolgozol jól; kísérletezel és kockázatot vállalsz), kettő fordított (nem szereted a rögtönzést; a bizonytalanság megterhel). Mindegyikre 1-től 5-ig felelsz, a fordított tételeket a program átfordítja, az átlagot pedig 1–10-re vetíti.
 
-Vigyázat a névvel: a Kolbe A Index kereskedelmi, kényszerválasztásos, szerzői jogvédett teszt, ennek semmilyen része nincs itt. A fenti hat mondatot ehhez az oldalhoz írtuk, ezért a Kolbe-jelentéssel nem vethető össze. Normatáblázat nincs, a magyar nyelvű változat validációját nem találtam.
+Vigyázat a névvel: a Kolbe A Index kereskedelmi, kényszerválasztásos, szerzői jogvédett teszt, ennek semmilyen része nincs itt. A hat mondatot ehhez az oldalhoz írtuk, ezért a Kolbe-jelentéssel nem vethető össze. Normatáblázat nincs, a magyar nyelvű változat validációja sincs meg.
 
-Bátorságról, felelőtlenségről vagy kreativitásról semmit nem állít, és a teljesítményedet sem jelzi előre. Az sem derül ki belőle, melyik munkakör passzol hozzád. Egyetlen dolgot ír le: ha senki nem szab keretet, melyik irányba lendülsz meg.
+Bátorságról, felelőtlenségről vagy kreativitásról semmit nem állít, a teljesítményedet nem jelzi előre, és azt sem, melyik munkakör passzol hozzád. Egyetlen dolgot ír le: ha senki nem szab keretet, melyik irányba lendülsz meg.
 
 Az 1–3, 4–6 és 7–10 közötti szakaszok az oldal belső megegyezései, külső forrás nem támasztja alá őket.
 
 ## Hogyan működik {d}
 
-[modell] A Kolbe-féle felfogás szerint a konáció a gondolkodás és az érzelem mellett harmadik, önálló terület: az a módszer, ahogy ösztönösen cselekvésbe kezdesz. Négy mód létezik, és mindegyiken három zóna lehetséges: kezdeményező, rugalmas vagy ellenálló. A Gyorsindítónál a kezdeményező zóna a kísérletező, rögtönző, kockázatot vállaló stílus, az ellenálló pedig a stabilitást és az előzetes tervet kedvelő.
+[modell] A konáció régi pszichológiai fogalom: a gondolkodás és az érzelem mellett a harmadik, akarati-cselekvési terület. A Kolbe-féle felfogás ezt úgy értelmezi, hogy van egy ösztönös módszer, ahogy cselekvésbe kezdesz. E szerint négy mód létezik (Faktfelderítő, Követő rendszer, Gyorsindító, Megvalósító), és mindegyiken három zóna lehetséges: kezdeményező, rugalmas vagy ellenálló. A Gyorsindítónál a kezdeményező zóna a kísérletező, rögtönző, kockázatot vállaló stílus, az ellenálló pedig a stabilitást és az előzetes tervet kedvelő.
 
-[magyarázat] Fontos különbség, hogy ez nem személyiségtípus. Nem sorol be téged egy kategóriába, hanem négy skálán ad egy-egy helyzetet, és ezek bármikor mozdulhatnak, ahogy a körülményeid változnak. A konáció tudományos hátterét PubMed-en nem találtam, ezért a keret [modell], nem kutatási eredmény.
+[magyarázat] Ez nem személyiségtípus. Nem sorol be téged egy kategóriába, hanem négy skálán ad egy-egy helyzetet, és ezek bármikor mozdulhatnak. A konáció fogalma régi, de a Kolbe-féle négy mód mérése és érvényessége független kutatásban nincs igazolva, ezért a keret [modell], nem kutatási eredmény.
 
-A körfolyamat egyszerű. Adott egy feladat, ami nem teljesen meghatározott. Aki a Gyorsindító felé hajlik, azonnal elkezd mozogni, kipróbál valamit, és a visszajelzésből igazít. Aki az ellenálló felé, előbb keretet keres: kinek mi a szerepe, mi a határidő, mi lehet a hiba. Mindkettő működhet, és mindkettő kifuthat a végén: a kísérletező elveszhet a félkész dolgokban, a keretkereső pedig elmulaszthat egy ablakot.
+Adott egy nem teljesen meghatározott feladat. Aki a Gyorsindító felé hajlik, azonnal elkezd mozogni, kipróbál valamit, és a visszajelzésből igazít. Aki az ellenálló felé, előbb keretet keres: kinek mi a szerepe, mi a határidő, mi lehet a hiba. Mindkettő működhet, és mindkettő kifuthat a végén: a kísérletező elveszhet a félkész dolgokban, a keretkereső pedig elmulaszthat egy ablakot.
 
-[kutatás] Baer és Oldham 2006-ban egy gyártócég 170 dolgozójánál vizsgálta, hogyan függ össze a megélt munkahelyi időnyomás és a kreativitás. Fordított U alakú kapcsolatot találtak: a közepes nyomás járt a legkreatívabb munkával, de csak azoknál, akik magas nyitottságot mutattak, és támogatást kaptak a környezetüktől.
+[kutatás] Baer és Oldham 2006-ban egy gyártócég 170 dolgozójánál (és 10 felettesénél) vizsgálta, hogyan függ össze a megélt munkahelyi időnyomás és a kreativitás. Fordított U alakú kapcsolatot találtak: a közepes nyomás járt a legkreatívabb munkával, de csak azoknál, akik magas nyitottságot mutattak, és támogatást kaptak a környezetüktől.
 
 [magyarázat] Ez nem a Gyorsindító bizonyítéka, hiszen más fogalmat mértek. Annyit érdemes belőle elvinni, hogy a „nyomás alatt jobban dolgozom” érzés függhet attól is, mekkora a nyomás, és van-e mögötted támogatás.
 
 ## Honnan alakulhat ki {d}
 
-Hogy honnan jön a hajlamod a rögtönzésre vagy a tervezésre, azt egy kitöltés nem árulja el. Három-négy elképzelhető út következik, igazolt oksági állítás nélkül.
+Hogy honnan jön a hajlamod a rögtönzésre vagy a tervezésre, azt egy kitöltés nem árulja el. Három elképzelhető út következik, igazolt oksági állítás nélkül.
 
-[modell] Az egyik a temperamentum. Van, aki érzékenyebb az újdonságra és kevésbé a bizonytalanságra, és ezt már korán is láttad: gyerekként kipróbáltad, amit mások csak néztek. Egy másik útvonal a tanult biztonság: ha otthon vagy az iskolában a hiba súlyos következménnyel járt, a kiszámíthatóság megnyugtatóvá válhatott, és az improvizálás kockázatosnak tűnhetett. A harmadik a szerepek hatása: aki éveken át olyan munkában volt, ahol rögtönözni kellett (egészségügy, vendéglátás, ügyfélszolgálat), a stílusát edzhette a környezet, az ellenkezője is lehet igaz.
+[modell] Az egyik a temperamentum. Van, aki érzékenyebb az újdonságra és kevésbé a bizonytalanságra; van, akinél ez már gyerekkorban is látszik, ha nálad is így volt, ez támpont lehet, de nem bizonyíték. Egy másik útvonal a tanult biztonság: ha otthon vagy az iskolában a hiba súlyos következménnyel járt, a kiszámíthatóság megnyugtatóvá válhatott, és az improvizálás kockázatosnak tűnhetett. A harmadik a szerepek hatása: aki éveken át olyan munkában volt, ahol rögtönözni kellett (egészségügy, vendéglátás, ügyfélszolgálat), a stílusát edzhette a környezet, az ellenkezője is lehet igaz.
 
 [magyarázat] Ezek keverednek, és a mérés pillanatnyi. Ha a pontszámod nem hasonlít arra, amit magadról gondolsz, az jelezhet változást is, vagy azt, hogy egy időszakban máshogy viselkedsz, mint általában.
 
@@ -56,11 +56,11 @@ Hogy honnan jön a hajlamod a rögtönzésre vagy a tervezésre, azt egy kitölt
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A Gyorsindító mögött gyakran a szabadság, a lendület és az érzés áll, hogy „élek, mert alakítom”. Ha a környezet mindent előre szabályoz, ez a szükséglet nem talál helyet, és türelmetlenséget vagy unalmat szülhet.
+A Gyorsindító mögött gyakran a szabadság, a lendület és az érzés áll, hogy „élek, mert alakítom”. Ha a környezet mindent előre szabályoz, ez a szükséglet nem talál helyet, és türelmetlenséget szülhet.
 
 Az alacsony oldal mögött a biztonság, az átláthatóság és a tisztelt tempó szükséglete lehet. Ha valaki folyamatosan sürgetésben él, a tervhez ragaszkodás védekezés, nem merevség.
 
-A belső konfliktus gyakran a két oldal között húzódik: „kellene már kipróbálnom” és „előbb értenem kell, mibe lépek”. Egy csapatban ez gyakran két ember között is megjelenik, és a vita ilyenkor inkább a stílusról szól, nem arról, ki a hozzáértőbb.
+A belső konfliktus gyakran a két oldal között húzódik: „kellene már kipróbálnom” és „előbb értenem kell, mibe lépek”. Csapatban ez két ember között is megjelenik, és a vita inkább a stílusról szól, nem arról, ki a hozzáértőbb.
 
 ## Tipikus automatikus gondolatok
 
@@ -71,25 +71,25 @@ A belső konfliktus gyakran a két oldal között húzódik: „kellene már kip
 - „A rögtönzés felelőtlenség.”
 - „Aki tervezgeti, csak halogat.”
 
-Az utóbbi két mondat mindkét irányban torzít: a stílus ítéletté válik, pedig a stílusok egymást egészítik ki. Az első négy a saját működésed leírása, ami hasznos, ha nem általánosítod.
+Az utóbbi két mondat mindkét irányban torzít: a stílus ítéletté válik, pedig a stílusok kiegészítik egymást.
 
 ## Aktiváló helyzetek és fenntartó körök
 
 [modell] A magas Gyorsindító mód erősen jelentkezik kevés információnál, szoros határidőnél, váratlan fordulatnál és egy-egy új lehetőségnél. Az alacsony oldal akkor lép előtérbe, ha a tét nagy, a következmény visszafordíthatatlan, vagy ha fáradt vagy.
 
-A fenntartó kör magas pontszámnál így nézhet ki: kezdesz valamit, lelkes vagy, belecsúszol a részletekbe, a lelkesedés elfogy, a félkész munka halmozódik, és a következő új lehetőség is vonzóbb. Alacsony pontszámnál: a bizonytalanság miatt halogatod a kezdést, mert „még nincs minden kész”, és a várakozás közben csökken a rálátás a tényekre.
+A fenntartó kör magas pontszámnál így nézhet ki: kezdesz valamit, lelkes vagy, a lelkesedés elfogy, a félkész munka halmozódik, és a következő új lehetőség vonzóbb. Alacsony pontszámnál: a bizonytalanság miatt halogatod a kezdést, mert „még nincs minden kész”, és a várakozás közben csökken a rálátás a tényekre.
 
-[magyarázat] Egyik kör sem feltétlenül gond. Akkor érdemes ránézni, ha a kör ugyanazon a ponton újra és újra elakad.
+[magyarázat] Egyik kör sem feltétlenül gond; akkor érdemes ránézni, ha ugyanazon a ponton újra és újra elakad.
 
 ## Életterületek
 
 **Párkapcsolat.** Az, aki hirtelen programot talál ki, és a párja, aki két héttel előre tervez, vitatkozhat. A stílus nem szeretetkérdés: az egyik a spontán együttlétben érzi a közelséget, a másik a kiszámítható jelenlétben.
 
-**Család.** Gyerekekkel a rögtönzés nagy érték, de a rutin is: a gyerekeknek biztonságot ad. Közös megoldás lehet egy vázlatos keret, és a részleteknél szabad helyek.
+**Család.** Gyerekekkel a rögtönzés nagy érték, de a rutin is biztonságot ad: jó megoldás a vázlatos keret szabad helyekkel.
 
-**Munka.** Gyorsindítóként érdemes olyan feladatokat keresni, ahol az új helyzetek gyakoriak. Az ellenálló oldalon a fontos döntések előtti átgondolás érték, és a munkáltatók gyakran kevésbé értékelik, mint kellene.
+**Munka.** Gyorsindítóként érdemes olyan feladatokat keresni, ahol az új helyzetek gyakoriak; az ellenálló oldalon a fontos döntések előtti átgondolás az érték. Egy tervező–rögtönző párnál működhet egy csapatmegállapodás: a rögtönző indít (az első vázlat, a próba), a tervező zár (a döntés előtti ellenőrzés, a dokumentálás), és előre kimondják, mi az, amit a rögtönzés nem érinthet (határidő, költség, ügyfélnek tett ígéret).
 
-**Barátság.** A spontán telefonok és az utolsó pillanatos programok az egyik oldalon ajándék, a másikon teher. Elég kimondani: „én szeretem a hirtelen programokat, te viszont jelezz, ha neked előre kell.”
+**Barátság.** Az utolsó pillanatos programok az egyik oldalon ajándék, a másikon teher. Elég kimondani: „én szeretem a hirtelen programokat, te viszont jelezz, ha neked előre kell.”
 
 **Egészség.** A rögtönzés és az új dolgok kipróbálása mozgásban, étkezésben lehet szórakoztató. Ha ez gyors, kapkodó döntésekhez vezet az egészségeddel kapcsolatban (például tünetek halogatása, mert „majd lesz valahogy”), érdemes rögzített pontot tenni: időpont az orvosnál.
 
@@ -103,11 +103,11 @@ A fenntartó kör magas pontszámnál így nézhet ki: kezdesz valamit, lelkes v
 
 **Gyorsindító és Big Five nyitottság.** A nyitottság érdeklődést jelent az új iránt, a Gyorsindító pedig a belevágás módját. Előfordul, hogy együtt mozognak (bf.O), de egymás helyett nem használhatók.
 
-**Gyorsindító és impulzivitás.** A gyorsindítónak lehet jó mérlege is: a kísérletezés tudatos lehet. Az impulzivitás akkor lesz gond, ha ismétlődően bánt vagy megbánsz.
+**Gyorsindító és impulzivitás.** A gyorsindítónak lehet jó mérlege is: a kísérletezés tudatos lehet. Az impulzivitás akkor lesz gond, ha ismétlődően bánt vagy megbánsz. Ha a hirtelen, kontrollálhatatlan kockázatvállalás kevés alvás mellett, a megszokott hangulatodhoz képest szokatlanul jelenik meg, érdemes orvosnak szólni: ez nem a stílusról szól, és hangulati ok is állhat mögötte (diagnózis nélkül, csak kivizsgálandó jelként).
 
 **Alacsony pontszám és szorongás.** A tervhez ragaszkodás lehet stílus. Ha a bizonytalanság kínzó aggodalmat okoz, és az élet több területén korlátoz, ez más kérdés, és szakember tud segíteni.
 
-**Faktfelderítő és Követő rendszer (kolbe.ff, kolbe.ft).** Ezek a többi mód: az információgyűjtés és a rendszerezés. A négy mód egymástól független, egy ember bármilyen kombinációt hozhat.
+**A többi mód (kolbe.ff, kolbe.ft, kolbe.im).** A Faktfelderítő az információgyűjtés, a Követő rendszer a rendszerezés, a Megvalósító a kézzel fogható építés módja. [modell] A Kolbe-féle felfogás szerint a négy mód egymástól független, bármilyen kombináció előfordulhat.
 
 **Szakmai alkalmasság.** A pontszám nem képesség. Ellenálló módú ember is lehet kiváló improvizátor, ha betanulta, csak ez több energiájába kerül.
 
@@ -115,7 +115,7 @@ A fenntartó kör magas pontszámnál így nézhet ki: kezdesz valamit, lelkes v
 
 A következő három kategória szerkesztői beosztás; nem norma, és a védett Kolbe-eszköz zónáival sincs köze.
 
-**Alacsony (1–3, ellenálló).** Szívesebben dolgozol terv, ütemezés és ismert keret mellett. Kerülöd a rögtönzést, a határidő-nyomás inkább kimerít. Ez stabilitást és megbízhatóságot hozhat; kérdés, hogy van-e hely az újdonságra, ha kellene.
+**Alacsony (1–3, ellenálló).** Szívesebben dolgozol terv, ütemezés és ismert keret mellett. Kerülöd a rögtönzést, a határidő-nyomás inkább kimerít. Ez stabilitást hozhat; kérdés, van-e hely az újdonságra, ha kellene.
 
 **Közepes (4–6, rugalmas).** Helyzettől függően mozogsz a kettő között. Tudsz rögtönözni és tudsz tervezni is. Érdemes észrevenni, mikor melyik felé hajolsz.
 
@@ -129,9 +129,9 @@ Réka, Tamás és Margit képzeletbeli figurák; három külön élethelyzeten m
 
 ### Réka, 27 éves, rendezvényszervező
 
-Réka akkor van elemében, amikor egy vendéglátó lemond, és fél órán belül kell helyettesítőt találni. A hosszú előkészítésű projektek viszont megölik: a harmadik megbeszélésen már fejben máshol jár.
+Réka akkor van elemében, amikor egy vendéglátó lemond, és fél órán belül kell helyettesítőt találni. A hosszú előkészítésű projekteknél a harmadik megbeszélésen már fejben máshol jár.
 
-[példa] A magas Gyorsindító pontszám itt az erősséget és a vakfoltot is mutatja: a gyors indulás értékes, a lezárás és a dokumentálás elmarad.
+[példa] A magas Gyorsindító pontszám itt erősség és vakfolt is: a gyors indulás értékes, a lezárás elmarad.
 
 A főnöke négyszemközt mondja:
 
@@ -141,13 +141,13 @@ A főnöke négyszemközt mondja:
 
 Réka vállalja, hogy minden projekt végén egy kollégával tíz percben rögzítik, mi történt.
 
-Ami feltűnő: a lendület megmaradt, a lezárás nem Réka egyedüli feladata lett.
+A lendület megmaradt, a lezárás pedig nem Réka egyedüli feladata lett.
 
 [kérdés] Melyik félkész dolgodhoz kellene egy másik ember a befejezéshez?
 
 ### Tamás, 44 éves, ügyvezető egy könyvelőirodában
 
-Tamás kedveli a pontos folyamatot. Amikor a cég új szoftverre állt át, hetekig nem kezdett bele, mert „még nincs kész a teljes terv”. A kollégái ezt halogatásnak látták.
+Tamás kedveli a pontos folyamatot. Amikor a cég új szoftverre állt át, hetekig nem kezdett bele, mert „még nincs kész a teljes terv”.
 
 [példa] Tamásnál az alacsony pontszám óvja a téves lépésektől, ám a halasztásnak is ára van, amelyet a cég fizet.
 
@@ -159,15 +159,15 @@ Egy kolléga kérdezi:
 
 Tamás végül belemegy a próbaüzembe, és megkönnyebbül, hogy a tét kisebb.
 
-Ami feltűnő: a kis, visszafordítható lépés neki nem az óvatosság feladása.
+Tamásnak a kis, visszafordítható lépés nem az óvatosság feladása.
 
 [kérdés] Melyik halogatott döntésedet lehetne kisebb, visszavonható lépéssé szabni?
 
 ### Margit, 61 éves, nyugdíjba készülő tanár
 
-Margit egész pályáján órát tervezett, mégis jól rögtönzött, amikor kellett. Most, a nyugdíj előtt, idegesíti, hogy az új életszakasz „tervezhetetlen”.
+Margit egész pályáján órát tervezett, mégis jól rögtönzött, ha kellett. A nyugdíj előtt idegesíti, hogy az új életszakasz „tervezhetetlen”.
 
-[példa] Margitnál a középső érték mozgásteret ad, és ez a nyugdíjas évek átállásában kincs lehet.
+[példa] Margitnál a középső érték mozgásteret ad az átállásban.
 
 A lánya beszélget vele:
 
@@ -175,9 +175,9 @@ A lánya beszélget vele:
 > „A kiránduláson, amikor leszakadt az eső.”
 > „Akkor nem a bizonytalanság a gond, csak ez most nagyobb.”
 
-Margit felír három dolgot, amit ki szeretne próbálni, és mindegyikhez csak a következő lépést.
+Margit felír három dolgot, amit ki szeretne próbálni, mindegyikhez csak a következő lépést.
 
-Ami feltűnő: a múltbeli rögtönző élmények emlékeztetik, hogy bírja.
+Margitot a múltbeli rögtönző élmények emlékeztetik, hogy bírja.
 
 [kérdés] Mikor sikerült valami úgy, hogy nem láttad előre?
 
@@ -208,7 +208,7 @@ Válassz egy halogatott lépést, és szabd olyan kicsire, hogy tíz perc alatt 
 
 Írd le a három félbehagyott feladatodat, és mindegyikhez a legkisebb hiányzó lépést. Hetente egyet zárj le.
 
-*Vigyázz:* nem kell mindent befejezni, ha egy ötlet már nem érdekel; dönts róla tudatosan.
+*Vigyázz:* ha egy ötlet már nem érdekel, dönts róla tudatosan.
 
 ### 3. A terv és a rés
 
@@ -216,7 +216,7 @@ Válassz egy halogatott lépést, és szabd olyan kicsire, hogy tíz perc alatt 
 
 Következő feladatnál írj fel három kötött pontot és két szabad rést. A kötött pontokban tervezz, a résekben rögtönözz.
 
-*Vigyázz:* ha mások a terv, szólj nekik előre, hol van rés.
+*Vigyázz:* ha másokkal közös a terv, szólj előre, hol van rés.
 
 ### 4. A stílus megnevezése
 
@@ -232,6 +232,6 @@ Egy munkastílus önmagában nem ok a kezelésre. Szakember segítségét akkor 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozások: a munkahelyi időnyomás és kreativitás kapcsolata (Baer és Oldham 2006); a bizonytalanságintolerancia mint transzdiagnosztikus tényező (Shihata és mtsai 2016). A Kolbe-féle konatív modell tudományos kutatását PubMed-en nem találtam, ezért a módok leírása [modell].
+[kutatás] Hivatkozások: a munkahelyi időnyomás és kreativitás kapcsolata (Baer és Oldham 2006); a bizonytalanságintolerancia mint transzdiagnosztikus tényező (Shihata és mtsai 2016). A Kolbe-féle négy mód mérésének és érvényességének független kutatási igazolása nincs, ezért a módok leírása [modell].
 
-Amit mindenképp tudni kell: ez egy hat állításos házi változat, amelynek magyar validációját nem találtam, a Kolbe A Index-szel azonosnak nem tekinthető, tartományai belső megegyezések, és szakmai lektorálás nem történt. Az eredmény nem típusmeghatározás, nem diagnózis és nem képességmérés.
+Amit mindenképp tudni kell: ez egy hat állításos házi változat, amelynek magyar validációja nincs, a Kolbe A Index-szel azonosnak nem tekinthető, tartományai belső megegyezések, és szakmai lektorálás nem történt. Az eredmény nem típusmeghatározás, nem diagnózis és nem képességmérés.
