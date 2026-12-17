@@ -249,7 +249,7 @@ main:focus{outline:none}.portraitGrid .card .row{margin-top:0}.portraitGrid .car
 @media print{body.dark,body.dark .pane,body.dark .panel,body.dark .card,body.dark .taskBox{background:white!important;color:#172e35!important;--blue:#174957;--muted:#415360;--line:#c8d6d7;color-scheme:light}body.dark p,body.dark small,body.dark h1,body.dark h2,body.dark h3{color:#172e35!important}.tools:has([data-period]){display:flex}}
 
 @font-face{font-family:"DM Sans";src:url("./dm-sans.woff2") format("woff2");font-style:normal;font-weight:100 1000;font-display:swap}
-:root{--radar-label:32px;--radar-value:33px;--type:"DM Sans","Segoe UI Variable","Segoe UI",system-ui,sans-serif}
+:root{--radar-grid:#7a8794;--radar-label:35px;--radar-value:36px;--type:"DM Sans","Segoe UI Variable","Segoe UI",system-ui,sans-serif}
 body,body.dark,body :is(h1,h2,h3,h4,h5,h6,button,input,textarea,select,summary,.brand,.tag,.btn,.dial strong,.quick b,.readCard strong,.paper h2,.paper,.axis b,.partialrow strong,.summary b){font-family:var(--type);font-optical-sizing:auto}
 body{font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 body h1,body .welcome h1,body .hubHero h1{letter-spacing:-.05em;line-height:1.08;font-weight:730;font-size:clamp(32px,4.2vw,56px)}
@@ -313,7 +313,7 @@ body main .readHead button#resume.btn:hover{background:#fff}
 @media(max-width:600px){.readTop a{font-size:12px}.readHeadRow svg{width:63px}.readHeadRow{padding:15px 0}.readHeadRow small{line-height:1.2;display:block}.readHead button#resume{padding:13px 5px}main .panel:has(.readHead){padding:12px}.readCard>summary>b{font-size:19px}}
 
 .readShortcuts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
-body main .readShortcuts button{font:650 14px/1.35 var(--type);padding:9px 13px;border:1px solid var(--line);border-radius:13px;background:var(--faint);color:var(--accentRead);min-height:40px}
+body main .readShortcuts button{font:650 14px/1.35 var(--type);padding:9px 13px;border:1px solid var(--line);border-radius:13px;background:var(--faint);color:var(--accentRead);min-height:44px}
 body main .readShortcuts button:hover{background:#176358;color:white}
 .chapter{scroll-margin:20px}
 @media print{.readShortcuts{display:none!important}}
@@ -359,7 +359,7 @@ body main .heat6 button{background:color-mix(in srgb,#42c4a8 var(--level6),#eff9
 .bars6{counter-reset:metric}
 .metric6>span:first-child:before{counter-increment:metric;content:counter(metric) " · ";color:var(--jade6);font-variant-numeric:tabular-nums}
 body{--jade6:#12665b;--mist6:#e6f4f0;--gold6:#92642a;--rim6:1px solid var(--line);--shadow6:0 12px 38px #12373b0a;background:#f6f5ef;color:#132e38;line-height:1.62}
-body.dark{--jade6:#95ebd6;--mist6:#1c3c45;--gold6:#f6cd91;background:#0d1928;color:#edf4fa}
+body.dark{--radar-grid:#6f878e;--jade6:#95ebd6;--mist6:#1c3c45;--gold6:#f6cd91;background:#0d1928;color:#edf4fa}
 body main :is(h1,h2,h3,button,summary,input,select,textarea){font-family:var(--type)}
 body main h2{letter-spacing:-.03em;line-height:1.18}
 body main h3{line-height:1.35}
@@ -437,9 +437,9 @@ body main :focus-visible{outline:3px solid #c68335;outline-offset:3px}
 }
 
 /* PSYCHE 7 */
-body[data-theme=obsidian]{--jade6:#74e4d3;--gold6:#ffcd86;--surface:#152635;--line:#354956;--blue:#8debd9;--mist6:#183b40;background:radial-gradient(ellipse at 70% 0,#133647,transparent 65vh),#0b1722}
+body[data-theme=obsidian]{--radar-grid:#6f878e;--jade6:#74e4d3;--gold6:#ffcd86;--surface:#152635;--line:#354956;--blue:#8debd9;--mist6:#183b40;background:radial-gradient(ellipse at 70% 0,#133647,transparent 65vh),#0b1722}
 body[data-theme=porcelain]{--surface:#fffffc;--jade6:#16594f;--blue:#175d53;--mist6:#e6f1e9;--line:#d2dfd8;background:radial-gradient(ellipse at 15% 0,#e3f0e9,transparent 65vh),#f6f5ef}
-body[data-theme=aurora]{--surface:#251f43;--mist6:#342b59;--line:#504976;--jade6:#c6b6ff;--blue:#d4cbff;--ink:#f4f1ff;--muted:#d0c8e8;--accentRead:#b8e3ff;--faint:#342967;background:radial-gradient(ellipse at 80% 0,#433671,transparent 70vh),#141329;color:#f5f2ff}
+body[data-theme=aurora]{--radar-grid:#8b84b4;--surface:#251f43;--mist6:#342b59;--line:#504976;--jade6:#c6b6ff;--blue:#d4cbff;--ink:#f4f1ff;--muted:#d0c8e8;--accentRead:#b8e3ff;--faint:#342967;background:radial-gradient(ellipse at 80% 0,#433671,transparent 70vh),#141329;color:#f5f2ff}
 body[data-theme=aurora] :is(header,.pane,.panel,.card,.readCard,.paper,header nav){background-color:var(--surface);color:var(--ink);border-color:var(--line)}
 body[data-theme=aurora] main :is(.welcome,.atlas6,.stage7){background:radial-gradient(ellipse at 70% 42%,#53529d,transparent 70%),linear-gradient(130deg,#271e50,#181d44)}
 body[data-theme=aurora] main :is(.btn,.option.chosen){background:#d2c2ff;color:#241e40}
@@ -621,7 +621,7 @@ body main button.lolli10:hover,body main button.lolli10:focus-visible{border-col
 .lolli10 small{grid-column:1/-1;color:var(--muted)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .attach10 svg{max-width:560px;margin-inline:auto}
-@media(min-width:431px){:root{--radar-label:24px;--radar-value:25px}}@media(min-width:601px){:root{--radar-label:17px;--radar-value:18px}}@media(min-width:900px){:root{--radar-label:14px;--radar-value:15px}.board10{max-width:980px}.ysqboard10 ul,.listboard10 ul{grid-template-columns:repeat(2,minmax(0,1fr))}.radar10 svg{max-width:720px;margin-inline:auto}}
+@media(min-width:431px){:root{--radar-label:27px;--radar-value:28px}}@media(min-width:601px){:root{--radar-label:19px;--radar-value:20px}}@media(min-width:900px){:root{--radar-label:16px;--radar-value:17px}.board10{max-width:980px}.ysqboard10 ul,.listboard10 ul{grid-template-columns:repeat(2,minmax(0,1fr))}.radar10 svg{max-width:720px;margin-inline:auto}}
 /* 10.16 · részeredmény: kompakt rács, a kinyitott kártya nem nyújtja meg a szomszédot */
 .foldgrid10{display:grid;gap:12px;align-items:start}
 @media(min-width:900px){.foldgrid10{grid-template-columns:repeat(2,minmax(0,1fr))}.foldgrid10>details[open]{grid-column:1/-1}.foldgrid10>*{margin:0}}
@@ -952,3 +952,22 @@ body main h1.state10-t{margin:0 0 8px;letter-spacing:normal;font-family:var(--ty
 .panel:has(.quiztools) :is(.row>a.tag,a.tag#reviewLink,.quiztools label){display:inline-flex;align-items:center;min-height:44px}
 .panel:has(.quiztools) .quiztools label{gap:8px}
 .panel:has(.quiztools) details>summary{min-height:44px;display:list-item;padding-block:10px}
+
+/* 10.66 · h1 a korábbi h2-méretű nézetcímeken (vizuálisan változatlan) */
+body h1.h2v{font-weight:690;letter-spacing:-.03em;line-height:1.18;text-wrap:pretty;font-size:clamp(25px,3vw,36px)}
+body main .readHeadRow h1.h2v{color:#fff;margin:3px 0;font-size:clamp(22px,4vw,36px);line-height:1.16}
+body h1.h3v{font-size:25px;line-height:1.2;letter-spacing:-.02em}
+.intro40 h1.h2v{font-size:clamp(24px,5vw,32px);margin:8px 0}
+/* 10.66 · radar rácsvonal: tokenből, mindhárom témában legalább 3:1 a kártyafelületen; Big Five címke mérete */
+.rg10{stroke:var(--radar-grid);opacity:1;fill:none}
+.radar svg text{font-size:22px}
+
+/* 10.66 · érintési célpontok: önálló sorban vagy sávban álló hivatkozások, címkék és csúszkák legalább 44 px (a szövegközi hivatkozások kivételek) */
+main :is(.tools,.readTop,.scrub,.chapter,.summaryBlock6,.pane,.optTests,details,dt,dd)>a:not(.btn):not(.readBanner):not(.readChip),main a.hubLine,main a.row,main .readTop a{display:inline-flex;align-items:center;min-height:44px}
+main a.hubLine{display:flex}
+main label:has(>input[type=checkbox],>input[type=radio]),main .tools>label,main label.meter{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+main label.meter{display:flex}
+main input[type=range]{min-height:44px}
+main input#auto,main input[type=checkbox],main input[type=radio]{min-width:24px;min-height:24px}
+main a.tl,main .hubLine>a{display:inline-flex;align-items:center;min-height:44px;margin-inline-end:12px}
+main form>label:has(>input[type=number]){display:inline-flex;align-items:center;gap:8px;min-height:44px}

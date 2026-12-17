@@ -42,15 +42,17 @@ export function radarBoard(r,old){
  if(n<3||n>8)return ''
  const cx=260,cy=215,R=150,pt=(i,k)=>[cx+Math.sin(i*2*Math.PI/n)*R*k,cy-Math.cos(i*2*Math.PI/n)*R*k]
  const poly=f=>entries.map(([key,[,v,min,max]],i)=>pt(i,f(key,v,min,max)).map(x=>x.toFixed(1)).join(',')).join(' ')
- const rings=[.25,.5,.75,1].map(k=>`<polygon points="${entries.map((_,i)=>pt(i,k).map(x=>x.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="currentColor" opacity="${k===1?.4:.18}"/>`).join('')
+ const rings=[.25,.5,.75,1].map(k=>`<polygon points="${entries.map((_,i)=>pt(i,k).map(x=>x.toFixed(1)).join(',')).join(' ')}" class="rg10"/>`).join('')
  const comparable=old&&entries.every(([key,x])=>[0,2,3].every(j=>old.d[key]?.[j]===x[j]))
+ // közös előtag („Szükséglet: ”) a címkékből kihagyva: a rejtett táblázat és a sávok a teljes nevet adják
+ const pre=entries.length>2&&entries.every(([,[l]])=>/^[^:]{3,24}:\s+\S/.test(l))&&new Set(entries.map(([,[l]])=>l.slice(0,l.indexOf(':')+1))).size===1?entries[0][1][0].match(/^[^:]+:\s+/)[0]:''
  const labels=entries.map(([key,[label,v,min,max]],i)=>{
-  const [x,y]=pt(i,1.2),a=Math.sin(i*2*Math.PI/n),anchor=Math.abs(a)<.25?'middle':a>0?'start':'end',ls=rbShort(label)
-  return `<g><path d="M${cx} ${cy} L${pt(i,1)[0].toFixed(1)} ${pt(i,1)[1].toFixed(1)}" stroke="currentColor" opacity=".25"/><text text-anchor="${anchor}" x="${x.toFixed(1)}" y="${(y-(ls.length-1)*9).toFixed(1)}" class="rl10">${ls.map((l,j)=>`<tspan x="${x.toFixed(1)}" dy="${j?20:0}">${rbEsc(l)}</tspan>`).join('')}<tspan x="${x.toFixed(1)}" dy="22" class="rv10">${rbNum(v)}</tspan></text></g>`
+  const [x,y]=pt(i,1.2),a=Math.sin(i*2*Math.PI/n),anchor=Math.abs(a)<.25?'middle':a>0?'start':'end',ls=rbShort(pre?label.slice(pre.length):label)
+  return `<g><path d="M${cx} ${cy} L${pt(i,1)[0].toFixed(1)} ${pt(i,1)[1].toFixed(1)}" class="rg10"/><text text-anchor="${anchor}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="rl10">${ls.map((l,j)=>`<tspan x="${x.toFixed(1)}" dy="${j?'1.2em':(-(ls.length-1)*.6)+'em'}">${rbEsc(l)}</tspan>`).join('')}<tspan x="${x.toFixed(1)}" dy="1.3em" class="rv10">${rbNum(v)}</tspan></text></g>`
  }).join('')
  const dots=entries.map(([key,[,v,min,max]],i)=>{const [x,y]=pt(i,rbShare(v,min,max));return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" class="rd10"/>`}).join('')
  const table=`<table class="sr"><caption>Skálaértékek</caption><tbody>${entries.map(([,[l,v,min,max]])=>`<tr><th>${rbEsc(l)}</th><td>${rbNum(v)} (${rbNum(min)}–${rbNum(max)})</td></tr>`).join('')}</tbody></table>`
- return `<div class="board10 radar10"><svg viewBox="-50 5 620 440" role="img" aria-label="Skálaprofil ${n} tengellyel; az értékek a lenti sorokban és a rejtett táblázatban is szerepelnek">${rings}${comparable?`<polygon points="${poly((k)=>rbShare(old.d[k][1],old.d[k][2],old.d[k][3]))}" fill="none" stroke="currentColor" stroke-dasharray="6 5" opacity=".7"/>`:''}<polygon points="${poly((k,v,min,max)=>rbShare(v,min,max))}" class="rp10"/>${dots}${labels}</svg>${table}${comparable?'<p class="note10">A szaggatott vonal a korábbi mérés ugyanazon a skálán.</p>':''}</div>`
+ return `<div class="board10 radar10"><svg viewBox="-90 5 700 440" role="img" aria-label="Skálaprofil ${n} tengellyel; az értékek a lenti sorokban és a rejtett táblázatban is szerepelnek">${rings}${comparable?`<polygon points="${poly((k)=>rbShare(old.d[k][1],old.d[k][2],old.d[k][3]))}" fill="none" stroke="currentColor" stroke-dasharray="6 5" opacity=".7"/>`:''}<polygon points="${poly((k,v,min,max)=>rbShare(v,min,max))}" class="rp10"/>${dots}${labels}</svg>${table}${comparable?'<p class="note10">A szaggatott vonal a korábbi mérés ugyanazon a skálán.</p>':''}</div>`
 }
 // plain=true: nem interaktív sorok (nyomtatható profilkártya), gomb helyett csoport
 export function listBoard(r,old,plain=false){
