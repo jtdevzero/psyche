@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] Chapman felosztásában a minőségi idő az a szeretetnyelv, amelyben a figyelem az üzenet: nem az számít, mennyi órát töltötök együtt, hanem hogy abban az időben valóban ott van-e a másik. Ennek a helyi kérdőívnek a pontszáma azt számolja, a harminc páros közül hányszor választottad az együttlétről, a meghallgatásról és a közös csendről szóló állítást (0–12).
 
-[magyarázat] Chapman elmélete népszerű, de az empirikus megerősítése gyenge, és a kérdőív sem validált mérőeszköz. A pontszám a pillanatnyi vágyaidat tükrözi, nem azt, hogy mennyi időt kell kapnod ahhoz, hogy szeretve érezd magad.
+[magyarázat] Chapman elmélete népszerű, de a fő feltevését a legújabb vizsgálat nem igazolta, és a kérdőív sem validált mérőeszköz. A pontszám a pillanatnyi vágyaidat tükrözi, nem azt, hogy mennyi időt kell kapnod ahhoz, hogy szeretve érezd magad.
 
 [kérdés] Mikor éreztél utoljára úgy, hogy valaki teljes figyelemmel veled volt?
 
@@ -26,17 +26,19 @@ A kérdőív harminc párt kínál, mindegyikben egyet kell kijelölnöd. A min�
 
 Mivel az öt nyelv összege rögzített (30), a pontszám relatív. Aki szereti az együttlétet és a gesztusokat is, a választásnál kénytelen dönteni, és a skála ezt egyetlen sorrendbe sűríti. A minőségi idő alacsony értéke ezért nem jelenti, hogy nem szereted a közös időt.
 
-A tartományhatárok (0–3, 4–8, 9–12) csak a felület beosztásai. Az állítások „partnerem”-ről szólnak, ezért párkapcsolat nélkül elképzelt vagy régebbi helyzetre tudsz válaszolni, ami pontatlanabb. A magyar változat validálását nem találtam meg.
+A tartományhatárok (0–3, 4–8, 9–12) csak a felület beosztásai. Az állítások „partnerem”-ről szólnak. Ha most nincs párod, egy korábbi vagy elképzelt helyzetre tudsz válaszolni, és ez pontatlanabb. Ilyenkor olvasd a számot úgy, hogy mit szeretnél egy leendő kapcsolatban, ne úgy, hogy mi igaz rád: a barátságokra, a családra vagy a kollégákra is átgondolhatod ugyanezt a kérdést. A magyar változat validálását nem találtam meg.
 
 ## Hogyan működik {d}
 
 A modell szerint a minőségi idő a figyelem pénzneme: aki ezen a csatornán szeret, abból él, hogy a másik teljesen jelen van. Ha az együttlét felszínes, szétszórt vagy mindig a feladatok mellett jut, az üres maradhat, bármennyi óra gyűlik össze.
 
-[kutatás] A 2025-ös, 696 fős amerikai online mintán Flicker és Sancier-Barbosa azt kereste, hogy a társ fő nyelvén kapott gesztusok többet számítanak-e a többinél. Nem számítottak. A minőségi idő és az elismerő szavak viszont erősebb előrejelzői voltak a megélt szeretetnek és a kapcsolati elégedettségnek, mint a személyes fő nyelv.
+[kutatás] Flicker és Sancier-Barbosa (2025) 696 fős, amerikai online mintán azt vizsgálta, hogy a társ fő szeretetnyelvén kapott gesztusokkal való elégedettség jobban jósolja-e a kapcsolati elégedettséget, mint a többi nyelvével való elégedettség. A feltevés nem igazolódott. A minőségi idő és az elismerő szavak viszont jobban jósolták a megélt szeretetet és a kapcsolati elégedettséget, mint a résztvevők személyes fő nyelve.
 
-[magyarázat] Ez nem bizonyítja, hogy mindenkinek ez a „legfontosabb” nyelve, de arra utal, hogy a közös, odafigyelő idő széles körben fontos lehet, nem csak azoknak, akiknél a skála magasan ezt jelzi.
+[kutatás] Más képet mutat két párokra épülő vizsgálat. Mostova és munkatársai (2022; 100 heteroszexuális pár) szerint azok, akik úgy fejezték ki az érzéseiket, ahogy a társuk szívesen fogadta, elégedettebbek voltak a kapcsolatukkal és a szexuális életükkel. Coy és Rodriguez (2023; 84 pár) azt találta, hogy az emberek gyakran pontatlanul tudják, a társuk milyen kifejezést kedvel, és a pontosabb ismeret nagyobb elégedettséggel járt együtt.
 
-[kutatás] A partnerrel együtt töltött idő minőségét a figyelemelterelés is rontja. Han és munkatársai 2025-ös vizsgálatában, amelyben 837 egyetemista töltött ki kérdőíveket, a partner telefonhasználata (phubbing) negatívan járt együtt a kapcsolati elégedettséggel, és ezt a kötődési szorongás közvetítette. Yam 2023-ban, 308 fővel hasonlót talált: a partner phubbingja negatívan jósolta a kapcsolati elégedettséget és a megélt kapcsolati minőséget.
+[magyarázat] A kép összetett: úgy tűnik, nem az számít, hogy melyik „nyelv” a társ fő nyelve, hanem az, hogy a másik ismeri-e, mire vágysz, és ez megjelenik-e a gesztusokban. A minőségi idő és az elismerő szavak széles körben fontosak lehetnek, nem csak annak, akinél a skála magasan ezt jelzi. Ha a ti fő nyelvetek eltér, az nem hiba: kérdezd meg a másikat, melyik gesztus esik neki a legjobban, és mondd el, mi esik neked, ahelyett, hogy kitalálnád. Egyik fél sem „tanulja meg” a másik nyelvét egyetlen beszélgetéssel; kisebb, kipróbálható lépések (például egy közös este) többet segítenek.
+
+[kutatás] A partnerrel együtt töltött idő minőségét a figyelemelterelés is rontja. Han és munkatársai (2025) vizsgálatában, amelyben 837 egyetemista töltött ki kérdőíveket, a partner telefonhasználata (phubbing) negatívan járt együtt a kapcsolati elégedettséggel, és ezt a kötődési szorongás közvetítette. Yam (2023) 308 fővel hasonlót talált: a partner phubbingja negatívan jósolta a kapcsolati elégedettséget és a megélt kapcsolati minőséget.
 
 [magyarázat] Mindkettő egyszeri felmérés, az irányt nem lehet belőlük kiolvasni. Annyit viszont jeleznek, hogy a figyelem nem az órák száma kérdése.
 
@@ -110,7 +112,7 @@ A határok helyi megállapodások, nem normák.
 
 **Ritka (0–3).** A közös idő ritkán lett az első választásod. Lehet, hogy más csatornák erősebbek, vagy hogy az együttlét nálad most nem hiányzik.
 
-**Közepes (4–8).** A figyelem és a közös idő fontos, de nem az egyetlen lényeges dolog. Ez a leggyakoribb tartomány.
+**Közepes (4–8).** A figyelem és a közös idő fontos, de nem az egyetlen lényeges dolog. Ez a skála középső tartománya: ha mind a tizenkét párban találomra választanál, kb. 6 lenne az átlagos pontszám.
 
 **Gyakori (9–12).** A jelenlét nálad gyakran előre kerül. Ha a mostani életed ezt nem engedi, érdemes konkrét, kicsi időpontokat tervezni, és megbeszélni, mi számít „igazi” együttlétnek.
 
@@ -118,7 +120,7 @@ Egyik tartomány sem érték vagy hiba. A jó kérdés: mit kezdesz a pontszámm
 
 ## Esetek
 
-Krisztina, Máté és Erzsébet nem létező személyek, csak példák. A saját utad másképp is kinézhet.
+Krisztina, Máté és Ferenc nem létező személyek, csak példák. A saját utad másképp is kinézhet.
 
 ### Krisztina, 38 éves, ápolónő
 
@@ -146,23 +148,23 @@ Máté párja gyakran görgeti a telefonját, amikor beszélgetnek. Máté egyre
 
 Megállapodnak abban, hogy az esti félórában a telefonok másik szobában vannak.
 
-[kérdés] Mit tartasz fontosabbnak: hogy figyeljenek, vagy hogy ne éld meg számonkérésnek?
+[kérdés] Mit nehezebb kimondani: hogy figyelmet kérsz, vagy hogy ezt nem számonkérésnek szánod?
 
-### Erzsébet, 71 éves, nyugdíjas
+### Ferenc, 71 éves, nyugdíjas
 
-Erzsébet férje egész nap a kertben van. Erzsébet nem a munkát bánja, hanem azt, hogy már évek óta nem beszélgetnek igazán.
+Ferenc felesége egész nap a kertben van. Ferenc nem a munkát bánja, hanem azt, hogy már évek óta nem beszélgetnek igazán.
 
-[példa] Erzsébetnél a közös idő megvan fizikailag, de nincs közös téma. A közös tevékenység lehet híd.
+[példa] Ferencnél a közös idő megvan fizikailag, de nincs közös téma. A közös tevékenység lehet híd.
 
 > „Gyere be, ülj le velem egy kicsit.”
 > „Mit csináljunk?”
 > „Semmit. Csak mesélj, mi volt ma a kertben.”
 
-A férj másnap magával viszi Erzsébetet a kertbe, és megmutatja a vetést.
+A felesége másnap magával viszi Ferencet a kertbe, és megmutatja a vetést.
 
 [kérdés] Milyen közös tevékenység nyithatna beszélgetést nálatok?
 
-**Mit mutat a három történet együtt?** Krisztinánál az idő mennyisége, Mátéval a figyelem minősége, Erzsébetnél a közös tartalom hiányzott. A minőségi idő ezért gyakran nem több óra, hanem pontosabb szándék.
+**Mit mutat a három történet együtt?** Krisztinánál az idő mennyisége, Mátéval a figyelem minősége, Ferencnél a közös tartalom hiányzott. A minőségi idő ezért gyakran nem több óra, hanem pontosabb szándék.
 
 ## Kommunikációs példák
 
@@ -209,10 +211,10 @@ Beszéljétek meg, mikor van közös, és mikor van külön idő. Tartsatok be e
 
 ## Mikor érdemes segítséget kérni?
 
-Szakember felé érdemes fordulni, ha a magány vagy szomorúság hosszan megmarad, ha a társad elvág a barátaidtól és a családodtól, vagy ha hónapok óta nem találjátok az utat egymáshoz. Ha úgy érzed, nem bírod tovább, vagy bántani akarod magad, a 116-123-as számon a Lelki Elsősegély Telefonszolgálat veled beszél; közvetlen életveszélynél hívd a 112-t.
+Szakember felé érdemes fordulni, ha a magány vagy szomorúság hosszan megmarad, ha a társad elvág a barátaidtól és a családodtól, ellenőrzi, kivel és mikor találkozol, vagy ha hónapok óta nem találjátok az utat egymáshoz. Ha a kapcsolatban félsz, vagy megfélemlítenek, az nem szeretetnyelv kérdése: közvetlen veszélyben hívd a 112-t, egyébként beszélj háziorvossal vagy pszichológussal. Ha úgy érzed, nem bírod tovább, vagy bántani akarod magad, a 116-123-as számon a Lelki Elsősegély Telefonszolgálat veled beszél; közvetlen életveszélynél hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet Flicker és Sancier-Barbosa (2025) munkáján túl Mostova és munkatársaira (2022; 100 pár, a társ kívánsága szerinti szeretetkifejezés magasabb elégedettséggel járt), Coy és Rodriguezre (2023; 84 pár, pontosabb ismeret és nagyobb elégedettség), valamint a phubbingot vizsgáló Han és munkatársaira (2025), illetve Yamra (2023) támaszkodik.
+[kutatás] A fejezet Flicker és Sancier-Barbosa (2025) munkáján túl Mostova és munkatársai (2022; 100 pár), Coy és Rodriguez (2023; 84 pár), valamint a phubbingot vizsgáló Han és munkatársai (2025) és Yam (2023) vizsgálatára épül.
 
-Mindez keresztmetszeti és korlátozott minták eredménye, ok-okozatot nem bizonyít, a modell empirikus támasza pedig gyenge. A helyi kérdőív kényszerválasztásos, nem validált fordítás: nem diagnosztizál és nem értékeli a kapcsolatodat, csak egy pillanatot rögzít.
+Mindez keresztmetszeti és korlátozott minták eredménye, ok-okozatot nem bizonyít. Chapman fő feltevését, hogy a társ fő nyelvén adott gesztus a legfontosabb, az idézett legújabb vizsgálat nem támasztotta alá. A helyi kérdőív kényszerválasztásos, nem validált fordítás: nem diagnosztizál és nem értékeli a kapcsolatodat, csak egy pillanatot rögzít.

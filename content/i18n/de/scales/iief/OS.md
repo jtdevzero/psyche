@@ -19,7 +19,9 @@ Die beiden Items lauten sinngemäß: „Wie zufrieden warst du insgesamt mit dei
 
 Das Instrument wurde von Rosen und Kolleginnen und Kollegen entwickelt: fünfzehn Fragen, fünf Bereiche (Erektion, Orgasmus, Verlangen, Zufriedenheit beim Geschlechtsverkehr und allgemeine Zufriedenheit) und eine sprachliche Validierung in zehn Sprachen (Rosen et al., 1997). Die Übersetzung der lokalen Version ist nicht Item für Item überprüft, und eine Validierung der ungarischen Version habe ich nicht gefunden; deshalb lässt sich die Zahl nicht mit veröffentlichten Werten vergleichen. Die Bereichsgrenzen sind eigene Festlegungen, keine klinischen Grenzwerte.
 
-Zwei Items sind wenig: Eine Antwort verschiebt dich um ein Fünftel auf der Skala, lies deshalb aus dem Unterschied zwischen 7 und 8 nicht zu viel heraus. Die Skala misst die Zufriedenheit, nicht, was dazu geführt hat. Ebenso wenig zeigt sie, was dein Partner oder deine Partnerin denkt, ob du Verlangen hast oder ob die Unzufriedenheit aus dem Körper, der Beziehung oder den Erwartungen kommt. Sie stellt keine Diagnose, und für den Begriff des „normalen Sexuallebens“ hat sie keinen Maßstab.
+Zwei Items sind wenig: Der Bereich 2–10 umfasst acht Punkte, und ein Schritt in einer Antwort verschiebt ihn um einen Punkt, lies also aus dem Unterschied zwischen 7 und 8 nicht zu viel heraus. Die Skala misst die Zufriedenheit, nicht, wodurch sie entstanden ist. Sie zeigt auch nicht, was dein Partner denkt, ob du Verlangen hast oder ob die Unzufriedenheit vom Körper, von der Beziehung oder von den Erwartungen kommt. Sie stellt keine Diagnose und hat keinen Maßstab für ein „normales Sexualleben“.
+
+Die Items fragen nach einer „partnerschaftlichen sexuellen Beziehung“ und nach dem „Sexualleben“. Verstehe das nicht nur als Geschlechtsverkehr: Wenn dein Sexualleben nicht auf Geschlechtsverkehr zentriert ist oder dein Partner dasselbe Geschlecht hat, sind die beiden Fragen trotzdem gültig, denn sie fragen nach Zufriedenheit, nicht nach Häufigkeit oder Art. Die übrigen Bereiche des Fragebogens (vor allem Erektion und Zufriedenheit mit dem Verkehr) sind dagegen für die engere, verkehrszentrierte Lebenssituation geschrieben, sodass der Wert dort deine Erfahrung weniger gut abbildet.
 
 ## Wie es funktioniert {d}
 
@@ -80,7 +82,9 @@ Die vier Bereiche (2–3, 4–5, 6–7, 8–10) haben wir im Verhältnis der mö
 
 **Mittel (4–5).** Du hast ein gemischtes Bild: Mit manchem bist du zufrieden, mit anderem nicht. Das kann der typische Bereich der meisten Menschen sein, aber die Skala beweist das nicht.
 
-**Gut oder hoch (6–10).** Insgesamt bist du zufrieden. Das bedeutet keine Perfektion und schließt nicht aus, dass du in einem Bereich etwas ändern möchtest. Frag dich auch, ob der andere es genauso empfindet.
+**Gut (6–7).** Insgesamt bist du eher zufrieden, aber es gibt etwas, das du gern ändern würdest. Dieser Bereich ist oft ein realistisches Bild: Es muss nicht „perfekt“ sein.
+
+**Hoch (8–10).** Insgesamt bist du sehr zufrieden. Trotzdem möchtest du in einem Bereich vielleicht etwas ändern, und das ist in Ordnung. Frag dich auch, ob die andere Person genauso empfindet.
 
 ## Fälle
 

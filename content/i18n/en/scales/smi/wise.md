@@ -39,6 +39,12 @@ Trigger: a conflict, a criticism, a pressure to decide, a tired evening. Feeling
 
 [magyarázat] The lesson for us is that wisdom doesn't require cooling yourself down. The second item of the questionnaire, naming the emotion, fits this picture better than "I am disciplined and calm". This is our interpretation, the authors did not write in the language of modes.
 
+The items also include self-compassion as a separate strand.
+
+[kutatás] According to the 2023 review by Neff, self-compassion has three elements (kindness toward yourself, recognizing common humanity, mindful presence), and the decrease of their counterparts (self-judgment, isolation, over-identification) belongs here too. In the meta-analysis by MacBeth and Gumley (2012), summarizing 20 samples from 14 studies, there was a large negative association between self-compassion and psychological symptoms (r = −0.54). According to the meta-analysis by Kirby and colleagues (2017), summarizing 21 randomized studies (1285 participants), compassion-based interventions increased self-compassion (d = 0.70) and reduced depression (d = 0.64) and anxiety (d = 0.49).
+
+[magyarázat] This is cross-sectional and experimental background, not a validation of our five items, but it shows that the item "I am compassionate with myself" is not marginal: besides slowing down and naming, this too can be practiced.
+
 ## Where it may come from, and how it can grow {d}
 
 Five sentences don't show how this state formed in you, nor why it is hard to reach in certain situations. The four conceivable directions can also appear together, and we don't know that any of them is true of you.
@@ -100,6 +106,8 @@ The reverse cycle for sustaining the wise state: after a well-considered decisio
 
 ## Areas of life
 
+[kérdés] What does being wise mean for you: calm, honesty, experience or attention to others? This question may also depend on your environment and family, so there is no single right answer. The state described in this chapter is one possible interpretation, not a general definition.
+
 **Romantic relationship.** Here the wise state is about connection instead of arguing: you can say that you were hurt without attacking, and you can ask what the other needed. The difficulty is that it is hardest with the closest person: the strongest attachment feelings also speak up here.
 
 **Family.** In the family of origin old roles return easily, and we can become small children even in situations where at work we have long been adults. It is worth observing where you can stay wise for longer, and where you slide back in the first minute.
@@ -123,6 +131,12 @@ So the task of the mode is not for you to always be composed, but for composure,
 ## Telling it apart
 
 **Wise and Healthy Adult.** The Healthy Adult mode is the recognized pole of the schema therapy mode system: the adult part that cares, sets boundaries and meets needs. Our Wise Adult addition highlights a narrower, reflective side of this, slowing down, naming emotions and value-driven decision. The two scales can overlap and can be high together, but the wise mode does not replace the healthy one.
+
+**Read together.** If you are high on both scales, you can probably often reach the state that slows down and decides by your values, and the caring adult who sets boundaries is there too. If the Wise Adult is high but the Healthy Adult is low, it is worth checking whether the understanding role covers something up: for example, that you defend your own needs less. If it is the other way around, the healthy side is strong, but in hard moments it is harder to slow down: practicing the "gap" can help there. If both are low, it can also be a sign of exhaustion, not necessarily a lasting state.
+
+[kutatás] According to data from 494 patients treated for borderline personality disorder, in the study by Yakın and colleagues (2026) the Healthy Adult and Vulnerable Child modes played a central role in treatment; in the study by Bamelis and colleagues (2014), examining 323 patients with personality disorders, three years after the start of treatment more people in the schema therapy group had recovered from the personality disorder than with treatment as usual.
+
+[magyarázat] These are clinical samples and do not apply directly to your result, but they show that the healthy adult part is one key to change.
 
 **Wise and Detached Protector.** From outside they can look alike: both seem composed. The difference is in the relationship to emotions. The Detached Protector switches off or removes the feeling, the wise state feels and names it. If behind your calm you find emptiness or numbness, that is not wisdom.
 
@@ -148,31 +162,31 @@ The score is not a measure of character or worth. Use the number as the best exp
 
 ## Cases
 
-Réka, Zsolt and Eszter are fictional characters. They show three different entry points to the wise state; your path may not resemble any of theirs.
+Gergő, Zsuzsa, Eszter and Mária are fictional characters. They show four different entry points to the wise state; your path may not resemble any of theirs.
 
-### Réka, 33, an ambulance nurse
+### Gergő, 33, an ambulance nurse
 
-Réka's colleagues know her as calm, because in an emergency she is the one who calls out the steps aloud. At home, however, with her partner, if someone makes a comment about the household, she gets defensive at once and is louder than she wants to be. She is ashamed that her "professional self" doesn't come home with her.
+Gergő's colleagues know him as calm, because in an emergency he is the one who calls out the steps aloud. At home, however, if his partner makes a comment about the household, he gets defensive at once and is louder than he wants to be. He is ashamed that his "professional self" doesn't come home with him.
 
-[példa] In Réka's case the wise state is tied to the situation: the role frame and the practiced protocol hold her up. At home there is no protocol, and the feelings of closeness are stronger.
+[példa] In Gergő's case the wise state is tied to the situation: the role frame and the practiced protocol hold him up. At home there is no protocol, and the feelings of closeness are stronger.
 
-One evening her partner asks:
+One evening his partner asks:
 
 > "What would you do if a colleague told you about this argument?"
 > "I'd tell them to wait ten minutes and then say what hurt them."
 > "You should try it."
 
-Réka agrees with herself on a short signal: if she feels her voice rising, she goes out to drink some water. The first time she forgets, by the third it works.
+Gergő agrees with himself on a short signal: if he feels his voice rising, he goes out to drink some water. The first time he forgets, by the third it works.
 
-What is worth noticing? Réka didn't lose the ability at home, she lost the frame. The solution is not more self-discipline, but a small, planned frame.
+What is worth noticing? Gergő didn't lose the ability at home, he lost the frame. The solution is not more self-discipline, but a small, planned frame.
 
 [kérdés] Where can you already behave wisely, and what keeps the frame there?
 
-### Zsolt, 52, construction site manager
+### Zsuzsa, 52, construction site manager
 
-For years Zsolt has learned that a leader must stay calm. If he is angry, he withdraws to his office and stays silent. According to his wife, you can feel for weeks if something is bothering him, but he says nothing. Zsolt holds: "At least I don't shout."
+For years Zsuzsa has learned that a leader must stay calm. If she is angry, she withdraws to her office and stays silent. According to her husband, you can feel for weeks if something is bothering her, but she says nothing. Zsuzsa holds: "At least I don't shout."
 
-[példa] In Zsolt's case the slowing down is there, but the naming of the emotion is missing. His composure rests on suppression, and the symptom is the long, tense silence.
+[példa] In Zsuzsa's case the slowing down is there, but the naming of the emotion is missing. Her composure rests on suppression, and the symptom is the long, tense silence.
 
 A colleague he has worked with for a long time calls over:
 
@@ -180,9 +194,9 @@ A colleague he has worked with for a long time calls over:
 > "Nothing."
 > "Okay. But to me it looks like you're angry, not calm."
 
-Zsolt is silent for a long time. In the evening he tells his wife: "Yesterday I was angry at the contractor, and I still am. I don't want to argue, I just wanted to say it." His wife quietly takes his hand.
+Zsuzsa is silent for a long time. In the evening she tells her husband: "Yesterday I was angry at the contractor, and I still am. I don't want to argue, I just wanted to say it." Her husband quietly takes her hand.
 
-What is worth noticing? Calm and silence are not the same. For Zsolt the first step was to say that he is angry, which doesn't yet mean an outburst.
+What is worth noticing? Calm and silence are not the same. For Zsuzsa the first step was to say that she is angry, which doesn't yet mean an outburst.
 
 [kérdés] When was the last time you said out loud what you feel, not only what you think?
 
@@ -204,7 +218,25 @@ What is worth noticing? Creating distance is not coldness, but a tool. Eszter us
 
 [kérdés] In whose situation do you see more clearly than in your own, and what would you suggest to them?
 
-**What do the three stories show together?** Réka found the frame, Zsolt the saying of the feeling, Eszter the distance. The three paths are not the same, and none of them is heading toward perfect wisdom: they all point to the wise state being a matter of connection, not of cold analysis.
+### Mária, 45, caregiver
+
+Mária looks after her elderly mother and works as well. For months she has hardly slept, and the wise voice she used to know seems to have gone silent. She scored low on the questionnaire and interprets this as "something broke in me".
+
+[példa] In Mária's case the wise state is not permanently missing: exhaustion and the burden of caregiving consume it. The scale cannot tell the difference, so here the number says more about the situation than about her.
+
+> "When was the last time you slept through a day?"
+> "I don't remember."
+> "Then maybe it is not your wisdom that ran out, but your strength."
+
+As a first step Mária calls a sibling to take over one evening a week, and sleeps through two nights. After that she can bring back the sentence "a pause, then we talk".
+
+What is worth noticing? The wise state is not a matter of willpower. If the physical and emotional reserves are empty, rest and support come first. If this has not improved for weeks, or your mood is persistently low, see your family doctor or a psychologist.
+
+[kérdés] When was the last time you made a decision truly rested?
+
+The last case warns in the opposite direction: the wise role can also be avoidance. Someone who ends an argument with a quick "I understand him" so as not to have to deal with their own anger has not slowed down but sidestepped. The difference is that after slowing down you return to the topic, while with avoidance you do not.
+
+**What do the four stories show together?** Gergő found the frame, Zsuzsa the saying of the feeling, Eszter the distance, and Mária rest and support. The four paths are not the same, and none of them is heading toward perfect wisdom: they all point to the wise state being a matter of connection, not of cold analysis.
 
 ## Communication examples
 

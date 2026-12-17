@@ -21,7 +21,13 @@ The questions probe how hard it is for you to stay with a tiring task, how much 
 
 The score does not indicate addiction, attention-deficit disorder or an impulse control disorder, and it does not rule them out either. Such conditions require professional assessment. The questionnaire does not measure willpower as a fixed trait: self-control depends on the situation, and gets worse for everyone when tired, stressed or short of sleep.
 
-The schema is also helped along by the fact that momentary comfort arrives immediately and for certain, while the long-term reward is distant and uncertain. The brain naturally overvalues this difference, so a constant inner effort has to be maintained for the planned behavior. For someone who is tired, hungry or tense, this effort is even harder.
+The schema is also helped along by the fact that momentary comfort arrives immediately and for certain, while the long-term reward is distant and uncertain.
+
+[modell] According to many people's experience, a near reward pulls harder than a distant one, so for the planned behavior a constant inner effort has to be maintained. For someone who is tired, hungry or tense, this effort is even harder.
+
+Besides the score, the questionnaire also gives, as a supplementary indicator, how many items you answered with 5 or 6 ("mostly characteristic" or "perfectly characteristic") and what share of all items that is. This is not a threshold and not a diagnosis: it shows whether behind the average there are a few strong items or many medium answers. Behind two identical averages there can be three very strong items for one person and nine medium ones for another, and the two call for different things. So it is worth reading the average together with the number of 5–6 answers.
+
+The items include, for example, giving up a habit (drinking, smoking, overeating) and impulsive behavior as well. So a high value can partly come from these too. If the difficulty is connected with substance use, or you find it hard to keep your alcohol or sedative use under control, the AUDIT questionnaire and a professional (family doctor, addiction specialist) give a more precise picture than this schema.
 
 ## How it works {d}
 

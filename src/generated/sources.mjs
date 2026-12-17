@@ -4446,6 +4446,12 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "snell1991": [
+  "Snell és mtsai · Development of the Sexual Awareness Questionnaire: Components, reliability, and validity",
+  "Az eredeti közlemény (SAQ)",
+  "https://doi.org/10.1007/bf00850140",
+  1991
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

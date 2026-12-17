@@ -19,6 +19,8 @@ Das VIA-72 auf dieser Seite fragt vierundzwanzig Stärken ab, jede mit drei Auss
 
 Die Skala misst nicht, wie dankbar du anderen gegenüber tatsächlich bist, sondern nur, wie sehr du dich so beschreibst. Sie zeigt nicht, ob deine Dankbarkeit aufrichtig ist oder eine Höflichkeitsgewohnheit, und auch nicht, wie viel Schweres du nebenbei trägst. Da der Wert aus nur drei Antworten besteht, ist der Unterschied zwischen 10 und 11 Rauschen. Der Wert ergibt eine Rangfolge unter deinen Stärken zu einem bestimmten Zeitpunkt, kein moralisches Urteil.
 
+Im VIA-Ergebnis ist der Platz der Dankbarkeit in der Rangfolge der 24 Stärken ebenso wichtig wie die Summe der drei Antworten. Steht die Dankbarkeit weit oben in der Liste, ist sie im Vergleich zu den anderen eine deiner charakteristischsten Stärken; steht sie am Ende, heißt das nicht, dass du undankbar bist, sondern nur, dass deine anderen Stärken sich gerade stärker zeigen oder dass Dankbarkeit im Moment schwerer fällt. Die Rangfolge ist relativ: Ein niedriger Platz kann auch bei einem Menschen mit hohen Werten und vielen Stärken vorkommen. Liegt die Dankbarkeit im unteren Drittel, lohnt es sich zu prüfen, ob Müdigkeit, ein Gefühl der Verschuldung oder einfach fehlende Übung dahintersteht.
+
 Die Bereiche zieht hier die Oberfläche, sie stammen nicht aus einer Norm der Fachliteratur.
 
 ## Wie es funktioniert {d}
@@ -29,13 +31,15 @@ Die Bereiche zieht hier die Oberfläche, sie stammen nicht aus einer Norm der Fa
 
 [kutatás] Emmons und McCullough (2003) teilten Teilnehmende in Experimenten drei Gruppen zu: Die eine notierte Ärgernisse, die andere Dinge, für die sie dankbar war, die dritte neutrale Ereignisse (oder Vergleiche). Wer Dankbares aufschrieb, zeigte bei mehreren Maßen ein besseres Wohlbefinden, wenn auch nicht bei allen, und am stärksten war die Wirkung auf die positiven Gefühle. An der dritten Studie nahmen auch Menschen mit neuromuskulären Erkrankungen teil.
 
-[magyarázat] Demnach ist Dankbarkeit nicht bloß die Folge guter Laune: Sie kann auch eine erlernbare Gewohnheit sein, aber die Wirkungen sind mäßig und vom Ergebnismaß abhängig.
+[kutatás] Nach der Metaanalyse von Diniz und Kollegen (2023) mit 64 randomisierten Studien berichteten Personen, die Dankbarkeitsinterventionen erhielten, mehr Dankbarkeit, bessere psychische Gesundheit sowie weniger Angst und depressive Symptome.
+
+[magyarázat] Demnach ist Dankbarkeit nicht bloß eine Folge guter Laune: Sie kann auch eine erlernbare Gewohnheit sein. Die Ergebnisse sind nicht bei jedem Maß gleich, und die Art der Interventionen unterscheidet sich je nach Studie, deshalb lässt sich die Größe des Effekts nicht für einzelne Personen berechnen.
 
 ## Woher es kommen kann {d}
 
 Drei Items sagen nicht, wodurch gerade deine Dankbarkeit so geworden ist. Ich beschreibe vier mögliche Wege, und sie können miteinander verbunden sein.
 
-[magyarázat] Ein Weg ist das Vorbild: Wer als Kind erlebt hat, dass Erwachsene danken und erwähnen, was gelungen ist, übernimmt die Geste leichter. Ein anderer ist die erfahrene Hilfe: Wenn du weißt, dass jemand auf dich geachtet hat und dir das wichtig war, kommt Dankbarkeit von selbst. Der dritte ist das Training der Aufmerksamkeit: Wer übt, das Gute zu bemerken, findet es mit der Zeit häufiger. Der vierte ist die aus Schwierigkeiten gelernte Wertschätzung: Nach einer Krankheit oder einem Verlust sehen viele wieder, was da ist.
+[modell] Ein Weg ist das Vorbild: Wer als Kind erlebt hat, dass Erwachsene danken und erwähnen, was gelungen ist, übernimmt die Geste leichter. Ein anderer ist die erfahrene Hilfe: Wenn du weißt, dass jemand auf dich geachtet hat und dir das wichtig war, kommt Dankbarkeit von selbst. Der dritte ist das Training der Aufmerksamkeit: Wer übt, das Gute zu bemerken, findet es mit der Zeit häufiger. Der vierte ist die aus Schwierigkeiten gelernte Wertschätzung: Nach einer Krankheit oder einem Verlust sehen viele wieder, was da ist.
 
 [magyarázat] Auch das Umgekehrte kann zutreffen: Wenn das Umfeld kritisch oder fordernd war oder du Hilfe als Pflicht, als Schuld erlebt hast, könnte Dankbarkeit mit Anspannung verbunden gewesen sein. Das ist kein Fehler, sondern ein nachvollziehbares Lernergebnis. Über den Ursprung gibt es Annahmen, keine sicheren Tatsachen.
 
@@ -63,6 +67,8 @@ Die Sätze sind nicht falsch, enthalten aber eine Verzerrung. Der erste erweckt 
 Der aufrechterhaltende Kreislauf kann zwei Formen haben. In der aufbauenden Variante tut der ausgesprochene Dank dem anderen gut, der beim nächsten Mal gern wieder hilft, und auch du nimmst mehr wahr. In der aushöhlenden Variante wird der Dank förmlich (ein routinemäßiges „Danke“) oder wird aus Pflicht oder Schuldgefühl gesagt, und daraus baut sich nichts auf.
 
 ## Lebensbereiche
+
+**Dank und soziale Bedeutung.** Je nach Umfeld bedeutet „danke“ etwas anderes: Mancherorts ist es eine Höflichkeitsform, anderswo eine ernste Geste, und wieder anderswo schafft es eine Schuld. Erlebst du Dank als Pflicht zur Gegenleistung, kann Dankbarkeit unangenehm sein. Es lohnt sich zu unterscheiden: Dank betrifft das Bemerken, nicht dass du etwas schuldest. Hat die Nachbarin dein Paket hereingeholt, genügt „danke, es war sehr schön, dass du an mich gedacht hast“, du musst nicht sofort etwas zurückgeben.
 
 **Partnerschaft.** Dankbarkeit heißt, die alltäglichen Kleinigkeiten zu benennen: wer gekocht hat, wer das Kind abgeholt hat. Bleibt sie aus, fühlt sich der andere unzufrieden.
 

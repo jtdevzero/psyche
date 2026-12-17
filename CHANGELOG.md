@@ -2,6 +2,16 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (14. csomag)
+
+- **Fejezetek:** bf.A, ecrrs.anx, iief.OS, love.B, phq9.total, saq.SA, smi.wise, via.gratitude, ysq.is. A lektori jelentés 20 KÖZEPES és 39 KISEBB észrevételét javítottuk, a 26 bővítési javaslatot megírtuk (új szakaszok, bekezdések, esetek; pl. smi.wise Mária-esete, phq9 bipoláris és „tizedik kérdés” bekezdése, ysq 5–6-os válaszok mutatója).
+- **Szakirodalom:** 78 forrásbejegyzés kapott `check` és `claimCheck` mezőt PubMed-rekordból; új forrás: `snell1991` (részben alátámasztott, az eredeti absztrakt nem érhető el). Hibás állítások pontosítva (pl. Kotov, Anglim, Byers, Beaulieu, Flicker, Tavares, Li 2019). A 116-006 és a NANE-szám nem került be, mert az engedélyezett forrásokból nem ellenőrizhető.
+- **Pontozás:** nem változott; a sávleírások a műszerfájlokhoz igazodnak (bf 5 sáv, smi.wise öt félig nyílt tartomány, saq 9–17/18–26/27–35/36–45, iief 6–7 és 8–10).
+- **Krízisblokk:** a phq9 krízis- és 9. tétel szövege érintetlen.
+- **Fordítás:** a kilenc fejezet en/de blokkszerkezete a magyarhoz igazítva; az új szövegek gépi fordítással készültek, a kisebb szövegjavítások (esetnevek, sávleírások, évszámok) az en/de-ben még nem mind követve.
+- **Mérés (audit):** bf.A 3387 szó, 7,6% közös; ecrrs.anx 1966, 9,0%; iief.OS 1842, 8,7%; love.B 1911, 8,1%; phq9.total 2223, 8,5%; saq.SA 1792, 7,6%; smi.wise 4099, 6,6%; via.gratitude 1899, 8,1%; ysq.is 3268, 8,4%. Teljes oldal: 264/264 szint-minimum, közös szöveg 7,7%.
+- **Tesztek:** build-index, content-audit, content-trend, stamp-sw `--check`, check, v4-test, content-lint, content-audit, consistency, perf-budget, translation-completeness, i18n-check `--strict`, verify-sources-test: mind zöld.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

@@ -24,19 +24,23 @@ updated: 2026-12-15
 
 A kilenc tétel a depressziós epizód kilenc tünetét követi, a válaszok „egyáltalán nem” (0), „néhány napon” (1), „a napok több mint felén” (2) és „majdnem minden nap” (3). Az utolsó, kilencedik tétel a halálgondolatokra és az önsértésre vonatkozó gondolatokra kérdez. Ezen kívül a kitöltés végén egy pontozatlan kérdés azt tisztázza, mennyire nehezítették a tünetek a mindennapokat.
 
-Az eszköz Kroenke, Spitzer és Williams 2001-es közleményéből ismert. Alapvetően 6000 háziorvosi és nőgyógyászati betegen vizsgálták; egy 580 fős részmintán független szakember interjújához viszonyították. A 10 vagy annál magasabb összpontszám 88%-os érzékenységgel és 88%-os fajlagossággal jelezte a major depressziót, a szerzők pedig az 5, 10, 15 és 20 pontot nevezték el enyhe, közepes, közepesen súlyos és súlyos tünetszintnek.
+Az eszköz Kroenke, Spitzer és Williams 2001-es közleményéből ismert.
 
-Az itteni kérdéssor magyarra átültetett helyi szöveg; magyar validációs vizsgálatot nem találtam hozzá. Az 5/10/15/20-as lépcsők az angol nyelvű eredeti közleményből jönnek, a magyar változatra nem igazolták őket. A PHQ-9 nem azt mondja meg, hogy depressziós vagy-e: a diagnózishoz szakember interjúja kell, és a kérdőív más lelki és testi állapotokat sem különít el.
+[kutatás] Kroenke és munkatársai (2001) vizsgálatában 6000 háziorvosi és nőgyógyászati beteg töltötte ki a kérdőívet; egy 580 fős részmintán független szakember interjújához viszonyították. A 10 vagy annál magasabb összpontszám 88%-os érzékenységgel és 88%-os fajlagossággal jelezte a major depressziót, az 5, 10, 15 és 20 pontot pedig enyhe, közepes, közepesen súlyos és súlyos tünetszintnek nevezték.
 
-[kutatás] Manea és munkatársai 18 vizsgálatot (7180 fő) összegző elemzése szerint a 8 és 11 közötti határértékek hasonlóan elfogadhatóan működtek, vagyis a 10 nem egyetlen természeti határ. Levis és mtsai egyéni adatokon alapuló metaanalízise a PHQ-9 pontosságát az 5–15 pontos határértékekre vizsgálta.
+Az itteni kérdéssor magyarra átültetett helyi szöveg. A PubMed-keresésem nem talált a PHQ-9 magyar változatának validálását bemutató közleményt; ez nem zárja ki, hogy hazai folyóiratokban vagy szakkönyvekben létezik ilyen, de az itteni fordítást nem ehhez igazítottuk. Az 5/10/15/20-as lépcsők az angol nyelvű eredeti közleményből jönnek, a magyar változatra nem igazolták őket. A PHQ-9 nem azt mondja meg, hogy depressziós vagy-e: a diagnózishoz szakember interjúja kell, és a kérdőív más lelki és testi állapotokat sem különít el.
+
+[kutatás] Manea és munkatársai 18 vizsgálatot (7180 fő) összegző elemzése szerint a 8 és 11 közötti határértékek hasonlóan elfogadhatóan működtek, vagyis a 10 nem egyetlen természeti határ. Levis és mtsai (2019) egyéni adatokon alapuló metaanalízise az 5–15 pontos határértékeket vizsgálta: félig strukturált interjúk mellett a 10 pontos határnál volt a legjobb az érzékenység és a fajlagosság együtt (0,88, illetve 0,85).
 
 ## Hogyan működik {d}
 
 [modell] A lehangoltság tünetei kapcsolódnak egymáshoz. A kevesebb öröm a visszahúzódást erősíti, a visszahúzódás csökkenti a jó élményeket, a kevés alvás pedig a hangulatot és a figyelmet is rontja. Mire észreveszed, már több területen jelentkezik a nehézség.
 
-Tipikus szereplő a rágódás: ugyanaz a szomorú, önbíráló gondolatsor jár körbe, és közben nem jut előbbre semmi. Kovács és munkatársai metaanalízise a rágódást a major depresszió és a bipoláris zavar egyik jelentős folyamataként írja le. A szégyen is ide kapcsolódik: Kim és mtsai 108 vizsgálatának összegzésében a szégyen és a depressziós tünetek közötti kapcsolat (r = 0,43) erősebb volt, mint a bűntudaté (r = 0,28).
+Tipikus szereplő a rágódás: ugyanaz a szomorú, önbíráló gondolatsor jár körbe, és közben nem jut előbbre semmi. A szégyen is ide kapcsolódhat.
 
-[kutatás] Teasdale és munkatársai 2002-es vizsgálata szerint a metakognitív tudatosság, vagyis az, hogy a gondolataidat gondolatnak látod, nem ténynek, a visszaesés megelőzéséhez kapcsolódott. Kuyken és munkatársai metaanalízise a mindfulness-alapú kognitív terápiát a depressziós visszaesés megelőzésében vizsgálta.
+[kutatás] Kovács és munkatársai (2020) metaanalízise szerint a rágódás a major depresszióban és a bipoláris zavarban is jelentős folyamat. Kim és munkatársai (2011) 108 vizsgálat összegzésében a szégyen és a depressziós tünetek közötti kapcsolat (r = 0,43) erősebb volt, mint a bűntudaté (r = 0,28).
+
+[kutatás] Teasdale és munkatársai (2002) vizsgálata szerint a metakognitív tudatosság, vagyis az, hogy a gondolataidat gondolatnak látod, nem ténynek, a visszaesés megelőzéséhez kapcsolódott. Kuyken és munkatársai (2016) metaanalízise szerint a mindfulness-alapú kognitív terápiát kapó, visszatérő depressziós betegeknél kisebb volt a visszaesés kockázata (kockázati arány 0,69 azokhoz képest, akik nem kaptak ilyen terápiát).
 
 [magyarázat] Ezek csoportszintű eredmények. Önmagukban nem mondják meg, nálad mi tartja fenn a hangulatot, de jelzik, hová érdemes nézni: az alvásra, a visszahúzódásra és a gondolati körökre.
 
@@ -46,7 +50,7 @@ Egyetlen ok nincs, és a te okodat ez a kilenc kérdés nem tudja megmutatni. Az
 
 [modell] Az egyik útvonal a biológiai érzékenység: aki örökletesen vagy testi okból (betegség, hormonális változás, fájdalom, alváshiány) érzékenyebb, kisebb stressztől is elfáradhat. A második a tanult minta: ha gyerekként azt tapasztaltad, hogy a nehézségeket egyedül kell elbírni, vagy a hibáidra szigor jött, az önbíráló belső hang könnyebben kialakulhat. A harmadik az aktuális terhelés: veszteség, kiégés, magány, munkahelyi vagy anyagi nehézség, nagy életváltozás.
 
-[kutatás] Koutsimani és munkatársai szisztematikus áttekintése szerint a kiégés és a depresszió között szoros kapcsolat látszik, de Bianchi és munkatársai áttekintése azt is mutatja, hogy a két fogalom átfedése vitatott.
+[kutatás] Koutsimani és munkatársai (2019) metaanalízise jelentős kapcsolatot talált a kiégés és a depresszió között (r = 0,52), de a szerzők szerint nincs egyértelmű átfedés: a két fogalom elkülönülő. Bianchi és munkatársai (2015) áttekintése szerint viszont a két állapot elhatárolása fogalmilag törékeny, az átfedés vitatott.
 
 [magyarázat] Nem szükséges, hogy különösebb esemény érjen, és nem kell, hogy a gyermekkorod nehéz legyen ahhoz, hogy a lehangoltság megjelenjen. Az is lehet, hogy testi ok áll mögötte. Ezért érdemes szakemberrel átnézni az alvást, a pajzsmirigyet, a gyógyszereket és a vérképet is.
 
@@ -79,7 +83,7 @@ Gyakori kiváltók: egy veszteség, a munka elvesztése vagy túlterhelés, hoss
 
 **Kapcsolatok.** A lehangoltság elhúzódhat a párkapcsolatban úgy, hogy a másik nem érti, miért vagy távol, és elutasítottnak érzi magát.
 
-**Család.** A családtagok gyakran „kérjük, kapd össze magad” üzenetet küldenek, ami nem segít. Egy kérdés („hogy vagy valójában?”) többet ér.
+**Család.** A családtagok gyakran „kérjük, kapd össze magad” üzenetet küldenek, ami nem segít. Egy kérdés („hogy vagy valójában?”) gyakran többet segít.
 
 **Egészség.** Az alvás, az étvágy, a fájdalom és az alkoholfogyasztás szorosan kapcsolódik a hangulathoz.
 
@@ -99,6 +103,8 @@ Gyakori kiváltók: egy veszteség, a munka elvesztése vagy túlterhelés, hoss
 
 **Szorongás.** Gyakran együtt jelennek meg. A GAD-7 külön kérdőív a szorongásra.
 
+**Bipoláris zavar.** A PHQ-9 nem különíti el a bipoláris zavar depressziós szakaszát az egypólusú depressziótól. Ha az életedben valaha volt szokatlanul felfokozott időszak (kevés alvás mellett is sok energia, száguldó gondolatok, elszabadult költekezés), ezt mindenképp mondd el az orvosnak: a kezelés ilyenkor más lehet. Antidepresszánst csak orvos kezdhet el és hagyhat abba, magadtól ne tedd, mert hirtelen elhagyása elvonási tüneteket és a tünetek visszatérését okozhatja.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 Az alábbi sávok Kroenke és munkatársai 2001-es közleményéből származnak, a magyar fordítás validálatlan. Nem diagnózis.
@@ -113,11 +119,17 @@ Az alábbi sávok Kroenke és munkatársai 2001-es közleményéből származnak
 
 **20 vagy több: súlyos tünetek.** Ez a tünetszint mielőbbi szakmai megbeszélést érdemel, nyugodtan, de ne halogasd.
 
-Ha a 9. kérdésre bármi mást jelöltél, mint a „egyáltalán nem”, vagy ha az összpontszámod legalább 20, a kérdőív eredménye mellett támogatás jelenik meg. A 9. tételen megjelölt válasz nem azt jelenti, hogy veszélyben vagy, de komolyan kell venni: Simon és munkatársai 84 418 járóbeteg adatai alapján azt találták, hogy a 9. tételre adott válasz az egy éven belüli öngyilkossági kísérlet kockázatát jelezte; Rossom és munkatársai 297 290 beteg adatán hasonló eredményt kaptak. Ez csoportszintű összefüggés, nem jóslat rólad.
+**A tizedik kérdés.** A kitöltés végén jelölt, pontozatlan kérdés azt mutatja, mennyire nehezítették a tünetek a munkádat, az otthoni teendőidet vagy a kapcsolataidat („egyáltalán nem”, „kissé”, „nagyon”, „rendkívül”). Nem része az összegnek, mégis sokat mond: két azonos pontszám mögött nagyon eltérő mindennapok lehetnek. Ha „nagyon” vagy „rendkívül” nehezítették az életedet, az akkor is ok a beszélgetésre, ha az összpontszám alacsony. Ha „egyáltalán nem”, az nem azt jelenti, hogy nincs mit észrevenni, csak azt, hogy a mindennapjaid egyelőre működnek.
+
+Ha a 9. kérdésre bármi mást jelöltél, mint az „egyáltalán nem” választ, vagy ha az összpontszámod legalább 20, a kérdőív eredménye mellett támogatás jelenik meg. A 9. tételen megjelölt válasz nem azt jelenti, hogy veszélyben vagy, de komolyan kell venni.
+
+[kutatás] Simon és munkatársai (2013) 84 418 járóbeteg adatai alapján azt találták, hogy a 9. tételre adott válasz az egy éven belüli öngyilkossági kísérlet kockázatát jelezte; Rossom és munkatársai (2017) 297 290 járóbeteg adatán azt találták, hogy a mindennapos gondolatok az öngyilkossági kísérlet és a halál kockázatát is megnövelték.
+
+[magyarázat] Ez csoportszintű összefüggés, nem jóslat rólad.
 
 ## Esetek
 
-Az alábbi három ember kitalált, nincs valódi párja. Nem minta, amelyhez magadat mérned kellene.
+Az alábbi három ember kitalált, nincs valódi megfelelőjük. Nem minta, amelyhez magadat mérned kellene.
 
 ### Bence, 34 éves, logisztikai munkatárs
 
@@ -132,9 +144,9 @@ Bence a költözés és a munkahelyváltás után alig alszik. A PHQ-9-en 8 pont
 
 Bence két hétig fix lefekvési időt tart. A következő kitöltésnél 5 pontot kap.
 
-Mi látszik ebből? Egy rendszeres lefekvési időpont nem gyógyszer, de itt a fáradtság sokat visszahúzott.
+Mi látszik ebből? Egy rendszeres lefekvési időpont nem gyógyszer, de itt a fáradtság sokat rontott a hangulaton.
 
-[kérdés] Melyik rutin esne ma a legkönnyebben, hogy tegyél a pihenésedért?
+[kérdés] Melyik rutin esne ma a legkönnyebben, hogy tégy a pihenésedért?
 
 ### Ilona, 52 éves, óvónő
 
@@ -166,7 +178,7 @@ Dani időpontot kér. A második beszélgetés után két kisebb célt tűz ki: 
 
 Mi látszik ebből? A visszahúzódás tünet és fenntartó tényező is, és a kis lépés ezt töri meg.
 
-[kérdés] Melyik társas helyzet vinne a legkisebb erőfeszítésébe a héten?
+[kérdés] Melyik társas helyzet kerülne a legkisebb erőfeszítésedbe a héten?
 
 **Mi közös a három történetben?** A pontszám egyiküknél sem döntött, hanem beszélgetést indított el: Bencénél az alvásról, Ilonánál a gondolatairól, Daninál a visszahúzódásról.
 
@@ -215,11 +227,11 @@ Mondj el egy valódi mondatot valakinek arról, hogyan vagy.
 
 ## Mikor érdemes segítséget kérni?
 
-Két hétnél tovább tartó, a napjaidat megnehezítő vagy romló tünetekkel érdemes a háziorvosodhoz vagy pszichológushoz fordulni. Ha felmerül benned, hogy jobb lenne meghalni, vagy hogy kárt tégy magadban, ne bízd magadra az éjszakát: a 116-123-as Lelki Elsősegély Telefonszolgálatot ingyen felhívhatod, közvetlen veszélyben pedig a 112 az út. Egy megbízható embernek is elmondhatod, ma is.
+Két hétnél tovább tartó, a napjaidat megnehezítő vagy romló tünetekkel érdemes a háziorvosodhoz vagy pszichológushoz fordulni. A háziorvos át tudja nézni a testi okokat, és szükség esetén pszichiáterhez vagy pszichológushoz irányít; ha a helyzet sürgős, nem kell a beutalóra várni: a sürgősségi ellátás vagy a 112 azonnal elérhető. Arra is gondolj, hogy a megfelelő segítség megtalálása időbe telhet: ha az első szakember nem válik be, az nem a te kudarcod. Ha felmerül benned, hogy jobb lenne meghalni, vagy hogy kárt tégy magadban, ne bízd magadra az éjszakát: a 116-123-as Lelki Elsősegély Telefonszolgálatot ingyen felhívhatod, közvetlen veszélyben pedig a 112 az út. Egy megbízható embernek is elmondhatod, ma is.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: a skála eredete (Kroenke és mtsai 2001), pontosság (Manea 2012; Levis 2019), a 9. tétel és a későbbi kockázat (Simon 2013; Rossom 2017), a rágódás és a szégyen (Kovács 2020; Kim 2011), a visszaesés megelőzése (Teasdale 2002; Kuyken 2016), a kiégés átfedése (Koutsimani 2019; Bianchi 2015). Mind csoportszintű.
+[kutatás] A fejezet forrásai: a skála eredete (Kroenke és mtsai 2001), pontosság (Manea 2012; Levis 2019), a 9. tétel és a későbbi kockázat (Simon 2013; Rossom 2017), a rágódás és a szégyen (Kovács 2020; Kim 2011), a visszaesés megelőzése (Teasdale 2002; Kuyken 2016), a kiégés átfedése (Koutsimani 2019; Bianchi 2015). Mind csoportszintű.
 
 A hivatkozott munkák zöme betegeken, orvosi ellátórendszerben készült, ezért az egyén szintjén keveset mondanak. A magyar kérdéssor helyi fordítás: validációjára nem akadtam rá, a sávokat az angol eredetiből idéztem.
 

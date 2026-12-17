@@ -5,7 +5,7 @@ instrument: saq
 tier: B
 status: mintafejezet
 review: nincs
-sources: [woertman2012, silva2016, dove2000, tavares2020]
+sources: [snell1991, woertman2012, silva2016, dove2000, tavares2020]
 related: [saq.SC, saq.SM, saq.AS, maia2.noticing, maia2.body-listen, tas.DIF, ecr.anx]
 updated: 2026-12-15
 ---
@@ -22,13 +22,13 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Az eredeti SAQ-t Snell, Fisher és Miller 1991-ben tette közzé; a vonzerő-tudatosság a harmadik alskála. A helyi változat kilenc állítása két csoportra bontható: az első négy a mások vonzódásának gyors érzékelését, a többi a saját szexuális megjelenéssel való foglalkozást, a vonzerőn való tűnődést és egy tétel az aggodalmat írja le. Egytől ötig jelölsz, az összpontszám 9–45; fordított tétel nincs.
+Az eredeti SAQ-t Snell, Fisher és Miller 1991-ben tette közzé (Annals of Sex Research 4:65–92); négy alskálája közül az egyik a vonzerő-tudatosság. A másik három a szexuális tudatosság (a saját szexuális érzéseidre és gondolataidra irányuló belső figyelem), a szexuális monitorozás (aggodalom afölött, hogyan látnak és értékelnek mások) és a szexuális asszertivitás (a vágyak és határok kifejezése). Ha csak ez az alskála magas, az még nem mond semmit a másik háromról: érdemes külön megnézni őket, mert a vonzerő-tudatosság önmagában nem árulja el, hogy a figyelmed játékos vagy aggodalmas. A helyi változat kilenc állítása két csoportra bontható: az első négy a mások vonzódásának gyors érzékelését, a többi a saját szexuális megjelenéssel való foglalkozást, a vonzerőn való tűnődést és egy tétel az aggodalmat írja le. Egytől ötig jelölsz, az összpontszám 9–45; fordított tétel nincs.
 
 Nem derül ki belőle, mennyire vagy vonzó mások szemében, és az sem, hogy az érzékeléseid helytállók-e; csak az éberséged mértékét mutatja. Hogy az észlelés pontos vagy tévedés, azt nem vizsgálja.
 
 Testkép- és önértékelés-mérésnek nem alkalmas, és a szexuális elégedettségedről sem szól. A magyar tételek saját fordítások, nincs tételenkénti ellenőrzés és magyar validálás, az eredetivel való azonosságot nem állítom, összehasonlító adat sincs.
 
-Az itt használt 18/27/36-os vágások az oldal saját beosztását követik; nem hivatalos klinikai határértékek.
+Az itt használt 18, 27 és 36 pontos vágások az oldal saját beosztását követik; nem hivatalos klinikai határértékek.
 
 ## Hogyan működik {d}
 
@@ -36,7 +36,7 @@ A vonzerőre irányuló figyelem két rétegű. Az egyik kifelé néz: leolvasod
 
 A kör ismerős: egy társas helyzet kiváltja a megjelenés iránti figyelmet („hogy nézek ki?”), az észlelt visszajelzések megerősítik vagy bizonytalanná teszik, és ettől a következő helyzetben a figyelem vagy könnyebb lesz, vagy feszesebb. A testben ez gyakran a tartásban, a kéz mozdulataiban, a tekintet irányában látszik.
 
-[kutatás] Egy 57 vizsgálatot átfogó áttekintés (Woertman és van den Brink, 2012) szerint a testképpel kapcsolatos nehézségek egészséges nők szexuális működésének több területén jelentkezhetnek. Egy 426 fős kérdőíves vizsgálatban (Silva és mtsai, 2016) a megjelenés miatti elterelődés közvetítette a megjelenéssel kapcsolatos hiedelmek és a szexuális működés összefüggését mindkét nemnél.
+[kutatás] Egy 57 vizsgálatot átfogó áttekintés (Woertman és van den Brink, 2012) szerint a testképpel kapcsolatos nehézségek egészséges nők szexuális működésének minden területén megjelenhetnek. Egy 426 fős kérdőíves vizsgálatban (Silva és mtsai, 2016) a megjelenés miatti kognitív elterelődés teljesen közvetítette a megjelenéssel kapcsolatos hiedelmek és a szexuális működés összefüggését férfiaknál és nőknél is. Tavares és munkatársai (2020) szisztematikus áttekintése szerint a kognitív elterelődés és a figyelem iránya következetesen összefügg a szexuális működéssel nőknél és férfiaknál.
 
 [magyarázat] Ezek a kutatások a megjelenés körüli aggodalomról és elterelődésről szólnak, nem az SAQ vonzerő-tudatosságáról. A skálán belül ezért nem lehet szétválasztani, melyik tétel mutatja a „kompetens”, melyik a szorongó figyelmet.
 
@@ -48,7 +48,7 @@ Az, hogy nálad mi áll a pontszám mögött, a tételekből nem olvasható le; 
 
 [magyarázat] A harmadik a kulturális és nemi elvárások hatása: vannak közegek, ahol az egyik nem tagjaitól jobban elvárják a megjelenés folyamatos ápolását. A negyedik az élet változása, például testi változás, életkor, betegség vagy szülés, amely átértékelheti, mit jelent vonzónak lenni.
 
-[kutatás] A 74 fiatal nőt vizsgáló Dove–Wiederman-tanulmány (2000) szerint a nagyobb elterelődés a partnerrel való együttlét alatt kisebb szexuális önbecsüléssel járt együtt, a testtel való elégedetlenség kiszűrése után is. Ez keresztmetszeti vizsgálat volt, vonzerő-tudatosságot nem mért.
+[kutatás] Dove és Wiederman (2000) 74 fiatal nőt vizsgáló tanulmánya szerint a nagyobb kognitív elterelődés a partnerrel való együttlét alatt alacsonyabb szexuális önbecsüléssel, kisebb szexuális elégedettséggel és kevésbé következetes orgazmussal járt együtt, a testtel való elégedetlenség és több más tényező statisztikai kiszűrése után is. Ez keresztmetszeti vizsgálat volt, vonzerő-tudatosságot nem mért.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -58,7 +58,9 @@ Sokaknál ez így hangzik: élvezni szeretnék a figyelmet, de félek, hogy nem 
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-Ez a hang gyakran pásztáz: tükör, kirakat, telefon, mások tekintete. Mondatai általában összehasonlítók („ő jobban néz ki”) vagy jóslók („biztos észrevették”). A testben a tartás megigazítása, a hasi feszülés vagy a gyorsabb szívverés kísérheti.
+[modell] Ez a hang gyakran pásztáz: tükör, kirakat, telefon, mások tekintete. Mondatai általában összehasonlítók („ő jobban néz ki”) vagy jóslók („biztos észrevették”).
+
+[magyarázat] A testben a tartás megigazítása, a hasi feszülés vagy a gyorsabb szívverés kísérheti, de ez nem mindenkinél van így.
 
 Az is hasznos, ha megfigyeled az örömteli változatot: mikor jön könnyedén, játékosan a figyelem, és mikor ellenőrző módban.
 
@@ -97,7 +99,7 @@ A kerülés is fenntartó: aki nem vállalja a figyelmet, nem tapasztalja meg, h
 
 ## Megkülönböztetés
 
-**Vonzerő-tudatosság és monitorozás.** A monitorozás főként aggodalom a megítéltetés miatt, a vonzerő-tudatosság inkább éberség (lásd saq.SM). Átfedésük jelentős, a magas monitorozás mellett magas vonzerő-tudatosság szorongásos mintát sugallhat.
+**Vonzerő-tudatosság és monitorozás.** A monitorozás főként aggodalom a megítéltetés miatt, a vonzerő-tudatosság inkább éberség (lásd saq.SM). Átfedésük jelentős, a magas monitorozás mellett magas vonzerő-tudatosság azt jelezheti, hogy a figyelem nehéz lehet: érdemes megnézni, hogy kellemes vagy fárasztó számodra.
 
 **Vonzerő-tudatosság és testkép.** A testkép az elégedettség a testtel; itt a figyelem a hatásra irányul.
 
@@ -107,19 +109,21 @@ A kerülés is fenntartó: aki nem vállalja a figyelmet, nem tapasztalja meg, h
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A beosztás három vágáson alapul (18, 27, 36); az érték a kilenc tétel összege.
+A beosztás három vágáson alapul (18, 27, 36); az érték a kilenc tétel összege, a határok zártak.
 
-**Nagyon alacsony és alacsony (27 alatt).** Alig követed, hogyan hatsz másokra. Állhat mögötte belső nyugalom, visszahúzódás vagy egyszerűen más érdeklődés.
+**Nagyon alacsony (9–17).** A válaszaid többnyire az „inkább nem” oldalon vannak: ritkán figyelsz arra, hogyan hatsz másokra. Állhat mögötte belső nyugalom, visszahúzódás vagy egyszerűen más érdeklődés.
+
+**Alacsony (18–26).** A válaszaid a semleges pont (27) alatt vannak: ritkábban figyelsz erre, mint ahogy a skála közepe jelezné. Ez nem jelenti, hogy nem veszed észre a jeleket.
 
 **Közepes (27–35).** A helyzet dönti el, mennyire figyelsz erre, és ritkán válik teherré.
 
-**Magas (36 fölött).** Éberen követed, hogyan hatsz. A kérdés az, hogy ez játék vagy kényszer.
+**Magas (36–45).** Éberen követed, hogyan hatsz. A kérdés az, hogy ez játék vagy kényszer.
 
 Egyik sáv sem erényt vagy hibát jelöl.
 
 ## Esetek
 
-Lilla, Dániel és Ágnes költött alakok.
+Lilla, Dániel és Ágnes költött alakok. A hivatkozott kutatások egy része (például Dove és Wiederman, Woertman és van den Brink) nőkre vonatkozik, és a példák is egyoldalúak lehetnek: a vonzerőre való figyelem férfiaknál, nem-konform vagy LMBTQ+ embereknél ugyanúgy jelen lehet, csak másképp mutatkozik.
 
 ### Lilla, 24 éves, pincér
 
@@ -139,7 +143,7 @@ Mit érdemes megfigyelni? A munkából hozott éberség kikapcsolható rutinnal.
 
 ### Dániel, 38 éves, pék
 
-Dániel soha nem gondolt a vonzerejére. A feleségétől hallotta, hogy kolléga is érdeklődik iránta, de ő semmit sem vett észre.
+Dániel soha nem gondolt a vonzerejére. A férjétől hallotta, hogy kolléga is érdeklődik iránta, de ő semmit sem vett észre.
 
 [példa] Dánielnél az érzékelés alacsony, és ez egyszerűen más fókusz, nem baj.
 
@@ -216,10 +220,10 @@ Keress egy helyzetet, ahol a megjelenéssel való foglalkozás öröm, például
 
 ## Mikor érdemes segítséget kérni?
 
-Érdemes segítséget kérni, ha a megjelenés körüli gondolatok mindennapi életedet korlátozzák, ha étkezési nehézség, kényszeres ellenőrzés vagy tartós szomorúság kíséri, vagy ha a kapcsolatodat nehezíti. Pszichológus vagy pszichoterapeuta, szükség esetén háziorvos segíthet.
+Érdemes segítséget kérni, ha a megjelenés körüli gondolatok mindennapi életedet korlátozzák, ha étkezési nehézség, kényszeres ellenőrzés vagy tartós szomorúság kíséri, vagy ha a kapcsolatodat nehezíti. Étkezési probléma gyanúját jelezheti például, ha egyre több időt töltesz a testeddel való foglalkozással, étkezéseket kerülsz vagy szigorú szabályokhoz kötsz, bűntudatod van evés után, vagy a testeddel való elégedetlenség elvisz a társas helyzetektől. Ilyenkor pszichológus, pszichoterapeuta vagy az étkezési zavarokban jártas szakember a megfelelő, és a háziorvos is jó első lépés.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozások: a testkép és női szexuális működés Woertman és van den Brink (2012); a megjelenéssel kapcsolatos hiedelmek és az elterelődés Silva és munkatársai (2016); a kognitív elterelődés és női szexuális működés Dove és Wiederman (2000); a kognitív tényezők Tavares és munkatársai (2020). Ezek a kutatások a megjelenéssel kapcsolatos aggodalomról szólnak, nem a vonzerő-tudatosság skálájáról, és csoportszintű összefüggéseket mutatnak.
+[kutatás] Hivatkozások: az SAQ eredeti közlése Snell, Fisher és Miller (1991); a testkép és női szexuális működés Woertman és van den Brink (2012); a megjelenéssel kapcsolatos hiedelmek és az elterelődés Silva és munkatársai (2016); a kognitív elterelődés és női szexuális működés Dove és Wiederman (2000); a kognitív tényezők Tavares és munkatársai (2020). Ezek a kutatások a megjelenéssel kapcsolatos aggodalomról szólnak, nem a vonzerő-tudatosság skálájáról, és csoportszintű összefüggéseket mutatnak.
 
 Végül a határok: a kilenc tétel helyi, nem validált fordítás, összehasonlító adat és szakmai ellenőrzés nélkül, a sávok házi beosztások, és semmi nem diagnózis. Ha a megjelenés körüli gondolatok tartósan kínoznak, szakember segíthet. Éjszaka vagy válságban a 116-123 számon a Lelki Elsősegély, közvetlen veszélyben a 112 érhető el.

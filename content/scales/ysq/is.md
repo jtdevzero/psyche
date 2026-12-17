@@ -28,7 +28,13 @@ A kérdések azt firtatják, mennyire nehéz kitartanod a fáradságos feladat m
 
 A pontszám nem szenvedélybetegséget, figyelemhiányos zavart vagy impulzuskontroll-zavart jelez, és nem is zárja ki őket. Az ilyen állapotok szakmai vizsgálatot igényelnek. A kérdőív nem méri az akaraterőt mint állandó tulajdonságot: az önkontroll helyzetfüggő, és fáradtság, stressz vagy alváshiány idején mindenkinél romlik.
 
-A séma működését az is segíti, hogy a pillanatnyi kényelem azonnal és biztosan érkezik, a hosszú távú jutalom viszont távoli és bizonytalan. Az agy ezt a különbséget természetes módon felértékeli, ezért a tervezett viselkedés mellett folyamatos belső erőfeszítést kell fenntartani. Aki fáradt, éhes vagy feszült, annál ez az erőfeszítés még nehezebb.
+A séma működését az is segíti, hogy a pillanatnyi kényelem azonnal és biztosan érkezik, a hosszú távú jutalom viszont távoli és bizonytalan.
+
+[modell] Sok ember tapasztalata szerint a közeli jutalom erősebben húz, mint a távoli, ezért a tervezett viselkedés mellett folyamatos belső erőfeszítést kell fenntartani. Aki fáradt, éhes vagy feszült, annál ez az erőfeszítés még nehezebb.
+
+A pontszám mellett a kérdőív kiegészítő mutatóként azt is megadja, hány tételre válaszoltál 5-össel vagy 6-ossal („többnyire jellemző” vagy „tökéletesen jellemző”), és ez a teljes tételszám hányad része. Ez nem határérték és nem diagnózis: azt mutatja, hogy az átlag mögött néhány erős tétel vagy sok közepes válasz áll-e. Két azonos átlag mögött lehet az egyik emberé három nagyon erős tétel, a másiké kilenc közepes, és a kettő mást kíván. Az átlagot ezért érdemes az 5–6-os válaszok számával együtt olvasni.
+
+A tételek között szerepel például a szokásról való leszokás (ivás, dohányzás, túlevés) és a lobbanékony viselkedés is. Ezért a magas érték részben ezekből is jöhet. Ha a nehézség szerhasználattal függ össze, vagy az alkohol- vagy nyugtatófogyasztásodat nehezen tudod kordában tartani, az AUDIT kérdőív és szakember (háziorvos, addiktológus) pontosabb képet ad, mint ez a séma.
 
 ## Hogyan működik {d}
 
@@ -36,19 +42,19 @@ A séma lényege egy gyors alkudozás a pillanatnyi kényelem és a távoli cél
 
 [példa] Valaki nekiáll a háztartási feladatoknak, de a második percben kinyitja a telefont, hogy csak „megnézi az időt”. Fél óra múlva a feladat érintetlen, ő pedig bosszús. A bosszúság viszont újabb kellemetlen érzés, amit az újabb képernyőnézés enyhít.
 
-[kutatás] Egy 2012-es metaanalízis 102 vizsgálatot (összesen 32 648 résztvevő) összegzett arról, hogyan függ össze a személyiségvonásként mért önkontroll a viselkedéssel. A hatás kicsi és közepes között volt, hasonló a kívánt viselkedés végrehajtásánál és a nemkívánt viselkedés visszatartásánál, de az élet területei szerint nagyon változott. Erősebb volt az összefüggés az automatikus, mint a tudatosan irányított viselkedésnél. Az eredmény csoportszintű, és nem mond semmit egyetlen ember sikeréről.
+[kutatás] De Ridder és munkatársai (2012) metaanalízise 102 vizsgálatot (összesen 32 648 résztvevő) összegzett arról, hogyan függ össze a személyiségvonásként mért önkontroll a viselkedéssel. A hatás kicsi és közepes között volt, hasonló a kívánt viselkedés végrehajtásánál és a nemkívánt viselkedés visszatartásánál, de az élet területei szerint nagyon változott. Erősebb volt az összefüggés az automatikus, mint a tudatosan irányított viselkedésnél. Az eredmény csoportszintű, és nem mond semmit egyetlen ember sikeréről.
 
 [magyarázat] Ebből az következik, hogy az önkontroll nem mindenhol egyformán működik: valaki a munkában kitartó, a testmozgásban viszont nem. Ezért a séma pontszáma sem azt jelenti, hogy „semmihez nincs kitartásod”.
 
-[magyarázat] A séma gyakran a környezettel együtt erősödik: ha a halogatást mindig valaki más oldotta meg (átvette a feladatot, kifizette a következményt, kiszabadította a szorult helyzetből), a kellemetlenség elviselése nem tanulódott meg. Ugyanez fordítva is igaz: ha a kudarcot szigorúan büntették, a gyerek a hibázás elkerülésével védekezett, és a nehéz feladatot kezdeni sem mert.
+[magyarázat] A séma működése és a környezet összefüggésének egyik módja a következő: ha a halogatást rendszeresen valaki más oldja meg (átveszi a feladatot, kifizeti a következményt), a kellemetlenség elviselésének gyakorlására kevesebb alkalom marad. Az eredetről lásd a következő szakaszt.
 
 ## Honnan alakulhat ki {d}
 
 A kérdőív az eredetről nem tud semmit. Az alábbiak lehetséges útvonalak, amelyek keveredhetnek, és egyik sem biztos magyarázat.
 
-[modell] Az elmélet szerint a séma olyan környezetből erősödhet, amelyben a gyerek keveset tapasztalta a következetességet, a szabályokat és a frusztrációtűrés gyakorlását: kiszámíthatatlanul változó elvárások, túl engedékeny vagy túl szigorú, de következetlen nevelés. Máskor a gyerek mindent megkapott, amit akart, és nem tanulta meg, hogyan kell várni. Egy harmadik út, amikor a fegyelem fenyegetésen alapult, és a felnőtt a büntetés elmúltával a kontroll belsővé tételére is képtelen maradt.
+[modell] Az elmélet szerint a séma olyan környezetből erősödhet, amelyben a gyerek keveset tapasztalta a következetességet, a szabályokat és a frusztrációtűrés gyakorlását: kiszámíthatatlanul változó elvárások, túl engedékeny vagy túl szigorú, de következetlen nevelés. Máskor a gyerek mindent megkapott, amit akart, és nem tanulta meg, hogyan kell várni. Egy harmadik út, amikor a fegyelem fenyegetésen alapult, és a gyerek a külső büntetés megszűnte után sem tanulta meg belülről irányítani magát. Elképzelhető az is, hogy ha a kudarcot szigorúan büntették, a gyerek a hibázás elkerülésével védekezett, és a nehéz feladatot kezdeni sem mert.
 
-[kutatás] Egy 2020-as metaanalízis 191 cikk (1540 hatásméret, összesen 164 459 résztvevő) alapján azt találta, hogy a szülői nevelés és a serdülők önkontrollja pozitívan függ össze, egyidejű vizsgálatban r = 0,204, követéses vizsgálatban r = 0,157. A kapcsolat kétirányú volt: a serdülők önkontrollja is befolyásolta a későbbi szülői viselkedést (r = 0,155). Az összefüggések kulturális, nemi és életkori csoportok szerint nagyjából egyformák voltak. Ez átlagos, csoportszintű összefüggés: nem bizonyítja, hogy egy adott felnőtt nehézsége a gyerekkori nevelésből származik.
+[kutatás] Li és munkatársai (2019) metaanalízise 191 cikk (1540 hatásméret, összesen 164 459 résztvevő) alapján azt találta, hogy a szülői nevelés és a serdülők önkontrollja pozitívan függ össze, egyidejű vizsgálatban r = 0,204, követéses vizsgálatban r = 0,157. A kapcsolat kétirányú volt: a serdülők önkontrollja is befolyásolta a későbbi szülői viselkedést (r = 0,155). A szerzők szerint a hatásméretek a kultúrák, az etnikai csoportok, a serdülők életkora és a szülők, illetve a fiatalok neme szerint nagyrészt állandóak voltak. Pilkington és munkatársai (2021) 33 vizsgálatot összegző metaanalízise szerint a felnőttkori sémák összefüggést mutattak a gyermekkori elhanyagolással és bántalmazással, bár csak egyetlen vizsgálat volt követéses; az elégtelen önkontrollra vonatkozó külön eredményt az absztrakt nem közöl. Ez átlagos, csoportszintű összefüggés: nem bizonyítja, hogy egy adott felnőtt nehézsége a gyerekkori nevelésből származik.
 
 [magyarázat] Vagyis a szülői bánásmód és az önkontroll kölcsönösen hat egymásra. Aki nehezebben fegyelmezhető gyerek volt, más választ kaphatott a környezetétől, és ez tovább formálhatta a mintát. A temperamentum, az alvás, a figyelmi nehézségek és a kortárs közeg is szerepet játszhat.
 
@@ -98,7 +104,7 @@ Leginkább akkor lép működésbe, ha a feladat unalmas, hosszú vagy bizonytal
 
 A fenntartó kör: az engedés rövid távon megnyugtat, hosszú távon bűntudatot és romló önbizalmat hoz, ami még kevésbé teszi lehetővé a kitartást.
 
-[kutatás] Egy 2010-es metaanalízis 83 vizsgálat alapján azt találta, hogy az előzetes önkontroll-megerőltetés után a következő önkontroll-feladat teljesítménye gyengébb volt, és ezt a szerzők a kimerüléssel hozták összefüggésbe. Egy 2016-os, 23 laboratóriumban végzett, előre regisztrált ismétlés (összesen 2141 résztvevő) viszont csak elhanyagolható hatást talált (d = 0,04; 95%-os konfidenciaintervallum [–0,07; 0,15]), ezért ezt az eredményt óvatosan kell kezelni.
+[kutatás] Hagger és munkatársai (2010) metaanalízise 83 vizsgálat alapján azt találta, hogy az előzetes önkontroll-megerőltetés után a következő önkontroll-feladat teljesítménye gyengébb volt, és ezt a szerzők a kimerüléssel hozták összefüggésbe. Hagger és munkatársai (2016) 23 laboratóriumban végzett, előre regisztrált ismétlése (összesen 2141 résztvevő) viszont csak elhanyagolható hatást talált (d = 0,04; 95%-os konfidenciaintervallum [–0,07; 0,15]), ezért ezt az eredményt óvatosan kell kezelni.
 
 ## Életterületek
 
@@ -116,7 +122,7 @@ A fenntartó kör: az engedés rövid távon megnyugtat, hosszú távon bűntuda
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki így működik, gyakran spontán, rugalmas, jól tud az adott pillanatnak élni, és nem ragaszkodik merev szabályokhoz. Sokan kreatívak és barátságosak, és jól alkalmazkodnak a változó helyzethez.
+*Erősségek.* Aki így működik, gyakran spontán, rugalmas, jól tud az adott pillanatnak élni, és nem ragaszkodik merev szabályokhoz. Van, aki kreatív és barátságos, és jól alkalmazkodik a változó helyzethez.
 
 *Vakfoltok.* A leggyakoribb, hogy a jó szándék és a megvalósítás szétválik, ezért az ígéretek hitelét veszítik. Egy másik, hogy a halogatás hosszú távon felhalmozódó terhet hoz. A harmadik, hogy az önbizalom lassan romlik: aki sokszor nem tartja be a saját szavát, megszűnik hinni magának.
 
@@ -126,7 +132,7 @@ A séma rokon vonása a türelmetlenség is: aki nehezen viseli a várakozást, 
 
 **Figyelemhiányos zavar (ADHD).** Az ADHD-ban a figyelmi és végrehajtó funkciók nehézsége gyerekkor óta fennáll, és a környezetet sokféle helyzetben érinti. A séma ettől függetlenül is előfordulhat. Ha a figyelemzavar jelei hosszú ideje fennállnak, szakmai vizsgálat segíthet.
 
-**Depresszió.** Lehangoltság, érdektelenség és energiahiány miatt az indítás nehéz. Ilyenkor a nehézség nem a kitartás hiányából fakad, hanem az állapotból, ezért kezelést igényel.
+**Depresszió.** Lehangoltság, érdektelenség és energiahiány miatt az indítás nehéz. Ilyenkor a nehézség nem a kitartás hiányából fakad, hanem az állapotból, ezért érdemes szakemberrel átnézni.
 
 **Függőség és szenvedélybetegség.** Ha a kontroll elvesztése egy meghatározott szerhez vagy viselkedéshez köthető, és tartósan károsítja az életedet, szakmai segítség szükséges.
 
@@ -216,11 +222,11 @@ Mit érdemes megfigyelni? A döntést előre, automatizálással hozta meg, és 
 
 [kérdés] Melyik ismétlődő döntést tudnád egyszer meghozni, hogy ne kelljen mindennap újra elbírálni?
 
-### Erzsébet, 52 éves, óvodapedagógus
+### Gergely, 52 éves, óvodapedagógus
 
-Erzsébet az orvosa tanácsára egy éve próbál mozogni és diétázni a vérnyomása miatt. Háromszor kezdett bele szigorú tervvel, és háromszor adta fel az első kisiklás után. Ma már azt mondja: „Nekem nincs akaraterőm.” A családja kedvesen biztatja, ő viszont szégyenli magát.
+Gergely az orvosa tanácsára egy éve próbál mozogni és diétázni a vérnyomása miatt. Háromszor kezdett bele szigorú tervvel, és háromszor adta fel az első kisiklás után. Ma már azt mondja: „Nekem nincs akaraterőm.” A családja kedvesen biztatja, ő viszont szégyenli magát.
 
-[példa] Erzsébet túlzottan szigorú szabályokat állít fel, amelyek az első kisiklásnál összeomlanak, és ilyenkor az „úgyis mindegy” gondolat vesz át mindent. A séma így nem a hiányzó, hanem a rosszul tervezett kontrollban működik.
+[példa] Gergely túlzottan szigorú szabályokat állít fel, amelyek az első kisiklásnál összeomlanak, és ilyenkor az „úgyis mindegy” gondolat vesz át mindent. A séma így nem a hiányzó, hanem a rosszul tervezett kontrollban működik.
 
 Az orvosa javasolja:
 
@@ -228,13 +234,13 @@ Az orvosa javasolja:
 > „Mit tennék?”
 > „Másnap folytatod. Egy kimaradt nap nem a vége.”
 
-Erzsébet heti háromszori fél órás sétát vállal, és azt is megtervezi, hogy ha kimarad, melyik napon pótolja. Három hónap múlva a séták nagy része megvan, és a vérnyomása is javul.
+Gergely heti háromszori fél órás sétát vállal, és azt is megtervezi, hogy ha kimarad, melyik napon pótolja. Három hónap múlva a séták nagy része megvan, és a vérnyomása is javul.
 
 Mit érdemes megfigyelni? A rugalmas terv, a kisiklás előre megtervezett kezelése és a mérsékelt cél tette lehetővé a kitartást. A szigor itt nem segített.
 
 [kérdés] Mit tennél, ha a következő kisiklás után nem az „úgyis mindegy” hang szólalna meg, hanem egy előre elkészített válasz?
 
-**Mit mutat a három történet együtt?** Réka kerüli a kellemetlen munkát, Márk a kellemetlen számokat, Erzsébet a kisiklás utáni szégyent. Mindhármuknál a változás nem az akaraterő fokozásából jött, hanem egy kis, konkrét, előre eltervezett lépésből, és mindhármuknál a környezet vagy egy másik ember is szerepet játszott.
+**Mit mutat a három történet együtt?** Réka kerüli a kellemetlen munkát, Márk a kellemetlen számokat, Gergely a kisiklás utáni szégyent. Mindhármuknál a változás nem az akaraterő fokozásából jött, hanem egy kis, konkrét, előre eltervezett lépésből, és mindhármuknál a környezet vagy egy másik ember is szerepet játszott.
 
 ## Kommunikációs példák
 
@@ -272,7 +278,7 @@ Válassz egy elhalasztott feladatot. Mondd magadnak, hogy csak tíz percet dolgo
 
 Amikor erős késztetést érzel (nassolni, telefon után nyúlni), ne tegyél semmit tíz percig. Figyeld meg, hol érzed a testedben, és hogyan változik az intenzitása. Jegyezd fel, mi történt.
 
-*Biztonsági megjegyzés:* szerhasználati késztetésnél ne egyedül próbáld ki: kérj szakmai segítséget.
+*Biztonsági megjegyzés:* szerhasználati késztetésnél ne egyedül próbáld ki: kérj szakmai segítséget. Ezt a gyakorlatot ne alkalmazd alkohol vagy nyugtató hirtelen elhagyására: ezeknél elvonási veszély lehet, ezért ilyenkor mindenképp előbb egyeztess orvossal.
 
 ### 4. Ha–akkor terv
 
@@ -288,6 +294,6 @@ Amikor erős késztetést érzel (nassolni, telefon után nyúlni), ne tegyél s
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet négy forrásra épül: a személyiségvonásként mért önkontroll és a viselkedés kapcsolatáról (102 vizsgálat), az önkontroll-kimerülésről (83 vizsgálat), annak előre regisztrált ismétléséről (23 laboratórium) és a nevelés és a serdülők önkontrollja összefüggéséről (191 cikk). Mindhárom csoportszintű adat, nagyrészt nem klinikai mintákon, és az okokat nem döntik el. Az ego-kimerülés hatásának létezését az ismétlés kétségessé tette.
+[kutatás] A fejezet hat forrásra épül: Young sématerápiás modelljére (a séma leírása; a weboldal nem volt ellenőrizhető), a gyermekkori hátrányok és a sémák kapcsolatára (Pilkington és mtsai, 2021), a személyiségvonásként mért önkontroll és a viselkedés kapcsolatára (de Ridder és mtsai, 2012; 102 vizsgálat), az önkontroll-kimerülésre (Hagger és mtsai, 2010; 83 vizsgálat), annak előre regisztrált ismétlésére (Hagger és mtsai, 2016; 23 laboratórium) és a nevelés és a serdülők önkontrollja összefüggésére (Li és mtsai, 2019; 191 cikk). Mindegyik csoportszintű adat, nagyrészt nem klinikai mintákon, és az okokat nem döntik el. Az ego-kimerülés hatásának létezését az ismétlés kétségessé tette.
 
 Korlátok. Ez a szöveg saját fordítású, szakember nem lektorálta, a sávhatárok szerkesztői döntések. Nem diagnosztizál. Ha az önkontroll-nehézség mellé szerhasználat, tartós lehangoltság, reménytelenség vagy önsértő gondolatok társulnak, beszélj háziorvossal, pszichológussal vagy egy megbízható emberrel. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható, közvetlen veszélyben a 112.
