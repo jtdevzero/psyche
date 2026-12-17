@@ -45,7 +45,7 @@ Der Ursprung der Schwierigkeit lässt sich aus drei Items nicht sagen. Mehrere W
 
 [magyarázat] Nüchtern lässt sich sagen, dass Aufmerksamkeit und Gefühl zusammenhängen, die „Erschöpfung“ als Mechanismus aber unsicher ist. Aus einer belastenden Vergangenheit oder gar aus Kindheitsereignissen folgt nicht, dass es bei dir so wäre. Es kann sein, dass du über die frühen Jahre nichts weißt und die jetzige Zeit schuld ist.
 
-Nach der 2026 erschienenen Metaanalyse von Sloan, die auf 188 Studien beruht, übersteigen Schwierigkeiten der Emotionsregulation in vielen psychischen Gruppen die gesunder Kontrollen. Daraus kann man schließen, dass eine Aufmerksamkeitsstörung im aufgewühlten Zustand vor sehr unterschiedlichen Hintergründen auftreten kann; der Fragebogen trennt die Ursachen jedoch nicht.
+[kutatás] Nach der 2026 erschienenen Metaanalyse von Sloan und Kolleginnen und Kollegen, die auf 188 Studien beruht, übersteigen Schwierigkeiten der Emotionsregulation in vielen psychischen Gruppen die gesunder Kontrollen. Daraus kann man schließen, dass eine Aufmerksamkeitsstörung im aufgewühlten Zustand vor sehr unterschiedlichen Hintergründen auftreten kann; der Fragebogen trennt die Ursachen jedoch nicht.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -112,6 +112,8 @@ Der häufigste aufrechterhaltende Kreislauf: Aufgewühltsein, die Aufmerksamkeit
 **Impulskontrolle.** Das ist eine Frage der Verhaltenskontrolle (siehe Schwierigkeit der Impulskontrolle). Jemand kann sein Handeln gut beherrschen und sich dabei nicht konzentrieren können, und umgekehrt.
 
 **Angst.** Angst kann die Aufmerksamkeit auf die Bedrohung lenken (Eysenck und Kolleginnen und Kollegen). Die DERS trennt nicht, ob die Schwierigkeit aus Angst, Wut oder Trauer stammt.
+
+**Die übrigen DERS-Subskalen.** Die Subskala Zielorientiertes Handeln betrifft Arbeit und Aufmerksamkeit. Fehlende Akzeptanz (ders.nonacc) betrifft den Umgang mit dem eigenen Gefühl, fehlende Strategien (ders.strat) die Frage, ob du glaubst, bei Aufgewühltheit etwas tun zu können, Impulskontrolle (ders.impulse) dein Handeln. Möglicherweise ist nur dieser eine Bereich hoch und die anderen nicht: Dann zeigt sich die Aufgewühltheit vor allem in der Arbeit, nicht unbedingt in deiner gesamten Emotionsregulation. Das Gesamtbild steht im Kapitel ders.total.
 
 **Streben nach Perfektion.** Zu hohe Erwartungen breiten die Anspannung oft auf die Arbeit aus. Die Subskala Zielgerichtetes Handeln misst die Erwartungen nicht.
 

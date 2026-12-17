@@ -84,7 +84,9 @@ Triggers can be a raised voice, a long string of complaints, a recurring topic, 
 
 **Stonewalling and the avoiding conflict mode (tki.avoid).** The conflict-mode scale asks about your general relation to arguments, stonewalling about the reaction during an argument.
 
-**Stonewalling and control.** The punishing, lasting silence with which one partner "disciplines" the other is not stonewalling but relational harm.
+**Stonewalling and control.** The punishing, lasting silence with which one partner "disciplines" the other is rather a controlling, hurtful pattern; it is not the same as withdrawing from overload, although from the outside it can look similar (in the Gottman model stonewalling too can be punishing).
+
+**Stonewalling and freezing.** [magyarázat] It is possible that sudden going quiet, "switching off", is not merely a habit in arguments: past stressful experiences, lasting stress, or a different way the nervous system works can also play a part. This cannot be told from these three items, and it gives no diagnosis. If freezing is frequent outside arguments too, or disturbing memories accompany it, it is worth talking to a professional.
 
 ## Low, medium, and high scores {d}
 
@@ -108,7 +110,7 @@ Márk's girlfriend speaks loudly when she is upset. At such times Márk's voice 
 > "..."
 > "Is that it? You're leaving me here?"
 
-Later Márk says: "I didn't leave you, I just couldn't take any more. I'm asking for twenty minutes, and I'll come back."
+[példa] Later Márk says: "I didn't leave you, I just couldn't take any more. I'm asking for twenty minutes, and I'll come back."
 
 [kérdés] What did you feel before you went silent?
 
@@ -120,7 +122,7 @@ Noémi argues with her husband, then walks into the bedroom and closes the door.
 > "I don't want to talk about it."
 > "But when will we?"
 
-Noémi recognizes that the silence is a childhood habit for her: at home they never spoke after arguments. She asks her husband what he would like: that in three days they sit down together.
+[példa] It occurs to Noémi that the silence may be an old habit for her, and perhaps it was similar at home: arguments were not talked about afterwards. She asks her husband what he would like, and they agree to sit down together in three days.
 
 [kérdés] When did you start defending yourself this way?
 
@@ -132,7 +134,7 @@ Ottó falls silent next to his wife out of fear: if he speaks, his wife shouts, 
 > "Nowhere."
 > "Don't lie to me!"
 
-Ottó is not silent because the argument is hard, but because he is afraid. This is not a matter of a communication exercise: in this situation help has to be sought.
+[példa] Ottó is not silent because the argument is hard, but because he is afraid. This is not a matter of a communication exercise: in this situation help has to be sought. Abuse can affect men too, and shame often keeps it from being talked about.
 
 [kérdés] When do you feel safe in a conversation?
 

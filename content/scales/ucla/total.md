@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Vasárnap este a lakásban csend van, a telefonon a csoportchatben fut a beszélgetés, és mégis úgy érzed, kívül maradtál rajta. Máskor egy zsúfolt irodában is hiányzik valaki, akinek igazán elmondhatnád a napot.
 
-[modell] A UCLA-3 három kérdést tesz fel a magányról: vágysz-e társaságra, úgy érzed-e, hogy kihagynak, és távol vagy-e másoktól. Mindegyikre „szinte soha” (1), „néha” (2) vagy „gyakran” (3) a válasz, vagyis 3 és 9 közötti összeget kapsz; minél nagyobb, annál gyakoribb a magány. Az egyedüllétet nem számolja, csak azt, mennyire érzed elég közelinek a kapcsolataidat.
+[modell] A UCLA-3 három kérdést tesz fel a magányról: hiányzik-e a társaság, úgy érzed-e, hogy kihagynak, és távol vagy-e másoktól. Mindegyikre „szinte soha” (1), „néha” (2) vagy „gyakran” (3) a válasz, vagyis 3 és 9 közötti összeget kapsz; minél nagyobb, annál gyakoribb a magány. Az egyedüllétet nem számolja, csak azt, mennyire érzed elég közelinek a kapcsolataidat.
 
 [kérdés] Kivel beszélnél szívesen még ma, akivel utoljára régen váltál szót?
 
@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 A UCLA-3-at Hughes és mtsai (2004) telefonos nagy felmérésekhez dolgozták ki: három tételből áll, egyszerűsített válaszkategóriákkal, és a szerzők szerint az általános magányosságot jól megragadja. Ugyanebben a közleményben a magányosság és a tárgyilagos elszigeteltség (például a találkozások száma) összefüggése mérsékelt volt, vagyis a kettő nem ugyanaz.
 
-Három tételből egyetlen szám lesz, alskálák nincsenek. Mivel kevés a tétel, egyetlen válasz is sokat tolhat az összegen, így az eredmény irányt mutat, nem pontos mérést ad. A helyi magyar fordítás validálását nem találtam.
+Három tételből egyetlen szám lesz, alskálák nincsenek. Mivel kevés a tétel, egyetlen válasz is sokat tolhat az összegen, így az eredmény irányt mutat, nem pontos mérést ad. A helyi magyar fordítás validálása nincs meg.
 
 Ami kimarad: a kapcsolataid száma és minősége, a konkrét hiányérzet oka (veszteség, költözés, váltás), valamint az, hogy a magány átmeneti vagy régi.
 
@@ -31,6 +31,8 @@ Ami kimarad: a kapcsolataid száma és minősége, a konkrét hiányérzet oka (
 [kutatás] A 2010-es Hawkley–Cacioppo-áttekintés szerint magányban nő a társas fenyegetésekre való ráhangolódás, a kiszolgáltatottság érzése és a kapcsolódás iránti vágy; szó esik az alvás romlásáról is. Ötéves követéses vizsgálatban a magányérzet előzte meg a depressziós tünetek változását, fordítva nem (Cacioppo és mtsai, 2010).
 
 [modell] A mechanizmus kör lehet: a magány miatt éberebb és óvatosabb leszel, ezt mások távolságtartásnak olvashatják, ettől kevesebb a kapcsolódás, és a magány tartósabbá válik. A kör bármelyik pontján meg lehet törni: a figyelem, a viselkedés vagy a kapcsolatok szintjén.
+
+[kutatás] Holt-Lunstad és mtsai (2015) metaanalízise szerint a magányosság és a társas elszigeteltség egyaránt összefüggött a korai halálozás nagyobb esélyével (a magányosságnál OR = 1,26, a kontrollált vizsgálatokban); ez átlagos csoportszintű adat.
 
 [magyarázat] Az eredmények főként idősebb, nyugati mintákon születtek; hogy ugyanez pontosan így működik-e nálad, nem tudhatjuk.
 
@@ -67,11 +69,15 @@ A magas pontszám jelzi, hogy fontosnak tartod a kapcsolódást, és ez erős mo
 
 ## Megkülönböztetés
 
-**Magány és egyedüllét.** Az egyedüllét lehet szabad döntés is. **Magány és lehangoltság.** A magányérzés mellett az érdeklődés és az energia is eltűnhet; ilyenkor érdemes szakemberrel beszélni. **Magány és szociális szorongás.** A félelem az ítélettől gátolhatja a kezdeményezést.
+**Magány és egyedüllét.** Az egyedüllét lehet szabad döntés is; és lehet valaki magányos úgy is, hogy nem egyedülálló, például párkapcsolatban vagy sok ismerős között. Hughes és mtsai (2004) szerint a magányérzet és a tárgyilagos elszigeteltség összefüggése mérsékelt, vagyis a kettő nem ugyanaz.
+
+**Átmeneti és tartós magány.** Egy költözés, szakítás vagy gyász utáni hetek magánya gyakran enyhül az új helyzet kialakulásával; a hónapokig-évekig tartó, helyzettől független hiányérzet más súlyú, és tartósabb odafigyelést kér.
+
+**A három tétel külön.** Az első a társaság hiányát kérdezi, a második a kimaradás, a harmadik az elszigeteltség érzését. Lehet, hogy az első magas, a másik kettő alacsony: ilyenkor inkább több időt töltenél másokkal, mint hogy kizártnak éreznéd magad. Ha főleg a második vagy a harmadik magas, a kapcsolatok minősége, a „tartozás” érzése a kérdés, és nem feltétlenül a találkozások száma. **Magány és lehangoltság.** A magányérzés mellett az érdeklődés és az energia is eltűnhet; ilyenkor érdemes szakemberrel beszélni. **Magány és szociális szorongás.** A félelem az ítélettől gátolhatja a kezdeményezést.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi sávok helyi tájékozódó beosztások, nem publikált klinikai határok; a fordítás nem validált.
+Az alábbi sávok helyi tájékozódó beosztások, nem publikált klinikai határok; a fordítás nem validált. A kérdőív bevezetője a 6-os értéket kutatásokban gyakran használt határnak mondja, de ehhez publikált forrást nem tudtunk ellenőrizni (a Hughes-féle 2004-es közlemény nem ad ilyet), ezért itt sem klinikai vagy kutatási határként közöljük.
 
 **3:** a kapcsolataid többnyire elégnek érződnek. **4–5:** néha hiányzik a közelség; érdemes észrevenni, mikor. **6–9:** gyakran érzel magányt. Ez nem betegség, hanem fontos jelzés; ha hetek óta tart, vagy rossz hangulattal jár, beszélj valakivel.
 
@@ -86,7 +92,7 @@ Sára egy idegen városban kezdte az egyetemet, és 7 pontot ért el. A kollégi
 > „Vannak körülöttem emberek, de senki sem ismer.”
 > „Mi lenne egy olyan kis lépés, amihez nem kell nagy bátorság?”
 
-[példa] A magány nem a társaság hiánya, hanem a mélység hiánya.
+[példa] Sárának inkább a mélység hiányzik, mint a társaság.
 
 ### István, 68 éves, nyugdíjas
 
@@ -130,14 +136,14 @@ Ha egy feladat inkább elszomorít, hagyd félbe, és keress valakit, akivel bes
 
 ### 4. Gondolatnapló
 
-*Mire jó:* a „senkim sincs” gondolat árnyalására. *Mennyi:* tíz perc. Jegyezd le a gondolatot, alá pedig egy példát, ami cáfolja.
+*Cél:* a „senkim sincs” gondolat árnyalása. *Idő:* tíz perc. Jegyezd le a gondolatot, alá pedig egy példát, ami cáfolja. A Masi és mtsai metaanalízisében a randomizált vizsgálatok közt azok a beavatkozások bizonyultak a legsikeresebbnek, amelyek a káros társas gondolkodásmódot célozták. Kis lépésekben: 1. írd le a gondolatot („senki nem kérdez rám”); 2. keress egy ellenpéldát az elmúlt hónapból (valaki visszaírt, rád köszönt); 3. fogalmazz egy árnyaltabb mondatot („néhányan kérdeznek, nem mindenki”); 4. válassz egy kis lépést, amellyel ellenőrizheted (egy üzenet, egy meghívás). Ha a gondolat nehezebb lesz tőle, állj meg, és beszélj valakivel.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a magány már a hétköznapjaidat is nehezíti, kevesebbet eszel vagy alszol, esetleg úgy érzed, nincs értelme folytatni, beszélj a háziorvosoddal, vagy keress pszichológust. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t.
+Ha a magány már a hétköznapjaidat is nehezíti, kevesebbet eszel vagy alszol, esetleg úgy érzed, nincs értelme folytatni, beszélj a háziorvosoddal, vagy keress pszichológust. Időskori magánynál, gyász után vagy betegség miatti elszigetelődésnél a segítség gyakorlati is lehet: kérdezd meg a háziorvosodat vagy a települési családsegítő szolgálatot arról, milyen helyi lehetőség van (idősklub, házi segítségnyújtás, szociális étkeztetés). Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A háromtételes skála Hughes és mtsai (2004) munkája. A magány következményeit és mechanizmusait Hawkley és Cacioppo (2010) vette sorra; a halálozással való kapcsolatot Holt-Lunstad és mtsai (2015) összegezték. A depressziós tünetekkel való időbeli viszonyt Cacioppo és mtsai (2010), a magányt mérséklő beavatkozásokat pedig Masi és mtsai (2011) vizsgálták; közülük a rossz társas gondolkodásmódot célzók bizonyultak a legsikeresebbnek a randomizált vizsgálatokban.
 
-Nem ellenőrzött: a magyar változat validációja, normaadatok, a sávok. A kérdőív rövid, az eredmény nem diagnózis.
+Nem ellenőrzött: a magyar változat validációja, normaadatok, a sávok (és a kérdőív bevezetőjében említett 6-os határ forrása). A kérdőív rövid, az eredmény nem diagnózis.

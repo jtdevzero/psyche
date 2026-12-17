@@ -25,6 +25,8 @@ Was fehlt: die Zahl und Qualität deiner Beziehungen, der Grund für das konkret
 
 [modell] Der Mechanismus kann ein Kreislauf sein: Durch die Einsamkeit wirst du wachsamer und vorsichtiger, andere können das als Distanziertheit lesen, dadurch gibt es weniger Verbundenheit, und die Einsamkeit wird dauerhafter. Der Kreislauf lässt sich an jedem Punkt durchbrechen: bei der Aufmerksamkeit, beim Verhalten oder bei den Beziehungen.
 
+[kutatás] Nach der Metaanalyse von Holt-Lunstad und Kolleginnen und Kollegen (2015) hingen sowohl Einsamkeit als auch soziale Isolation mit einer höheren Wahrscheinlichkeit für frühen Tod zusammen (bei Einsamkeit OR = 1,26 in den kontrollierten Studien); das ist ein durchschnittliches Ergebnis auf Gruppenebene.
+
 [magyarázat] Die Ergebnisse stammen vor allem aus älteren, westlichen Stichproben; ob dasselbe bei dir genau so funktioniert, können wir nicht wissen.
 
 ## Woher es kommen kann {d}
@@ -60,7 +62,11 @@ Ein hoher Wert zeigt, dass dir Verbundenheit wichtig ist, und das ist eine stark
 
 ## Abgrenzung
 
-**Einsamkeit und Alleinsein.** Alleinsein kann auch eine freie Entscheidung sein. **Einsamkeit und gedrückte Stimmung.** Neben dem Einsamkeitsgefühl können auch Interesse und Energie verschwinden; dann lohnt sich ein Gespräch mit einer Fachperson. **Einsamkeit und soziale Angst.** Die Angst vor Beurteilung kann das Zugehen auf andere hemmen.
+**Einsamkeit und Alleinsein.** Alleinsein kann auch eine freie Entscheidung sein; und man kann einsam sein, ohne allein zu leben, etwa in einer Beziehung oder unter vielen Bekannten. Nach Hughes und Kolleginnen und Kollegen (2004) ist der Zusammenhang zwischen Einsamkeitsgefühl und objektiver Isolation mäßig, beides ist also nicht dasselbe. **Einsamkeit und gedrückte Stimmung.** Neben dem Einsamkeitsgefühl können auch Interesse und Energie verschwinden; dann lohnt sich ein Gespräch mit einer Fachperson. **Einsamkeit und soziale Angst.** Die Angst vor Beurteilung kann das Zugehen auf andere hemmen.
+
+**Vorübergehende und anhaltende Einsamkeit.** Die Einsamkeit in den Wochen nach einem Umzug, einer Trennung oder einem Trauerfall lässt oft nach, wenn sich die neue Lage eingespielt hat; ein Mangel, der unabhängig von den Umständen Monate oder Jahre anhält, hat ein anderes Gewicht und verlangt länger andauernde Aufmerksamkeit.
+
+**Die drei Items getrennt.** Das erste fragt nach fehlender Gesellschaft, das zweite nach dem Ausgeschlossensein, das dritte nach der Isolation. Das erste kann hoch sein, die anderen beiden niedrig: Dann möchtest du eher mehr Zeit mit anderen verbringen, als dich ausgeschlossen zu fühlen. Ist vor allem das zweite oder dritte hoch, geht es um die Qualität der Beziehungen und das Zugehörigkeitsgefühl, nicht unbedingt um die Zahl der Treffen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 

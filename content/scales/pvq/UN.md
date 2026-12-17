@@ -22,11 +22,15 @@ updated: 2026-12-15
 
 A PVQ-21-ben az univerzalizmust három portré képviseli. Az első embernek fontos, hogy a világon mindenkit egyenlően kezeljenek, és mindenki egyenlő esélyt kapjon. A második meg akarja hallgatni a tőle különbözőket, akkor is, ha nem ért egyet velük. A harmadik hisz abban, hogy vigyázni kell a természetre, és fontos neki a környezetvédelem. Hatfokú skálán jelölöd, mennyire hasonlít rád az illető; az eredmény a három válasz átlaga, csökkentve a mind a 21 válaszod átlagával.
 
-A tételek magyar nyelvű, helyi fordítások az European Social Survey rövid formája nyomán. Ennek a hazai hitelesítését nem találtam, és nincs hozzá viszonyítási adat sem. Három tétel háromféle témát fog át: az egyenlőséget, a nyitottságot és a természetet. Lehet, hogy valaki az egyikben nagyon erős, a másikban semleges, de az átlag elkeni a különbséget. Cieciuch és Schwartz éppen ezért javasolta, hogy az univerzalizmust két részre, a környezet védelmére és a társadalmi törődésre bontsák; a mi változatunk ezt nem tudja szétválasztani.
+A tételek magyar nyelvű, helyi fordítások az European Social Survey rövid formája nyomán. Ennek hazai hitelesítése nincs meg, és viszonyítási adat sincs hozzá. Három tétel háromféle témát fog át: az egyenlőséget, a nyitottságot és a természetet. Lehet, hogy valaki az egyikben nagyon erős, a másikban semleges, de az átlag elkeni a különbséget. Cieciuch és Schwartz éppen ezért javasolta, hogy az univerzalizmust két részre, a környezet védelmére és a társadalmi törődésre bontsák; a mi változatunk ezt nem tudja szétválasztani.
 
 Az sem derül ki, hogy mit teszel: szavazol, adományozol, szelektíven gyűjtesz. A sávok szélét (−0,5 és +0,5) a felület maga jelölte ki.
 
+A pontszám centrált, vagyis a saját átlagodhoz viszonyított: az univerzalizmus tételeinek átlagából levonjuk mind a 21 válaszod átlagát, így kiesik, hogy valaki általában magasra vagy alacsonyra jelöl. Ha például az univerzalizmus átlaga 5,3, a teljes átlagod 4,6, akkor az érték +0,7: nálad a többi értékhez képest előrébb áll. Egy 5,3-es nyers szám ilyen összevetést nem enged.
+
 ## Hogyan működik {d}
+
+[kutatás] Schwartz és mtsai (2012) finomított elmélete 19 értéket különít el, és a kör alakú motivációs folytonosságot 15 mintában, 10 országban igazolta. A PVQ-21 a tíz alapértékkel dolgozik, ezek közül az egyik az univerzalizmus.
 
 [modell] Az értékkörön az univerzalizmus az önmeghaladás csoportjába tartozik a jóindulat mellett. Vele szemben az önérvényesítés, a hatalom és a teljesítmény áll; a hagyományhoz és a konformitáshoz is feszülhet, mert azok a saját csoport szokásait védik, az univerzalizmus viszont a csoporthatárokat is áttöri.
 
@@ -44,7 +48,7 @@ Több lehetséges nyom van; egyik sem bizonyított, és össze is keveredhetnek.
 
 [modell] A harmadik a természettel és a közösséggel való kapcsolat: kert, túrázás, vallási vagy közösségi tanítás, olvasmányok, tanárok. A negyedik lehet egy későbbi élmény, például külföldi tartózkodás vagy egy betegség, amely más szemmel mutatja a világot.
 
-[kutatás] Egy 215 fős lengyel csoportnál a járvány első heteiben az univerzalizmus súlya a korábbi méréshez képest nőtt (Bojanowska és mtsai). A kis minta miatt ez jelzés, nem szabály: az értékek mozoghatnak, ha a világ megváltozik.
+[kutatás] Egy 215 fős lengyel csoportnál a járvány első két és négy hetében az univerzalizmus súlya a járvány előtti méréshez képest nőtt (Bojanowska és mtsai). A kis minta miatt ez jelzés, nem szabály: az értékek mozoghatnak, ha a világ megváltozik.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -75,7 +79,7 @@ Mindben van igazság; a gond ott van, ahol az egész világ terhe egyedül rád 
 
 A fenntartó körök egyike: a világ ügyei miatti szorongás miatt többet görgeted a híreket, ettől a szorongás nő, és kevesebb energiád marad a közeli feladatokra. A másik: a megértő nyitottság miatt nem mondod ki a határaidat, ezért elmarad az őszinte kapcsolat.
 
-[kutatás] Kilenc európai felmérési hullám együttes adatai szerint az univerzalizmust fontosnak tartók valamivel kevésbé voltak elégedettek az életükkel és kevésbé boldogok, míg a jóindulatnál fordított volt az irány (Nezlek 2023). A vizsgálat egy időpontot néz, az ok nyitott, és nem azt jelenti, hogy az érték árt.
+[kutatás] Kilenc európai felmérési hullám együttes adatai szerint az univerzalizmust fontosnak tartók valamivel kevésbé voltak elégedettek az életükkel és kevésbé boldogok, míg a jóindulat az életelégedettséggel és a boldogsággal pozitívan függött össze (Nezlek 2023). A vizsgálat egy időpontot néz, az ok nyitott, és nem azt jelenti, hogy az érték árt.
 
 ## Életterületek
 
@@ -109,11 +113,11 @@ A fenntartó körök egyike: a világ ügyei miatti szorongás miatt többet gö
 
 Három válasz átlagából levonjuk az összes válaszod átlagát. A sávhatárok saját megállapodások, nem szakirodalmi értékek.
 
-**Alacsony (−0,5 alatt).** A rangsorodban hátrébb áll az egyetemes törődés. Ez lehet helyi, közeli fókusz, vagy a biztonság, a hagyomány nagyobb súlya. Kérdezd meg magadtól, hol vagy kíváncsi a másságra.
+**Alacsony (−0,5 alatt).** A rangsorodban hátrébb áll az egyetemes törődés. Ez lehet helyi, közeli fókusz, vagy a biztonság, a hagyomány nagyobb súlya. Ha érdekel, megnézheted, hol vagy kíváncsi a másságra.
 
 **Közepes (−0,5 és +0,5 között).** Az elvek és a világ ügyei a többi értékkel azonos súlyúak: se nem hajtanak, se nem hiányoznak.
 
-**Magas (+0,5 fölött).** Az univerzalizmus a rangsor elején áll. Vizsgáld meg, mennyi időd és energiád jut a közelségre és a pihenésre.
+**Magas (+0,5 fölött).** Az univerzalizmus a rangsor elején áll. Ha érdekel, megnézheted, mennyi időd és energiád jut a közelségre és a pihenésre.
 
 A sáv csupán leírás; az számít, milyen formában él az érték a hétköznapjaidban.
 
@@ -135,25 +139,25 @@ Egy barátja megkérdezi:
 
 Zsófi két akciót hagy el, és vállalja, hogy hetente egyszer elmegy egy barátjával vacsorázni.
 
-Mit érdemes megfigyelni? A prioritások szűkítése nem elárulása az ügynek.
+A prioritások szűkítése nem elárulása az ügynek.
 
 [kérdés] Melyik ügyből tudnál kevesebbet vállalni, hogy a maradékra több erőd jusson?
 
 ### Bence, 41 éves, könyvelő
 
-Bence azt mondja, nem az a típus, aki a világ gondjaival foglalkozik: a munka, a gyerekek és a számlák kitöltik a napját. A munkahelyén azonban egy új, külföldi kolléga érkezik, és Bence ösztönösen elmagyarázza neki az egész rendszert.
+Bence azt mondja, nem az a típus, aki a világ gondjaival foglalkozik: a munka, a gyerekek és a számlák kitöltik a napját. A munkahelyén azonban egy új, külföldi kolléga érkezik, akit a többiek kikerülnek, mert nehezen értik. Bence ugyanúgy meghívja ebédelni, ugyanazt a türelmet kéri a vezetőtől számára is, mint bárki másnak, és kiáll mellette, amikor egy megbeszélésen félbeszakítják.
 
-[példa] Bence univerzalizmusa a pontszámban alacsony, de a gyakorlatban megjelenik. A tétel a nagy elveket kérdezi, ő viszont apró helyzetekben él.
+[példa] Bence univerzalizmusa a pontszámban alacsony, de a gyakorlatban megjelenik: az egyenlő bánásmód az idegennel szemben apró helyzetekben is él. (Ha csak a közeli ember megsegítése volna, az inkább a jóindulat körébe tartozna.)
 
 A kolléga megköszöni:
 
-> „Nem kellett volna ennyit szánnod rám.”
-> „Nekem is jó volt valakinek elmagyarázni.”
+> „Nem kellett volna kiállnod mellettem.”
+> „Mindenkinek jár, hogy végighallgassák.”
 > „Te ezt természetesnek veszed?”
 
 Bence elgondolkodik, hogy eddig mindenkivel így bánt.
 
-Megfigyelés: az érték nem mindig hangos, apró helyzetekben is él.
+Bencénél az érték nem hangos, de apró helyzetekben is él.
 
 [kérdés] Hol védted meg valaki méltóságát úgy, hogy senki sem látta?
 
@@ -171,11 +175,11 @@ Az unokája megkérdezi:
 
 Erzsébet listát készít, és elmegy egy helyi közösségi találkozóra.
 
-Mit érdemes megfigyelni? A kitartás összekapcsolódhat másokkal is.
+A kitartás összekapcsolódhat másokkal is.
 
 [kérdés] Kivel oszthatnád meg azt, ami neked fontos?
 
-**Közös szál.** Zsófi szűkített, Bence észrevette a saját csendes értékét, Erzsébet társakat keresett. Egyikük sem az elveket adta fel.
+**Közös szál.** Zsófi szűkített, Bence észrevette a saját csendes értékét, Erzsébet társakat keresett. Egyikük sem az elveket adta fel; mindhárman úgy hozták közelebb az értéket, hogy a hétköznapjaikhoz igazították.
 
 ## Kommunikációs példák
 
@@ -223,10 +227,10 @@ Válassz egy kis, tartható lépést egy neked fontos ügyben, és csináld meg 
 
 ## Mikor érdemes segítséget kérni?
 
-A világ ügyei iránti érzékenység önmagában nem baj. Ha viszont hetek óta nem tudod elengedni a híreket és a tehetetlenséget, romlik az alvásod vagy a hangulatod, vagy a közeli kapcsolataid sínylik meg az elköteleződést, egyeztess háziorvossal, pszichológussal vagy pszichoterapeutával. Ha a teher már elviselhetetlen, a 116-123-as Lelki Elsősegély számán beszélhetsz valakivel; életveszélynél először a 112-t hívd.
+A világ ügyei iránti érzékenység önmagában nem baj. Ha viszont hetek óta nem tudod elengedni a híreket és a tehetetlenséget, romlik az alvásod vagy a hangulatod, vagy a közeli kapcsolataid sínylik meg az elköteleződést, egyeztess háziorvossal, pszichológussal vagy pszichoterapeutával. Az éghajlati változások vagy a háborús hírek miatti szorongás, az erkölcsi kimerülés és a tehetetlenségérzés gyakori, és nem jelent gyengeséget. Segíthet, ha a nagy ügyből kiválasztasz egy kis, tartható lépést, másokkal közösségben csinálod, és a pihenést is a munka részének tekinted; ha az alvásodat vagy a napi működésedet viszi el, szakember segíthet. Ha a teher már elviselhetetlen, a 116-123-as Lelki Elsősegély számán beszélhetsz valakivel; életveszélynél először a 112-t hívd.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozott források: Schwartz és mtsai 2012; Cieciuch és Schwartz 2012; Boer és Fischer 2013; Nezlek 2023; Bojanowska és mtsai 2021; Parks-Leduc és mtsai 2015.
+[kutatás] Az értékelmélet finomítása és mérése: Schwartz és mtsai (2012), Cieciuch és Schwartz (2012); értékek és attitűdök kultúrák közt: Boer és Fischer (2013); vonások és értékek: Parks-Leduc és mtsai (2015); jóllét és pandémia: Nezlek (2023), Bojanowska és mtsai (2021). Mind csoportszintű eredmény.
 
-Három magyarított állítás átlaga az egész, hazai hitelesítést nem találtam, és a szöveget szakember még nem látta. Az univerzalizmus fontosságot jelez, nem jóságot, és nem dönti el előre a tetteidet.
+Három magyarított állítás átlaga az egész, hazai hitelesítése nincs, és a szöveget szakember még nem látta. Az univerzalizmus fontosságot jelez, nem jóságot, és nem dönti el előre a tetteidet.

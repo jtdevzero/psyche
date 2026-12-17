@@ -667,6 +667,12 @@ export const sourcesData8={
   "24322378",
   2014
  ],
+ "lobbestael2010": [
+  "Lobbestael és mtsai · Reliability and validity of the short Schema Mode Inventory (SMI)",
+  "Mérőeszköz-vizsgálat (N = 863)",
+  "20487590",
+  2010
+ ],
  "dunne2018": [
   "Dunne és mtsai · The role of aggression-related early maladaptive schemas and schema modes in aggression in a prisoner sample",
   "Empirikus vizsgálat (fogvatartott minta)",
@@ -4086,6 +4092,12 @@ export const sourcesData8={
   "Hosszmetszeti és kísérleti vizsgálatok (négy vizsgálat)",
   "20438221",
   2010
+ ],
+ "papp2017mspss": [
+  "Papp-Zipernovszky és mtsai · Multidimensional Scale of Perceived Social Support – Hungarian Version",
+  "Mérőeszköz-nyilvántartás (PsycTESTS)",
+  "https://doi.org/10.1037/t65343-000",
+  2017
  ],
  "zimet1988": [
   "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",

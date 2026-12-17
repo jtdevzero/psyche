@@ -27,11 +27,17 @@ The scale gives a number for the collision; it says nothing about the value of w
 
 [modell] According to a simple idea, work and home draw on the same frame of time and energy: what runs out in one is missing in the other. Someone who is tense at work may take the tension home.
 
+[magyarázat] The conflict coming from work can be time collision, tension brought home, or reorganising home plans; the five items touch on several of these, so behind the same mean two people can be in different situations: for one it is the long shift, for the other the worry taken home. This division is illustrative, not a measured subscale.
+
+[kérdés] Which is more typical in your case: not having enough time for home, or having work still in your head?
+
 ## Where it can come from {d}
 
 [kutatás] According to a review, the consequences of work → family conflict can be grouped into three categories: work-related, non-work-related and stress-related outcomes (Allen and colleagues, 2000). The antecedents were summarised separately in meta-analytic reviews (Michel and colleagues, 2011; Byron, 2005).
 
 [modell] One route is the structure of work: long and unpredictable working hours, constant availability, tasks that are hard to interrupt. Another route is the lack of boundaries: if work is present at home too, home time is never completely free. A third is the inner standard: someone who feels they always have to deliver more at work has their home time coloured by guilt.
+
+[modell] A fourth route is the family side: how the household and caring load is shared, looking after a small child or an elderly relative, being a single parent, or the fact that in remote work work and home happen in the same space. Some studies found differences between women's and men's load, but this depends on culture and job, and an average says nothing about how it is for you.
 
 [magyarázat] These are possible explanations. Which one applies to you may become clear from your own situation.
 
@@ -58,10 +64,6 @@ Weeks before a deadline, unexpected requests at work, working from home, late-ni
 
 With a low score, work and home are relatively well separated, which is a protective factor. The blind spot is that behind a small score there can be excessive separation, or that the conflict comes from the other direction. With a higher score, strong commitment can be a strength; the blind spot is exhaustion and neglect of relationships.
 
-[magyarázat] The kinds of conflict coming from work include time collision, tension brought home, and having to reorganise home plans because of work obligations. The items touch on several of these, so behind the same mean two people can be in different situations: for one it is the long shift, for the other the worry taken home.
-
-[kérdés] Which is more typical in your case: not having enough time for home, or having work still in your head?
-
 ## Distinctions
 
 **Work → family and family → work.** The directions count separately: one can be high, the other low. **Conflict and burnout.** The work-related subscale of the CBI measures exhaustion, the WIF the collision; they can be each other's causes and consequences. **Conflict and work engagement.** Even with high engagement there can be great conflict if work takes up much time and attention.
@@ -74,7 +76,7 @@ The descriptions below are tied to thirds of the 1–7 range and are the applica
 
 ## Cases
 
-Bálint, Edit and Kriszta are fictional characters in different work and family situations.
+Bálint, Edit, Kriszta and Lilla are fictional characters in different work and family situations.
 
 ### Bálint, 36, project manager
 
@@ -102,6 +104,15 @@ Kriszta's mean is 3.0. She sets her own working hours, but according to her fami
 > "What would you do if you reserved one evening a week for your family?"
 
 [kérdés] Which work task could you hand over or postpone for the sake of an evening?
+
+### Lilla, 34, part-time accountant (a case pointing to the other direction)
+
+Lilla's work → family mean is low, 2.4, yet she is exhausted: she is caring for her sick mother and often has to arrange the doctor's visit and the medication during work.
+
+> "Work is fine, it's just that my mind is always elsewhere."
+> "Perhaps it is not work getting in the way of home, but the other way round."
+
+[példa] Lilla's situation would be better described by the family → work direction (wfc.FIW); the WIF alone could be misleading.
 
 ## Communication examples
 
