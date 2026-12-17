@@ -36,6 +36,8 @@ jobs:
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
           node tests/password-nfc-test.mjs
+
+          node tests/therapist-rev-test.mjs
           node tests/therapist-large-test.mjs
           node tests/old-save-migration-test.mjs
           node tests/ysq-extra-test.mjs
@@ -76,6 +78,7 @@ jobs:
           node tests/browser-chapter-test.mjs
           node tests/browser-bundle-test.mjs
           node tests/browser-therapist-test.mjs
+          node tests/browser-therapist-rev-test.mjs
           node tests/browser-therapist-task-test.mjs
           node tests/browser-therapist-contrast-test.mjs
           node tests/browser-ysq-extra-test.mjs

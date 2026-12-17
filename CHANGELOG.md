@@ -35,6 +35,15 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - Az első sikeres mentéskor egyszer kérjük a `navigator.storage.persist()`-et (ha támogatott, hibánál csendben kimarad). A Beállítások a tartós tár állapotát (igen/nem/nem támogatott) már korábban kijelezte.
 - Új tesztek: `tests/storage-reopen-test.mjs`, `tests/merge-conflict-test.mjs`, közös hamis IndexedDB: `tests/lib-fake-idb-store.mjs`.
 
+## 10.67 – Terapeutamód: többlapos védelem (rev), ütközésjelzés (2026-12-16)
+
+- **Hiba (`docs/AUDIT-BIZTONSAG.md`, B2):** két böngészőlapon nyitott terapeutamódnál a `thOpenStore.save` az egyetlen `sealed` rekordot ellenőrzés nélkül felülírta, az utolsó írás elvitte a másik lap módosítását. A hiba a `tests/therapist-rev-test.mjs` 2. pontjában (két „fül”, azonos kiinduló rev) a javítás előtt reprodukálható volt.
+- **Javítás:** a tároló a lezárt rekord MELLETT, külön `rev` kulcsban egész számlálót őriz. Mentéskor egyetlen tranzakcióban összeveti a tárolt rev-et azzal, amelyből a lap dolgozott; eltérésnél `ThConflict`, a tároló nem változik. A felület magyarul jelzi („Másik lapon módosult az adat”, a mentés leállt), és két választást ad: **Összefésülés** (háromutas: új elemek mindkét oldalról megmaradnak, a végleg törölt ügyfél nem támad fel, azonos azonosítójú vagy kódú új elem nem vész el, a kód -2 utótagot kap) vagy **Újratöltés** (a nem mentett módosítás elvész, ezt a gomb szövege előre jelzi). Adat nem íródik felül némán.
+- **Értesítés:** azonos eredetű `BroadcastChannel` (`psyche-therapist-rev`), amely kizárólag a rev számot küldi, adatot soha; nincs hálózat. A másik lap „Frissítés” gombot kap, a nézet magától nem íródik át. Zárolt lapon a következő megnyitáskor újraolvas.
+- **Tárolóformátum-bővítés, visszafelé kompatibilis:** az adatbázis neve és verziója (`psyche-therapist-v1`, 1) és a lezárt rekord (formátum, kulcsképzés, titkosítás) változatlan. A rev nélküli, 10.66 előtti tároló rev=0-val töltődik be, az első mentés rev=1-et ír (a `tests/therapist-rev-test.mjs` 7. pontja, régi alakú tárolóval). A régi `load()` és a várt rev nélküli `save()` megmaradt. Korlát: a 10.67 előtti kód (régi, gyorsítótárazott lap) nem frissíti a rev-et, így az ő írását az új lap nem veszi észre; frissítés után ez megszűnik.
+- **Nem változott:** titkosítás és kulcsképzés, ügyfélenkénti végleges törlés, álnév és kód ellenőrzése, pontozás, mentésformátum a saját profilnál.
+- **Tesztek:** új `tests/therapist-rev-test.mjs` (két „fül”, ütközés, értesítés, összefésülés, törlés végleges, régi tároló) és `tests/browser-therapist-rev-test.mjs` (két oldal egy kontextuson; rev=7 a teszt végén); közös `tests/lib-fake-idb.mjs`. A `tests/therapist-large-test.mjs` a tárolókulcsokat `['rev','sealed']`-re várja. `app.mjs` 93 021 bájt (változatlan, a módosítás a lusta betöltésű terapeutamodulokban van); `sw.js` gyorsítótár-neve újrabélyegezve.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

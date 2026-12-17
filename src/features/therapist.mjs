@@ -1,8 +1,8 @@
 // Terapeutamód nézetei (docs/MASTER-PROMPT.md, 10/B pont). A saját profil állapotához nem nyúl:
 // a saját `state`-et nem kapja meg, és semmit nem ír a saját tárolóba.
-import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thUnassign,thRecordResult,thDeleteClient,thSortedClients,thSeries,thExportClient,thImportClient,thIdleLock,thOpenStore,thIssueTask,thRevokeTask,thImportReturn,TH_MIN_PASSWORD} from '../core/therapist.mjs'
+import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thUnassign,thRecordResult,thDeleteClient,thSortedClients,thSeries,thExportClient,thImportClient,thIdleLock,thOpenStore,thIssueTask,thRevokeTask,thImportReturn,thMergeVaults,TH_MIN_PASSWORD} from '../core/therapist.mjs'
 import {thReportHtml} from './therapist-report.mjs'
-const thS={vault:null,password:'',store:null,idle:null,sealed:undefined,busy:false}
+const thS={vault:null,password:'',store:null,idle:null,sealed:undefined,busy:false,rev:0,base:'',conflict:false,stale:false,main:null,redo:null}
 const thEsc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
 const thDay=t=>new Date(t).toISOString().slice(0,10)
 const THQ=s=>document.querySelector(s)
@@ -10,14 +10,71 @@ const THQ=s=>document.querySelector(s)
 export const thIsOpen=()=>!!thS.vault
 export function thLock(reason){
  thS.idle?.stop();thS.idle=null
- thS.vault=null;thS.password=''
+ thS.vault=null;thS.password='';thS.conflict=false;thS.stale=false;thS.sealed=undefined
  THQ('#thBadge')?.remove()
  document.body.classList.remove('thPrinting')
  if(location.hash.startsWith('#therapist')){document.body.classList.add('thDark');thS.onRender?.(reason||'Zárolva.')}
 }
+// Mentés optimista verzióval: ha a tárolóban másik lap mentett közben, nem írunk felül (ThConflict), hanem az ütközési nézet jelenik meg.
+// Igaz, ha a mentés megtörtént; hamis, ha ütközés miatt leállt (a helyi változás a memóriában marad, amíg a felhasználó dönt).
 async function thPersist(){
- thS.sealed=await thSealVault(thS.vault,thS.password)
- await thS.store.save(thS.sealed)
+ if(thS.conflict){thConflictView();return false}
+ const sealed=await thSealVault(thS.vault,thS.password)
+ try{thS.rev=await thS.store.save(sealed,thS.rev)}
+ catch(err){if(err?.name==='ThConflict'){thS.conflict=true;thConflictView();return false}throw err}
+ thS.sealed=sealed;thS.base=JSON.stringify(thS.vault);thS.stale=false
+ return true
+}
+function thConflictView(msg=''){
+ const main=thS.main;if(!main)return
+ document.body.classList.add('thDark')
+ thShell(main,`<h1>Másik lapon módosult az adat</h1><section class="taskBox" role="alert"><p>A terapeutamód tárolóját közben egy másik böngészőlapon is módosították. Hogy ne vesszen el semmi, <strong>a mentés leállt</strong>, és semmit nem írtunk felül. Válassz, hogyan folytatod:</p>
+<ul><li><strong>Összefésülés</strong>: a két lap módosítása egyesül. Az új ügyfelek, ülések és eredmények mindkét oldalról megmaradnak. Amit az egyik lapon végleg töröltek, az törölt marad.</li><li><strong>Újratöltés</strong>: a másik lap mentett állapotát tölti be. Ezen a lapon a még nem mentett módosításaid <strong>elvesznek</strong>.</li></ul>
+<p><button class="btn" id="thMerge">Összefésülés</button> <button class="tag" id="thReload">Újratöltés (a nem mentett módosításom elvész)</button></p><p role="status" id="thMsg">${thEsc(msg)}</p></section>`,true)
+ THQ('#thMerge').onclick=()=>thResolve('merge')
+ THQ('#thReload').onclick=()=>thResolve('reload')
+ THQ('#thMerge').focus()
+}
+async function thResolve(how){
+ const btns=document.querySelectorAll('#thMerge,#thReload');btns.forEach(b=>{b.disabled=true})
+ try{
+  const r=await thS.store.read()
+  let remote
+  try{remote=await thOpenVault(r.sealed,thS.password)}
+  catch{
+   // a másik lap más jelszóval zárta le: csak a jelszavas feloldás marad
+   thS.vault=null;thS.password='';thS.sealed=r.sealed||null;thS.rev=r.rev;thS.conflict=false;thS.stale=false;thS.idle?.stop();thS.idle=null
+   thS.onRender?.('A másik lap más jelszóval mentette a tárolót. Oldd fel azzal, a nem mentett módosításod nem került át.');return
+  }
+  let note='Újratöltve a másik lap mentett állapota.'
+  if(how==='merge'){
+   const m=thMergeVaults(thS.base?JSON.parse(thS.base):null,thS.vault,remote)
+   thS.vault=m.vault;thS.rev=r.rev
+   note='Összefésülve, mindkét lap módosítása megmaradt.'+(m.notes.length?' Ütköző kód átnevezve: '+m.notes.join(', ')+'.':'')
+   thS.conflict=false
+   if(!(await thPersist()))return
+  }else{thS.vault=remote;thS.rev=r.rev;thS.sealed=r.sealed;thS.base=JSON.stringify(remote);thS.conflict=false;thS.stale=false}
+  thS.idle?.touch();thS.redo?.().then(()=>{const p=THQ('#thMsg');if(p)p.textContent=note})
+ }catch(err){btns.forEach(b=>{b.disabled=false});const p=THQ('#thMsg');if(p)p.textContent='Nem sikerült: '+err.message}
+}
+// Másik lap mentett: zárolt lapon a következő megnyitáskor újra olvasunk, feloldott lapon jelzés és kézi frissítés (a helyi nézetet nem írjuk át váratlanul).
+function thRemoteChanged(rev){
+ if(rev<=thS.rev)return
+ if(!thS.vault){thS.sealed=undefined;return}
+ if(thS.conflict)return
+ thS.stale=true
+ if(THQ('#thPane')&&!THQ('#thStale'))THQ('#thPane').insertAdjacentHTML('afterbegin',thStaleHtml());thBindStale()
+}
+const thStaleHtml=()=>'<p role="status" id="thStale" class="tag">Másik lapon módosult a terapeutamód adata. <button class="btn" id="thRefresh">Frissítés</button></p>'
+function thBindStale(){
+ const b=THQ('#thRefresh');if(!b)return
+ b.onclick=async()=>{
+  if(JSON.stringify(thS.vault)!==thS.base){thS.conflict=true;thConflictView();return}
+  try{
+   const r=await thS.store.read();thS.vault=await thOpenVault(r.sealed,thS.password);thS.rev=r.rev;thS.sealed=r.sealed;thS.base=JSON.stringify(thS.vault);thS.stale=false
+   thS.redo?.()
+  }catch(err){b.textContent='Nem sikerült: '+err.message}
+ }
 }
 function thStartIdle(){
  thS.idle?.stop()
@@ -35,18 +92,21 @@ const THNOTICE=`<section class="taskBox"><h3>Mielőtt bekapcsolod</h3>
 <p>A terapeutamód más emberek egészségügyi jellegű adatait kezeli. Ilyenkor te lehetsz az adatkezelő: az ügyfél tájékoztatása és hozzájárulása a te felelősséged. A PSYCHE nem tanúsított egészségügyi szoftver, és ez a szöveg nem jogi állásfoglalás. Kérj tanácsot a szakmai kamarádtól vagy jogásztól, ha bizonytalan vagy.</p>
 <ul><li>Az adatok csak ezen az eszközön, külön titkosított tárolóban vannak. Nincs felhő, szinkron vagy e-mail küldés.</li><li>A tároló jelszava nélkül az adat nem olvasható. <strong>A jelszót nem tudjuk visszaállítani.</strong></li><li>Teljes név, elérhetőség és születési dátum nem tárolható: csak kód és álnév.</li><li>A törlés végleges.</li></ul></section>`
 
-export function thShell(main,html){main.innerHTML='<section class="pane" id="thPane">'+html+'</section>'}
+export function thShell(main,html,noBanner){main.innerHTML='<section class="pane" id="thPane">'+(thS.stale&&!noBanner?thStaleHtml():'')+html+'</section>';thBindStale()}
 
 export async function therapistView({main,parts,tests,ensureTest,C,crisisKinds,crisisBlock,notice=()=>{}}){
- thS.store=thS.store||thOpenStore()
+ thS.main=main
+ if(!thS.store){thS.store=thOpenStore();thS.store.onChange(thRemoteChanged)}
  thS.onRender=msg=>therapistView({main,parts:['therapist'],tests,ensureTest,C,crisisKinds,crisisBlock,notice}).then(()=>{if(msg){const p=THQ('#thMsg');if(p)p.textContent=msg}})
- if(thS.sealed===undefined)thS.sealed=(await thS.store.load())||null
+ if(thS.sealed===undefined){const r=await thS.store.read();thS.sealed=r.sealed||null;thS.rev=r.rev}
  if(!thS.vault)return thGate(main,thS.sealed,()=>therapistView({main,parts,tests,ensureTest,C,crisisKinds,crisisBlock,notice}))
+ if(thS.conflict)return thConflictView()
  document.body.classList.remove('thDark')
  const [,sub,id,act,extra]=parts
  const client=sub==='c'?thS.vault.clients[id]:null
  thBadge(client)
  const redo=()=>therapistView({main,parts,tests,ensureTest,C,crisisKinds,crisisBlock,notice})
+ thS.redo=redo
  const go=h=>{location.hash=h}
  if(sub==='c'&&!client)return go('#therapist')
  if(client&&act==='fill'&&extra)return thFill(main,client,extra,{tests,ensureTest,C,crisisKinds,persist:thPersist,go})
@@ -64,7 +124,7 @@ function thGate(main,sealed,redo){
    if(pw.length<TH_MIN_PASSWORD){msg.textContent='A jelszó legalább '+TH_MIN_PASSWORD+' karakter.';return}
    if(pw!==THQ('#thPw2').value){msg.textContent='A két jelszó nem egyezik.';return}
    thS.vault=thEmpty();thS.vault.settings.consent=true;thS.password=pw
-   try{await thPersist();thStartIdle();redo()}catch(err){thS.vault=null;thS.password='';msg.textContent='A mentés nem sikerült: '+err.message}
+   try{if(await thPersist()){thStartIdle();redo()}}catch(err){thS.vault=null;thS.password='';msg.textContent='A mentés nem sikerült: '+err.message}
   }
   return
  }
@@ -72,7 +132,7 @@ function thGate(main,sealed,redo){
  THQ('#thUnlock').onsubmit=async e=>{
   e.preventDefault()
   const msg=THQ('#thMsg'),pw=THQ('#thPw').value
-  try{thS.vault=await thOpenVault(sealed,pw);thS.password=pw;thStartIdle();redo()}
+  try{thS.vault=await thOpenVault(sealed,pw);thS.password=pw;thS.base=JSON.stringify(thS.vault);thS.stale=false;thStartIdle();redo()}
   catch(err){thS.vault=null;msg.textContent=err.message}
  }
 }
