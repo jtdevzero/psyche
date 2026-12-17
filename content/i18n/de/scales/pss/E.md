@@ -23,7 +23,7 @@ Der ungarische Text ist hier eine lokale Übersetzung, ohne Validierung und Norm
 
 ## Wie es funktioniert {d}
 
-Der Kreislauf beginnt damit, dass bei einer Schwierigkeit die Frage auftaucht: „Kann ich das lösen?“ Wenn nach deiner Erfahrung ja, gehst du es an, bittest um Hilfe oder zerlegst es, und der kleinere Erfolg stärkt das Vertrauen. Wenn nein, schiebst du entweder auf, vermeidest oder steckst übermäßige Kraft hinein, und der Misserfolg oder die Erschöpfung stützt den Zweifel.
+[modell] Der Kreislauf beginnt damit, dass bei einer Schwierigkeit die Frage auftaucht: „Kann ich das lösen?“ Wenn nach deiner Erfahrung ja, gehst du es an, bittest um Hilfe oder zerlegst es, und der kleinere Erfolg stärkt das Vertrauen. Wenn nein, schiebst du entweder auf, vermeidest oder steckst übermäßige Kraft hinein, und der Misserfolg oder die Erschöpfung stützt den Zweifel.
 
 [modell] Nach Banduras (1977) Theorie wird der Glaube an die eigene Wirksamkeit von früheren Erfolgen, dem Beispiel anderer, Ermutigung und dem körperlichen Zustand geformt.
 
@@ -35,7 +35,7 @@ Der Kreislauf beginnt damit, dass bei einer Schwierigkeit die Frage auftaucht: �
 
 ## Woher es kommen kann {d}
 
-Es sind mehrere Wege möglich. Die Erfahrung: Wer oft erlebt hat, dass sich eine Schwierigkeit löst, vertraut in der Regel darauf. Das Umfeld: Wenn du zu Hause oder am Arbeitsplatz ermutigt wurdest, ausprobieren durftest oder dir im Gegenteil alles abgenommen wurde, kann das jeweils einen anderen Glauben aufbauen. Das Temperament: Bei größerer Neigung zu Angst kommt der Zweifel schneller. Die Gegenwart: In Zeiten von Erschöpfung oder gedrückter Stimmung erscheinen auch deine Ressourcen kleiner.
+[modell] Es sind mehrere Wege möglich. Die Erfahrung: Wer oft erlebt hat, dass sich eine Schwierigkeit löst, vertraut in der Regel darauf. Das Umfeld: Wenn du zu Hause oder am Arbeitsplatz ermutigt wurdest, ausprobieren durftest oder dir im Gegenteil alles abgenommen wurde, kann das jeweils einen anderen Glauben aufbauen. Das Temperament: Bei größerer Neigung zu Angst kommt der Zweifel schneller. Die Gegenwart: In Zeiten von Erschöpfung oder gedrückter Stimmung erscheinen auch deine Ressourcen kleiner.
 
 [kutatás] Nach Daten von 1099 älteren Erwachsenen ging die Subskala Bewältigungsvertrauen (Selbstwirksamkeit) mit einem breiteren Spektrum kognitiver Leistungen einher, auch nach Berücksichtigung depressiver Symptome und des Kontrollgefühls (Korten et al., 2017).
 
@@ -72,9 +72,15 @@ Die Stärke hohen Vertrauens ist die Initiative. Sein blinder Fleck ist übermä
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Da die Wertung umgekehrt ist, bedeutet eine Zahl zwischen 0 und 16 einen Mangel an Vertrauen. Die Grenzen (der Durchschnitt von 1,5 und 2,5) sind lokale Vereinbarungen, keine veröffentlichten Werte.
+Da die Wertung umgekehrt ist, bedeutet eine Zahl zwischen 0 und 16 einen Mangel an Vertrauen. Die Grenzen (der Durchschnitt von 1,5 und 2,5) sind lokale Vereinbarungen, keine veröffentlichten Werte. Die Namen der Bereiche beziehen sich deshalb auf das Vertrauen, nicht auf die Zahl.
 
-**Niedrig (0–5).** Du warst dir meist sicher, dass du zurechtkommst. **Mittel (6–9).** Dein Vertrauen schwankte: Mal ja, mal nein. **Hoch (10–16).** Du hast dich bei Schwierigkeiten selten sicher gefühlt. Das ist keine Eigenschaft von dir, sondern ein Spiegel des letzten Monats; wenn es anhält, lohnt es sich, mit jemandem zu sprechen.
+**Sicher (0–5).** Du warst dir meist sicher, dass du zurechtkommst.
+
+**Schwankend (6–9).** Dein Vertrauen schwankte: Mal ja, mal nein.
+
+**Unsicher (10–16).** Du hast dich bei Schwierigkeiten selten sicher gefühlt.
+
+Das ist keine Eigenschaft von dir, sondern ein Spiegel des letzten Monats; wenn es anhält, lohnt es sich, mit jemandem zu sprechen.
 
 ## Fallbeispiele
 
@@ -82,7 +88,7 @@ Es folgen drei erfundene Geschichten, in denen die Lücke zwischen Vertrauen und
 
 ### Zsolt, 23 Jahre, frischer Absolvent
 
-Vor den ersten Vorstellungsgesprächen sagt Zsolt: „Die brauchen sowieso jemand Besseren.“
+Vor den ersten Vorstellungsgesprächen sagt Zsolt: „Die brauchen sowieso jemand Besseren.“ Sein Wert für den Mangel an Vertrauen ist hoch.
 
 Während der Uni-Jahre hat er nie eine große Arbeit selbstständig gemacht, auch die Abschlussarbeit hat er gemeinsam mit seinem Betreuer abgewickelt. Beim Abendessen zu Hause fragt ihn sein Geschwister:
 
@@ -92,27 +98,29 @@ Während der Uni-Jahre hat er nie eine große Arbeit selbstständig gemacht, auc
 
 [példa] Vertrauen kann aus einer konkreten Erfahrung wachsen. Zsolt schreibt drei konkrete Beispiele für das Gespräch auf und erzählt in der Besprechung zuerst, was er allein gemacht hat. Die Nervosität bleibt, aber er hat etwas, worauf er sich stützen kann.
 
+[kérdés] Auf welche konkrete Erfahrung könntest du dich in einer ähnlichen Situation stützen?
+
 ### Bernadett, 38 Jahre, Mutter kleiner Kinder
 
-„Nichts läuft so, wie ich es geplant hatte“, sagt Bernadett nach der Geburt ihres jüngeren Sohnes. Dabei bringt sie an allen Tagen der Woche die Kinder weg, kocht und besteht auch bei der Arbeit. Beim vierten Item der Skala kreuzt sie trotzdem die niedrigste Antwort an.
+„Nichts läuft so, wie ich es geplant habe“, sagt Bernadett nach der Geburt ihres jüngeren Sohnes. Dabei bringt sie an jedem Tag der Woche die Kinder irgendwohin, kocht und behauptet sich auch bei der Arbeit. Beim vierten Item der Skala (ob du sicher warst, deine Probleme lösen zu können) kreuzt sie trotzdem die Antwort „nie“ an.
 
 > „Was hast du heute geschafft?“
 > „Na ja, nichts. Die Wäsche liegt auch noch da.“
-> „Die Kinder sind aber losgekommen und angekommen.“
+> „Die Kinder sind aber losgekommen und heil angekommen.“
 
-[példa] Wenn wir nur den Misserfolg bemerken, zählen die kleinen, regelmäßigen Erfolge nicht zum Vertrauen.
+[példa] Wenn wir nur das Scheitern bemerken, zählen die kleinen, regelmäßigen Erfolge nicht für das Vertrauen.
 
-[kérdés] Was hast du heute geschafft, das du gar nicht bemerkt hast?
+[kérdés] Was hast du heute geschafft, ohne es überhaupt zu bemerken?
 
 ### Katalin, 57 Jahre, Führungskraft
 
-Während der Umstrukturierung ihrer Firma sagte Katalin die ganze Zeit: „Das habe ich schon erlebt, das lösen wir.“ Die Bedenken des Teams hörte sie nicht an. Ihr Wert im Fragebogen, der den Mangel an Vertrauen anzeigt, ist niedrig, zeigt also einen starken Glauben an die Bewältigung; ihr blinder Fleck ist, dass sie über Warnungen hinweggleitet.
+Während der Umstrukturierung ihrer Firma sagte Katalin die ganze Zeit: „Das habe ich schon erlebt, wir kriegen das hin.“ Die Bedenken des Teams hörte sie nicht an. Ihr Wert im Fragebogen für den Mangel an Vertrauen ist niedrig, was einen starken Glauben an die Bewältigung zeigt; ihr blinder Fleck ist, dass sie an Warnungen vorbeigleitet.
 
-> „Warum hat deiner Meinung nach niemand etwas gesagt?“
-> „Weil ich mir sicher war, dass ich es weiß.“
+> „Was glaubst du, warum niemand etwas gesagt hat?“
+> „Weil ich sicher war, dass ich es weiß.“
 > „Vielleicht, weil du nicht gefragt hast.“
 
-[példa] Hohes Vertrauen ist kein Fehler, wird aber erst richtig nützlich, wenn daneben auch Platz für Fragen bleibt.
+[példa] Hohes Vertrauen ist kein Fehler, aber wirklich nützlich wird es, wenn daneben auch Raum für Fragen bleibt.
 
 [kérdés] Wann hat deine eigene Sicherheit deine Aufmerksamkeit von den Signalen deiner Umgebung abgelenkt?
 
@@ -128,19 +136,35 @@ Wenn einer der Versuche eher Angst oder Selbstvorwürfe als Vertrauen weckt, bri
 
 ### 1. Erfolgstagebuch
 
-*Ziel:* sichtbar machen, was du gelöst hast. *Zeit:* 5 Minuten täglich, zwei Wochen lang. Schreib die drei kleinen Dinge auf, die gelungen sind.
+*Ziel:* sichtbar machen, was du gelöst hast. *Zeit:* 5 Minuten täglich, zwei Wochen lang.
+
+Schreib die drei kleinen Dinge auf, die gelungen sind.
+
+*Pass auf:* Wenn das Schreiben der Liste Selbstvorwürfe weckt („war das alles?“), kürze sie auf einen Satz.
 
 ### 2. Kleiner Schritt
 
-*Ziel:* Erfahrung sammeln. *Zeit:* einmal pro Woche. Wähle eine kleine Schwierigkeit und löse sie. *Pass auf:* wähle keine zu große.
+*Ziel:* Erfahrung sammeln. *Zeit:* einmal pro Woche.
+
+Wähle eine kleine Schwierigkeit und löse sie.
+
+*Pass auf:* Wähle keine zu große.
 
 ### 3. Neubewertung
 
-*Ziel:* eine nützlichere Deutung der Anspannung. *Zeit:* 5 Minuten. Bevor du in eine schwierige Situation gehst, sag: „Mein Herzschlag zeigt, dass ich bereit bin.“ *Pass auf:* Es passt nicht zu jeder Situation.
+*Ziel:* eine nützlichere Deutung der Anspannung. *Zeit:* 5 Minuten.
+
+Sag dir, bevor du in eine schwierige Situation gehst: „Mein Herzschlag zeigt, dass ich bereit bin.“
+
+*Pass auf:* Es passt nicht in jede Situation. Wenn der Herzschlag schnell ist und mit Brustschmerzen, Atemnot, Ohnmachtsgefühl oder einem panikartigen Anfall einhergeht oder du Herzbeschwerden hast, rede es dir nicht aus: Lass dich ärztlich untersuchen. Diese Technik ersetzt keine ärztliche Abklärung.
 
 ### 4. Beispiel
 
-*Ziel:* das Beispiel anderer. *Zeit:* ein Gespräch. Frag jemanden, wie er etwas Ähnliches gelöst hat.
+*Ziel:* das Beispiel anderer. *Zeit:* ein Gespräch.
+
+Frag jemanden, wie er etwas Ähnliches gelöst hat.
+
+*Pass auf:* Vergleiche dich nicht mit der Antwort; der Weg des anderen ist kein Maßstab.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

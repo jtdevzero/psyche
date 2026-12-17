@@ -14,17 +14,17 @@ updated: 2026-12-15
 
 [példa] Egy baráti beszélgetésen valaki félmondatban szóba hoz egy kényes témát, és te vagy a nyugodt, aki nem pirul el, nem vált témát. Valaki más ugyanitt inkább hallgat, még ha belül izgatottan figyel is. Közülük egyik sem több vagy kevesebb: más a viszonyuk ahhoz, mennyit mondanak ki hangosan és mennyi marad belül.
 
-[modell] A skála egyik dimenziója azt méri, mennyire látod magad nyitottnak, egyenesnek, őszintének és kötetlennek a saját szexualitásod kapcsán. Kilenc melléknévből áll, és azt a belső képet írja le, amit magadról hordasz, nem azt, hogy mit csinálsz.
+[modell] Az SSSS férfiak mintáján kidolgozott eszköz, ezért a pontszám nőkre vagy nem bináris személyekre nem értelmezhető ugyanígy; ennek női párja egy másik, külön kérdőív. A skála egyik dimenziója azt méri, mennyire látod magad nyitottnak, egyenesnek, őszintének és kötetlennek a saját szexualitásod kapcsán. Kilenc melléknévből áll, és azt a belső képet írja le, amit magadról hordasz, nem azt, hogy mit csinálsz.
 
-[magyarázat] A magas érték azt jelzi, hogy a szexualitás számodra kevés belső tilalommal terhelt terület, az alacsony pedig azt, hogy óvatosabb, zártabb vagy válogatósabb a viszonyod hozzá. Ez ízlés és történet kérdése is, nem minősítés.
+[magyarázat] A magas érték azt jelzi, hogy a szexualitás számodra kevés belső tilalommal terhelt terület, az alacsony pedig azt, hogy óvatosabb, zártabb vagy visszafogottabb a viszonyod hozzá. Ez ízlés és történet kérdése is, nem minősítés.
 
 [kérdés] Melyik melléknévnél haboztál a leghosszabban, és mi állt mögötte?
 
 ## Mit mér a skála, és mit nem {d}
 
-A felületen a férfi szexuális önkép-skála harmadik alskálája fut. Az eredeti cikk, Andersen és munkatársai 1999-es közleménye három szexuális önképi dimenziót írt le férfiaknál: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. Az alkalmazásban ez a dimenzió Nyitott-Direkt néven szerepel, kilenc melléknévvel: direkt, egyenes, gátlástalan, tapasztalt, nyitott gondolkodású, liberális, őszinte, laza, nyitott. Minden tételt 0 és 6 között értékelsz, az összeg 0–54, fordított tétel nincs.
+A felület mindhárom dimenziót (27 melléknév) futtatja, ez a fejezet közülük a harmadikat tárgyalja. Az eredeti cikk, Andersen és munkatársai 1999-es közleménye három szexuális önképi dimenziót írt le férfiaknál: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. Az alkalmazás a második dimenziót Erős-Független néven jeleníti meg, ahol a „független” a félreérthető „agresszív” helyett áll; a harmadikat Nyitott-Direkt néven használja. Ez átnevezés: a három dimenzió eredeti elnevezése eltér a felületen használtaktól. Ebben a dimenzióban kilenc melléknév szerepel: kilenc melléknévvel: direkt, egyenes, gátlástalan, tapasztalt, nyitott gondolkodású, liberális, őszinte, laza, nyitott. Minden tételt 0 és 6 között értékelsz, az összeg 0–54, fordított tétel nincs.
 
-A felület tételei és az eredeti közlemény tételei közti egyezést nem ellenőriztem; a magyar fordítást tételenként nem vetették össze, hazai validációs közleményt nem találtam, viszonyítási adat sincs.
+A felület tételei és az eredeti közlemény tételei közti egyezés nem ellenőrzött (az absztrakt nem közli a tételeket); a magyar fordítást tételenként nem vetették össze, hazai validációs közleményt nem találtam, viszonyítási adat sincs. A „tapasztalt”, a „gátlástalan” és a „laza” magyarul másként csenghet, mint angolul: a kulturális terheltségük eltérő, ezért érdemes a szavakat tételenként, a saját jelentésükben olvasni, és nem a pontszámot egyetlen ítéletként.
 
 Fontos, mire nem alkalmas. Nem mutatja meg, hányszor és kivel voltál együtt: a „tapasztalt” szó önleírás, nem szám. A „gátlástalan” itt belső szabadságot jelent, nem azt, hogy figyelmen kívül hagyhatod a másik határait. A magas pontszám nem jelent beleegyezést a partner nevében, és az alacsony sem szexuális zavart.
 
@@ -36,7 +36,7 @@ A sávok (nagyon gyenge 0–16, gyenge 17–26, közepes 27–40, erős 41–54)
 
 [kutatás] Andersen és munkatársai a férfiak szexuális önképét több vizsgálattal tárták fel, és az absztraktjuk szerint a kép a korábbi szexuális tapasztalatból származik, a jelenlegi élményekben megnyilvánul, és a jövőbeli viselkedést is vezeti.
 
-A nyitottság a kapcsolatban a kommunikáción át válik láthatóvá. Mallory metaanalízise 93 vizsgálatot fog át, összesen 38 499 embert, akik jelenlegi kapcsolatban éltek. A szexuális önfeltárás (amikor elmondod a másiknak, mit szeretsz) a szexuális elégedettséggel r = 0,39, a kapcsolati elégedettséggel r = 0,28 összefüggést mutatott. A kommunikáció minősége ennél erősebben függött össze az elégedettséggel (r = 0,52, illetve 0,43).
+[kutatás] A nyitottság a kapcsolatban a kommunikáción át válik láthatóvá. Mallory (2022) metaanalízise 93 vizsgálatot fog át, összesen 38 499 embert, akik jelenlegi kapcsolatban éltek. A szexuális önfeltárás (amikor elmondod a másiknak, mit szeretsz) a szexuális elégedettséggel r = 0,39, a kapcsolati elégedettséggel r = 0,28 összefüggést mutatott. A kommunikáció minősége ennél erősebben függött össze az elégedettséggel (r = 0,52 a szexuális, 0,43 a kapcsolati elégedettséggel).
 
 [magyarázat] Ez nem az SSSS dimenziójáról, hanem a párok kommunikációjáról szóló eredmény. Annyit sejtet, hogy a nyitottság akkor hasznos a kapcsolatnak, ha tényleges, jó minőségű beszélgetéssé válik, és nem marad belső vagy általános stílus.
 
@@ -46,17 +46,17 @@ Hogy a te képed miből lett ilyen, azt a kilenc szó nem mondja meg. Több szá
 
 [modell] Az egyik a családi és kulturális közeg: otthon és az iskolában mennyire volt kimondható a szexualitás, mekkora volt a szégyen vagy a tabu. A másik az egyéni tapasztalat: egy támogató, bizalmas kapcsolat bátorít, egy megszégyenítő helyzet visszahúz. A harmadik a hajlam: van, aki természeténél fogva nyitottabb az újra.
 
-[kutatás] Astle és munkatársai 236 közleményt feldolgozó áttekintése szerint a szexuális önkép és önfogalom mérésére 38, illetve 16 eszközt használtak, a vizsgálatok jellemzően cisznemű, heteroszexuális, fehér, amerikai mintákon készültek.
+[kutatás] Astle és munkatársai 236 közleményt feldolgozó áttekintése szerint a szexuális önkép és önfogalom mérésére 38, illetve 16 eszközt használtak, a vizsgálatok jellemzően főként cisznemű, női, heteroszexuális, fehér, amerikai mintákon készültek.
 
 [magyarázat] Magyar környezetben, más kulturális háttérrel vagy más szexuális orientációval a skála jelentése eltérhet, ezért ne gondold, hogy a pontszámod pontosan azt mutatja, amit az eredeti amerikai mintán.
 
-## Szükségletek és belső konfliktus
+## Kielégítetlen szükségletek és belső konfliktus
 
 A nyitott kép mögött a felfedezés, az őszinteség és a szabadság igénye húzódhat meg. A zártabb kép mögött inkább a biztonság, a méltóság és az intimitás védelme.
 
 A konfliktus ritkán a „nyitott” és a „zárt” között van. Gyakoribb, hogy valaki őszintén szeretne beszélni a vágyairól, de fél az ítélettől; vagy szabadnak mutatja magát, miközben belül bizonytalan. Másoknál a hangos nyitottság a belső szégyen kompenzálása lehet, bár ez csak egy lehetséges értelmezés, a skálából nem olvasható ki.
 
-## Automatikus gondolatok
+## Tipikus automatikus gondolatok
 
 - „Én nem szoktam ezen fennakadni, de a másik lehet, hogy igen.”
 - „Ha megkérdezem, megsértem?”
@@ -81,7 +81,7 @@ Ha a pártok eltérően nyitottak, a különbség önmagában nem baj. A kapcsol
 
 **Barátságok.** Itt az őszinteség mértéke a bizalom jele is. Nem kell mindent megosztanod, hogy közel kerülj valakihez.
 
-**Online tér.** Az írásbeli nyitottság könnyebb lehet, mint a szemtől szembeni, ezért nem biztos, hogy ugyanazt az embert látod a két helyzetben.
+**Online tér.** [modell] Az írásbeli nyitottság könnyebb lehet, mint a szemtől szembeni, ezért nem biztos, hogy ugyanazt az embert látod a két helyzetben. A digitális kommunikációnál a beleegyezés is érdemel külön figyelmet: a képmegosztás, az üzenetek és a bizalmas tartalom továbbadása csak az érintett kifejezett, szabad beleegyezésével rendben; a hallgatás vagy egy korábbi igen nem jelent mindenre igent, és a „nem” vagy a visszavonás bármikor érvényes. A határok térképe (4. gyakorlat) ebben is segít. Ha valaki a hozzájárulásod nélkül megosztott rólad intim tartalmat, nem a te hibád, és érdemes segítséget kérni.
 
 **Egészség és test.** Ha egy betegség vagy gyógyszer miatt változik a működésed, a nyitottság az orvossal folytatott beszélgetésben is hasznos.
 
@@ -89,13 +89,13 @@ Ha a pártok eltérően nyitottak, a különbség önmagában nem baj. A kapcsol
 
 *Erősségek.* A nyitott-direkt kép megkönnyítheti az őszinte beszélgetést, a kérdezést és az új tapasztalatokat. Az óvatosabb kép gondos, szelektív és tiszteletteljes kapcsolódást is jelenthet.
 
-*Vakfoltok.* A magas nyitottság mellett előfordulhat, hogy a másik hallgatását beleegyezésnek vagy ráérősségnek veszed. Az alacsony mellett a vágyaid kimondatlanok maradhatnak, és a másik azt hiszi, nincs mit kérni. Mindkét irány kezelhető.
+*Vakfoltok.* Nyitottság mellett is érdemes rákérdezni a másik tempójára és kényelmére: a beleegyezés kimondott és szabad, bármilyen a pontszámod. Az alacsony mellett a vágyaid kimondatlanok maradhatnak, és a másik azt hiszi, nincs mit kérni. Mindkét irány kezelhető.
 
 ## Megkülönböztetés
 
 **Nyitott-direkt és szenvedélyes-szerető.** Az egyik a szabadságról, a másik a gyengédségről szól, és a kettő független (ssss.PL).
 
-**Nyitott-direkt és erős-független.** A kimondás nem azonos a vezetéssel (ssss.PI).
+**Nyitott-direkt és erős-független (az eredetiben erős-agresszív).** A kimondás nem azonos a vezetéssel (ssss.PI).
 
 **Nyitottság és szexuális szégyen.** Az alacsony érték mögött lehet szégyen is, de nem kell hogy legyen; a beszélgetés vagy a saját érzéseid megfigyelése segít eldönteni.
 
@@ -105,9 +105,9 @@ Ha a pártok eltérően nyitottak, a különbség önmagában nem baj. A kapcsol
 
 Az érték a kilenc válasz összege, 0 és 54 között.
 
-**Nagyon gyenge és gyenge (26 alatt).** A szexualitás számodra magánügy, amiről szűkszavúan beszélsz. Ez lehet tudatos választás vagy hozott minta. Ha nem zavar, nincs mit változtatni; ha hiányzik a beszélgetés, érdemes egy biztonságos helyen kezdeni.
+**Nagyon gyenge és gyenge (26 vagy kevesebb).** A szexualitás számodra magánügy, amiről szűkszavúan beszélsz. Ez lehet tudatos választás vagy hozott minta. Ha nem zavar, nincs mit változtatni; ha hiányzik a beszélgetés, érdemes egy biztonságos helyen kezdeni.
 
-**Közepes (27–40).** Helyzettől függően nyitott vagy óvatos vagy. Ez a legtöbb ember tapasztalata.
+**Közepes (27–40).** Helyzettől függően nyitott vagy óvatos vagy.
 
 **Erős (41–54).** Szabadnak, őszintének és közvetlennek látod magad. A másik tempójának figyelembevétele ilyenkor a legfontosabb kiegészítés.
 
@@ -115,7 +115,7 @@ Egyik végpont sem előnyösebb: az illeszkedés a ti igényeitől függ.
 
 ## Esetek
 
-Bence, Viktor és Lajos kitalált szereplők, a skálának három különböző élethelyzetben való értelmezését mutatják.
+Bence, Viktor, Gáspár és Réka kitalált szereplők, a skálának négy különböző élethelyzetben való értelmezését mutatják.
 
 ### Bence, 24 éves, egyetemista
 
@@ -129,7 +129,7 @@ Bence nyitottnak tartja magát, könnyen beszél a barátaival is mindenről. Eg
 
 Bence ezután megkérdezi tőle, mennyit szeretne hallani és mondani.
 
-Figyeld meg: az őszinteség és a tempó két külön dolog.
+Mit érdemes megfigyelni? Az őszinteség és a tempó két külön dolog.
 
 [kérdés] Honnan tudnád meg, hogy a másiknak mi a kényelmes ritmus?
 
@@ -145,27 +145,43 @@ Viktor alacsony pontot ad, és ezzel nincs baja. Szerinte ami az ágyban törté
 
 Viktor megígéri, hogy havonta egyszer megpróbál mondani valamit, amit szeret.
 
-Figyeld meg: egyetlen konkrét mondat is beszélgetés.
+Mit érdemes megfigyelni? Egyetlen konkrét mondat is beszélgetés.
 
 [kérdés] Melyik lenne a legrövidebb mondat, amit kényelmesen kimondanál?
 
-### Lajos, 63 éves, nyugdíjas kertész
+### Gáspár, 63 éves, nyugdíjas kertész
 
-Lajos fiatalabb korában nyitott volt, mostanában viszont úgy érzi, kevésbé tapasztalt. Az özvegysége után új ismeretségbe kezd, és bizonytalan.
+Gáspár fiatalabb korában nyitott volt, mostanában viszont úgy érzi, kevésbé tapasztalt. Az özvegysége után új ismeretségbe kezd, és bizonytalan.
 
-[példa] Lajos képe az idővel és a veszteséggel változott.
+[példa] Gáspár képe az idővel és a veszteséggel változott.
 
 > „Régen ez magától ment, most mindent újra kell tanulnom.”
 > „Mit vinnél magaddal a régiből?”
 > „Az őszinteséget. A többit majd meglátom.”
 
-Lajos elmondja a háziorvosának, mi változott, és az ismerősével olyan tempóban halad, amely mindkettőjüknek jó.
+Gáspár elmondja a háziorvosának, mi változott, és az ismerősével olyan tempóban halad, amely mindkettőjüknek jó.
 
-Figyeld meg: a nyitottságot újra lehet kezdeni, nem tűnik el végleg.
+Mit érdemes megfigyelni? A nyitottságot újra lehet kezdeni, nem tűnik el végleg.
 
 [kérdés] A korábbi éveidből mit vinnél tovább, és mit hagynál ott?
 
-**Összegzés.** Bencénél a hangos nyitottság, Viktornál a csendes zártság, Lajosnál az újrakezdés a téma, és mindháromnál a beszélgetés a kulcs.
+### Réka, 31 éves, szabadúszó fordító
+
+Réka egyedül él, és nem tart párkapcsolatot. Nem tudja, a skála rá is vonatkozik-e, mert a melléknevek többnyire párkapcsolati helyzetre hangolódnak, és ő a szexualitásról leginkább a barátnőivel beszél.
+
+[példa] Rékánál a skála egy része is értelmezhető: a „nyitott” és az „őszinte” a barátságokban is jelen van. A párkapcsolati vagy tapasztalatra utaló szavaknál viszont nem a hiányodat, csak a helyzetedet mutatja. A vizsgálatok többnyire párkapcsolatban élő, heteroszexuális mintákkal készültek, ezért ő kevésbé tükröződik bennük.
+
+> „Nem tudom, a »tapasztalt« az most rám igaz-e.”
+> „Mit jelent neked ez a szó?”
+> „Hogy tudom, mit szeretek, és ki tudom mondani.”
+
+Réka a saját jelentéseivel olvassa újra a kilenc szót.
+
+Mit érdemes megfigyelni? A melléknevek jelentését te adhatod meg; a pontszám nem hivatalos mérce.
+
+[kérdés] Melyik melléknév jelent mást neked, mint ahogy első pillantásra olvasnád?
+
+**Összegzés.** Bencénél a hangos nyitottság, Viktornál a csendes zártság, Gáspárnál az újrakezdés, Rékánál a saját szavak a téma, és mindegyiknél a beszélgetés a kulcs.
 
 ## Kommunikációs példák
 

@@ -15,17 +15,21 @@ title: Attachment avoidance by relationship (ECR-RS)
 
 ## What the scale measures, and what it does not {d}
 
-Avoidance describes discomfort with closeness and with relying on another person. Of the six items, four are reversed: there, higher agreement means less avoidance. I checked the scoring and the order of the items in open-access publications (Maghfira 2023, Azayem 2024), and the original questionnaire was described by Fraley and colleagues in 2011.
+Avoidance describes discomfort with closeness and with relying on another person. Of the six items, four are reversed: there, higher agreement means less avoidance. The description of the scale and the scoring rests on the original publication: the ECR-RS was described by Fraley and colleagues in 2011. The Hungarian version is a local translation of it. The item wording and the order of the reversed items are the platform's own setting, based on that publication.
 
-The idea of the ECR-RS is that the attachment model may differ by relationship. Starting from the answers of more than twenty-one thousand online respondents, the authors found the scores reliable. In a smaller sample (388 people), measurement by relationship predicted most outcomes more accurately than general measurement of attachment.
+The idea of the ECR-RS is that the attachment model may differ by relationship. [kutatás] Starting from the answers of more than twenty-one thousand online respondents, the authors found the scores reliable. In a smaller sample (388 people), relationship-specific measures generally predicted relational and individual outcomes better than broader, general attachment measures; personality traits, however, were predicted better by the general measures. According to the publication, how large the difference between the four relationships is did not by itself (independently of the average level of security) predict psychological outcomes.
 
 Avoidance does not equal coldness and is not weakness. It does not show whether the other is good or not, nor what you really feel. There is no diagnosis behind it. The Hungarian text is a local translation, and I found no validated Hungarian version of the ECR-RS. We also draw no score bands: we used no published cutoff.
 
+The logic of filling it in matters too: if one of the people is no longer alive, or you never had a person in that role, think of the one who is closest to that role. If the relationship was hurtful, uncertain or threatening, high avoidance can also be a protective, sensible adaptation, not a flaw and not a "bad trait." In that case the question is not how you could get closer, but what you needed and what you need now. If filling it in stirs you up, stop and talk to a trusted person or a professional.
+
 ## How it works {d}
 
-[modell] The essence of the avoidant direction is that closeness and dependence are uncomfortable or risky. Accordingly, the solution is stressing independence, holding back feelings, and coping with difficulties alone. According to Hazan and Shaver's work on adult attachment, attachment styles also show up in adult relationships in differences in how love is experienced.
+[modell] The essence of the avoidant direction is that closeness and dependence are uncomfortable or risky. Accordingly, the solution is stressing independence, holding back feelings, and coping with difficulties alone.
 
-[kutatás] Among adolescents (ages 15-18, n = 1999), Feddern Donbaek and Elklit obtained two interrelated dimensions for both the parental and the best-friend relationship, and judged this an acceptable structure. According to the analysis by Fraley, Waller and Brennan, the scoring methods of widely used attachment scales (averaging, summing) can distort, because the items are not equally informative.
+[kutatás] According to two questionnaire studies by Hazan and Shaver (1987), the three attachment styles (secure, avoidant, anxious-ambivalent) also differed predictably in how adults experienced romantic love, and the style was also related to childhood relationships with parents. According to the overview by Mikulincer and Shaver (2012), attachment insecurity is a major contributor to mental disorders, and strengthening security can help recovery. According to the summary by Simpson and Rholes ("Adult Attachment, Stress, and Romantic Relationships"), avoidance and anxiety go together with different emotion-regulation patterns in stressful situations. These are group-level results, not specific to the ECR-RS.
+
+[kutatás] Among adolescents (ages 15-18, n = 1999), Feddern Donbaek and Elklit obtained two interrelated dimensions for both the parental and the best-friend relationship, and judged this an acceptable structure. According to the analysis by Fraley, Waller and Brennan (2000), the scoring methods of widely used attachment scales (averaging, summing) can distort, because the items are not equally informative.
 
 [magyarázat] The numbers are therefore reference points, not judgments.
 
@@ -41,7 +45,7 @@ The questionnaire gives no answer about the origin of avoidance.
 
 ## Unmet needs and inner conflict
 
-Behind it often lies the need for self-determination and protection against disappointment, alongside the wish for closeness.
+[modell] Behind it often lies the need for self-determination and protection against disappointment, alongside the wish for closeness.
 
 One voice says, "I depend on nobody." The other adds quietly, "it would be good if someone knew what is going on inside me."
 
@@ -72,7 +76,7 @@ The maintaining loop: difficulty, withdrawal, brief relief, the other's distanci
 
 ## Areas of life
 
-**Mother, father.** In the parental relationship, avoidance can be polite surface contact or a avoided topic. This does not mean a lack of love.
+[modell] **Mother, father.** In the parental relationship, avoidance can be polite surface contact or a avoided topic. This does not mean a lack of love.
 
 **Romantic relationship.** Your partner often feels that your door is closed. At the same time, keeping distance may mean protection for you.
 
@@ -165,7 +169,7 @@ A short conversation in which someone does open up:
 
 ## Exercises
 
-Three trials, as a supplement. If anxiety comes over you while practising, or you think of self-harm, put the pen down and find someone you trust.
+Four trials, as a supplement. If anxiety comes over you while practising, or you think of self-harm, put the pen down and find someone you trust.
 
 ### 1. One sentence
 
@@ -190,6 +194,14 @@ Ask someone for one small thing (advice, a favour) and observe what happens.
 Write down when the urge to withdraw came, what triggered it, and what you did.
 
 *Pay attention:* observe, do not judge.
+
+### 4. Relationship map
+
+*Aim:* seeing in which relationship it is easier or harder, and why. *Duration:* one occasion, 15 minutes.
+
+Draw the four relationships (mother, father, partner, friend), and next to each write in which it is easy and in which hard for you to open up. Next to it write what helps (for example the other's reaction, the stakes, the past) and what makes it harder. See what the differences tell you about what you need.
+
+*Pay attention:* you don't have to change the result; it is enough to notice it. If painful memories come up in one of the relationships, stop there.
 
 ## When is it worth seeking help?
 

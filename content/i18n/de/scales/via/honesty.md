@@ -15,11 +15,13 @@ title: Ehrlichkeit
 
 ## Was die Skala misst und was nicht {d}
 
-Die drei Aussagen: „Ich bin ehrlich, auch wenn es unbequem ist“, „Ich sage nichts, was nicht wahr ist“ und „Ich stehe dazu, wer ich bin“. Keine davon ist umgepolt. Die Antwort liegt zwischen 1 (nicht zutreffend) und 5 (sehr zutreffend), die Summe ist 3–15, und auf der Oberfläche zeigt sich der Platz deiner Stärke in der Rangfolge unter den vierundzwanzig.
+Die drei Aussagen: „Ich bin ehrlich, auch wenn es unbequem ist“, „Ich sage nichts, was nicht wahr ist“ und „Ich stehe dazu, wer ich bin“. Keine davon ist umgekehrt gepolt. Die Antwort liegt zwischen 1 (nicht typisch) und 5 (sehr typisch), die Summe beträgt 3–15, und auf der Oberfläche zeigt sich der Platz deiner Stärke in der Rangfolge unter den vierundzwanzig.
 
-Diese drei Sätze sind eine hier, in der App, entstandene Verkürzung, die keine Übereinstimmung mit dem offiziellen VIA-IS beansprucht, und von einer ungarischen Validierung weiß ich nichts. Die Struktur des längeren Originals wurde an großen Stichproben analysiert: In den Antworten von 458.998 Erwachsenen sah McGrath (2014) statt des Sechs-Tugenden-Modells eine fünffaktorielle Struktur zweiter Ebene, und die Stichprobe von 447.573 Personen von Ng und Kollegen (2017) zeigte neben sechs Tugenden einen allgemeinen Positivitätsfaktor, was auch bedeutet, dass die Antworten zu wünschenswerten Stärken miteinander mitschwingen.
+Diese drei Sätze sind eine hier in der App entstandene Kurzfassung, die keine Übereinstimmung mit dem offiziellen VIA-IS beansprucht, und eine ungarische Validierung kenne ich nicht. Die Struktur des längeren Originals wurde an großen Stichproben analysiert: In den Antworten von 458.998 Erwachsenen sah McGrath (2014) statt des Sechs-Tugenden-Modells eine fünffaktorielle Struktur zweiter Ebene, und die Stichprobe von 447.573 Personen von Ng und Kollegen (2017) zeigte neben sechs Tugenden einen allgemeinen Positivitätsfaktor, was auch heißt, dass sich Antworten zu erwünschten Stärken miteinander bewegen.
 
-Auf dieser Skala ist das Item „Sage ich Unwahres“ mit Selbstauskunft schwer zu messen: Wer sich mit strengem Maß betrachtet, bewertet niedriger, wer kleinere Beschönigungen weniger bemerkt, höher. Die Zahl zeigt kein reales Verhalten, deckt keine Lügen auf und fällt kein Urteil. Sie ist keine Diagnose.
+Bei dieser Skala ist das Item „Sage ich Unwahres“ durch Selbstauskunft schwer messbar: Wer sich mit strengem Maßstab betrachtet, bewertet niedriger, wer kleinere Beschönigungen weniger bemerkt, höher.
+
+[magyarázat] Bei Ehrlichkeit spielt soziale Erwünschtheit eine besondere Rolle: Es fällt schwer, sich als „nicht ehrlich“ zu bekennen, deshalb neigen Antworten dazu, nach oben zu driften. Auch Selbsttäuschung kann mitspielen: Du kannst aufrichtig glauben, ehrlich zu sein, ohne deine eigenen Beweggründe klar zu sehen. Deshalb belegt auch eine hohe Zahl keine Ehrlichkeit, und eine niedrige bedeutet keine Lüge. Sieh die Zahl als Gesprächsgrundlage, nicht als Urteil, und hol dir hin und wieder Rückmeldung von jemand anderem. Die Zahl zeigt kein reales Verhalten, deckt keine Lügen auf und fällt kein Urteil. Sie ist keine Diagnose.
 
 ## Wie es funktioniert {d}
 
@@ -31,13 +33,15 @@ Auf dieser Skala ist das Item „Sage ich Unwahres“ mit Selbstauskunft schwer 
 
 ## Woher es kommen kann {d}
 
-Aus der Zahl lässt sich nicht ablesen, woher bei dir die Ehrlichkeit stammt. Mehrere Wege können nebeneinander bestehen.
+Aus der Zahl lässt sich nicht ablesen, woher deine Ehrlichkeit stammt. Mehrere Wege können nebeneinander bestehen.
 
-[modell] Einer: das Vorbild, wenn zu Hause schwierige Dinge sagbar waren und ein Fehler nicht mit Beschämung einherging. Ein anderer: die Strafe, wenn das Auffliegen einer Lüge eine schwere Folge hatte und sich eine Regel „Ich lüge nicht“ bildete. Der dritte: die Wahl von Werten, auf religiöser, philosophischer oder gemeinschaftlicher Grundlage. Der vierte: die Verletzung, wenn du einmal betrogen wurdest und dir geschworen hast, nicht so zu werden.
+[modell] Einer: das Vorbild, wenn zu Hause schwierige Dinge gesagt werden konnten und ein Fehler nicht mit Beschämung verbunden war. Ein anderer: die Strafe, wenn das Auffliegen einer Lüge schwere Folgen hatte und sich die Regel „Ich lüge nicht“ bildete. Der dritte: die Wahl von Werten, auf religiöser, philosophischer oder gemeinschaftlicher Grundlage. Der vierte: Verletzung, wenn du einmal betrogen wurdest und dir geschworen hast, nicht so zu sein.
 
-[kutatás] In der HEXACO-Untersuchung von Zettler und Kollegen (2020), die 426 Metaanalysen zusammenfasst, war die Dimension Ehrlichkeit–Bescheidenheit mit dem Ergebnisbereich der Ausbeutung verbunden. Das ist eine Dimension eines Persönlichkeitsmodells, nicht identisch mit der VIA-Stärke, aber es kann eine Überschneidung geben: Auch Redlichkeit und der Verzicht darauf, andere auszunutzen, gehören hierher.
+[kutatás] In der HEXACO-Untersuchung von Zettler und Kollegen (2020), die auf 426 einzelnen Metaanalysen beruht, war die Dimension Ehrlichkeit–Bescheidenheit mit dem Ergebnisbereich Ausbeutung verbunden. Das ist eine Dimension eines Persönlichkeitsmodells, nicht identisch mit der VIA-Stärke, aber es kann Überschneidungen geben: Fairness und der Verzicht darauf, andere auszunutzen, gehören auch hierher.
 
-[magyarázat] Mehr über den Ursprung können wir nicht behaupten. Eine konstitutionelle Neigung und der Einfluss der Umwelt können beide eine Rolle spielen, aber dein Weg ist unbekannt.
+[kutatás] In einer anonymen Befragung von 94 Chirurginnen und Chirurgen von Ockerman und Kollegen (2024) ging ein höherer Wert für authentisches Leben mit weniger Burnout und Depression einher; die Studie fragte auch nach Suizidgedanken, und die Authentizitäts-Subskalen zeigten keinen signifikanten Zusammenhang mit dem positiven Screening, bestimmte Items dagegen schon. Das betrifft Authentizität, nicht direkt Ehrlichkeit, deshalb erwähnen wir es hier nur als Hinweis.
+
+[magyarázat] Mehr über die Herkunft können wir nicht behaupten. Eine konstitutionelle Neigung und der Einfluss der Umgebung können beide eine Rolle spielen, dein Weg aber ist unbekannt.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -153,39 +157,47 @@ Das Gespräch bringt sie einander näher.
 
 ## Übungen
 
-Einige Versuche, von denen jeder ausgelassen werden kann. Wenn du einen für zu riskant hältst, nimm ihn nicht auf dich, sondern sprich ihn bei jemandem an, dem du vertraust.
+Einige Versuche, von denen jeder ausgelassen werden kann. Wenn du einen für zu riskant hältst, übernimm ihn nicht, sondern sprich mit jemandem, dem du vertraust. Wenn die Reaktion des anderen bedrohlich, gewalttätig oder kontrollierend sein könnte, führe die Übungen nicht ihm gegenüber durch: Deine Sicherheit geht der Ehrlichkeit vor, und hol dir Hilfe (Lelki Elsősegély 116-123, bei unmittelbarer Gefahr 112).
 
 ### 1. Ein Satz Wahrheit
 
-*Ziel:* das Aussprechen zu üben. *Zeit:* eine Woche.
+*Ziel:* das Aussprechen üben. *Zeit:* eine Woche.
 
-Sprich täglich eine kleine, wirkliche, aber nicht verletzende Wahrheit aus, zum Beispiel: „Dieser Ort ist nicht nach meinem Geschmack.“
+Sag täglich eine kleine, wahre, aber nicht verletzende Wahrheit, zum Beispiel: „Dieser Ort ist nicht nach meinem Geschmack.“
 
-*Achtung:* Benutze es nicht als Waffe.
+*Pass auf:* Benutze es nicht als Waffe.
 
 ### 2. Die Authentizitätsliste
 
-*Ziel:* die Kluft zwischen Rolle und Selbstübereinstimmung aufzudecken. *Zeit:* zwanzig Minuten.
+*Ziel:* die Lücke zwischen Rolle und Selbst aufdecken. *Zeit:* zwanzig Minuten.
 
-Schreibe die Situationen auf, in denen du dich anders zeigst, als du bist, und daneben: warum.
+Schreib die Situationen auf, in denen du dich anders zeigst, als du bist, und daneben: warum.
 
-*Achtung:* Verurteile dich nicht.
+*Pass auf:* Verurteile dich nicht.
 
-### 3. Wahr, sanft, nützlich
+### 3. Wahr, nötig, freundlich
 
-*Ziel:* den Ton zu schleifen. *Zeit:* eine Woche.
+*Ziel:* den Ton schleifen. *Zeit:* eine Woche.
 
-Frag dich vor dem Aussprechen: Ist es wahr, ist es nötig, und ist seine Form gütig.
+Frag dich, bevor du etwas sagst: Ist es wahr, ist es nötig, und ist die Form freundlich?
 
-*Achtung:* Sei nicht so vorsichtig, dass du gar nichts sagst.
+*Pass auf:* Sei nicht so vorsichtig, dass du nichts sagst.
 
-### 4. Lügentagebuch
+### 4. Rückmeldung von außen
 
-*Ziel:* sich der Beschönigungen bewusst zu werden. *Zeit:* drei Tage.
+*Ziel:* deine Ehrlichkeit auch von außen sehen. *Zeit:* ein Gespräch.
 
-Notiere, wann du etwas Unwahres sagst oder etwas auslässt und was der Auslöser war.
+Frag eine vertraute Person: Wann bin ich deiner Meinung nach zu schroff, und wann drücke ich mich um etwas herum? Verteidige dich nicht, hör nur zu und bitte um ein Beispiel.
 
-*Achtung:* Lass es nicht zur Selbstgeißelung werden.
+*Pass auf:* Wähle jemanden, bei dem du dich sicher fühlst.
+
+### 5. Lügentagebuch
+
+*Ziel:* Beschönigungen bewusst machen. *Zeit:* drei Tage.
+
+Notiere, wann du etwas Unwahres sagst oder etwas auslässt und was es ausgelöst hat.
+
+*Pass auf:* Lass es nicht zur Selbstgeißelung werden.
 
 ## Literatur und Grenzen {d}
 

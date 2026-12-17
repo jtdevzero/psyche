@@ -7,7 +7,7 @@ title: Sexuelles Verlangen
 
 [példa] Nach einem langen Tag stehst du in der Küche neben dem anderen, und es fällt dir ein: Wann hast du ihn oder sie zuletzt wirklich begehrt? Das ist nicht traurig, eher seltsam. Mit deinem Körper ist alles in Ordnung, deine Lust ist trotzdem woanders unterwegs, im Kalender, in den Mails, in den Aufgaben für morgen.
 
-[modell] Die Verlangensskala stellt zwei Fragen zu den letzten vier Wochen: wie oft du sexuelles Verlangen gespürt hast und wie hoch du sein Niveau einschätzt. Beide sind je 1–5 Punkte wert, die Summe liegt also zwischen 2 und 10. Eine größere Zahl zeigt ein häufigeres, stärkeres Verlangen an.
+Die Verlangensskala stellt zwei Fragen zu den letzten vier Wochen: wie oft du sexuelles Verlangen gespürt hast und wie hoch du sein Niveau einschätzt. Beide sind je 1–5 Punkte wert, die Summe liegt also zwischen 2 und 10. Eine größere Zahl zeigt ein häufigeres, stärkeres Verlangen an.
 
 [magyarázat] Verlangen schwankt: Es hängt von der Jahreszeit, von Müdigkeit, von der Beziehung und von der Stimmung ab. Eine niedrige Zahl ist deshalb eine Momentaufnahme, keine Eigenschaft.
 
@@ -25,7 +25,7 @@ Bei nur zwei Fragen reicht schon eine einzige aufgewühlte Woche, um die Summe s
 
 ## Wie es funktioniert {d}
 
-[modell] Verlangen ist kein einfacher „Schalter“. Es kann spontan sein, wenn die Lust von selbst auftaucht, und es kann reaktiv sein, wenn ein Reiz, Nähe oder Stimmung es hervorruft. Vielen Männern ist nicht bekannt, dass auch Letzteres völlig alltäglich ist und dass das Verlangen oft erst spürbar wird, nachdem das Zusammensein begonnen hat.
+Verlangen ist kein einfacher „Schalter“. Es kann spontan sein, wenn die Lust von selbst auftaucht, und es kann reaktiv sein, wenn ein Reiz, Nähe oder Stimmung es hervorruft. Vielen Männern ist nicht bekannt, dass auch Letzteres völlig alltäglich ist und dass das Verlangen oft erst spürbar wird, nachdem das Zusammensein begonnen hat.
 
 Eine typische Form des Kreislaufs: Müdigkeit oder Anspannung senken die Lust, darauf folgt der Gedanke „so dürfte es nicht mehr sein“, der noch mehr Angst erzeugt, und die Angst unterdrückt die Lust erneut. Die andere Form liegt in der Beziehung: Unausgesprochene Kränkung oder Sex, der zur Pflicht wird, kann das Verlangen schon für sich allein zurückziehen.
 
@@ -61,11 +61,13 @@ Das Verlangen können lang anhaltende Belastung, Schlafmangel, die Ankunft eines
 
 ## Lebensbereiche
 
-**Partnerschaft.** Ein Unterschied im Verlangen kommt bei den meisten Paaren vor und bedeutet nicht unbedingt eine Krise.
+**Partnerschaft.** Ein Unterschied im Verlangen zwischen den Partnern ist eine häufige Erscheinung und bedeutet nicht unbedingt eine Krise.
 
-**Arbeit und Erschöpfung.** Anhaltende Anspannung ist eine der empfindlichsten Bremsen des Verlangens.
+**Alter und Lebensabschnitt.** Das Verlangen verändert sich mit Alter, Krankheiten und Lebensumständen, und individuelle Schwankungen sind natürlich. Was als durchschnittlich gilt, lässt sich aus den beiden Items nicht ableiten, und Vergleichsdaten gibt es dafür auch nicht. In einer Zeit ohne Partner kann das Verlangen kleiner sein oder eine andere Richtung nehmen; das ist an sich kein Problem. Die Literatur, auf der dieses Kapitel beruht, untersuchte meist heterosexuelle Männer in Beziehungen, deshalb spiegelt dieser Text die Erfahrungen nicht heterosexueller Männer weniger wider.
 
-**Gesundheit.** Eine körperliche Veränderung, Schmerzen oder die Wirkung eines Medikaments verlangen eine ärztliche Herangehensweise.
+**Arbeit und Erschöpfung.** Anhaltende Anspannung ist eine der empfindlichsten Hemmungen des Verlangens.
+
+**Gesundheit.** Körperliche Veränderungen, Schmerzen oder die Wirkung eines Medikaments erfordern einen medizinischen Zugang.
 
 **Selbstbild.** Wer seinen Wert an das Verlangen knüpft, nimmt Schwankungen schwerer an.
 
@@ -83,15 +85,19 @@ Eine Stärke kann die Ehrlichkeit gegenüber den eigenen Bedürfnissen sein, das
 
 ## Niedriger, mittlerer und hoher Punktwert {d}
 
-**2–4.** In den letzten vier Wochen trat das Verlangen selten oder kaum auf. Es kann vorübergehend sein, es kann anhalten; es ist kein Problem, wenn es dich nicht stört.
+Die Plattform markiert vier Bereiche, nach den 2-10 Punkten, die sich aus den beiden Items zum Verlangen ergeben.
 
-**5–7.** Schwankendes Verlangen, das von der Situation abhängt. Es lohnt sich zu beobachten, wann es stärker ist und was hilft.
+**2-3 (Niedrig).** In den letzten vier Wochen trat das Verlangen selten oder kaum auf. Das kann vorübergehend oder anhaltend sein; es ist kein Problem, wenn es dich nicht stört.
 
-**8–10.** Häufiges und starkes Verlangen. Wenn es sich von dem des Partners oder der Partnerin unterscheidet, kann der Unterschied eine Frage der Kommunikation sein. Die Grenzen sind lokale Festlegungen, keine klinischen Schwellen.
+**4-5 (Mittel).** Wechselndes Verlangen, das von der Situation abhängt. Es lohnt sich zu beobachten, wann es stärker ist und was hilft.
+
+**6-7 (Gut).** Regelmäßig auftretendes, spürbares Verlangen, das in den meisten Situationen verfügbar ist.
+
+**8-10 (Hoch).** Häufiges und starkes Verlangen. Wenn es sich von dem deiner Partnerin oder deines Partners unterscheidet, kann der Unterschied eine Frage der Kommunikation sein. Die Grenzen sind lokale Vereinbarungen, keine klinischen Schwellen.
 
 ## Fälle
 
-Bálint, Imre und Sándor sind erfundene Männer; sie sind mit keiner realen Person verbunden, und deine Situation kann eine andere sein.
+Bálint, Imre, Sándor und Gergely sind erfundene Männer; sie sind mit keiner realen Person verbunden, und deine Situation kann eine andere sein.
 
 ### Bálint, 34, Vater
 
@@ -140,6 +146,22 @@ Seine Partnerin fragt:
 Sie beginnen, nach neuen gemeinsamen Unternehmungen zu suchen.
 
 [kérdés] Ist Verlangen für dich eher Kraft, eher Nähe oder eher Erwartung?
+
+### Gergely, 37, Grafiker
+
+Gergelys Verlangen ist eher höher als das seines Partners. Anfangs hatte er das Gefühl, der Fehler liege bei ihm, dann, dass der andere ihn zurückweist. Sie stritten viel, weil beide den anderen als das zu lösende Problem ansahen.
+
+[példa] Hier geht es nicht um niedriges Verlangen, sondern um einen Unterschied zwischen dem Verlangen der beiden. Das lässt sich aus einem einzigen Wert nicht messen und sagt nicht, wer sich ändern sollte.
+
+An einem Abend sagt sein Partner:
+
+> „Es ist nicht so, dass ich dich nicht begehre. Am Ende des Tages ist nichts mehr von mir übrig.“
+> „Und ich habe es als Zurückweisung erlebt.“
+> „Dann lass uns vielleicht anschauen, wann ich Lust habe und wann du.“
+
+Wochenlang schreiben sie auf, wann Energie und Lust kommen, und verlegen Nähe auf Wochenendvormittage. Der Unterschied bleibt, aber er ist keine Kränkung mehr.
+
+[kérdés] Wenn dein Verlangen und das des anderen sich unterscheiden: Welcher Alltagsumstand lässt sich ändern, und welcher nicht?
 
 ## Kommunikationsbeispiele
 
@@ -190,6 +212,6 @@ Wenn das Verlangen seit Monaten anhaltend niedrig ist und das dich oder die Bezi
 
 ## Fachliteratur und Grenzen {d}
 
-[kutatás] Zitierte Werke: die Entwicklung des IIEF (Rosen 1997) und der systematische Überblick, der die Faktoren des männlichen Verlangens zusammenfasst (Nimbi 2020).
+Zitierte Werke: die Entwicklung des IIEF (Rosen 1997) und der systematische Überblick, der die Faktoren des männlichen Verlangens zusammenfasst (Nimbi 2020).
 
 Der Großteil der verarbeiteten Literatur bezieht sich auf heterosexuelle Männer in Partnerschaften. Die zwei Items wurden vor Ort übersetzt, ihre Validierung fehlt, und ihre Ergebnisse stehen für keinerlei Diagnose.

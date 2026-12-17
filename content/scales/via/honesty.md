@@ -26,7 +26,9 @@ A három állítás: „Őszinte vagyok, akkor is, ha kényelmetlen”, „Nem m
 
 Ez a három mondat itt, az alkalmazásban született rövidítés, a hivatalos VIA-IS-sel való egyezést nem vállalja, és magyar validálásáról nem tudok. A hosszabb eredeti szerkezetét nagy mintákon elemezték: McGrath (2014) 458 998 felnőtt válaszában a hat erényes modell helyett öt tényezős második szintű szerkezetet látott, Ng és mtsai (2017) 447 573 fős mintája pedig hat erény mellett egy általános pozitivitás-tényezőt mutatott, ami azt is jelenti, hogy a kívánatos erősségekre adott válaszok egymással is együtt mozognak.
 
-Ezen a skálán a „mondok-e valótlant” pont nehezen mérhető önbevallással: aki szigorú mércével néz magára, alacsonyabbra pontoz, aki kevésbé veszi észre a kisebb szépítéseket, magasabbra. A szám nem mutat valós viselkedést, nem derít fel hazugságot, és nem mond ítéletet. Nem diagnózis.
+Ezen a skálán a „mondok-e valótlant” pont nehezen mérhető önbevallással: aki szigorú mércével néz magára, alacsonyabbra pontoz, aki kevésbé veszi észre a kisebb szépítéseket, magasabbra.
+
+[magyarázat] Az őszinteségnél különösen számít a társas kívánatosság: nehéz „nem őszintének” vallani magad, ezért a válaszok hajlamosak felfelé torzulni. Az önámítás is közbejátszhat: lehet, hogy őszintén hiszed, hogy őszinte vagy, miközben a saját indokaidat nem látod tisztán. Ezért a magas szám sem igazolja az őszinteséget, az alacsony pedig nem hazugságot jelent. Érdemes a számot beszélgetés alapjának tekinteni, nem ítéletnek, és időnként valaki mástól is visszajelzést kérni. A szám nem mutat valós viselkedést, nem derít fel hazugságot, és nem mond ítéletet. Nem diagnózis.
 
 ## Hogyan működik {d}
 
@@ -34,7 +36,7 @@ Ezen a skálán a „mondok-e valótlant” pont nehezen mérhető önbevalláss
 
 [kutatás] DePaulo és mtsai (1996) két naplóvizsgálatban azt találták, hogy 77 egyetemista átlagosan napi két hazugságot mondott, 70 közösségi résztvevő egyet; a legtöbbet kicsinek tartották, és alig tervezték. Ugyanakkor azok az interakciók, amelyekben hazudtak, kevésbé voltak kellemesek és bensőségesek.
 
-[magyarázat] Ez a kutatás mintaszerű korlátokkal bír: régi, kis mintájú, és a hazugságról szól, nem az őszinteségről mint erősségről. Azt jelzi, hogy a kisebb szépítés mindennapos, és hogy az őszintébb beszélgetés közelebb hozhat. A VIA-tétel („nem mondok olyat, ami nem igaz”) szigorúbb, mint amit a naplóadatok alapján az átlagos viselkedés mutat, ezért érdemes az önképedet árnyaltan nézni.
+[magyarázat] Ez a kutatás tipikus korlátokkal bír: régi, kis mintájú, és a hazugságról szól, nem az őszinteségről mint erősségről. Azt jelzi, hogy a kisebb szépítés mindennapos, és hogy az őszintébb beszélgetés közelebb hozhat. A VIA-tétel („nem mondok olyat, ami nem igaz”) szigorúbb, mint amit a naplóadatok alapján az átlagos viselkedés mutat, ezért érdemes az önképedet árnyaltan nézni.
 
 ## Honnan alakulhat ki {d}
 
@@ -42,7 +44,9 @@ A számból nem olvasható ki, nálad honnan ered az őszinteség. Több út lé
 
 [modell] Az egyik: a példa, ha otthon kimondhatók voltak a nehéz dolgok, és a hiba nem járt megszégyenítéssel. A másik: a büntetés, ha a hazugság kiderülése súlyos következménnyel járt, és kialakult a „nem hazudok” szabály. A harmadik: az értékválasztás, vallási, filozófiai vagy közösségi alapon. A negyedik: sérülés, ha egyszer megcsaltak, és megfogadtad, hogy te nem leszel olyan.
 
-[kutatás] Zettler és mtsai (2020) 426 metaanalízist összegző HEXACO-vizsgálatában az őszinteség–alázatosság dimenzió a kizsákmányolás kimeneti területhez kötődött. Ez a személyiségmodell dimenziója, nem azonos a VIA-erősséggel, de átfedés lehet: a tisztesség és a mások kihasználásától tartózkodás is ide tartozik.
+[kutatás] Zettler és mtsai (2020) 426 egyedi metaanalízisre épülő HEXACO-vizsgálatában az őszinteség–alázatosság dimenzió a kizsákmányolás kimeneti területhez kötődött. Ez a személyiségmodell dimenziója, nem azonos a VIA-erősséggel, de átfedés lehet: a tisztesség és a mások kihasználásától tartózkodás is ide tartozik.
+
+[kutatás] Ockerman és mtsai (2024) 94 sebész anonim felmérésében a magasabb hiteles élet pontszám kevesebb kiégéssel és depresszióval járt együtt; a vizsgálat az öngyilkossági gondolatokat is kérdezte, és az authenticity-alskálák nem mutattak szignifikáns kapcsolatot a pozitív szűrővel, bizonyos tételek viszont igen. Ez a hitelességről szól, nem közvetlenül az őszinteségről, ezért itt csak jelzésként említjük.
 
 [magyarázat] Ennél többet az eredetről nem állíthatunk. Egy alkati hajlam és a környezet hatása egyaránt szerepet játszhat, de a te útvonalad ismeretlen.
 
@@ -68,13 +72,13 @@ Fenntartó kör: az udvarias elkerülés rövid távon megkönnyebbülés, de a 
 
 ## Életterületek
 
-**Párkapcsolat.** Az őszinteség a közelség alapja, de a kegyetlen nyíltság is bánthat; a hangnem számít.
+**Párkapcsolat.** [modell] Az őszinteség a közelség egyik alapja lehet, de a kegyetlen nyíltság is bánthat; a hangnem számít.
 
-**Barátság.** A hosszú barátság azt bírja, ha szólsz, de nem minden pillanat alkalmas rá.
+**Barátság.** Egy hosszú barátság sokszor kibírja, ha szólsz, de nem minden pillanat alkalmas rá.
 
 **Család.** A családi szerepek gyakran kimondatlan szabályokkal élnek; a kimondás feszültséget kelthet.
 
-**Munka.** A tisztességes jelzés bizalmat épít, de politikai, hierarchikus kockázata van.
+**Munka.** A tisztességes jelzés bizalmat építhet, de hierarchikus kockázata is van. [modell] Beosztottként a hatalmi viszony miatt a kimondás ára nagyobb: nem mindegy, kinek, mikor és milyen csatornán mondod. Ha a szabálytalanságról van szó, sok munkahelyen van belső jelzési csatorna vagy bejelentési rendszer; ilyenkor érdemes a bátorságod mellett a védelmedre is gondolni, és tanácsot kérni. A titoktartási kötelezettség (például az egészségügyben vagy a munkahelyi adatoknál) nem hazugság: azt, hogy valamit nem mondhatsz el, őszintén ki lehet mondani.
 
 ## Erősségek és vakfoltok
 
@@ -88,19 +92,19 @@ Fenntartó kör: az udvarias elkerülés rövid távon megkönnyebbülés, de a 
 
 **Alázat (via.humility).** Az alázat a saját érdemek visszafogása; az őszinteség az igazmondás.
 
-**Tapintat vagy diszkréció.** Ha nem mondod el mindent, az nem hazugság; a határ finom.
+**Tapintat vagy diszkréció.** Ha nem mondod el mindent, az nem hazugság; a határ finom. Az udvariassági hazugság („nagyon finom volt”) és a diszkréció nem ugyanaz: az előbbi valótlant állít, az utóbbi csak hallgat vagy kihagy. A tapintatot és az arcmegőrzést fontosnak tartó közösségekben (és magyar családokban is előfordulhat) a közvetlen kimondás másként hat, mint ahol a nyílt beszéd az érték; a skála ezt a kulturális különbséget nem veszi figyelembe.
 
 **Bizalmatlanság vagy szégyen.** Ha azért rejtegeted a valódi éned, mert félsz az ítélettől, az más téma; érdemes lehet szakemberrel átbeszélni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv saját tájolóm a 3–15-ös összeghez: mögötte sem publikált érték, sem népességi mérés nincs, az oldal egyébként a huszonnégy erősség sorrendjére figyel.
+A három sáv saját felosztás a 3–15-ös összeghez: mögötte sem publikált érték, sem népességi mérés nincs, az oldal egyébként a huszonnégy erősség sorrendjére figyel.
 
 **Alacsony (3–7).** Az őszinteség nem érzékelhetően erősséged, vagy a szerepeid miatt gyakran kerülsz kényszerhelyzetbe. Lehet védekezés, tapintat vagy óvatosság.
 
 **Közepes (8–11).** Általában őszinte vagy, de bizonyos helyzetekben szépítesz vagy hallgatsz.
 
-**Magas (12–15).** Őszintének látod magad, és a kényelmetlen igazat is vállalod. Érdemes megnézni, hogy a módszered kíméletes-e.
+**Magas (12–15).** Őszintének látod magad, és a kényelmetlen igazat is vállalod. Érdemes megnézni, hogy a módszered mellett a másiknak is van-e helye, és hogy a hangnem hogyan érkezik meg.
 
 ## Esetek
 
@@ -110,7 +114,7 @@ Petra, Zoltán és Mária a képzelet termékei, a jelenetek illusztrációk; a 
 
 Petra a munkahelyén nem meri megmondani, hogy a vezetőjének ötlete rossz. Otthon viszont tele van kimondatlan érzéssel.
 
-[példa] Petránál az őszinteség a kapcsolataiban kisebb, mint amit magáról gondol.
+[példa] Petránál a munkahelyi őszinteség kisebb, mint amit magáról gondol: nem azért, mert hazudik, hanem mert a kimondás kockázata nagy.
 
 > „Mit szeretnél, hogy tudjon a főnököd?”
 > „Hogy túl sok a határidő.”
@@ -160,7 +164,7 @@ A beszélgetés közelebb hozza őket.
 
 ## Gyakorlatok
 
-Néhány próba, amelyek közül bármelyik kihagyható. Ha túl kockázatosnak érzed valamelyiket, ne vállald, hanem hozd szóba valakivel, akiben megbízol.
+Néhány próba, amelyek közül bármelyik kihagyható. Ha túl kockázatosnak érzed valamelyiket, ne vállald, hanem hozd szóba valakivel, akiben megbízol. Ha a másik reakciója fenyegető, bántalmazó vagy kontrolláló lehet, ne hajtsd végre a gyakorlatokat vele szemben: a biztonságod előbbre való az őszinteségnél, és kérj segítséget (Lelki Elsősegély 116-123, közvetlen veszélyben 112).
 
 ### 1. Egy mondat igazság
 
@@ -178,15 +182,23 @@ Naponta mondj ki egy apró, valós, de nem sértő igazságot, például: „Ez 
 
 *Vigyázz:* ne ítélkezz magad felett.
 
-### 3. Igaz, szelíd, hasznos
+### 3. Igaz, szükséges, kegyes
 
 *Cél:* a hangnem csiszolása. *Idő:* egy hét.
 
-Kimondás előtt kérdezd meg magadtól: igaz, szükséges, és kegyes-e a formája.
+Kimondás előtt kérdezd meg magadtól: igaz-e, szükséges-e, és kegyes-e a formája.
 
 *Vigyázz:* ne légy túl óvatos, hogy semmit ne mondj.
 
-### 4. Hazugságnapló
+### 4. Külső visszajelzés
+
+*Cél:* kívülről is látni az őszinteségedet. *Idő:* egy beszélgetés.
+
+Kérdezz meg egy bizalmasodat: szerinte mikor vagy túl nyers, és mikor kerülgeted a dolgot. Ne védekezz, csak hallgasd meg, és kérdezz vissza egy példára.
+
+*Vigyázz:* olyat válassz, akitől biztonságban érzed magad.
+
+### 5. Hazugságnapló
 
 *Cél:* a szépítések tudatosítása. *Idő:* három nap.
 

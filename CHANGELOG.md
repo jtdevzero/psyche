@@ -226,6 +226,13 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - **Mérés (audit):** bf.A 3387 szó, 7,6% közös; ecrrs.anx 1966, 9,0%; iief.OS 1842, 8,7%; love.B 1911, 8,1%; phq9.total 2223, 8,5%; saq.SA 1792, 7,6%; smi.wise 4099, 6,6%; via.gratitude 1899, 8,1%; ysq.is 3268, 8,4%. Teljes oldal: 264/264 szint-minimum, közös szöveg 7,7%.
 - **Tesztek:** build-index, content-audit, content-trend, stamp-sw `--check`, check, v4-test, content-lint, content-audit, consistency, perf-budget, translation-completeness, i18n-check `--strict`, verify-sources-test: mind zöld.
 
+## 10.68 – Lektori javítások (15. csomag)
+
+- Kilenc fejezet lektori javítása és bővítése: bf.C (3532 szó, A), ecrrs.avd (1837), iief.SD (1725), love.C (2026), pss.E (1812), saq.SC (2512), ssss.OD (2001), via.honesty (1765), ysq.ma (3514, A); közös szöveg 5,9–9,4%, minden fejezet teljesíti a minimumot (audit/content.json).
+- A sávok a kérdőívfájlok kódjához igazodtak (bf.C öt sáv, iief.SD négy sáv, saq.SC négy sáv); a pontozás nem változott.
+- Új forrás: `snell1991` (Crossref-rekord alapján); az iief.SD-ből kikerült az ellenőrizhetetlen `sexuality`, a ysq.ma-ból a `schema` hivatkozás. Új esetek: Gergely (iief.SD), Dorina (saq.SC), Réka (ssss.OD); új szakasz: bf.C „Külső struktúra nagyon alacsony pontszámnál".
+- Az en/de fordítások szerkezete igazodik a magyarhoz (gépi fordítás, a módosított bekezdések szövege részben elavult lehet).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

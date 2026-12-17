@@ -19,6 +19,8 @@ In this app, the scale is one unit of the long YSQ questionnaire, with six-point
 
 [modell] The instrument is built on Jeffrey Young's schema therapy model. The Hungarian version is a local translation, so the numbers here are for orientation only.
 
+Alongside the average a supplementary indicator also appears: on how many of the scale's 17 items you answered 5 or 6 ("x / 17"). This is not a threshold and not a diagnostic sign; it only shows how many statements fit you strongly, even if moderate answers pull the average down. Next to a moderate average there can still be a few very strong items, and the other way round.
+
 Please do not read three things into the result. A high number is not paranoia and not a personality disorder. It is also not memory: it mirrors your judgment today, not a record of past events. And it does not decide whether your suspicion is justified: if you really were used or hurt, your caution is understandable and valuable, even if it earns a high score on the questionnaire.
 
 The situation is different if you are being abused, threatened or coerced right now: then the topic is not the schema but your safety. Tell a person you trust, your family doctor or a professional; in immediate danger, call 112.
@@ -63,9 +65,11 @@ What is missing here is safety and reliable attachment: the experience that the 
 
 ## What suspicion looks like in the body
 
-Mistrust is not only a thought but also a bodily readiness. Many people notice that when a stranger approaches or someone is unexpectedly kind, their neck tightens, their jaw clenches, their gaze scans quickly, or their voice turns unusually calm and matter-of-fact. In other situations the same thing shows up as tiredness: after a day when you had to pay a lot of attention to others, you feel exhausted although seemingly nothing happened. Bodily signals are useful because they show the readiness earlier than thoughts do. If you recognize that you have already tensed up before you know why, you can pause and ask yourself: is there a concrete sign here right now, or has the old alarm gone off?
+Mistrust is not only a thought but also a bodily readiness. [modell] It is possible that when a stranger approaches or someone is unexpectedly kind, your neck tightens, your jaw clenches, your gaze scans quickly, or your voice turns unusually calm and matter-of-fact. In other situations the same thing can show up as tiredness: after a day when you had to pay a lot of attention to others, you feel exhausted although seemingly nothing happened. These are descriptions, not measured data: they do not show up like this for everyone. Bodily signals can be useful, because they may show the readiness earlier than thoughts do. If you recognize that you have already tensed up before you know why, you can pause and ask yourself: is there a concrete sign here right now, or has the old alarm gone off?
 
-The line between mistrust and sensible caution is not the amount of suspicion but its flexibility. A cautious person adjusts their wariness to the signs: if someone keeps their promise several times, they ease up. Suspicion tied to the schema, in contrast, exists regardless of evidence and files good experiences away as exceptions. If you notice that some people are "exceptions" but the rule itself never changes, it is worth stopping at that thought.
+**Sensible caution and fraud.** Mistrust and reasonable caution against fraud are not the same. With online scams, financial manipulation and suspicious offers, suspicion is protection, and it is worth keeping; what marks out the schema thought is that it also works toward close, familiar, well-meaning people, and good experience does not ease it.
+
+The line between mistrust and sensible caution is not the amount of suspicion but its flexibility. A cautious person adjusts their wariness to the signs: if someone keeps their promise several times, they ease up. Suspicion tied to the schema, in contrast, is often more independent of evidence and usually files good experiences away as exceptions. If you have lived through abuse, or are in an abusive situation now, your caution is not a schema but reasonable protection; flexibility is not the goal then. If you notice that some people are "exceptions" but the rule itself never changes, it is worth stopping at that thought.
 
 ## Typical automatic thoughts
 
@@ -97,9 +101,11 @@ The cycle is kept going by the fact that defense lowers the short-term risk but 
 
 ## Areas of life
 
-**Partnership.** Closeness and vulnerability are greatest here, so the schema is strongest here. Trust builds slowly, and a single smaller hurt can mean a big step back. A common difficulty is that you see even the other person's well-meant gestures as suspicious, or that you test: you invent questions and situations to find out whether they are reliable.
+**Partnership.** Closeness and vulnerability are greatest here, so the schema is strongest here. Trust builds slowly, and a single smaller hurt can mean a big step back. A common difficulty is that you see even the other person's well-meant gestures as suspicious, or that you test: you invent questions and situations to find out whether they are reliable. If your partner or relative is mistrustful, it can help if you are predictable: you keep what you promise, you warn in advance when something changes, and you do not take their questions as a personal attack. Do not test and do not force opening up: they set the pace. If suspicion turns into monitoring, control or abuse, it is not your task to solve: ask for help (Lelki Elsősegély 116-123; in danger 112).
 
-[kutatás] According to a 35-day diary study with 228 couples, people who reported more mistreatment in childhood felt, on average, less understood and cared for by their partner. This pattern rests on self-report and is not a verdict on the relationship.
+[kutatás] According to the 35-day diary study of Vaillancourt-Morel and colleagues (2023) with 228 couples, people who reported more mistreatment in childhood felt, on average, less understood and cared for by their partner. This pattern rests on self-report and is not a verdict on the relationship.
+
+**Social and community roots.** [modell] Mistrust is not always an individual story: discrimination, minority experience, bad experiences in institutions (authorities, healthcare, workplace) or lasting humiliation can equally make caution justified. In that case suspicion is a reasonable response to signals from the environment, it is not your fault, and it does not necessarily need to be "treated". The questionnaire does not separate this, so it is worth weighing a high average against your own life experience. Caution and trust in a community do not exclude each other: for many people it helps to experience trust in a setting (a group, a community) where the rules are transparent.
 
 **Friendship.** It is common to have few close friends and to find sharing difficult. Some people talk only about "safe" topics for a long time, and deepen things only once the other person has proven themselves on many occasions.
 
