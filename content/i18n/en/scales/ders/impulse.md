@@ -15,11 +15,13 @@ This number is a snapshot, not a verdict and not a medical finding. It often ref
 
 ## What the scale measures, and what it doesn't {d}
 
-Of the six areas of the DERS-SF, this looks like the shortest, since it consists of three statements, and all three refer to the upset moment: you lose control, you have trouble controlling your behavior, you lose control over your actions. You answer on a five-point frequency scale, where 5 means “almost always”. There is no reverse-scored item, so the answers simply add up.
+All six areas of the DERS-SF have three statements, so this one is neither longer nor shorter than the others. The three statements of the impulse area concern the upset moment: you lose control, you find it hard to control your behaviour, you lose control over your actions. You answer on a five-point frequency scale, where 5 is "almost always". There is no reverse-scored item, so the answers simply add up. The three statements do not ask about three separate abilities, rather they are three wordings of the same experience: the first is about losing control, the second about the difficulty of controlling behaviour, the third about losing control. If you rate only one of them high, that says mainly something about wording and which formulation is close to you; three close statements cannot yield separate meanings.
+
+Without the full DERS (see DERS-SF total score) this subscale is worth little. The 2026 meta-analysis by Sloan and colleagues (188 studies, 15 diagnoses) found that the full DERS score showed a large difference from healthy controls in all 12 groups of disorders analysed, so a high value does not point to a single disorder and does not tell the cause on its own.
 
 The short form was developed by Kaufman and colleagues in 2016 from half of the items of the original DERS, with six subscales. The Portuguese version showed acceptable fit in a sample of 646 people (Gouveia and colleagues). Hallion and colleagues found, in treatment-seeking adults (N = 427), that the DERS and its short forms rest on one shared, general factor of difficulty, and that the subscales add a smaller, separate contribution beyond it.
 
-Two cautions follow from this. First, you can't read fine differences out of three items, so it is worth looking at the subscale alongside the total score. Second, this Hungarian text is a translation made here, on this site: it has not been tested on a Hungarian sample, and there is no norm table for it. Nor does it tell us what you actually did, only how you see yourself, and that can differ from what an outside observer would see.
+Two cautions follow from this. First, you cannot read fine differences from three items, so look at the subscale alongside the total score. Second, this Hungarian text is a translation made here, on the site: this translation of the short form has not been tested on a Hungarian sample, and there is no norm table for it. Nor does it tell us what you actually did, only how you see yourself, and that may differ from what an outsider would see.
 
 [kutatás] Berg and colleagues summarized data from 115 studies and a total of 40,432 participants on the UPPS model of impulsivity. “Negative urgency” showed the largest associations with a wide range of psychological problems, meaning that people who act rashly under emotional pressure turn up in many kinds of difficulties. This concept is close to what the three DERS items ask about, but it isn't identical: the urgency scales measure a tendency, while the DERS items narrow it down to the situation of being “upset”.
 
@@ -67,7 +69,9 @@ The third tension runs between speed and justice: if you react immediately, you 
 - “It's better to do something, anything.”
 - “I messed up again, what kind of person am I?”
 
-The sentences “it doesn't matter anymore” and “I messed up again” are especially prone to loops: the first allows the second step, the second brings shame, which prepares the third step. According to the review by Nolen-Hoeksema and colleagues, rumination is related to binge eating, drinking and self-harm as well, which suggests that the inner back-and-forth often prepares the ground for action.
+The thoughts "it doesn't matter anymore" and "I messed up again" are especially prone to a cycle: one permits the second step, the other brings shame, which prepares the third step.
+
+[kutatás] According to the review by Nolen-Hoeksema and colleagues, rumination is also related to binge eating, drinking and self-harm. The association does not prove that the inner back-and-forth causes the action, but it shows that the two often go together.
 
 ## Triggering situations and maintaining loops
 
@@ -95,7 +99,9 @@ The difficulty typically shows up when three things are present at the same time
 
 **Work.** An irritated email sent off, a harshly worded criticism, a sudden resignation or an ad hoc purchase can be expensive. If you know what your wave is like, a simple rule (you send the angry letter only the next day) helps a lot.
 
-**Money and habits.** Tension shopping, late-night snacking, alcohol, gambling or screens are tools that calm quickly. According to the meta-analysis by Amlung and colleagues, the preference for immediate reward (delay discounting) was found to be higher in several psychological conditions, for example to a medium-to-large degree in borderline personality disorder (g = 0.60). This isn't about your individual situation; it only shows that difficulty with delay is a broader phenomenon.
+**Money and habits.** Stress shopping, late-night snacking, alcohol, gambling or screens are tools that soothe quickly.
+
+[kutatás] According to the meta-analysis by Amlung and colleagues, the preference for immediate reward (delay discounting) was found to be higher in several psychiatric conditions, for example to a medium-to-large degree in borderline personality disorder (g = 0.60). This is not about your individual situation, it only shows that difficulty with delay is a broader phenomenon.
 
 ## Strengths and blind spots
 
@@ -105,7 +111,7 @@ The difficulty typically shows up when three things are present at the same time
 
 ## Distinctions
 
-**Impulsivity as a trait and impulse when upset.** The trait is a general tendency (for example at the level of attention and planning), while the DERS narrows it down to the upset state. According to Berg and colleagues, negative urgency is the strongest in terms of its association with psychological difficulties; “lack of planning” and “lack of perseverance” are separate traits and may give a different pattern.
+[kutatás] **Impulsivity as a trait and impulse when upset.** A trait is a general tendency (for example at the level of attention and planning), whereas the DERS narrows to the upset state. According to Berg and colleagues, negative urgency has the strongest association with psychological difficulties; "lack of premeditation" and "lack of perseverance" are separate traits and may show a different pattern.
 
 **Anger.** Anger is a feeling, impulse is behavior. Someone can be very angry and act calmly, and the other way around: react suddenly even with little anger. The Angry Child and Impulsive Child modes of the SMI describe this from the emotional and behavioral side.
 
@@ -113,7 +119,9 @@ The difficulty typically shows up when three things are present at the same time
 
 **Substance use and eating disorder.** The scale doesn't measure substance use or eating patterns. If the impulse revolves around lasting drinking, purging or substance use, that calls for a separate assessment.
 
-**Attention deficit (ADHD).** According to Christian and colleagues, emotion regulation difficulties are related to attention-deficit symptoms as well, so there may be such a background behind a high value. This scale does not make a diagnosis.
+[kutatás] **Attention deficit (ADHD).** According to Christian and colleagues, emotion regulation difficulties are also related to attention-deficit symptoms, so there may be such a background behind a high value. This scale does not make a diagnosis.
+
+**Trauma, intense emotional outbursts and ADHD.** An outburst of temper can come from several underlying situations: attention-deficit/hyperactive functioning, the aftereffects of long-lasting stress or earlier burdensome experiences, or lack of sleep and substance use. A three-item scale cannot tell these apart: it is not a diagnosis, and the boundaries blur. If the outbursts are persistent and you feel they are growing because of earlier difficult experiences, it is worth going through them with a professional.
 
 **Goal-directed functioning.** The question there is what being upset does to your work and your attention (see Goal-directed functioning). The impulse is about control of behavior, goal-directed functioning is about concentration.
 
@@ -222,7 +230,9 @@ When you have a strong urge (a message, an order, eating), tell yourself: “I'l
 
 *Goal:* to designate a less harmful tool for the same need. *Time:* two weeks of preparation, then ongoing.
 
-Write down what has calmed you so far: a shower, a walk, slow breathing, a phone call. Underline the one that is available within ten minutes. In a meta-analysis summarizing 154 studies (Kjærvik and Bushman), arousal-lowering activities, such as deep breathing and mindfulness, reduced anger and aggression, while arousal-raising ones, such as hitting a punching bag, brought no improvement overall. So put calming things on your list rather than ones that rev you up.
+Write down what has calmed you so far: a shower, a walk, slow breathing, a phone call. Underline what is available within ten minutes.
+
+[kutatás] In a meta-analysis summarising 154 studies (Kjærvik and Bushman), activities that reduce arousal, such as deep breathing and mindfulness, moderated anger and aggression, whereas arousal-increasing ones, such as hitting a punching bag, did not bring improvement overall. So put calming rather than revving-up things on your list.
 
 *Be careful:* what calms one person revs up another; look for your own.
 
@@ -230,13 +240,15 @@ Write down what has calmed you so far: a shower, a walk, slow breathing, a phone
 
 *Goal:* to name what is driving you, before the step. *Duration:* three weeks, once a day.
 
-Say it to yourself or write it down: “Right now there is anger in me, and the urge to snap at someone.” According to the imaging study by Lieberman and colleagues, naming the feeling reduced the amygdala's response to negative images. According to Guo's meta-analysis, distanced, looking-from-the-outside reflection has a small effect in easing emotions (g = −0.26), and the version spoken or written aloud is more effective. This is a small effect, not a miracle cure.
+Say it to yourself or write it down: "Right now there is anger in me, and an urge to snap at someone."
+
+[kutatás] According to the imaging study by Lieberman and colleagues, naming a feeling reduced the amygdala's response to negative images. According to Guo's meta-analysis, a distanced, looking-from-outside reappraisal has a small effect in easing emotions (g = −0.26), and the version spoken or written out is more effective. This is a small effect, not a miracle cure.
 
 *Be careful:* if naming deepens the feeling, return to the breath.
 
 ## When is it worth asking for help?
 
-If the loss of control regularly causes harm, in you or in others, threatens your work, your relationships or your money, or if substance use, an eating disorder or an abusive situation lies behind it, don't carry it alone. You can start with your family doctor, a clinical psychologist or a psychotherapist. If you are about to harm yourself or someone else, immediately look for someone who can be physically beside you, and call 112; if you just want to talk, the 116-123 (Hungary) Lelki Elsősegély Telefonszolgálat (Mental First Aid Hotline) can be called day and night, free of charge. If you are outside Hungary, call your local emergency number (112 in the EU).
+If the loss of control regularly causes harm, in you or others, endangers your work, your relationships or your money, or if substance use, an eating disorder or an abusive situation lies behind it, do not carry it alone. You can start with your family doctor, a clinical psychologist or a psychotherapist. If the urge is at times toward self-harm or toward hurting yourself, the ten-minute delay alone is not enough: do not stay alone with the wave. Tell someone you can be with, and find a professional. Help cannot wait in such a case. If you are about to hurt yourself or someone else, call 112; if you only want to talk, the 116-123 Emotional First Aid Telephone Service can be called around the clock, free of charge.
 
 ## References and limits {d}
 

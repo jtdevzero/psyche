@@ -15,11 +15,13 @@ Diese Zahl ist eine Momentaufnahme, kein Urteil und kein medizinischer Befund. O
 
 ## Was die Skala misst und was nicht {d}
 
-Von den sechs Bereichen der DERS-SF wirkt dieser der kürzeste, denn er besteht aus drei Aussagen, und alle drei beziehen sich auf den aufgewühlten Moment: Du verlierst die Kontrolle, du hast Mühe, dein Verhalten zu kontrollieren, du verlierst die Kontrolle über dein Handeln. Du antwortest auf einer fünfstufigen Häufigkeitsskala, wobei 5 „fast immer“ bedeutet. Es gibt kein umgekehrt gewertetes Item, deshalb addieren sich die Antworten einfach.
+Zu allen sechs Bereichen der DERS-SF gehören drei Aussagen, dieser ist also weder länger noch kürzer als die anderen. Die drei Aussagen des Impulsbereichs beziehen sich auf den aufgewühlten Moment: Du verlierst die Kontrolle, du kannst dein Verhalten nur schwer kontrollieren, du verlierst die Kontrolle über dein Handeln. Du antwortest auf einer fünfstufigen Häufigkeitsskala, die 5 bedeutet „fast immer“. Ein umgekehrt gepolter Punkt fehlt, daher addieren sich die Antworten einfach. Die drei Aussagen fragen nicht nach drei getrennten Fähigkeiten, sondern sind drei Formulierungen derselben Erfahrung: Die erste handelt vom Verlust der Steuerung, die zweite von der Schwierigkeit, das Verhalten zu kontrollieren, die dritte vom Kontrollverlust. Wenn du nur bei einer hoch antwortest, sagt das vor allem etwas über die Wortwahl und darüber, welche Formulierung dir nahe liegt; aus drei nahen Aussagen lassen sich keine getrennten Bedeutungen ablesen.
+
+Ohne die vollständige DERS (siehe DERS-SF-Gesamtwert) ist diese Unterskala wenig wert. Die Metaanalyse von Sloan und Kollegen (2026; 188 Studien, 15 Diagnosen) fand, dass der DERS-Gesamtwert in allen 12 untersuchten Störungsgruppen einen großen Unterschied zu gesunden Kontrollen zeigte; ein hoher Wert weist also nicht auf eine einzelne Störung hin und nennt für sich genommen nicht die Ursache.
 
 Die Kurzform wurde 2016 von Kaufman und Kolleg:innen aus der Hälfte der Items der ursprünglichen DERS entwickelt, mit sechs Subskalen. Die portugiesische Fassung zeigte an einer Stichprobe von 646 Personen eine akzeptable Passung (Gouveia und Kolleg:innen). Hallion und Kolleg:innen sahen bei behandlungssuchenden Erwachsenen (N = 427), dass die DERS und ihre Kurzformen auf einem gemeinsamen, allgemeinen Faktor der Belastung beruhen und dass die Subskalen darüber hinaus einen kleineren, eigenen Beitrag leisten.
 
-Daraus folgen zwei Vorsichtsregeln. Erstens lassen sich aus drei Items keine feinen Unterschiede herauslesen, deshalb lohnt es sich, die Subskala neben dem Gesamtwert zu betrachten. Zweitens ist dieser ungarische Text eine hier auf der Seite angefertigte Übersetzung: Sie wurde an keiner ungarischen Stichprobe erprobt, und es gibt keine Normtabelle dazu. Sie verrät uns auch nicht, was du tatsächlich getan hast, sondern nur, wie du dich selbst siehst, und das kann von dem abweichen, was ein Außenstehender sehen würde.
+Daraus folgen zwei Vorsichtsregeln. Erstens lassen sich aus drei Aussagen keine feinen Unterschiede ablesen, deshalb solltest du die Unterskala neben dem Gesamtwert betrachten. Zweitens ist dieser deutsche Text eine hier auf der Seite entstandene Übersetzung: Diese Übersetzung der Kurzform wurde an keiner ungarischen Stichprobe geprüft, und es gibt dafür keine Normtabelle. Wir erfahren daraus auch nicht, was du tatsächlich getan hast, sondern nur, wie du dich selbst siehst, und das kann von dem abweichen, was ein Außenstehender sehen würde.
 
 [kutatás] Berg und Kolleg:innen fassten die Daten von 115 Studien mit insgesamt 40 432 Teilnehmenden zum UPPS-Modell der Impulsivität zusammen. Die „negative Dringlichkeit“ (negative urgency) zeigte die größten Zusammenhänge mit einem breiten Spektrum psychischer Probleme, das heißt, wer unter emotionalem Druck überstürzt handelt, taucht bei vielerlei Schwierigkeiten auf. Dieses Konzept steht dem nahe, wonach die drei DERS-Items fragen, ist aber nicht mit ihm identisch: Die Urgency-Skalen messen eine Neigung, während das DERS-Item auf die Situation „im aufgewühlten Zustand“ eingrenzt.
 
@@ -67,7 +69,9 @@ Die dritte Spannung verläuft zwischen Schnelligkeit und Gerechtigkeit: Wenn du 
 - „Es ist besser, ich tue etwas, irgendetwas.“
 - „Schon wieder vermasselt, was für ein Mensch bin ich eigentlich?“
 
-Die Sätze „es ist jetzt egal“ und „schon wieder vermasselt“ neigen besonders zum Kreislauf: Der eine erlaubt den zweiten Schritt, der andere bringt die Scham, die den dritten Schritt vorbereitet. Nach dem Überblick von Nolen-Hoeksema und Kolleg:innen hängt Grübeln auch mit Essanfällen, Trinken und Selbstverletzung zusammen, was darauf hindeutet, dass das innere Hin und Her oft das Handeln vorbereitet.
+Die Gedanken „Ist jetzt egal“ und „Schon wieder vermasselt“ neigen besonders zum Kreislauf: Der eine erlaubt den zweiten Schritt, der andere bringt Scham, die den dritten Schritt vorbereitet.
+
+[kutatás] Nach dem Überblick von Nolen-Hoeksema und Kollegen hängt Grübeln auch mit Essanfällen, Trinken und Selbstverletzung zusammen. Der Zusammenhang beweist nicht, dass das innere Hin und Her die Handlung auslöst, zeigt aber, dass beides oft gemeinsam auftritt.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -95,7 +99,9 @@ Die Schwierigkeit zeigt sich typischerweise, wenn drei Dinge gleichzeitig zusamm
 
 **Arbeit.** Eine gereizt abgeschickte E-Mail, eine heftig formulierte Kritik, eine plötzliche Kündigung oder ein Spontankauf kann teuer sein. Wenn du weißt, was deine Welle ist, hilft eine einfache Regel (den wütenden Brief schickst du erst am nächsten Tag ab) viel.
 
-**Geld und Gewohnheiten.** Spannungskäufe, spätabendliches Naschen, Alkohol, Glücksspiel oder Bildschirm sind Mittel, die schnell beruhigen. Nach der Metaanalyse von Amlung und Kolleg:innen fand man die Vorliebe für die augenblickliche Belohnung (Delay Discounting) bei mehreren psychischen Zuständen höher, bei der Borderline-Persönlichkeitsstörung etwa in mittlerem bis großem Maß (g = 0,60). Das betrifft nicht deine persönliche Lage, es zeigt nur, dass die Schwierigkeit mit dem Aufschub ein weiteres Phänomen ist.
+**Geld und Gewohnheiten.** Stresskäufe, nächtliches Naschen, Alkohol, Glücksspiel oder Bildschirme sind Mittel, die schnell beruhigen.
+
+[kutatás] Laut der Metaanalyse von Amlung und Kollegen war die Vorliebe für sofortige Belohnung (Delay Discounting) bei mehreren psychischen Zuständen höher, bei der Borderline-Persönlichkeitsstörung zum Beispiel in mittlerem bis großem Maß (g = 0,60). Das betrifft nicht deine persönliche Situation, sondern zeigt nur, dass die Schwierigkeit mit dem Aufschub ein breiteres Phänomen ist.
 
 ## Stärken und blinde Flecken
 
@@ -105,7 +111,7 @@ Die Schwierigkeit zeigt sich typischerweise, wenn drei Dinge gleichzeitig zusamm
 
 ## Abgrenzung
 
-**Impulsivität als Eigenschaft und Impuls im aufgewühlten Zustand.** Die Eigenschaft ist eine allgemeine Neigung (zum Beispiel auf der Ebene von Aufmerksamkeit und Planung), die DERS hingegen grenzt auf den aufgewühlten Zustand ein. Nach Berg und Kolleg:innen ist die negative Dringlichkeit im Hinblick auf den Zusammenhang mit psychischen Schwierigkeiten die stärkste; „fehlende Planung“ und „fehlende Ausdauer“ sind eigene Eigenschaften und können ein anderes Muster ergeben.
+[kutatás] **Impulsivität als Eigenschaft und Impuls im aufgewühlten Zustand.** Eine Eigenschaft ist eine allgemeine Neigung (zum Beispiel auf der Ebene von Aufmerksamkeit und Planung), die DERS dagegen grenzt auf den aufgewühlten Zustand ein. Laut Berg und Kollegen ist die negative Dringlichkeit am stärksten mit psychischen Schwierigkeiten verbunden; „fehlende Vorüberlegung“ und „fehlende Ausdauer“ sind eigene Eigenschaften und können ein anderes Muster ergeben.
 
 **Wut.** Wut ist ein Gefühl, Impuls ist Verhalten. Jemand kann sehr zornig sein und ruhig handeln, und umgekehrt: auch bei wenig Wut plötzlich reagieren. Der Zornige-Kind-Modus und der Impulsive-Kind-Modus des SMI beschreiben das von der emotionalen und der Verhaltensseite her.
 
@@ -113,7 +119,9 @@ Die Schwierigkeit zeigt sich typischerweise, wenn drei Dinge gleichzeitig zusamm
 
 **Substanzgebrauch und Essstörung.** Die Skala misst weder Substanzgebrauch noch Essmuster. Wenn sich der Impuls um anhaltendes Trinken, Erbrechen nach dem Essen oder Substanzgebrauch dreht, erfordert das eine gesonderte Abklärung.
 
-**Aufmerksamkeitsdefizit (ADHS).** Nach Christian und Kolleg:innen hängen Emotionsregulationsschwierigkeiten auch mit Aufmerksamkeitsdefizit-Symptomen zusammen, hinter einem hohen Wert kann also auch ein solcher Hintergrund stehen. Eine Diagnose stellt diese Skala nicht.
+[kutatás] **Aufmerksamkeitsdefizit (ADHS).** Laut Christian und Kollegen hängen Schwierigkeiten der Gefühlsregulation auch mit Aufmerksamkeitssymptomen zusammen, hinter einem hohen Wert kann also auch ein solcher Hintergrund stehen. Eine Diagnose stellt diese Skala nicht.
+
+**Trauma, intensive Gefühlsausbrüche und ADHS.** Ein Wutausbruch kann aus mehreren zugrunde liegenden Lagen kommen: aus aufmerksamkeitsgestörter-hyperaktiver Funktionsweise, aus den Nachwirkungen lang anhaltenden Stresses oder früherer belastender Erfahrungen oder aus Schlafmangel und Substanzkonsum. Eine Skala mit drei Aussagen kann das nicht trennen: Sie ist keine Diagnose, und die Grenzen verschwimmen. Wenn die Ausbrüche anhalten und du das Gefühl hast, dass sie wegen früherer schwerer Erfahrungen stärker werden, lohnt es sich, das mit einer Fachperson durchzugehen.
 
 **Zielgerichtetes Handeln.** Dort lautet die Frage, was das Aufgewühltsein mit deiner Arbeit und deiner Aufmerksamkeit macht (siehe Zielgerichtetes Handeln). Der Impuls betrifft die Kontrolle des Verhaltens, das zielgerichtete Handeln die Konzentration.
 
@@ -222,7 +230,9 @@ Wenn du einen starken Drang hast (Nachricht, Bestellung, Essen), sag dir: „In 
 
 *Ziel:* ein weniger schädliches Mittel für dasselbe Bedürfnis bestimmen. *Zeit:* zwei Wochen Vorbereitung, danach fortlaufend.
 
-Schreib auf, was dich bisher beruhigt hat: Dusche, Spaziergang, langsames Atmen, ein Telefonat. Unterstreiche, was innerhalb von zehn Minuten erreichbar ist. In einer Metaanalyse, die 154 Studien zusammenfasst (Kjærvik und Bushman), milderten erregungssenkende Tätigkeiten wie tiefes Atmen und Achtsamkeit Wut und Aggression, während erregungssteigernde, etwa auf einen Boxsack einzuschlagen, insgesamt keine Besserung brachten. Deshalb sollten auf deiner Liste eher beruhigende als aufputschende Dinge stehen.
+Schreib auf, was dich bisher beruhigt hat: Dusche, Spaziergang, langsames Atmen, ein Telefonat. Unterstreiche, was innerhalb von zehn Minuten erreichbar ist.
+
+[kutatás] In einer Metaanalyse mit 154 Studien (Kjærvik und Bushman) milderten erregungssenkende Tätigkeiten wie tiefes Atmen und Achtsamkeit Wut und Aggression, erregungssteigernde wie das Schlagen auf einen Boxsack brachten insgesamt keine Besserung. Setze daher eher beruhigende als aufputschende Dinge auf deine Liste.
 
 *Pass auf:* Was den einen beruhigt, putscht den anderen auf; such dein eigenes.
 
@@ -230,13 +240,15 @@ Schreib auf, was dich bisher beruhigt hat: Dusche, Spaziergang, langsames Atmen,
 
 *Ziel:* benennen, was dich antreibt, noch vor dem Schritt. *Dauer:* drei Wochen, einmal täglich.
 
-Sprich in Gedanken aus oder schreib auf: „Gerade ist Wut in mir, und der Drang, jemanden anzufahren.“ Nach der bildgebenden Studie von Lieberman und Kolleg:innen verringerte das Benennen des Gefühls die Reaktion der Amygdala auf negative Bilder. Nach Guos Metaanalyse hat der distanzierte Rückblick „von außen“ einen kleinen Effekt auf die Linderung von Gefühlen (g = −0,26), und die schriftlich oder mündlich ausgesprochene Variante wirkt stärker. Das ist ein kleiner Effekt, kein Wundermittel.
+Sag es dir innerlich oder schreib es auf: „Gerade ist Wut in mir, und ich habe den Drang, jemanden anzufahren.“
+
+[kutatás] Nach der Bildgebungsstudie von Lieberman und Kollegen verringerte das Benennen eines Gefühls die Reaktion der Amygdala auf negative Bilder. Laut Guos Metaanalyse hat eine distanzierte Neubewertung aus der Außensicht einen kleinen Effekt auf die Linderung von Gefühlen (g = −0,26), und die schriftlich oder mündlich ausgesprochene Variante wirkt stärker. Das ist ein kleiner Effekt, kein Wundermittel.
 
 *Pass auf:* Wenn das Benennen das Gefühl vertieft, kehr zum Atem zurück.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn der Kontrollverlust regelmäßig Schaden anrichtet, in dir oder in anderen, wenn er deine Arbeit, deine Beziehungen oder dein Geld gefährdet oder wenn Substanzgebrauch, eine Essstörung oder eine gewalttätige Situation dahintersteht, trag es nicht allein. Du kannst bei der Hausärztin oder dem Hausarzt, bei einer klinischen Psychologin oder einem klinischen Psychologen oder einem Psychotherapeuten anfangen. Wenn du dir oder einem anderen etwas antun willst, such sofort jemanden, der auch körperlich bei dir sein kann, und ruf die 112 an; wenn du nur reden möchtest, ist der Lelki Elsősegély Telefonszolgálat (Telefonseelsorge) unter 116-123 (Ungarn) rund um die Uhr kostenlos erreichbar. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn der Kontrollverlust regelmäßig Schaden anrichtet, bei dir oder bei anderen, deine Arbeit, deine Beziehungen oder dein Geld gefährdet oder wenn Substanzkonsum, eine Essstörung oder eine gewaltvolle Situation dahintersteht, trage es nicht allein. Du kannst bei der Hausärztin oder dem Hausarzt, einer klinischen Psychologin oder einem Psychotherapeuten anfangen. Wenn der Drang zeitweise auf Selbstverletzung gerichtet ist, also darauf, dir selbst zu schaden, reicht der zehnminütige Aufschub allein nicht aus: Bleib dann nicht allein mit der Welle. Sag es jemandem, bei dem du sein kannst, und such dir Fachhilfe. Die Hilfe darf in einem solchen Fall nicht warten. Wenn du dir oder anderen etwas antun willst, ruf die 112 an; wenn du nur sprechen möchtest, ist der Telefondienst für seelische Erste Hilfe unter 116-123 rund um die Uhr und kostenlos erreichbar.
 
 ## Literatur und Grenzen {d}
 

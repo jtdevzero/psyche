@@ -19,7 +19,9 @@ Der Fragebogen besteht aus fünf positiv formulierten Aussagen: „Ich war froh 
 
 Nach dem Überblick von Topp und Kolleginnen und Kollegen über 213 Veröffentlichungen ist der WHO-5 einer der am weitesten verbreiteten Fragebögen zur Messung des subjektiven psychischen Wohlbefindens; er wurde in mehr als dreißig Sprachen übersetzt, und nach Ansicht der Autoren lässt er sich mit angemessener Gültigkeit sowohl als Screening-Instrument für Depression als auch als Behandlungsergebnis verwenden.
 
-Er stellt keine Krankheit fest, sucht nicht nach der Ursache und ersetzt keine ärztliche oder psychologische Untersuchung. Er sagt auch nicht, wie „glücklich“ du bist: Er fasst zwei Wochen gute Laune, Ruhe und Energie zusammen. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, es ist eine lokale Übersetzung.
+Er stellt keine Krankheit fest, sucht die Ursache nicht und ersetzt keine ärztliche oder psychologische Untersuchung. Er sagt auch nicht, wie „glücklich“ du bist: Er fasst gute Laune, Ruhe und Energie von zwei Wochen zusammen. Zur Validierung der ungarischen Fassung ist keine Veröffentlichung bekannt; es ist eine lokale Übersetzung.
+
+Die fünf Aussagen einzeln: gute Laune und Fröhlichkeit; Ruhe und Entspannung; Aktivität und Energie; ausgeruht aufwachen; und ob deine Tage mit Dingen gefüllt waren, die dein Interesse weckten. Wenn nur eine Aussage niedrig ist (zum Beispiel das Ausgeruhtsein), weist das eher auf einen bestimmten Bereich (Schlaf, Belastung) als auf allgemeines Unwohlsein hin. Wenn alle fünf niedrig sind, ist das Bild breiter, und es lohnt sich, genauer hinzusehen, was das Gleichgewicht gekippt hat.
 
 ## Wie es funktioniert {d}
 

@@ -19,15 +19,21 @@ The NSSS was developed by Štulhofer, Buško and Brouillard and published in 201
 
 In the app the ego subscale consists of ten items, you rate from 1 ("very dissatisfied") to 5 ("very satisfied"), and the sum is between 10 and 50. There is no reversed item. The answers refer to the last six months. If you have no partner, the items of the ego subscale can still be answered; in that case only this subscale gets a result.
 
-The Hungarian text running in the app is a local translation: it has not been verified item by item, I found no publication of a Hungarian validation, and I do not claim that it reproduces the original instrument exactly.
+The Hungarian text running in the app is a local translation: it has not been verified item by item, there is no known publication on a Hungarian validation, and the chapter does not claim that it reproduces the original instrument exactly.
+
+The two orgasm items (2 and 9) are not a yardstick for everyone: satisfaction does not boil down to orgasm, and someone who values other experiences (closeness, play, touch) may score lower without anything being missing. If orgasm is not a criterion for you, pay attention to your own yardstick on these items.
 
 The scale shows no diagnosis, does not establish whether your sexual functioning works, and gives no answer to the question "why" either: low satisfaction can have physical, relational and psychological causes alike. The bands (low 10–29, medium 30–39, high 40–50) are the interface's own agreements, not published clinical values.
 
+Diversity: the authors trust that the instrument can be used regardless of gender, sexual orientation and relationship status; this chapter cannot confirm that. Without a partner, in a same-sex relationship or as an asexual person, the result can also be meaningful, but the items also rest on a heterosexual, in-a-relationship reading, and the chapter's cases and the McElroy review also concern heterosexual situations. Do not take what is a result there as a norm.
+
 ## How it works {d}
+
+The ten items one by one: item 1 asks about the intensity of your arousal (not whether it is frequent enough); items 2 and 9 about the quality and frequency of your orgasms; item 3 about letting go; item 4 about your focus during sex; item 5 about how you respond to your partner; item 6 about how your body functions; item 7 about emotional opening; item 8 about your mood afterwards; item 10 about the pleasure you give your partner. Items 5 and 10 are tied to the partner, and if only these are low, the result is more about connection than your own experience. A single low item is not a "bad scale": it shows where it is worth starting.
 
 [modell] Sexual satisfaction is not a single feeling, but the sum of several layers of experience: sensations, attention, letting go, emotional openness and the aftereffect. The ego-focused side of the NSSS asks how much of this layered experience reaches you.
 
-Some of the items are about the body (the intensity of arousal, bodily functioning, orgasm), some about your mind (focus, letting go), some about your emotions (opening up, mood afterward). The last item, the pleasure given to the partner, belongs here in the app, although its content points outward; this classification has no source-backed reasoning.
+Some of the items are about the body (intensity of arousal, bodily function, orgasm), some about the mind (focus, letting go), some about your emotions (opening up, mood afterwards). Item 10 (pleasure given to the partner) belongs here in the app, although it points outward.
 
 [kutatás] The exploratory review by McElroy and Perry examined thirty years of research on the orgasm gap in heterosexual encounters. According to the authors, women's orgasm rate rises considerably when clitoral stimulation is among the behaviors, so the gap arises more from social dynamics than from purely biological reasons; the gap is larger in situations with little partner experience, less familiarity or less commitment.
 
@@ -49,15 +55,14 @@ The basis of satisfaction on your own side is presence, pleasure and the need fo
 
 The typical inner tension: you would like to get more, but you don't want the other person to feel inadequate. Another version: "It's enough for me if it's good for them", while something is missing. A third: you know what you would like, but you don't feel entitled to ask.
 
-## Automatic thoughts
+## Typical automatic thoughts
 
-- "It's all on me, and it isn't working."
-- "Others get more out of this than I do."
+- "It depends only on me, and it isn't working."
+- "Others get more out of this."
 - "I don't want to hurt them if I say it."
 - "It will sort itself out."
-- "Today was good, that's enough."
 
-The last sentence is not a judgment, only a statement, which with sexual satisfaction is often at once enough and true.
+It is worth knowing the opposite, healthy sentence too: "Today was good, that's enough." It is not a judgement, only a statement, which is often both enough and true.
 
 ## Triggering situations and maintaining loops {d}
 
@@ -75,19 +80,15 @@ The loop also works in the opposite direction: a good experience brings more ope
 
 **Body image and health.** Bodily functioning may change because of illness, surgery, childbirth, age or medication. If it is lasting, sudden or comes with pain, a medical examination is recommended.
 
-**Work and tiredness.** Persistent exhaustion can pull down desire, attention and satisfaction, even in a good relationship.
-
 ## Strengths and blind spots
 
-*Strengths.* High ego satisfaction can point to good knowledge of your own body, feelings and experiences. Someone who is satisfied generally finds it easier to ask and to say things.
+[magyarázat] *Strengths.* High ego satisfaction may suggest that you know your own body, feelings and experiences well, and you may find it easier to ask and tell; this is an assumption, not a measured result.
 
 *Blind spots.* A high score can mask it if the partner's experience falls short; a low one can get mixed up with high expectations that you may not have set yourself.
 
 ## Distinctions
 
 **Satisfaction and functioning.** Satisfaction is an experience; functioning (e.g. erection, lubrication, orgasm disorder) is a physiological process. Someone with a well-functioning body can be dissatisfied and the other way around (see iief.OS).
-
-**Satisfaction and desire.** Someone can be satisfied without often desiring sex, and someone with strong desire can be dissatisfied.
 
 **Ego and partner subscale.** The two do not necessarily move together (see nsss.PA).
 
@@ -121,8 +122,6 @@ Anna's relationship is balanced, but on the ego subscale she gives a low value, 
 
 Anna starts to note down in her diary what helps her relax when, and later talks about it with her partner.
 
-Notice: someone who evaluates themselves during sex feels less of the moment.
-
 [kérdés] When were you last able to switch off the inner commentator?
 
 ### Péter, 45, truck driver
@@ -135,9 +134,7 @@ Péter is away a lot, and the times together are rare. His ego score is medium, 
 > "When do you feel least tired?"
 > "In the morning, before coffee. So it isn't really the desire that's the problem."
 
-Péter visits the family doctor because of sleep and tiredness, and he and his wife shift their time together.
-
-Notice: bodily state and satisfaction often change together.
+Péter visits the family doctor because of sleep and tiredness, and he and his wife arrange their time together differently.
 
 [kérdés] What is the time of day when you have the most energy?
 
@@ -153,11 +150,9 @@ Erzsébet has lived with the same partner for decades, and after menopause the b
 
 Erzsébet talks to her gynecologist, and together they try out new ways.
 
-Notice: change does not mean loss, only a different way.
+Note: a change can also be a loss, and can also bring new ways; both have their place.
 
 [kérdés] What has become more important to you over the years than it used to be?
-
-**Common thread.** In Anna's case attention, in Péter's tiredness, in Erzsébet's the changing body causes the difference, and in all three conversation or medical help is the next step.
 
 ## Communication examples
 
@@ -206,7 +201,9 @@ In everyday, non-sexual moments too, look for where in your body there is calm o
 
 ## When is it worth asking for help?
 
-Professional help is needed if the dissatisfaction has been there for months, if being together is painful, if your bodily reactions have changed, if you feel pressure or coercion in the relationship, or if you cannot be present because of an old hurtful experience. The first to consider is the family doctor, the gynecologist or the urologist, and alongside them a psychologist and a sex therapist.
+Professional help is needed if the dissatisfaction has been there for months, if being together is painful, if your bodily reactions have changed, if you feel pressure or coercion in your relationship, or if an old hurtful experience keeps you from being present. The family doctor, the gynaecologist or the urologist may come first, alongside them the psychologist and the sex therapist. If you suspect a medication side effect, do not stop it on your own: discuss it with the doctor.
+
+If you are experiencing pressure, coercion or violence, or the memory of an old abuse surfaces, the questionnaire is not the first step. Look for an individual professional who understands trauma and violence, or a victim-support service (your family doctor or psychologist can help you find your way; we do not write unverified phone numbers here). In immediate danger call 112; to talk, the 116-123 Emotional First Aid Telephone Service can be called around the clock.
 
 ## Literature and limitations {d}
 

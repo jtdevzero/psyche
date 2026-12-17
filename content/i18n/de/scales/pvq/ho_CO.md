@@ -15,7 +15,9 @@ title: Bewahrung (übergeordnete Wertdimension)
 
 Dieser Wert besteht nicht aus eigenen Fragen: Er wird aus dem Mittelwert von sechs vorhandenen PVQ-21-Aussagen berechnet. Zwei handeln von Sicherheit (sichere Umgebung, ein starker Staat, der schützt), zwei von Konformität (die Menschen sollen tun, was man ihnen sagt; man soll sich immer richtig verhalten, auch wenn es niemand sieht), zwei von Tradition (Bescheidenheit, das Befolgen von Bräuchen, die man von der Familie oder der Religion erhalten hat). Deine Antworten auf der sechsstufigen Skala zeigen, wie sehr du der beschriebenen Person ähnelst. Das System zieht vom Mittelwert der sechs Aussagen deinen gesamten Mittelwert über alle 21 Aussagen ab, damit das Ergebnis nicht deinen üblichen Antwortstil widerspiegelt, sondern das, was bei dir höher steht als das Übrige.
 
-Der Fragebogen ist unsere eigene Übersetzung, erstellt nach der Kurzfassung des European Social Survey. Eine ungarische Validierung oder Normen habe ich nicht gefunden. Die Zahl spiegelt deshalb nur deine eigene Rangfolge.
+Bewahrung besteht aus drei Unterwerten. **Sicherheit** (SE) handelt von der Stabilität der Umgebung und der Gemeinschaft; **Konformität** (CO) von der Zurückhaltung bei Handlungen, die anderen wehtun oder durch Normbruch Aufruhr verursachen; **Tradition** (TR) von Bescheidenheit und Achtung vor den von Familie oder Religion übernommenen Bräuchen. Der Fragebogen gibt zu jedem zwei Aussagen, und der Bewahrungswert ist ihr Durchschnitt. Wenn einer herausragt, liefern die drei einzelnen Kapitel (Sicherheit, Konformität, Tradition) ein genaueres Bild: Es kann zum Beispiel sein, dass Tradition wichtig ist und Regelbefolgung weniger. Werte unterscheiden sich auch nach Gemeinschaft und Altersgruppe, und eine ungarische Norm kennen wir nicht; da der Wert auf deinen eigenen Durchschnitt bezogen ist, sagt er nicht, wie traditionsachtend du im Vergleich zu deinem Umfeld bist.
+
+Der Fragebogen ist unsere eigene Übersetzung und wurde aus der Kurzfassung des European Social Survey erstellt. Zu seiner ungarischen Validierung und zu Normen ist keine Veröffentlichung bekannt. Die Zahl spiegelt daher nur deine eigene Rangfolge wider.
 
 Was diese Zahl nicht zeigt: ob du Regeln tatsächlich befolgst, ob du Konflikten aus dem Weg gehst, wie neugierig du bist und welchen Inhalt die bevorzugte Ordnung hat (eine religiöse Gemeinschaft, ein Verfahren am Arbeitsplatz, ein Familienbrauch bedeuten etwas ganz Verschiedenes). Die Grenzen der drei Bänder (−0,5 und +0,5) legt diese Seite fest, einen veröffentlichten Maßstab gibt es dafür nicht.
 
@@ -47,9 +49,7 @@ Die Spannung ist meist an zwei Stellen spürbar. Die eine: Du würdest am Gewohn
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Die Stimme der Bewahrung spricht oft in vorausgeplanten, ruhigen Sätzen: „Wir sind es gewohnt", „so gehört sich das", „sehen wir zuerst nach der Regel", „gehen wir kein Risiko ein". Im Körper kann eine zusammengezogene, vorsichtige Haltung dazugehören, wenn etwas Unerwartetes geschieht, und eine Lockerung, wenn der Ablauf vertraut ist.
-
-Bei geringem Gewicht erscheint eine flexiblere, weniger gebundene Sprache: „Das findet sich schon", „warum nicht ausprobieren". Das kann Freiheit sein, aber auch Unsicherheit, wenn daneben der Halt fehlt.
+Die Stimme der Bewahrung spricht oft in vorausgeplanten Sätzen: „wir sind es gewohnt“, „so gehört es sich“, „kein Risiko eingehen“. Bei niedrigem Gewicht: „das ergibt sich schon“, „warum nicht ausprobieren“.
 
 ## Typische automatische Gedanken
 
@@ -74,9 +74,7 @@ Ein Kreislauf: Ordnung gibt kurzfristig Ruhe, deshalb probierst du seltener Neue
 
 **Familie.** Die Weitergabe von Familientraditionen ist ein starkes Band. Schwierig wird es, wenn das Kind oder die jüngere Generation einen anderen Weg wählt und du das als Ablehnung der Tradition erlebst.
 
-**Arbeit.** Verfahrensabläufe, Qualitätssicherung, juristische und finanzielle Arbeiten, wo Genauigkeit gefragt ist. Ein blinder Fleck ist es, wenn Neuerungen auf Widerstand stoßen.
-
-**Gesundheit.** Regelmäßige Gewohnheiten, Kontrolltermine und die Einnahme von Medikamenten stützen die Stabilität. Gleichzeitig ist eine neue Situation, zum Beispiel eine Krankheit, schwerer zu ertragen.
+**Arbeit.** Verfahrensregeln, Qualitätssicherung, Tätigkeiten, die Genauigkeit verlangen. Ein blinder Fleck ist, wenn Neuerungen auf Widerstand stoßen.
 
 ## Stärken und blinde Flecken
 
@@ -90,9 +88,11 @@ Ein Kreislauf: Ordnung gibt kurzfristig Ruhe, deshalb probierst du seltener Neue
 
 **Bewahrung und Angst.** Bewahrung ist ein Wert, Angst ist ein Zustand. Jemand kann ängstlich sein, ohne die Regel für wichtig zu halten, und regelbewusst ohne Angst.
 
-**Bewahrung und Gewissenhaftigkeit (Big Five).** Der Zug Gewissenhaftigkeit handelt von Organisiertheit und Ausdauer. Nach der Metaanalyse von Parks-Leduc et al. aus dem Jahr 2015, die sechzig Untersuchungen umfasst, hängen Züge und Werte zusammen, aber nicht in großem Maß, es handelt sich also um zwei getrennte Konstrukte.
+[kutatás] **Bewahrung und Gewissenhaftigkeit (Big Five).** Gewissenhaftigkeit als Eigenschaft handelt von Organisiertheit und Ausdauer. Nach der Metaanalyse von Parks-Leduc und Kollegen (2015) über sechzig Studien hängen Eigenschaften und Werte zusammen, die Zusammenhänge sind aber im Allgemeinen nicht groß, sodass es sich laut den Autoren um getrennte Konstrukte handelt. Das heißt nicht, dass die beiden bei dir nicht zusammengehen können.
 
 **Bewahrung und Selbstbestimmung.** Selbstbestimmung handelt von der Wahl des eigenen Weges, Bewahrung vom Schutz der gemeinsamen Ordnung. Sie können in Spannung stehen, sind aber keine Gegensätze zueinander.
+
+**Bewahrung und Zwanghaftigkeit, Perfektionismus.** Ein Wert ist gewählt: Du weißt, warum du Ordnung wichtig findest, und kannst davon abweichen. Zwanghaftes Regelbefolgen ist Zwang: Die Regel beherrscht den Tag, und ihr Ausbleiben löst Angst oder anhaltende Anspannung aus. Wenn du Letzteres erkennst, mache nicht den Wert verantwortlich; es lohnt sich, mit einer Fachperson zu sprechen.
 
 **Wert und Verhalten.** Wer der Ordnung viel Gewicht gibt, hält noch nicht unbedingt jede Regel ein; wer ihr wenig gibt, übertritt sie noch nicht.
 
@@ -100,13 +100,11 @@ Ein Kreislauf: Ordnung gibt kurzfristig Ruhe, deshalb probierst du seltener Neue
 
 Das System berechnet den Mittelwert der sechs Aussagen und zieht davon deinen Mittelwert über alle 21 Aussagen ab.
 
-**Niedrig (unter −0,5).** Der Schutz der Ordnung ist dir weniger wichtig. Das kann aus Freiheitsdrang und Flexibilität kommen, aber auch daraus, dass du wenig Halt hast; es lohnt sich zu überlegen, was dir dennoch Stabilität gibt.
+**Niedrig (unter −0,5).** Der Schutz der Ordnung ist dir weniger wichtig. Der Wert ist ipsativ (auf die anderen Werte bezogen), ein niedriger Wert bedeutet daher nur, dass der Schutz der Ordnung im Vergleich zu deinen anderen Werten weniger Gewicht hat; über Halt oder fehlenden Halt sagt er nichts.
 
 **Mittel (zwischen −0,5 und +0,5).** Die Bewahrung wiegt ungefähr so viel wie ein durchschnittlicher Wert von dir; die Situation entscheidet, wann sie vortritt oder zurückweicht.
 
 **Hoch (über +0,5).** Bei dir steht der Schutz der Ordnung im vorderen Feld. Das ist noch keine Starrheit; es lohnt sich abzuwägen, welche Regel dir und anderen dient und welche nur Gewohnheit ist.
-
-Die Bänder bedeuten weder Verdienst noch Fehler: Die Frage ist, ob es zu deinem Leben passt.
 
 ## Fallbeispiele
 
@@ -127,7 +125,7 @@ Sein Mentor fragt:
 
 Gergely macht eine Liste darüber, was er an den neuen Ort mitnehmen würde, und bittet in der Vereinbarung um zwei Bedingungen.
 
-Was sieht man daran? Ordnung ist kein Hindernis, sondern eine Bedingung, die man aufbauen kann.
+Die Ordnung ist hier kein Hindernis, sondern eine Bedingung, die man aufbauen kann.
 
 [kérdés] Was könntest du in die neue Situation mitnehmen?
 
@@ -146,7 +144,7 @@ Die Nachbarin fragt:
 
 Ilona legt das Sonntagsessen auf zweimal im Monat fest, und für die übrigen Male entscheidet die Tochter, was sie gemeinsam kochen.
 
-Was zeigt das? Eine Tradition lebt, wenn sie Wahlmöglichkeit enthält.
+Tradition lebt, wenn es darin Wahlfreiheit gibt.
 
 [kérdés] Bei welcher deiner Traditionen könnte auch jemand anderes mitreden?
 
@@ -158,18 +156,16 @@ Zoltán hat seine Frau verloren. Im Haus will er nichts umstellen, und seine Toc
 
 Seine Tochter fragt leise:
 
-> „Was würde Mama behalten, wenn sie geblieben wäre?"
-> „Die Küche. Und die Rosen."
-> „Wie wäre es, wenn wir den Rest gemeinsam durchgehen?"
-> „Vielleicht den Schrank. Langsam."
+> „Was würde Mama behalten, wenn sie jetzt hier wäre?“
+> „Die Küche. Und die Rosen.“
+> „Wie wäre es, wenn wir den Rest gemeinsam durchgehen?“
+> „Vielleicht den Schrank. Langsam.“
 
 Zoltán lässt einen Schrank umräumen, die Küche und den Garten unverändert.
 
-Was lehrt das? Bewahren und Loslassen sind keine Gegensätze, auch das Tempo kann eine Wahl sein.
+Bewahren und Loslassen sind keine Gegensätze; auch das Tempo kann eine Wahl sein.
 
 [kérdés] Was würdest du auf jeden Fall behalten, und wovon könntest du ein Stück loslassen?
-
-**Zusammenfassung.** Gergely bat um Bedingungen, Ilona gab Raum, Zoltán ging langsam voran. Keiner von ihnen hat die Ordnung verlassen, sondern sie neu geformt.
 
 ## Kommunikationsbeispiele
 
@@ -217,7 +213,7 @@ Schreibe eine Situation auf, in der die Ordnung geschützt wurde, und eine, in d
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die innere Anspannung anhält, weil du nichts hast, woran du dich halten kannst; wenn das Einhalten der Regeln schon zwanghaft ist und den Tag beherrscht; wenn das Festhalten deine Beziehungen sprengt; oder wenn jemand dich unter Berufung auf die „Ordnung" zu etwas zwingt, sprich mit deiner Hausärztin oder deinem Hausarzt oder mit einer Psychologin oder einem Psychologen. Wenn du dich am Rand des Zusammenbruchs fühlst, kann die Nummer der Lelki Elsősegély (seelische Erste Hilfe) 116-123 (Ungarn) angerufen werden; bei unmittelbarer Gefahr hilft die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn die innere Anspannung anhält, weil du keinen Halt hast; wenn das Befolgen von Regeln schon zwanghaft ist und den Tag beherrscht; wenn das Festhalten deine Beziehungen sprengt; oder wenn dich jemand unter Berufung auf die „Ordnung“ zu etwas zwingt, sprich mit deinem Hausarzt oder einer Psychologin. Wenn die Trauer um einen geliebten Menschen auch nach Monaten nicht nachlässt, dein Alltag stillsteht oder zum Verlust Gedanken hinzukommen, nicht mehr leben zu wollen, bleib damit nicht allein: In der Trauer ist das Festhalten natürlich, aber die Hilfe auch. Wenn du dich am Rand des Zusammenbruchs fühlst, ist die Nummer der seelischen Ersten Hilfe 116-123 erreichbar; bei unmittelbarer Gefahr hilft die 112.
 
 ## Literatur und Grenzen {d}
 

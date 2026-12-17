@@ -27,9 +27,9 @@ Der Fragebogen fragt, was du für glaubwürdig hältst, wenn man sich bei dir en
 
 [modell] Chapman und Thomas beschreiben fünf „Entschuldigungssprachen“. Der Ausdruck des Bedauerns ist die, in der das Zeichen der Glaubwürdigkeit das Gefühl ist: die Stimme, das Gesicht, dass der andere das Gewicht sichtbar spürt. Wer diese Sprache spricht, kann auch einen trockenen, korrekten Satz als unvollständig empfinden.
 
-Die Abfolge beginnt damit, dass dich jemand kränkt. In deinem Körper erscheinen Anspannung, Wut oder Traurigkeit, und du wartest auf ein Zeichen, dass der andere das auch sieht. Kommt das Zeichen, bist du erleichtert; bleibt es aus, kippt das Gefühl in Richtung Misstrauen. Im Verhalten kann das heißen, dass du weiter nachfragst, dass du einen Beweis für die Reue verlangst oder dich starr zurückziehst. Die Folge ist, dass die Entschuldigung dem Anschein nach ausgesprochen wurde, du sie aber nicht als abgeschlossen empfindest.
+[magyarázat] Ein möglicher Ablauf: Jemand kränkt dich, in deinem Körper tauchen Spannung, Wut oder Traurigkeit auf, und du wartest auf ein Zeichen, dass der andere das auch sieht. Kommt das Zeichen, kannst du dich erleichtert fühlen; bleibt es aus, kann das Gefühl in Richtung Misstrauen kippen. Im Verhalten kann das heißen, dass du weiterfragst, einen Beweis für die Reue verlangst oder dich starr zurückziehst. So kann es auch sein, dass die Entschuldigung dem Anschein nach erfolgt ist, du sie aber nicht als abgeschlossen empfindest.
 
-[kutatás] Zur Rolle der Emotion fand die Metaanalyse von Russell und Kollegen aus dem Jahr 2025, die 22 Studien zusammenfasst, dass der Ausdruck von Emotionen in einer Entschuldigung das Verzeihen im Allgemeinen fördert; allerdings wurden nur wenige und eng gefasste Emotionen untersucht, und nur wenige Studien verglichen verschiedene Perspektiven. In dem Experiment von Beyens und Kollegen war die Vergeltungsaggression gegen einen Gegner, der eine entschuldigende Notiz erhalten hatte, geringer, und weibliche Teilnehmende zeigten ihm gegenüber eine günstigere implizite Einstellung.
+[kutatás] Zur Rolle der Emotion: Die Metaanalyse von Russell und Kollegen (2025) mit 22 Studien fand, dass der Ausdruck von Emotionen in einer Entschuldigung die Vergebung im Allgemeinen fördert; allerdings wurde nur ein enges Spektrum an Emotionen untersucht, und wenige Studien verglichen verschiedene Perspektiven. In dem Experiment von Beyens und Kollegen war die vergeltende Aggression gegenüber einem Gegner, der eine entschuldigende Notiz geschickt hatte, geringer, und die Frauen (nicht aber die Männer) zeigten ihm gegenüber eine günstigere implizite Einstellung.
 
 [magyarázat] Diese Arbeiten haben nicht Menschen der „Bedauern-Sprache“ untersucht, sondern die allgemeine Wirkung der Entschuldigung. Die Rolle der Emotion kann also real sein, aber nicht bei allen gleich groß.
 
@@ -40,8 +40,6 @@ Den Grund hinter dem Wert kennen wir nicht. Es folgen einige angenommene Wege; s
 [modell] Eine Möglichkeit ist das Familienmuster: Wenn es in deinem Umfeld selbstverständlich war, Gefühle auszusprechen, kann eine Entschuldigung ohne Gefühl fremd wirken. War dagegen das Verbergen von Gefühlen die Regel, kann es als Erwachsene oder Erwachsener gerade die aufrichtige Erschütterung sein, der du vertraust.
 
 [magyarázat] Eine andere ist das Temperament: Manche lesen Tonfall und Gesichtsausdruck sensibler. Eine dritte ist die Erfahrung früherer Beziehungen, in denen die Worte richtig, aber leer waren.
-
-[modell] Die vierte ist die Bindungserfahrung. Wer sich stark nach Bestätigung sehnt, hält die emotionale Anwesenheit des anderen für den Schlüssel zum Vertrauen und bleibt eher ohne Abschluss, wenn er sie nicht bekommt. Das ist kein Fehler, kann aber das Tempo des Verzeihens beeinflussen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -73,15 +71,15 @@ Der Kreislauf beruhigt sich, wenn der Entschuldigende sich mit Gefühl und mit F
 
 ## Lebensbereiche
 
+[magyarázat] Die folgenden Zeilen sind Beobachtungen und Annahmen, keine Forschungsergebnisse.
+
 **Partnerschaft.** Der Satz „Ich sehe, dass es wehtut“ kann hier viel ins Gewicht fallen. Wiederholt sich die Kränkung, braucht es mehr als das.
 
-**Familie.** Ein Kind liest am Klang und im Gesicht der Eltern am frühesten ab, ob das „Verzeih mir“ ernst gemeint ist.
+**Familie.** Ein Kind liest an Stimme und Gesicht der Eltern vermutlich am frühesten ab, ob ein „Verzeih mir“ ernst gemeint ist.
 
-**Arbeit.** Der Ausdruck des Bedauerns spielt hier eine geringere Rolle. Ein nüchterner, sachlicher Ton genügt oft, und übertriebene Gefühle können peinlich sein.
+**Arbeit.** Hier genügt oft ein maßvoller, sachlicher Ton, und ein Übermaß an Gefühl kann peinlich wirken.
 
-**Freundschaft.** Ein kurzes, warmes „Verzeih mir, es hat mir wehgetan, dass ich dir das angetan habe“ ist oft mehr wert als eine lange Erklärung.
-
-**Gesundheit und Körper.** Anspannung, Schlafmangel und Müdigkeit können die Empfindlichkeit für emotionale Zeichen erhöhen, deshalb empfindest du eine Entschuldigung dann leichter als unvollständig.
+**Gesundheit und Körper.** Anspannung, Schlafmangel und Müdigkeit können dich für emotionale Signale empfindlicher machen, sodass du eine Entschuldigung dann leichter als unzureichend empfindest.
 
 ## Stärken und blinde Flecken
 
@@ -93,11 +91,9 @@ Der Kreislauf beruhigt sich, wenn der Entschuldigende sich mit Gefühl und mit F
 
 **Bedauern und Verantwortungsübernahme.** „Ich sehe, dass es wehtut“ richtet die Aufmerksamkeit auf das Gefühl, „ich habe es getan“ auf die Tat. Wird die Tat nicht anerkannt, kann auch das Gefühl leer wirken.
 
-**Bedauern und Manipulation.** Das aufsehenerregende Bereuen ist manchmal der Vorraum weiterer Kränkung. Kommt das Gefühl wiederholt, das Verhalten bleibt aber gleich, lohnt es sich, sich mit der Dynamik der Beziehung zu befassen.
+**Bedauern und Manipulation.** Es kommt vor, dass auf eine dramatische Reue dieselbe Kränkung folgt. Kommt das Gefühl wiederholt, das Verhalten bleibt aber gleich, lohnt es sich, sich mit der Dynamik der Beziehung zu befassen.
 
-**Bedauern und Scham.** Wer sich tief schämt, versucht manchmal, mit einer übertriebenen Entschuldigung zu lindern; das ist eher der eigene Schmerz als das Bedürfnis des anderen.
-
-**Bedauern und Empathie.** Mitgefühl richtet sich nach dem Gefühl des anderen, Bedauern reagiert auf die eigene Tat; die beiden stehen sich nah, sind aber nicht identisch.
+**Wiederholte Kränkung.** Wenn das Muster Kränkung, erschütterte Entschuldigung, erneute Kränkung lautet, ist das keine Frage der Entschuldigungssprachen mehr: Auch wenn der andere sich „in deiner Sprache“ entschuldigt, wird deine Sicherheit dadurch nicht größer. Wenn du Angst vor ihm hast oder der andere kontrolliert, demütigt oder droht, steht nicht die Glaubwürdigkeit der Entschuldigung, sondern deine eigene Sicherheit an erster Stelle; davon handelt der Abschnitt „Wann du dir Hilfe holen solltest“.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -117,7 +113,7 @@ Die folgenden drei Figuren, Eszter, Lajos und Nóra, gibt es nicht; ihre Geschic
 
 ### Eszter, 33, Kindergärtnerin
 
-Eszter und ihr Mann stritten an einem Jahrestag: Ihr Mann hatte vergessen, das Abendessen zu reservieren. Am nächsten Tag entschuldigte sich ihr Mann in drei Sätzen und sagte, der Fehler werde nicht wieder vorkommen. Eszter blieb trotzdem eisig.
+Eszters Mann hat vergessen, das Jubiläumsessen zu reservieren. Am nächsten Tag entschuldigte er sich in drei Sätzen und sagte, das werde nicht wieder vorkommen. Eszter blieb trotzdem eisig.
 
 [példa] Eszter hörte den Inhalt, spürte aber das Gefühl nicht. Sie erwartete nicht, dass ihr Mann zusammenbricht, nur dass sie sieht, dass es auch ihm wehgetan hat.
 
@@ -135,9 +131,9 @@ Beachte: Das Gefühl fehlte nicht, es war nur nicht sichtbar. Es brauchte die Bi
 
 ### Lajos, 63, Kraftfahrer
 
-Lajos überwarf sich mit seiner Tochter, weil er sie in der Rede, die er auf ihrer Hochzeit hielt, scherzhaft beleidigt hatte. Seitdem ruft seine Tochter weniger an. Lajos sagte: „So habe ich es nicht gemeint“, aber seine Tochter ließ das nicht gelten.
+Lajos hat sich mit seiner Tochter überworfen, weil er sie in der Rede auf ihrer Hochzeit scherzhaft beleidigt hat. Seitdem ruft sie seltener an. Lajos sagte: „So habe ich es nicht gemeint“, aber seine Tochter ließ das nicht gelten.
 
-[példa] Lajos ist ein sachlicher Mensch, der nur schwer über Gefühle spricht. Seine Tochter sucht in dieser Sache jedoch, dass ihr Vater sieht, was sie durchgemacht hat.
+[példa] Lajos ist ein sachlicher Mann, dem es schwerfällt, über Gefühle zu sprechen. Seine Tochter sucht jetzt jedoch danach, dass ihr Vater sieht, was sie durchgemacht hat.
 
 Seine Tochter ruft an:
 
@@ -147,7 +143,7 @@ Seine Tochter ruft an:
 
 Lajos' Worte sind einfach, aber sie klingen erschüttert. Zwei Wochen später besucht ihn seine Tochter.
 
-Beachte: Manchmal genügen ein paar einfache, mit Gefühl gesprochene Sätze; eine lange Erklärung ersetzt sie nicht.
+Manchmal genügen ein paar einfache, mit Gefühl gesprochene Sätze; eine lange Erklärung ersetzt sie nicht.
 
 [kérdés] Welcher kurze Satz wäre es, den du sagen würdest, wenn du einfach zeigen wolltest, dass es dir leidtut?
 
@@ -163,13 +159,11 @@ Schließlich schreibt Nóra ihr:
 > „Ich weiß. Das habe ich nicht geschrieben: Es tut mir leid, dass ich dich enttäuscht habe.“
 > „Danke. Mehr brauchte es nicht.“
 
-Ein paar Tage später buchen sie einen neuen Termin. Nóra sagt, dass ihr statt einer längeren Erklärung dieser Satz geholfen hat.
+Ein paar Tage später legen sie einen neuen Termin fest.
 
-Beachte: Nóra formulierte, was fehlte, und gab damit dem anderen eine Orientierung.
+Nóra hat ausgesprochen, was fehlt, und damit dem anderen eine Orientierung gegeben.
 
 [kérdés] Könntest du sagen, was einer Entschuldigung fehlt, wenn du sie nicht glaubwürdig findest?
-
-**Was zeigen die drei Geschichten zusammen?** Eszter bat um das emotionale Zeichen, Lajos konnte es mit wenigen Worten geben, Nóra benannte, was fehlte. Überall half, dass es ausgesprochen wurde, nicht, wie groß das Gefühl war.
 
 ## Beispiele für die Kommunikation
 
@@ -219,7 +213,7 @@ Sag einem nahestehenden Menschen, welches Zeichen du in einer Entschuldigung erw
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die eine oder andere ausgebliebene oder leere Entschuldigung monatelangen Ärger, Misstrauen oder immer wieder denselben Streit zurückbringt, lohnt es sich, mit einer Fachperson darüber zu sprechen. Dasselbe gilt, wenn sich nach aufsehenerregender Erschütterung dieselbe Kränkung wiederholt oder wenn es in der Beziehung Drohung, Kontrolle oder Gewalt gibt. In Frage kommen eine Psychologin oder ein Psychologe, eine Psychotherapeutin oder ein Psychotherapeut, Paartherapie. Bei akuter Gefahr ruf die 112 an; wenn du nur mit jemandem sprechen möchtest, nimmt die Telefonseelsorge Lelki Elsősegély unter 116-123 (Ungarn) rund um die Uhr Anrufe entgegen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn die eine oder andere ausgebliebene oder leere Entschuldigung monatelang anhaltenden Groll, Misstrauen oder denselben Streit zurückbringt, lohnt es sich, es mit einer Fachperson zu besprechen. Dasselbe gilt, wenn sich nach einer dramatischen Reue dieselbe Kränkung wiederholt. Wenn in der Beziehung dagegen Drohung, Kontrolle oder Gewalt vorkommt, beginne nicht mit einem gemeinsamen Gespräch: Bei Gewalt und zwingender Kontrolle kann eine Paartherapie riskant sein. In einer solchen Lage können eine einzelne, gewaltkundige Fachperson (Psychologin, Psychotherapeut) oder ein Opferhilfedienst helfen und gemeinsam mit dir deine Sicherheit planen. Bei unmittelbarer Gefahr ruf die 112 an; wenn du nur mit jemandem sprechen möchtest, nimmt die Notrufnummer für seelische Erste Hilfe 116-123 rund um die Uhr Anrufe entgegen. In anderen Fällen kommen Psychologen, Psychotherapeuten oder Paartherapeuten infrage.
 
 ## Literatur und Grenzen {d}
 

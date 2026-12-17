@@ -22,17 +22,19 @@ updated: 2026-12-15
 
 Ez a pontszám nem külön kérdésekből áll: hat meglévő PVQ-21 tétel átlagából számolódik. Kettő a biztonságról szól (biztonságos környezet, erős állam, amely megvéd), kettő a szabálykövetésről (az emberek tegyék, amit mondanak nekik; mindig helyesen viselkedjen, még ha senki sem látja), kettő a hagyományról (szerénység, a családtól vagy a vallástól kapott szokások követése). A válaszaid hatfokú skálán azt mutatják, mennyire hasonlítasz a leírt emberre. A rendszer a hat tétel átlagából kivonja a teljes 21 tételes átlagodat, hogy az eredmény ne a szokásos válaszstílusodat tükrözze, hanem azt, mi áll feljebb nálad a többinél.
 
-A kérdőív saját fordításunk, az European Social Survey rövid változatából készült. Magyar validációját és normáit nem találtam. A szám ezért csak a saját rangsorodat tükrözi.
+A megőrzés három alértékből áll. A **biztonság** (SE) a környezet és a közösség stabilitásáról szól; a **konformitás** (CO) a másoknak fájdalmat vagy felfordulást okozó, normasértő cselekvések visszafogásáról; a **hagyomány** (TR) a szerénységről és a családtól, vallástól kapott szokások tiszteletéről. A kérdőív mindegyikhez két tételt ad, és a megőrzés pontja ezek átlaga. Ha az egyik kiugrik, a három külön fejezet (Biztonság, Konformitás, Hagyomány) pontosabb képet ad: lehet például, hogy a hagyomány fontos, a szabálykövetés pedig kevésbé. Az értékek közösségenként és korosztályonként is eltérnek, magyar normát nem ismerünk; mivel a pont a saját átlagodhoz viszonyított, nem azt mondja meg, hogy a környezetedhez képest mennyire vagy hagyománytisztelő.
+
+A kérdőív saját fordításunk, az European Social Survey rövid változatából készült. Magyar validációjáról és normáiról nincs ismert közlemény. A szám ezért csak a saját rangsorodat tükrözi.
 
 Amit ez a szám nem mutat meg: hogy valóban követed-e a szabályokat, hogy konfliktuskerülő vagy-e, hogy mennyire vagy kíváncsi, és hogy a kedvelt rendnek mi a tartalma (egy vallási közösség, egy munkahelyi eljárásrend, egy családi szokás egészen mást jelent). A három sáv határát (−0,5 és +0,5) az oldal jelöli ki, publikált mérce nincs mögötte.
 
 ## Hogyan működik {d}
 
-[modell] Schwartz szerint az értékek kör alakú motivációs folytonosságot alkotnak. A megőrzés csoport egyik oldalán az önvédelem és a szorongás elkerülése áll, a másik oldalon a társas fókusz: az emberek közti rend és a közösséghez tartozás. A szomszédos értékek (például biztonság és megfelelés) összefüggnek, a szemközti, a változásra nyitott értékek (önirányítás, újdonság keresése) viszont gyakran más irányba húznak. Aki magasra teszi a megőrzést, annak ezért gyakran kevesebb hely marad a kalandra, és fordítva. A kettő azonban nem kizárja egymást: egy napon belül is lehetsz szabálykövető és kíváncsi.
+[modell] Schwartz szerint az értékek kör alakú motivációs folytonosságot alkotnak. A megőrzés csoport egyik oldalán az önvédelem és a szorongás elkerülése áll, a másik oldalon a társas fókusz: az emberek közti rend és a közösséghez tartozás. A szomszédos értékek (például biztonság és konformitás) összefüggnek, a szemközti, a változásra nyitott értékek (önirányítás, újdonság keresése) viszont gyakran más irányba húznak. Aki magasra teszi a megőrzést, annak ezért gyakran kevesebb hely marad a kalandra, és fordítva. A kettő azonban nem kizárja egymást: egy napon belül is lehetsz szabálykövető és kíváncsi.
 
 [kutatás] 2012-ben Schwartz és munkatársai tíz országban, 15 mintán (N = 6059) vizsgálták a finomított elméletet. A megerősítő faktorelemzés és a többdimenziós skálázás szerint az értékek valóban körhöz hasonlóan rendeződnek, és 19 érték különíthető el egymástól. Ez a tanulmány az elmélet szerkezetét támasztja alá, a magyar kérdőívről nem mond semmit.
 
-[kutatás] Bardi és Schwartz (2003) szerint a hagyomány értéke erősen kapcsolódik az őt kifejező viselkedéshez, a biztonságé, a megfelelésé viszont csak csekélyen. A szerzők szerint ez részben a normatív nyomásból adódik: sok szabálykövető viselkedés azért történik meg, mert elvárják, nem mert az illető ezt tartja fontosnak.
+[kutatás] Bardi és Schwartz (2003) szerint a hagyomány értéke erősen kapcsolódik az őt kifejező viselkedéshez, a biztonságé és a konformitásé viszont csak csekélyen. A szerzők szerint ez részben a normatív nyomásból adódik: sok szabálykövető viselkedés azért történik meg, mert elvárják, nem mert az illető ezt tartja fontosnak.
 
 [magyarázat] Ez magyarázhatja, miért lehet valaki magas megőrzés-értékkel is nagyon rugalmas a mindennapokban, vagy épp alacsonnyal is nagyon pontos: az érték egy motiváció, a viselkedést a helyzet is formálja.
 
@@ -40,11 +42,11 @@ Amit ez a szám nem mutat meg: hogy valóban követed-e a szabályokat, hogy kon
 
 Egy pontszám nem mutatja meg a forrását. A következő négy út közül több is egyszerre igaz lehet rád, vagy egyik sem.
 
-[modell] Az első útvonal a bizonytalanság tapasztalata: ha a környezetedben hirtelen, kiszámíthatatlanul változtak a dolgok, a rend védelmet jelenthetett. Egy másik a stabil, kiszámítható otthon, amely megmutatta, mit ad a hagyomány: ünnepet, ritmust, közös nyelvet. Harmadikként a kulturális és közösségi környezet jön szóba: ahol a szabályok betartása a megbecsülés jele, ott az érték természetesen erősödik. Negyedik a temperamentum, hiszen az ismeretlen iránti óvatosság sokaknál már korán megfigyelhető. Ezek mind [modell] szintű feltételezések.
+[modell] Az első útvonal a bizonytalanság tapasztalata: ha a környezetedben hirtelen, kiszámíthatatlanul változtak a dolgok, a rend védelmet jelenthetett. Egy másik a stabil, kiszámítható otthon, amely megmutatta, mit ad a hagyomány: ünnepet, ritmust, közös nyelvet. Harmadikként a kulturális és közösségi környezet jön szóba: ahol a szabályok betartása a megbecsülés jele, ott az érték természetesen erősödik. Negyedik a temperamentum, hiszen az ismeretlen iránti óvatosság sokaknál már korán megfigyelhető.
 
-[kutatás] Fischer és Boer 2015-ös metaanalízise (9935 fő, 14 ország) arra jutott, hogy a személyiségvonások és a Schwartz-féle értékdimenziók közti kapcsolat a külső körülményektől is függ. A legerősebb összefüggés a nyitottság vonása és a megőrzés dimenziója között mutatkozott, a kapcsolatok pedig gyengébbek voltak ott, ahol nagyobb volt az anyagi, ökológiai és társadalmi fenyegetettség. Ez keresztmetszeti adat, nem magyarázza meg az egyén történetét.
+[kutatás] Fischer és Boer 2015-ös metaanalízise (9935 fő, 14 ország) arra jutott, hogy a személyiségvonások és a Schwartz-féle értékdimenziók közti kapcsolat a külső körülményektől is függ. A legerősebb összefüggés a nyitottság vonása és a megőrzés dimenziója között mutatkozott (az absztrakt az irányt nem közli), a kapcsolatok pedig gyengébbek voltak ott, ahol nagyobb volt az anyagi, ökológiai és társadalmi fenyegetettség. Ez keresztmetszeti adat, nem magyarázza meg az egyén történetét.
 
-[kutatás] Egy háromrészes, követéses vizsgálatban Bardi és munkatársai (2014) (rendőrtanoncok, pszichológia- és üzleti hallgatók, migránsok) azt találták, hogy az értékek már az új élethelyzet kezdetén illeszkednek hozzá, a megváltozásuk pedig inkább nagy életváltozásnál, például költözésnél volt jellemzőbb. Az érték tehát nem véletlen: gyakran már a döntéseidet is formálja.
+[kutatás] Egy háromrészes, követéses vizsgálatban Bardi és munkatársai (2014) (rendőrtanoncok, pszichológia- és üzleti hallgatók, migránsok) azt találták, hogy az értékek már az új élethelyzet kezdetén illeszkednek hozzá, a megváltozásuk pedig inkább nagy életváltozásnál, például költözésnél volt jellemzőbb. Az értékek és a döntések tehát összefüggnek, de az irányt (az érték választ-e, vagy a helyzet formálja az értéket) ez nem dönti el.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -54,9 +56,7 @@ A feszültség többnyire két helyen érezhető. Az egyik: ragaszkodnál a megs
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A megőrzés hangja gyakran előre tervezett, nyugodt mondatokban szól: „megszoktuk”, „így illik”, „előbb nézzük meg a szabályt”, „ne kockáztassunk”. A testben egy összehúzódó, óvatos tartás kísérheti, amikor valami váratlan történik, és egy lazulás, amikor a menet ismerős.
-
-Alacsony súlynál rugalmasabb, kevésbé kötött nyelv jelenik meg: „majd kialakul”, „miért ne próbálnánk”. Ez lehet szabadság, de bizonytalanság is, ha mellette hiányzik a kapaszkodó.
+A megőrzés hangja gyakran előre tervezett mondatokban szól: „megszoktuk”, „így illik”, „ne kockáztassunk”. Alacsony súlynál: „majd kialakul”, „miért ne próbálnánk”.
 
 ## Tipikus automatikus gondolatok
 
@@ -81,25 +81,25 @@ Az egyik kör: a rend rövid távon nyugalmat ad, ezért ritkábban próbálsz �
 
 **Család.** A családi hagyományok átadása erős kötelék. Nehézség, ha a gyerek vagy a fiatalabb generáció más utat választ, és ezt a hagyomány elutasításaként éled meg.
 
-**Munka.** Eljárásrendek, minőségbiztosítás, jogi és pénzügyi munkák, ahol a pontosság kell. Vakfolt, ha az újítás ellenállásba ütközik.
-
-**Egészség.** Rendszeres szokások, kontrollok, gyógyszerszedés támogatják a stabilitást. Ugyanakkor az új helyzet, például betegség, nehezebben viselhető.
+**Munka.** Eljárásrendek, minőségbiztosítás, a pontosságot igénylő munkák. Vakfolt, ha az újítás ellenállásba ütközik.
 
 ## Erősségek és vakfoltok
 
 *Erősségek.* A megőrzés felől érkező ember gyakran megbízható, kiszámítható, tiszteli a közösség megegyezéseit, és stabil hátteret ad másoknak. A kialakult hagyományok közösséget teremtenek.
 
-*Vakfoltok.* A rend védelme elfedheti az igazságtalan szabályt is. Az újdonságtól való óvatosság elveszíthet lehetőségeket, és a megfelelési kényszer eltakarhatja a saját igényt.
+*Vakfoltok.* A rend védelme elfedheti az igazságtalan szabályt is. Az újdonságtól való óvatosság elveszíthet lehetőségeket, és a konformitási kényszer eltakarhatja a saját igényt.
 
-[kutatás] Bojanowska és Urbańska 2021-ben egy 1161 fős, reprezentatív lengyel mintán azt találta, hogy a megőrzés, az önmeghaladás és a változásra való nyitottság értékei egyaránt pozitívan függtek össze a jólléttel. Ez keresztmetszeti vizsgálat: okot nem bizonyít, és nem jelenti azt, hogy a magasabb pont eleve jobb életet jelent.
+[kutatás] Bojanowska és Urbańska 2021-ben egy 1161 fős, reprezentatív lengyel mintán azt találta, hogy a megőrzés, az önmeghaladás és a változásra való nyitottság értékei egyaránt pozitívan függtek össze a jólléttel; a szerzők szerint a vonások az összefüggést módosíthatják, az absztrakt ezt a nyitottság és az önmeghaladás értékeinél emeli ki. Ez keresztmetszeti vizsgálat: okot nem bizonyít, és nem jelenti azt, hogy a magasabb pont eleve jobb életet jelent.
 
 ## Megkülönböztetés
 
 **Megőrzés és szorongás.** A megőrzés érték, a szorongás állapot. Lehet valaki szorongó anélkül, hogy a szabályt tartaná fontosnak, és szabálykövető szorongás nélkül.
 
-**Megőrzés és gondosság (Big Five).** A lelkiismeretesség vonás a szervezettségről és a kitartásról szól. Parks-Leduc és mtsai 2015-ös, hatvan vizsgálatot átfogó metaanalízise alapján a vonások és az értékek összefüggnek, de nem nagy mértékben, vagyis két külön konstruktumról van szó.
+[kutatás] **Megőrzés és lelkiismeretesség (Big Five).** A lelkiismeretesség vonás a szervezettségről és a kitartásról szól. Parks-Leduc és mtsai 2015-ös, hatvan vizsgálatot átfogó metaanalízise szerint a vonások és az értékek összefüggnek, de az összefüggések általában nem nagyok, ezért a szerzők szerint külön konstruktumokról van szó. Ez nem azt jelenti, hogy nálad a kettő nem járhat együtt.
 
 **Megőrzés és önirányítás.** Az önirányítás a saját út választásáról szól, a megőrzés a közös rend védelméről. Ezek feszülhetnek, de nem ellentétei egymásnak.
+
+**Megőrzés és kényszeresség, perfekcionizmus.** Az érték választott: tudod, miért tartod fontosnak a rendet, és el tudsz térni tőle. A kényszeres szabálykövetés kényszer: a szabály uralja a napot, és a kimaradása félelmet vagy tartós feszültséget kelt. Ha az utóbbit ismered fel, ne az értéket vádold; érdemes szakemberrel beszélni.
 
 **Érték és viselkedés.** Aki sokat ad a rendnek, még nem biztos, hogy minden szabályt betart; aki keveset, az még nem hágja át őket.
 
@@ -107,13 +107,11 @@ Az egyik kör: a rend rövid távon nyugalmat ad, ezért ritkábban próbálsz �
 
 A rendszer a hat tétel átlagát számolja ki, és ebből kivonja a mind a 21 tételes átlagodat.
 
-**Alacsony (−0,5 alatt).** A rend védelme kevésbé fontos neked. Ez fakadhat szabadságvágyból és rugalmasságból, de abból is, hogy kevés kapaszkodód van; érdemes végiggondolni, mi ad mégis tartást.
+**Alacsony (−0,5 alatt).** A rend védelme kevésbé fontos neked. A pont ipszatív (a többi értékhez viszonyított), ezért az alacsony érték csak azt jelenti, hogy a rend védelme a többi értékedhez képest kisebb súlyú; támaszról vagy annak hiányáról nem mond semmit.
 
 **Közepes (−0,5 és +0,5 között).** A megőrzés körülbelül annyit nyom, mint egy átlagos értéked; a helyzet dönti el, mikor lép előre vagy vonul vissza.
 
 **Magas (+0,5 fölött).** Nálad a rend védelme az élmezőnyben van. Ez még nem merevség; azt érdemes mérlegelni, melyik szabály szolgál téged és másokat, és melyik csak megszokás.
-
-A sávok nem érdemet és nem hibát jelentenek: az a kérdés, hogy az életedhez illik-e.
 
 ## Esetek
 
@@ -134,7 +132,7 @@ A mentora megkérdezi:
 
 Gergely listát készít arról, mit vinne magával az új helyre, és két feltételt kér a megállapodásban.
 
-Mi látszik ebből? A rend nem akadály, hanem feltétel, amelyet meg lehet építeni.
+A rend itt nem akadály, hanem feltétel, amelyet meg lehet építeni.
 
 [kérdés] Mi az, amit az új helyzetbe is magaddal vihetnél?
 
@@ -153,7 +151,7 @@ A szomszédja kérdez:
 
 Ilona a vasárnapi ebédet havi két alkalomra szabja, a többiben a lány dönt, mit főznek együtt.
 
-Mit mutat ez? A hagyomány akkor él, ha van benne választás.
+A hagyomány akkor él, ha van benne választás.
 
 [kérdés] Melyik hagyományodban szólhat bele valaki más is?
 
@@ -165,25 +163,22 @@ Zoltán elveszítette a feleségét. A házban semmit sem akar áthelyezni, és 
 
 A lánya halkan megkérdezi:
 
-> „Mit tartana meg anyu, ha ő maradt volna?”
+> „Mit tartana meg anyu, ha most itt lenne?”
 > „A konyhát. Meg a rózsákat.”
 > „Mi lenne, ha a többit együtt néznénk át?”
 > „Talán a szekrényt. Lassan.”
 
 Zoltán egy szekrényt hagy átrendezni, a konyhát és a kertet változatlanul.
 
-Mit tanít ez? A megőrzés és az elengedés nem egymás ellentéte, a tempó is lehet választás.
+A megőrzés és az elengedés nem egymás ellentéte, a tempó is lehet választás.
 
 [kérdés] Mit tartanál meg mindenképp, és mi az, amiből elengedhetnél egy darabot?
-
-**Összegzés.** Gergely feltételeket kért, Ilona teret adott, Zoltán lassan haladt. A rendet egyikük sem hagyta el, hanem újraformálta.
 
 ## Kommunikációs példák
 
 Pár mondat annak kipróbálására, hogyan hangozhatna ugyanaz másként.
 
 - Változás előtt: ha eddig így szóltál: „Nem, ez mindig így volt.” Mondhatnád inkább: „Mondd el, mit szeretnél másképp, és nézzük meg, mit tartsunk meg.”
-- Szabálynál: az „Így van előírva.” helyett próbáld ezt: „Ezért fontos nekem ez a szabály. Te mit látsz benne?”
 - Közeli embernek: „Nekem a megszokott rend nyugalmat ad. Ha változtatni szeretnél, szóljunk előre, hogy fel tudjak készülni.”
 
 ## Gyakorlatok
@@ -224,10 +219,10 @@ Kérdezz meg egy idősebb rokont vagy barátot egy szokásról: mikor kezdődöt
 
 ## Mikor érdemes segítséget kérni?
 
-Ha tartós a belső feszülés, mert nincs mibe kapaszkodnod; ha a szabályok betartása már kényszeres és uralja a napot; ha a ragaszkodás szétfeszíti a kapcsolataid; vagy ha valaki a „rendre” hivatkozva téged kényszerít, beszélj a háziorvosoddal vagy pszichológussal. Ha az összeomlás szélén érzed magad, a Lelki Elsősegély 116-123-as száma hívható; közvetlen veszélyben a 112 segít.
+Ha tartós a belső feszülés, mert nincs mibe kapaszkodnod; ha a szabályok betartása már kényszeres és uralja a napot; ha a ragaszkodás szétfeszíti a kapcsolataid; vagy ha valaki a „rendre” hivatkozva téged kényszerít, beszélj a háziorvosoddal vagy pszichológussal. Ha egy szeretted halála után hónapokkal sem enyhül a gyász, a mindennapi életed megáll, vagy a veszteség mellé élni nem akarás gondolatai jönnek, ne maradj egyedül ezzel: a gyászban a ragaszkodás természetes, de a segítség is. Ha az összeomlás szélén érzed magad, a Lelki Elsősegély 116-123-as száma hívható; közvetlen veszélyben a 112 segít.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Ezekre épül a fejezet: Schwartz és munkatársai finomított elmélete (2012), értékek és viselkedés (Bardi és Schwartz, 2003), életváltások (Bardi és munkatársai, 2014), vonások és értékek kapcsolata (Parks-Leduc és munkatársai, 2015; Fischer és Boer, 2015), jóllét (Bojanowska és Urbańska, 2021), végül Sagiv és Schwartz összefoglalója (2022).
 
-Határok: a szám hat általunk fordított tételből áll, magyar validációról nem tudok, a sávokat házilag állapítottuk meg, szakember még nem olvasta. Értékirányt jelez, nem jellemet és nem jövendőt.
+Határok: a szám hat általunk fordított tételből áll, magyar validációról nincs ismert közlemény, a sávokat házilag állapítottuk meg, szakember még nem olvasta. Értékirányt jelez, nem jellemet és nem jövendőt.

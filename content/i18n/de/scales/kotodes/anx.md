@@ -31,6 +31,8 @@ Der passive und der aktive Teilwert entstehen aus vier beziehungsweise sechs Aus
 
 Das ängstliche Bindungsmuster lässt sich am leichtesten als sich wiederholender Kreislauf beschreiben.
 
+[magyarázat] Der Kreislauf ist eine mögliche Beschreibung, kein gemessener Vorgang.
+
 **Signal.** Etwas legt nahe, dass der andere jetzt weniger erreichbar ist: Die Antwort kommt spät, sein Satz ist kürzer, er ist beschäftigt, seine Stimmung hat sich verändert. Das Signal kann echt sein, es kann neutral sein, und es kann ein Produkt deiner eigenen Wahrnehmung sein.
 
 **Gedanke.** „Ich habe etwas falsch gemacht.“ „Er geht.“ „Das wird so nicht gut.“ Der Gedanke kommt schnell und wirkt, als wäre er eine Tatsache.
@@ -41,13 +43,13 @@ Das ängstliche Bindungsmuster lässt sich am leichtesten als sich wiederholende
 
 **Folge.** Wenn der andere antwortet und dich beruhigt, löst sich die Anspannung für kurze Zeit, aber dein System lernt: Die Unsicherheit löst sich durch Bestätigung. Wenn der andere sich vor dem Druck zurückzieht, scheint sich die anfängliche Furcht zu bestätigen. In beiden Fällen kann sich der Kreislauf verstärken.
 
-[modell] Die Bindungstheorie nennt dieses Muster Hyperaktivierung: Das Bindungssystem „dreht lauter“, und die Aufmerksamkeit sowie die Suche nach Nähe nehmen zu. Dozier und Kobak (1992) beschreiben die Dimensionen des Adult Attachment Interviews so, dass die eine Achse der Strategien Sicherheit und Angst ist, die andere Deaktivierung und Hyperaktivierung. Aus ihrer Hautleitfähigkeitsstudie mit 50 Studierenden erfahren wir vor allem etwas über die deaktivierende Seite, die Hyperaktivierung hat diese Studie dagegen nicht direkt gemessen, daher leihe ich mir hier nur den Rahmen von ihr.
+[modell] Die Bindungstheorie nennt dieses Muster Hyperaktivierung: Das Bindungssystem wird „lauter“, und Aufmerksamkeit und Nähesuche verstärken sich. Nach dem Abstract von Dozier und Kobak (1992) lassen sich im Erwachsenen-Bindungsinterview die Regulationsstrategien entlang zwei Dimensionen beschreiben: Sicherheit–Angst und Deaktivierung–Hyperaktivierung. Aus ihrer Hautleitfähigkeitsstudie mit 50 Studierenden erfahren wir vor allem etwas über die deaktivierende Seite; die Hyperaktivierung wurde in dieser Studie nicht direkt gemessen, deshalb übernehmen wir hier nur den Rahmen.
 
 [kutatás] Ran und Zhang (2018) fanden in der Zusammenführung von 12 Bildgebungsstudien, dass der Wert der Bindungsangst positiv mit der Aktivität der linken Amygdala während der Verarbeitung emotionaler Reize zusammenhing. Die Autoren deuteten das als erhöhte Wachsamkeit.
 
 [magyarázat] Diese Art von Ergebnis stützt die Annahme, dass hinter dem ängstlichen Muster eine nervliche Empfindlichkeit für emotionale Signale stehen kann. Sie zeigt nicht, dass deine Gedanken von einem „Gehirnfehler“ kommen, und sie sagt nicht voraus, was bei dir in einer bestimmten Situation geschieht. Es ist ein aus zwölf Untersuchungen entstandenes Durchschnittsbild, das sich nicht auf dein Niveau übertragen lässt.
 
-Eine weitere Feinheit: Die beiden Wege schließen einander nicht aus. Bei vielen Menschen verstärkt sich das passive Grübeln, bis es in Handeln umschlägt, oder umgekehrt, auf das aktive Kontrollieren folgt das quälende nachträgliche Grübeln. Wenn die beiden Teilwerte nah beieinanderliegen, übst du wahrscheinlich beide Richtungen aus.
+[magyarázat] Noch eine Feinheit: Die beiden Wege schließen einander nicht aus. Es kann vorkommen, dass das passive Grübeln zunimmt, bis es in Handeln umschlägt, oder umgekehrt, dass auf aktives Kontrollieren ein quälendes Nachgrübeln folgt. Wenn die beiden Teilwerte nahe beieinanderliegen, übst du möglicherweise beide Richtungen aus; das ist nur ein Gesprächsanstoß, kein Ergebnis.
 
 ## Woher sie kommen kann {d}
 
@@ -69,13 +71,13 @@ Aus dem Fragebogen geht nicht hervor, wie dein ängstliches Muster entstanden is
 
 [magyarázat] Das passt zu der Sichtweise, der auch diese Karte folgt: Die Angst ist nicht „da oder nicht da“, sie verändert sich in Abstufungen und kann auch bei dir in einem bestimmten Zeitraum anders sein.
 
-## Bedürfnisse und innerer Konflikt
+## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter dem ängstlichen Funktionieren steht am häufigsten das Bedürfnis nach verlässlicher Anwesenheit: dass es jemanden gibt, von dem du weißt, dass er da ist, auch wenn du ihn nicht siehst und auch wenn es gerade schwer mit dir ist. Damit verbunden ist das Bedürfnis, gesehen zu werden: dass auf deine Stimmung und deine Signale reagiert wird, nicht nur auf deine Leistung.
+Hinter der ängstlichen Funktionsweise steht am häufigsten das Bedürfnis nach verlässlicher Präsenz: dass es jemanden gibt, von dem du weißt, dass er da ist, auch wenn du ihn nicht siehst und auch wenn es gerade schwer mit dir ist. Dazu gehört das Wahrgenommenwerden: dass auf deine Stimmung und deine Signale reagiert wird, nicht nur auf deine Leistung.
 
-Wenn dieses Bedürfnis längere Zeit unerfüllt bleibt, kann das System auf zwei Arten reagieren. Die eine ist das Überbeobachten: Jedes kleine Zeichen muss gedeutet werden, weil die Unsicherheit unerträglich ist. Die andere ist der Verzicht: Wenn ich es sowieso nicht bekomme, ist es besser, gar nicht zu fragen. Viele schwanken zwischen den beiden.
+Bleibt dieses Bedürfnis längere Zeit unerfüllt, kann das System auf zwei Arten reagieren. Die eine ist Überaufmerksamkeit: Jedes kleine Zeichen muss gedeutet werden, weil die Ungewissheit unerträglich ist. Die andere ist Verzicht: Wenn ich es ohnehin nicht bekomme, frage ich besser gar nicht. Viele pendeln zwischen beiden.
 
-Der innere Konflikt ist meist dieser: „Ich brauche dich sehr“ und „Ich will dich nicht belasten“. Oder: „Ich will fragen, ob du mich noch liebst“ und „Wenn ich frage, vertreibe ich dich“. Beide Seiten sind verständlich, deshalb ist er schwer aufzulösen, und die Angst tritt oft in diesem gespannten Feld auf.
+Der innere Konflikt lautet meist so: „Ich brauche dich so sehr“ und „Ich will dir nicht zur Last fallen“. Oder: „Ich will fragen, ob du mich noch liebst“ und „Wenn ich frage, verscheuche ich dich“. Beide Seiten sind verständlich, deshalb ist es schwer, ihn aufzulösen, und die Angst zeigt sich oft in diesem Spannungsfeld.
 
 ## Typische automatische Gedanken
 
@@ -148,11 +150,9 @@ Die Grenzen sind nur Lesehilfen für dieses Kapitel: Die 40 ist die Stillinie de
 
 **Niedriger (unter 40).** Die Unerreichbarkeit des anderen löst seltener einen starken inneren Alarm aus. Das kann solide Sicherheit sein, es kann aber auch sein, dass deine Aufmerksamkeit eher woanders liegt oder dass die Angst durch Abwehr verdeckt ist. Die andere Achse, die Vermeidung, zeigt, welches von beidem es sein kann.
 
-**Mittel (40–59).** Du spürst zeitweise Unsicherheit, kannst sie aber meist fassen und aussprechen. Die Situation zählt viel: In belasteteren Zeiten landest du höher, in ruhigeren niedriger.
+**Mittel (40–59).** Manchmal spürst du die Unsicherheit, kannst sie aber oft fassen und aussprechen. Die Situation spielt eine große Rolle: In einer belasteteren Zeit landest du höher, in einer ruhigeren niedriger. Beachte: Ab der 40er-Linie zeigt die App bereits den primären Stil „Ängstlich“ an. Dieses Etikett zeigt nur, dass die 40er-Linie überschritten wurde, nicht, dass die Angst stark oder schwer zu bewältigen wäre; die obigen Bänder sind Lesehilfen.
 
-**Höher (über 60).** Die Beziehungsunsicherheit meldet sich oft und stark, und sie hat in deinem Leben einen sichtbaren Platz. Das ist kein Fehler: Es zeigt, dass es sich lohnen würde, auch andere Wege zur Beruhigung auszuarbeiten als die Bestätigung durch den anderen.
-
-Keiner der niedrigen, mittleren und hohen Bereiche ist besser als ein anderer. Es zählt, welche Kosten dein Stil in deinen Beziehungen verursacht und wie flexibel du wechseln kannst.
+**Höher (über 60).** Die Beziehungsunsicherheit spricht dich oft und stark an und hat in deinem Leben einen sichtbaren Platz. Das ist kein Makel: Es kann sich lohnen, neben der Rückversicherung durch den anderen auch andere Wege zur Beruhigung zu entwickeln.
 
 ## Der passive und der aktive Weg
 
@@ -196,9 +196,9 @@ In Zeiten der Angst ist das Denken am schwersten: Das System stellt sich auf Gef
 
 [modell] Mentalisierung ist die Fähigkeit, die seelischen Zustände (Gefühle, Wünsche, Absichten) hinter dem Verhalten anderer und deinem eigenen zu verstehen. Nach Luyten und Fonagy (2015) hat das Mentalisieren mehrere Dimensionen, und seine neuronalen Netzwerke hängen mit der Regulation von Bindung und Erregungszustand zusammen.
 
-[kutatás] Fonagy und Luyten (2009) beschrieben in ihrem für die Borderline-Persönlichkeitsstörung entwickelten mentalisierungsbasierten Modell, dass bei dieser Störung die Schwelle zur Aktivierung des Bindungssystems niedrig ist und dann das kontrollierte Mentalisieren in den Hintergrund tritt.
+[modell] Der theoretische Überblick von Fonagy und Luyten (2009) beschreibt im mentalisierungsbasierten Modell für die Borderline-Persönlichkeitsstörung, dass bei dieser Störung die Schwelle zur Aktivierung des Bindungssystems niedrig ist und das kontrollierte Mentalisieren dann in den Hintergrund tritt. Das ist die Aussage einer Theorie, kein Forschungsergebnis.
 
-[magyarázat] Ich behaupte nicht, dass das ängstliche Muster und die Borderline-Persönlichkeitsstörung identisch sind. Das Ergebnis beleuchtet eher ein allgemeines Prinzip: Wenn das Bindungssystem stark aktiviert ist, funktioniert die Mentalisierungsfähigkeit schlechter. Deshalb lohnt es sich, in Richtung Pause und Körperwahrnehmung aufzubauen, denn diese sind früher verfügbar als kühles, abwägendes Denken.
+[magyarázat] Das Kapitel behauptet nicht, dass das ängstliche Muster und die Borderline-Persönlichkeitsstörung dasselbe seien. Das Ergebnis beleuchtet eher ein allgemeines Prinzip: Wenn das Bindungssystem stark aktiviert ist, funktioniert die Fähigkeit zum Mentalisieren schlechter. Deshalb lohnt es sich, auf Pausen und Körperwahrnehmung zu setzen, denn diese sind früher verfügbar als kühles, abwägendes Denken.
 
 Der Körper ist nützlich, weil er oft früher meldet als der Kopf. Wenn du bemerkst, dass sich deine Atmung beschleunigt hat, dein Magen sich zusammenzieht oder deine Schultern sich verspannt haben, kann das ein Zeichen dafür sein, dass „sich gerade der alte Alarm aktiviert hat“. Das Signal sagt dir nicht, dass der andere Böses will, nur dass dein System in Bereitschaft gegangen ist.
 
@@ -211,6 +211,18 @@ Der letzte Abschnitt der Karte sieht nach, was du von dem schon hast, was die Si
 [magyarázat] Das bezieht sich auf eine psychotherapeutische Beziehung, nicht auf eine Partnerschaft, daher ist es kein Beweis dafür, dass es bei deinem Partner so funktioniert. Es zeigt aber gut das Prinzip, auf dem auch die Karte aufbaut: Sicher ist nicht die reibungslose Beziehung, sondern die, in der man nach dem Bruch zurückfinden kann.
 
 [modell] Nach der Theorie der erworbenen Sicherheit kann ein Mensch unabhängig von den frühen Erfahrungen zu einem sichereren Funktionieren gelangen, wenn er in einer verständnisvollen Beziehung, in der Therapie oder durch bewusste Arbeit seine Muster neu verarbeitet. Auf unserer Karte zeigen das die Kennzahl „erworbene Sicherheit“ und die Reparatur-Kennzahl an, aber keine von beiden beweist, dass die Sicherheit schon da ist: Es ist deine Selbstauskunft.
+
+## Ängstlich-vermeidender Kreis in der Partnerschaft
+
+[modell] Die Bindungstheorie beschreibt oft den Kreis „Verfolger–Rückzieher“: Die ängstliche Seite nähert sich, fragt, kontrolliert; der andere zieht sich, wenn er zur vermeidenden Seite neigt, zurück, und der Rückzug verstärkt die Angst. Keine Seite ist „schlecht“: Es sind zwei einander verstärkende Abwehrformen. Wenn dich das Bild der anderen Seite interessiert, zeigt das Kapitel „Vermeidung auf der Bindungs-Tiefenkarte“ die andere Hälfte des Kreises. Wenn in der Beziehung nicht Nähe und Distanz schwanken, sondern du Angst, Demütigung oder Drohung erlebst, ist das keine Frage eines Bindungsmusters mehr.
+
+## Berechtigte Sorge und Bindungsalarm
+
+[magyarázat] Nicht jede Sorge ist ein Zeichen des alten Musters. Wenn es ein konkretes Anzeichen dafür gibt, dass der andere lügt, untreu ist oder in der Beziehung Drohung, Kontrolle oder Gewalt auftreten, ist deine Aufmerksamkeit keine Überempfindlichkeit, sondern Information. Dann ist nicht das Kontrollieren die Lösung, sondern das offene Gespräch, und wenn die Lage gefährlich ist, Hilfe von außen: eine einzelne, gewaltkundige Fachperson oder ein Opferhilfedienst; bei dringender Gefahr ruf die 112 an, zum Sprechen kannst du die 116-123 anrufen. Eine Unterscheidungsfrage: Was ist der Beleg laut Kamera, und was ist die Geschichte, die ich darüber erzähle?
+
+## Digitale Situationen
+
+[magyarázat] „Gesehen, keine Antwort“, die Anzeige „zuletzt online“ oder plötzliches Verstummen (Ghosting) brennen, weil aus wenigen Zeichen viel erraten werden muss und die Ungewissheit hier lange anhält. Es kann helfen, vorher ein Signal zu vereinbaren („heute Abend habe ich keine Zeit, ich schreibe morgen“), Lesebestätigungen und die Anzeige „zuletzt online“ auszuschalten und aus der Bildschirmpräsenz des anderen keinen Gefühlszustand herauszulesen. Die Antwortzeit ist kein Beziehungsmaß.
 
 ## Wie kann das Umfeld helfen?
 
@@ -292,10 +304,6 @@ Das sind mögliche Formulierungen, keine Drehbücher.
 **Statt:** „Ich habe nur nachgesehen, wann du zuletzt erreichbar warst.“ **Versuch es so:** „Ich bin ein bisschen unruhig und möchte ein kurzes Zeichen, dass alles okay ist.“
 
 **Statt:** (Schweigen, dann eine spitze Bemerkung) **Versuch es so:** „Es ist gerade schwer. Es ist nicht deine Schuld, aber es wäre gut, wenn du zehn Minuten bei mir wärst.“
-
-**Statt:** „Du gehst sowieso.“ **Versuch es so:** „In mir ist eine Angst, dass das nicht hält. Ich möchte darüber sprechen, nicht anklagen.“
-
-**Statt:** (eine Probe, zum Beispiel so tun, als wäre es dir egal) **Versuch es so:** „Ich wünsche mir, dass du mehr auf mich achtest. Das bitte ich dich ausgesprochen.“
 
 ## Übungen
 

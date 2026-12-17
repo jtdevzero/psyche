@@ -81,11 +81,7 @@ Absorption is triggered by a clear and challenging task, quiet time, and trust t
 
 **Work.** The most direct area: it is determined by the nature of the tasks and the amount of undisturbed stretches.
 
-**Learning.** Longer study blocks help absorption, constant switching hinders it.
-
 **Health.** Skipping movement and meals, the series of "one more hour," is burdensome in the long run.
-
-**Money and everyday life.** A lack of full attention can cause mistakes in official matters, just as too deep an immersion can delay handling bills and deadlines.
 
 ## Strengths and blind spots
 
@@ -101,13 +97,11 @@ Absorption is triggered by a clear and challenging task, quiet time, and trust t
 
 **Flow.** Flow is the broader concept of optimal experience; the UWES's three absorption items are only a rough, work-bound approximation of it, so don't regard the score as a measure of flow.
 
-**Workaholism.** In the 7-month follow-up of Japanese employees by Shimazu and colleagues (2012), compulsive working and engagement predicted well-being differently. High absorption can therefore be healthy too, but if you can't stop, and it comes with anxiety, the picture is different.
+**Absorption, workaholism and burnout.** In a 7-month follow-up of Japanese employees, Shimazu and colleagues (2012) found that compulsive working and engagement predicted well-being differently. This does not yet mean that high absorption is healthy; it indicates that the two can be separated. With workaholism you cannot stop, and it comes with anxiety; burnout is characterised by exhaustion, cynicism and a reduced sense of efficacy, and energy does not return even after rest (see Personal burnout, cbi.P). Recovery, that is, genuinely switching off after work, helps absorption not turn into exhaustion.
 
-**Attention problems.** Difficulty switching and very deep immersion can occur alongside attention difficulties too, but the questionnaire can't decide this; if it has bothered you for a long time and in several areas, ask a professional.
+**Attention and neurodivergence.** Hyperfocus and difficulty switching can occur with ADHD or autism too, but this questionnaire cannot decide that and is not a diagnosis; if it has long disturbed you in several areas, ask a professional.
 
 **Avoidance.** If you sit with your work so that you don't have to deal with anything else, absorption can also be an escape.
-
-**Digital drift.** Time "flowing away" on a screen is not always the same as absorption; the difference is whether afterwards you feel refilled or empty.
 
 ## Low, medium and high score {d}
 

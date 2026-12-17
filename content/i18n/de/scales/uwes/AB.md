@@ -81,11 +81,7 @@ Die Absorption wird durch eine klare und herausfordernde Aufgabe, ruhige Zeit un
 
 **Arbeit.** Der unmittelbarste Bereich: Er wird durch die Art der Aufgaben und die Menge ungestörter Phasen bestimmt.
 
-**Lernen.** Längere Lernblöcke fördern die Absorption, ständiges Wechseln hemmt sie.
-
 **Gesundheit.** Das Auslassen von Bewegung und Essen, die Reihe von „noch eine Stunde", ist auf lange Sicht belastend.
-
-**Geld und Alltag.** Fehlende volle Aufmerksamkeit kann in behördlichen Angelegenheiten Fehler verursachen, wie auch zu tiefes Versinken die Erledigung von Rechnungen und Fristen verzögern kann.
 
 ## Stärken und blinde Flecken
 
@@ -101,13 +97,11 @@ Die Absorption wird durch eine klare und herausfordernde Aufgabe, ruhige Zeit un
 
 **Flow.** Flow ist der weitere Begriff des optimalen Erlebens; die drei Absorptions-Aussagen der UWES sind nur eine grobe, an die Arbeit gebundene Annäherung daran, betrachte den Wert daher nicht als Messung von Flow.
 
-**Arbeitssucht.** In der siebenmonatigen Verlaufsstudie von Shimazu und Kollegen (2012) mit japanischen Beschäftigten sagten zwanghaftes Arbeiten und Engagement das Wohlbefinden unterschiedlich voraus. Hohe Absorption kann also auch gesund sein, aber wenn du nicht aufhören kannst und es mit Angst einhergeht, ist das Bild ein anderes.
+**Vertiefung, Arbeitssucht und Burnout.** In einer 7-monatigen Nachbeobachtung japanischer Beschäftigter sagten zwanghaftes Arbeiten und Engagement das Wohlbefinden unterschiedlich voraus (Shimazu und Kollegen, 2012). Das heißt noch nicht, dass hohe Vertiefung gesund ist; es zeigt, dass sich beides trennen lässt. Bei Arbeitssucht kannst du nicht aufhören, und das geht mit Angst einher; für Burnout sind Erschöpfung, Zynismus und ein sinkendes Wirksamkeitsgefühl typisch, und die Energie kehrt auch nach Ruhe nicht zurück (siehe Persönliches Burnout, cbi.P). Erholung, also echtes Abschalten nach der Arbeit, hilft dabei, dass Vertiefung nicht zu Erschöpfung wird.
 
-**Aufmerksamkeitsstörung.** Schwieriges Umstellen und sehr tiefes Versinken können auch bei Aufmerksamkeitsschwierigkeiten vorkommen, aber das kann der Fragebogen nicht entscheiden; wenn es dich seit Langem und in mehreren Bereichen stört, frag eine Fachperson.
+**Aufmerksamkeit und Neurodivergenz.** Hyperfokus und schwieriges Umschalten kommen auch bei ADHS oder Autismus vor, aber das kann dieser Fragebogen nicht entscheiden, und er ist keine Diagnose; wenn es dich seit Langem und in mehreren Bereichen stört, frage eine Fachperson.
 
 **Vermeidung.** Wenn du bei der Arbeit sitzt, damit du dich mit nichts anderem befassen musst, kann die Absorption auch eine Flucht sein.
-
-**Digitale Ablenkung.** Das „Zerfließen" der Zeit am Bildschirm ist nicht immer dasselbe wie Absorption; der Unterschied ist, ob du dich danach aufgeladen oder leer fühlst.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
