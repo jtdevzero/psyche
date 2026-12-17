@@ -25,13 +25,15 @@ Die drei Bereiche (selten, mittel, häufig) sind eine willkürliche Einteilung d
 
 Der Kern des Modells ist, dass dieselbe Geste nicht allen gleich viel sagt. Wenn Worte dein Hauptkanal sind, bestärkt dich ausgesprochene Anerkennung, und ihr Fehlen kann einen sonst fürsorglichen Alltag leer machen. Nach dem Modell entsteht das Missverständnis dadurch, dass jeder in seiner eigenen Sprache zu lieben versucht.
 
-[kutatás] Chapmans wichtigste Behauptung wurde 2025 von Flicker und Sancier-Barbosa an einer Stichprobe von 696 Personen getestet, und sie bestätigte sich nicht: Wer mehr in der Hauptsprache seines Partners bekam, wurde dadurch nicht zufriedener. Nach Ansicht der Autoren zeigten Worte (und gemeinsame Zeit) noch besser an, wie geliebt sich jemand fühlt und wie zufrieden er ist.
+[kutatás] Chapmans wichtigste Behauptung wurde 2025 von Flicker und Sancier-Barbosa an einer Stichprobe von 696 Personen getestet, und in dieser Studie bestätigte sie sich nicht: Wer mehr in der Hauptsprache seines Partners bekam, wurde dadurch nicht zufriedener oder fühlte sich nicht geliebter. Worte der Anerkennung und gemeinsame Zeit sagten die wahrgenommene Liebe und die Beziehungszufriedenheit jedoch besser voraus als die Frage, ob jemand mehr in der Hauptsprache des Partners bekam.
 
-[magyarázat] Das beweist nicht, dass Worte allen wichtig sind, sondern dass die Behauptung „Jeder hat eine Hauptsprache, und nur in ihr zählt die Zuwendung“ sich nicht gehalten hat. Worte schienen in dieser Stichprobe ein allgemein nützlicher Kanal zu sein.
+[kutatás] Andere Studien ergeben ein gemischtes Bild. Mostova und Mitarbeitende (2022) fanden bei 100 heterosexuellen Paaren, dass diejenigen, die ihre Gefühle so ausdrückten, wie der Partner es wünschte, mit ihrer Beziehung und ihrem Sexleben zufriedener waren; ein Hinweis auf die Rolle der Empathie zeigte sich nur bei den Männern. Coy und Rodriguez (2023) fanden bei 84 Paaren, dass Menschen die bevorzugten Zeichen der Zuneigung ihres Partners oft falsch einschätzen und dass genauere Kenntnis mit größerer Zufriedenheit einherging. Das sind Zusammenhänge, kein Beleg dafür, dass die Übereinstimmung der „Sprache“ die Zufriedenheit verursacht.
+
+[magyarázat] Das beweist nicht, dass Worte für alle wichtig sind. Es zeigt, dass die Behauptung „jeder hat eine Hauptsprache, und nur darin zählt Fürsorge“ in einer Studie keine Bestätigung fand. Der gemeinsame Kern der Studien könnte eher sein, dass die Kenntnis der bevorzugten Zeichen des Partners und die Aufmerksamkeit dafür mehr zählen könnten als die „Hauptsprache“.
 
 [kutatás] Gable und Mitarbeitende filmten 79 miteinander gehende Paare, während sie einander von guten und schlechten Nachrichten erzählten. Zwei Monate später hingen die Reaktionen auf gute Nachrichten mit dem Zustand der Beziehung und mit Trennungen zusammen, und zwar stärker als die Reaktionen auf schlechte Nachrichten.
 
-[magyarázat] Anerkennung kann also mehr sein als ein nettes Extra: Wie dein Partner auf gute Nachrichten reagiert, kann einer der Indikatoren der Beziehung sein. Die Studie war klein und betraf junge Paare, deshalb verallgemeinere vorsichtig.
+[magyarázat] Die Reaktion des Partners auf gute Nachrichten kann ein Indikator der Beziehung sein. Das ist verwandt mit dem, was Worte der Anerkennung bedeuten, aber nicht identisch: Die Studie maß keine „Liebessprache“, sondern Reaktionen auf gute Nachrichten. Sie betraf kleine, junge Paare, verallgemeinere also vorsichtig.
 
 Der Unterschied zwischen einem „freundlichen Wort“ und einem „anerkennenden Satz“ ist die Konkretheit. „Du bist gut“ ist angenehm; „Dass du im Streit nicht laut geworden bist, habe ich gesehen und geschätzt“ kann eine größere Wirkung haben, weil man sieht, dass jemand aufgepasst hat.
 
@@ -111,7 +113,7 @@ Keiner der Bereiche ist „besser“. Es kommt darauf an, ob der Wert dem Gespr�
 
 ## Fallbeispiele
 
-Marcell, Ildikó und Gyula sind drei erfundene Menschen; sie dienen der Veranschaulichung.
+Marcell, Ildikó, Gyula und Anita sind erfundene Menschen; sie dienen der Veranschaulichung.
 
 ### Marcell, 31 Jahre, Kurier
 
@@ -155,7 +157,19 @@ Gyula bekommt einen Nachmittag pro Woche mit dem Enkel und spürt wieder, dass e
 
 [kérdés] Wer könnte dir sagen, dass du zählst, und wen würdest du darum bitten?
 
-**Was zeigen die drei Geschichten zusammen?** Bei Marcell musste der ausgesprochene Satz gefunden werden, bei Ildikó die Übersetzung zwischen zwei Sprachen, bei Gyula die Anerkennung einer Rolle. Gemeinsam ist, dass sich der Wunsch aussprechen ließ.
+### Anita, 29 Jahre, Projektmanagerin
+
+Bei der Arbeit bekommt Anita fast täglich Lob von ihrem Chef („du bist genial“, „ohne dich ginge es nicht“), fühlt sich aber immer leerer. Selten, aber doch hält derselbe Chef sie bis zum Abend fest, und seine Bitten sind schwer abzulehnen.
+
+[példa] Bei Anita zeigen Worte zwei Gesichter: Das Lob tut gut, ist aber nicht an konkrete Beobachtung gebunden, und fast immer folgt eine Bitte oder Erwartung. Die Worte dienen hier weniger der Bestätigung als der Verpflichtung.
+
+Eine Kollegin sagt ihr einmal: „Gestern habe ich klar gesehen, dass du den Anfang der Kundenpräsentation umgeschrieben hast, und dadurch wurde sie verständlich.“ Anita erinnert sich tagelang daran, an das Lob ihres Chefs kaum.
+
+Worauf achten? Der Unterschied zwischen Schmeichelei und Anerkennung liegt in Konkretheit, Gegenseitigkeit und darin, ob du nach dem Lob frei Nein sagen kannst.
+
+[kérdés] Auf wessen Worte hörst du gern, und wo spürst du hinter dem Wort einen Anspruch?
+
+**Was zeigen die vier Geschichten zusammen?** Bei Marcell musste der ausgesprochene Satz, bei Ildikó die Übersetzung zwischen zwei Sprachen, bei Gyula die Anerkennung einer Rolle, bei Anita der Unterschied zwischen echtem und schmeichelndem Wort gefunden werden. Gemeinsam ist, dass der Wunsch ausgesprochen werden konnte und dass das Wort die Freiheit des anderen achten musste.
 
 ## Kommunikationsbeispiele
 

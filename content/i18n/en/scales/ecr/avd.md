@@ -21,7 +21,7 @@ The eighteen items cover three areas: sharing inner feelings (for example "I pre
 
 For the scoring it is important to know that of the eighteen items twelve are reverse-keyed (the 4th, 8th, 16th, 18th, 20th, 22nd, 24th, 26th, 30th, 32nd, 34th, 36th), because they express comfort with closeness, while six are straightforward (the 2nd, 6th, 10th, 12th, 14th, 28th). If someone marked 7 on every item, their avoidance average would be 3.0, while their anxiety average would be 6.3, so a "yes to everything" response style resembles an anxious profile, not an avoidant one. This follows from the item structure by calculation; it is not a clinical observation.
 
-Some items, such as the 20th, 22nd and 36th, also touch on your partner's behaviour: they ask whether your partner understands your needs and helps when you turn to them. For this reason your avoidance score partly reflects the quality of your current or most recent relationship, not only your disposition. If you have no partner at the moment, you rely on your memory and your earlier relationships.
+Some items, such as the 22nd and 36th, also touch on your partner's behaviour: they ask whether it helps when you turn to your partner, and whether your partner understands you and your needs. For this reason your avoidance score partly reflects the quality of your current or most recent relationship, not only your disposition. If you have no partner at the moment, you rely on your memory and your earlier relationships.
 
 What the questionnaire offers here is recorded in the program's catalogue as a 36-item version with our own translation, which no one has compared with the original item by item; it also has no Hungarian reliability figure or norm table. It originally goes back to the 2000 work of Fraley, Waller and Brennan: according to the abstract of the paper, they examined the scoring of four widely used attachment questionnaires with item response theory, on the responses of 1085 people (Fraley, Waller and Brennan, 2000).
 
@@ -49,7 +49,9 @@ How your avoidance took shape cannot be read out of the items. All of the paths 
 
 [magyarázat] So read your own story with caution. If your avoidance is high, that does not prove your childhood was lacking, and a low score does not prove the opposite. The role of adult relationships is also significant: a secure partner or friend can change the situation lastingly, just as a hurtful relationship can.
 
-[kutatás] Fraley and Spieker analysed the Strange Situation behaviour of infants with a taxometric method (N = 1139) and found that the variation in attachment patterns is largely continuous, not categorical (Fraley and Spieker, 2003). This is a study of children, but it is consistent with the adult questionnaire also thinking in two scales, not in "types".
+[kutatás] Fraley and Spieker analysed the Strange Situation behaviour of infants with a taxometric method (N = 1139) and found that the distribution of attachment patterns is largely continuous, not categorical (Fraley and Spieker, 2003). This is a study of children, but it is consistent with the adult questionnaire also thinking in two scales, not in "types".
+
+[magyarázat] What may help in a more secure direction? Research is cautious here. Attachment style is more flexible at a younger age, but not fated in adulthood either, and according to long follow-up studies early experience does not determine adult outcomes (Fraley and Roisman, 2019). Mikulincer and Shaver (2012), summarising clinical work, see that strengthening security can help improvement. For you this means looking for and nurturing relationships where opening up predictably does not bring punishment, and small steps like those in the Practices. How much you can change, and how fast, is not predicted by an average.
 
 ## Unmet needs and inner conflict
 
@@ -123,7 +125,7 @@ Strength and blind spot grow from the same root: independence is valuable, but i
 
 The bands follow from the questionnaire's own range: five equal slices of the 1–7 scale (about 2.2; 3.4; 4.6; 5.8). These are convenience boundaries. For lack of a Hungarian comparison sample, it is also not possible to say where your average stands relative to other adults.
 
-**Low (below 3.4).** Opening up to the other person and leaning on them is generally comfortable. It is worth checking whether this is real, broad trust, or only your present relationship is especially understanding (the 20th, 22nd and 36th items also depend on your partner's behaviour).
+**Low (below 3.4).** Opening up to the other person and leaning on them is generally comfortable. It is worth checking whether this is real, broad trust, or only your present relationship is especially understanding (the 22nd and 36th items also depend on your partner's behaviour).
 
 **Medium (between 3.4 and 4.6).** Closeness sometimes feels good and sometimes oppressive, depending on who is there and what kind of day you have had. It is common for a new relationship or a turbulent week to pull temporarily toward distance.
 
@@ -135,7 +137,7 @@ The style name on the results page, however, switches at 3.5: an average of 3.6 
 
 ## Cases
 
-Gergő, Éva and Tamás are not real people. They show three different courses; your situation may be different.
+Gergő, Éva, Tamás and Lilla are not real people. They show four different courses; yours may be different.
 
 ### Gergő, 34, software developer
 
@@ -194,7 +196,19 @@ What can be seen? The withdrawal and the longing for closeness were both true at
 
 [kérdés] What is the step of closeness that you have found hardest to bear lately, and what would you like to say to the other person about it?
 
-**What do the three stories show together?** Gergő said out loud that he is present, Éva named a feeling, Tamás told his girlfriend about the withdrawal instead of disappearing. Each step is small, and none of them promised instant openness: the entry point was an honest signal, not a sudden change.
+### Lilla, 31, graphic designer
+
+Lilla has lived with her partner, Réka, for two years. When Réka talks at length about her day, Lilla hums in agreement but looks at her phone. With her best friend, Berni, she does not speak for months because "she can't help anyway", and the friendship has faded.
+
+[példa] In Lilla's case avoidance shows up not only in the relationship but in friendship too. The score may be the same, yet the dynamics of the two relationships differ: in friendship the distance grows unnoticed, through missed holidays and messages.
+
+Réka once says: "You don't always have to react. It is enough if I know you hear me." Lilla starts writing to Berni: "I miss you. I don't know what to say, but I wanted to let you know."
+
+What can be seen? The same pattern in two relationships, in different forms. The spoken "I don't know what to say" left the door open in both.
+
+[kérdés] In which relationship have you dropped the signal because of fear of closeness?
+
+**What do the four stories show together?** Gergő said out loud that he is present, Éva named a feeling, Tamás spoke about the withdrawal instead of disappearing, and Lilla gave a signal after a silence. All four steps are small, and none promised immediate openness: the entry point was an honest signal, not a sudden change.
 
 ## Communication examples
 

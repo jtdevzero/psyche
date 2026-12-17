@@ -208,6 +208,14 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - en/de fordítások: a szerkezet igazítva (264/264 fejezet), az új bekezdések gépi fordítással; az egyes bekezdéseken belüli kisebb magyar módosítások (nevek, finomított mondatok) az en/de szövegben még nem szerepelnek.
 - Mért: szint-minimum 264/264, közös szöveg az oldalon 7,7%, a fejezetek közös szöveg aránya mind 10% alatt.
 
+## 10.68 – Lektori javítások (13. csomag)
+
+- Kilenc fejezet átdolgozva a lektori jelentés alapján: `bas.total`, `ecr.avd`, `iief.OF`, `love.A`, `pedt.total`, `saq.AS`, `smi.vuln`, `via.forgiveness`, `ysq.fa`.
+- **Súlyos hiba:** `pedt.total`, Cooper-összefoglaló: a „lerövidítette a késleltetési időt” téves volt; a PubMed-absztrakt szerint a technikák két várólistás összehasonlításban 7–9 perccel megnövelték az ejakulációs késleltetési időt, kettőben nem volt különbség. Javítva.
+- Ellenőrzés az absztraktokkal (PubMed): 33 forrás kapott `claimCheck` bejegyzést; három új forrás (`serretti2009`, `snell1991`, `worthington2007`). Eltérés: `ecr.avd` 20. tétel nem partnerviselkedés (22. és 36. maradt), Fraley–Spieker a minták eloszlásáról szól.
+- Új szakaszok és esetek: `ecr.avd` (Lilla), `iief.OF` (Ákos), `love.A` (Anita), `pedt.total` (Kristóf), `smi.vuln` (Lilla), `saq.AS` esetei nemben felcserélve (Bence, Ibolya), önálló „Mikor érdemes segítséget kérni?” szakasz: `via.forgiveness`, `ysq.fa`; 116-123 és 112 a hiányzó helyeken.
+- Eredményoldal-címkék: a PEDT sávjai „Alacsony / Átmeneti / Magas pontszám” lettek (`content/funkcio.mjs`, en/de/hu `results.json`), a `ecr` stílusleírásokból a forrás nélküli százalékok törölve (`content/terkepek.mjs`). Pontozás nem változott.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

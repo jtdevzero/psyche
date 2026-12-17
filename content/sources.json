@@ -243,7 +243,7 @@
       "ref": "17059309",
       "year": 2006,
       "claimCheck": {
-        "on": "2026-12-16",
+        "on": "2026-12-17",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
       }
@@ -985,6 +985,11 @@
         "pmid": "22294997",
         "doi": "10.1016/j.wpsyc.2012.01.003",
         "journal": "World Psychiatry"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "zhang2022": {
@@ -4472,7 +4477,7 @@
       "ref": "20804242",
       "year": 2010,
       "claimCheck": {
-        "on": "2026-12-16",
+        "on": "2026-12-17",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
       }
@@ -4481,25 +4486,45 @@
       "label": "Wade és mtsai · Efficacy of psychotherapeutic interventions to promote forgiveness: a meta-analysis",
       "type": "Metaanalízis",
       "ref": "24364794",
-      "year": 2014
+      "year": 2014,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "rasmussen2019": {
       "label": "Rasmussen és mtsai · Meta-analytic connections between forgiveness and health: the moderating effects of forgiveness-related distinctions",
       "type": "Metaanalízis",
       "ref": "30632797",
-      "year": 2019
+      "year": 2019,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "davidson2015": {
       "label": "Davidson és mtsai · Relations Between Intimate Partner Violence and Forgiveness Among College Women",
       "type": "Empirikus vizsgálat (502 egyetemista nő)",
       "ref": "25392378",
-      "year": 2015
+      "year": 2015,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "gilbert2017": {
       "label": "Gilbert és Gordon · Predicting Forgiveness in Women Experiencing Intimate Partner Violence",
       "type": "Empirikus vizsgálat",
       "ref": "27106508",
-      "year": 2017
+      "year": 2017,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "davis2011": {
       "label": "Davis és mtsai · Relational humility: conceptualizing and measuring humility as a personality judgment",
@@ -4870,7 +4895,12 @@
       "label": "Pyke · Sexual Performance Anxiety",
       "type": "Áttekintés",
       "ref": "31447414",
-      "year": 2020
+      "year": 2020,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "nimbi2020": {
       "label": "Nimbi és mtsai · Male Sexual Desire: An Overview of Biological, Psychological, Sexual, Relational, and Cultural Factors Influencing Desire",
@@ -4882,7 +4912,12 @@
       "label": "Shindel és mtsai · Disorders of Ejaculation: An AUA/SMSNA Guideline",
       "type": "Klinikai irányelv (szisztematikus áttekintésre építve)",
       "ref": "34961344",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "rosen2002": {
       "label": "Rosen és mtsai · The International Index of Erectile Function (IIEF): a state-of-the-science review",
@@ -4966,7 +5001,12 @@
       "label": "Mallory · Dimensions of couples' sexual communication, relationship satisfaction, and sexual satisfaction: A meta-analysis",
       "type": "Metaanalízis (93 vizsgálat, 38 499 fő)",
       "ref": "34968095",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "stulhofer2010": {
       "label": "Štulhofer és mtsai · Development and bicultural validation of the new sexual satisfaction scale",
@@ -5032,31 +5072,56 @@
       "label": "Morokoff és mtsai · Sexual Assertiveness Scale (SAS) for women: development and validation",
       "type": "Mérőeszköz-fejlesztés (4 vizsgálat, 1613 nő)",
       "ref": "9325594",
-      "year": 1997
+      "year": 1997,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "lopezdejuanabad2022": {
       "label": "López de Juan Abad és Arcos-Romero · Substance Use in Sexual Relationships: Association with Sexual Assertiveness and Sexual Satisfaction",
       "type": "Keresztmetszeti vizsgálat (274 felnőtt)",
       "ref": "36294225",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "mostova2022": {
       "label": "Mostova és mtsai · I love the way you love me: Responding to partner's love language preferences boosts satisfaction in romantic heterosexual couples",
       "type": "Párokon végzett keresztmetszeti vizsgálat (100 pár)",
       "ref": "35731784",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "flicker2025": {
       "label": "Flicker és Sancier-Barbosa · Testing the predictions of Chapman's five love languages theory: Does speaking a partner's primary love language predict relationship quality",
       "type": "Empirikus vizsgálat (696 fő)",
       "ref": "39420529",
-      "year": 2025
+      "year": 2025,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "coy2023": {
       "label": "Coy és Rodriguez · Affection preference, enactment, and relationship satisfaction: A dyadic analysis of love languages",
       "type": "Párokon végzett kétszemélyes elemzés (84 pár)",
       "ref": "37431256",
-      "year": 2023
+      "year": 2023,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "chen2025": {
       "label": "Chen és mtsai · The impact of a love language game intervention on relationship satisfaction among Chinese couples in China and Malaysia: examining the role of individualism-collectivism",
@@ -5703,25 +5768,45 @@
       "label": "Tylka és Wood-Barcalow · The Body Appreciation Scale-2: item refinement and psychometric evaluation",
       "type": "Mérőeszköz-vizsgálat (820 nő, 767 férfi, 3 vizsgálat)",
       "ref": "25462882",
-      "year": 2015
+      "year": 2015,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "tylka2022": {
       "label": "Tylka és mtsai · Short forms of the Body Appreciation Scale-2 (BAS-2SF): Item selection and psychometric evaluation",
       "type": "Mérőeszköz-vizsgálat (5 vizsgálat, 3114 fő)",
       "ref": "35427857",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "swami2023": {
       "label": "Swami és mtsai · Body appreciation around the world: Measurement invariance of the Body Appreciation Scale-2 (BAS-2) across 65 nations, 40 languages, gender identities, and age",
       "type": "Keresztkulturális mérésinvariancia-vizsgálat",
       "ref": "37582318",
-      "year": 2023
+      "year": 2023,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "linardon2022": {
       "label": "Linardon és mtsai · Body appreciation and its psychological correlates: A systematic review and meta-analysis",
       "type": "Szisztematikus áttekintés és metaanalízis (240 közlemény)",
       "ref": "35878528",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "diener1985": {
       "label": "Diener és mtsai · The Satisfaction With Life Scale",
@@ -5796,19 +5881,34 @@
       "label": "Symonds és mtsai · Development and validation of a premature ejaculation diagnostic tool",
       "type": "Eszközfejlesztési és validációs vizsgálat (292+309+701 fő)",
       "ref": "17275165",
-      "year": 2007
+      "year": 2007,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "symonds2007b": {
       "label": "Symonds és mtsai · Further evidence of the reliability and validity of the premature ejaculation diagnostic tool",
       "type": "Validációs vizsgálat (102 fő)",
       "ref": "17568761",
-      "year": 2007
+      "year": 2007,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "serefoglu2009": {
       "label": "Serefoglu és mtsai · Turkish validation of the premature ejaculation diagnostic tool and its association with intravaginal ejaculatory latency time",
       "type": "Validációs vizsgálat (94+88 fő)",
       "ref": "19020523",
-      "year": 2009
+      "year": 2009,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "serefoglu2014": {
       "label": "Serefoglu és mtsai · An evidence-based unified definition of lifelong and acquired premature ejaculation: report of the second International Society for Sexual Medicine Ad Hoc Committee for the Definition of Premature Ejaculation",
@@ -5820,13 +5920,23 @@
       "label": "Rosen és Althof · Impact of premature ejaculation: the psychological, quality of life, and sexual relationship consequences",
       "type": "Áttekintés (11 megfigyeléses vizsgálat)",
       "ref": "18422496",
-      "year": 2008
+      "year": 2008,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "cooper2015": {
       "label": "Cooper és mtsai · Behavioral Therapies for Management of Premature Ejaculation: A Systematic Review",
       "type": "Szisztematikus áttekintés (10 RCT, 521 fő)",
       "ref": "26468381",
-      "year": 2015
+      "year": 2015,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "mark2014": {
       "label": "Mark és mtsai · A psychometric comparison of three scales and a single-item measure to assess sexual satisfaction",
@@ -5838,7 +5948,12 @@
       "label": "Vasconcelos és mtsai · Associations between sexual health and well-being: a systematic review",
       "type": "Szisztematikus áttekintés (63 vizsgálat)",
       "ref": "39611198",
-      "year": 2024
+      "year": 2024,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "carlson1993": {
       "label": "Carlson és mtsai · Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study",
@@ -5963,7 +6078,12 @@
       "label": "Zhang és mtsai · Female Sexual Assertiveness and Sexual Satisfaction Among Chinese Couples in Hong Kong: A Dyadic Approach",
       "type": "Párokon végzett vizsgálat (reprezentatív hongkongi minta)",
       "ref": "33528275",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "baer2006tp": {
       "label": "Baer és Oldham · The curvilinear relation between experienced creative time pressure and creativity: moderating effects of openness to experience and support for creativity",
@@ -6702,6 +6822,58 @@
       "claimCheck": {
         "on": "2026-12-17",
         "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
+    },
+    "serretti2009": {
+      "label": "Serretti és Chiesa · Treatment-emergent sexual dysfunction related to antidepressants: a meta-analysis",
+      "type": "Metaanalízis",
+      "ref": "19440080",
+      "year": 2009,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-17",
+        "pmid": "19440080",
+        "doi": "10.1097/JCP.0b013e3181a5233f",
+        "journal": "J Clin Psychopharmacol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
+    },
+    "snell1991": {
+      "label": "Snell és mtsai · Development of the Sexual Awareness Questionnaire: Components, reliability, and validity",
+      "type": "Mérőeszköz-fejlesztés",
+      "ref": "https://doi.org/10.1007/BF00850140",
+      "year": 1991,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-17",
+        "doi": "10.1007/BF00850140",
+        "journal": "Annals of Sex Research"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "Crossref-rekord",
+        "result": "alátámasztott"
+      }
+    },
+    "worthington2007": {
+      "label": "Worthington és mtsai · Forgiveness, Health, and Well-Being: A Review of Evidence for Emotional Versus Decisional Forgiveness, Dispositional Forgivingness, and Reduced Unforgiveness",
+      "type": "Áttekintés",
+      "ref": "https://doi.org/10.1007/s10865-007-9105-8",
+      "year": 2007,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-17",
+        "doi": "10.1007/s10865-007-9105-8",
+        "journal": "Journal of Behavioral Medicine"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "Crossref-rekord",
         "result": "alátámasztott"
       }
     }

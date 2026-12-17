@@ -21,6 +21,8 @@ The original instrument was developed by Symonds and colleagues: they started fr
 
 Three things are missing from a total score: the time (it does not reveal how many minutes are meant), the type (lifelong or appearing later), and the cause (bodily, mental or relational). It does not replace a medical or sex-therapy conversation. The Hungarian text is our own translation; I found no Hungarian validation, and we have not compared it item by item with the English original. The questionnaire refers to being together with a partner, not to masturbation.
 
+The PEDT and the ejaculatory latency time (IELT, the time from penetration to ejaculation) are two different things. The questionnaire does not ask for minutes, but professional definitions do name numbers: according to the international committee, about one minute is typical for the lifelong form and roughly three minutes or less for the later-acquired one (ISSM, 2014). In the validation of the Turkish translation, the PEDT and the time measured by stopwatch or estimate showed a moderate association (rho = 0.44, in 35 men), so the score does not replace timing, nor does timing replace the score (Serefoglu et al., 2009). It is also not certain that minutes matter to you: lack of control and psychological burden figure in the definitions just as much.
+
 ## How it works {d}
 
 [modell] The sexual response is the cooperation of two systems: one accelerates, the other brakes. Tension, monitoring and performance-directed thoughts often disturb the working of the brake. Someone who racks their brain over "how do I hold out now" pays less attention to bodily signals, right before the next step, and perceives the approach of ejaculation late.
@@ -39,9 +41,11 @@ What lies behind it for you is not revealed by five questions. Several threads c
 
 [modell] The first is bodily: the sensitivity of the nervous system, hormonal or thyroid disease, prostate inflammation, or the effect of certain medications and substances. A doctor can ask about these. The second is learning: for someone who learned to experience sexual arousal young, quickly, in secret, fearfully, the body may have become used to such a pace. The third is mental: performance anxiety, stress, low mood, tension in the relationship. The fourth is relational: unspoken expectations, the lack of conversation, the partner's reaction.
 
-[kutatás] In the ten controlled studies reviewed by Cooper and colleagues (521 participants), some of the behavioral techniques (stop-start, squeeze, sensate focus, pelvic floor muscle exercise) did indeed lengthen the delay time compared with the waiting list, but the quality of the evidence was uncertain, and the psychotherapeutic approach was examined by only a single study.
+[kutatás] Cooper and colleagues reviewed ten randomised trials (521 participants). Of the four waiting-list comparisons, in two the behavioural techniques (squeeze, stop-start, sensate focus) increased the ejaculatory latency by 7–9 minutes; in the other two (web-based sensate focus, a stimulation device) there was no difference after treatment. Overall the evidence was limited, the risk of bias unclear, and only a single trial included a psychotherapeutic approach.
 
 [magyarázat] Behavioral exercises can therefore help, and the effect varies. It is not certain that the difficulty is "in your head", and not certain that it is exclusively bodily either. A lasting or new complaint deserves a medical work-up and a professional conversation.
+
+There are also medical options. According to the AUA/SMSNA guideline, psychological, behavioural and drug approaches all come into question, but in the United States no drug is approved for premature ejaculation and their use is off-label (Shindel et al., 2022). According to Cooper and colleagues, a behavioural technique together with a drug may give a better result than the drug alone, but this was a small difference of half a minute to a minute. What may come into question for you is worth discussing with a doctor or sex therapist, as your own decision, knowing the side effects.
 
 ## Unmet needs and inner conflict
 
@@ -121,7 +125,7 @@ Alongside the total score it is worth looking at the individual items: behind tw
 
 ## Cases
 
-Dávid, Tamás and Bálint are fictional characters, with no real person behind them. Their situations differ, and your path may be different.
+Dávid, Tamás, Bálint and Kristóf are fictional characters, with no real person behind them. Their situations differ; your path may be different.
 
 ### Dávid, 27, IT specialist
 
@@ -177,7 +181,25 @@ What do we see here? Attention shifted from the other to his own perception, and
 
 [kérdés] What would you feel if, for once, you did not have to measure whether the other is satisfied?
 
-**Summary.** Dávid brought it up, Tamás had it examined, Bálint took the pressure of the exam off himself: three separate doors to the same goal, that the topic should not remain a secret.
+### Kristóf, 29, graphic designer
+
+Kristóf lives with his male partner, Máté. His PEDT score is high, but in his view the problem is not time but that the encounters "always revolve around the climax". Máté says it does not bother him, but Kristóf does not believe it.
+
+[példa] In Kristóf's case the partner- and penetration-oriented language of the scale does not match his experience exactly, yet the tension is real. The partner's perspective is key here: the sentence "it is not the time that matters" needs unpacking.
+
+One evening Máté puts it this way:
+
+> "What I enjoy is being next to you. When it ends doesn't interest me."
+> "I still keep counting."
+> "Then let's count together what feels good, not the time."
+
+They make a list of what both of them like. Kristóf says that after the list he thought less about the clock.
+
+What do we see here? Reassuring the partner is not always enough: his own yardstick, questions about the whole encounter instead of "time", can help.
+
+[kérdés] If your partner said that time does not matter, what would that change in your attention?
+
+**Summary.** Dávid brought it up, Tamás had it examined, Bálint put down the pressure of an exam, and Kristóf reframed the yardstick together with his partner: four different doors to the same goal, that the topic should not remain a secret.
 
 ## Communication examples
 
@@ -231,5 +253,7 @@ If the difficulty has lasted for months, began suddenly, comes with pain, bleedi
 ## Literature and limits {d}
 
 [kutatás] Sources: the development and validation of the instrument (Symonds 2007, 2007b; Serefoglu 2009), the definition (Serefoglu 2014), the consequences (Rosen and Althof 2008), a review of treatment options (Cooper 2015), the link between sexual and general well-being (Vasconcelos 2024). All are group-level.
+
+Much of the research deals with the PEDT and premature ejaculation. On the link between sexual health and well-being, a review of 63 studies (Vasconcelos et al., 2024) found that in almost all studies there was a strong association between positive sexual health indicators and lower depression and anxiety, higher quality of life and life satisfaction, in same-sex and mixed-sex couples alike. This is an association, not a cause.
 
 Some of the cited works were done on clinical or self-selected volunteer samples, mostly with heterosexual participants living in male–female relationships, so the results are not necessarily valid for you. According to Cooper and colleagues, the evidence for behavioral methods is of uncertain quality. The PEDT was originally made for selection into clinical studies, not for individual self-knowledge. The text here is a local translation; I found no Hungarian validation, and the scoring bands come from the developers' sample. No professional has reviewed it, and the result is not a diagnosis and not a verdict.

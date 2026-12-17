@@ -33,6 +33,10 @@ The loop goes like this: a desire or need appears, a thought appears ("I shouldn
 
 [kutatás] Mallory's 2022 meta-analysis pooled data from 38,499 people across 93 studies and found a positive association between sexual communication and relationship satisfaction (r = 0.37) and sexual satisfaction (r = 0.43); the quality of communication was more strongly related to satisfaction than its frequency.
 
+Mallory's meta-analysis also says something about the cultural background: in more individualistic cultures the link between sexual communication and sexual satisfaction was stronger, in those with more gender inequality it was weaker (Mallory, 2022).
+
+[kutatás] In 2022, López de Juan Abad and Arcos-Romero found in 274 adults who had sex while using substances that assertiveness was associated with sexual satisfaction, and that patterns differed by gender and sexual orientation.
+
 [magyarázat] These are group-level correlations. They do not tell you that communication causes satisfaction, and they do not concern the SAQ. If your score is low, that does not mean you are dissatisfied, and if it is high, it does not guarantee that you are satisfied.
 
 ## Where it can come from {d}
@@ -41,11 +45,11 @@ The scale does not reveal where your own habit comes from; the paths below are o
 
 [modell] One is the pattern: if desire and sexuality were barely talked about at home, or if asking for something drew an unpleasant reaction, a person may have learned that speaking up is risky. Another is relationship experience: after a previous partner's mockery, rejection or pressure, a person becomes more cautious.
 
-[magyarázat] The third is outlook: someone who grew up with the idea that the other person's pleasure comes first can more easily become accommodating. The fourth is the situation: excessive alcohol, tiredness, a new partner or a power imbalance can reduce the chance of asking.
+[modell] The third is outlook: someone who grew up with the idea that the other's pleasure comes first more easily becomes accommodating. The fourth is the situation: heavy alcohol, tiredness, a new partner or a power imbalance can reduce the chance of asking. The fifth is cultural expectation: in many places it is "proper" differently for a woman to ask than for a man ("women don't ask", "men must always want"), and this can burden speaking up in both directions. This is not a statement about you but a possible layer coming from the environment.
 
-[kutatás] According to the summary of the same study, a history of sexual victimization was also linked to assertiveness. This does not mean that your score is the result of any earlier experience.
+[kutatás] According to the summary by Morokoff and colleagues (1997), a history of sexual victimisation in adolescence or adulthood was also associated with assertiveness. This does not mean that your score is the result of any earlier experience.
 
-[kutatás] In 2022, Zhang and colleagues found among couples in Hong Kong that women's sexual initiation was positively related to both their own and their partner's sexual satisfaction, while refusal was related to neither partner's. López de Juan Abad and Arcos-Romero, in 2022, found a link between assertiveness and sexual satisfaction among 274 adults who had sexual relationships while using substances.
+[kutatás] In 2022, Zhang and colleagues found in a representative sample of Chinese couples from Hong Kong that women's sexual initiation was positively associated with both their own and their partner's sexual satisfaction, and refusal was not associated with either.
 
 ## Unmet needs and inner conflict
 
@@ -55,7 +59,7 @@ The inner conflict: you would like the other person to know what you want, but y
 
 ## How the voice sounds in the body and in language
 
-The silent voice is cautious: "when the chance comes", "I don't want to ruin it". A request that is spoken is short, concrete and comes from your own point of view ("I would like..."). In the body, a calm voice, an upright posture and slow breathing signal confidence; anxiety shows as trailing off, rushing and turning away.
+[modell] The silent voice is cautious: "when the chance comes", "I don't want to ruin it". A request that is spoken is short, concrete and comes from your own point of view ("I would like..."). In the body, a calm voice, an upright posture and slow breathing may signal confidence; anxiety may show as trailing off, rushing or turning away. These are not reliable signs.
 
 Notice when your throat tightens before you say something: that is the point where a slow breath fits in.
 
@@ -97,6 +101,8 @@ In the maintaining loops, silence leads to more silence: the longer the request 
 **Firmness and aggressiveness.** Firmness is saying your own need while keeping the other person's dignity; aggressiveness does not care about that.
 
 **Assertiveness and consent.** Consent and the right to refuse are independent of this: at any score, the other person's no must be accepted, and so must yours.
+
+**Consent and coercion.** Consent is a free, informed yes that can be withdrawn at any time. Signs that this is not met: you fear the consequences of a no (anger, threats, silence), you "give in" after long persuasion, you continue despite pain or a bad feeling, or the other does not accept a no. Then it is not your assertiveness that is the question. If this sounds familiar, talk to a trusted person or a professional; in immediate danger call 112, for emotional support 116-123.
 
 **Assertiveness and awareness.** To say what you want, you need to know it; the SC subscale measures that.
 

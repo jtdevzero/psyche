@@ -99,6 +99,8 @@ You may feel worse in your body in a swimsuit, in a photo, at a medical examinat
 
 **Body image disturbance.** The score is not diagnostic; in lasting suffering a professional can help.
 
+**Weight stigma, illness, disability.** [magyarázat] Appreciation is not a "beauty experience", and it does not mean that you like how you look. Someone who meets stigmatising comments, inaccessible spaces or medical language that presents the body as faulty every day answers the ten statements not only from their inner relationship but also from what their surroundings give them. With a chronic illness or a disability, appreciation often means respecting what your body can bear and claiming what it needs, instead of hunting for flaws. The diversity of bodies is not an exception on the scale; the scale just does not show this variety.
+
 ## Low, medium and high score {d}
 
 I drew three bands around the averages of three and four; these are this page's solutions, not from a study.
