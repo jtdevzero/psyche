@@ -21,6 +21,8 @@ Die drei Aussagen vermischen zweierlei: einen zurückhaltenden Stil (ich bin vor
 
 Diese kurze Liste ist nicht mit dem offiziellen Fragebogen des VIA-Instituts identisch. Von einer Überprüfung der ungarischen Übersetzung weiß ich nichts, und die Bereichsgrenzen hat die Oberfläche festgelegt.
 
+[modell] Praktische Bedeutung: Wenn die Summe hoch ist, du aber keine Angst spürst, können die drei Items auf verschiedene Weise hoch sein. Schau, bei welchem Item du am höchsten warst. Ist es „Ich bin vorsichtig“, kann ein zurückhaltender Stil dahinterstehen; sind es das Vermeiden von Reue oder das Durchdenken der Folgen, geht es eher um vorausschauende Gewohnheiten. Mit ein, zwei Fragen kannst du das prüfen: Kannst du auch entscheiden, wenn du dir nicht sicher sein kannst, und ist das Warten unangenehm?
+
 Sie zeigt nicht, wie groß die Entscheidungsangst ist, ob dahinter Aufschieben oder Abwägen steht und auch nicht, ob dich dein Umfeld für vorsichtig hält. Das tatsächliche Risikoverhalten misst sie ebenfalls nicht.
 
 ## Wie sie wirkt {d}
@@ -86,7 +88,11 @@ Aufrechterhaltender Kreislauf: Das Aufschieben bringt vorübergehende Erleichter
 
 ## Abgrenzung
 
-**Vorsicht und Angst.** Angst überschätzt die Gefahr und ist unangenehm; Vorsicht wägt ruhiger ab. Wenn das Nachdenken nicht zu einer Entscheidung führt, sondern im Kreis geht, kann das eher ein ängstliches Muster sein.
+[modell] **Vorsicht und Angst.** Angst überschätzt die Gefahr und ist unangenehm; Vorsicht wägt ruhiger ab. Wenn das Nachdenken nicht zu einer Entscheidung führt, sondern im Kreis geht, kann das eher ein ängstliches Muster sein.
+
+[kutatás] **Entscheidungsstile: Maximierer und Genügsame.** In sieben Stichproben fanden Schwartz und Kollegen (2002) negative Zusammenhänge zwischen dem Streben zu maximieren und Glück, Optimismus, Selbstwert und Lebenszufriedenheit sowie positive mit Depression, Perfektionismus und Bedauern; Maximierer waren mit ihren Konsumentscheidungen weniger zufrieden.
+
+[magyarázat] Ein Maximierer sucht das Beste, ein Genügsamer wählt das „Gut genug“. Das ist nicht dasselbe wie Vorsicht, kann aber ein Weg desjenigen sein, der lange abwägt. Eine „gut genug“-Entscheidung ist kein Fehler, wenn der Einsatz umkehrbar ist oder weitere Informationen sie kaum verbessern würden: Dann helfen eine Frist und gewählte Kriterien, sie abzuschließen.
 
 **Vorsicht und Aufschieben.** Wer aufschiebt, weiß, was zu tun ist, tut es aber nicht. Der vorsichtige Mensch wägt noch ab.
 
@@ -195,6 +201,10 @@ Notiere deine bereuten Sätze und Schritte und was davor war: Müdigkeit, Wut, E
 Tu einmal pro Woche etwas Kleines, Umkehrbares, das du bisher aufgeschoben hast.
 
 *Achte darauf:* Wähl nur einen Schritt, der keinen bleibenden Preis hat.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn Unentschlossenheit seit Wochen oder Monaten deine Arbeit, deine Beziehungen oder gesundheitliche Schritte behindert, wenn du aus Angst vor Bedauern immer wieder dasselbe nachprüfst oder neu durchdenkst oder wenn deine Vorsicht plötzlich stärker geworden ist, sprich mit deinem Hausarzt, einer klinischen Psychologin oder einem Psychotherapeuten. Das ist keine Diagnose, und der Wert deutet nicht darauf hin; Hilfe zu suchen ist ein Gespräch. Wenn auch gedrückte Stimmung, Hoffnungslosigkeit oder Gedanken an Selbstverletzung da sind, ruf den Lelki Elsősegély Telefonszolgálat (Telefonseelsorge) unter 116-123 an, bei unmittelbarer Gefahr 112.
 
 ## Literatur und Grenzen {d}
 

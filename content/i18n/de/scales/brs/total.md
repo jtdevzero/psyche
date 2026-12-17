@@ -25,6 +25,8 @@ Die Skala zeigt nicht, auf welche Ressourcen du dich stützt und wie schwer das 
 
 Die BRS verwendet das engste Verständnis von Resilienz: die Rückkehr nach Stress. Das ist etwas anderes als das, was Bonanno (2004) beschreibt: Bei ihm ist Resilienz nicht die Erholung, sondern das Aufrechterhalten stabilen Funktionierens während eines belastenden Ereignisses, ein eigener Verlauf, getrennt von der langsamen Genesung.
 
+[modell] Verläufe nach einem Verlust werden oft mit vier anschaulichen Mustern beschrieben (die BRS berührt davon nur das Tempo der Rückkehr). Im *resilienten* Verlauf wird das Funktionieren kaum gestört. Im *sich erholenden* Verlauf verschlechtert sich das Funktionieren eine Zeit lang und kehrt dann allmählich zurück. Im *chronischen* Verlauf bleibt die Belastung monate- oder jahrelang bestehen. Im *verzögerten* Verlauf zeigt sich die Belastung erst später. Das ist ein anschauliches Modell, keine Einordnung: Dein eigener Weg kann aus mehreren Mustern bestehen. Der Abstract von Bonannos Übersicht von 2004 hält fest, dass Resilienz ein von der Erholung getrennter Verlauf ist und auf mehreren Wegen entstehen kann; die genaue Beschreibung der vier Muster steht im Volltext des Artikels, der Abstract bestätigt sie hier nicht.
+
 [kutatás] Nach Bonannos Übersicht ist Resilienz nach Verlust oder möglichem Trauma häufiger, als die Fachliteratur lange annahm, und sie kann auf mehreren, manchmal unerwarteten Wegen entstehen. Aburn und Kolleginnen und Kollegen (2016) stellten auf der Grundlage einer Übersicht über hundert empirische Artikel fest, dass es für den Begriff der Resilienz keine allgemein akzeptierte Definition gibt.
 
 [magyarázat] Deshalb zeigt die BRS nur, wie du dein eigenes Wiederaufrappeln siehst.
@@ -49,7 +51,7 @@ Warum du schneller oder langsamer wieder auf die Beine kommst, geht aus den sech
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter dem Wiederaufrappeln stehen die Bedürfnisse nach Sicherheit und Verbundenheit. Wer sich langsam erholt, dem fehlen oft Ruhe, Unterstützung oder die Erlaubnis, sich schlecht zu fühlen. Wem das Wiederaufrappeln sehr schnell gelingt, dem fehlt manchmal die Anerkennung dafür, dass es dabei auch schwer war. Der innere Konflikt lautet bei einem niedrigen Wert: „Mir dürfte es noch nicht immer so schlecht gehen“, bei einem hohen: „Ich will keine Zeit mit Trauern verlieren.“
+[modell] Hinter dem Wiederaufrappeln stehen die Bedürfnisse nach Sicherheit und Verbundenheit. Wer sich langsam erholt, dem fehlen oft Ruhe, Unterstützung oder die Erlaubnis, sich schlecht zu fühlen. Wem das Wiederaufrappeln sehr schnell gelingt, dem fehlt manchmal die Anerkennung dafür, dass es dabei auch schwer war. Der innere Konflikt lautet bei einem niedrigen Wert: „Mir dürfte es noch nicht immer so schlecht gehen“, bei einem hohen: „Ich will keine Zeit mit Trauern verlieren.“
 
 ## Typische automatische Gedanken
 
@@ -102,6 +104,8 @@ Der Inhalt der Skala wird aktiviert, wenn ein unerwarteter Verlust, ein Misserfo
 **Emotionale Abgestumpftheit.** Wenn es dir schnell „gut geht“, du aber nichts fühlst, ist das nicht dasselbe wie Wiederaufrappeln.
 
 **Optimismus und Selbstwirksamkeit.** Kunzler und Kolleginnen und Kollegen (2018) fanden an einer deutschen Bevölkerungsstichprobe (n = 1128), dass höherer wahrgenommener Stress sowie geringerer Optimismus und geringere Selbstwirksamkeit einen niedrigeren BRS-Wert vorhersagten. Die BRS misst das Wiederaufrappeln, nicht diese Ressourcen.
+
+**Trauer und Resilienz.** Nach einem Verlust ist das schnelle Wiederaufstehen weder ein Fehler noch eine Tugend, und Trauer ist kein Wettbewerb. Manche Menschen kehren rasch zu ihrem gewohnten Funktionieren zurück, und das kann gesund sein (nach Bonanno 2004 ist solche Widerstandsfähigkeit nach einem Verlust häufiger als früher angenommen). Bei anderen kommt der Schmerz später, unerwartet hervor, wie Zoltáns Fall zeigt. Die BRS misst das Tempo der Rückkehr, nicht die Tiefe oder das Fehlen von Trauer. Wenn es Wochen oder Monate nach einem Verlust unmöglich ist, zu arbeiten, zu schlafen oder zu essen, oder wenn die Trauer erdrückend wird, such dir professionelle Hilfe.
 
 **Neurotizismus.** Die Dimension emotionale Labilität der Big Five (bf.N) kann sich teilweise mit der BRS überschneiden, stellt aber eine andere Frage.
 

@@ -19,6 +19,8 @@ All nine items are about the same thing: I procrastinate, and for longer than is
 
 The IPS is associated with Piers Steel. Svartdal and Steel compared five procrastination scales in a global sample of 4,169 people, and found that the IPS and its shorter, five-item version measure well and capture the most important feature, irrational delay. Shaw and Zhang found it unidimensional with Rasch analysis in data from American university students; Guilera and colleagues examined the Spanish version in 365 adults, and also found one dimension, satisfactory internal reliability and stability over time. I did not find a validation for the Hungarian version; the site uses a local translation.
 
+[modell] "Irrational" here does not mean that you are an unreasonable person. Conscious postponing is the result of weighing up: you know what you gain and lose by it and judge it worthwhile (for example you do the more important task first and leave the smaller one for the end of the week). With irrational delay the postponing is worse for you than the other path, and you do it anyway. A short example: if on the afternoon before an exam you choose washing dishes because your head is full, that can still be a conscious decision. If you have done the same every evening for a week, and every evening you go to bed thinking it was not a good idea, that is the pattern of irrational delay.
+
 The scale does not show why you procrastinate (fear, boredom, perfectionism, tiredness), on which task, or how consequential it is. It does not measure time management skill, attention difficulties or depression. It is not a diagnostic tool.
 
 ## How it works {d}
@@ -36,6 +38,8 @@ The total does not show what stands behind your procrastination; there may be ma
 [modell] The unpleasantness of the task (boring, hard, may bring failure) is one. Another is that the deadline is distant and the reward is late. The third is lower confidence about the task. The fourth is a rushed, impulsive way of functioning, in which the immediately pleasant thing overrides the long-term goal. The fifth is your present load: with exhaustion or low mood, it is harder to start.
 
 [kutatás] According to Steel's results, alongside conscientiousness the characteristics of the task are also strong predictors; he explains his results with temporal motivation theory, which combines expectancy and delay theories.
+
+[modell] Temporal motivation theory in words: your drive for a task is greater the more certain you feel that you will succeed (expectancy), the more important or rewarding you consider it (value), and the closer the reward is. The further away the deadline (delay), and the more easily you are distracted (impulsiveness), the weaker the current pull. Example: handing in an assignment in three weeks is distant and uncertain, while a notification on your phone is immediate. While the deadline is far away, the immediate thing "wins"; as it approaches, the pull of the task rises steeply, which is why it seems to work "only under pressure". This is the theory's explanation, not a description of your life.
 
 [magyarázat] What stands behind your procrastination, the score does not show. No conclusions about childhood patterns or specific events can be drawn from it.
 
@@ -90,7 +94,11 @@ Procrastination most often appears with boring tasks, tasks with an uncertain ou
 
 **Procrastination and mood.** Low mood or exhaustion also makes it hard to begin; this may be a medical or psychological question.
 
-**Procrastination and chronotype.** A task placed in the wrong part of the day starts harder, which is not the same thing (see meq.total).
+**Procrastination, attention difficulties (ADHD) and depression.** Procrastination is not a diagnosis, and the IPS score cannot tell what lies behind it.
+
+[modell] Difficulties with attention and executive functions (for example stalling in starting, planning and sense of time) and depression can also come with a pattern similar to procrastination: with persistent low mood, loss of interest, or changes in sleep or appetite, the piling up of tasks is not simply a matter of time management. It is worth turning to a professional (family doctor, psychiatrist, clinical psychologist) if the difficulty has been present since childhood and spans several areas of life, if it comes with low mood, exhaustion or loss of interest, or if it endangers your everyday functioning. If you have thoughts of harming yourself, call 116-123, and in immediate danger 112.
+
+[modell] **Procrastination and chronotype.** A task placed in the wrong part of the day starts harder, which is not the same thing (see meq.total).
 
 ## Low, medium and high scores {d}
 

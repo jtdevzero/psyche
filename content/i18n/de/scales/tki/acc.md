@@ -37,13 +37,17 @@ Der Ablauf im Alltag: Spannung entsteht, deine Aufmerksamkeit springt zu Gesicht
 
 ## Woher es kommen kann {d}
 
-Es gibt keine einzige Entstehungsgeschichte, und der Fragebogen sagt nicht, welche dir nahe ist. [modell] Ein möglicher Weg ist die gelernte Sicherheit: Wenn Streit zu Hause mit Zorn, eisigem Schweigen oder Verstummen endete, kann das Nachgeben Schutz geboten haben. Ein anderer ist die Rolle: Wenn du früh das Etikett des „Verständnisvollen“, des „pflegeleichten Kindes“ oder des „Vermittlers“ bekommen hast, kann das Nachgeben zu einem Teil deiner Identität geworden sein.
+Es gibt keine einzige Entstehungsgeschichte, und der Fragebogen sagt nicht, welche dir nahe ist.
 
-[magyarázat] Eine dritte Möglichkeit ist die Situation selbst: ein neuer Arbeitsplatz, Hierarchie, finanzielle Abhängigkeit, ein sprachliches oder kulturelles Umfeld, in dem der Preis des Widerspruchs tatsächlich hoch ist. Dann ist das Nachgeben kein Zeichen deiner Persönlichkeit, sondern vernünftiges Risikomanagement. Eine vierte ist das Temperament: Ein sensiblerer Mensch spürt die Spannung anderer früher und will sie früher dämpfen.
+[modell] Ein möglicher Weg ist die gelernte Sicherheit: Wenn Streit zu Hause mit Zorn, eisigem Schweigen oder Verstummen endete, kann das Nachgeben Schutz geboten haben. Ein anderer ist die Rolle: Wenn du früh das Etikett des „Verständnisvollen“, des „pflegeleichten Kindes“ oder des „Vermittlers“ bekommen hast, kann das Nachgeben zu einem Teil deiner Identität geworden sein.
+
+[modell] Eine dritte Möglichkeit ist die Situation selbst: ein neuer Arbeitsplatz, Hierarchie, finanzielle Abhängigkeit, ein sprachliches oder kulturelles Umfeld, in dem der Preis des Widerspruchs tatsächlich hoch ist. Dann ist das Nachgeben kein Zeichen deiner Persönlichkeit, sondern vernünftiges Risikomanagement. Eine vierte ist das Temperament: Ein sensiblerer Mensch spürt die Spannung anderer früher und will sie früher dämpfen.
 
 [kutatás] Die „Silencing the Self“-Theorie handelt von Meinungen und Bedürfnissen, die jemand zurückhält, um die Beziehung zu bewahren. Nach dem Überblick von Emran und Kollegen (2020) wurde sie unter anderem im Zusammenhang mit Depression und Essstörung erforscht.
 
 [magyarázat] Der Überblick gibt einen theoretischen Rahmen, trifft keine ursächliche Aussage, und nach Ansicht der Autoren hat das Thema wenig Aufmerksamkeit erhalten.
+
+[modell] Unter ungarischen Verhältnissen können auch Hierarchie, Respekt vor Autorität und Rollen eine Rolle spielen: In einem autoritäreren Arbeitsumfeld oder einer engen Mehrgenerationenfamilie kann der Preis des Widerspruchs höher erscheinen, daher kann Nachgeben dort auch vernünftiges Risikomanagement sein. Das ist eine Annahme, kein in einer ungarischen Stichprobe gemessenes Ergebnis; dein Wert verweist auf kein bestimmtes Umfeld.
 
 [kutatás] Der dreizehn Items umfassende chinesische Fragebogen von Kuang und Kollegen (2203 Studierende) ordnete das Gefallenwollen in vier Profile von leicht bis schwer, und die höheren Stufen zeigten schwächeres Wohlbefinden (Kuang und Kollegen, 2025).
 
@@ -78,6 +82,8 @@ Er tritt vor allem dort ein, wo die emotionale Stimme des anderen steigt, wo es 
 
 **Nachgeben und Vermeiden.** Wer vermeidet, steigt aus der Situation aus, wer nachgibt, bleibt darin und tritt selbst zurück. Das Kapitel [tki.avoid](tki.avoid) beschreibt Ersteres. **Nachgeben und Kompromiss.** Beim Kompromiss geben beide Seiten nach, hier nur eine. **Nachgeben und Selbstlosigkeit.** Geben aus Selbstlosigkeit ist eine freie Entscheidung, Nachgeben ist manchmal Zwang. **Nachgeben und Unterwerfung.** Das Schema [ysq.ss](ysq.ss) ist eine dauerhafte Überzeugung, dieser Modus ist die Reaktion auf eine bestimmte Situation.
 
+[modell] **Hohes Nachgeben und hohes Vermeiden zusammen.** Wenn dieses Kapitel und der Wert von [tki.avoid](tki.avoid) beide hoch sind, kann sich ein Muster „Frieden um jeden Preis“ abzeichnen: Entweder gibst du nach oder du ziehst dich zurück, aber dein eigenes Anliegen kommt in der Situation selten vor. Geringe Durchsetzung ist dann der gemeinsame Nenner (auch die Werte von [tki.assert](tki.assert) und [tki.comp](tki.comp) sind meist niedriger). Lies das Profil so: Die Frage ist nicht das Fehlen von Konflikten, sondern wo deine Stimme zu hören ist. Ein Versuch: Schau, in welchen Situationen du nachgibst (dort gibt es eine Beziehung, die du schützt) und in welchen du dich zurückziehst (dort ist die Spannung schwer zu ertragen). Das ist keine Diagnose und kein fester Wesenszug; es kann von der Situation abhängen.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Trennwerte 2,5 und 3,5 sind eine eigene Festlegung dieser Seite und stützen sich nicht auf einen Schwellenwert aus der Literatur.
@@ -102,6 +108,8 @@ Bei Elternabenden widerspricht Réka nie, obwohl sie die neue Essensregel für s
 
 [példa] Einen Monat später schreibt Réka ihren eigenen Vorschlag vorher in zwei Sätzen auf und bittet nur um eines: dass man ihr zuhört. Sie gewinnt nicht alles, aber zum ersten Mal übernimmt sie die Frage.
 
+[kérdés] Wann hast du zuletzt etwas verschwiegen, weil du keinen Streit wolltest?
+
 ### Tamás, 52, Kfz-Mechaniker im Familienbetrieb
 
 Tamás billigt alle Ideen seines Sohnes, weil er fürchtet, dass der Sohn die Werkstatt verlässt. In einem September schnellt die Investition in die Höhe.
@@ -111,6 +119,8 @@ Tamás billigt alle Ideen seines Sohnes, weil er fürchtet, dass der Sohn die We
 > „Mir wäre ein Nein lieber gewesen als dieses Loch im Geld.“
 
 [példa] Bei der nächsten Entscheidung nennt Tamás seine Grenze vorher: „So weit schaffe ich es. Danach sprechen wir noch einmal.“ Zur Überraschung seines Sohnes fühlt er sich erleichtert.
+
+[kérdés] Wem zuliebe sagst du Ja, während ein Teil von dir schon Nein sagen würde?
 
 ### Márta, 68, Großmutter
 
@@ -133,6 +143,10 @@ Márta betreut jeden Sonntag die Enkel, obwohl ihr Knie immer mehr schmerzt. Ihr
 ## Übungen
 
 Es folgen vier Schritte zum Ausprobieren. Wenn dich einer davon zu sehr aufwühlt (Angst, Wut, Scham), halte an und wende dich an einen nahestehenden Menschen.
+
+Wichtig: Bitten, eine Pause und Nein sagen (Übungen 1, 3 und 4) sind nicht für jeden sicher. Wenn der andere zornig, bedrohlich oder gewalttätig ist, kann das Setzen einer Grenze ein Risiko bergen: Probiere das in einer solchen Beziehung nicht allein aus, deine Sicherheit geht vor, und Hilfe findest du unter „Wann lohnt es sich, Hilfe zu suchen?“.
+
+[modell] Schritte für eine sichere Grenzsetzung, wenn der andere nicht gefährlich ist: Beginne mit einem kleinen Einsatz (Menü, Termin), schreib den einen Satz, den du sagen willst, vorher auf, sag ihn mit ruhiger Stimme, und wenn der andere zornig wird, unterbrich oder bitte um eine Pause („Lass uns später weitermachen“). Schau danach, was du gefühlt hast und was du beim nächsten Mal anders machen könntest.
 
 ### 1. Eine einzige Bitte
 

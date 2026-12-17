@@ -65,7 +65,7 @@ Warum sich bei dir gerade dieser innere Ton entwickelt hat, verraten zwölf Antw
 
 Hinter dem Selbstmitgefühl stehen die Bedürfnisse nach Sicherheit, Annahme und Zugehörigkeit. Fehlen diese in der inneren Stimme, tritt die Strenge an ihre Stelle.
 
-**Bei einem niedrigen Mittelwert:** Oft fehlt die Erfahrung bedingungsloser Annahme, also die Erfahrung, dass man einen Fehler so erleben kann, dass die Beziehung und der Wert erhalten bleiben. Dazu kann auch die Sehnsucht nach Ruhe da sein, weil ewige Bereitschaft ermüdend ist.
+[modell] **Bei einem niedrigen Mittelwert:** Oft fehlt die Erfahrung bedingungsloser Annahme, also die Erfahrung, dass man einen Fehler so erleben kann, dass die Beziehung und der Wert erhalten bleiben. Dazu kann auch die Sehnsucht nach Ruhe da sein, weil ewige Bereitschaft ermüdend ist.
 
 **Bei einem hohen Mittelwert:** meist ein stabiles Sicherheitsgefühl, aber auch hier kann etwas fehlen: Wenn die Wärme vor allem in der inneren Stimme lebt und nicht in deinem Umfeld, können Einsamkeit oder ein unausgesprochenes Bedürfnis bleiben. Es kommt auch vor, dass sich ein hoher Wert nicht auf die Leistung erstreckt: Jemand ist in der Beziehung freundlich zu sich, bei der Arbeit aber treibt er sich an.
 
@@ -103,7 +103,7 @@ Der innere Ton schaltet besonders dann um, wenn du einen Fehler machst, wenn du 
 
 **Partnerschaft.** Wer streng mit sich ist, erwartet oft auch vom Partner Bestätigung oder wehrt sie gerade ab. Ein höheres Selbstmitgefühl kann es erleichtern, nach einem Streit zurückzukehren und den eigenen Fehler auszusprechen, ohne zusammenzubrechen. Bindungsmuster spielen dabei mit (kotodes.anx).
 
-**Familie.** In der Familie kehrt oft das elterliche Muster wieder: Die Art, wie du mit dir sprichst, ist häufig dieselbe Stimme, die du als Kind gehört hast. Als Elternteil kann sich dein Verhältnis zu den eigenen Fehlern auch auf dein Kind übertragen.
+[modell] **Familie.** In der Familie kehrt oft das elterliche Muster wieder: Die Art, wie du mit dir sprichst, ist häufig dieselbe Stimme, die du als Kind gehört hast. Als Elternteil kann sich dein Verhältnis zu den eigenen Fehlern auch auf dein Kind übertragen.
 
 **Arbeit.** Die Arbeit ist eines der Felder, auf denen Strenge als dauerhafte Motivation wirkt. Die Frage ist, was sie kostet: Burnout, Aufschieben, das Verheimlichen von Fehlern. Selbstmitgefühl bedeutet keinen niedrigeren Maßstab, sondern eher sichereres Fehlermachen.
 
@@ -127,7 +127,7 @@ Der innere Ton schaltet besonders dann um, wenn du einen Fehler machst, wenn du 
 
 **Selbstmitgefühl und Selbstwert.** Die beiden Begriffe überschneiden sich teilweise, sind aber nicht identisch. In einer Analyse, die 76 Studien zusammenfasst, betrug die mittlere Korrelation zwischen beiden bei Muris und Otgaar (2023) r = 0,65, und beide erklärten eigene Varianz in den Maßen für Wohlbefinden und psychische Probleme. Die Autoren sehen sie als einander ergänzende Konzepte. Der Selbstwert ist ein Urteil über deinen Wert, das Selbstmitgefühl eine Antwort auf Schmerz.
 
-**Selbstmitleid.** Selbstmitleid enthält Alleinsein und das Gefühl „Das passiert nur mir“, Selbstmitgefühl baut auf gemeinsamer menschlicher Erfahrung auf. Die „Isolations“-Items des Fragebogens weisen gerade in Richtung Selbstmitleid.
+[modell] **Selbstmitleid.** Selbstmitleid enthält Alleinsein und das Gefühl „Das passiert nur mir“, Selbstmitgefühl baut auf gemeinsamer menschlicher Erfahrung auf. Die „Isolations“-Items des Fragebogens weisen gerade in Richtung Selbstmitleid.
 
 **Selbstzufriedenheit und Bequemlichkeit.** Selbstmitgefühl heißt nicht, dass man nichts tun muss. Strenge und Verbesserungsabsicht sind nicht dasselbe.
 
@@ -148,6 +148,8 @@ Die App verwendet drei Bereiche: unter 2,5, zwischen 2,5 und 3,5 und über 3,5. 
 **Mittel (2,5–3,5).** Es gibt Situationen, in denen es funktioniert, und solche, in denen nicht. Die Aufschlüsselung nach den sechs Subskalen kann hier am meisten bringen: Es kann sein, dass die Verurteilung niedrig ist, aber das Gefühl gemeinsamer Menschlichkeit schwach, oder umgekehrt.
 
 **Hoch (über 3,51).** Das freundlichere, ausgewogenere innere Verhältnis ist weitgehend verfügbar. Es lohnt sich zu prüfen, ob das nur für bequeme oder auch für schwierige Situationen gilt und ob es die nötige Veränderung verdrängt. Ein hoher Mittelwert schützt nicht vor einer Krise.
+
+[modell] Ein Beispielprofil, mit Vorsicht: Bei jemandem sind Selbstfreundlichkeit niedrig und Selbstverurteilung hoch, während gemeinsames Menschsein und Achtsamkeit mittel sind. Der Durchschnitt kann dann bei etwa 2,5 liegen, während der Ton in schwierigen Momenten eher hart ist. Praktisch genügt es, daraus mitzunehmen, dass mehr Wärme (zum Beispiel Sätze, an eine Freundin gerichtet) und weniger Härte zwei getrennte Aufgaben sind. Zu jeder Subskala gehören nur zwei Items, das ist also keine Messung, nur eine Gesprächsfrage an dich selbst: Welche Stimme meldet sich öfter?
 
 Ein Schritt des Mittelwerts entspricht einer Verschiebung der Antwort auf ein einzelnes Item um 0,083 Punkte, kleine Unterschiede (zum Beispiel 2,4 und 2,6) können also innerhalb der Messungenauigkeit liegen. Sieh nicht auf den Mittelwert, sondern darauf, in welche Richtung er sich über längere Zeit bewegt.
 
@@ -251,6 +253,10 @@ Sätze, mit denen du dir selbst oder anderen gegenüber formulieren kannst. Das 
 ## Übungen
 
 Die Übungen sind kleine Experimente. Wenn sich deine Stimmung dabei anhaltend verschlechtert oder ein selbstverletzender Gedanke auftaucht, sprich sofort mit jemandem und such dir fachliche Hilfe.
+
+[kutatás] Bei der Übung von Selbstmitgefühl kann der Schmerz vorübergehend zunehmen; die Fachliteratur nennt das „Backdraft“. In der kleinen Programmevaluation von Braun und Kolleginnen (2024) (9 Veteraninnen mit militärischem sexuellem Trauma, von denen 8 das achtwöchige Programm abschlossen) berichteten beide Gruppen über Backdraft. Das bedeutet nicht, dass die Übung gefährlich ist, aber es ist ein Signal.
+
+[modell] Backdraft tritt vor allem nach früheren schwierigen Erfahrungen auf, besonders bei den Übungen 1 und 3 (die Stimme der Freundin, die Atemzüge und ein Satz): Nach dem freundlichen Satz können Traurigkeit, Wut, Scham oder körperliche Anspannung auftauchen. Verlangsame dann: Leg das Schreiben weg, sieh dich im Raum um, benenne drei Gegenstände oder drück die Fußsohlen auf den Boden. Lässt das Gefühl innerhalb weniger Tage nicht nach oder ist es überwältigend, brich die Übung ab und sprich mit deiner Hausärztin, einem klinischen Psychologen oder einer Psychotherapeutin; in einer Krise kannst du 116-123 anrufen, bei unmittelbarer Gefahr 112.
 
 ### 1. Die Stimme des Freundes
 

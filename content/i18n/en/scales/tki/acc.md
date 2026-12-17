@@ -37,13 +37,17 @@ How it runs in everyday life: tension arises, your attention jumps to the other 
 
 ## Where it may come from {d}
 
-There is no single origin story, and the questionnaire does not tell which one is close to you. [modell] One possible path is learned safety: if arguments at home ended in anger, icy silence or going quiet, giving way may have offered protection. Another is the role: if early on you were given the label of the "understanding", the "easy child" or the "peacemaker", accommodating may have become part of your identity.
+There is no single origin story, and the questionnaire does not tell which one is close to you.
 
-[magyarázat] A third possibility is the situation itself: a new workplace, hierarchy, financial dependence, a linguistic or cultural environment where the price of contradicting is genuinely high. Then accommodating is not a sign of your personality, but sound risk management. A fourth is temperament: a more sensitive person feels others' tension sooner, and wants to soothe it sooner.
+[modell] One possible path is learned safety: if arguments at home ended in anger, icy silence or going quiet, giving way may have offered protection. Another is the role: if early on you were given the label of the "understanding", the "easy child" or the "peacemaker", accommodating may have become part of your identity.
+
+[modell] A third possibility is the situation itself: a new workplace, hierarchy, financial dependence, a linguistic or cultural environment where the price of contradicting is genuinely high. Then accommodating is not a sign of your personality, but sound risk management. A fourth is temperament: a more sensitive person feels others' tension sooner, and wants to soothe it sooner.
 
 [kutatás] The "silencing the self" theory is about opinions and needs that someone holds back to preserve a relationship. Based on the review by Emran and colleagues (2020), it has been studied, among other things, in connection with depression and eating disorders.
 
 [magyarázat] The review gives a theoretical framework, makes no causal claim, and according to the authors the topic has received little attention.
+
+[modell] In Hungarian circumstances hierarchy, respect for authority and roles can also play a part: in a more authoritarian workplace or a close multi-generational family the price of contradicting may seem higher, so giving way there can also be sound risk management. This is an assumption, not a result measured in a Hungarian sample; your score does not point to any specific environment.
 
 [kutatás] The thirteen-item Chinese questionnaire of Kuang and colleagues (2,203 university students) arranged people-pleasing into four profiles from mild to severe, and the higher levels showed weaker wellbeing (Kuang and colleagues, 2025).
 
@@ -78,6 +82,8 @@ It comes in mostly where the other person's emotional voice rises, where there i
 
 **Accommodating and avoiding.** The avoider steps out of the situation, the accommodator stays in it, and steps back themselves. The [tki.avoid](tki.avoid) chapter describes the former. **Accommodating and compromising.** In a compromise both sides give way, here only one. **Accommodating and selflessness.** Giving out of selflessness is a free decision, accommodating is sometimes compulsion. **Accommodating and submission.** The [ysq.ss](ysq.ss) schema is an enduring conviction, this mode is the reaction to a given situation.
 
+[modell] **High accommodating and high avoiding together.** If this chapter and the [tki.avoid](tki.avoid) score are both high, an "peace at any price" pattern may take shape: either you give way or you pull back, but your own concern rarely appears in the situation. Low assertiveness is then the common denominator (the [tki.assert](tki.assert) and [tki.comp](tki.comp) scores also tend to be lower). Read the profile like this: the question is not the absence of conflicts, but where your voice is heard. A trial: look at in which situations you give way (there is a relationship you protect) and in which you withdraw (there the tension is hard to bear). This is not a diagnosis and not a fixed trait; it can depend on the situation.
+
 ## Low, medium and high scores {d}
 
 The cut points of 2.5 and 3.5 are this site's own convention, and do not rely on a threshold from the literature.
@@ -102,6 +108,8 @@ At parents' meetings Réka never contradicts, although she thinks the new meal r
 
 [példa] A month later Réka writes down her own proposal in two sentences in advance, and asks only this: that they listen. She doesn't win everything, but for the first time she takes responsibility for the question.
 
+[kérdés] When did you last stay silent about something because you did not want an argument?
+
 ### Tamás, 52, family car mechanic
 
 Tamás approves all of his son's ideas, because he fears the son will leave the workshop. One September the investment balloons.
@@ -111,6 +119,8 @@ Tamás approves all of his son's ideas, because he fears the son will leave the 
 > "I'd rather have had a no than this hole in the money."
 
 [példa] At the next decision Tamás states his limit in advance: "This far I can manage. After that, let's talk again." To his son's surprise, he feels relieved.
+
+[kérdés] For whose sake do you say yes, while a part of you would already say no?
 
 ### Márta, 68, grandmother
 
@@ -133,6 +143,10 @@ Márta looks after her grandchildren every Sunday, although her knee hurts more 
 ## Exercises
 
 Four steps to try follow. If one of them stirs up too much in you (fear, anger, shame), stop, and turn to someone close.
+
+Important: asking, a pause and saying no (exercises 1, 3 and 4) are not safe for everyone. If the other person is angry, threatening or abusive, setting a boundary can carry risk: in such a relationship do not try these alone, your safety comes first, and for help see "When is it worth asking for help?".
+
+[modell] Steps for safe boundary setting, if the other person is not dangerous: start with a small stake (menu, appointment), write down in advance the one sentence you want to say, say it in a calm voice, and if the other becomes angry, interrupt or ask for a break ("let's continue later"). Afterwards look at what you felt and what you could do differently next time.
 
 ### 1. A single request
 

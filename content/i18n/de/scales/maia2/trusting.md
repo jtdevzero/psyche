@@ -15,6 +15,8 @@ title: Körpervertrauen (MAIA-2)
 
 ## Was die Skala misst – und was nicht {d}
 
+Interozeption ist das Wahrnehmen und Deuten der inneren Signale des Körpers (Herzschlag, Atmung, Hunger, Anspannung, Schmerz); interozeptive Aufmerksamkeit ist der bewusst zugängliche, per Fragebogen messbare Teil davon (Mehling et al., 2018). Die MAIA-2 misst sie in 8 Bereichen mit 37 Items: zum Beispiel Wahrnehmen von Signalen, Lenken der Aufmerksamkeit, emotionales Bewusstsein, Selbstregulation, Körperhören und Körpervertrauen. Hier erscheinen nur die drei Items des Körpervertrauens; die übrigen Bereiche stehen in eigenen Kapiteln (siehe die zugehörigen Kapitel).
+
 Die drei Aussagen decken drei Ebenen ab: das Gefühl, zu Hause zu sein, die Sicherheit und den Glauben an die Empfindungen. Die Struktur ist nicht umgekehrt gepolt; ein höherer Durchschnitt bedeutet mehr Vertrauen. Der Bereich ist kurz, deshalb verschiebt eine einzelne Antwort den Durchschnitt stark.
 
 Er zeigt nicht, warum du vertraust oder nicht vertraust. Wer wegen Krankheit, Schmerz, Verletzung oder Schwierigkeiten mit dem Körperbild vom eigenen Körper entfernt ist, kann einen ebenso niedrigen Durchschnitt erreichen wie jemand, bei dem eine alte Erfahrung dahintersteht. Der Durchschnitt zeigt nur eine Lage an, keine Ursache.
@@ -73,7 +75,7 @@ Besonders schwer kann es nach einer Krankheit, bei einem Arztbesuch, vor dem Spi
 
 **Partnerschaft:** Nähe und Intimität hängen auch vom Körpervertrauen ab.
 
-**Familie:** Als Elternteil lehrt dein eigenes körperliches Sicherheitsgefühl auch dein Kind, wie es sich zum Körper verhalten kann.
+[modell] **Familie:** Als Elternteil lehrt dein eigenes körperliches Sicherheitsgefühl auch dein Kind, wie es sich zum Körper verhalten kann.
 
 **Arbeit:** Bei Schreibtischarbeit, Erschöpfung oder körperlicher Belastung kann das Vertrauen auf die Signale des Körpers das Ausbrennen verringern.
 
@@ -104,6 +106,8 @@ Besonders schwer kann es nach einer Krankheit, bei einem Arztbesuch, vor dem Spi
 **Körpervertrauen und Sorge.** Wer sich wegen der Empfindungen sorgt, unterscheidet sich im Bereich „Nicht-Sorgen“.
 
 ## Niedriger, mittlerer und hoher Wert {d}
+
+[modell] Bei chronischer Erkrankung, anhaltendem Schmerz oder Schwierigkeiten mit dem Körperbild ist ein niedriger Durchschnitt oft eine verständliche Folge: Der Körper bereitet tatsächlich Schwierigkeiten oder meldet Schmerz. Frag dann nicht, warum du deinem Körper nicht vertraust, sondern in welchen Situationen und an welchen Körperstellen du dich noch sicher fühlst. Vergleiche die Zahl nicht mit den Durchschnitten anderer. Wenn Schmerz oder Körperbild dich quälen, kann eine Fachperson (Arzt, Schmerzambulanz, klinische Psychologin) helfen, ebenso kleinere Schritte in deinem eigenen Tempo.
 
 Die Deutung beruht auf dem Durchschnitt der drei Antworten. Das Band zwischen 2,5 und 3,5 haben wir nach eigener Entscheidung festgelegt, ohne äußeren Maßstab.
 
@@ -158,6 +162,8 @@ Judit fühlt sich in ihrem Körper nicht sicher, vor allem wenn sie beobachtet w
 ## Übungen
 
 Wenn die Aufmerksamkeit auf den Körper Angst oder überwältigende Erinnerungen bringt, brich ab und such dir eine fachliche Begleitung.
+
+Reihenfolge der Übungen: Beginne mit den Übungen 1 und 2, und prüfe vor der 3. (Berührung), ob du in Übung 1 mindestens eine neutrale oder angenehme Stelle gefunden hast. Wenn Körperempfindungen wegen früherer schwieriger Erfahrungen überwältigend sind, lohnt es sich, dich vor der Körperaufmerksamkeit zu erden: Drück die Fußsohlen auf den Boden, benenne drei Gegenstände im Raum, beobachte die Länge deines Atems, ohne ihn zu verändern. Hilft auch das nicht, hör auf und such professionelle Begleitung.
 
 ### 1. Sicherer Punkt
 

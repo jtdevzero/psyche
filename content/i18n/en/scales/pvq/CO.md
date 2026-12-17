@@ -39,6 +39,12 @@ The result doesn't reveal what shaped this need in you. We outline four possible
 
 [modell] The third is temperament: some people find it harder to bear other people's disapproval. The fourth is a later experience: a shame, an exclusion, or just as well a smoothly working workplace with a clear set of rules.
 
+## Age, culture and conformity
+
+[modell] The ranking of values can differ by culture and by life stage, so it is worth relating your own score to your environment (family, workplace, country, age). The review by Sagiv and Schwartz (2022) discusses the cross-cultural structure and the origins, stability or change over time of value priorities. The abstract does not detail what holds for conformity specifically, so no concrete age or cultural difference is claimed here. The score is adjusted to your own value ranking (centred on the mean of the 21 items), so it shows where conformity stands among your values, not how rule-following you are compared with others.
+
+[kérdés] In which environment does respect for rules seem natural, and in which does it stand out?
+
 ## Unmet needs and inner conflict
 
 Behind conformity there is often the need to belong and to be respected: if I keep the rules, I can be sure of my place. If this need was once under threat, adapting may have turned into a defense.
@@ -48,6 +54,8 @@ The inner debate is usually this: "how much am I myself, and how much do I give 
 ## What the voice sounds like in the body and in language
 
 The language of conformity is that of duty and correctness: "that's how it's done", "I can't", "what would they say". In the body: a reserved posture, a moderate volume, finding your place in the room. When the voice becomes tense, the sentences turn rigid: "you mustn't", "always".
+
+[modell] This is not a description of the body, only a possible picture: for someone who stresses conformity, it may be that sentences come with a moderate volume and careful phrasing; bodily signs vary greatly between individuals, and nothing can be inferred from them. If the voice becomes tense, the sentences become rigid: "you must not", "always".
 
 ## Typical automatic thoughts
 
@@ -84,6 +92,8 @@ The recurring cycle: adapting is looked on kindly, so it continues, your own nee
 [kutatás] Watanabe and colleagues (2020) examined, among Japanese and American adults, the link between values in adolescence and well-being today, and in the American sample a value of the "avoiding causing trouble" kind went together with weaker mental health. It is cross-sectional, questionnaire data, and the items are not PVQ items, so read it with caution.
 
 ## Telling it apart
+
+**Conformity and dangerous adaptation.** Respect for rules starts to become dangerous where group pressure or an abusive environment is in charge: if behind "everybody does it" there is intimidation, coercion, humiliation or harming others, rule-following is not a virtue. If in a relationship, group or workplace you adapt because you fear the consequences, that is not the value measured by the PVQ, but a safety question. Turn to a trusted person or a professional; in immediate danger call 112, in an emotional crisis 116-123.
 
 **Conformity and tradition.** Tradition preserves the old customs of a culture and a family; conformity adjusts to the expectations of the present environment.
 
