@@ -27,9 +27,11 @@ What the number records is your taste regarding the apology you receive. It does
 
 [modell] In Chapman and Thomas's description, for someone who speaks the language of making amends, the proof is that the other is willing to make an effort, to sacrifice, to act. A word in itself is easy, a deed is costly, and that is why it is believable.
 
-The sequence usually looks like this: something is damaged (trust, an object, time, money, an opportunity). You feel anger, exhaustion or injustice, and you watch what the other does. If they do something, you ease; if they only talk, the tension remains. In behavior this can be a question ("and what are you going to do?") or silence. The consequence is that a verbal apology easily feels empty.
+[magyarázat] The sequence often looks like this: something is damaged (trust, an object, time, money, an opportunity). You feel anger, exhaustion or injustice, and you watch what the other does. If they do something, you may ease; if they only talk, the tension may remain. From the outside this can be a question ("and what are you going to do?") or silence. In such cases a mere verbal apology easily feels empty.
 
-[kutatás] Komiya and colleagues found in their study that compensation promoted forgiveness for replaceable losses, but not for irreplaceable ones (for example a lived experience or an object with special attachment). According to the explanation, the effect depended on whether the victim felt the loss had been adequately made up. According to the title of Witvliet and colleagues' work, they examined the psychophysiology of apology and restitution in forgiveness, after "accountable" responses such as restoring the relationship.
+[kutatás] Komiya and colleagues found in their study that compensation promoted forgiveness for replaceable losses, but not for irreplaceable ones (for example a lived experience or an object with special attachment). According to the explanation, the effect depended on whether the victim felt the loss had been adequately made up. According to the title of Witvliet and colleagues' paper, they examined the physical (psychophysiological) effects of apology and restitution in forgiveness; we have not gone through the full text of the paper, so we do not report its results.
+
+[kutatás] Fehr and colleagues' meta-analysis pooled the data of 26,006 participants in 175 studies on the correlates of forgiveness. They found a medium-strength relationship between apology and forgiveness (r = 0.42): on average, people who received an apology were more likely to forgive. This does not mean that the apology causes the forgiveness, and it does not apply to making amends separately but to apology in general. Among the studies reviewed there were ones in which people responded to a described situation or a memory, so the number says little about your own situation.
 
 [magyarázat] So making amends is not a magic word: where the loss cannot be replaced, the deed alone may not be enough. In such cases words, acknowledgment and time also play a part.
 
@@ -53,7 +55,7 @@ The inner contradiction: "I shouldn't demand, since the relationship is worth mo
 
 ## What the voice sounds like in the body and in language
 
-Missing amends can show up in the body as impatience, restlessness, the feeling that "it is not closed." The sentences: "and what are you going to do?", "how will this be made right?", "there are words, no action." The authentic version: "I'll do it," "I'll pay," "tell me what you need."
+[magyarázat] Missing amends can show up in the body as impatience, restlessness, the feeling that "it is not closed." At such times sentences like these are common: "and what are you going to do?", "how will this be put right?", "there are words, no deeds." The credible version: "I'll do it", "I'll pay", "tell me what you need."
 
 ## Typical automatic thoughts
 

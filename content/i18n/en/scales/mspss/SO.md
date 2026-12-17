@@ -39,6 +39,8 @@ The score records perception, not the help actually received and not the quality
 
 The basic need is that there is someone who pays attention to you and to whom you matter too. The conflict often lies in wanting to let someone close while fearing you will become a burden, or that your request will meet with refusal.
 
+[magyarázat] The fear of "becoming a burden" often sounds like this: "they have their own troubles", "I don't want them to worry about me", "later, when it matters less." Then a request and a burden get mixed up. A request is one concrete, small thing that can be turned down ("do you have five minutes to listen?"); a burden is when you expect the other to solve everything and leave no room for a no. The other person can say both yes and no to a request, and both are information; the fear of being a burden often takes away the chance for this to come out, from you and from them.
+
 ## Typical automatic thoughts
 
 - "I don't want to burden them with it."
@@ -53,6 +55,8 @@ In the evenings, at weekends, in illness, after a failure and at a moment of gre
 ## Areas of life
 
 **Partnership:** the significant other need not be a romantic partner, but often is. **Friendship:** a confidential friend can fill this role. **Work:** a mentor or colleague can also be a person who pays attention to your feelings. **Family:** a family member can be a significant other too, but the MSPSS asks about family separately.
+
+In some life situations the question of the "special person" sounds different. *Widowhood:* if the very person the items refer to is missing, a low number can be part of grief, not a sign of your ability to relate. *Moving or emigrating:* the old person is far away, the new one has yet to be built; this takes time. *New parents:* after a child arrives, the time and attention of the earlier support may be rearranged, and your partner can be both your support and the one who shares the burdens with you. *Old age:* peers become fewer, so it is worth consciously nurturing younger relationships too. *Online relationships:* a distant person who exists only in messages can also be a significant other if they really pay attention to you; the question here too is whether it matters to you.
 
 ## Strengths and blind spots
 
@@ -99,6 +103,8 @@ Katalin's mean is 3.5. Since her husband's death her children call her regularly
 
 [kérdés] Whom could you tell that what is missing is not the amount of help but understanding?
 
+If grief and loneliness do not ease even after months, disturb your sleep, your eating or your everyday tasks, or you keep withdrawing from people, it is worth turning to a family doctor or a psychologist. Lasting grief that disrupts daily life deserves help, and asking for it does not mean you are grieving the wrong way.
+
 ## Communication examples
 
 - To someone who matters: "I'd like to tell you something, and it would be important that you are the one to listen."
@@ -107,23 +113,31 @@ Katalin's mean is 3.5. Since her husband's death her children call her regularly
 
 ## Exercises
 
-If a painful memory comes up during a task, put it down and talk to someone.
+If a painful memory comes up during a task, put it down and talk to someone. The MSPSS measures perceived support, not safety: if the person you have in mind is controlling or hurtful, do not start the exercises with them; find a trusted person or a professional.
 
 ### 1. The four sentences
 
 *Goal:* to recognise whom you think of at each statement. *Time:* ten minutes. Write down the four statements, and next to each the person you have in mind. If a different name stands by each, that is information too.
 
+*Be careful:* do not judge your relationships by the names.
+
 ### 2. A small request
 
 *Goal:* experiencing asking. *Time:* five minutes. Pick someone and ask for something small that they would gladly help with, such as advice, a call or a walk.
+
+*Be careful:* if the answer is no, it is not a verdict on you; ask someone else.
 
 ### 3. A shared rhythm
 
 *Goal:* strengthening everyday closeness. *Time:* once a week. Agree with someone on a regular time when nothing special is going on, you are simply together.
 
+*Be careful:* do not put anything into the rhythm that is already a burden; start small.
+
 ### 4. Reciprocity
 
-*What it is good for:* noticing the two-way nature of support. *How much:* ten minutes. Write down whose support you are and what you give them.
+*Goal:* noticing the two-way nature of support. *Time:* ten minutes. Write down whose support you are and what you give them.
+
+*Be careful:* do not keep score of who gave how much; just notice what is there.
 
 ## When is it worth seeking help?
 

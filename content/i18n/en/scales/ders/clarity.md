@@ -35,13 +35,15 @@ The chain usually goes like this. The body gives a signal, attention looks at it
 
 [kutatás] Kashdan and colleagues followed 106 under-age social drinkers for three weeks with a handheld computer diary. Those who could accurately name their feelings even alongside intense negative emotions drank less alcohol than those who described them only as generally good or bad. Pond and colleagues found in three diary studies (628 people) that among angry people, aggression was lower in those who distinguished their feelings better.
 
-[kutatás] In the meta-analysis of Seah and Coifman, which combined 17 studies, finer differentiation of negative emotions went together weakly but consistently with a lower rate of harmful behavior (binge drinking, self-harm, refusing treatment) (r = -0.15). This held in both clinical and non-clinical samples, and did not depend on the level of negative mood either.
+[kutatás] In the meta-analysis of Seah and Coifman, which combined 17 studies, finer differentiation of negative emotions was weakly negatively related to harmful behaviors (the examples include binge drinking, non-suicidal self-injury and treatment non-compliance; r = −0.15). This held in clinical and non-clinical samples alike, and it did not depend on the level of negative mood either.
 
-[magyarázat] An important clarification: the relationship is not strong, and many studies measure at one point in time or over a short period. It does not mean that someone who uses more emotion words automatically manages themselves better. It may, however, indicate that where tension has a "name", there is less chance that the nearest solution at hand will carry you away.
+[kutatás] According to the meta-analysis of Honkalampi and colleagues, alexithymia and substance use are associated (d = 0.62), and the association was strongest for difficulty identifying feelings (d = 0.64; for difficulty describing feelings d = 0.44). Of the 52 publications, 50 were cross-sectional, so this is a difference between groups: it does not show whether alexithymia leads to substance use or the reverse; it does suggest, though, that it is worth paying attention to what you use to "dampen" unnamed tension.
+
+[magyarázat] The relationship is not strong, and many studies measure at one time point or for a short period. It does not mean that someone who uses more emotion words automatically manages themselves better. It may, however, suggest that where the tension has a "name", the handiest solution is less likely to carry you away.
 
 A related area is labeling emotions. In the imaging study of Lieberman and colleagues, putting emotional stimuli into words reduced amygdala activity. In a later series of four studies, putting emotion into words also reduced self-reported distress in response to negative images, similarly to reappraisal and distraction; yet participants did not believe that labeling would help, and with positive images the pleasant feeling also weakened. It seems that labeling generally dampens, not only what is unpleasant.
 
-Kircanski and colleagues saw in participants with spider phobia that labeling emotion during exposure produced a smaller skin conductance response a week later, although self-reported fear did not change. Niles and colleagues observed something similar in participants afraid of public speaking: those who used more words showed a larger decrease in physiological arousal, but in their own reports no difference was found.
+Kircanski and colleagues saw in participants with spider phobia that labeling emotion during exposure produced a smaller skin-conductance response a week later, although self-reported fear did not change. Niles and colleagues observed something similar in participants afraid of public speaking: those who used more words showed a larger reduction in physiological activation, whereas in self-reported fear the two groups did not differ.
 
 [magyarázat] These experiments are short, mostly with university students, and the effect mainly concerns the bodily response. They suggest that labeling is not a magic word, but it may contribute to reducing tension. If you have already filled in this questionnaire and your lack of clarity is high, it has not given you a verdict: it has given you a direction.
 
@@ -181,6 +183,8 @@ The family doctor asks quietly:
 
 Rozália goes to a grief group, where she hears for the first time that anger is part of grief too.
 
+Important: if grief still tightens like this after a year, disrupts your sleep, your work or your everyday life, or you are becoming more and more low after the loss, it is worth turning to a family doctor or a psychologist. This is not weakness, and grief does not "get late" if you ask for help.
+
 What can we see here? Naming opened up the possibility that anger could also come up, not only the loss.
 
 [kérdés] Is there a feeling whose name is harder to say than the others?
@@ -222,7 +226,9 @@ Four short experiments follow; they do not replace treatment. If during any of t
 
 *Goal:* expanding emotional vocabulary. *Time:* four weeks.
 
-Keep a list about feelings. Every evening write down one new word for something you felt that day, for example "relieved", "disappointed", "envious", "ashamed". If you can't find a word, look at an emotion wheel.
+Keep a list about feelings. Every evening write down one new word for something you felt that day, for example "relieved", "disappointed", "envious", "ashamed". If you can't find a word, use the word list below.
+
+As a starting point, by emotion family: *anger*: irritated, annoyed, furious, offended, dissatisfied; *sadness*: disappointed, desperate, lonely, empty, grieving; *fear*: worried, tense, uncertain, terrified, vulnerable; *shame*: embarrassed, humiliated, guilty, feeling inferior; *joy*: relieved, grateful, proud, peaceful, cheerful. The list is not exhaustive and not mandatory: if another word fits you, use that one.
 
 *Be careful:* you don't need to word it nicely. Even a poor word is enough as a starting point.
 

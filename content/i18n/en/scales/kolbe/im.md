@@ -25,15 +25,15 @@ The 1–3, 4–6, 7–10 grouping is our own convention, not a threshold from th
 
 ## How it works {d}
 
-[modell] According to the conative model, action modes show your instinctive approach to tasks. Among the modes, the Implementor describes turning toward physical reality: you think in space, material and movement. On the initiating side this means prototypes, models, tools; on the resisting side, concepts, diagrams, digital tools.
+[modell] According to the conative model (the questionnaire builds on Kathy Kolbe's 1990 model; we did not go through the original work, so the description is the editor's own summary), action modes show your instinctive approach to tasks. The measurement here, however, is only a self-reported tendency, and "I'm not skilled" may also be learned, so it can change with practice. The Implementor mode describes, among the modes, turning toward physical reality: you think in space, in material, in movement. On the initiating side this is a prototype, a mock-up, a tool; on the resisting side a concept, a diagram, a digital tool.
 
 [magyarázat] The score is a tendency. Someone on the high side will not reach for everything with their hands, and someone on the low side is not clumsy. More importantly, pressure, fatigue or the situation can bring out another style as well.
 
 The cycle goes like this: there is a problem to be understood. The high Implementor sketches, builds a model, feels it, tries it out. On the low side, someone writes it down, analyzes it, discusses it, and would rather hand the tangible realization to someone else. Both paths can reach a solution, but at different speeds and with different mistakes: a hands-on trial quickly reveals what does not work, while analysis is cheaper when a trial is expensive.
 
-[kutatás] I found no research available on PubMed in which the Kolbe model examined the link between hands-on work and creativity; the 2006 study by Baer and Oldham, on 170 employees, measured the link between time pressure at work and creativity, not the Implementor mode.
+[magyarázat] This mode is a theoretical framework, not a research result, so do not infer workplace outcomes from the scale.
 
-[magyarázat] This mode is therefore a theoretical framework, not a research result, and you should not infer work performance from the scale.
+The four modes side by side: the *Fact Finder* signals gathering data and accuracy, the *Follow Thru* order and sequence, the *Quick Start* risk-taking and improvising, the *Implementor* a tangible solution. Each has its own chapter; they give the four axes of the profile, and none of them is "better."
 
 ## Where it may come from {d}
 
@@ -79,6 +79,8 @@ With a high score the maintaining cycle is: you do, the tangible result rewards 
 **Work.** With a high score, a prototype, a test piece and work on site help. If the work is only verbal and digital, think about how you could bring in something tangible (a sketch, a model, a board).
 
 **Friendship.** A shared activity such as baking, hiking or fixing something is an easy way into meeting up. If conversation comes first for you, that is fine too.
+
+**Learning.** Someone who learns by hand (building a model, using a tactile aid, trying things out) is not slower, just reaches understanding by another route. If the learning situation is only spoken and written, you can ask for a physical example or a practical task.
 
 **Health and body.** For many people, hands-on activity can be calming. If, however, you use physical tiredness to get away from your thoughts, it is worth noticing when it turns into escape.
 

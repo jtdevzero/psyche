@@ -17,11 +17,13 @@ title: Cooperativeness index (conflict modes)
 
 It has no items of its own: it is calculated from the average of five statements for each of four modes. The formula: (collaborating + accommodating) / 2 − (competing + avoiding) / 2. The compromising mode is left out. If you give the same score to every mode, the index is zero.
 
-Note that the two signs are carried by the following modes: the collaborating and accommodating modes mean turning toward the other, the competing and avoiding modes mean turning away from the other. Avoiding lands here on the "I have no business with you" side, even though it is not hostile, and competing because it chases its own victory. It follows that the index does not distinguish between the enthusiastic co-thinker and the one who allows everything: both can bring a positive value. Placed next to the [assertiveness index](tki.assert), the two cases separate, because the collaborating mode gains in both, while the accommodating mode subtracts in the former and adds in the latter.
+The positive sign is given by the collaborating and accommodating modes: these mean turning toward the other; the negative sign is carried by the competing and avoiding modes, which mean turning away from the other. Avoiding lands on the "I have no business with you" side here, although it is not hostile, and competing because it chases its own victory. It follows that the index does not distinguish between the enthusiastic co-thinker and the all-permissive person: both can produce a positive value. Placed next to the [assertiveness index](tki.assert), the two cases separate, because the collaborating mode wins there and here too, whereas the accommodating mode subtracts from the former and adds to the latter.
 
 Two arithmetic facts from the formula: the sum of the two indices is simply the collaborating value minus the avoiding value, and their difference is the accommodating value minus the competing value. The official instrument is protected and forced-choice, so such a result cannot be compared with the local Likert version, for which I found no Hungarian validation. The problems of ipsativity in forced-choice formats are discussed by Brown and Maydeu-Olivares (2013).
 
 The index doesn't show whether your cooperation is sincere, nor what the other party is experiencing. It doesn't replace examining the concrete situation.
+
+A worked example. Anna's mode averages: collaborating 4, accommodating 3, competing 2, avoiding 1; her index is (4 + 3) / 2 − (2 + 1) / 2 = 3.5 − 1.5 = +2. Béla's averages: collaborating 2, accommodating 2, competing 4, avoiding 3; his index is (2 + 2) / 2 − (4 + 3) / 2 = 2 − 3.5 = −1.5. Anna leans toward the other, Béla toward his own cause and distance, but from the mode averages you see more than from one number.
 
 ## How it works {d}
 

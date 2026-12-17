@@ -30,17 +30,19 @@ Fontos körülmény az is, hogy az öt tétel kétféle jelenséget kever. A má
 
 [modell] A sématerápia kidolgozottabb változata megkülönbözteti a Dühös gyermeket, amely a tehetetlenségből és a meg nem kapott szükségletekből eredő dühöt jelenti, és az Elszabadult (Enraged) gyermeket, amelyben a harag már rombolni akar. A felületen szereplő öt tétel inkább az előbbit tapogatja, az utolsó viszont átnyúlik a másikba.
 
-A skála nem mutatja meg, hogy bántalmazol-e vagy hajlamos vagy-e erőszakra. Nem jelez indulatkezelési zavart, személyiségzavart vagy bármilyen diagnózist, és nem helyettesíti az olyan mérőeszközt, amelyet kifejezetten a haragra fejlesztettek. Az önbeszámolóban sokan alul-, mások felülbecsülik a haragjukat, mert a düh társas megítélése erősen kulturális.
+A skála nem mutatja meg, hogy bántalmazol-e vagy hajlamos vagy-e erőszakra. Nem jelez indulatkezelési zavart, személyiségzavart vagy bármilyen diagnózist, és nem helyettesíti az olyan mérőeszközt, amelyet kifejezetten a haragra fejlesztettek. Az önbeszámolóban előfordulhat, hogy valaki alul-, más felülbecsüli a haragját, mert a düh társas megítélése kulturálisan is formált; erre ebben a fejezetben külön forrást nem hivatkozunk.
+
+Fontos elhatárolás: a harag nem azonos az erőszakkal vagy a kontrollal. A harag érzés, amelyet ki lehet mondani, és amelyből határ, kérés vagy kiállás lehet; az erőszak és a kontroll az, amikor a másik testi épségét, szabadságát vagy döntési terét fenyegeted vagy korlátozod. Ez a kérdőív a haragot kérdezi, az erőszakot nem. Ha a harag fizikai bántásba, fenyegetésbe vagy a másik megfélemlítésébe fordul, azonnal szakember kell (háziorvos, pszichológus); közvetlen veszélyben 112, lelki támaszért 116-123.
 
 ## Hogyan működik {d}
 
 [modell] A mód logikája a következő. Egy helyzet azt jelzi, hogy a szükségletedet nem veszik figyelembe, vagy hogy igazságtalanság ér. A belső gyermek ezt azonnal és teljes súllyal éli meg: „velem ezt nem lehet csinálni.” A testi válasz gyors: szorít az állkapocs, gyorsul a pulzus, forróság önt el, a hang megemelkedik. A gondolat leszűkül („mindig így csinálják”), és a viselkedés kitörés vagy éppen visszafojtott hallgatás lesz.
 
-A kitörés után gyakran jön a megkönnyebbülés, majd a bűntudat vagy a szégyen. Ezt a Büntető szülő mód szokta felerősíteni: „látod, milyen vagy.” A szégyen sebezhetőbbé tesz, a sebezhetőség pedig újabb harag alapja lehet, így zárul be a kör.
+[magyarázat] A kitörés után sokaknál megkönnyebbülés jön, majd bűntudat vagy szégyen. Ezt a Büntető szülő mód felerősítheti: „látod, milyen vagy.” A szégyen sebezhetőbbé tehet, a sebezhetőség pedig újabb harag alapja lehet, így zárulhat be a kör.
 
 [kutatás] Lobbestael és munkatársai 2005-ben tizenhat borderline, tizenhat antiszociális személyiségzavarral élő és tizenhat egészséges résztvevőt hasonlítottak össze sémamód-kérdőívvel. Mindkét betegcsoportnál négy kóros mód vált jellemzővé, köztük a Dühös gyermek. A minta kicsi volt, és klinikai.
 
-[kutatás] Dunne és munkatársai 208 férfi fogvatartottal végzett vizsgálatában a korai maladaptív sémák összefüggtek az agresszióval, de miután a sémamódokat is figyelembe vették, a sémák már nem magyaráztak külön szórást. Három mód, az Elszabadult gyermek, az Impulzív gyermek és a Támadó jósolta az agressziót. Lewis és munkatársai 59 férfi, pszichiátriai kezelés alatt álló forenzikus beteg körében azt találták, hogy a kérdőíves (SMI) és a megfigyelői (ápolói) módbecslés gyengén függött össze, és a megfigyelői értékelésű Dühös gyermek mód a követési hónapban előre jelezte az agressziót, ahogy várták. Váratlan összefüggéseket is találtak, köztük az SMI Dühös gyermek móddal.
+[kutatás] Dunne és munkatársai 208 férfi fogvatartottal végzett vizsgálatában a korai maladaptív sémák összefüggtek az agresszióval, de miután a sémamódokat is figyelembe vették, a sémák már nem magyaráztak külön szórást. Három mód, az Elszabadult gyermek, az Impulzív gyermek és a Támadó jósolta az agressziót. Lewis és munkatársai 59 férfi, pszichiátriai kezelés alatt álló forenzikus beteg körében azt találták, hogy a kérdőíves (SMI) és a megfigyelői (ápolói) módbecslés gyengén függött össze, és a megfigyelői értékelésű Dühös gyermek mód a követési hónapban előre jelezte az agressziót, ahogy várták. Váratlanul az önbeszámolt (SMI) Dühös gyermek mód is összefüggött az agresszióval (az absztrakt az irányt nem részletezi), miközben az önbeszámolt és a megfigyelői mérés egyébként gyengén egyezett.
 
 [magyarázat] Ezek forenzikus, illetve klinikai csoportokon készültek, és az agresszió kifejezetten erőszakos viselkedést jelentett. Egy átlagos felnőtt hétköznapi haragjára közvetlenül nem alkalmazhatók. Annyit mutatnak, hogy az önbeszámoló és a külső megfigyelés eltérhet, és hogy a módok használhatók a harag jellemzésére, de nem jósolják pontosan az egyéni viselkedést.
 
@@ -50,7 +52,7 @@ Hogy a te haragod miből tevődik össze, azt ez a kérdőív nem tudhatja. Töb
 
 [modell] A sématerápiás modell szerint a Dühös gyermek mód akkor erősödhet, amikor a gyermek érzelmi szükségletei tartósan nem teljesültek, vagy amikor az igazságtalanságra, kiszolgáltatottságra nem volt hová fordulni. A dühnek ilyenkor nem volt hallgatója, ezért erősödött vagy elfojtódott. Egy másik lehetséges útvonal a megfigyelt minta: ahol a harag hangos, fenyegető vagy kiszámíthatatlan volt, ott a gyerek ezt a nyelvet tanulta. Harmadik útvonal a temperamentum, vagyis hogy valaki lobbanékonyabb vagy érzékenyebb az igazságtalanságra, mint a többség. Negyedik a felnőttkori helyzet: tartós kiszolgáltatottság, kimerültség, krónikus fájdalom vagy olyan kapcsolat, amelyben a hangod nem számít.
 
-[kutatás] Pilkington és munkatársai metaanalízise szerint a korai maladaptív sémák felnőtteknél kis és nagy közötti összefüggést mutattak a gyermekkori elhanyagolással és bántalmazással, de a 33 vizsgálatból csak egy volt longitudinális. Van Wijk-Herbrink és munkatársai 699 serdülőnél azt találták, hogy az elutasítással és a lekapcsolódással járó sémák mind a befelé fordított, mind a kifelé irányuló viselkedésproblémákkal összefüggtek, és a megküzdési válaszok és a módok közvetítettek. Xu és munkatársai 118 vizsgálatot összegző metaanalízise szerint a szülő–gyermek kötődés biztonsága negatívan, bizonytalansága pozitívan járt együtt az agresszióval, és ebben a másik oldal szándékának ellenségesként való értelmezése (hostile attribution bias) közvetített.
+[kutatás] Pilkington és munkatársai metaanalízise szerint a korai maladaptív sémák felnőtteknél kis és nagy közötti összefüggést mutattak az érzelmi elhanyagolással, az érzelmi bántalmazással pedig r = 0,20 és 0,44 közöttit; a testi elhanyagolással, a testi és a szexuális bántalmazással kisebbet (r = 0,16–0,26). A 33 vizsgálatból csak egy volt longitudinális. Van Wijk-Herbrink és munkatársai 699 serdülőnél azt találták, hogy az elutasítással és a lekapcsolódással járó sémák mind a befelé fordított, mind a kifelé irányuló viselkedésproblémákkal összefüggtek, és a megküzdési válaszok és a módok közvetítettek. Xu és munkatársai 118 vizsgálatot összegző metaanalízise szerint a szülő–gyermek kötődés biztonsága negatívan, bizonytalansága pozitívan járt együtt az agresszióval, és ebben a másik oldal szándékának ellenségesként való értelmezése (hostile attribution bias) közvetített.
 
 [magyarázat] Mindez azt sugallja, hogy a harag mögött gyakran az elutasítás, a kapcsolati bizonytalanság és a kapcsolati jelek ellenséges olvasata állhat. Ez átlagos tendencia: lehet valaki dühös úgy is, hogy sosem volt elhanyagolva, és lehet valaki biztonságban nőtt fel, mégis kapcsolati helyzetekben lobbanékony.
 
@@ -62,7 +64,7 @@ A Dühös gyermek mögött többnyire a tisztelet, a méltányosság, az autonó
 
 A belső konfliktus gyakran az, hogy a haragnak nincs megengedett formája. Egyik oldalon az áll, hogy a harag csúnya, veszélyes, megsért másokat. Másik oldalon az, hogy ha nem mondod ki, felszalad benned. Aki ezt a két mondatot egyszerre hordozza, az hol visszafojt, hol robban.
 
-A második feszültség a harag és a sebezhetőség között húzódik. A düh sokszor a szomorúság vagy a félelem pajzsa: erősebbnek érzed magad tőle, mint a fájdalomtól. Ezért a Dühös gyermek magas értéke gyakran együtt jár a Sebezhető gyermek magas értékével, és a kettő összefonódhat.
+A második feszültség a harag és a sebezhetőség között húzódik. A düh sokszor lehet a szomorúság vagy a félelem pajzsa: erősebbnek érzed magad tőle, mint a fájdalomtól. Lehet, hogy a Dühös gyermek magas értéke a Sebezhető gyermek magas értékével együtt jár, és a kettő összefonódik; erre itt külön forrást nem hivatkozunk, a saját profilodban magad is megnézheted.
 
 Harmadik, hogy a harag igazságos lehet, és a kifejezése mégis kárt okozhat. Lehet, hogy tényleg igazad van, és közben a hangnemed miatt a másik nem a mondandódat hallja.
 
@@ -82,7 +84,7 @@ A „direkt csinálja” mondat gyakran a legtöbbet számít: ha azt hiszed, ro
 
 ## Aktiváló helyzetek és fenntartó körök {d}
 
-Tipikus kiváltók: igazságtalannak érzett kritika, félbeszakítás, megígért dolog elmaradása, a döntésekből való kimaradás, gúny, lekezelés, a határaid átlépése, kimerültség és időhiány. Testi tényezők, például alváshiány, éhség, fájdalom, alkohol vagy a hormonális ingadozás csökkentik a türelmet.
+Tipikus kiváltók: igazságtalannak érzett kritika, félbeszakítás, megígért dolog elmaradása, a döntésekből való kimaradás, gúny, lekezelés, a határaid átlépése, kimerültség és időhiány. Testi tényezők, például alváshiány, éhség, fájdalom vagy alkohol, csökkenthetik a türelmet.
 
 [modell] A három sématerápiás megküzdési stílus a harag kezelésében is megfigyelhető.
 
@@ -104,9 +106,11 @@ Tipikus kiváltók: igazságtalannak érzett kritika, félbeszakítás, megígé
 
 **Barátság.** Ritkán jelenik meg nyíltan, inkább kihátrálásként. Aki sokáig nyel, az egyszer csak megszakítja a kapcsolatot.
 
+**Nemi és kulturális normák.** A harag kifejezéséről a családok és a kultúrák eltérő elvárásokat közvetítenek: van, ahol a haragos férfi „erősnek”, a haragos nő „rossznak” számít, máshol fordítva vagy egyikük sem. Ezek az elvárások befolyásolhatják, mit mondasz ki, és mit nyelsz le. Erre külön adatot nem hivatkozunk (nincs rá átnézett forrásunk), ezért csak kérdésként érdemes végiggondolnod: kinek volt megengedve a harag a környezetedben, és kinek nem?
+
 **Munka.** Itt a hierarchia és a kimondatlan szabályok miatt a haragot gyakran vissza kell fogni. A következmény a feszültség halmozódása, amely a hazaúton vagy otthon szabadul fel.
 
-**Szülőség.** A gyerekkel szembeni harag különösen terhes lehet. A bűntudat nagy, és sokan alig mernek róla beszélni. Ha attól tartasz, hogy a haragod miatt bántanád a gyereked, kérj segítséget időben.
+**Szülőség.** A gyerekkel szembeni harag különösen terhes lehet. A bűntudat nagy, és sokan alig mernek róla beszélni. Ha attól tartasz, hogy a haragod miatt bántanád a gyereked, kérj segítséget időben: a háziorvos, a helyi családsegítő és gyermekjóléti szolgálat vagy egy pszichológus tud segíteni; azonnali veszélyben hívd a 112-t, ha csak kimondanád, a 116-123-at.
 
 **Közlekedés és közélet.** Itt a névtelenség és a kiszámíthatatlanság miatt a harag gyorsabban kitör. Ezek a helyzetek jól mutatják, mennyire a testi állapotodtól és a kimerültségtől függ a türelmed.
 
@@ -118,7 +122,7 @@ Tipikus kiváltók: igazságtalannak érzett kritika, félbeszakítás, megígé
 
 ## Megkülönböztetés
 
-**Harag és Támadó mód.** A Dühös gyermek a sérelem és a tehetetlenség hangja. A Támadó mód a megfélemlítésen és a kontrollon keresztül akar védekezni, sokszor hidegebb és tudatosabb. Dunne és munkatársai a Támadó módot külön jósló tényezőnek találták az agresszióra a fogvatartottaknál.
+**Harag és Támadó mód.** A Dühös gyermek a sérelem és a tehetetlenség hangja. A Támadó mód a megfélemlítésen és a kontrollon keresztül akar védekezni, és gyakran hidegebb, tervezettebb benyomást kelthet. Dunne és munkatársai a Támadó módot külön jósló tényezőnek találták az agresszióra a fogvatartottaknál.
 
 **Impulzív gyermek.** Az Impulzív gyermek a frusztrációtűrés hiányára, az azonnali vágykielégítésre épül, a Dühös gyermek a sérelemre. A kettő közös pontja az önkontroll nehézsége.
 
@@ -134,7 +138,9 @@ Tipikus kiváltók: igazságtalannak érzett kritika, félbeszakítás, megígé
 
 A felület saját megállapodása szerint osztjuk öt tartományba az átlagot. Ezek a határok nem kutatásból jönnek, nem tükröznek klinikai küszöböt, és más emberek eredményeihez sem kötődnek.
 
-**Alacsony (3 alatt).** Az utóbbi hat hónapban a harag ritkán vagy csak néha öntött el. Lehet, hogy tényleg nyugodt természet vagy, de az is lehet, hogy a haragot elnyomod, nem érzed, vagy inkább szomorúságként éled meg. Ha ilyenkor a Behódoló vagy az Elszakadó védő módod magas, érdemes ezt is megnézni.
+**Nagyon alacsony (2 alatt).** Az elmúlt hat hónapban a harag szinte nem fordult elő. Ez lehet nyugodt természet, de az is, hogy a haragot kevéssé érzékeled. Ha ez téged is érint, érdemes megnézni, nem szomorúságként vagy fáradtságként éled-e meg.
+
+**Alacsony (2 és 3 között).** A harag ritkán vagy csak néha öntött el. Lehet, hogy tényleg nyugodt természet vagy, de az is lehet, hogy a haragot elnyomod, vagy inkább szomorúságként éled meg; ha ez ismerős, a Behódoló vagy az Elszakadó védő módod értékét is nézd meg.
 
 **Közepes (3 és 4 között).** Időnként, jellemzően igazságtalannak érzett helyzetben vagy kimerültség idején felbukkan. Ez többnyire hétköznapi tapasztalat. Megfigyelheted, mi az, ami megbízhatóan beindítja, és mi segít a lecsillapodásban.
 
@@ -269,4 +275,4 @@ A harag része az érzelmi életnek. Szakember segítsége akkor indokolt, ha re
 
 A Lobbestael-féle 2009-es vizsgálat szerint az antiszociális személyiségzavaros résztvevők nem különböztek a saját bevallott haragban a többiektől, de testi reakciójuk eltért. Ebből csak annyi vonható le, hogy a bevallott harag és a testi-kognitív válasz nem mindig esik egybe.
 
-A hivatkozott munkák zöme forenzikus vagy klinikai csoportokról szól, és sokuk egyetlen időpontban mért. A te kérdőíved öttételes, helyben lefordított rövid forma, amelynek tételeit nem vetették össze az eredetivel; szakpszichológus nem olvasta át ezt a fejezetet. Nem diagnosztizál és nem jelez előre bántalmazó viselkedést, a „gyermek” szó pedig az érzelmi állapot jellegére utal, nem emlékre. Ha a haragod miatt tartasz magadtól, másoktól, vagy önsértő gondolataid vannak, keresd fel a háziorvosodat vagy egy pszichológust. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal elérhető, közvetlen veszélyben hívd a 112-t.
+A hivatkozott munkák zöme forenzikus vagy klinikai csoportokról szól, és sokuk egyetlen időpontban mért. A te kérdőíved öttételes, helyben lefordított rövid forma, amelynek tételeit nem vetették össze az eredetivel; szakpszichológus nem olvasta át ezt a fejezetet. A módok általános leírása két sématerápiás weboldalra (Schema Therapy Institute) is támaszkodik, amelyek tartalmát nem tudtuk ellenőrizni. Xu és mtsai (2024), valamint O'Dean és mtsai (2025) metaanalízise egyaránt 118 vizsgálatot összegzett, de két különböző témában; a számot mindkét absztraktból ellenőriztük. Nem diagnosztizál és nem jelez előre bántalmazó viselkedést, a „gyermek” szó pedig az érzelmi állapot jellegére utal, nem emlékre. Ha a haragod miatt tartasz magadtól, másoktól, vagy önsértő gondolataid vannak, keresd fel a háziorvosodat vagy egy pszichológust. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal elérhető, közvetlen veszélyben hívd a 112-t.

@@ -25,11 +25,13 @@ Another important circumstance is that the five items mix two kinds of phenomena
 
 The scale does not show whether you abuse anyone or whether you are prone to violence. It does not indicate an anger management disorder, a personality disorder or any diagnosis, and it does not replace an instrument developed specifically for anger. In self-report, many people underestimate and others overestimate their anger, because the social judgement of anger is strongly cultural.
 
+An important distinction: anger is not the same as violence or control. Anger is a feeling that can be put into words and can become a boundary, a request or standing up for yourself; violence and control is when you threaten or restrict the other person's physical integrity, freedom or room to decide. This questionnaire asks about anger, not violence. If anger turns into physical harm, threats or intimidating the other person, professional help is needed immediately (a family doctor, a psychologist); in immediate danger call 112, for emotional support 116-123.
+
 ## How it works {d}
 
 [modell] The logic of the mode goes like this. A situation signals that your need is being ignored, or that you are being treated unfairly. The inner child experiences this immediately and with its full weight: "you can't do this to me." The bodily response is fast: the jaw clenches, the pulse speeds up, heat floods you, the voice rises. Thinking narrows ("they always do this"), and behaviour becomes an outburst or, just as well, a held-back silence.
 
-After the outburst, relief often follows, then guilt or shame. The Punitive Parent mode tends to amplify this: "see what you're like." Shame makes you more vulnerable, and vulnerability can become the ground for new anger, and that is how the circle closes.
+[magyarázat] After the outburst, many people feel relief, then guilt or shame. The Punitive Parent mode may reinforce this: "see what you are like." Shame can make you more vulnerable, and vulnerability can become the basis of new anger, so the circle may close.
 
 [kutatás] In 2005, Lobbestael and colleagues compared sixteen people with borderline personality disorder, sixteen with antisocial personality disorder and sixteen healthy participants using a schema mode questionnaire. In both patient groups, four maladaptive modes became characteristic, among them the Angry Child. The sample was small, and clinical.
 
@@ -97,6 +99,8 @@ Typical triggers: criticism that feels unfair, being interrupted, a broken promi
 
 **Friendship.** It rarely shows openly, more as backing away. Someone who keeps swallowing it will one day suddenly cut off the relationship.
 
+**Gender and cultural norms.** Families and cultures convey different expectations about expressing anger: in some places an angry man counts as "strong" and an angry woman as "bad", elsewhere the reverse or neither. These expectations may influence what you say and what you swallow. We cite no data on this here (we have no reviewed source for it), so it is only worth thinking through as a question: in your environment, who was allowed anger, and who was not?
+
 **Work.** Because of hierarchy and unspoken rules, anger often has to be held back here. The consequence is accumulating tension, which is released on the way home or at home.
 
 **Parenthood.** Anger toward a child can be especially heavy. The guilt is great, and many people hardly dare to talk about it. If you fear that your anger might lead you to hurt your child, ask for help in time.
@@ -125,9 +129,11 @@ Typical triggers: criticism that feels unfair, being interrupted, a broken promi
 
 ## Low, medium and high score {d}
 
-We divide the average into five ranges according to this site's own convention. These limits do not come from research, do not reflect a clinical threshold, and are not tied to other people's results.
+We divide the average into five ranges according to this site's own convention (you see the same on the map). These limits do not come from research, do not reflect a clinical threshold, and are not tied to other people's results.
 
-**Low (below 3).** In the past six months, anger only rarely or just sometimes flooded you. You may really be a calm person, but it is also possible that you suppress anger, don't feel it, or experience it more as sadness. If your Compliant Surrenderer or Detached Protector mode is high in such a case, it is worth looking at that too.
+**Very low (below 2).** In the past six months anger hardly occurred at all. This may be a calm nature, but it may also be that you perceive anger little. If this applies to you too, it is worth checking whether you experience it as sadness or tiredness.
+
+**Low (between 2 and 3).** Anger washed over you rarely or only sometimes. You may really be a calm person, but it is also possible that you suppress the anger, or experience it more as sadness; if this sounds familiar, also look at the value of your Compliant Surrenderer or Detached Protector mode.
 
 **Medium (between 3 and 4).** It shows up from time to time, typically in a situation that feels unfair or at times of exhaustion. This is mostly an everyday experience. You can observe what reliably sets it off and what helps you calm down.
 

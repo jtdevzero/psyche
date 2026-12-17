@@ -24,21 +24,28 @@ updated: 2026-12-15
 
 A tizenkét állítás négy hármasra oszlik, mindegyik egy lovasnak felel meg. Fordított tétel nincs: az 5-ös mindenhol „teljesen igaz”, és minél több ilyen van, annál magasabb a kockázati átlag. A pontszám a négy részátlag átlaga, ezért ha az egyik minta nagyon erős, de a másik három ritka, az összesítés még alacsonynak tűnhet.
 
-A skála a saját szerepedre kérdez, nem a párodéra. Ez fontos, mert a legtöbb ember a másik hibáit látja élesebben, és a sajátját nehezebben. A magas önjellemzett érték ugyanakkor nem mutatja meg, hogy a vitákban valóban így viselkedsz-e, csak azt, hogyan látod magad. Az állítások a modell elemeire íródtak; ez nem a Gottman Intézet vizsgálata vagy kérdőíve, és a magyar vagy bármely más mintán mért pszichometriai adatot nem találtam hozzá.
+A skála a saját szerepedre kérdez, nem a párodéra. Ez fontos, mert a legtöbb ember a másik hibáit látja élesebben, és a sajátját nehezebben. A magas önjellemzett érték ugyanakkor nem mutatja meg, hogy a vitákban valóban így viselkedsz-e, csak azt, hogyan látod magad. Az állítások a modell elemeire íródtak; ez nem a Gottman Intézet vizsgálata vagy kérdőíve, és a magyar vagy bármely más mintán mért pszichometriai adatot nem találtunk hozzá.
 
 Nem mér bántalmazást. Ha a kapcsolatban fenyegetés, megfélemlítés, kontroll vagy fizikai erőszak van, az nem „kommunikációs minta”, és nem oldható meg azzal, hogy a bántalmazott fél jobban kommunikál. Ilyenkor szakmai és biztonsági segítség kell, nem a kérdőív pontszáma. A kockázati tartományokat kényelmi okból vettük fel; nem hivatalos határértékek.
 
 ## Hogyan működik {d}
 
-A négy lovas egymásra épülő lépcsőként is működhet. Egy panasz kritikává válik („mindig elfelejted”), a kritika védekezést hív elő („te se vagy különb”), ez megvetésbe fordulhat („milyen szánalmas vagy”), a végén pedig valaki kivonul. Nem kötelező sorrend, és nem mindenhol így zajlik, de sok kapcsolatban felismerhető.
+[modell] A négy lovas egymásra épülő lépcsőként is működhet, a kérdőív felsorolási sorrendjét követve: egy panasz kritikává válik („mindig elfelejted”), a kritika megvetésbe fordulhat („milyen szánalmas vagy”), a megvetés védekezést hív elő („te se vagy különb”), a végén pedig valaki kivonul. Ez szemléltető sorrend: nem kötelező, és nem mindenhol így zajlik, de sok kapcsolatban felismerhető.
 
-A falazás gyakran nem hűvösség, hanem túlterheltség: az érzések elárasztják a testet, a pulzus megugrik, és a másik szavai már nem jutnak el az emberhez. A kivonulás ilyenkor önvédelem, de a másik fél számára elutasításnak tűnhet.
+Az alábbi párok azt mutatják, hogyan látszik ugyanaz a minta kívülről és hogyan érződhet belülről. Ezek lehetséges olvasatok.
+
+- *Kritika.* Kívülről: „te mindig…”, a személy jellemét minősíti. Belülről: gyakran az érződik, hogy a kérés elveszett, és már csak a csalódás maradt.
+- *Megvetés.* Kívülről: gúny, szemforgatás, fölényes hang. Belülről: az érződhet, hogy elfogyott a türelem, vagy hogy „én többet teszek”.
+- *Védekezés.* Kívülről: ellenpanasz, magyarázkodás. Belülről: sokszor a „nem vagyok rossz ember” védelme.
+- *Falazás.* Kívülről: elhallgatás, elfordulás, kimenés. Belülről: sokszor túlterheltség, nem hűvösség.
+
+[modell] Elárasztottság néven írják le, amikor az érzések elborítják a testet: a pulzus megugrik, és a másik szavai már alig jutnak el az emberhez. Ilyenkor a kivonulás önvédelem, de a másik fél számára elutasításnak tűnhet.
 
 [kutatás] Gottman és Levenson 1992-es vizsgálatában 73 házaspárt néztek meg 1983-ban és 1987-ben. A „nem szabályozott” párokban több volt a negatív érzelemkifejezés, kevesebb a pozitív, nagyobb a védekezés, és több a makacsság és visszahúzódás; körükben nagyobb volt az esély a házasság felbomlására.
 
-[kutatás] Carrère és Gottman 1999-ben 124 újházas pár vitájának első három percét kódolta, és az alapján a hatéves kimenetelt előre tudták jelezni. Gottman és Levenson 1999-ben a vita utáni „visszarendeződést” is vizsgálta, és a közleményben megadott pontosság 82,6%, illetve 92,7% volt a két beszélgetésnél.
+[kutatás] Carrère és Gottman 1999-ben 124 újházas pár vitájának első három percét kódolta, és az alapján a hatéves kimenetelt előre tudták jelezni. Gottman és Levenson 1999-ben egy vita és az azt követő pozitív beszélgetés érzelmi jellemzőiből próbálta megjósolni a válást négy évre: a közlemény szerint a vitából 82,6%, a vita utáni pozitív beszélgetésből 92,7% pontossággal.
 
-[magyarázat] Ezek az eredmények azt mutatják, hogy a vita hangulata és a pozitív–negatív érzelmek aránya a vizsgált mintákban összefüggött a kapcsolat sorsával. Az összefoglalók nem említik, hogy a pontosságot független mintán is ellenőrizték volna, és nem állítják, hogy a négy lovas külön-külön ilyen előrejelző. A nevük inkább Gottman klinikai leírása, amelyből a kérdőív tételei készültek.
+[magyarázat] Ezek az eredmények azt mutatják, hogy a vita hangulata összefüggött a kapcsolat sorsával a vizsgált mintákban. Az összefoglalók nem említik, hogy a pontosságot független mintán is ellenőrizték volna, és nem állítják, hogy a négy lovas külön-külön ilyen előrejelző; a nevük inkább Gottman klinikai leírása, amelyből a kérdőív tételei készültek.
 
 ## Honnan alakulhat ki {d}
 
@@ -54,7 +61,7 @@ A minták eredetét nem lehet kiolvasni a számból; több magyarázat is igaz l
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A kritika mögött sokszor meghallgatottság vagy tisztelet iránti szükséglet áll, amelyet a „te soha” mondat épp elnémít. A megvetés mögött időnként a méltányosság hiánya áll („én mindent megteszek, ő semmit”). A védekezés mögött a „jó ember akarok lenni” szükséglete, a falazás mögött a megnyugvás és a biztonság.
+A kritika mögött sokszor meghallgatottság vagy tisztelet iránti szükséglet áll, a megvetés mögött időnként a méltányosság hiánya („én mindent megteszek, ő semmit”), a védekezés mögött a „jó ember akarok lenni” szükséglete, a falazás mögött a megnyugvás és a biztonság.
 
 A belső konfliktus: szeretnéd, ha a másik megértene, és közben azt is, hogy ne támadjon. A kérés és a támadás között keskeny a határ, és a fáradt ember gyakran a rosszabbik oldalra lép.
 
@@ -68,13 +75,13 @@ A belső konfliktus: szeretnéd, ha a másik megértene, és közben azt is, hog
 - „Inkább elmegyek, mielőtt kimondok valamit.”
 - „Ő kezdte.”
 
-A gondolatok magukban nem baj, viszont az „mindig” és a „soha” szavak általában a személyre vonatkozó ítéletet jelzik, nem a konkrét helyzetre.
+A „mindig” és a „soha” szavak általában a személyre vonatkozó ítéletet jelzik, nem a konkrét helyzetre.
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Leggyakrabban az ismétlődő témák (házimunka, pénz, a rokonok, a gyerekek), a fáradt esték és a már régen lezáratlan sérelmek hozzák elő a mintákat. A hosszú nap végén kevesebb a tűrőképesség.
+Leggyakrabban az ismétlődő témák (házimunka, pénz, a rokonok, a gyerekek), a fáradt esték és a már régen lezáratlan sérelmek hozzák elő a mintákat. 
 
-[modell] A kör: sérelem → kritikus indítás → védekezés → megvetés vagy kivonulás → megoldatlan marad a téma → újabb sérelem. A ciklus nemcsak vitában, hanem a vitára való felkészülésben is él: ha előre félsz egy beszélgetéstől, már támadó vagy elzárkózó módon kezded.
+[modell] A kör: sérelem → kritikus indítás → védekezés → megvetés vagy kivonulás → megoldatlan marad a téma → újabb sérelem. A ciklus a vitára való felkészülésben is él: ha előre félsz egy beszélgetéstől, már támadó vagy elzárkózó módon kezded.
 
 [kutatás] Levenson és Gottman 1985-ben 19 pár három évet követett: a magas élettani felélénkülés a vita alatt a házassági elégedettség későbbi csökkenésével járt. A minta kicsi, az eredmény csoportszintű.
 
@@ -82,19 +89,15 @@ Leggyakrabban az ismétlődő témák (házimunka, pénz, a rokonok, a gyerekek)
 
 **Párkapcsolat.** A négy minta itt jelenik meg legtisztábban. A kérdőív csak egy kapcsolatra szól, és azt sem mutatja meg, melyik partnerhez milyen módon viszonyulsz.
 
-**Család.** Szülő–gyerek viszonyban a kritika és a védekezés ugyanígy előfordul, de a hatalmi helyzet más. A nevelési szerep külön gondolkodást kér.
+**Család és rokonság.** Szülő–gyerek viszonyban a kritika és a védekezés ugyanígy előfordul, de a hatalmi helyzet más; a régi sérelmek a rokonoknál gyorsabban hozhatnak védekezést.
 
 **Munka.** Munkahelyi konfliktusban a falazás gyakran „professzionális” hallgatásként jelenik meg, a megvetés pedig szarkazmusként.
 
-**Barátság.** Közeli barátságokban a védekezés és a kivonulás gyakoribb, mint a nyílt kritika.
-
-**Szülők, rokonok.** Itt a régi sérelmek miatt gyorsabb lehet a védekezés.
-
-**Önkép.** Aki magával szemben is „kritikus lovas”, könnyebben viszi ezt a hangot a kapcsolataiba.
+**Barátság.** Közeli barátságban gyakrabban fordul elő védekezés vagy kivonulás, mint nyílt kritika.
 
 ## Erősségek és vakfoltok
 
-*Magas átlag erősségei.* Őszintén látod a saját mintáidat, és ez már a változás első feltétele. A heves reakciók gyakran szenvedélyből, elköteleződésből fakadnak.
+*Magas átlag erősségei.* Őszintén látod a saját mintáidat, és ez már a változás első feltétele. Lehet, hogy a heves reakciók mögött fontos a kapcsolat, de ez nem szépíti a megvetést: a lenézés akkor is bántó, ha szenvedélyből jön.
 
 *Magas átlag vakfoltjai.* A hangsúly könnyen átcsúszik az önmarcangolásra, amely újabb védekezést szül. Az is lehet, hogy a magas szám a pillanatnyi kimerültséget tükrözi.
 
@@ -114,8 +117,6 @@ Leggyakrabban az ismétlődő témák (házimunka, pénz, a rokonok, a gyerekek)
 
 **Kockázat és bántalmazás.** A négy lovas kölcsönös vitamintázat; a kontroll, a megfélemlítés és az erőszak más kategória.
 
-**Egyéni és páros.** A kutatások párok közti interakciót néztek. Az itt kapott szám egyetlen ember beszámolója, és nem jelzi előre a te kapcsolatod sorsát.
-
 ## Alacsony, közepes és magas pontszám {d}
 
 Az átlagot három tartományra bontottuk: 2,5 alatt, 2,5 és 3,4 között, 3,5-től fölfelé. Ez csak egy gyakorlati beosztás.
@@ -124,7 +125,7 @@ Az átlagot három tartományra bontottuk: 2,5 alatt, 2,5 és 3,4 között, 3,5-
 
 **Közepes (2,5–3,4).** Időnként előfordulnak, főleg fáradtan vagy ismétlődő témánál. Nézd meg, melyik lovas viszi el az átlagot, és mely helyzetekben.
 
-**Magas (3,5-től).** Gyakran használsz kritikát, megvetést, védekezést vagy falazást. Ez nem ítélet, hanem jelzés. Ha a vitákban gyakori a megalázás, a félelem vagy a visszatartott harag, beszélj szakemberrel.
+**Magas (3,5-től).** Gyakran használsz kritikát, megvetést, védekezést vagy falazást. Ez jelzés, nem ítélet. Ha a vitákban gyakori a megalázás, a félelem vagy a visszatartott harag, beszélj szakemberrel.
 
 ## Esetek
 
@@ -133,8 +134,6 @@ Dávid, Ildikó és Péter kitalált szereplők, a példáik egy-egy lehetséges
 ### Dávid, 41 éves, logisztikai vezető
 
 Dávid kockázati átlaga 3,8; a legmagasabb a védekezés. A feleségével való vitában minden panaszra azonnal ellenpanasszal felel, és csak később jut eszébe, hogy a feleség kérése jogos volt.
-
-[példa] Dávid munkahelyén ez az erénye: gyorsan reagál. Otthon viszont a gyorsaság a kárára van.
 
 > „Tudom, hogy elfelejtettem. Csak ne kezdd megint.”
 > „Én csak azt kérdeztem, mikor viszed el.”
@@ -163,7 +162,7 @@ Mit érdemes megfigyelni? Az egyeztetett szünet különbözik a falazástól: v
 
 ### Péter, 58 éves, nyugdíjas tanár
 
-Péter átlaga 2,2, alacsony. Mégis megkéri a feleségét, hogy mondja meg őszintén, melyik lovas jelenik meg nála. A válasz meglepő: a megvetés, mert a gúnyos megjegyzései régóta kopasztják.
+Péter átlaga 2,2, alacsony. Mégis megkéri a feleségét, hogy mondja meg őszintén, melyik lovas jelenik meg nála. A válasz meglepő: a megvetés, mert a gúnyos megjegyzései régóta sértik a feleségét.
 
 [példa] Péter szerint a humora volt a védjegye; a felesége szerint néha vágott.
 
@@ -227,10 +226,10 @@ Jegyezz le, mikor volt gúnyos, szemforgató vagy fölényes mondatod, és mi vo
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a vitáitok újra meg újra megalázásba, fenyegetésbe vagy kiabálásba fordulnak, félsz a párodtól, vagy napokig tartó néma időszakok jönnek, párterapeuta vagy családsegítő segíthet. Erőszaknál és közvetlen veszélynél a 112-t hívd; ha összeomlóban vagy érzelmileg, a 116-123 Lelki Elsősegély fogad.
+Ha a vitáitok újra meg újra megalázásba, fenyegetésbe vagy kiabálásba fordulnak, félsz a párodtól, vagy napokig tartó néma időszakok jönnek, párterapeuta vagy családsegítő segíthet. Erőszaknál és közvetlen veszélynél a 112-t hívd; ha összeomlóban vagy érzelmileg, a 116-123 Lelki Elsősegély fogad. Ha a párod bánt vagy megfélemlít, a rendőrségen kívül az áldozatsegítő szolgálatok és a családon belüli erőszakkal foglalkozó civil segélyvonalak is segíthetnek; a pontos, aktuális elérhetőségüket a hivatalos állami áldozatsegítő oldalon ellenőrizd.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: a szabályozott és nem szabályozott házasságok (Gottman és Levenson 1992), élettani felélénkülés és elégedettség (Levenson és Gottman 1983, 1985), a vita hangulata és a válás (Carrère és Gottman 1999; Gottman és Levenson 1999), a hosszú távú modell (Gottman és Levenson 2002) és annak módszertani kritikája (DeKay és mtsai 2002). Ezek párok csoportjairól szólnak, főleg amerikai mintákból, nem egyéni előrejelzések.
+[kutatás] Alapok: a szabályozott és nem szabályozott házasságok (Gottman és Levenson 1992), élettani felélénkülés és elégedettség (Levenson és Gottman 1983, 1985), a vita hangulata és a válás (Carrère és Gottman 1999; Gottman és Levenson 1999), a hosszú távú modell (Gottman és Levenson 2002) és annak módszertani kritikája (DeKay és mtsai 2002). Ezek párok csoportjairól szólnak, főleg amerikai mintákból; a hivatkozott vizsgálatok többsége házas vagy újházas párokról szól, ezért azonos nemű, nem házas vagy más kultúrájú kapcsolatokra az itt idézett művek alapján nem állíthatunk semmit. Nem egyéni előrejelzések.
 
 Korlátok: a tételek saját fogalmazásúak, mérési adat nélkül, és az önjellemzés nem pótolja a megfigyelést. Nem diagnózis, és bántalmazást nem mér.

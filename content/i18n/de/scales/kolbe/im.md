@@ -25,15 +25,15 @@ Die Einteilung 1–3, 4–6, 7–10 ist unsere eigene Festlegung, kein Schwellen
 
 ## Wie es funktioniert {d}
 
-[modell] Nach dem konativen Modell zeigen die Handlungsmodi deine instinktive Haltung gegenüber Aufgaben. Der Modus Umsetzer beschreibt unter den Modi die Hinwendung zur physischen Wirklichkeit: Du denkst in Raum, Material und Bewegung. Auf der initiierenden Seite sind das Prototyp, Modell, Werkzeug; auf der widerstehenden Seite Begriff, Diagramm, digitales Werkzeug.
+[modell] Nach dem konativen Modell (der Fragebogen beruht auf Kathy Kolbes Modell von 1990; das Originalwerk haben wir nicht durchgesehen, die Beschreibung ist die eigene Zusammenfassung der Redaktion) zeigen die Handlungsmodi deine instinktive Haltung gegenüber Aufgaben. Die Messung hier ist jedoch nur eine selbstberichtete Neigung, und „ich bin nicht geschickt“ kann auch erlernt sein und sich daher durch Übung ändern. Der Modus Umsetzer beschreibt unter den Modi die Hinwendung zur physischen Wirklichkeit: Du denkst in Raum, Material und Bewegung. Auf der initiierenden Seite sind das Prototyp, Modell, Werkzeug; auf der widerstehenden Seite Begriff, Diagramm, digitales Werkzeug.
 
 [magyarázat] Der Punktwert ist eine Tendenz. Wer auf der hohen Seite liegt, greift nicht bei allem zu den Händen, und wer auf der niedrigen liegt, ist nicht ungeschickt. Wichtiger ist: Druck, Müdigkeit oder die Situation können auch einen anderen Stil hervorbringen.
 
 Der Ablauf ist folgender: Es gibt ein Problem, das verstanden werden muss. Der hohe Umsetzer skizziert, baut ein Modell, fühlt es, probiert es aus. Auf der niedrigen Seite schreibt jemand es auf, analysiert es, bespricht es und gibt die greifbare Umsetzung lieber an jemand anderen ab. Beide Wege können zur Lösung führen, aber mit unterschiedlicher Geschwindigkeit und unterschiedlichen Fehlern: Der handfeste Versuch deckt schnell auf, was nicht funktioniert, die Analyse ist günstiger, wenn der Versuch teuer ist.
 
-[kutatás] Den Zusammenhang zwischen handwerklicher Arbeit und Kreativität hat das Kolbe-Modell in keiner Studie untersucht, die ich auf PubMed finden konnte; die Untersuchung von Baer und Oldham aus dem Jahr 2006 mit 170 Beschäftigten maß den Zusammenhang zwischen Zeitdruck am Arbeitsplatz und Kreativität, nicht den Modus Umsetzer.
+[magyarázat] Dieser Modus ist ein theoretischer Rahmen, kein Forschungsergebnis; schließe aus der Skala also nicht auf Ergebnisse im Beruf.
 
-[magyarázat] Dieser Modus ist also ein theoretischer Rahmen, kein Forschungsergebnis, und aus der Skala solltest du nicht auf Arbeitsleistung schließen.
+Die vier Modi im Überblick: Der *Faktensucher* steht für Datensammlung und Genauigkeit, der *Systematiker* für Ordnung und Reihenfolge, der *Schnellstarter* für Risikobereitschaft und Improvisation, der *Umsetzer* für die greifbare Lösung. Jeder hat ein eigenes Kapitel; sie bilden die vier Achsen des Profils, und keiner ist „besser“.
 
 ## Woher es kommen kann {d}
 
@@ -79,6 +79,8 @@ Bei hohem Wert sieht der aufrechterhaltende Kreislauf so aus: Du machst, das gre
 **Arbeit.** Bei hohem Wert helfen Prototyp, Probestück und Arbeit vor Ort. Besteht die Arbeit nur aus Mündlichem und Digitalem, überlege, wie du ein greifbares Element einbringen kannst (Skizze, Modell, Tafel).
 
 **Freundschaft.** Eine gemeinsame Tätigkeit wie Backen, Wandern oder Reparieren ist ein leichter Einstieg ins Treffen. Wenn für dich das Gespräch an erster Stelle steht, ist das ebenfalls in Ordnung.
+
+**Lernen.** Wer mit den Händen lernt (ein Modell baut, ein greifbares Hilfsmittel nutzt, ausprobiert), ist nicht langsamer, sondern kommt auf anderem Weg zum Verstehen. Wenn die Lernsituation nur mündlich und schriftlich ist, kannst du um ein gegenständliches Beispiel oder eine praktische Aufgabe bitten.
 
 **Gesundheit und Körper.** Für viele kann handwerkliche Tätigkeit beruhigend sein. Wenn du die körperliche Müdigkeit aber benutzt, um deinen Gedanken auszuweichen, lohnt es sich zu beobachten, wann es zur Flucht wird.
 

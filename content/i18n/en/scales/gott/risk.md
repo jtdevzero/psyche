@@ -23,15 +23,22 @@ It does not measure abuse. If there is threat, intimidation, control, or physica
 
 ## How it works {d}
 
-The four horsemen can also work as steps that build on one another. A complaint becomes criticism ("you always forget"), criticism calls up defensiveness ("you're no better"), this may turn into contempt ("how pathetic you are"), and in the end someone withdraws. It is not a mandatory order, and it does not go this way everywhere, but in many relationships it can be recognized.
+[modell] The four horsemen can also work as steps that build on one another, following the order in which the questionnaire lists them: a complaint becomes criticism ("you always forget"), criticism may turn into contempt ("how pathetic you are"), contempt calls up defensiveness ("you're no better"), and in the end someone withdraws. This is an illustrative order: it is not mandatory, and it does not go this way everywhere, but in many relationships it can be recognized.
 
-Stonewalling is often not coldness but overwhelm: feelings flood the body, the pulse jumps, and the other person's words no longer reach you. Withdrawal is then self-protection, but to the other person it may look like rejection.
+The pairs below show how the same pattern can look from the outside and how it can feel from the inside. These are possible readings.
+
+- *Criticism.* From the outside: "you always...", judging the person's character. From the inside: often it feels as if the request got lost and only disappointment is left.
+- *Contempt.* From the outside: mockery, eye-rolling, a superior tone. From the inside: it may feel as if patience has run out, or as if "I do more."
+- *Defensiveness.* From the outside: counter-complaint, explaining oneself. From the inside: often the protection of "I'm not a bad person."
+- *Stonewalling.* From the outside: going silent, turning away, leaving the room. From the inside: often overload, not coldness.
+
+[modell] It is described as flooding when feelings overwhelm the body: the pulse jumps, and the other person's words hardly reach you. Withdrawal is then self-protection, but to the other person it may look like rejection.
 
 [kutatás] In Gottman and Levenson's 1992 study, 73 married couples were examined in 1983 and 1987. In the "unregulated" couples there was more negative emotional expression, less positive, more defensiveness, and more stubbornness and withdrawal; among them the chance of the marriage breaking up was higher.
 
-[kutatás] Carrère and Gottman coded the first three minutes of the arguments of 124 newlywed couples in 1999, and on that basis they could predict the six-year outcome. In 1999 Gottman and Levenson also studied the post-argument "recovery," and the accuracy given in the report was 82.6% and 92.7% for the two conversations.
+[kutatás] Carrère and Gottman coded the first three minutes of the arguments of 124 newlywed couples in 1999, and on that basis they could predict the six-year outcome. In 1999 Gottman and Levenson tried to predict divorce over four years from the emotional features of an argument and of a positive conversation after it: according to the report, with 82.6% accuracy from the argument and 92.7% from the positive conversation after the argument.
 
-[magyarázat] These results show that the tone of an argument and the ratio of positive to negative emotions were associated with the fate of the relationship in the samples studied. The summaries do not mention that the accuracy was checked on an independent sample, and they do not claim that the four horsemen are such predictors one by one. Their name is rather Gottman's clinical description, from which the items of the questionnaire were made.
+[magyarázat] These results show that the tone of an argument was associated with the fate of the relationship in the samples studied. The summaries do not mention that the accuracy was checked on an independent sample, and they do not claim that the four horsemen are such predictors one by one; their name is rather Gottman's clinical description, from which the items of the questionnaire were made.
 
 ## Where it can come from {d}
 
@@ -75,15 +82,11 @@ The patterns are most often brought out by recurring topics (housework, money, r
 
 **Partnership.** The four patterns appear most clearly here. The questionnaire concerns only one relationship, and it does not show how you relate to which partner.
 
-**Family.** In a parent–child relationship criticism and defensiveness occur in the same way, but the power position is different. The parenting role calls for separate thought.
+**Family and relatives.** In a parent–child relationship criticism and defensiveness occur in the same way, but the power position is different; old grievances can bring defensiveness faster with relatives.
 
 **Work.** In workplace conflict, stonewalling often appears as "professional" silence, and contempt as sarcasm.
 
 **Friendship.** In close friendships defensiveness and withdrawal are more common than open criticism.
-
-**Parents, relatives.** Defensiveness can be quicker here because of old grievances.
-
-**Self-image.** Someone who is a "critical horseman" toward themselves more easily carries this voice into their relationships.
 
 ## Strengths and blind spots
 
@@ -107,8 +110,6 @@ The patterns are most often brought out by recurring topics (housework, money, r
 
 **Risk and abuse.** The four horsemen are a mutual argument pattern; control, intimidation, and violence are a different category.
 
-**Individual and couple.** The research looked at interaction between partners. The number you get here is one person's account, and it does not predict the fate of your relationship.
-
 ## Low, medium, and high scores {d}
 
 We divided the average into three ranges: below 2.5, between 2.5 and 3.4, from 3.5 upward. This is only a practical grouping.
@@ -126,8 +127,6 @@ Dávid, Ildikó, and Péter are fictional characters; their examples show one po
 ### Dávid, 41, logistics manager
 
 Dávid's risk average is 3.8; the highest is defensiveness. In arguments with his wife he answers every complaint immediately with a counter-complaint, and only later does it occur to him that his wife's request was justified.
-
-[példa] At Dávid's workplace this is his virtue: he reacts fast. At home, however, the speed works against him.
 
 > "I know I forgot. Just don't start again."
 > "I only asked when you're going to take it."
