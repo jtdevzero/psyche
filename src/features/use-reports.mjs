@@ -7,6 +7,7 @@ import {crisisKindsOfRow,crisisBlock} from './crisis.mjs'
 import {reportBook} from './report-book.mjs'
 import {prompts} from './tables.mjs'
 import {mountCsv} from './csv-export.mjs'
+import {mountMail,reportFile70} from './use-mail.mjs'
 export function mountReports({state,latest}){
  const rows=state.history,ids=Object.keys(C)
  if(!rows.length){main.innerHTML='<section class="panel"><h2>Riportok</h2><p>Az első kitöltés után itt választhatod ki a riportba kerülő méréseket.</p><a class="btn" href="#home">Tesztet választok</a></section>';return}
@@ -14,7 +15,7 @@ export function mountReports({state,latest}){
  <p>Jelöld ki a megosztani kívánt méréseket. A napló, a tételes válaszok és a félbehagyott tesztek kimaradnak. A letöltött fájl titkosítatlan.</p>
  <div class="tools"><select id="scope" aria-label="Teszt kiválasztása"><option value="">Minden kérdőív</option>${ids.filter(id=>latest(id)).map(id=>'<option value="'+id+'">'+esc(C[id].title)+'</option>').join('')}</select><button id="recent">Tesztenként a legutóbbi</button><button id="none">Kijelölés törlése</button></div>
  <label><input id="maskReport" type="checkbox"> Csak skálák · dátumok, mérési összefoglalók és idősorok nélkül (PDF és JSON)</label><p>A skálaértékek önmagukban is érzékenyek. Megosztás előtt ellenőrizd az előnézetet és kapcsold ki a böngésző nyomtatási fejléceit.</p><div id="choices"></div>
- <div class="tools"><span id="selected" role="status"></span><button class="btn" id="pdf">Nyomtatás / PDF</button><button id="json">Kijelöltek JSON-fájlba</button></div><div id="csvSlot"></div></div><div id="report"></div>`
+ <div class="tools"><span id="selected" role="status"></span><button class="btn" id="pdf">Nyomtatás / PDF</button><button id="json">Kijelöltek JSON-fájlba</button></div><div id="csvSlot"></div><div id="mailSlot"></div></div><div id="report"></div>`
  const picked=new Set()
  let payload=[]
  function preview(){
@@ -41,6 +42,7 @@ export function mountReports({state,latest}){
   a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,measurements:$('#maskReport').checked?payload.map(({id,title,scales})=>({id,title,scales})):payload},null,2)],{type:'application/json'}))
   a.download='psyche-riport.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
  }
+ mountMail({el:$('#mailSlot'),state,getRows:()=>rows.filter(x=>picked.has(x.time)),getReport:()=>payload.length?reportFile70(rows.filter(x=>picked.has(x.time)),{mask:$('#maskReport').checked}):null})
  choices();mountCsv($('#csvSlot'),()=>rows.filter(x=>picked.has(x.time)),C)
 }
 export function mountSynthesis({raw,state,latest,started,validTheme,timeline,bindTimeline}){
