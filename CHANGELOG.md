@@ -53,6 +53,16 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Tesztek:** új `tests/route-test.mjs` (logika, escape, mentés-ellenőrzés) és `tests/browser-route-test.mjs` (üres állapot, indítás, kipipálás, újratöltés, mentés-visszaállítás, régi mentés, menüpontok, régi hash-ek, 44 px, lusta betöltés, nincs külső kérés); a `backup-test.mjs` új blokkja a `route` kulcsot, az érvénytelen alakokat, az összefésülést és a titkosítást fedi; `tests/lib-routes.mjs` a `route` nézettel bővült.
 - **Nem változott:** pontozás, krízisblokk, a kérdőívek és a tartalom.
 
+## 10.66 – h1 minden nézeten, radar, érintési célpontok (nincs kiadott verzió, a VERSION nem változott)
+
+- **h1:** a `tests/lib-routes.mjs` 82 útvonalából (üres és feltöltött profil, 390 px) 9 nézetnek nem volt `main h1`-je (`#info/ysq`, `#review/who5`, `#preview/who5`, `#compare`, `#compare/ysq`, `#history`, `#map/0`, `#notes`, `#intro`); mostantól mind a 82 nézeten pontosan egy van. A meglévő cím lett h1 (nincs új, duplikált szöveg); a `style.css` `h1.h2v` / `h1.h3v` szabályai a korábbi h2/h3 megjelenést tartják.
+- **Radar (Imágó, Szükséglet-ábra):** a címke közös előtagja („Szükséglet: ”) kikerült az ábrából (a rejtett táblázat teljes nevet ad); a sorok közti távolság `em`, így az érték („3”) nem csúszik a címke alá (korábban a sortávolság viewBox-egység volt, 12 px-es betűnél 7,8 px, vagyis fedés). A viewBox `-90 5 700 440`, a `--radar-label` / `--radar-value` tokenek ehhez igazodnak: a megjelenített címke 320 px-en 12,0 px, 1280 px-en 14,1 px; egyik vizsgált szélességen (320–1280) sem lóg az ábrából.
+- **Radar rácsvonal:** új `--radar-grid` token témánként (világos `#7a8794`, sötét `#6f878e`, aurora `#8b84b4`), a három radar (Big Five, eredménytábla, profil `spider`) `.rg10` osztállyal használja. A `tools/contrast-check.mjs` két új párja (kártyafelület, halvány háttér) 3:1 felett: a `tests/contrast-test.mjs` 198 helyett 210 párt mér, mind rendben. A korábbi rács `currentColor` 0,18–0,4 átlátszósággal készült; a számított arány a belső gyűrűkön és a tengelyeken 1,68:1 (sötét, 0,18) és 1,41:1 (világos, 0,18), a külső gyűrűn 3,09:1 és 2,28:1 (0,4) volt (számítás, böngészőben nem mértem).
+- **Egységes méret:** a Big Five radar betűje 22 egység (korábban 9,0–13,9 px, most 12,3 px felett); a profil `spider` számjelölése r=20 / 22 egység (768 px-en 12,3 px, korábban 8,9 px).
+- **Célpontok:** a 82 útvonalból 65-ön volt 44 px alatti önálló hivatkozás, címke vagy csúszka (a `main a.tag`, `.tools` hivatkozásai, `.hubLine`, `.readTop`, jelölőnégyzet- és rádiócímkék, `input[type=range]`, olvasó-gyorsgombok); mostantól 0. A szövegközi hivatkozások és a jelölőnégyzetek maguk (24 px, a címkéjük 44 px) kivételek.
+- **Teszt:** új `tests/browser-h1-targets-test.mjs` (82 útvonal h1-je és célpontjai; radar kilógás, sorfedés, rácsvonal-kontraszt 320/390/1280 px, világos és sötét); a CI `verify.yml` futtatja. A `tests/contrast-test.mjs` a rácspárokkal bővült.
+- **Nem változott:** pontozás, mentésformátum, krízisblokk. `app.mjs`: 93 021 → 93 101 bájt.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

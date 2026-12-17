@@ -114,7 +114,7 @@ function review(id,mode){
  let current=tabs.some(x=>x[0]===mode)?mode:d.flags?.length?'flag':'gap'
  const sections=[...new Set(t.items.map(x=>x.sec))]
  panel(`<div class="row"><a class="tag" href="#test/${id}">← Kitöltés</a><a class="tag" href="#preview/${id}">${answered(id)===t.items.length?'Eredmény':'Részeredmény'} →</a></div>
- <h2>Válaszok áttekintése</h2><p>${esc(C[id].title)} · ${answered(id)} / ${t.items.length} válasz</p>
+ <h1 class="h2v">Válaszok áttekintése</h1><p>${esc(C[id].title)} · ${answered(id)} / ${t.items.length} válasz</p>
  <div id="reviewTabs" class="tools"></div>
  <div class="tools"><input type="search" aria-label="Kérdés keresése" placeholder="Kérdésszám vagy szöveg">
  ${sections.length>1?`<select id="sectionPick" aria-label="Kérdéscsoport"><option value="">Minden csoport</option>${sections.map((s,i)=>`<option value="${i}">${clean(s.title)||'Csoport '+(i+1)}</option>`).join('')}</select>`:''}</div>
@@ -178,11 +178,11 @@ function filter(limit=9){
 }
 function pairView(id){
  const available=ids.filter(k=>state.history.filter(r=>r.id===k).length>1)
- if(!available.length){panel('<h2>Mérések összehasonlítása</h2><p>Ugyanazt a kérdőívet legalább kétszer kell kitöltened. A korábbi mérésed megmarad.</p><a class="btn" href="#history">Eredményeim</a>');return}
+ if(!available.length){panel('<h1 class="h2v">Mérések összehasonlítása</h1><p>Ugyanazt a kérdőívet legalább kétszer kell kitöltened. A korábbi mérésed megmarad.</p><a class="btn" href="#history">Eredményeim</a>');return}
  if(!available.includes(id))id=available[0]
  const list=state.history.filter(r=>r.id===id)
  const options=list.map((r,j)=>`<option value="${j}">${list.length-j}. mérés · ${stamp(r.time)}</option>`).join('')
- panel(`<span class="tag">ÖSSZEHASONLÍTÁS</span><h2>${esc(C[id].title)}</h2>${crisisRows(list)}
+ panel(`<span class="tag">ÖSSZEHASONLÍTÁS</span><h1 class="h2v">${esc(C[id].title)}</h1>${crisisRows(list)}
  <div class="pairFields"><label>Kérdőív<select id="pairTest">${available.map(k=>`<option value="${k}" ${k===id?'selected':''}>${esc(C[k].title)}</option>`).join('')}</select></label><label>Első mérés<select id="first">${options}</select></label><label>Második mérés<select id="second">${options}</select></label></div>
  <div id="differences" aria-live="polite"></div><p>A változás az adott skála pontjaiban értendő. Önmagában nem bizonyít javulást vagy romlást. Csak azonos kérdőív, azonos skála és azonos pontozási verzió vethető össze.</p><div class="tools"><button id="pairPrint">Nyomtatás / PDF</button><a href="#history">Eredményeim</a></div>`)
  $('#pairTest').onchange=e=>location.hash='compare/'+e.target.value
@@ -240,7 +240,7 @@ function home(){
 function panel(html){main.innerHTML='<section class="panel">'+html+'</section>'}
 function info(id){
  const m=C[id],d=state.drafts[id],t=tests[id]
- panel(`<div class="row"><a class="tag" href="#home">← Tesztkönyvtár</a>${bookmark(id)}</div><h2>${esc(m.title)}</h2>
+ panel(`<div class="row"><a class="tag" href="#home">← Tesztkönyvtár</a>${bookmark(id)}</div><h1 class="h2v">${esc(m.title)}</h1>
  <a class="readChip" href="#read/${id}">Pszichológiai háttér és példák ↗</a><small>${m.count} kérdés · kb. ${m.min} perc</small><p>${clean(m.what)}</p>${versionNote(m)}${sourceNote(id)}<p>${clean(m.who)} ${clean(m.period)}</p>
  <p>${clean(t.header?.intro)}</p><div class="warn">${clean(m.limit)}<br>Mire nem alkalmas? ${clean(m.notFor)}</div>
  <details><summary>Forrás és változat</summary>${clean(m.ver)}</details>
@@ -272,7 +272,7 @@ function previewTest(id){
  const full=left===0?t.evaluate(Object.fromEntries(t.items.map(i=>[i.n,t.options(i)[d.a[i.n]].v]))):null
  const risk=id==='phq9'&&d.a[9]>0
  panel(`<div class="readHead"><div class="readTop"><a href="#test/${id}">← Kérdések</a><a href="#review/${id}">Áttekintés · ${d.flags?.length||0} jelölt ↗</a></div>
- <div class="readHeadRow"><div><small>${esc(C[id].title)}</small><h2>${full?'Eredmény áttekintése':'Részeredmény'}</h2>
+ <div class="readHeadRow"><div><small>${esc(C[id].title)}</small><h1 class="h2v">${full?'Eredmény áttekintése':'Részeredmény'}</h1>
  <p>${answers.length} / ${t.items.length} válasz${left?' · '+left+' van hátra':''}</p></div>
  <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="38" fill="none" stroke="#ffffff30" stroke-width="6"/><circle cx="45" cy="45" r="38" fill="none" stroke="#9ce6cf" pathLength="100" stroke-width="6" stroke-linecap="round" stroke-dasharray="${answers.length*100/t.items.length} 100" transform="rotate(-90 45 45)"/><text x="45" y="51" fill="#fff" text-anchor="middle" font-weight="700" font-size="17">${answers.length>0&&answers.length*100<t.items.length?'&lt;1':Math.floor(answers.length*100/t.items.length)}%</text></svg></div>
  ${!full?'<button id="resume" class="btn">Folytatás az első üres kérdéstől →</button>':''}</div>
@@ -517,7 +517,7 @@ function notes(id){
  const exercise=ids.includes(id)&&track==='scale'?scenarioPrompt(id,index):''
  const pos=location.hash.split('/')[2],prompt=exercise?exercise:day?practicePrompt(id,+track.at(-1)):id==='overview'&&validTheme(pos)?clusters[+pos][3]:course?daily(+track,+index):id==='week'&&/^[0-6]$/.test(pos)?weekData()[Number(pos)].prompt:id==='bf'&&/^trait-[OCEAN]$/.test(pos)?traits[pos.at(-1)][1]:ids.includes(id)&&/^\d+$/.test(pos)?guide[id][Number(pos)]:null
  const m=ids.includes(id)?C[id]:null
- panel(`<span class="tag">SAJÁT JEGYZETEK</span><h2>Napló</h2><a href="#timeline" class="tag">Keresés és címkék →</a><p>${clean(prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
+ panel(`<span class="tag">SAJÁT JEGYZETEK</span><h1 class="h2v">Napló</h1><a href="#timeline" class="tag">Keresés és címkék →</a><p>${clean(prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
  ${exercise?`<a class="tag" href="#read/${id}/${encodeURIComponent(index)}">← Vissza a magyarázathoz</a>`:''}${day?`<a class="tag" href="#practice/${id}">← Saját program</a>`:''}${course?`<a href="#program/${track}" class="tag">← Program</a>${earlier.map(x=>`<details><summary>${stamp(x.time)} · Korábbi válasz</summary><p class="note">${esc(x.text)}</p></details>`).join('')}`:''}
  <textarea aria-label="Bejegyzés" maxlength="8000"></textarea><button class="btn" id="add">Mentés</button>
  ${state.notes.map((n,j)=>`<div class="sp"><small>${stamp(n.time)} · ${esc(C[n.id]?.title||'Reflexió')}</small><p class="note">${esc(n.text)}</p><button data-remove="${j}">Törlés</button></div>`).join('')||stateView('log')}`)
@@ -687,7 +687,7 @@ function center(raw){
  main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE ${VERSION} &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
  <h1>${done.length?'Hol tartok most?':'Mivel kezdjem?'}</h1>
  <p>${state.history.length} mérés · ${drafts.length} folyamatban · ${goals.length} aktív cél</p>
- <a href="#overview/${index}">Összkép ↗</a> &nbsp; <a href="#reports">Riportok ↗</a> &nbsp; <a href="#month">Havi áttekintés ↗</a></div>
+ <a class="tl" href="#overview/${index}">Összkép ↗</a> <a class="tl" href="#reports">Riportok ↗</a> <a class="tl" href="#month">Havi áttekintés ↗</a></div>
  <div class="dial" style="--pct:${100*done.length/ids.length}%"><div><strong>${done.length} / ${ids.length}</strong><span>kitöltött teszt</span></div></div></section>
  ${practiceLink(row?.id||list[0])}<div class="hubGrid"><section class="pane"><small>01 &nbsp; / &nbsp; SAJÁT ÚTVONAL</small><h2>${question}</h2>
  <div class="tools"><label>Téma<select id="hubTheme">${clusters.map(([n],i)=>`<option value="${i}" ${index===i?'selected':''}>${n}</option>`).join('')}</select></label>
@@ -768,7 +768,7 @@ function practice(raw){
  const entries=practiceEntries(id),count=entries.filter(Boolean).length,next=entries.findIndex(n=>!n)
  const goal=state.goals.find(g=>g.id===id&&!g.done)
  main.innerHTML=`<section class="hubHero"><div><small>7 NAP · ÖNREFLEXIÓ</small><h1>${esc(C[id].title)}</h1>
- <p>${clean(C[id].q)}</p><a href="#profile/${id}">Profil és célok ↗</a></div>
+ <p>${clean(C[id].q)}</p><a class="tl" href="#profile/${id}">Profil és célok ↗</a></div>
  <div class="dial" style="--pct:${100*count/7}%"><div><strong>${count} / 7</strong>nap kész</div></div></section>
  <div class="tools"><label>Program választása<select id="practicePick">${ids.map(k=>`<option value="${k}" ${k===id?'selected':''}>${esc(C[k].title)}${practiceEntries(k).some(Boolean)?' · '+practiceEntries(k).filter(Boolean).length+'/7':''}</option>`).join('')}</select></label>
  ${next>=0?`<a class="btn" href="#notes/${id}/day-${next}">${next+1}. nap · ${practiceLabels[next]} →</a>`:'<a class="btn" href="#month">Havi visszatekintés →</a>'}</div>
@@ -798,10 +798,10 @@ function bindExplorer(r){
   const ring=f=>axes.map((_,i)=>point(i,f)).join(' ')
   const pct=Math.round(100*(v-lo)/(hi-lo))
   const chart=n>=3?`<svg viewBox="0 0 320 320" class="spider" role="group" aria-label="Skálák a saját tartományukban">
-   ${[.25,.5,.75,1].map(f=>`<polygon points="${ring(f)}" stroke="currentColor" opacity=".22" fill="none"/>`).join('')}
+   ${[.25,.5,.75,1].map(f=>`<polygon points="${ring(f)}" class="rg10"/>`).join('')}
    <polygon points="${axes.map(([,d],i)=>point(i,(d[1]-d[2])/(d[3]-d[2]))).join(' ')}" fill="#309f923b" stroke="currentColor" stroke-width="2"/>
    ${axes.map(([,d],i)=>{const [x,y]=point(i,1.21),[u,w]=point(i,1)
-    return `<g role="button" tabindex="0" data-spoke="${i}" aria-label="${i+1}. ${clean(d[0])}" aria-pressed="${i===idx}"><path d="M160 160L${u} ${w}" stroke="currentColor" opacity="${i===idx?1:.13}"/><circle cx="${x}" cy="${y}" r="15" fill="${i===idx?'#b45309':'#155565'}"/><text x="${x}" y="${y+5}" text-anchor="middle" fill="white" font-size="16">${i+1}</text></g>`}).join('')}</svg>`:''
+    return `<g role="button" tabindex="0" data-spoke="${i}" aria-label="${i+1}. ${clean(d[0])}" aria-pressed="${i===idx}"><path d="M160 160L${u} ${w}" ${i===idx?'stroke="currentColor"':'class="rg10"'}/><circle cx="${x}" cy="${y}" r="20" fill="${i===idx?'#b45309':'#155565'}"/><text x="${x}" y="${y+7}" text-anchor="middle" fill="white" font-size="22">${i+1}</text></g>`}).join('')}</svg>`:''
   $('#axisView').innerHTML=chart+`<div class="taskBox"><h3>${clean(name)} · ${fmt(v)}</h3>
   <progress max="${hi-lo}" value="${v-lo}"></progress><p>${fmt(lo)}–${fmt(hi)} · A pontod a skála minimumától a teljes tartomány ${pct}%-ánál van. Ez nem népességi percentilis.</p>
   ${prev?`<p>Az előző mérésed ${fmt(prev.value)} volt (${dateOnly(prev.time)}). ${v===prev.value?'Most is ugyanennyi.':('A különbség '+deltaText(v-prev.value)+' pont.')} ${past.length>1?'A korábbi '+past.length+' mérésed mediánja '+fmt(stats.median)+'.':''}</p>`:'<p>Ez az első összevethető értéked ezen a skálán.</p>'}
@@ -1031,7 +1031,7 @@ function route(){
  else if(view==='therapist')therapistView({main,parts:location.hash.slice(1).split('/'),tests,ensureTest,C,crisisKinds,crisisBlock,notice}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
  else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
  else if(view==='paths')routes()
- else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+crisisRows(state.history)+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
+ else if(view==='history')panel('<div class="row"><h1 class="h2v">Eredményeim</h1><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+crisisRows(state.history)+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
  else if(view==='home')home()
  else panel(stateView(view==='result'?'noResult':'noView',{h1:1}))
  skip1?skip1=0:main.focus();scrollTo(0,0)

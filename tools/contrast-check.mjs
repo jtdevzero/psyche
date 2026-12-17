@@ -98,6 +98,8 @@ const PAIRS=[
  ['sávérték (jade) szám / kártyafelület','--jade6','--surface',4.5],
  ['sávjelölő (jade) / kártyafelület','--jade6','--surface',3],
  ['arany szöveg / kártyafelület','--gold6','--surface',4.5],
+ ['radar rácsvonal / kártyafelület','--radar-grid','--surface',3],
+ ['radar rácsvonal / halvány háttér (mist)','--radar-grid','--mist6',3],
  ['sávsín (üres) / kártyafelület','--line','--surface',1.0,'info'],
  ['fókuszgyűrű / oldalháttér','--focus','--page',3],
  ['fókuszgyűrű / kártyafelület','--focus','--surface',3],
