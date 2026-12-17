@@ -3,8 +3,8 @@ id: scs.total
 title: Önegyüttérzés (átlag)
 instrument: scs
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [braun2024, raes2011, neff2019, compassion, muris2017, muris2022, muris2024, macbeth2012, zessin2015, muris2023, kirby2017, wakelin2022, neff2013, leary2007, breines2012, gilbert2004, hill2025]
 related: [scs.SK, scs.SJ, scs.CH, scs.IS, scs.MI, scs.OI, ders.total, ders.nonacc, smi.punitive, smi.healthy, ysq.pu, ysq.us, bf.N, kotodes.anx, brs.total]
 updated: 2026-12-15

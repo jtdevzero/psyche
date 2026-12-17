@@ -3,8 +3,8 @@ id: tki.acc
 title: Alkalmazkodó mód (konfliktusmódok)
 instrument: tki
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kulesa2023, delak2022, kuang2025, emran2020, brown2013]
 related: [tki.comp, tki.coll, tki.compr, tki.avoid, tki.assert, tki.coop, obgy.KI, obgy.HA, ysq.ss, smi.compliant]
 updated: 2026-12-15

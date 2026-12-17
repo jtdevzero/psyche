@@ -3,8 +3,8 @@ id: obgy.KE
 title: Kezdeményezés, kockázat (Gyakorlati önbizalom)
 instrument: obgy
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bandura1977, sheeran2016, gustafsson2017, limburg2017]
 related: [bfne.total, obgy.KI, obgy.HI, obgy.total, ysq.fa, ysq.is, ysq.us, bf.E, bf.N]
 updated: 2026-12-15

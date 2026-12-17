@@ -3,8 +3,8 @@ id: via.perspective
 title: Bölcsesség / perspektíva
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mcgrath2014, ng2017, glueck2018, thomas2017, grossmann2014, grossmann2017, grossmann2021]
 related: [via.judgment, via.learning, via.curiosity, bf.O, smi.wise, scs.CH]
 updated: 2026-12-15

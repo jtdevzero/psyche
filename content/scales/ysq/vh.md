@@ -3,8 +3,8 @@ id: ysq.vh
 title: Sérülékenység
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, naragon2010, shihata2016, yap2015]
 related: [ysq.di, ysq.em, ysq.ab, ysq.pu]
 updated: 2026-12-14

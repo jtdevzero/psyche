@@ -3,8 +3,8 @@ id: via.fairness
 title: Igazságosság
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [sanfey2003, paulus2015, positive, colquitt2001]
 related: [via.teamwork, via.leadership, via.honesty, via.kindness, via.forgiveness, bf.A]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: via.spirituality
 title: Spiritualitás
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [berthold2014, coelhojunior2022, captari2018, balboni2022, park2010, cowden2022]
 related: [via.gratitude, via.hope, via.love]
 updated: 2026-12-15

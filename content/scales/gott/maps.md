@@ -3,8 +3,8 @@ id: gott.maps
 title: Szeretet-térkép (Gottman-térkép, a párod belső világának ismerete)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [carrere2000, driver2004, gable2006, levenson1993, gottman2002]
 related: [gott.strength, gott.fond, gott.turn, gott.repair, ecr.anx, ecr.avd, kotodes.anx]
 updated: 2026-12-15

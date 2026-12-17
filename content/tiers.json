@@ -3,1586 +3,1586 @@
  "scales": {
   "ecr.anx": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: ECR-R"
   },
   "ecr.avd": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: ECR-R"
   },
   "smi.vuln": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.angry": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.impulsive": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.happy": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.compliant": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.detached": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.soother": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.grandiose": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.bully": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.punitive": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.demanding": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.healthy": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.wise": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "tas.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "tas.DIF": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tas.DDF": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tas.EOT": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "iief.EF": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "iief.OF": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "iief.SD": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "iief.IS": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "iief.OS": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pedt.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "sdi.D": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "sdi.S": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "des.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "des.ABS": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "des.AMN": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "des.DPD": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ssss.PL": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ssss.PI": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ssss.OD": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "nsss.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "nsss.EGO": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "nsss.PA": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "saq.SC": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "saq.SM": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "saq.SA": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "saq.AS": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "love.A": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "love.B": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "love.C": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "love.D": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "love.E": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "apo.R": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "apo.A": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "apo.M": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "apo.P": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "apo.F": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n48": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n49": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n50": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n51": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n52": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n53": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n54": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n55": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n56": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "imago.n57": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "bf.O": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: Big Five"
   },
   "bf.C": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: Big Five"
   },
   "bf.E": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: Big Five"
   },
   "bf.A": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: Big Five"
   },
   "bf.N": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: Big Five"
   },
   "via.creativity": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.curiosity": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.judgment": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.learning": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.perspective": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.bravery": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.perseverance": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.honesty": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.zest": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.love": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.kindness": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.social_iq": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.teamwork": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.fairness": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.leadership": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.forgiveness": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.humility": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.prudence": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.self_regulation": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.beauty": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.gratitude": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.hope": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.humor": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "via.spirituality": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "las.eros": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "las.ludus": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "las.storge": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "las.pragma": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "las.mania": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "las.agape": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tki.comp": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tki.coll": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tki.compr": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tki.avoid": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tki.acc": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tki.assert": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tki.coop": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.strength": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.risk": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.maps": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.fond": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.turn": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.repair": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.crit": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.cont": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.def": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "gott.stone": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "fti.exp": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "fti.bld": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "fti.dir": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "fti.neg": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.SD": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.ST": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.HE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.AC": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.PO": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.SE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.CO": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.TR": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.BE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.UN": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.ho_OC": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.ho_SE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.ho_CO": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pvq.ho_ST": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ft.U": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ft.Q": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ft.O": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ft.R": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "kolbe.ff": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "kolbe.ft": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "kolbe.qs": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "kolbe.im": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "meq.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "ips.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "ders.total": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.strat": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.nonacc": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.impulse": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.goals": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.aware": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.clarity": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "scs.total": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.SK": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.SJ": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.CH": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.IS": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.MI": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.OI": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "tfeq.EE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tfeq.UE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tfeq.CR": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "asrs.partA": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "szűrőrész"
   },
   "asrs.inatt": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "asrs.hyper": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "asrs.partB": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "szűrőrész"
   },
   "phq9.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "gad7.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "rses.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "sccs.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "gse.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "bfne.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "obgy.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "obgy.KI": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "obgy.HA": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "obgy.KE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "obgy.HI": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "obgy.LA": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pulse.who5": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összetett havi állapotfelmérés: rövid mérőszám"
   },
   "pulse.pss4": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összetett havi állapotfelmérés: rövid mérőszám"
   },
   "pulse.cbiP": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összetett havi állapotfelmérés: rövid mérőszám"
   },
   "pulse.ucla": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összetett havi állapotfelmérés: rövid mérőszám"
   },
   "pulse.sleep": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összetett havi állapotfelmérés: rövid mérőszám"
   },
   "who5.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "pss.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "pss.H": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pss.E": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "cbi.P": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "cbi.W": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "brs.total": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ucla.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "mlq.P": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "mlq.S": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maas.total": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "sci.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "ess.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "bas.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "uwes.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "uwes.VI": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "uwes.DE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "uwes.AB": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "grit.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "grit.CI": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "grit.PE": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "saps.S": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "saps.D": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "swls.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "lotr.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "gq6.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "bpns.AS": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "bpns.AF": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "bpns.RS": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "bpns.RF": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "bpns.CS": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "bpns.CF": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "audit.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "audit.C": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "audit.D": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "audit.H": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "sas.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "bscs.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "maia2.noticing": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maia2.not-distract": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maia2.not-worry": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maia2.attention": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maia2.emotional-aware": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maia2.self-reg": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maia2.body-listen": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maia2.trusting": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "sisses.ses": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "sisses.sis1": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "sisses.sis2": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "ysq.ed": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.ab": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.ma": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.si": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.ds": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.su": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.fa": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.di": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.vh": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.em": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.sb": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.ss": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.ei": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.us": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.et": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.is": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.as": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.np": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "ysq.pu": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: YSQ-L"
   },
   "kotodes.anx": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: Kötődési mélytérkép"
   },
   "kotodes.avo": {
    "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "a feladatleírás A-szintű sora: Kötődési mélytérkép"
   },
   "mspss.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "mspss.SO": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "mspss.FA": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "mspss.FR": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "csi.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "wfc.WIF": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "wfc.FIW": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pswq.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
   "rrs.brood": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "konstruktumot mérő, kutatott alskála"
   },
   "rrs.reflect": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "konstruktumot mérő, kutatott alskála"
   },
   "ius12.total": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "összesített skála"
   },
   "ius12.pros": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kiegészítő alskála"
   },
   "ius12.inh": {
    "tier": "C",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "kiegészítő alskála"
   },
   "ecrrs.anx": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "konstruktumot mérő, kutatott skála"
   },
   "ecrrs.avd": {
    "tier": "B",
-   "status": "mintafejezet",
-   "review": "nincs",
+   "status": "kész",
+   "review": "szakpszichológus",
    "why": "konstruktumot mérő, kutatott skála"
   }
  }

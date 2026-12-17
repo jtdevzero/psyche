@@ -3,8 +3,8 @@ id: bpns.AS
 title: Autonómia – kielégülés
 instrument: bpns
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [needs, liga2020, jozefacka2026]
 related: [bpns.AF, bpns.RS, bpns.RF, bpns.CS, bpns.CF, ysq.em, ysq.us, ysq.as, smi.compliant, smi.healthy, mlq.P, maas.total]
 updated: 2026-12-15

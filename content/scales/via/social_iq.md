@@ -3,8 +3,8 @@ id: via.social_iq
 title: Szociális intelligencia (VIA)
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mayer2008, joseph2010, sened2017, mcgrath2021, butler2003]
 related: [via.love, via.kindness, via.zest, bf.A, bf.E, ders.total, ecr.anx]
 updated: 2026-12-15

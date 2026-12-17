@@ -3,8 +3,8 @@ id: bscs.total
 title: Önkontroll (BSCS összpontszám)
 instrument: bscs
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [tangney2004, deridder2012, moffitt2011, tice2001, hagger2010, hagger2016]
 related: [sas.total, ders.impulse, ders.total, grit.total, smi.impulsive, bf.C, scs.total]
 updated: 2026-12-15

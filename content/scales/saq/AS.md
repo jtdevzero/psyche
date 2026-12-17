@@ -3,8 +3,8 @@ id: saq.AS
 title: Szexuális asszertivitás (SAQ – Assertiveness)
 instrument: saq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [snell1991, morokoff1997, zhang2022sex, mallory2022, lopezdejuanabad2022]
 related: [saq.SC, saq.SM, saq.SA, smi.compliant, ecr.anx, ecr.avd, ysq.sb]
 updated: 2026-12-15

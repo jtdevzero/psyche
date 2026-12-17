@@ -3,8 +3,8 @@ id: maia2.attention
 title: Figyelem-szabályozás (a figyelem irányítása a testen)
 instrument: maia2
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [body, mehling2012, haase2016, mrazek2013, garfinkel2015, khalsa2018]
 related: [maia2.noticing, maia2.not-distract, maia2.self-reg, maia2.body-listen, ders.strat, bf.C]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: kolbe.im
 title: Megvalósító (Cselekvési módok)
 instrument: kolbe
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [baer2006tp]
 related: [kolbe.ff, kolbe.ft, kolbe.qs, bf.O, bf.C]
 updated: 2026-12-15

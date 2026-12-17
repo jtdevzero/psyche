@@ -3,8 +3,8 @@ id: love.D
 title: Szolgálat
 instrument: love
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [gillespie2019, mostova2022, flicker2025, coy2023]
 related: [love.A, love.B, love.C, love.E, bpns.RF, bpns.RS, gott.turn]
 updated: 2026-12-15

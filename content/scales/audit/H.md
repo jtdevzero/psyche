@@ -3,8 +3,8 @@ id: audit.H
 title: Az ivás következményei (AUDIT, 7–10. tétel)
 instrument: audit
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [saunders1993, reinert2007, wetherill2016, lee2009, williams2011, hellum2022, kaner2018, audit]
 related: [audit.C, audit.D, audit.total, ders.nonacc, ders.impulse, ders.total, smi.punitive, smi.vuln, bf.N, ysq.ss]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: mspss.SO
 title: Jelentős másik (MSPSS alskála)
 instrument: mspss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [zimet1988, zimet1990, dahlem1991, uchino2009, lakey2011, gariepy2016, mspssItems, mspssScale]
 related: [mspss.total, mspss.FA, mspss.FR, ucla.total, ecr.anx]
 updated: 2026-12-16

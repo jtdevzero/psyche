@@ -3,8 +3,8 @@ id: ft.O
 title: Kötelességtudó (Obliger)
 instrument: ft
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kirk2017, ng2012, toli2016, burton2018]
 related: [ft.U, ft.Q, ft.R, bf.C, bf.A, ysq.sb, smi.demanding]
 updated: 2026-12-15

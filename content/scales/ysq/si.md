@@ -3,8 +3,8 @@ id: ysq.si
 title: Társas izoláció / elidegenedés
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, may2022, eisenberger2012, hawkley2010, masi2011, leighhunt2017, spithoven2017, wijk2018, zhang2023, saggino2018, schmitt2014]
 related: [ysq.ds, ysq.ma, ysq.ed, ysq.ab]
 updated: 2026-12-14

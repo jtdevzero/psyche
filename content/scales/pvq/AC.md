@@ -3,8 +3,8 @@ id: pvq.AC
 title: Teljesítmény (Schwartz-értékek)
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, bardi2003, sagiv2022, parksleduc2015, vecchione2022, lee2019, bardi2014]
 related: [pvq.SD, pvq.ST, pvq.HE, bf.C, grit.PE]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: saq.SC
 title: Szexuális tudatosság (SAQ – Consciousness)
 instrument: saq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [snell1991, tavares2020, selice2022, stephenson2017, barlow1986]
 related: [saq.SM, saq.SA, saq.AS, tas.DIF, tas.DDF, maia2.noticing, maia2.body-listen, ecr.avd]
 updated: 2026-12-15

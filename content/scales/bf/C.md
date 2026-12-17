@@ -3,8 +3,8 @@ id: bf.C
 title: Lelkiismeretesség
 instrument: bf
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bogg2004, poropat2009, roberts2006, roberts2017, kotov2010, anglim2020, vukasovic2015]
 related: [bf.N, bf.O, bf.A, bf.E]
 updated: 2026-12-15

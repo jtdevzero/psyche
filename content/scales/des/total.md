@@ -3,8 +3,8 @@ id: des.total
 title: Disszociatív élmények (DES-II összpontszám)
 instrument: des
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bernstein1986, carlson1993, saggino2020, lyssenko2018, kate2020, sofferdudek2017]
 related: [des.ABS, des.AMN, des.DPD, ders.total, ders.aware, tas.total, bf.N, smi.detached, scs.total]
 updated: 2026-12-15

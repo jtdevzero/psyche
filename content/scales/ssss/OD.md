@@ -3,8 +3,8 @@ id: ssss.OD
 title: Nyitott-Direkt szexuális önkép (SSSS)
 instrument: ssss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [andersen1999, mallory2022, astle2025]
 related: [ssss.PL, ssss.PI, saq.SC, saq.SM, saq.AS, ysq.ss, ecr.avd, smi.punitive]
 updated: 2026-12-15

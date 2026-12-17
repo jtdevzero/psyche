@@ -3,8 +3,8 @@ id: via.perseverance
 title: Kitartás
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [duckworth2007, duckworth2009, crede2017, jachimowicz2018, wrosch2003, vukasovic2015, rimfeld2016, mcgrath2014]
 related: [grit.PE, grit.CI, bf.C, via.self_regulation, via.bravery, via.hope]
 updated: 2026-12-15

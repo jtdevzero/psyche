@@ -3,8 +3,8 @@ id: gad7.total
 title: Szorongás (GAD-7 összpontszám)
 instrument: gad7
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [spitzer2006, kroenke2007, akturk2025, hofmann2012, eysenck2007, kotov2010, koutsimani2019]
 related: [ders.total, bf.N, pulse.pss4, pulse.sleep, pulse.cbiP, who5.total, scs.total]
 updated: 2026-12-15

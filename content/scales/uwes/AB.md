@@ -3,8 +3,8 @@ id: uwes.AB
 title: Munkahelyi elmerülés (absorption)
 instrument: uwes
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mazzetti2023, kulikowski2017, shimazu2012, bakker2009, knight2017]
 related: [uwes.VI, uwes.DE, cbi.P, bf.C]
 updated: 2026-12-15

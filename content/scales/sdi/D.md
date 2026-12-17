@@ -3,8 +3,8 @@ id: sdi.D
 title: Partneri vágy (SDI-2)
 instrument: sdi
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [spector1996, moyano2017, callea2021, davies1999]
 related: [sdi.S, iief.SD, iief.OS, ssss.PL, ecr.avd, kotodes.avo, kotodes.anx]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: pulse.ucla
 title: Magányosság a havi állapotképben (UCLA-3, rövid használat)
 instrument: pulse
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [hughes2004, boomsma2007, curtis2025, hawkley2010, cacioppo2010, holtlunstad2015, masi2011, deng2023, feng2026]
 related: [ucla.total, pulse.who5, pulse.pss4, pulse.cbiP, pulse.sleep, bf.E, ecr.avd]
 updated: 2026-12-15

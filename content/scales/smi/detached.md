@@ -3,8 +3,8 @@ id: smi.detached
 title: Elszakadó védő
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, mode, arntz2005, lobbestael2005, yakin2026, hunter2004, yang2022, chawla2007, gross2003, regulation]
 related: [smi.vuln, smi.soother, smi.compliant, smi.healthy, smi.wise, ysq.ei, tas.total, ecr.avd]
 updated: 2026-12-15

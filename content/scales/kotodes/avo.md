@@ -3,8 +3,8 @@ id: kotodes.avo
 title: Elkerülés a kötődési mélytérképen
 instrument: kotodes
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [dozier1992, berant2005, ran2018, koelen2015, roisman2002, roisman2007, fraley2000, luyten2015, eubanks2018, luyten2024]
 related: [kotodes.anx, ecr.avd, ecr.anx, ysq.ds, ysq.ei, ysq.si]
 updated: 2026-12-15

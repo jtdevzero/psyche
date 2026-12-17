@@ -3,8 +3,8 @@ id: mspss.FR
 title: Barátok (MSPSS alskála)
 instrument: mspss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [zimet1988, zimet1990, dahlem1991, lakey2011, holtlunstad2010, uchino2009, mspssItems, mspssScale]
 related: [mspss.total, mspss.SO, mspss.FA, ucla.total, bfne.total]
 updated: 2026-12-16

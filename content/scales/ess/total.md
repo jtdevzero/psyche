@@ -3,8 +3,8 @@ id: ess.total
 title: Nappali álmosság (Epworth-skála összpontszám)
 instrument: ess
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [johns1991, johns1992, rosenthal2008]
 related: [sci.total, pss.total, ders.total, bf.N]
 updated: 2026-12-15

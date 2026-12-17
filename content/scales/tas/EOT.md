@@ -3,8 +3,8 @@ id: tas.EOT
 title: Kifelé irányuló gondolkodás (TAS-20, EOT)
 instrument: tas
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bagby2020, honkalampi2022, gaggero2021, preece2024, lieberman2011, ditzer2023, brewer2016]
 related: [tas.DIF, tas.DDF, tas.total, ders.aware, ders.total, scs.total, bf.O, bf.C, smi.detached, ysq.ei]
 updated: 2026-12-15

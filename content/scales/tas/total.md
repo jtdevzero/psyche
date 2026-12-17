@@ -3,8 +3,8 @@ id: tas.total
 title: Az érzelmek felismerése és kifejezése: a TAS-20 összpontszám
 instrument: tas
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bagby2020, preece2024, luminet2001, brewer2016, honkalampi2022, ditzer2023, gaggero2021, franz2008, shah2016]
 related: [tas.DIF, tas.DDF, tas.EOT, ders.total, ders.clarity, ders.aware, bf.N, kotodes.avo, ecr.avd, smi.detached]
 updated: 2026-12-15

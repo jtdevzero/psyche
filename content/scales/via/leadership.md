@@ -3,8 +3,8 @@ id: via.leadership
 title: Vezetői készség
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [judge2002, cheng2013, beal2003, positive, taras2010]
 related: [via.teamwork, via.fairness, via.humility, via.social_iq, bf.E, bf.C]
 updated: 2026-12-15

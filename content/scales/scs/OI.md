@@ -3,8 +3,8 @@ id: scs.OI
 title: Túlazonosulás
 instrument: scs
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [raes2011, compassion, nolenhoeksema2008, watkins2008, wahl2019, kovacs2020, yamasaki2024, hodgetts2021, macbeth2012, fresco2007, teasdale2002, bernstein2015, gu2015, guo2022, kuyken2016, neff2013]
 related: [scs.MI, scs.total, scs.SK, scs.SJ, scs.CH, scs.IS, ders.aware, ders.strat, ders.nonacc, ders.total, bf.N, smi.vuln, smi.punitive, ysq.ei]
 updated: 2026-12-15

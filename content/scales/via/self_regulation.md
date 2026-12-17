@@ -3,8 +3,8 @@ id: via.self_regulation
 title: Önszabályozás
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [tangney2004, deridder2012, hagger2010, hagger2016, moffitt2011, gross2003]
 related: [via.prudence, via.perseverance, ders.total, ders.strat, scs.total, bf.C, grit.PE]
 updated: 2026-12-15

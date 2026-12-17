@@ -3,8 +3,8 @@ id: via.beauty
 title: A szépség értékelése
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [diessner2008, bai2017, piff2015, bratman2015, positive]
 related: [via.gratitude, via.spirituality, via.curiosity, via.creativity, bf.O, maas.total]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: smi.angry
 title: Dühös gyermek
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, schema, mode, lobbestael2005, dunne2018, lewis2021, lobbestael2009, kjaervik2024, odean2025, oliva2023, bushman2001, xu2024, wijk2018, emotion, origins81]
 related: [smi.vuln, smi.impulsive, smi.bully, smi.punitive, smi.compliant, smi.detached, smi.healthy, smi.wise, ysq.ei, ysq.us, ysq.ma, ders.total]
 updated: 2026-12-15

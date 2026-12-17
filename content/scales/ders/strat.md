@@ -3,8 +3,8 @@ id: ders.strat
 title: Korlátozott szabályozási stratégiák
 instrument: ders
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kaufman2016, hallion2018, raimondi2024, gouveia2022, hofmann2012, regulation, aldao2010, aldao2013, nolenhoeksema2008, wahl2019, kovacs2020, gilbert1998, bonanno2013, sheppes2011, matthews2021, emotion, sloan2026]
 related: [ders.total, ders.nonacc, ders.impulse, ders.goals, ders.aware, ders.clarity, bf.N, smi.vuln, ysq.vh, ysq.ei, scs.OI, scs.MI]
 updated: 2026-12-15

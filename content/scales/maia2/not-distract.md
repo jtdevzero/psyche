@@ -3,8 +3,8 @@ id: maia2.not-distract
 title: Nem-elterelődés (a kellemetlen jelek nem hessegetése)
 instrument: maia2
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [body, mehling2012, colgan2022, haase2016, khalsa2018]
 related: [maia2.noticing, maia2.not-worry, maia2.attention, maia2.body-listen, ders.nonacc, ders.strat]
 updated: 2026-12-15

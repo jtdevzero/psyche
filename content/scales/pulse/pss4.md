@@ -3,8 +3,8 @@ id: pulse.pss4
 title: Stressz a havi pillanatképben (PSS-4)
 instrument: pulse
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [cohen1983, pedersen2026]
 related: [pss.total, pulse.who5, pulse.sleep, pulse.cbiP, pulse.ucla]
 updated: 2026-12-15

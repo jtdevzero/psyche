@@ -3,8 +3,8 @@ id: obgy.LA
 title: Láthatóság, elismerés (Gyakorlati önbizalom)
 instrument: obgy
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mak2019, fredrick2020, patzak2017, bernard2018]
 related: [obgy.KI, obgy.HI, obgy.total, ysq.us, ysq.as, bf.E, scs.IS, scs.CH]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: sci.total
 title: Alvásminőség (SCI összpontszám)
 instrument: sci
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [espie2014, qaseem2016, riemann2017, hawkley2010]
 related: [ess.total, pss.total, ders.total, bf.N]
 updated: 2026-12-15

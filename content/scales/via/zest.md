@@ -3,8 +3,8 @@ id: via.zest
 title: Lelkesedés (VIA)
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [seligman2005, mcgrath2021, soria2023, fredrickson2004, positive, yan2020]
 related: [via.hope, via.love, via.kindness, via.social_iq, bf.E, bf.N, grit.PE]
 updated: 2026-12-15

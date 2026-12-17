@@ -3,8 +3,8 @@ id: las.eros
 title: Eros (szenvedélyes szeretetstílus)
 instrument: las
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [huang1999, hammock2011, erwin1999, benfante2024, clemente2020, bingol2023, hazan1987, neto2002, acevedo2009]
 related: [las.agape, las.mania, las.ludus, kotodes.anx, kotodes.avo, ecr.anx, ecr.avd]
 updated: 2026-12-15

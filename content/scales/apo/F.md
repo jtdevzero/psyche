@@ -3,8 +3,8 @@ id: apo.F
 title: Bocsánat kérése (bocsánatkérési nyelv)
 instrument: apo
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fehr2010, russell2025, beyens2015, beltranmorillas2019]
 related: [apo.R, apo.A, apo.M, apo.P, kotodes.anx, kotodes.avo, smi.punitive]
 updated: 2026-12-15

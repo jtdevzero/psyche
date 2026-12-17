@@ -3,8 +3,8 @@ id: sisses.ses
 title: Szexuális izgalmi hajlam (SES)
 instrument: sisses
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [janssen2002a, janssen2002b, bancroft2000, bancroft2009, janssen2023, carpenter2008, nowosielski2021, louizos2014]
 related: [sisses.sis1, sisses.sis2, ders.total, scs.total, ysq.ds, bf.N, ecr.anx]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: ssss.PI
 title: Erős-Független szexuális önkép (SSSS)
 instrument: ssss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [andersen1999, hoyt2015, astle2025, mallory2022]
 related: [ssss.PL, ssss.OD, saq.SC, saq.SM, smi.vuln, smi.detached, ecr.avd, bf.E]
 updated: 2026-12-15

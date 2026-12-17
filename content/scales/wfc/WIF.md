@@ -3,8 +3,8 @@ id: wfc.WIF
 title: Munka → család konfliktus (WIF)
 instrument: wfc
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [netemeyer1996, allen2000, amstad2011, nohe2015, ford2007, michel2011, byron2005, adam2017, wfcItems, wfcItems2, wfcScale]
 related: [wfc.FIW, cbi.W, cbi.P, uwes.total, pss.total]
 updated: 2026-12-16

@@ -3,8 +3,8 @@ id: ysq.ed
 title: Érzelmi depriváció
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, may2022, vaillancourt2023, arican2023, gable2006, saggino2018, zhang2023]
 related: [ysq.ab, ysq.si, ysq.ma, ysq.su]
 updated: 2026-12-14

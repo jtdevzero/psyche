@@ -3,8 +3,8 @@ id: via.prudence
 title: Óvatosság
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [moffitt2011, tangney2004, watts2018, positive, schwartz2002]
 related: [via.self_regulation, via.judgment, via.humility, bf.C, bf.N, ysq.us]
 updated: 2026-12-15

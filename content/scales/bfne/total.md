@@ -3,8 +3,8 @@ id: bfne.total
 title: Félelem a negatív megítéléstől (BFNE-II)
 instrument: bfne
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [carleton2006, carleton2007, weeks2005, rodebaugh2004, peng2026, hofmann2007, swee2021, dryman2018]
 related: [rses.total, gse.total, scs.total, ysq.si, ysq.ds, ysq.as, smi.compliant, smi.vuln, ecr.anx]
 updated: 2026-12-15

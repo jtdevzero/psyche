@@ -3,8 +3,8 @@ id: cbi.W
 title: Munkához kötött kiégés
 instrument: cbi
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kristensen2005, borritz2006, montgomery2021, demerouti2001, rotenstein2018, aiello2022, salvagioni2017]
 related: [cbi.P, grit.PE, pss.E, bf.C, bf.N]
 updated: 2026-12-15

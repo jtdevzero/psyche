@@ -3,8 +3,8 @@ id: bas.total
 title: Testkép: a test megbecsülése (BAS-2 összpontszám)
 instrument: bas
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [tylka2015, tylka2022, swami2023, linardon2022]
 related: [scs.total, ders.total, ders.nonacc, bf.N, smi.punitive, smi.demanding, tas.total]
 updated: 2026-12-15

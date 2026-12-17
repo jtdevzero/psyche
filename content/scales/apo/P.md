@@ -3,8 +3,8 @@ id: apo.P
 title: Őszinte megbánás (bocsánatkérési nyelv)
 instrument: apo
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fehr2010, hornsey2020, russell2025, beyens2015]
 related: [apo.R, apo.A, apo.M, apo.F, kotodes.anx, kotodes.avo, smi.punitive]
 updated: 2026-12-15

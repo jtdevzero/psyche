@@ -3,8 +3,8 @@ id: pvq.SE
 title: Biztonság
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, fischer2015, sagiv2022, parksleduc2015, bardi2014]
 related: [pvq.CO, pvq.TR, pvq.PO, pvq.ST, pvq.SD, bf.N, bf.C, ecr.anx]
 updated: 2026-12-15

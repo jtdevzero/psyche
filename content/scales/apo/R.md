@@ -3,8 +3,8 @@ id: apo.R
 title: Sajnálat kifejezése (bocsánatkérési nyelv)
 instrument: apo
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fehr2010, russell2025, beyens2015, forster2021]
 related: [apo.A, apo.M, apo.P, apo.F, kotodes.anx, kotodes.avo, smi.vuln, ders.nonacc]
 updated: 2026-12-15

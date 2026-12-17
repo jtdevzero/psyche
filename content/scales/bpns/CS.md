@@ -3,8 +3,8 @@ id: bpns.CS
 title: Kompetencia-kielégülés (BPNSFS)
 instrument: bpns
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [chen2015, ryan2000, liga2020, cordeiro2016, holden2025, huyghebaert2024]
 related: [bpns.CF, bpns.AS, bpns.RS, saps.D, scs.total, ysq.fa, ysq.is]
 updated: 2026-12-15

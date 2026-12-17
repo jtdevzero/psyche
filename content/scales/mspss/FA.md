@@ -3,8 +3,8 @@ id: mspss.FA
 title: Család (MSPSS alskála)
 instrument: mspss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [zimet1988, zimet1990, canty2000, dahlem1991, gariepy2016, rueger2016, cohen1985, mspssItems, mspssScale]
 related: [mspss.total, mspss.SO, mspss.FR, ecr.avd, ysq.ed]
 updated: 2026-12-16

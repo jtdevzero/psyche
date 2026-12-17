@@ -3,8 +3,8 @@ id: pss.H
 title: Tehetetlenség-érzés (észlelt stressz)
 instrument: pss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [cohen1983, yilmazkogar2024, schneider2020, bastianon2020, lee2012, milo2025, hamvai2021, korten2017, maier2016, abramson1978]
 related: [pss.E, bf.N, ders.strat, ders.total]
 updated: 2026-12-15

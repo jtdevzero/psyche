@@ -3,8 +3,8 @@ id: bpns.RS
 title: Kapcsolódás – kielégülés
 instrument: bpns
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [needs, jozefacka2026, liga2020, chen2015]
 related: [bpns.RF, bpns.AS, bpns.CS, kotodes.anx, kotodes.avo, ecr.anx, ecr.avd, ysq.ed, ysq.si, smi.happy, smi.healthy]
 updated: 2026-12-15

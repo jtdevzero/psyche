@@ -3,8 +3,8 @@ id: smi.wise
 title: Bölcs felnőtt
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, mode, grossmann2014, grossmann2017, grossmann2019, grossmann2021, guo2022, compassion, macbeth2012, kirby2017, yakin2026, bamelis2014]
 related: [smi.healthy, smi.happy, smi.punitive, smi.demanding, smi.vuln, smi.angry, smi.impulsive, smi.detached, ysq.is, ysq.ei, ysq.us]
 updated: 2026-12-15

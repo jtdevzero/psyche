@@ -3,8 +3,8 @@ id: scs.SK
 title: Önkedvesség (SCS-SF)
 instrument: scs
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [raes2011, neff2019, compassion, macbeth2012, muris2017, muris2023, zessin2015, leary2007, breines2012, kirby2017, neff2013, wakelin2022, gilbert2004]
 related: [scs.total, scs.SJ, scs.CH, scs.IS, scs.MI, scs.OI, ders.nonacc, ders.total, smi.punitive, smi.healthy, ysq.pu, ysq.us, bf.N]
 updated: 2026-12-15

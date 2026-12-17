@@ -3,8 +3,8 @@ id: smi.bully
 title: Támadó
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, mode, smith2026, cheng2013, baumeister1996, tangney1996, polman2007, dunne2018, lobbestael2005, lobbestael2010, xu2024, kjaervik2024]
 related: [smi.angry, smi.grandiose, smi.punitive, smi.vuln, smi.compliant, smi.healthy, smi.wise, ders.impulse, ysq.ds, ysq.ab]
 updated: 2026-12-15

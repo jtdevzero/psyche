@@ -3,8 +3,8 @@ id: pvq.SD
 title: Önirányítás (Schwartz-értékek)
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, bardi2003, sagiv2022, parksleduc2015, vecchione2022, bardi2009, zercher2015]
 related: [pvq.ST, pvq.HE, pvq.AC, bf.O, grit.CI, smi.compliant]
 updated: 2026-12-15

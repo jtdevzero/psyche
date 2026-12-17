@@ -3,8 +3,8 @@ id: maia2.noticing
 title: Észrevevés (testi érzetek)
 instrument: maia2
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [body, mehling2012, mehling2009, garfinkel2015, khalsa2018, clemente2024]
 related: [maia2.not-distract, maia2.not-worry, maia2.attention, maia2.emotional-aware, maia2.body-listen, ders.nonacc]
 updated: 2026-12-15

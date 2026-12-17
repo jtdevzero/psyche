@@ -3,8 +3,8 @@ id: kolbe.ft
 title: Rendszerező (Cselekvési módok)
 instrument: kolbe
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [toli2016, ophir2009, wiradhany2017]
 related: [kolbe.ff, kolbe.qs, kolbe.im, bf.C, ft.U, smi.demanding]
 updated: 2026-12-15

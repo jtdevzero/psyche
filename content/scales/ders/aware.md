@@ -3,8 +3,8 @@ id: ders.aware
 title: Érzelmi tudatosság hiánya
 instrument: ders
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [gratz2004, kaufman2016, hallion2018, gouveia2022, garfinkel2015, khalsa2018, mehling2012, brewer2016, gaggero2021, hill2012, hogeveen2021, bagby2020, ditzer2023, chawla2007, koelen2015, regulation, gross2003, butler2003, nook2017]
 related: [ders.total, ders.clarity, ders.nonacc, ders.strat, ders.impulse, ders.goals, ysq.ei, ysq.ds, smi.detached, smi.vuln, bf.N, ecr.avd, kotodes.avo, scs.MI, scs.OI]
 updated: 2026-12-15

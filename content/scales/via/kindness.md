@@ -3,8 +3,8 @@ id: via.kindness
 title: Kedvesség (VIA)
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [aknin2013, byrne2023, positive, thielmann2020, weziak2021, seligman2005, mcgrath2021]
 related: [via.love, via.social_iq, via.zest, bf.A, scs.total, ders.total]
 updated: 2026-12-15

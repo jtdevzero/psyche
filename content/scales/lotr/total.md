@@ -3,8 +3,8 @@ id: lotr.total
 title: Optimizmus (LOT-R összpontszám)
 instrument: lotr
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [scheier1994, scheier2021, kim2017, carrillo2019]
 related: [bf.N, scs.total, via.hope, gq6.total, swls.total, pss.total, ysq.ss, smi.vuln]
 updated: 2026-12-15

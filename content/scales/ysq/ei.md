@@ -3,8 +3,8 @@ id: ysq.ei
 title: Érzelmi gátoltság
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, eilert2026, amini2026, sloan2026]
 related: [ysq.ed, ysq.us, ysq.ds, ysq.ss]
 updated: 2026-12-14

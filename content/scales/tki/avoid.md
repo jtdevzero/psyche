@@ -3,8 +3,8 @@ id: tki.avoid
 title: Elkerülő mód
 instrument: tki
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bruce2024, sportsman2007, ogunyemi2010, kulesa2023, labrague2018]
 related: [tki.acc, tki.comp, tki.coll, ecr.avd, kotodes.avo, smi.detached]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: uwes.total
 title: Munkahelyi bevonódás (UWES-9 összpontszám)
 instrument: uwes
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mazzetti2023, kulikowski2017, sonnentag2003, sonnentag2012, shimazu2012, knight2017]
 related: [uwes.VI, uwes.DE, uwes.AB, cbi.P, cbi.W, bf.C, bf.N, grit.PE]
 updated: 2026-12-15

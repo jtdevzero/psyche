@@ -3,8 +3,8 @@ id: pvq.HE
 title: Hedonizmus (Schwartz-értékek)
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, bardi2003, sagiv2022, parksleduc2015, vecchione2022, lee2019]
 related: [pvq.ST, pvq.SD, pvq.AC, bf.E, bf.C, tfeq.EE]
 updated: 2026-12-15

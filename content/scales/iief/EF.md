@@ -3,8 +3,8 @@ id: iief.EF
 title: Erekciós funkció
 instrument: iief
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [rosen1997, cappelleri1999, cappelleri2016, pyke2020, chrysant2013, sexuality]
 related: [iief.OF, iief.SD, iief.IS, iief.OS, ysq.ss, ysq.ei, smi.demanding, ders.total]
 updated: 2026-12-15

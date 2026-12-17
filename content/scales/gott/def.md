@@ -3,8 +3,8 @@ id: gott.def
 title: Védekezés a vitában (Gottman-kapcsolattérkép)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [gottman1992, gottman1993, walker2011]
 related: [gott.crit, gott.cont, gott.stone, gott.repair, gott.turn, smi.vuln, smi.punitive, ysq.ds, ysq.ei]
 updated: 2026-12-15

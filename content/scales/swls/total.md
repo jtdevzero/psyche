@@ -3,8 +3,8 @@ id: swls.total
 title: Élettel való elégedettség (SWLS összpontszám)
 instrument: swls
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [diener1985, pavot1991, esnaola2017, diener2006, diener1995]
 related: [bas.total, uwes.total, grit.total, scs.total, bf.N, bf.E, ders.total]
 updated: 2026-12-15

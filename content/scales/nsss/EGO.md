@@ -3,8 +3,8 @@ id: nsss.EGO
 title: Ego-fókuszú szexuális elégedettség (NSSS)
 instrument: nsss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [stulhofer2010, mcelroy2024, mcnulty2016, strizzi2016]
 related: [nsss.PA, nsss.total, saq.SC, saq.SM, iief.OS, ders.nonacc, maia2.body-listen]
 updated: 2026-12-15

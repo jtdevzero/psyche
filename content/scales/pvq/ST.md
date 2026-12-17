@@ -3,8 +3,8 @@ id: pvq.ST
 title: Stimuláció (Schwartz-értékek)
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, bardi2003, sagiv2022, parksleduc2015, vecchione2022, bardi2009, bardi2014]
 related: [pvq.SD, pvq.HE, pvq.AC, bf.O, bf.E, grit.CI]
 updated: 2026-12-15

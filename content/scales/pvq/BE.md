@@ -3,8 +3,8 @@ id: pvq.BE
 title: Jóindulat
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, cieciuch2012, nezlek2023, boer2013, bardi2003, bojanowska2021covid]
 related: [pvq.UN, pvq.ho_ST, pvq.PO, pvq.AC, pvq.CO, pvq.TR, bf.A, ecr.anx]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: gq6.total
 title: Hála (GQ-6 összpontszám)
 instrument: gq6
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mccullough2002, emmons2003, wood2010, davis2016, cousin2020]
 related: [via.gratitude, mlq.P, uwes.total, scs.total, ders.total, bf.A, bf.N, pss.total]
 updated: 2026-12-15

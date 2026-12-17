@@ -3,8 +3,8 @@ id: iief.OF
 title: Orgazmusfunkció
 instrument: iief
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [rosen1997, shindel2022, pyke2020, serretti2009, sexuality]
 related: [iief.EF, iief.SD, iief.IS, iief.OS, ders.total, smi.detached]
 updated: 2026-12-15
