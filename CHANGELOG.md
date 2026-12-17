@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (13. csomag)
+
+- Kilenc fejezet átdolgozva a lektori jelentés alapján: `bas.total`, `ecr.avd`, `iief.OF`, `love.A`, `pedt.total`, `saq.AS`, `smi.vuln`, `via.forgiveness`, `ysq.fa`.
+- **Súlyos hiba:** `pedt.total`, Cooper-összefoglaló: a „lerövidítette a késleltetési időt” téves volt; a PubMed-absztrakt szerint a technikák két várólistás összehasonlításban 7–9 perccel megnövelték az ejakulációs késleltetési időt, kettőben nem volt különbség. Javítva.
+- Ellenőrzés az absztraktokkal (PubMed): 33 forrás kapott `claimCheck` bejegyzést; három új forrás (`serretti2009`, `snell1991`, `worthington2007`). Eltérés: `ecr.avd` 20. tétel nem partnerviselkedés (22. és 36. maradt), Fraley–Spieker a minták eloszlásáról szól.
+- Új szakaszok és esetek: `ecr.avd` (Lilla), `iief.OF` (Ákos), `love.A` (Anita), `pedt.total` (Kristóf), `smi.vuln` (Lilla), `saq.AS` esetei nemben felcserélve (Bence, Ibolya), önálló „Mikor érdemes segítséget kérni?” szakasz: `via.forgiveness`, `ysq.fa`; 116-123 és 112 a hiányzó helyeken.
+- Eredményoldal-címkék: a PEDT sávjai „Alacsony / Átmeneti / Magas pontszám” lettek (`content/funkcio.mjs`, en/de/hu `results.json`), a `ecr` stílusleírásokból a forrás nélküli százalékok törölve (`content/terkepek.mjs`). Pontozás nem változott.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

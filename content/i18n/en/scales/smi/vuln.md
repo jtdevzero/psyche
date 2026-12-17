@@ -103,6 +103,8 @@ Most people use one of the three styles more than the others, and they switch be
 
 **Loneliness and the Vulnerable Child.** Loneliness refers to an actual or perceived lack of relationships; the mode is broader: it may contain loneliness, but also defencelessness, sadness and fear. Reinhard and colleagues (2022), in people with persistent depression and in healthy controls, found that feeling lonely went together with higher values on the Vulnerable Child, Detached Protector, Angry Child and Punitive Parent modes, and lower values on the Contented Child and Healthy Adult modes. The size of the social network was related only to the Contented Child. The study was cross-sectional, and the modes were measured with a revised version of the questionnaire.
 
+**Lasting emptiness and trauma-like experiences.** [magyarázat] If, besides loneliness or emptiness, recurring bad memories, being on edge, frightening dreams, a strong bodily reaction to events or lack of calm also appear, that is not the territory of this questionnaire. The Vulnerable Child mode is not a trauma questionnaire, and it does not show that anything shocking happened to you. With such signs, your family doctor, a psychologist or a psychiatrist can assess and decide what may help.
+
 **Abandonment schema.** The schema is an enduring belief ("they will leave me"); the mode is the state in which this has just flooded you. The same person can be calm while the schema is there, and flooded when it is activated.
 
 **Sadness and depression.** Sadness is a natural part of life. But if low mood, joylessness and lack of motivation last for weeks, a medical evaluation is warranted, and this questionnaire is not suited to that.
@@ -111,7 +113,7 @@ Most people use one of the three styles more than the others, and they switch be
 
 **Detached Protector.** In the protector mode the feeling doesn't arrive. If the Vulnerable Child value is low but the Detached Protector is high, it may be that the feeling is not missing, you just don't have access to it.
 
-**Happy Child.** It is not the opposite of the Vulnerable Child in the sense of the score, but the two modes often move in inverse directions. If one is high, it is worth looking at the other too.
+**Happy Child.** It is not the opposite of the Vulnerable Child in the sense of the score, but it is conceivable that the two modes move inversely: in the sample of Reinhard and colleagues (2022) the Contented Child mode had a different relationship with loneliness than the Vulnerable Child. If one is high, it is worth looking at the other. If the Vulnerable Child is high and the Contented Child also low, it may mean that there are few playful, light, connected moments, not only a lot of pain; then the task is not just comfort but also looking for small joys and safe closeness. If both modes are high together, that is not a contradiction: someone can be vulnerable and still able to connect with others.
 
 ## Low, medium and high score {d}
 
@@ -129,7 +131,7 @@ A questionnaire's mean is a single number, but the difference among the five ite
 
 ## Cases
 
-The three characters below are fictional: Bence, Ildikó and Márta do not refer to any real person. They show three different life stages and ways of coping; yours may be different.
+The four characters below are fictional: Bence, Ildikó, Márta and Lilla do not refer to any real person. They show four different stages of life and ways of coping; yours may differ.
 
 ### Bence, 24, programmer
 
@@ -189,7 +191,25 @@ What is worth noticing? The doctor didn't treat the "inner child"; she noticed t
 
 [kérdés] Whom could you tell about the weekend silence without having to explain yourself?
 
-**What do the three stories show together?** Bence asked instead of guessing, Ildikó replaced the demand with a request, Márta accepted a professional's help. What they have in common is that nobody silenced the inner child's voice: they answered it from the adult side.
+### Lilla, 19, university student
+
+Lilla shares a rented flat with her girlfriend, Zsófi, and is starting her first year at university. One evening Zsófi says she is going out with her friends and that Lilla need not come. Lilla stays in her room all evening and feels she "has no place anywhere", although she knows Zsófi only wanted to switch off.
+
+[példa] In Lilla's case the Vulnerable Child may strengthen in the first independent, new situations: old friends are far away, the new community is not there yet. The couple is not the cause of the problem but the place where the fear shows.
+
+The next day Zsófi asks:
+
+> "I saw you went quiet. What was it?"
+> "I felt left out."
+> "I didn't mean to. Tell me next time if you want to be with me, and I'll tell you too."
+
+They agree that if one of them wants to be alone or go somewhere, they say so beforehand and ask what the other would like.
+
+What is worth noticing? A new, unfamiliar life situation (first move, new relationship, new city) can strengthen the state. For Lilla it was not an explanation that helped but a rule said in advance.
+
+[kérdés] What would you agree in advance in your relationships to leave less room for guessing?
+
+**What do the four stories show together?** Bence asked instead of guessing, Ildikó replaced the reproach with a request, Márta accepted professional help, and Lilla reduced uncertainty with an agreement said in advance.
 
 ## Communication examples
 

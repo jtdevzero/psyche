@@ -95,9 +95,9 @@ const TOTAL=ITEMS.length;
 
 function scoreTotal(){return ITEMS.reduce((s,it)=>s+(responses[it.n]||0),0);}
 function band(score){
-  if(score<=8)return{key:'none',label:'Nincs PE',color:'#065f46',desc:'Nem PE tartomány'};
-  if(score<=10)return{key:'possible',label:'Valószínű PE',color:'#b8912e',desc:'Határeset — érdemes klinikai konzultáció'};
-  return{key:'yes',label:'PE',color:'#7c2d3c',desc:'PE-tartomány — klinikai jelentőség'};
+  if(score<=8)return{key:'none',label:'Alacsony pontszám',color:'#065f46',desc:'Alacsony szűrőtartomány, nem diagnózis'};
+  if(score<=10)return{key:'possible',label:'Átmeneti pontszám',color:'#b8912e',desc:'Határeset — érdemes klinikai konzultáció'};
+  return{key:'yes',label:'Magas pontszám',color:'#7c2d3c',desc:'Magas szűrőtartomány, nem diagnózis — érdemes szakemberrel megbeszélni'};
 }
 function __run(){
   const s=scoreTotal();

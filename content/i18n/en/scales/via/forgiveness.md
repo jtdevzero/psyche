@@ -23,7 +23,9 @@ It cannot see whether you have forgiven a specific grievance, nor whether it did
 
 ## How it works {d}
 
-[modell] The process is usually not a single decision. First the hurt happens, then the pain, the anger and the experience of injustice. This is followed by processing: you understand what happened and what it meant to you. Only after that can it come about that the anger decreases, the desire for revenge dies down, and you no longer think of the other person on the basis of the grievance alone. This sometimes takes months, at other times years, and it may never come.
+[modell] The process is usually not a single decision. First comes the hurt, then pain, anger and the experience of injustice. This is followed by processing: you understand what happened and what it meant for you. Often the anger then decreases, the desire for revenge fades, and you no longer think of the other only on the basis of the grievance, but the order is not strict. This sometimes takes months, sometimes years, and it may never come.
+
+[modell] The literature distinguishes decisional forgiveness (you decide not to retaliate and to behave differently towards the other) from emotional forgiveness (anger, bitterness and fear really decrease). The two processes do not necessarily go together and may have different paces (Worthington et al., 2007). So it is not "cheating" if the decision is there before the feeling, and not a failure if the feeling is still late.
 
 [kutatás] According to a meta-analysis (Fehr et al., 2010; 175 studies, 26,006 participants), forgiveness was most strongly related to empathy (r = 0.51), apology (0.42) and anger (−0.41), and negatively to the perception of harmful intent (−0.49). Gender had no effect, and age a negligible one.
 
@@ -91,6 +93,8 @@ Maintaining cycle: the memory of the hurt revives, the anger intensifies, the re
 **Self-forgiveness.** The scale is about forgiveness of others; toward yourself it is a different process, which the self-compassion questionnaires touch on.
 
 **Abuse.** If there is lasting threat, control or violence, forgiveness is not a solution and not an expectation. What matters is safety.
+
+**Religious and cultural expectations.** In many communities forgiveness is a virtue, even a duty ("a good person forgives", "the family sticks together"). This can give support but can also become pressure, especially if what is asked is that the hurt be kept silent instead of forgiven. Your own tradition may link forgiveness to repentance, reparation or distance as well, not only to restoring the relationship. Self-forgiveness (letting go of your own mistakes) is a separate process: the same pace or path does not necessarily lead to it as to forgiving someone else.
 
 ## Low, medium and high scores {d}
 
@@ -193,6 +197,10 @@ Write a letter to the one who hurt you, but don't hand it over. Write what you f
 Observe when and in what situation your anger bursts out, and what you gain and lose by it.
 
 *Careful:* don't condemn yourself either while you do it.
+
+## When is it worth asking for help?
+
+It is worth asking for help if the anger has not eased for months and burdens your sleep, your relationships or your work; if because of the pressure to forgive you give up your own boundaries again and again; or if the hurt is still going on, recurs, or involves threats, control or violence. In the latter case the first step should not be forgiveness but your safety: a trusted person, your family doctor, a professional working with abuse or a victim support service can help. For emotional support the Emotional First Aid Telephone Service can be called on 116-123 (free, round the clock), and in immediate danger 112.
 
 ## Literature and limits {d}
 

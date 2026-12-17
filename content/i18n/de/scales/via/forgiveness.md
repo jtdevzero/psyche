@@ -23,7 +23,9 @@ Sie sieht nicht, ob du eine konkrete Kränkung vergeben hast, und auch nicht, ob
 
 ## Wie es funktioniert {d}
 
-[modell] Der Prozess ist in der Regel keine einzelne Entscheidung. Zuerst geschieht die Kränkung, dann kommen der Schmerz, die Wut und das Erleben von Ungerechtigkeit. Darauf folgt die Verarbeitung: Du verstehst, was geschehen ist und was es für dich bedeutete. Erst danach kann es dazu kommen, dass die Wut nachlässt, der Rachewunsch erlischt und du an den anderen nicht mehr nur aufgrund der Kränkung denkst. Das dauert manchmal Monate, manchmal Jahre, und es kann sein, dass es nie kommt.
+[modell] Der Prozess ist meist keine einzelne Entscheidung. Zuerst geschieht die Verletzung, dann kommen Schmerz, Wut und das Erleben von Ungerechtigkeit. Es folgt die Verarbeitung: Du verstehst, was geschehen ist und was es für dich bedeutete. Oft lässt danach die Wut nach, der Rachewunsch erlischt, und du denkst an den anderen nicht mehr nur aufgrund der Kränkung, die Reihenfolge ist aber nicht streng. Das dauert manchmal Monate, manchmal Jahre, und es kann sein, dass es nie kommt.
+
+[modell] Die Literatur unterscheidet die entscheidungsbasierte Vergebung (du entscheidest, nicht zu vergelten und dich dem anderen gegenüber anders zu verhalten) von der emotionalen Vergebung (Wut, Bitterkeit und Angst nehmen wirklich ab). Die beiden Prozesse gehen nicht unbedingt zusammen und können ein unterschiedliches Tempo haben (Worthington et al., 2007). Es ist also kein „Betrug“, wenn die Entscheidung vor dem Gefühl da ist, und kein Scheitern, wenn das Gefühl noch auf sich warten lässt.
 
 [kutatás] Laut einer Metaanalyse (Fehr et al., 2010; 175 Studien, 26 006 Teilnehmende) hing Vergebung am stärksten mit Empathie (r = 0,51), Entschuldigung (0,42) und Wut (−0,41) zusammen, und negativ mit der Wahrnehmung böser Absicht (−0,49). Das Geschlecht hatte keinen Einfluss, das Alter einen vernachlässigbaren.
 
@@ -91,6 +93,8 @@ Aufrechterhaltender Kreislauf: Die Erinnerung an die Kränkung lebt auf, die Wut
 **Selbstvergebung.** Die Skala handelt von der Vergebung gegenüber anderen; dir selbst gegenüber ist es ein anderer Prozess, den die Fragebögen zum Selbstmitgefühl berühren.
 
 **Misshandlung.** Wenn eine anhaltende Bedrohung, Kontrolle oder Gewalt besteht, ist Vergebung keine Lösung und keine Erwartung. Wichtig ist die Sicherheit.
+
+**Religiöse und kulturelle Erwartungen.** In vielen Gemeinschaften ist Vergebung eine Tugend, sogar eine Pflicht („ein guter Mensch vergibt“, „die Familie hält zusammen“). Das kann stützen, aber auch zum Druck werden, besonders wenn statt der Vergebung das Verschweigen der Verletzung verlangt wird. Deine eigene Tradition kann Vergebung auch mit Reue, Wiedergutmachung oder Abstand verbinden, nicht nur mit der Wiederherstellung der Beziehung. Selbstvergebung (das Loslassen eigener Fehler) ist ein eigener Prozess: Nicht unbedingt führt dasselbe Tempo oder derselbe Weg dorthin wie zur Vergebung gegenüber anderen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -193,6 +197,10 @@ Schreib einen Brief an den, der dich gekränkt hat, aber gib ihn nicht ab. Schre
 Beobachte, wann und in welcher Situation deine Wut hochkommt und was du damit gewinnst und verlierst.
 
 *Pass auf:* Verurteile dabei auch dich selbst nicht.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Es lohnt sich, Hilfe zu suchen, wenn die Wut seit Monaten nicht nachlässt und deinen Schlaf, deine Beziehungen oder deine Arbeit belastet; wenn du wegen des Drucks zu vergeben immer wieder deine eigenen Grenzen aufgibst; oder wenn die Verletzung noch andauert, sich wiederholt oder mit Drohungen, Kontrolle oder Gewalt einhergeht. Im letzten Fall sollte der erste Schritt nicht die Vergebung sein, sondern deine Sicherheit: Eine vertraute Person, dein Hausarzt, eine Fachkraft für Gewalt oder ein Opferhilfedienst können helfen. Für seelische Unterstützung ist der Telefondienst Erste Hilfe für die Seele unter 116-123 erreichbar (kostenlos, rund um die Uhr), bei unmittelbarer Gefahr die 112.
 
 ## Literatur und Grenzen {d}
 

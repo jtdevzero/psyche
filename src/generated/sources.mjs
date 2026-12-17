@@ -4446,6 +4446,24 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "serretti2009": [
+  "Serretti és Chiesa · Treatment-emergent sexual dysfunction related to antidepressants: a meta-analysis",
+  "Metaanalízis",
+  "19440080",
+  2009
+ ],
+ "snell1991": [
+  "Snell és mtsai · Development of the Sexual Awareness Questionnaire: Components, reliability, and validity",
+  "Mérőeszköz-fejlesztés",
+  "https://doi.org/10.1007/BF00850140",
+  1991
+ ],
+ "worthington2007": [
+  "Worthington és mtsai · Forgiveness, Health, and Well-Being: A Review of Evidence for Emotional Versus Decisional Forgiveness, Dispositional Forgivingness, and Reduced Unforgiveness",
+  "Áttekintés",
+  "https://doi.org/10.1007/s10865-007-9105-8",
+  2007
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

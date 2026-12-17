@@ -99,6 +99,8 @@ Schlechter fühlen kannst du dich in deinem Körper im Badeanzug, auf einem Foto
 
 **Körperbildstörung.** Der Punktwert ist nicht diagnostisch; bei anhaltendem Leiden kann eine Fachperson helfen.
 
+**Gewichtsstigma, Krankheit, Behinderung.** [magyarázat] Wertschätzung ist kein „Schönheitserlebnis“ und bedeutet nicht, dass du dir gefällst. Wer täglich stigmatisierenden Bemerkungen, unzugänglichen Räumen oder einer medizinischen Sprache begegnet, die den Körper als fehlerhaft darstellt, beantwortet die zehn Aussagen nicht nur aus der inneren Beziehung, sondern auch danach, was die Umgebung gibt. Mit einer chronischen Krankheit oder Behinderung heißt Wertschätzung oft, zu respektieren, was dein Körper aushält, und zu fordern, was er braucht, statt nach Fehlern zu suchen. Die Vielfalt der Körper ist keine Ausnahme auf der Skala; die Skala zeigt diese Vielfalt nur nicht.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Ich habe drei Bereiche um die Durchschnitte drei und vier gezogen; das sind Lösungen dieser Seite, nicht aus einer Studie.

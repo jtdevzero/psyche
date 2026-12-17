@@ -32,13 +32,15 @@ A három tartomány (ritka, közepes, gyakori) a felület önkényes beosztása;
 
 A modell lényege, hogy ugyanaz a gesztus nem mindenkinél ugyanannyit mond. Ha a szavak a fő csatornád, a kimondott elismerés megerősít, a hiánya pedig üressé teheti az amúgy gondos hétköznapokat. A modell szerint a félreértés ott keletkezik, hogy mindenki a saját nyelvén próbál szeretni.
 
-[kutatás] Chapman legfontosabb állítását 2025-ben Flicker és Sancier-Barbosa tesztelte egy 696 fős mintán, és az állítás nem igazolódott: aki a társa elsődleges nyelvén kapott többet, nem lett emiatt elégedettebb. A szerzők szerint a szavak (és a közös idő) ennél is jobban jelezték, mennyire érzi valaki szeretve magát és mennyire elégedett.
+[kutatás] Chapman legfontosabb állítását 2025-ben Flicker és Sancier-Barbosa tesztelte egy 696 fős mintán, és az állítás ebben a vizsgálatban nem igazolódott: aki a társa elsődleges nyelvén kapott többet, nem lett emiatt elégedettebb vagy szeretettebb. Az elismerő szavak és a közös idő viszont jobban jelezte az észlelt szeretetet és a kapcsolati elégedettséget, mint az, hogy a társ elsődleges nyelvén kapott-e valaki többet.
 
-[magyarázat] Ez nem azt bizonyítja, hogy a szavak mindenkinek fontosak, hanem azt, hogy a „mindenkinek van egy fő nyelve, és csak azon számít a törődés” állítás nem állta meg a helyét. A szavak ebben a mintában általánosan hasznos csatornának tűntek.
+[kutatás] Más vizsgálatok vegyes képet adnak. Mostova és munkatársai (2022) 100 heteroszexuális párnál azt találták, hogy aki úgy fejezte ki az érzéseit, ahogy a társa kívánta, az elégedettebb volt a kapcsolatával és a szexuális életével, az empátia szerepére utaló jel csak a férfiaknál látszott. Coy és Rodriguez (2023) 84 párnál azt találta, hogy az emberek gyakran tévesen ítélik meg a társuk kedvelt szeretetjeleit, és a pontosabb ismeret nagyobb elégedettséggel járt együtt. Ezek összefüggések, nem bizonyítékok arra, hogy a „nyelv” egyezése okozza az elégedettséget.
+
+[magyarázat] Ez nem azt bizonyítja, hogy a szavak mindenkinek fontosak. Azt mutatja, hogy a „mindenkinek van egy fő nyelve, és csak azon számít a törődés” állítás egy vizsgálatban nem talált megerősítést. Ami a vizsgálatok közös magja lehet, az inkább az, hogy a társad kedvelt jeleinek ismerete és a rájuk adott figyelem többet számíthat, mint az, hogy megkaptad-e az „elsődleges nyelvedet”.
 
 [kutatás] Gable és munkatársai 79 randizó párt videóztak, miközben jó és rossz hírekről meséltek egymásnak. Két hónap múlva a jó hírekre adott reakciók összefüggtek a kapcsolat állapotával és a szakítással, méghozzá erősebben, mint a rossz hírekre adottak.
 
-[magyarázat] Az elismerés tehát nem csupán kedves extra lehet: az, hogyan reagál a társad a jó hírekre, a kapcsolat egyik jelzője lehet. A vizsgálat kicsi és fiatal párokat érintett, ezért óvatosan általánosíts.
+[magyarázat] A társ reagálása a jó hírekre a kapcsolat egyik jelzője lehet. Ez rokon azzal, amit az elismerő szavak jelentenek, de nem azonos velük: a vizsgálat nem a „szeretetnyelvet”, hanem a jó hírekre adott válaszokat mérte. Kicsi és fiatal párokat érintett, ezért óvatosan általánosíts.
 
 A különbség a „kedves szó” és az „elismerő mondat” között a konkrétság. A „jó vagy” kellemes, a „ahogy a vitában nem emelted fel a hangod, azt láttam és értékeltem” hatása nagyobb lehet, mert látszik, hogy valaki figyelt.
 
@@ -84,7 +86,7 @@ A nyelv akkor lesz érzékeny pont, amikor valami sikerül (vizsga, projekt, ott
 
 **Barátság.** Egy jól időzített üzenet („gondoltam rád”) kapcsolatot tarthat fenn.
 
-**Egyedüllét.** Párkapcsolat nélkül is létezik: barátok, kollégák, saját belső hang. Az önmagadnak mondott mondatok sem mindegy, milyenek.
+**Egyedüllét.** Párkapcsolat nélkül is létezik: barátok, kollégák, saját belső hang. Az sem mindegy, milyen mondatokat mondasz magadnak.
 
 ## Erősségek és vakfoltok
 
@@ -100,7 +102,7 @@ A nyelv akkor lesz érzékeny pont, amikor valami sikerül (vizsga, projekt, ott
 
 **Szavak és hízelgés.** Az őszinte, konkrét elismerés más, mint a hízelgés vagy a manipuláló dicséret.
 
-**Szavak és bántalmazás.** Ha a kedves mondatok mellett megaláznak vagy fenyegetnek, az már nem szeretetnyelv.
+**Szavak és bántalmazás.** Ha a kedves mondatok mellett megaláznak vagy fenyegetnek, az már nem szeretetnyelv. Jelek lehetnek: a dicséretet kontroll követi („azért mondom, mert szeretlek, ezért nem mehetsz el”), a szavakkal kisebbítenek, megaláznak, elszigetelnek a barátoktól, vagy kimondatlanul félsz attól, mit szólna a másik. Ez nem kommunikációs különbség, hanem bántalmazás lehet. Ha ismerős, ne a „nyelvet” próbáld megtanulni: keress bizalmas segítőt.
 
 **Átmeneti állapot.** Egy rossz hét vagy magány felerősítheti az igényt.
 
@@ -110,7 +112,7 @@ Az alábbi tartományokat a felület találta ki.
 
 **Ritka (0–3).** A szavak ritkán nyertek a párosításokban. Ez nem közömbösség: más lehetőségek szóltak hozzád erősebben.
 
-**Közepes (4–8).** A szavak fontosak, de nem egyedüli forrásai a szeretetélménynek. A legtöbb ember itt helyezkedik el, mert 30 pontot szór szét öt nyelv között.
+**Közepes (4–8).** A szavak fontosak, de nem egyedüli forrásai a szeretetélménynek. Az öt nyelv átlaga 6 pont, ezért sokan a középső sávban találhatják magukat.
 
 **Gyakori (9–12).** A kimondott elismerés nálad gyakran előbbre kerül a többinél. Ez erősség lehet, ha el tudod mondani a másiknak is. Ha közben fájdalmas, hogy nem kapsz elég szót, beszélj róla a társaddal.
 
@@ -118,7 +120,7 @@ Egyik sáv sem „jobb”. Az számít, hogy a pontszám segít-e a beszélgeté
 
 ## Esetek
 
-Marcell, Ildikó és Gyula három kitalált ember; szemléltetésre valók.
+Marcell, Ildikó, Gyula és Anita kitalált emberek; szemléltetésre valók.
 
 ### Marcell, 31 éves, futár
 
@@ -136,7 +138,7 @@ Megegyeznek egy közös jegyzetfüzetben: egyetlen mondat egymásnak, minden nap
 
 ### Ildikó, 52 éves, könyvelő
 
-Ildikó férje ritkán dicsér, de szinte mindent megcsinál otthon. Ildikó úgy érzi, a szeretet megvan, csak „süket”.
+Ildikó férje ritkán dicsér, de szinte mindent megcsinál otthon. Ildikó úgy érzi, a szeretet megvan, csak mintha más nyelven beszélnének.
 
 [példa] Ildikónál a szavak hiánya a másik nyelvet beszélő partner mellett fáj. Nem a szeretet kérdőjeleződik meg, hanem a fordítás.
 
@@ -152,7 +154,7 @@ A férj kényelmetlenül, de megpróbálja: heti egyszer elmond egy konkrétumot
 
 Gyula özvegy, a lánya naponta telefonál. Mégis hiányzik neki, hogy valaki megmondja, hasznos még.
 
-[példa] Gyulánál a szavak az elismerés és a közösségi szerep hiányát jelzik. A hely nem feltétlenül egy párkapcsolat.
+[példa] Gyulánál a szavak az elismerés és a közösségi szerep hiányát jelzik. Ez az igény párkapcsolaton kívül is él.
 
 > „Apa, jól vagy?”
 > „Jól. Csak úgy érzem, már nem kell senkinek a tudásom.”
@@ -162,7 +164,19 @@ Gyula heti egy délutánt kap az unokával, és megint érzi, hogy számít.
 
 [kérdés] Ki mondhatná neked azt, hogy számítasz, és te kitől kérnéd?
 
-**Mit mutat a három történet együtt?** Marcellnél a kimondott mondatot, Ildikónál a két nyelv közötti fordítást, Gyulánál a szerep elismerését kellett megtalálni. A közös az, hogy a vágyat ki lehetett mondani.
+### Anita, 29 éves, projektmenedzser
+
+Anita a munkahelyén szinte minden nap kap dicséretet a főnökétől („zseniális vagy”, „nélküled nem menne”), mégis egyre üresebbnek érzi. Ha ritkán is, de ugyanez a főnök estig bent tartja, és a kérését nehéz visszautasítani.
+
+[példa] Anitánál a szavak két arcot mutatnak: a dicséret jólesik, de nem kapcsolódik konkrét észrevételhez, és szinte mindig kérés vagy elvárás követi. A szavak itt kevésbé a megerősítést, inkább a lekötelezést szolgálják.
+
+Egy kolléganője mondja neki egyszer: „Tegnap tisztán láttam, hogy átírtad az ügyfélprezentáció elejét, és attól lett érthető.” Anita napokig emlékszik erre, a főnöke dicséretére viszont alig.
+
+Mire figyelj? A hízelgés és az elismerés különbsége a konkrétságban, a viszonosságban és abban rejlik, hogy a dicséret után szabadon nemet mondhatsz-e.
+
+[kérdés] Kinek a szavaira hallgatsz szívesen, és kinél érzed, hogy a szó mögött van valami igény?
+
+**Mit mutat a négy történet együtt?** Marcellnél a kimondott mondatot, Ildikónál a két nyelv közötti fordítást, Gyulánál a szerep elismerését, Anitánál a hiteles és a hízelgő szó különbségét kellett megtalálni. A közös az, hogy a vágyat ki lehetett mondani, és hogy a szónak a másik szabadságát tiszteletben kellett tartania.
 
 ## Kommunikációs példák
 
@@ -209,10 +223,10 @@ Amikor dicsérnek, mondd csak annyit: „köszönöm”, és ne hárítsd el. Es
 
 ## Mikor érdemes segítséget kérni?
 
-Nem kell megvárni a válságot: ha heteken át fáj, hogy nem hallasz elismerő szót, ha a kapcsolatban a szavak megalázók vagy fenyegetők, vagy ha mindehhez mély szomorúság társul, pszichológus vagy párterapeuta jó első lépés. Ha eszedbe jut, hogy nem akarsz élni, ingyen hívhatod a 116-123-at (Lelki Elsősegély); ha te vagy más azonnali veszélyben van, a 112-n kérj segítséget.
+Nem kell megvárni a válságot: ha heteken át fáj, hogy nem hallasz elismerő szót, ha a kapcsolatban a szavak megalázók vagy fenyegetők, vagy ha mindehhez mély szomorúság társul, pszichológus vagy párterapeuta jó első lépés. Ha a társad megaláz, fenyeget vagy félsz tőle, ne párterapeutával kezdd, hanem olyan szakemberrel, aki bántalmazással foglalkozik; erről a háziorvosod vagy a védőnőd is tud tájékoztatni. Ha eszedbe jut, hogy nem akarsz élni, vagy csak beszélnél valakivel, ingyen hívhatod a 116-123-at (Lelki Elsősegély); ha te vagy más azonnali veszélyben van, a 112-n kérj segítséget.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Négy vizsgálatot használtunk. Flicker és Sancier-Barbosa (2025) a modell fő állítását nem tudta megerősíteni. Mostova és munkatársai (2022) 100 párnál azt találták, hogy a társ kívánsága szerinti kifejezés elégedettebbé tette a feleket, ez azonban egyszeri felmérés. Coy és Rodriguez (2023) 84 párnál a társ igényeinek pontosabb ismeretét látta együtt járni nagyobb elégedettséggel. Gable és munkatársai (2006) a jó hírekre adott válaszokat figyelték meg.
+[kutatás] Négy vizsgálatra támaszkodtam. Flicker és Sancier-Barbosa (2025) a modell fő állítását nem tudta megerősíteni. Mostova és munkatársai (2022) 100 párnál azt találták, hogy a társ kívánsága szerinti kifejezés együtt járt az elégedettséggel; ez egyetlen felmérés. Coy és Rodriguez (2023) 84 párnál a társ igényeinek pontosabb ismeretét látta együtt járni nagyobb elégedettséggel. Gable és munkatársai (2006) a jó hírekre adott válaszokat figyelték meg.
 
-Összességében a modell tudományos háttere gyenge és vegyes. A felületi kérdőív saját fordítás, nem validált, és a kényszerválasztás miatt hivatalos eszközökkel nem vethető össze. Diagnózist nem ad, kapcsolatot nem minősít; a pontszám egy időszakot rögzít, és a beszélgetés a társaddal többet mond el nála.
+A modell tudományos háttere gyenge és vegyes. A felületi kérdőív saját fordítás, nem validált, és a kényszerválasztás miatt hivatalos eszközökkel nem vethető össze. Diagnózist nem ad, kapcsolatot nem minősít; a pontszám egy időszakot rögzít, és a beszélgetés a társaddal többet mond el nála.

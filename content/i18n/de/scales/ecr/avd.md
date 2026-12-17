@@ -21,7 +21,7 @@ Die achtzehn Aussagen decken drei Bereiche ab: das Teilen innerer Gefühle (zum 
 
 Für die Auswertung ist wichtig zu wissen, dass von den achtzehn Aussagen zwölf umgekehrt gewertet werden (die 4., 8., 16., 18., 20., 22., 24., 26., 30., 32., 34., 36.), weil sie die Bequemlichkeit von Nähe ausdrücken, sechs dagegen direkt (die 2., 6., 10., 12., 14., 28.). Wenn jemand bei jeder Aussage die 7 ankreuzen würde, läge sein Vermeidungsmittelwert bei 3,0, sein Angstmittelwert dagegen bei 6,3. Ein Antwortstil, der zu allem Ja sagt, ähnelt also einem ängstlichen Profil und nicht einem vermeidenden. Das lässt sich aus der Struktur der Aussagen berechnen, es ist keine klinische Beobachtung.
 
-Einige Aussagen, so die 20., die 22. und die 36., betreffen auch das Verhalten deines Partners: Sie fragen, ob dein Partner deine Bedürfnisse versteht und ob er hilft, wenn du dich an ihn wendest. Deshalb spiegelt dein Vermeidungswert teilweise auch die Qualität deiner jetzigen oder letzten Beziehung wider, nicht nur deine Veranlagung. Wenn du gerade keinen Partner hast, stützt du dich auf deine Erinnerung und deine früheren Beziehungen.
+Einige Aussagen, so die 22. und die 36., betreffen auch das Verhalten deines Partners: Sie fragen, ob es hilft, wenn du dich an deinen Partner wendest, und ob er dich und deine Bedürfnisse versteht. Deshalb spiegelt dein Vermeidungswert teilweise auch die Qualität deiner jetzigen oder letzten Beziehung wider, nicht nur deine Veranlagung. Wenn du gerade keinen Partner hast, stützt du dich auf deine Erinnerung und deine früheren Beziehungen.
 
 Was der Fragebogen hier bietet, führt der Katalog des Programms als Fassung mit 36 Aussagen in eigener Übersetzung, die niemand Aussage für Aussage mit dem Original verglichen hat. Auch einen ungarischen Zuverlässigkeitswert und eine Normtabelle gibt es nicht. Ursprünglich geht er auf die Arbeit von Fraley, Waller und Brennan aus dem Jahr 2000 zurück: Laut dem Abstract des Artikels untersuchten sie die Auswertung von vier verbreiteten Bindungsfragebögen mit der Item-Response-Theorie, anhand der Antworten von 1085 Menschen (Fraley, Waller und Brennan, 2000).
 
@@ -49,7 +49,9 @@ Wie sich deine Vermeidung gebildet hat, lässt sich aus den Aussagen nicht herau
 
 [magyarázat] Lies deine eigene Geschichte deshalb vorsichtig. Wenn die Vermeidung hoch ist, beweist das nicht, dass deine Kindheit mangelhaft war, und ein niedriger Wert beweist nicht das Gegenteil. Auch die Rolle von Beziehungen im Erwachsenenalter ist bedeutend: Ein sicherer Partner oder Freund kann die Lage dauerhaft verändern, ebenso wie eine verletzende Beziehung.
 
-[kutatás] Fraley und Spieker analysierten das Verhalten von Säuglingen in der Fremden Situation mit einer taxometrischen Methode (N = 1139) und fanden, dass die Veränderung der Bindungsmuster überwiegend kontinuierlich und nicht kategorial ist (Fraley und Spieker, 2003). Das ist eine Untersuchung an Kindern, steht aber im Einklang damit, dass auch der Fragebogen für Erwachsene in zwei Skalen und nicht in „Typen“ denkt.
+[kutatás] Fraley und Spieker analysierten das Verhalten von Säuglingen in der Fremden Situation mit einer taxometrischen Methode (N = 1139) und fanden, dass die Verteilung der Bindungsmuster überwiegend kontinuierlich und nicht kategorial ist (Fraley und Spieker, 2003). Das ist eine Untersuchung an Kindern, steht aber im Einklang damit, dass auch der Fragebogen für Erwachsene in zwei Skalen und nicht in „Typen“ denkt.
+
+[magyarázat] Was kann in eine sicherere Richtung helfen? Die Forschung ist hier vorsichtig. Der Bindungsstil ist in jüngeren Jahren flexibler, aber auch im Erwachsenenalter nicht schicksalhaft, und nach langen Verlaufsstudien bestimmt die frühe Erfahrung das Ergebnis im Erwachsenenalter nicht (Fraley und Roisman, 2019). Mikulincer und Shaver (2012) sehen in der klinischen Arbeit, dass die Stärkung der Sicherheit zur Besserung beitragen kann. Für dich heißt das: Such und pflege Beziehungen, in denen Öffnung berechenbar nicht bestraft wird, und kleine Schritte wie die in den Übungen. Wie viel du dich verändern kannst und wie schnell, sagt ein Durchschnitt nicht voraus.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -123,7 +125,7 @@ Stärke und blinder Fleck wachsen aus einer Wurzel: Selbstständigkeit ist wertv
 
 Die Bereiche ergeben sich aus dem eigenen Wertebereich des Fragebogens: fünf gleich große Abschnitte der Skala von 1 bis 7 (etwa 2,2; 3,4; 4,6; 5,8). Das sind Bequemlichkeitsgrenzen. Mangels einer ungarischen Vergleichsstichprobe lässt sich auch nicht sagen, wo dein Mittelwert im Vergleich zu anderen Erwachsenen liegt.
 
-**Niedrig (unter 3,4).** Dem anderen gegenüber offen zu sein und sich auf ihn zu verlassen, ist im Allgemeinen angenehm. Es lohnt sich zu prüfen, ob das echtes, breites Vertrauen ist oder nur deine jetzige Beziehung besonders verständnisvoll (die 20., 22. und 36. Aussage hängen auch vom Verhalten des Partners ab).
+**Niedrig (unter 3,4).** Dem anderen gegenüber offen zu sein und sich auf ihn zu verlassen, ist im Allgemeinen angenehm. Es lohnt sich zu prüfen, ob das echtes, breites Vertrauen ist oder nur deine jetzige Beziehung besonders verständnisvoll (die 22. und 36. Aussage hängen auch vom Verhalten des Partners ab).
 
 **Mittel (zwischen 3,4 und 4,6).** Nähe tut mal gut, mal drückt sie, je nachdem, wer da ist und was für einen Tag du hattest. Es ist häufig, dass eine neue Beziehung oder eine unruhige Woche vorübergehend Richtung Abstand zieht.
 
@@ -135,7 +137,7 @@ Der Stilname auf der Ergebnisseite wechselt dagegen bei 3,5: Ein Mittelwert von 
 
 ## Fälle
 
-Gergő, Éva und Tamás sind keine real existierenden Menschen. Sie zeigen drei unterschiedliche Verläufe, deine Situation kann anders sein.
+Gergő, Éva, Tamás und Lilla sind keine realen Menschen. Sie zeigen vier verschiedene Verläufe; deiner kann anders sein.
 
 ### Gergő, 34 Jahre, Softwareentwickler
 
@@ -194,7 +196,19 @@ Was ist zu sehen? Der Rückzug und der Wunsch nach Nähe waren gleichzeitig wahr
 
 [kérdés] Welchen Schritt der Nähe hast du in letzter Zeit am schwersten ertragen, und was würdest du dem anderen darüber sagen wollen?
 
-**Was zeigen die drei Geschichten zusammen?** Gergő sprach aus, dass er da ist, Éva benannte ein Gefühl, Tamás sagte Bescheid über den Rückzug, statt zu verschwinden. Alle drei Schritte sind klein, und keiner von ihnen versprach sofortige Offenheit: Der Einstieg war das ehrliche Signal, nicht die plötzliche Veränderung.
+### Lilla, 31 Jahre, Grafikerin
+
+Lilla lebt seit zwei Jahren mit ihrer Partnerin Réka zusammen. Wenn Réka lange von ihrem Tag erzählt, brummt Lilla zustimmend, schaut aber auf ihr Handy. Mit ihrer besten Freundin Berni spricht sie monatelang nicht, weil sie „sowieso nicht helfen kann“, und die Freundschaft ist verblasst.
+
+[példa] Bei Lilla zeigt sich die Vermeidung nicht nur in der Partnerschaft, sondern auch in der Freundschaft. Der Wert kann derselbe sein, die Dynamik der beiden Beziehungen ist dennoch verschieden: In der Freundschaft wächst die Distanz unbemerkt, durch ausbleibende Feiertage und Nachrichten.
+
+Réka sagt einmal: „Du musst nicht immer reagieren. Es reicht, wenn ich weiß, dass du mich hörst.“ Lilla beginnt, Berni zu schreiben: „Du fehlst mir. Ich weiß nicht, was ich sagen soll, aber ich wollte mich melden.“
+
+Was ist zu sehen? Dasselbe Muster in zwei Beziehungen, in unterschiedlicher Form. Das ausgesprochene „Ich weiß nicht, was ich sagen soll“ ließ in beiden die Tür offen.
+
+[kérdés] In welcher Beziehung hast du aus Angst vor Nähe das Signal weggelassen?
+
+**Was zeigen die vier Geschichten zusammen?** Gergő sagte, dass er da ist, Éva benannte ein Gefühl, Tamás sprach über den Rückzug, statt zu verschwinden, und Lilla meldete sich nach einem Schweigen. Alle vier Schritte sind klein, und keiner versprach sofortige Offenheit: Der Einstieg war ein ehrliches Signal, keine plötzliche Veränderung.
 
 ## Kommunikationsbeispiele
 

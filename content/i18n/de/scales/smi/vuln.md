@@ -103,6 +103,8 @@ Die meisten Menschen nutzen einen der drei Stile mehr als die anderen und wechse
 
 **Einsamkeit und Verletzbares Kind.** Einsamkeit bezeichnet einen tatsächlichen oder wahrgenommenen Mangel an Beziehungen; der Modus ist weiter: Er kann Einsamkeit enthalten, aber auch Schutzlosigkeit, Traurigkeit und Angst. Reinhard und Kollegen (2022) fanden bei Menschen mit anhaltender Depression und bei gesunden Kontrollpersonen, dass das Einsamkeitsgefühl mit höheren Werten beim Verletzbaren Kind, beim Distanzierten Beschützer, beim Wütenden Kind und beim Strafenden Elternteil sowie mit niedrigeren Werten beim Zufriedenen Kind und beim Gesunden Erwachsenen einherging. Die Größe des sozialen Netzes hing nur mit dem Zufriedenen Kind zusammen. Die Studie war eine Querschnittsstudie, die Modi wurden mit einer überarbeiteten Fassung des Fragebogens gemessen.
 
+**Anhaltende Leere und traumaähnliche Erfahrungen.** [magyarázat] Wenn neben Einsamkeit oder Leere auch wiederkehrende schlimme Erinnerungen, Anspannung, beängstigende Träume, eine starke körperliche Reaktion auf Ereignisse oder fehlende Ruhe auftreten, ist das nicht das Gebiet dieses Fragebogens. Der Modus „Verletzbares Kind“ ist kein Traumafragebogen und zeigt auch nicht, dass dir etwas Erschütterndes widerfahren ist. Bei solchen Zeichen können deine Hausärztin, ein Psychologe oder eine Psychiaterin abklären und bestimmen, was helfen kann.
+
 **Schema Verlassenheit.** Das Schema ist eine dauerhafte Überzeugung („sie gehen von mir weg"); der Modus ist der Zustand, in dem dich das gerade überflutet. Derselbe Mensch kann ruhig sein, während das Schema vorhanden ist, und überflutet sein, wenn es aktiviert wird.
 
 **Traurigkeit und Depression.** Traurigkeit gehört natürlich zum Leben. Wenn aber gedrückte Stimmung, Freudlosigkeit und fehlende Motivation wochenlang anhalten, ist eine ärztliche Abklärung angezeigt, wofür dieser Fragebogen nicht geeignet ist.
@@ -111,7 +113,7 @@ Die meisten Menschen nutzen einen der drei Stile mehr als die anderen und wechse
 
 **Distanzierter Beschützer.** Im Beschützer-Modus kommt das Gefühl nicht an. Wenn der Wert beim Verletzbaren Kind niedrig, beim Distanzierten Beschützer aber hoch ist, kann es sein, dass das Gefühl nicht fehlt, du aber keinen Zugang dazu hast.
 
-**Glückliches Kind.** Es ist nicht der Gegenpol des Verletzbaren Kindes im Sinne des Wertes, aber die beiden Modi bewegen sich oft umgekehrt. Wenn der eine hoch ist, lohnt es sich, auch den anderen anzusehen.
+**Glückliches Kind.** Es ist nicht der Gegenpol des Verletzbaren Kindes im Sinne des Wertes, aber es ist denkbar, dass die beiden Modi gegenläufig verlaufen: In der Stichprobe von Reinhard und Kollegen (2022) hing der Modus Zufriedenes Kind anders mit dem Einsamkeitsgefühl zusammen als das Verletzbare Kind. Ist einer hoch, lohnt es sich, auch den anderen anzusehen. Ist das Verletzbare Kind hoch und das Zufriedene Kind niedrig, kann das heißen, dass es wenige spielerische, leichte, verbundene Momente gibt, nicht nur viel Schmerz; dann ist nicht nur Trost die Aufgabe, sondern auch das Suchen nach kleinen Freuden und sicherer Nähe. Sind beide Modi zugleich hoch, ist das kein Widerspruch: Man kann verletzbar sein und sich dennoch mit anderen verbinden.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -129,7 +131,7 @@ Der Mittelwert eines Fragebogens ist eine einzige Zahl, aber auch die Abweichung
 
 ## Fallbeispiele
 
-Die drei folgenden Figuren sind erfunden: Bence, Ildikó und Márta beziehen sich auf keine reale Person. Sie zeigen drei verschiedene Lebensabschnitte und Bewältigungsweisen, bei dir kann es anders sein.
+Die vier folgenden Figuren sind erfunden: Bence, Ildikó, Márta und Lilla beziehen sich auf keine reale Person. Sie zeigen vier verschiedene Lebensabschnitte und Bewältigungsweisen; deine können anders sein.
 
 ### Bence, 24, Programmierer
 
@@ -189,7 +191,25 @@ Was lohnt sich zu beobachten? Der Arzt hat nicht das „innere Kind" behandelt, 
 
 [kérdés] Wem könntest du die Stille am Wochenende erzählen, ohne dich erklären zu müssen?
 
-**Was zeigen die drei Geschichten zusammen?** Bence hat statt zu rätseln gefragt, Ildikó hat den Vorwurf durch eine Bitte ersetzt, Márta hat die Hilfe einer Fachperson angenommen. Gemeinsam ist ihnen, dass niemand die Stimme des inneren Kindes zum Schweigen gebracht hat: Sie haben ihr von der erwachsenen Seite aus geantwortet.
+### Lilla, 19 Jahre, Studentin
+
+Lilla wohnt mit ihrer Freundin Zsófi in einer Mietwohnung und beginnt ihr erstes Studienjahr. Eines Abends sagt Zsófi, dass sie mit ihren Freunden ausgeht und Lilla nicht mitkommen muss. Lilla bleibt den ganzen Abend in ihrem Zimmer und hat das Gefühl, „nirgends einen Platz zu haben“, obwohl sie weiß, dass Zsófi nur abschalten wollte.
+
+[példa] Bei Lilla kann sich das Verletzbare Kind in den ersten selbstständigen, neuen Situationen verstärken: Die alten Freunde sind weit weg, die neue Gemeinschaft ist noch nicht da. Das Paar ist nicht die Ursache des Problems, sondern der Ort, an dem sich die Angst zeigt.
+
+Am nächsten Tag fragt Zsófi:
+
+> „Ich habe gesehen, dass du still wurdest. Was war?“
+> „Ich habe mich ausgeschlossen gefühlt.“
+> „Das wollte ich nicht. Sag mir nächstes Mal, wenn du mit mir sein willst, und ich sage es dir auch.“
+
+Sie vereinbaren, dass sie es vorher sagen und fragen, was der andere möchte, wenn eine von beiden allein sein oder irgendwohin gehen will.
+
+Worauf achten? Eine neue, ungewohnte Lebenssituation (erster Umzug, neue Beziehung, neue Stadt) kann den Zustand verstärken. Lilla half nicht eine Erklärung, sondern eine vorher ausgesprochene Regel.
+
+[kérdés] Was würdest du in deinen Beziehungen vorher vereinbaren, damit weniger Raum zum Raten bleibt?
+
+**Was zeigen die vier Geschichten zusammen?** Bence fragte, statt zu raten, Ildikó ersetzte den Vorwurf durch eine Bitte, Márta nahm professionelle Hilfe an, und Lilla verringerte die Unsicherheit durch eine vorher ausgesprochene Vereinbarung.
 
 ## Kommunikationsbeispiele
 

@@ -36,9 +36,9 @@ Az öt tétel közül az utolsó (a félelem az elhagyástól) átfed az Elhagya
 
 A kör lépései általában ezek. Egy kiváltó helyzet (elmaradt találkozó, kritika, csend a telefonban) jelez valamit az elutasításról vagy a távolságról. Utána jön a testi hullám: szorítás a mellkasban, gombóc, üresség a gyomorban, fáradtság. Megjelenik egy gondolat („úgysem számítok”). Majd a viselkedés: bezárkózás, ragaszkodás, ismételt üzenetírás, vagy éppen a nyugodtnak látszó visszavonulás. A következmény gyakran megerősíti az eredeti jóslatot: aki visszahúzódik, azt kevésbé keresik, aki sokat ír, azt a másik néha túlzottnak érzi.
 
-[kutatás] Hawkley és Cacioppo áttekintése szerint a magány fokozza az éberséget a társas veszélyjelekre és a sérülékenység érzését, ugyanakkor az újrakapcsolódás vágyát is felkelti. Spithoven és munkatársai áttekintése leírja, hogy a magányosak a társas fenyegető jelekre jobban figyelnek, ellenségesebb szándékot olvasnak ki, és elutasításra számítanak. Eisenberger összefoglalója szerint a társas és a testi fájdalom részben ugyanazokra az idegi területekre épül.
+[kutatás] Hawkley és Cacioppo áttekintése szerint a magány fokozza az éberséget a társas veszélyjelekre és a sérülékenység érzését, ugyanakkor az újrakapcsolódás vágyát is felkelti. Spithoven és munkatársai áttekintése leírja, hogy a magányosak a társas fenyegető jelekre jobban figyelnek, ellenségesebb szándékot olvasnak ki, és elutasításra számítanak. Eisenberger a saját kutatási programját összefoglalva amellett érvel, hogy a társas és a testi fájdalom részben közös idegi területekre épül; ez a szerző saját vonalának összegzése, ezért óvatosan olvasd.
 
-[magyarázat] Mindez magyarázhatja, miért olyan valóságos testi élmény egy elutasító üzenet, és miért olvasod tovább a csendet rosszabbul, mint amilyen. A kutatások csoportszintűek és magányra vonatkoznak: a Sebezhető gyermek mód nem azonos a magánnyal, de a kettő érintkezik.
+[magyarázat] Mindez magyarázhatja, miért olyan valóságos testi élmény egy elutasító üzenet, és miért olvasod tovább a csendet rosszabbul, mint amilyen. A kutatások csoportszintűek és magányra, elutasításra vonatkoznak: a Sebezhető gyermek mód nem azonos a magánnyal, de a kettő érintkezik.
 
 A mód attól válik tartóssá, hogy közben mellette más módok is megszólalnak. A Büntető szülő ilyenkor megmagyarázza, miért érdemled ezt. Az Elszakadó védő kikapcsolja az érzést. Az Alávető mindent megtesz, hogy a másik maradjon. Az Elterelő öncsillapító képernyővel vagy étellel tompít. Ha csak az utolsó lépést látod, a mögötte lévő sebezhető rész észrevétlen marad.
 
@@ -48,7 +48,7 @@ A kérdőívből nem következik, nálad honnan ered. Több út is elképzelhet�
 
 [modell] Az elmélet szerint a Sebezhető gyermek mód olyan időszakokban alakulhat ki, amikor a gyermeki alapszükségletek (biztonság, gondoskodás, elfogadás, érzelmi válasz) nem teljesültek elég jól. Ez nem feltétlenül látványos esemény: tartós, csendes hiány is lehet, például ha a felnőttek elfoglaltak, betegek vagy érzelmileg távoliak voltak. Másik út a későbbi életkor: iskolai kiközösítés, egy hosszú kapcsolat vége, költözés vagy felnőttkori veszteség. Harmadik a temperamentum: az érzékenyebben reagáló ember ugyanabban a környezetben nagyobb belső hullámokat élhet meg.
 
-[kutatás] Pilkington és munkatársai (33 vizsgálat) metaanalízisében a korai maladaptív sémák kis és nagy közötti korrelációt mutattak a gyermekkori elhanyagolással, érzelmi bántalmazással és más káros élményekkel; az egyes sémák és élmények között a korreláció a kicsitől a nagyig terjedt, és az érzelmi depriváció szerepelt a legerősebb kapcsolatok között. A szerzők szerint a 33-ból csupán egy vizsgálat volt longitudinális. May és munkatársai serdülőkre vonatkozóan hasonló irányú, kis és közepes összefüggéseket találtak. Mertens és munkatársai 120 fős vegyes mintán azt találták, hogy a gyermekkori érzelmi bántalmazás hatása a borderline személyiségzavar mutatóira részben a gyermek- és megküzdési módokon keresztül érvényesült.
+[kutatás] Pilkington és munkatársai (33 vizsgálat) metaanalízisében a korai maladaptív sémák kis és nagy közötti korrelációt mutattak a gyermekkori elhanyagolással, érzelmi bántalmazással és más káros élményekkel; az egyes sémák és élmények között a korreláció a kicsitől a nagyig terjedt, és az érzelmi depriváció szerepelt a legerősebb kapcsolatok között. A szerzők szerint a 33-ból csupán egy vizsgálat volt longitudinális. May és munkatársai serdülőkre vonatkozóan hasonló irányú, kis és közepes összefüggéseket találtak. Mertens és munkatársai 120 fős vegyes mintán azt találták, hogy a gyermekkori érzelmi bántalmazás hatása a borderline személyiségzavar mutatóira részben a gyermek- és megküzdési módokon keresztül érvényesült. Van Wijk-Herbrink és munkatársai 699, 11–18 éves fiatalnál (klinikai és nem klinikai minta) azt találták, hogy a kapcsolati megszakadáshoz és elutasításhoz kötődő sémák (bizalmatlanság, depriváció, elhagyatottság, elszigeteltség) mind a befelé, mind a kifelé irányuló viselkedési nehézségekkel összefüggtek, és a megküzdési válaszok, valamint a módok közvetítettek köztük. A vizsgálat keresztmetszeti volt.
 
 [magyarázat] Ezek az eredmények összefüggéseket írnak le, nem egyéni sorsot. Aki nehéz gyerekkort élt át, annak nem lesz szükségszerűen erős a Sebezhető gyermek módja, és aki ezt gyakran éli át, annak nem kellett szükségszerűen bántalmazást elszenvednie. Lehet, hogy az emlékeid gazdagon őrzik a nehéz időket; lehet, hogy alig vannak konkrét emlékeid, csak egy érzés. A kérdőív egyik esetben sem dönt.
 
@@ -78,7 +78,7 @@ Az utolsó két mondat ellentétes, mégis gyakran együtt él ugyanabban az emb
 
 ## Aktiváló helyzetek és fenntartó körök {d}
 
-Tipikus kiváltók az elmaradó válasz, a késő visszahívás, egy kimaradt meghívás, a hangsúlyváltozás egy mondatban, a vita utáni hallgatás, a költözés, az egyedül töltött ünnep, egy kritikus megjegyzés a főnöktől. Testi állapot is hozzájárul: a kialvatlanság, a betegség, a hormonális ingadozás és az éhség mind lehúzza az érzelmi tartalékokat.
+Tipikus kiváltók az elmaradó válasz, a késő visszahívás, egy kimaradt meghívás, a hangsúlyváltozás egy mondatban, a vita utáni hallgatás, a költözés, az egyedül töltött ünnep, egy kritikus megjegyzés a főnöktől. Testi állapot is hozzájárul: a kialvatlanság, a betegség, a hormonális ingadozás és az éhség gyakran lehúzza az érzelmi tartalékokat (ez elképzelés, nem egy konkrét vizsgálat eredménye).
 
 [modell] A sématerápia háromféle alapvető megküzdési stílust különít el, és mindegyik más módon konzerválja a módot.
 
@@ -110,6 +110,8 @@ A három stílus közül a legtöbb ember többet használ, és helyzetenként i
 
 **Magány és Sebezhető gyermek.** A magány a kapcsolatok tényleges vagy érzékelt hiányára utal, a mód tágabb: lehet benne magány, de védtelenség, szomorúság és félelem is. Reinhard és munkatársai (2022) tartós depressziós betegeknél és egészséges kontrolloknál azt találták, hogy a magányérzet a Sebezhető gyermek, az Elszakadó védő, a Támadó és a Büntető szülő mód magasabb, az Elégedett gyermek és az Egészséges felnőtt mód alacsonyabb értékével járt együtt. A társas háló mérete csak az Elégedett gyermekkel függött össze. A vizsgálat keresztmetszeti volt, a módokat a kérdőív felülvizsgált változata mérte.
 
+**Tartós üresség és trauma-szerű élmények.** [magyarázat] Ha a magány vagy az üresség mellett visszatérő rossz emlékek, riadtság, ijesztő álmok, az eseményekre való erős testi reakció vagy a nyugalom hiánya is megjelenik, az nem ennek a kérdőívnek a területe. A Sebezhető gyermek mód nem trauma-kérdőív, és nem is mutatja meg, hogy bármilyen megrázó élmény történt veled. Ilyen jelek mellett a háziorvosod, egy pszichológus vagy pszichiáter tud kivizsgálni, és meghatározni, mi segíthet.
+
 **Elhagyatottság séma.** A séma egy tartós hiedelem („elmennek tőlem”); a mód az az állapot, amelyben ez épp elöntött. Ugyanaz az ember lehet nyugodt, miközben a séma megvan, és elöntött is, amikor aktiválódik.
 
 **Szomorúság és depresszió.** A szomorúság az élet természetes velejárója. Ha viszont a lehangoltság, az örömtelenség és a motiváció hiánya hetekig megmarad, orvosi kivizsgálás indokolt, amire ez a kérdőív nem alkalmas.
@@ -118,11 +120,11 @@ A három stílus közül a legtöbb ember többet használ, és helyzetenként i
 
 **Elszakadó védő.** A védő módban az érzés nem érkezik meg. Ha a Sebezhető gyermek érték alacsony, de az Elszakadó védő magas, lehet, hogy az érzés nem hiányzik, csak nincs hozzáférésed.
 
-**Boldog gyermek.** Nem a Sebezhető gyermek ellentétpárja a pontszám értelmében, de a két mód gyakran fordítottan mozog. Ha az egyik magas, érdemes megnézni a másikat is.
+**Boldog gyermek.** Nem a Sebezhető gyermek ellentétpárja a pontszám értelmében, de elképzelhető, hogy a két mód fordítottan mozog: Reinhard és munkatársai (2022) mintájában az Elégedett gyermek módnak más volt a kapcsolata a magányérzettel, mint a Sebezhető gyermeknek. Ha az egyik magas, érdemes megnézni a másikat is. Ha a Sebezhető gyermek magas, és az Elégedett gyermek is alacsony, az azt jelentheti, hogy kevés a játékos, könnyed, kapcsolódó pillanat, nem csupán sok a fájdalom; ilyenkor a teendő nemcsak a vigasz, hanem az is, hogy kis örömöket és biztonságos közelséget keress. Ha a két mód együtt is magas, az nem ellentmondás: lehet valaki sebezhető és közben el is tud kapcsolódni másokhoz.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi öt tartományt ez a felület állapította meg az átlag olvasásához. Nem származnak szakirodalomból, nem klinikai értékek, és magyar mintán sem ellenőrizte őket senki.
+Az alábbi négy sávot ez a felület állapította meg az átlag olvasásához. Nem származnak szakirodalomból, nem klinikai értékek, és magyar mintán sem ellenőrizte őket senki.
 
 **Alacsony (3 alatt).** A 2 alatti átlag a „ritkán”-nál is ritkábbat jelent, a 2 és 3 közötti a „ritkán” és a „néha” közé esik. Ilyenkor az elmúlt hat hónapban ritkán találtad magad kiszolgáltatott, magányos állapotban. Elképzelhető, hogy ez valóban így van, de az is, hogy nehezebb elismerni a sebezhetőséget, vagy az Elszakadó védő tompítja. Ha az Elszakadó védő is magas, érdemes ezt együtt nézni.
 
@@ -136,7 +138,7 @@ Egy kérdőív átlaga egyetlen szám, de az öt tételből az eltérés is info
 
 ## Esetek
 
-Az alábbi három szereplő kitalált: Bence, Ildikó és Márta egyik valós személyre sem utal. Három eltérő életszakaszt és megküzdést mutatnak, a tiéd lehet másmilyen.
+Az alábbi négy szereplő kitalált: Bence, Ildikó, Márta és Lilla egyik valós személyre sem utal. Négy eltérő életszakaszt és megküzdést mutatnak, a tiéd lehet másmilyen.
 
 ### Bence, 24 éves, programozó
 
@@ -196,7 +198,25 @@ Mit érdemes megfigyelni? Az orvos nem a „belső gyermeket” kezelte, hanem �
 
 [kérdés] Kinek tudnád elmondani a hétvégi csendet úgy, hogy ne kelljen megmagyaráznod?
 
-**Mit mutat a három történet együtt?** Bence kérdezett a találgatás helyett, Ildikó kérésre cserélte a számonkérést, Márta szakember segítségét fogadta el. Közös bennük, hogy a belső gyermek hangját senki nem némította el: felnőtt oldalról válaszoltak rá.
+### Lilla, 19 éves, egyetemista
+
+Lilla a barátnőjével, Zsófival él együtt egy albérletben, az első évét kezdi az egyetemen. Zsófi egyik este azt mondja, hogy elmegy a barátaival, és Lilla nem kell vele. Lilla egész este a szobájában marad, és azt érzi, hogy „nincs helye sehol”, miközben tudja, hogy Zsófi csak ki akart kapcsolni.
+
+[példa] Lillánál a Sebezhető gyermek az első önálló, új helyzetekben erősödhet: a régi barátok messze vannak, az új közösség még nem tart. A pár nem a hiba oka, hanem az a hely, ahol a félelem megmutatkozik.
+
+Másnap Zsófi megkérdezi:
+
+> „Láttam, hogy elcsendesedtél. Mi volt?”
+> „Úgy éreztem, kihagytál.”
+> „Nem akartalak. Szólj legközelebb, hogy veled akarok-e lenni, és én is szólok.”
+
+Megegyeznek, hogy ha egyikük egyedül szeretne lenni vagy elmenni valahova, előre szólnak, és megkérdezik, a másik mit szeretne.
+
+Mit érdemes megfigyelni? Az új, szokatlan élethelyzet (első költözés, új párkapcsolat, új város) erősítheti az állapotot. Lillának nem a magyarázat segített, hanem egy előre kimondott szabály.
+
+[kérdés] Mi az, amit előre megbeszélnél a kapcsolataidban, hogy kevesebb legyen a találgatás?
+
+**Mit mutat a négy történet együtt?** Bence kérdezett a találgatás helyett, Ildikó kérésre cserélte a számonkérést, Márta szakember segítségét fogadta el, Lilla előre kimondott megállapodással csökkentette a bizonytalanságot. Közös bennük, hogy a belső gyermek hangját senki nem némította el: felnőtt oldalról válaszoltak rá.
 
 ## Kommunikációs példák
 
@@ -210,13 +230,13 @@ Ezek lehetséges megfogalmazások, nem kötelező szövegek.
 
 ## Gyakorlatok
 
-A négy feladat kipróbálásra szól, kezelést nem helyettesít. Ha közben hullámokban érkező szorongás, napokig tartó szomorúság vagy önsértő gondolat jelenik meg, állj le, és szólj egy közeli embernek, vagy keress szakembert.
+A négy feladat kipróbálásra szól, kezelést nem helyettesít. Ha közben hullámokban érkező szorongás, napokig tartó szomorúság vagy önsértő gondolat jelenik meg, állj le, és szólj egy közeli embernek, vagy keress szakembert. Ha nem tudod biztonságban tartani magad, hívd a Lelki Elsősegély Telefonszolgálatot a 116-123-as számon, közvetlen veszélyben a 112-t.
 
 ### 1. Nevet adok neki
 
 *Cél:* az állapot észrevétele és elnevezése. *Idő:* két hét, napi két perc.
 
-Amikor hirtelen összeszorul a mellkasod vagy kicsinek érzed magad, mondd ki (vagy írd le): „Most a sebezhető részem van jelen.” Jegyezd fel, mi történt közvetlenül előtte, és hány éves kor érzése jut eszedbe (ha eszedbe jut). Nem kell emléket keresni.
+Amikor hirtelen összeszorul a mellkasod vagy kicsinek érzed magad, mondd ki (vagy írd le): „Most a sebezhető részem van jelen.” Jegyezd fel, mi történt közvetlenül előtte, és hány éves kor érzése jut eszedbe (ha eszedbe jut, de ezt a lépést nyugodtan kihagyhatod). Nem kell emléket keresni.
 
 *Vigyázz:* ha az érzés túl heves, vagy emlékképek árasztanak el, szakítsd meg, nézz körül a szobában, sorolj fel öt tárgyat, és kérj támaszt.
 
@@ -224,7 +244,7 @@ Amikor hirtelen összeszorul a mellkasod vagy kicsinek érzed magad, mondd ki (v
 
 *Cél:* a vigasz kimondása felnőtt hangon. *Idő:* három hét.
 
-Írd le, mire lett volna most szükséged, és fogalmazz meg egy rövid, meleg mondatot a saját nevedhez intézve: „Itt vagyok, nem hagylak magadra.” Mondd ki halkan. Jegyezd fel, mi változott a testedben.
+Írd le, mire lett volna most szükséged, és fogalmazz meg egy rövid, meleg mondatot a saját nevedhez intézve: „Itt vagyok, nem hagylak magadra.” Mondd ki halkan. Jegyezd fel, mi változott a testedben. Az önegyüttérzés és a lelki panaszok között a kutatásban nagy negatív összefüggés látszik (r = −0,54, 14 vizsgálat, mind ugyanazzal a skálával; MacBeth és Gumley, 2012), de ez nem bizonyítja, hogy a gyakorlat segít.
 
 *Vigyázz:* ha a mondat hamisnak vagy kínosnak hat, az természetes. Kezdd egy semlegesebb változattal: „Ez most nehéz.”
 
@@ -246,7 +266,7 @@ Kérj meg valakit egy kis dologra: tíz perc beszélgetést, egy üzenetet, egy 
 
 ## Mikor érdemes segítséget kérni?
 
-A Sebezhető gyermek mód a legtöbb ember életében megjelenik, és önmagában nem baj. Szakember segítsége akkor indokolt, ha a magány és a szomorúság hetek óta tart és nem enyhül, ha az alvásod, étvágyad vagy a munkád szenved, ha egy kapcsolatban sorozatosan ugyanaz a fájdalom ismétlődik, vagy ha nem látod értelmét a folytatásnak. A gondolat, hogy nincs értelme élni, vagy hogy bántani szeretnéd magad, komoly jelzés: ilyenkor még ma beszélj valakivel.
+A Sebezhető gyermek mód a legtöbb ember életében megjelenik, és önmagában nem baj. Szakember segítsége akkor indokolt, ha a magány és a szomorúság hetek óta tart és nem enyhül, ha az alvásod, étvágyad vagy a munkád szenved, ha egy kapcsolatban sorozatosan ugyanaz a fájdalom ismétlődik, vagy ha nem látod értelmét a folytatásnak. A gondolat, hogy nincs értelme élni, vagy hogy bántani szeretnéd magad, komoly jelzés: ilyenkor még ma beszélj valakivel. A Lelki Elsősegély Telefonszolgálatot a 116-123-as számon hívhatod, éjjel-nappal és ingyen; közvetlen veszélyben a 112 hívható. Az eredményoldalról a Büntető szülő (smi.punitive), az Elszakadó védő (smi.detached) és az Öncsillapító (smi.soother) módot érdemes tovább nézned, ha a Sebezhető gyermek magas.
 
 ## Szakirodalom és korlátok {d}
 

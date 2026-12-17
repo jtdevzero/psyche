@@ -19,17 +19,21 @@ title: Orgasmusfunktion
 
 Die beiden Aussagen fragen nach dem Samenerguss beziehungsweise dem Orgasmus bei sexueller Stimulation oder beim Geschlechtsverkehr. Die Formulierung „Orgasmus mit oder ohne Samenerguss“ zeigt an, dass die beiden nicht immer zusammenfallen. Die Antwortmöglichkeiten reichen von 0 Punkten für „nicht versucht“ bis zu 5 Punkten für „fast immer“, umgekehrt gepolte Aussagen gibt es nicht.
 
-Was nicht darin vorkommt: wie viel Zeit von der Stimulation bis zum Ende verging, ob du das Gefühl hattest, beim Zeitpunkt mitzureden, ob es wehgetan hat, ob es gestört hat und was der andere davon hielt. Gerade das würde entscheiden, ob eine Erfahrung zur dauerhaften Beschwerde wird. Die Leitlinien stützen ihre Definitionen nicht auf die Häufigkeit, sondern auf den Mangel an Kontrolle und die seelische Belastung dadurch (Shindel u. a. 2022).
+Was nicht darin vorkommt: wie viel Zeit von der Stimulation bis zum Ende verging, ob du das Gefühl hattest, beim Zeitpunkt mitzureden, ob es wehgetan hat, ob es gestört hat und was der andere davon hielt. Gerade das würde entscheiden, ob eine Erfahrung zur dauerhaften Beschwerde wird. Die AUA/SMSNA-Leitlinie beschreibt den vorzeitigen Samenerguss als Ejakulation vor oder kurz nach der Penetration, mit fehlendem Kontrollgefühl und seelischer Belastung, die verzögerte Ejakulation als Schwierigkeit, einen Höhepunkt zu erreichen, ebenfalls mit Belastung (Shindel et al. 2022). Es zählt also nicht allein die Häufigkeit, sondern auch, was du dabei erlebst.
 
 Da es nur zwei Aussagen gibt, verschiebt auch ein schlechter Monat oder eine ausgefallene Gelegenheit die Summe stark. Die Oberfläche liest die Bereiche als Prozentsatz der Summe (80, 60, 40, 20 Prozent); das ist eine lokale Vereinbarung, kein veröffentlichter Grenzwert. Eine Validierung der ungarischen Fassung habe ich nicht gefunden.
+
+Wenn es in den letzten vier Wochen keine sexuelle Gelegenheit gab, ergibt die Antwort „nicht versucht“ 0 Punkte. Das bedeutet kein Funktionsproblem: Der Wert spiegelt dann die fehlende Gelegenheit. Bei nur zwei Aussagen verschiebt ein ausgefallener Monat die Summe stark, denke deshalb lieber an einen längeren Zeitraum zurück oder warte auf einen Monat mit Gelegenheit.
+
+Die beiden Fragen sind in der Sprache des Geschlechtsverkehrs, des Sex mit Penetration geschrieben. Sieht deine Sexualität anders aus (kein Partner, keine Penetration, gleichgeschlechtlicher Partner), erfassen die Aussagen möglicherweise nicht deine Erfahrung. Das ist der Rahmen der Skala, nicht deine Schuld.
 
 ## Wie es funktioniert {d}
 
 [modell] Der Orgasmus ist zugleich ein körperlicher Reflex und ein Aufmerksamkeitserleben. Der Samenerguss ist ein Nerven- und Muskelprozess, den das Erregungsniveau, die Anspannung und die Stimmung der Situation gleichermaßen verändern. Die Regulation der Aufmerksamkeit ist deshalb wichtig, weil es jemandem, der ständig auf den nächsten Schritt lauert, schwerer fällt, der eigenen Erregung zu folgen.
 
-Zwei entgegengesetzte Richtungen sind bekannt. Bei der einen kommt der Höhepunkt zu früh, und der oder die Betroffene hat das Gefühl, ihn nicht regulieren zu können. Bei der anderen kommt er kaum oder erst sehr spät, vielleicht nur in bestimmten Situationen. Die AUA/SMSNA-Leitlinie betrachtet diese nur dann als Störung, wenn neben dem Kontrollverlust auch das unangenehme Gefühl anhält (Shindel u. a. 2022); die Leitlinie hebt zugleich hervor, dass es psychologische, verhaltensbezogene und medikamentöse Möglichkeiten gibt und dass es die Aufgabe der Klinikerin oder des Klinikers ist, abzuklären und zu informieren.
+Zwei entgegengesetzte Richtungen sind bekannt. Bei der einen kommt der Höhepunkt zu früh, und der oder die Betroffene hat das Gefühl, ihn nicht regulieren zu können. Bei der anderen kommt er kaum oder erst sehr spät, vielleicht nur in bestimmten Situationen. Nach der AUA/SMSNA-Leitlinie bedeutet vorzeitiger Samenerguss eine Ejakulation vor oder kurz nach der Penetration, ohne Kontrollgefühl, mit seelischer Belastung. Bei der verzögerten Ejakulation stehen die Schwierigkeit, den Höhepunkt zu erreichen, und die damit verbundene Belastung im Mittelpunkt (Shindel et al. 2022). Die Leitlinie betont, dass es psychologische, verhaltensbezogene und medikamentöse Möglichkeiten gibt, aber kein Medikament dafür in den USA zugelassen ist und die Anwendung off-label erfolgt; Aufgabe der Ärztin oder des Arztes sind Abklärung, Aufklärung und gemeinsame Entscheidung.
 
-[kutatás] Nach dem Überblick von Pyke (2020) ist Leistungsangst ein wichtiger Bestandteil des vorzeitigen Samenergusses. Da die Behandlungsteile der Veröffentlichung weitgehend hypothetisch sind, zieh daraus keine praktischen Schlüsse.
+[kutatás] Nach dem Überblick von Pyke (2020) betrifft sexuelle Leistungsangst 9–25 % der Männer und trägt zu vorzeitigem Samenerguss und psychogenen Erektionsproblemen bei. Der Autor hält keine Behandlung für gut belegt: kognitive Verhaltenstherapie und Achtsamkeit werden empfohlen, kontrollierte Studien fehlen aber, zieh daraus also keine praktischen Schlüsse.
 
 [magyarázat] Wenn die Aufmerksamkeit rund um den Orgasmus zu zwanghaftem Bewerten wird, kann das die Schwierigkeit aufrechterhalten, aber das ist eine allgemeine Möglichkeit, keine Aussage über deinen Fall.
 
@@ -38,6 +42,10 @@ Zwei entgegengesetzte Richtungen sind bekannt. Bei der einen kommt der Höhepunk
 Hinter die beiden Fragen passt keine einzelne Erklärung, und der Fragebogen kann sie nicht unterscheiden.
 
 [modell] Die körperlichen Faktoren: Nebenwirkungen von Medikamenten (zum Beispiel mancher Antidepressiva), ein neurologischer oder die Prostata betreffender Zustand, hormonelle Veränderungen, Diabetes. Diese muss ein Arzt oder eine Ärztin ansehen.
+
+[kutatás] Bei Antidepressiva sind Störungen der Sexualfunktion eine häufige Nebenwirkung und von Wirkstoff zu Wirkstoff sehr verschieden: Laut einer Metaanalyse traten sie bei manchen Mitteln bei 25,8–80,3 % der Patienten auf, bei anderen (zum Beispiel Bupropion, Mirtazapin) unterschieden sie sich nicht von Placebo (Serretti und Chiesa, 2009). Ob das Medikament bei dir die Ursache ist, kann nur dein Arzt beurteilen; setze es nicht eigenständig ab.
+
+[magyarázat] Auch Alkohol, Schlafmangel und anhaltender Stress kommen in Betracht, wenn sich die Funktion rund um den Orgasmus verändert. Eine eigene Quelle nenne ich dafür hier nicht: Zähl sie im ärztlichen Gespräch auf, damit nicht nur eine Ursache betrachtet wird.
 
 [modell] Die seelischen Faktoren: Angst, Anspannung, hastige oder verheimlichte sexuelle Erlebnisse, das erlernte Muster „ich muss schnell fertig werden“ oder das Gegenteil, die anhaltende Selbstbeobachtung, die die Erregung unterdrückt.
 
@@ -91,7 +99,7 @@ Eine Stärke kann die Aufmerksamkeit für die Signale des anderen und die Bereit
 
 ## Fallbeispiele
 
-Dávid, Ervin und Pál sind erfundene Personen, keine wirklichen Männer.
+Dávid, Ervin, Pál und Ákos sind erfundene Personen, keine echten Männer.
 
 ### Dávid, 26, Krankenpfleger
 
@@ -139,6 +147,23 @@ Seine Frau bemerkt:
 Sie beginnen zu entdecken, was jetzt guttut.
 
 [kérdés] Was hat sich verändert, und was ist auch heute noch gut?
+
+### Ákos, 33 Jahre, Bibliothekar
+
+Ákos lebt mit seinem Partner Gábor zusammen. Seit Monaten fällt es ihm schwer, zum Orgasmus zu kommen, und wenn, dann dauert es lange, braucht viel Aufmerksamkeit und macht müde. Sein Wert auf der Skala ist niedrig, aber nicht die Zahl stört ihn, sondern dass der andere schon fragt, warum es ihm nicht gut genug ist.
+
+[példa] Bei Ákos weist der Wert auf einen selteneren Höhepunkt hin, die seelische Belastung kommt aber nicht aus der Zahl, sondern aus der unausgesprochenen Anspannung. Die penetrationszentrierte Sprache der Skala beschreibt zudem nicht genau seine Begegnungen.
+
+Gábor sagt einmal:
+
+> „Ich will nicht, dass du irgendwo ankommst. Ich will wissen, ob es dir guttut.“
+> „Es tut gut. Ich beobachte nur die ganze Zeit, wann es vorbei ist.“
+
+An diesem Abend erzählt Ákos, dass er viel arbeitet, wenig schläft und seine Aufmerksamkeit kaum beim Körper halten kann. Mit seinem Arzt geht er die Medikamente durch, und sie besprechen, was sich zu prüfen lohnt.
+
+Worauf achten? Die Hilfe besteht hier nicht darin, den Orgasmus zu „erzwingen“, sondern darin, dass sich der unausgesprochene Druck löst und jemand die körperlichen Ursachen prüft.
+
+[kérdés] Wenn nicht die Frage wäre, ob du „ankommst“, sondern was dir guttut, was würdest du antworten?
 
 ## Beispiele für die Kommunikation
 

@@ -33,6 +33,10 @@ Der Kreislauf: Ein Wunsch oder Bedürfnis taucht auf, ein Gedanke taucht auf (�
 
 [kutatás] Mallorys Metaanalyse von 2022 fasste die Daten von 38 499 Personen aus 93 Studien zusammen und fand einen positiven Zusammenhang zwischen sexueller Kommunikation und der Beziehungszufriedenheit (r = 0,37) sowie der sexuellen Zufriedenheit (r = 0,43); die Qualität der Kommunikation hing stärker mit der Zufriedenheit zusammen als ihre Häufigkeit.
 
+Die Metaanalyse sagt auch etwas über den kulturellen Hintergrund: In individualistischeren Kulturen war der Zusammenhang zwischen sexueller Kommunikation und sexueller Zufriedenheit stärker, bei größerer Ungleichheit der Geschlechter schwächer (Mallory, 2022).
+
+[kutatás] López de Juan Abad und Arcos-Romero fanden 2022 bei 274 Erwachsenen, die unter Substanzeinfluss Sex hatten, dass Durchsetzungsfähigkeit mit sexueller Zufriedenheit zusammenhing und dass sich die Muster nach Geschlecht und sexueller Orientierung unterschieden.
+
 [magyarázat] Das sind Korrelationen auf Gruppenebene. Sie sagen nicht, dass die Kommunikation die Zufriedenheit verursacht, und sie beziehen sich nicht auf den SAQ. Wenn dein Wert niedrig ist, bedeutet das nicht, dass du unzufrieden bist, und wenn er hoch ist, garantiert er das Gegenteil nicht.
 
 ## Woher es kommen kann {d}
@@ -41,11 +45,11 @@ Woher deine eigene Gewohnheit stammt, deckt die Skala nicht auf; die folgenden W
 
 [modell] Einer ist das Muster: Wenn zu Hause kaum über Wünsche und Sexualität gesprochen wurde oder wenn eine Bitte ein unangenehmes Echo auslöste, kann man gelernt haben, dass das Aussprechen riskant ist. Ein anderer ist die Beziehungserfahrung: Nach dem Spott, der Ablehnung oder dem Druck eines früheren Partners wird man vorsichtiger.
 
-[magyarázat] Der dritte ist die Haltung: Wer mit der Vorstellung aufgewachsen ist, dass die Freude des anderen Vorrang hat, wird leichter nachgiebig. Der vierte ist die Situation: übermäßiger Alkohol, Müdigkeit, ein neuer Partner oder ein Machtgefälle können die Wahrscheinlichkeit einer Bitte verringern.
+[modell] Der dritte ist die Sichtweise: Wer mit der Vorstellung aufgewachsen ist, dass die Freude des anderen vorgeht, wird leichter anpassungsbereit. Der vierte ist die Situation: starker Alkoholkonsum, Müdigkeit, ein neuer Partner oder ein Machtgefälle können die Chance auf eine Bitte verringern. Der fünfte ist die kulturelle Erwartung: An vielen Orten gehört es sich für eine Frau anders zu bitten als für einen Mann („Frauen bitten nicht“, „Männer müssen immer wollen“), und das kann das Aussprechen in beide Richtungen belasten. Das ist keine Aussage über dich, sondern eine mögliche Schicht aus dem Umfeld.
 
-[kutatás] Laut der Zusammenfassung derselben Studie hing auch eine Vorgeschichte sexueller Viktimisierung mit der Durchsetzungsfähigkeit zusammen. Das heißt nicht, dass dein Wert die Folge irgendeiner früheren Erfahrung ist.
+[kutatás] Nach der Zusammenfassung von Morokoff und Kollegen (1997) hing auch eine Vorgeschichte sexueller Viktimisierung in Jugend oder Erwachsenenalter mit der Durchsetzungsfähigkeit zusammen. Das bedeutet nicht, dass dein Wert die Folge irgendeiner früheren Erfahrung ist.
 
-[kutatás] Zhang und Kolleginnen und Kollegen fanden 2022 bei Paaren in Hongkong, dass die sexuelle Initiative der Frauen positiv mit der eigenen und auch mit der sexuellen Zufriedenheit des Partners zusammenhing, die Ablehnung dagegen bei keinem von beiden. López de Juan Abad und Arcos-Romero fanden 2022 bei 274 Erwachsenen, die unter Substanzeinfluss sexuelle Beziehungen hatten, einen Zusammenhang zwischen Durchsetzungsfähigkeit und sexueller Zufriedenheit.
+[kutatás] Zhang und Kollegen fanden 2022 an einer repräsentativen Stichprobe chinesischer Paare aus Hongkong, dass die sexuelle Initiative der Frauen positiv mit der eigenen und der partnerschaftlichen sexuellen Zufriedenheit zusammenhing, die Ablehnung dagegen mit keiner von beiden.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -55,7 +59,7 @@ Der innere Konflikt: Du möchtest, dass der andere weiß, was du dir wünschst, 
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Die schweigende Stimme ist vorsichtig: „wenn sich die Gelegenheit ergibt“, „ich will es nicht verderben“. Eine ausgesprochene Bitte ist kurz, konkret und kommt aus dem eigenen Blickwinkel („ich möchte …“). Im Körper zeigen eine ruhige Stimme, eine aufrechte Haltung und langsames Atmen Selbstsicherheit; Angst zeigt sich als leiser werden, hastiges Sprechen und Abwenden.
+[modell] Die schweigende Stimme ist vorsichtig: „wenn sich die Gelegenheit ergibt“, „ich will es nicht verderben“. Eine ausgesprochene Bitte ist kurz, konkret und kommt aus dem eigenen Blickwinkel („ich möchte …“). Im Körper können eine ruhige Stimme, eine aufrechte Haltung und langsames Atmen Selbstsicherheit anzeigen; Angst kann sich als Leiserwerden, Hast oder Abwenden zeigen. Das sind keine verlässlichen Zeichen.
 
 Achte darauf, wann sich deine Kehle zusammenzieht, bevor du etwas sagst: Das ist der Punkt, an dem ein langsamer Atemzug Platz hat.
 
@@ -97,6 +101,8 @@ In den aufrechterhaltenden Kreisläufen führt Schweigen zu weiterem Schweigen: 
 **Bestimmtheit und Aggressivität.** Bestimmtheit heißt, das eigene Bedürfnis auszusprechen und dabei die Würde des anderen zu wahren; Aggressivität kümmert sich darum nicht.
 
 **Durchsetzungsfähigkeit und Einverständnis.** Das Einverständnis und das Recht auf Ablehnung sind davon unabhängig: Bei jedem Wert muss das Nein des anderen akzeptiert werden, und dein Nein auch.
+
+**Einwilligung und Zwang.** Einwilligung ist ein freies, informiertes Ja, das jederzeit zurückgenommen werden kann. Zeichen, dass das nicht gegeben ist: Du fürchtest die Folgen eines Nein (Wut, Drohungen, Schweigen), du „gibst nach“ langem Überreden, du machst trotz Schmerz oder schlechtem Gefühl weiter, oder der andere akzeptiert ein Nein nicht. Dann ist nicht deine Durchsetzungsfähigkeit die Frage. Wenn dir das bekannt vorkommt, sprich mit einer vertrauten Person oder Fachkraft; bei unmittelbarer Gefahr ruf die 112, für seelische Unterstützung die 116-123.
 
 **Durchsetzungsfähigkeit und Bewusstheit.** Um aussprechen zu können, was du möchtest, musst du es wissen; das misst die Subskala SC.
 

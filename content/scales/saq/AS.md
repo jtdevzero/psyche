@@ -5,7 +5,7 @@ instrument: saq
 tier: B
 status: mintafejezet
 review: nincs
-sources: [morokoff1997, zhang2022sex, mallory2022, lopezdejuanabad2022]
+sources: [snell1991, morokoff1997, zhang2022sex, mallory2022, lopezdejuanabad2022]
 related: [saq.SC, saq.SM, saq.SA, smi.compliant, ecr.anx, ecr.avd, ysq.sb]
 updated: 2026-12-15
 ---
@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Az SAQ-ot Snell, Fisher és Miller 1991-ben publikálta, az asszertivitás a negyedik alskála. A felületen kilenc állítás szerepel, főként a kérésről, a vágyak kimondásáról, a kezdeményező hozzáállásról és a szexuális jogok vállalásáról. Egy tétel fordított („kissé passzív vagyok…”), ezt a rendszer megfordítva számolja. Egytől ötig értékelsz, a pontszám 9–45.
+Az SAQ-ot Snell, Fisher és Miller dolgozta ki (1991), az asszertivitás a negyedik alskála. A felületen kilenc állítás szerepel, főként a kérésről, a vágyak kimondásáról, a kezdeményező hozzáállásról és a szexuális jogok vállalásáról. Egy tétel fordított („kissé passzív vagyok…”), ezt a rendszer megfordítva számolja. Egytől ötig értékelsz, a pontszám 9–45.
 
 A skála nem méri a nemet mondás képességét. A tételek a kérés és a kifejezés irányába mutatnak, ezért ha számodra a kényelmetlen helyzetben az elutasítás a nehéz, ez az alskála erről keveset mond. Az eszközöket más kutatók külön fejlesztették: Morokoff és munkatársai Sexual Assertiveness Scale-je (1997) például a kezdeményezés, az elutasítás és a védekezés (terhesség, STI-megelőzés) hármasát méri, és ez más eszköz.
 
@@ -40,6 +40,10 @@ A kör: a vágy vagy igény megjelenik, a gondolat megjelenik („ne legyek neh�
 
 [kutatás] Mallory 2022-es metaanalízise 93 vizsgálat 38 499 fő adatát összegezve pozitív összefüggést talált a szexuális kommunikáció és a kapcsolati (r = 0,37), illetve a szexuális elégedettség (r = 0,43) között; a kommunikáció minősége erősebben függött össze az elégedettséggel, mint a gyakorisága.
 
+A metaanalízis a kulturális háttérről is mond valamit: az egyénibb szemléletű kultúrákban erősebb, az egyenlőtlenebb nemi viszonyokat mutatókban gyengébb volt a kapcsolat a szexuális kommunikáció és a szexuális elégedettség között (Mallory, 2022).
+
+[kutatás] López de Juan Abad és Arcos-Romero 2022-ben 274 felnőttnél, akik szerhasználat mellett éltek szexuális kapcsolatot, azt találta, hogy az asszertivitás összefüggött a szexuális elégedettséggel, és hogy a nemek, valamint a szexuális irányultság szerint eltértek a minták.
+
 [magyarázat] Ezek csoportszintű korrelációk, nem mondják meg, hogy a kommunikáció okozza az elégedettséget, és nem az SAQ-ra vonatkoznak. Ha nálad alacsony a pontszám, ez nem jelent elégedetlenséget, ha pedig magas, nem garantálja azt.
 
 ## Honnan alakulhat ki {d}
@@ -48,11 +52,11 @@ Hogy a te szokásod honnan ered, azt a skála nem tárja fel; az alábbi utak cs
 
 [modell] Az egyik a minta: ha otthon a vágyról és a szexualitásról alig beszéltek, vagy ha a kérés kellemetlen visszhangot váltott ki, az ember megtanulhatta, hogy a kimondás kockázatos. A másik a kapcsolati tapasztalat: egy korábbi partner gúnya, elutasítása vagy nyomása után az ember óvatosabbá válik.
 
-[magyarázat] A harmadik a szemlélet: aki úgy nőtt fel, hogy a másik öröme előbbre való, könnyebben válik alkalmazkodóvá. A negyedik a helyzet: mértéktelen alkohol, fáradtság, új partner vagy hatalmi egyenlőtlenség csökkentheti a kérés esélyét.
+[modell] A harmadik a szemlélet: aki úgy nőtt fel, hogy a másik öröme előbbre való, könnyebben válik alkalmazkodóvá. A negyedik a helyzet: mértéktelen alkohol, fáradtság, új partner vagy hatalmi egyenlőtlenség csökkentheti a kérés esélyét. Az ötödik a kulturális elvárás: sok helyen másképp illik kérnie egy nőnek, mint egy férfinak („nőnek nem illik kérni”, „férfinak mindig akarnia kell”), és ez a kimondást mindkét irányban megterhelheti. Ez nem rólad szóló megállapítás, hanem egy lehetséges, a környezetből jövő réteg.
 
-[kutatás] Ugyanennek a tanulmánynak az összefoglalója szerint a szexuális áldozattá válás előzménye is összefüggött az asszertivitással. Ez nem jelenti, hogy a te pontszámod bármely korábbi élmény következménye.
+[kutatás] Morokoff és munkatársai (1997) összefoglalója szerint a serdülőkori vagy felnőttkori szexuális áldozattá válás előzménye is összefüggött az asszertivitással. Ez nem jelenti, hogy a te pontszámod bármely korábbi élmény következménye.
 
-[kutatás] Zhang és munkatársai 2022-ben hongkongi párokon azt találták, hogy a nők szexuális kezdeményezése pozitívan összefüggött a saját és a partner szexuális elégedettségével is, az elutasítás pedig egyik félnél sem. López de Juan Abad és Arcos-Romero 2022-ben 274 felnőttnél, akik szerhasználat mellett éltek szexuális kapcsolatot, az asszertivitás és a szexuális elégedettség összefüggését találta.
+[kutatás] Zhang és munkatársai 2022-ben egy hongkongi, reprezentatív kínai párok adatain azt találták, hogy a nők szexuális kezdeményezése pozitívan összefüggött a saját és a partner szexuális elégedettségével is, az elutasítás pedig egyik félnél sem.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -62,7 +66,7 @@ A belső konfliktus: szeretnéd, hogy a másik tudja, mit kívánsz, de félsz, 
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A hallgató hang óvatos: „majd ha jön a lehetőség”, „nem akarom elrontani”. A kimondott kérés rövid, konkrét, a saját szempontból szól („én szeretném…”). A testben a nyugodt hang, az egyenes tartás, a lassú légzés jelzi a magabiztosságot; a szorongás elhalkulást, hadarást és az elfordulást.
+[modell] A hallgató hang óvatos: „majd ha jön a lehetőség”, „nem akarom elrontani”. A kimondott kérés rövid, konkrét, a saját szempontból szól („én szeretném…”). A testben a nyugodt hang, az egyenes tartás és a lassú légzés jelezhet magabiztosságot; a szorongás elhalkulásban, hadarásban vagy elfordulásban mutatkozhat. Ezek nem megbízható jelek, és másnál mást jelenthetnek.
 
 Figyeld meg, mikor érzel torokszorulást, mielőtt valamit mondanál: ez az a pont, ahol belefér egy lassú levegővétel.
 
@@ -105,6 +109,8 @@ A fenntartó körökben a hallgatás újabb hallgatáshoz vezet: minél tovább 
 
 **Asszertivitás és beleegyezés.** A beleegyezés és az elutasítás joga ettől független: bármilyen pontszámnál a másik nem mondása is elfogadandó, és a te nem-edet is.
 
+**Beleegyezés és kényszer.** A beleegyezés szabad, tájékozott igen, bármikor visszavonható. Jelek, hogy ez nem teljesül: félsz a nem következményétől (harag, fenyegetés, hallgatás), hosszas rábeszélés után „engedsz”, fájdalom vagy rossz érzés ellenére folytatod, vagy a másik nem fogadja el a nemet. Ilyenkor nem az asszertivitásod a kérdés. Ha ismerős, beszélj bizalmas emberrel vagy szakemberrel; közvetlen veszélyben hívd a 112-t, lelki támogatásért a 116-123-at.
+
 **Asszertivitás és tudatosság.** Ahhoz, hogy kimondd, mit szeretnél, tudnod kell; ezt a SC alskála méri.
 
 **Asszertivitás és alkalmazkodás.** Az alacsony pontszám nem feltétlenül gyengeség, de ha a mintázat alárendelődő, érdemes megnézni az SMI alkalmazkodó módját.
@@ -123,13 +129,13 @@ Egyik sáv sem ad osztályzatot.
 
 ## Esetek
 
-Noémi, István és Gabriella fiktív alakok, nem valós személyek.
+Bence, Ibolya és Gabriella fiktív alakok, nem valós személyek.
 
-### Noémi, 31 éves, fogorvos
+### Bence, 31 éves, fogorvos
 
-Noémi egy hosszú kapcsolatban él, és gyakran vár arra, hogy a partnere kitalálja a vágyait. Ha nem történik meg, csalódott, de nem szól.
+Bence egy hosszú kapcsolatban él a párjával, Gergővel, és gyakran vár arra, hogy a másik kitalálja a vágyait. Ha nem történik meg, csalódott, de nem szól. Úgy érzi, férfiként neki „illene tudnia és akarnia”, nem kérnie.
 
-[példa] Noéminál a csend védelme a kapcsolatnak, de a kapcsolatot tágítja is.
+[példa] Bencénél a csend védi a kapcsolatot a konfliktustól, de szűkíti a közelséget.
 
 > „Szeretném, ha néha te kezdeményeznél.”
 > „Nem tudtam, hogy ez fontos neked.”
@@ -141,16 +147,16 @@ Mit érdemes megfigyelni? A kimondott mondat nem rontotta el, hanem megnyitotta 
 
 [kérdés] Mi az az egy mondat, amit szívesen elmondanál, ha nem félnél a reakciótól?
 
-### István, 44 éves, építésvezető
+### Ibolya, 44 éves, építésvezető
 
-István nagyon közvetlen. A partnere ezt kezdetben vonzónak tartotta, de ma már úgy érzi, hogy István nem ér rá meghallgatni.
+Ibolya nagyon közvetlen. A partnere ezt kezdetben vonzónak tartotta, de ma már úgy érzi, hogy Ibolya nem ér rá meghallgatni.
 
-[példa] Istvánnál a magas asszertivitásból hiányzik a másik felé forduló figyelem.
+[példa] Ibolyánál a magas asszertivitásból hiányzik a másik felé forduló figyelem.
 
 > „Mindig tudom, mit akarok.”
 > „És azt tudod, mit akarok én?”
 
-István elkezd kérdezni is, nem csak kérni.
+Ibolya elkezd kérdezni is, nem csak kérni.
 
 Mit érdemes megfigyelni? Az asszertivitás kétirányú.
 
@@ -166,13 +172,13 @@ Gabriella nehezen beszél a partnere felé arról, mi fáj vagy kellemetlen. Egy
 > „Ezt jó, hogy kimondtad. Szerinted miért nehéz?”
 > „Mert haragszik, ha nemet mondok.”
 
-Gabriella egy beszélgetés után elmegy egy pszichológushoz, aki a kapcsolat biztonságával is foglalkozik.
+Gabriella egy beszélgetés után elmegy egy pszichológushoz, aki a kapcsolat biztonságával is foglalkozik. Ott elmondja, hogy fél, és megtudja, hová fordulhat, ha a helyzet nem biztonságos.
 
 Mit érdemes megfigyelni? Ha az elutasítástól való félelem a biztonságot érinti, segítséget kell kérni.
 
 [kérdés] Mennyire érzed biztonságban magad, amikor nemet mondasz?
 
-**A három történet együtt:** Noémi kimondta, István meghallgatni is tanult, Gabriella a biztonságot is bevonta a beszélgetésbe.
+**A három történet együtt:** Bence kimondta, Ibolya meghallgatni is tanult, Gabriella a biztonságot is bevonta a beszélgetésbe.
 
 ## Kommunikációs példák
 
@@ -221,10 +227,10 @@ Válassz nyugodt, nem intim helyzetet egy fontos beszélgetésre.
 
 ## Mikor érdemes segítséget kérni?
 
-Érdemes segítséget kérni, ha a kimondás miatt tartósan szenvedsz, ha félsz a partnered reakciójától, ha nyomást, kényszert vagy bántalmazást éltél át, ha fájdalom vagy működési nehézség kíséri, vagy ha a kapcsolat feszültsége nő. Pszichológus, szexuálterapeuta, orvos és a bántalmazás elleni segélyvonalak egyaránt segíthetnek.
+Érdemes segítséget kérni, ha a kimondás miatt tartósan szenvedsz, ha félsz a partnered reakciójától, ha nyomást, kényszert vagy bántalmazást éltél át, ha fájdalom vagy működési nehézség kíséri, vagy ha a kapcsolat feszültsége nő. Pszichológus, szexuálterapeuta és orvos egyaránt segíthet. Ha kényszert vagy bántalmazást éltél át, vagy félsz a partnered reakciójától, bántalmazással foglalkozó szakember, áldozatsegítő szolgálat is segíthet; ennek elérhetőségéről a háziorvosod vagy a rendőrség is tájékoztat. Lelki támogatásért a Lelki Elsősegély Telefonszolgálat hívható a 116-123-as számon, közvetlen veszélyben pedig a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozások: a szexuális asszertivitás nők körében Morokoff és munkatársai (1997); a párok szexuális kommunikációja és elégedettsége Mallory (2022); a női kezdeményezés és elutasítás Zhang és munkatársai (2022); az asszertivitás és a szerhasználat López de Juan Abad és Arcos-Romero (2022). Egyik sem az SAQ-t használta, a kutatások csoportszintű összefüggéseket írnak le, és főleg heteroszexuális párokra vagy nőkre vonatkoznak.
+[kutatás] Hivatkozások: a szexuális asszertivitás nők körében Morokoff és munkatársai (1997); a párok szexuális kommunikációja és elégedettsége Mallory (2022); az SAQ eredete Snell, Fisher és Miller (1991); a női kezdeményezés és elutasítás Zhang és munkatársai (2022); az asszertivitás és a szerhasználat López de Juan Abad és Arcos-Romero (2022). A négy kutatás közül egyik sem az SAQ-t használta, a kutatások csoportszintű összefüggéseket írnak le, és főleg heteroszexuális párokra vagy nőkre vonatkoznak.
 
 A korlátok: kilenc tételből álló, helyi és nem validált fordítás, viszonyítás és szakmai olvasat nélkül; a sávok házi beosztások; a szöveg nem diagnózis. Ha kényszert, fenyegetést vagy bántást élsz át, szólj egy szakembernek vagy a bizalmasodnak. A Lelki Elsősegély a 116-123-as számon, közvetlen veszélyben a 112 hívható.

@@ -11,9 +11,9 @@ title: Versagen
 
 Die Zahl zeigt deine eigene Einschätzung: Über deine tatsächliche Leistungsfähigkeit sagt sie nichts und auch nicht darüber, ob die Erwartungen deines Umfelds vernünftig sind.
 
-[kérdés] Wann hast du zuletzt nach einem Ergebnis echte Zufriedenheit gespürt, und was geschah danach?
+[magyarázat] Das Schema holt oft gerade die Leistungsstärksten ein: Neben einem herausragenden Ergebnis kann der Verdacht bleiben, dass beim nächsten Mal die Wahrheit herauskommt. Das Gefühl des Versagens ist deshalb nicht immer die Folge schwacher Leistung.
 
-Das Schema holt oft gerade die Leistungsstärksten ein: Neben einem herausragenden Ergebnis kann der Verdacht bleiben, dass beim nächsten Mal die Wahrheit herauskommt. Das Gefühl des Versagens ist deshalb nicht immer die Folge schwacher Leistung.
+[kérdés] Wann hast du zuletzt nach einem Ergebnis echte Zufriedenheit gespürt, und was geschah danach?
 
 ## Was die Skala misst und was nicht {d}
 
@@ -33,7 +33,7 @@ Das Schema verhält sich wie eine Art innerer Buchhalter: Den Erfolg schreibt es
 
 An zwei Stellen kannst du eingreifen: wenn du das innere Urteil über das Ergebnis bemerkst und wenn du statt des Reflexes „Ich muss noch mehr arbeiten“ einen vorher festgelegten, kleineren Schritt wählst.
 
-Das Versagensschema wird auch durch die Selektivität der Aufmerksamkeit genährt. Wer seine Ergebnisse als „Glück“ und seine Fehler als „Beweis“ verbucht, baut mit der Zeit ein einseitiges Bild auf: Der Erfolg erscheint als Ausnahme, das Scheitern als Regel. Diese innere Buchführung ist keine bewusste Entscheidung, sondern eine eingeübte Deutungsgewohnheit, und gerade deshalb lässt sie sich verändern: Wenn du Ergebnisse und ihre Ursachen bewusst in zwei Spalten einträgst, sieht man schnell, wie ungleich die Bilanz ist.
+[modell] Das Versagensschema wird auch durch die Selektivität der Aufmerksamkeit genährt. Wer seine Ergebnisse als „Glück“ und seine Fehler als „Beweis“ verbucht, baut mit der Zeit ein einseitiges Bild auf: Der Erfolg erscheint als Ausnahme, das Scheitern als Regel. Diese innere Buchführung ist keine bewusste Entscheidung, sondern eine eingeübte Deutungsgewohnheit, und gerade deshalb lässt sie sich verändern: Wenn du Ergebnisse und ihre Ursachen bewusst in zwei Spalten einträgst, sieht man schnell, wie ungleich die Bilanz ist.
 
 ## Woher es kommen kann {d}
 
@@ -46,6 +46,8 @@ Das Versagensschema wird auch durch die Selektivität der Aufmerksamkeit genähr
 [magyarázat] Diese Wege können auch zusammentreffen. Ein begabtes Kind, das immer mit dem Geschwister verglichen wurde, kann gelernt haben, dass es nie gut genug ist. Bei einem anderen, dem das Lernen wirklich schwerer fiel, kann die Kritik der Erwachsenen den Schlusspunkt gesetzt haben. Im Erwachsenenalter können auch eine Kündigung, eine nicht bestandene Prüfung oder ein Burnout das Muster wiederbeleben. Und es ist auch möglich, dass das jetzige Umfeld tatsächlich zu hohe oder wechselnde Erwartungen stellt.
 
 [kutatás] Einer großen Metaanalyse zufolge hängt Scham enger mit depressiven Symptomen zusammen als Schuld. Das betrifft nicht das Versagensschema, deutet aber dennoch etwas an: Das Scheitern tut dann wirklich weh, wenn aus einem Urteil über die Tat ein Urteil über die ganze Person wird.
+
+[magyarázat] Es ist denkbar, dass Scheitern am meisten schmerzt, wenn es statt der Tat zu einem Urteil über die ganze Person wird. Das ist die Deutung dieses Textes, kein Befund der Studie.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -61,19 +63,19 @@ Es fehlen die Erfahrung von Kompetenz und die Möglichkeit geschützten Ausprobi
 
 ## Wie Versagensangst im Körper aussieht
 
-Die Angst vor Leistung schlägt oft als Anspannung, Magendrücken und schlechter Schlaf auf den Körper durch. Vor einer Prüfung oder Abgabe wird manchen buchstäblich schlecht, andere schieben auf und hetzen in den letzten Minuten. Manche kommen auch nach der Fertigstellung nicht zur Ruhe und prüfen ihre Arbeit immer wieder. Das Körpersignal hilft dir, früh zu bemerken: Die Angst bedeutet nicht, dass du es falsch machst, sondern dass es dir wichtig ist. Der Unterschied zählt viel, denn das eine bremst dich aus, das andere kann dich in Bewegung bringen.
+[magyarázat] Die Angst vor Leistung schlägt oft als Anspannung, Magendrücken und schlechter Schlaf auf den Körper durch. Vor einer Prüfung oder Abgabe wird manchen buchstäblich schlecht, andere schieben auf und hetzen in den letzten Minuten. Manche kommen auch nach der Fertigstellung nicht zur Ruhe und prüfen ihre Arbeit immer wieder. Das Körpersignal hilft dir, früh zu bemerken: Die Angst bedeutet nicht, dass du es falsch machst, sondern dass es dir wichtig ist. Der Unterschied zählt viel, denn das eine bremst dich aus, das andere kann dich in Bewegung bringen.
 
 ## Erfolg und Scheitern anders messen
 
-Das Gefühl des Versagens beruht oft auf einem einzigen Maßstab: dem Ergebnis. Dabei hat jede Leistung drei Bestandteile, von denen zwei außerhalb von dir oder nur zum Teil von dir abhängen. Der erste ist die investierte Arbeit und das Wissen, die du beeinflussen kannst. Der zweite sind die Umstände: wer bewertet, wie viel Zeit da ist, wie du an dem Tag beisammen bist, wie stark die Konkurrenz ist. Der dritte ist das Glück. Wenn du nach einem Scheitern alle drei Faktoren durchdenkst, bleibt statt „Ich bin schuld“ oft eine konkrete, behebbare Frage: Es brauchte mehr Zeit, eine andere Art der Vorbereitung, oder die Lage war einfach schwierig.
+[modell] Das Gefühl des Versagens beruht oft auf einem einzigen Maßstab: dem Ergebnis. Dabei hat jede Leistung drei Bestandteile, von denen zwei außerhalb von dir oder nur zum Teil von dir abhängen. Der erste ist die investierte Arbeit und das Wissen, die du beeinflussen kannst. Der zweite sind die Umstände: wer bewertet, wie viel Zeit da ist, wie du an dem Tag beisammen bist, wie stark die Konkurrenz ist. Der dritte ist das Glück. Wenn du nach einem Scheitern alle drei Faktoren durchdenkst, bleibt statt „Ich bin schuld“ oft eine konkrete, behebbare Frage: Es brauchte mehr Zeit, eine andere Art der Vorbereitung, oder die Lage war einfach schwierig.
 
-Nützlich ist auch der Maßstab „gut genug“. Es geht nicht darum, deine Ansprüche zu senken, sondern darum, vorher festzulegen, was als zufriedenstellendes Ergebnis gilt, und dort aufzuhören. Wer stets das bestmögliche Ergebnis verlangt, kann nie sagen, dass er fertig ist. Eine vorher gesetzte konkrete Grenze gibt zumindest die Möglichkeit, abzuschließen und zufrieden zu sein.
+[magyarázat] Nützlich ist auch der Maßstab „gut genug“. Es geht nicht darum, deine Ansprüche zu senken, sondern darum, vorher festzulegen, was als zufriedenstellendes Ergebnis gilt, und dort aufzuhören. Wer stets das bestmögliche Ergebnis verlangt, kann nie sagen, dass er fertig ist. Eine vorher gesetzte konkrete Grenze gibt zumindest die Möglichkeit, abzuschließen und zufrieden zu sein.
 
 Schließlich lohnt es sich, das Ergebnis vom Lernen zu trennen. Wer etwas anfängt, macht zwangsläufig Fehler; Fehler sind ein natürlicher Teil des Lernprozesses. Wenn du einen Fehler als Information („Hier klappt es noch nicht“) und nicht als Urteil („Ich bin nicht gut“) ansiehst, geht der nächste Versuch mit weniger Angst einher.
 
 ## Aufschieben und das Schema
 
-Aufschieben ist oft das häufigste sichtbare Zeichen der Versagensangst. Wer fürchtet, dass seine Arbeit nicht gut genug wird, neigt dazu, sie auf den letzten Moment zu verschieben, denn so kann er ein schwaches Ergebnis auf die knappe Zeit schieben und nicht auf seine Fähigkeiten. Das schützt kurzfristig das Selbstbild, bestärkt aber langfristig das Schema, weil die Hetze tatsächlich zu einem schlechteren Ergebnis führt.
+[modell] Aufschieben ist oft das häufigste sichtbare Zeichen der Versagensangst. Wer fürchtet, dass seine Arbeit nicht gut genug wird, neigt dazu, sie auf den letzten Moment zu verschieben, denn so kann er ein schwaches Ergebnis auf die knappe Zeit schieben und nicht auf seine Fähigkeiten. Das schützt kurzfristig das Selbstbild, bestärkt aber langfristig das Schema, weil die Hetze tatsächlich zu einem schlechteren Ergebnis führt.
 
 Der Ausweg ist nicht mehr Willenskraft, sondern die Aufgabe aufzuteilen und den Beginn zu erleichtern. Der erste Schritt soll so klein sein, dass die Angst kaum darauf reagiert: das Dokument öffnen, drei Punkte aufschreiben, die erste Frage anschauen. Nach dem Beginn sinkt die Anspannung typischerweise, weil die Wirklichkeit der Aufgabe kleiner ist als das Bild von ihr. Es lohnt sich, auch diese Erfahrung zu beobachten und festzuhalten: Der Gedanke „Ich kann nicht anfangen“ vergeht bei der Arbeit meist schneller, als du es beim Aufschieben denkst.
 
@@ -127,7 +129,7 @@ Den drei Stilen ist gemeinsam, dass sie die Möglichkeit neuer Erfahrung nehmen:
 
 ## Rückmeldungen annehmen
 
-Das Versagensschema verzerrt, wie Rückmeldungen aufgenommen werden. Neben einem Lob springt die Aufmerksamkeit auf das angehängte „aber“, und Kritik wächst zu einem Urteil über die ganze Person. Es lohnt sich zu lernen, wie sich eine Rückmeldung in eine sachliche Information verwandeln lässt.
+[magyarázat] Das Versagensschema verzerrt, wie Rückmeldungen aufgenommen werden. Neben einem Lob springt die Aufmerksamkeit auf das angehängte „aber“, und Kritik wächst zu einem Urteil über die ganze Person. Es lohnt sich zu lernen, wie sich eine Rückmeldung in eine sachliche Information verwandeln lässt.
 
 **Bitte zuerst um Präzisierung.** Mit der Frage „Welchen Teil meinst du genau?“ wird die Kritik konkret und weniger bedrohlich.
 
@@ -145,6 +147,10 @@ Das Versagensschema verzerrt, wie Rückmeldungen aufgenommen werden. Neben einem
 
 **Soziale Unerwünschtheit.** Dort stehen die soziale Wirkung und das Äußere auf dem Spiel, hier Fähigkeit und Ergebnis.
 
+**Funktionale Abhängigkeit und Negativität.** Die Funktionale Abhängigkeit (ysq.di) beschreibt die Überzeugung, ohne Hilfe nicht zurechtzukommen; beim Leistungsversagen steht im Mittelpunkt, dass du schlechter abschneidest als andere. Negativität (ysq.np) ist eine pessimistische, auf schlechte Ausgänge gerichtete Sichtweise im Allgemeinen, nicht nur auf Leistung.
+
+**Hochstaplergefühl.** [magyarázat] Eine Alltagsbezeichnung für das Gefühl, dass dein Erfolg nicht berechtigt ist und sich herausstellen wird, dass du ihn nicht verdienst. Es ist keine Diagnose und kein eigenes Schema; es kann sich mit dem Leistungsversagen überschneiden, aber um mehr zu sagen, habe ich hier keine Quelle.
+
 **Lernschwierigkeit oder Aufmerksamkeitsstörung.** Wenn die Schwierigkeit anhält und vor allem beim Lernen auftritt (Lesen, Rechnen, Aufmerksamkeit), lass sie von einer Fachperson abklären. Dann kann das Schema sekundär sein, und die Unterstützung ist nicht ausschließlich seelisch.
 
 **Burnout oder Depression.** Wenn neben dem Gefühl des Versagens anhaltende Müdigkeit, Interessenverlust, Schlaf- oder Appetitstörungen auftreten, such eine Hausärztin oder einen Psychologen auf.
@@ -158,6 +164,10 @@ Der Wert ist der Durchschnitt der sechsstufigen Items. Die Werte 2,7 und 4,3 erg
 **Mittel.** In bestimmten Bereichen (Lernen, Arbeit, Sport) ist das Gefühl des Versagens stärker, in anderen schwächer. Es lohnt sich zu schauen, welcher Bereich und welcher Vergleich die meisten Schwierigkeiten verursacht.
 
 **Hoch.** Die Angst vor dem Scheitern ist ein häufiger Begleiter und prägt deine Entscheidungen. Das bedeutet keine Schwäche, sondern eher, dass das Thema viel von deiner Energie bindet. Es ist gut, es mit einer vertrauten Person oder einer Fachperson zu besprechen. Der Fragebogen misst den gegenwärtigen Zustand; ein frisches Scheitern oder eine Kündigung kann ihn vorübergehend höher treiben.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Es lohnt sich, Hilfe zu suchen, wenn die Versagensangst seit Wochen deinen Schlaf oder Appetit stört, wenn anhaltende Erschöpfung, Interessenverlust und Hoffnungslosigkeit dazukommen, wenn Lernen oder Lesen dir dauerhaft schwerer fällt als anderen (dann können dein Hausarzt oder eine Schulpsychologin bei der Abklärung helfen) oder wenn Aufschieben und Überarbeitung schon deine Gesundheit oder Beziehungen betreffen. Hausarzt, Psychologe oder Psychotherapeutin kommen in Frage. Wenn selbstverletzende Gedanken auftauchen oder du das Gefühl hast, nicht mehr zu können, ruf den Telefondienst Erste Hilfe für die Seele unter 116-123 an (kostenlos, rund um die Uhr); bei unmittelbarer Gefahr die 112.
 
 ## Fallbeispiele
 
@@ -266,6 +276,8 @@ Schreibe einen Brief an einen Freund, der dasselbe Scheitern erlebt hat wie du. 
 *Sicherheitshinweis:* Wenn das Briefschreiben schmerzhaft ist, pausiere und such dir Halt.
 
 ## Was bedeutet „gut genug“?
+
+„Gut genug“ ist kein niedriger Maßstab, sondern ein vorher ausgesprochener Maßstab: Du legst fest, was als zufriedenstellendes Ergebnis gilt, und hörst dort auf. Zwei Beispiele: Bei einer Abgabe ist „gut genug“, wenn alle verlangten Teile enthalten sind, du sie zweimal durchgelesen hast und vor der Frist abgibst, nicht dass du jeden Satz dreimal umgeschrieben hast. Bei einer Präsentation bei der Arbeit ist „gut genug“, wenn die drei Hauptbotschaften verständlich sind, nicht dass du auf jede mögliche Frage eine fertige Antwort hast. Übe es mit der 2. Übung: Schreibe den Maßstab vorher auf und vergleiche dann, wie du dich gefühlt hast, mit der Wirklichkeit.
 
 [kérdés] Wenn du bis morgen entscheiden müsstest, in welchen drei Dingen du dich verbessern möchtest und in welchen drei du schon gut genug bist, welche Liste wäre leichter? Der Unterschied verrät viel darüber, wo du die Waage strenger führst und wohin es sich lohnt, deine Aufmerksamkeit zu lenken.
 
