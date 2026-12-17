@@ -77,7 +77,7 @@ export const catalog = {
     "who": "Felnőttek.",
     "period": "Felnőttkori kapcsolataid alapján.",
     "min": 12,
-    "ver": "Saját fejlesztés, 60 tétel; nem validált.",
+    "ver": "Saját fejlesztés, 60 tétel; nem validált. Pontozási verzió: 2 (10.71, a mentalizáció és a szerzett biztonság pontozása javítva).",
     "notFor": "Tudományos összehasonlításra, normákhoz viszonyításra.",
     "limit": "Nem validált eszköz: a pontszámok tájékoztató jellegűek.",
     "q": "Melyik kapcsolatodban érzed magad a legbiztonságosabban, és miért?",

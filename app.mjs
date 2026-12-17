@@ -19,7 +19,7 @@ import {comparablePoints,seriesFigure,weeklyCheckins,checkinKey,checkinValue} fr
 import {dueReminders,remindersHtml,remindersPage,reminderPrefs,setReminderPrefs,snooze,checkinForm} from './src/features/reminders.mjs'
 import {auditPage} from './src/features/audit-page.mjs'
 import {auditPublic} from './src/generated/audit-public.mjs'
-import {seal,unpack,mergeProfile,migrate7} from './backup.mjs'
+import {seal,unpack,mergeProfile,migrate7,scoringRevision} from './backup.mjs'
 import {crisisKinds,crisisKindsOfRow,crisisBlock,crisisRows,loadCrisisLang} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
@@ -287,7 +287,7 @@ function previewTest(id){
  if(full)$('#finish').onclick=e=>{
   e.currentTarget.disabled=true
   const time=Date.now()
-  undo4=null;state.history.unshift({...(id==='kotodes'&&$('#saveAttachment')?.checked?{detail:full.detail}:{}),...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),...(id==='ysq'&&full.ext?{ext:full.ext}:{}),time,id,h:full.h,d:full.d,safety:risk,revision:1})
+  undo4=null;state.history.unshift({...(id==='kotodes'&&$('#saveAttachment')?.checked?{detail:full.detail}:{}),...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),...(id==='ysq'&&full.ext?{ext:full.ext}:{}),time,id,h:full.h,d:full.d,safety:risk,revision:scoringRevision(id)})
   delete state.drafts[id];save();location.replace('#result/'+time)
  }
 }

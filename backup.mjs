@@ -22,6 +22,8 @@ function mergeStudio50(a,b){
  requireValid(res.focus.filter(x=>!x.done).length<=3)
  return res
 }
+// Pontozási verzió kérdőívenként: a kotodes 2-es verziója (10.71) javította a mentalizáció és a szerzett biztonság fordított pontozását.
+export const scoringRevision=id=>id==='kotodes'?2:1
 export function migrate7(data){
  for(const r of data.history)if(r.revision==null)r.revision=1
  return data
@@ -56,7 +58,7 @@ export function readProfile(file){
    d[k]=a
   }
   const row={time:x.time,id:x.id,h:x.h,d,safety:x.safety}
-  if(x.revision!=null){requireValid(x.revision===1);row.revision=1}
+  if(x.revision!=null){requireValid(x.revision===1||(x.revision===2&&x.id==='kotodes'));row.revision=x.revision}
   if(x.id==='kotodes'&&x.detail!=null){
    requireValid(Array.isArray(x.detail)&&x.detail.length===23&&x.detail.every((n,i)=>i<12?Number.isFinite(n)&&n>=0&&n<=100:typeof n==='boolean'))
    row.detail=x.detail.slice()

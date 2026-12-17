@@ -465,16 +465,16 @@ const SECTIONS = [
     titleEm: 'test',
     desc: 'Reflektív funkció — mennyire tudod egyszerre látni magadat és a másikat mint különálló, belső világgal rendelkező lényeket. Plusz testi tudatosság.',
     items: [
-      { text: 'Amikor konfliktus van, képes vagyok elképzelni, hogy a partnerem szemszögéből hogyan néz ki a helyzet.', r: true, sub: 'other_mind' },
-      { text: 'Észreveszem, ha a saját érzésem elhomályosítja, hogy mit érez valójában a másik.', r: true, sub: 'self_mind' },
-      { text: 'Tudom, hogy a mostani reakcióm legtöbbször régebbi mintából jön, nem a jelenből.', r: true, sub: 'temporal' },
-      { text: 'Amikor erős érzésem van, meg tudom nevezni pontosan, hogy mit érzek (nem csak „rossz" vagy „jó").', r: true, sub: 'granularity' },
-      { text: 'Érzem a testemben, mikor aktiválódik egy régi minta — a gondolat előtt már tudom, hogy valami történik.', r: true, sub: 'interoception' },
-      { text: 'Szorongásban a légzésem gyorsul vagy felszínesebb lesz, és ezt észreveszem.', r: true, sub: 'interoception' },
-      { text: 'El tudom képzelni, hogy a partnerem viselkedése mögött saját történet van, ami nem rólam szól.', r: true, sub: 'other_mind' },
-      { text: 'Ha erős érzelmi reakcióm támad, tudok egy percet adni magamnak, mielőtt reagálok.', r: true, sub: 'pause' },
-      { text: 'A testem jelzéseit (feszültség, laza vagy szorító érzés) érzelmi információként használom.', r: true, sub: 'interoception' },
-      { text: 'Tudok különbséget tenni érzelem és tény között („úgy érzem, hogy..." nem ugyanaz, mint „ez történik").', r: true, sub: 'differentiation' }
+      { text: 'Amikor konfliktus van, képes vagyok elképzelni, hogy a partnerem szemszögéből hogyan néz ki a helyzet.', sub: 'other_mind' },
+      { text: 'Észreveszem, ha a saját érzésem elhomályosítja, hogy mit érez valójában a másik.', sub: 'self_mind' },
+      { text: 'Tudom, hogy a mostani reakcióm legtöbbször régebbi mintából jön, nem a jelenből.', sub: 'temporal' },
+      { text: 'Amikor erős érzésem van, meg tudom nevezni pontosan, hogy mit érzek (nem csak „rossz" vagy „jó").', sub: 'granularity' },
+      { text: 'Érzem a testemben, mikor aktiválódik egy régi minta — a gondolat előtt már tudom, hogy valami történik.', sub: 'interoception' },
+      { text: 'Szorongásban a légzésem gyorsul vagy felszínesebb lesz, és ezt észreveszem.', sub: 'interoception' },
+      { text: 'El tudom képzelni, hogy a partnerem viselkedése mögött saját történet van, ami nem rólam szól.', sub: 'other_mind' },
+      { text: 'Ha erős érzelmi reakcióm támad, tudok egy percet adni magamnak, mielőtt reagálok.', sub: 'pause' },
+      { text: 'A testem jelzéseit (feszültség, laza vagy szorító érzés) érzelmi információként használom.', sub: 'interoception' },
+      { text: 'Tudok különbséget tenni érzelem és tény között („úgy érzem, hogy..." nem ugyanaz, mint „ez történik").', sub: 'differentiation' }
     ]
   },
   {
@@ -484,16 +484,16 @@ const SECTIONS = [
     titleEm: 'security',
     desc: 'A szerzett biztonság jelzői — rupture-repair képesség, bizonytalanság-tolerancia, múltra való reflexió, és hogy van-e biztonságos horgony-kapcsolatod.',
     items: [
-      { text: 'A múltbeli kötődési mintáimra reflektálva megértem, honnan jönnek — még ha fájdalmas is.', r: true, sub: 'reflection' },
-      { text: 'Ha aktiválódik a régi minta, képes vagyok megállítani magam — nem mindig, de gyakrabban, mint régen.', r: true, sub: 'pause' },
-      { text: 'Ki tudom mondani a szükségleteimet a partneremnek anélkül, hogy menekülnék vagy támadnék.', r: true, sub: 'need_expression' },
-      { text: 'Tudom önállóan szabályozni az érzelmeimet, nem csak külső megerősítésre támaszkodva.', r: true, sub: 'self_regulation' },
-      { text: 'Már tudom tolerálni a kapcsolati bizonytalanságot anélkül, hogy eltűnjek vagy ráugornék a másikra.', r: true, sub: 'tolerance' },
-      { text: 'Konfliktus után képes vagyok visszatalálni a másikhoz — akár én kérek bocsánatot, akár ő.', r: true, sub: 'repair' },
-      { text: 'Tudok úgy közel maradni egy konfliktusban, hogy nem menekülök el és nem is támadok.', r: true, sub: 'staying' },
-      { text: 'Van legalább egy ember, akivel a legnehezebb pillanatokban is vissza tudunk találni egymáshoz.', r: true, sub: 'secure_base' },
-      { text: 'A visszatalálás (repair) után nem maradnak bennem napokig emésztő érzések.', r: true, sub: 'repair' },
-      { text: 'Érzelmileg nehéz időszakokban van belső erőforrásom, amit a múltbeli tapasztalataimból tudok meríteni.', r: true, sub: 'resilience' }
+      { text: 'A múltbeli kötődési mintáimra reflektálva megértem, honnan jönnek — még ha fájdalmas is.', sub: 'reflection' },
+      { text: 'Ha aktiválódik a régi minta, képes vagyok megállítani magam — nem mindig, de gyakrabban, mint régen.', sub: 'pause' },
+      { text: 'Ki tudom mondani a szükségleteimet a partneremnek anélkül, hogy menekülnék vagy támadnék.', sub: 'need_expression' },
+      { text: 'Tudom önállóan szabályozni az érzelmeimet, nem csak külső megerősítésre támaszkodva.', sub: 'self_regulation' },
+      { text: 'Már tudom tolerálni a kapcsolati bizonytalanságot anélkül, hogy eltűnjek vagy ráugornék a másikra.', sub: 'tolerance' },
+      { text: 'Konfliktus után képes vagyok visszatalálni a másikhoz — akár én kérek bocsánatot, akár ő.', sub: 'repair' },
+      { text: 'Tudok úgy közel maradni egy konfliktusban, hogy nem menekülök el és nem is támadok.', sub: 'staying' },
+      { text: 'Van legalább egy ember, akivel a legnehezebb pillanatokban is vissza tudunk találni egymáshoz.', sub: 'secure_base' },
+      { text: 'A visszatalálás (repair) után nem maradnak bennem napokig emésztő érzések.', sub: 'repair' },
+      { text: 'Érzelmileg nehéz időszakokban van belső erőforrásom, amit a múltbeli tapasztalataimból tudok meríteni.', sub: 'resilience' }
     ]
   }
 ];
