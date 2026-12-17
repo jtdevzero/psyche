@@ -22,15 +22,19 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A hat tétel közül három állítás: kis adagok szándékos szedése, visszafogás evés közben, bizonyos ételek kerülése a hízás miatt. Három kérdés következik: milyen sűrűn kerülöd a csábító ételek otthoni felhalmozását, mennyire valószínű, hogy szándékosan kevesebbet eszel, mint szeretnél, és hányast adnál magadnak egy nyolcfokú „mennyire fogod vissza magad” skálán. Az utóbbi nyolc választ négy pontra váltjuk át. Fordított tétel nincs. Az összeg 6–24, az átszámolt érték 0–100.
+A hat tétel két csoportra oszlik. Az első három állítás, négyfokú „igaz–nem igaz” válasszal: szándékosan kis adagokat szedsz a testsúlyod kontrollálására, étkezéskor tudatosan visszafogod magad, hogy ne hízz, és bizonyos ételeket azért nem eszel meg, mert hizlalnak. A második három kérdés: milyen gyakran kerülöd, hogy csábító ételeket halmozz fel otthon, mennyire valószínű, hogy tudatosan kevesebbet eszel, mint szeretnél, és hányast adnál magadnak egy nyolcfokú „mennyire fogod vissza magad” skálán. Az utóbbi nyolc választ négy pontra váltjuk át. Fordított tétel nincs. Az összeg 6–24, az átszámolt érték 0–100.
 
-A skálát Karlsson és mtsai (2000) emelték át a hosszabb, eredeti kérdőívből a tizennyolc tételes rövid változatba. Az ő svéd adataikban (4377 elhízással élő felnőtt) a visszafogás volt a legstabilabb tényező, míg a másik két skála szerkezete bizonytalanabb. A magyar szöveg helyi fordítás, validálás és normaminta nélkül.
+Ez a hat tétel nem különíti el a rugalmas és a merev kontrollt. A pontszámból tehát nem derül ki, hogy a szabályaid helyzethez igazodnak-e, vagy mindent vagy semmit jellegűek: ehhez a tételeken túl azt is látni kellene, hogyan viselkedsz egy szabály megsértése után. A kutatásban ezt a különbséget a visszafogás és a másik skála (a gátolatlan evés) együttes figyelésével és laboratóriumi helyzetben vizsgálták (Westenhoefer és mtsai, 1994). Magas szám tehát lehet nyugodt, rugalmas tervezés és szorongató merevség is, a skála a kettőt nem mondja meg.
+
+A skálát Karlsson és mtsai (2000) emelték át a hosszabb, eredeti kérdőívből a tizennyolc tételes rövid változatba. Az ő svéd adataikban (4377 elhízással élő, középkorú felnőtt) a visszafogás faktora következetesen megismétlődött, a gátolatlan evés szerkezete viszont gyenge volt. A magyar szöveg helyi fordítás, validálás és normaminta nélkül.
 
 A skála a szándékot kérdezi, nem a ténylegesen elfogyasztott mennyiséget. Jansen (2025) kommentárja hangsúlyozza, hogy az önbeszámolóval mért visszafogás nem feltétlenül tükrözi a valódi kalóriakorlátozást. A skála nem tudja megmondani, egészséges vagy zavart-e a szabályrendszer, és nem alkalmas étkezési zavar szűrésére. A sávokat mi húztuk; klinikai határ nincs mögöttük.
 
 ## Hogyan működik {d}
 
-A visszafogás egy belső szabálykönyv, amely étkezés előtt, közben és után is jelen lehet. Része a tervezés (mit rendelek, mit főzök), a figyelés (mennyit ettem már) és az ítélet (jó voltam-e). A szabálykönyv a bizonytalanságot csökkenti, és kontrollérzetet ad.
+A visszafogás egy belső szabálykönyv, amely étkezés előtt, közben és után is jelen lehet. Része a tervezés (mit rendelek, mit főzök), a figyelés (mennyit ettem már) és az ítélet (jó voltam-e).
+
+[modell] Egy lehetséges olvasat szerint a szabálykönyv a bizonytalanságot csökkenti, és kontrollérzetet ad; ez magyarázat, nem mért eredmény.
 
 [kutatás] Westenhoefer és mtsai (1994) 133 normál testsúlyú fiatal nőt vizsgáltak. Akik rugalmasan, helyzetfüggően irányították az étkezésüket, egy előzetes turmix után kevesebb jégkrémet ettek; a merev kontrollt gyakorlók viszont ugyanannyit, tehát az előzetes evés nem csökkentette a fogyasztásukat.
 
@@ -52,7 +56,7 @@ Ez a skála azt nem mutatja, mi vezetett a szabályaidhoz. Négy lehetséges mag
 
 [magyarázat] A negyedik a kontrollvágy más területeken: ha az élet bizonytalan, az étkezés az egyik terület, amelyet jól át lehet látni.
 
-[kutatás] Stewart és mtsai (2022) áttekintése szerint a korlátozás és az étkezési zavar kapcsolatának régi elmélete kísérletileg nem igazolódott: kétéves, ellenőrzött vizsgálatban a tartós kalóriacsökkentés nem növelte az étkezési zavar tüneteit.
+[kutatás] Stewart és mtsai (2022) áttekintése szerint a korlátozás és az étkezési zavar kapcsolatát feltételező régi elméletekre nem találtak kísérleti alátámasztást: egy kétéves, ellenőrzött vizsgálatban (CALERIE 2) a tartós kalóriacsökkentés nem növelte az étkezési zavar tüneteit.
 
 [magyarázat] Ez vitatott terület. Egy kísérleti csoport adatairól van szó, ezért nem alkalmazható automatikusan a te helyzetedre; és nem azt jelenti, hogy a visszafogás mindenkinek ártalmatlan.
 
@@ -89,13 +93,15 @@ Tipikus helyzetek: étterem, családi ebéd, ünnep, utazás, hétvége, mérleg
 
 **Párkapcsolat.** A közös étkezés kompromisszumot kér; a szabályok nehézzé tehetik a közös estéket.
 
-**Család.** Gyerekeknek példát mutat az, ahogy az ételről beszélsz; a „jó” és „rossz” címkék átterjedhetnek.
+**Család.** Gyerekeknek példát mutat az, ahogy az ételről beszélsz; a „jó” és „rossz” címkék átterjedhetnek. Terhesség, szoptatás, kamasz gyerek vagy idős szülő mellett az étkezésről szóló szabályok könnyen közös témává válnak, és ilyenkor a nyugodt, tényszerű hang többet segít, mint a szabály ismételgetése.
 
 **Munka.** Céges ebédek, születésnapi sütemények, hosszú nap: a terv gyorsan feszültséget okozhat.
 
 **Barátság.** A közös programok nagy része étkezés körül forog, és a szabályok miatt visszahúzódhatsz.
 
 **Egészség.** Orvosi étrendi javaslat esetén a szabály indokolt, de a szorongás ettől még felmerülhet; ilyenkor érdemes az orvossal vagy dietetikussal együtt gondolkodni.
+
+**Sport és orvosi diéta.** Aki versenyszerűen sportol, vagy cukorbetegség, lisztérzékenység vagy más betegség miatt étrendet tart, a magas szám jelentheti a szükséges figyelmet is, nem biztos, hogy szabálymerevség. Ilyenkor a szám mellett fontosabb, mit tapasztalsz: nyugodtan tudod-e tartani a keretet, vagy a kivétel akkor is bűntudatot kelt, amikor az orvos is megengedné. Az étrendről mindig a kezelőorvos vagy a dietetikus dönt, nem a pontszám.
 
 ## Erősségek és vakfoltok
 
@@ -144,7 +150,7 @@ Márk orvosi javaslatra változtatott az étkezésén, és azóta tervez. Egy c�
 
 Márk megkérdezi az orvosát, mennyi rugalmasság fér bele, és nyugodtabban megy el.
 
-Figyeld meg: a tervet nem feladni kellett, hanem megismerni a határait.
+Mit érdemes megfigyelni? A tervet nem feladni kellett, hanem megismerni a határait.
 
 [kérdés] Mennyi eltérés fér bele a terved célja mellett?
 
@@ -157,9 +163,9 @@ Réka a barátaival ritkán eszik együtt, mert nem szeret mások előtt enni. S
 > „Nem tudom, mit rendeljek.”
 > „Mitől félsz a rendelésnél?”
 
-Réka rájön, hogy a szabály mögött az ítélettől való félelem áll. Beszél egy pszichológussal.
+Felmerül benne, hogy a szabály mögött az ítélettől való félelem is állhat. Beszél egy pszichológussal.
 
-Figyeld meg: nem az étel volt a tét, hanem a szorongás.
+Mit érdemes megfigyelni? Nem az étel volt a tét, hanem a szorongás.
 
 [kérdés] Mit veszítesz, ha kerülöd a közös étkezést?
 
@@ -174,7 +180,7 @@ Sanyi évek óta szigorúan tartja magát, de ünnepeken „elszalad”, utána 
 
 Sanyi egy rugalmasabb szabályt próbál: „általában figyelek, ünnepen nem”.
 
-Figyeld meg: a kivétel előre kijelölve kevesebb bűntudatot hagy.
+Mit érdemes megfigyelni? A kivétel előre kijelölve kevesebb bűntudatot hagy.
 
 [kérdés] Melyik szabályodon lehetne előre kijelölt kivétel?
 
@@ -227,7 +233,7 @@ Mondd el valakinek, mit érzel az evés szabályai körül. Figyeld meg, mi vál
 
 ## Mikor érdemes segítséget kérni?
 
-A tudatos étkezés önmagában nem baj. Beszélj háziorvossal vagy pszichológussal, ha a szabályok miatt kerülöd a társaságot, ha a gondolataid nagy részét az evés, a testsúly vagy az alak teszi ki, ha az étkezés szorongást, szégyent vagy testi panaszt okoz, vagy ha a környezeted aggódik érted. Chang és mtsai (2026) áttekintése szerint a szakmai segítség keresését gyakran az nehezíti, hogy a probléma felismerése is nehéz; a korai beszélgetés ezért nem túlzás. Ha úgy érzed, nem bírod tovább, a 116-123 Lelki Elsősegély-vonal vár; közvetlen veszélyben hívd a 112-t.
+A tudatos étkezés önmagában nem baj. Beszélj háziorvossal vagy pszichológussal, ha a szabályok miatt kerülöd a társaságot, ha a gondolataid nagy részét az evés, a testsúly vagy az alak teszi ki, ha az étkezés szorongást, szégyent vagy testi panaszt okoz, vagy ha a környezeted aggódik érted. Figyelmeztető jel az is, ha az evés időnként kontrollvesztéssel jár, ha az evés után a testsúlyod miatti bűntudat vagy a „kiegyenlítés” kényszere jelentkezik, ha a testsúlyod látványosan csökken, vagy ha kimarad a menstruációd. Ha ezek közül bármelyik fennáll, ne várd meg, hogy „elég rossz legyen”: egy korai beszélgetés nem túlzás. Chang és mtsai (2026) brit, kvalitatív vizsgálatokat áttekintő összefoglalója szerint a segítséghez jutás akadálya sokszor az, hogy az étkezési zavart magát is nehéz felismerni, ráadásul a szolgáltatásokról kevés ismeret van. Ha úgy érzed, nem bírod tovább, a 116-123 Lelki Elsősegély-vonal vár; közvetlen veszélyben hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 

@@ -45,13 +45,13 @@ The ten statements don't reveal how you came to be this way, and there isn't nec
 
 ## Unmet needs and inner conflict
 
-The Explorer traits are often accompanied by a desire for independence, freedom and discovery. The inner tension, however, often runs between two voices: "don't let me get stuck" and "don't let me start everything over." One asks for experience, the other for permanence.
+[magyarázat] The Explorer traits may be linked with a desire for independence, freedom and discovery; this is one possible reading, not a measured association. The inner tension, however, often runs between two voices: "don't let me get stuck" and "don't let me start everything over." One asks for experience, the other for permanence.
 
 Another conflict lies between relationships and novelty: your loved ones ask for security and predictability, you ask for drive. If you play this against each other, both sides lose the other's good side.
 
 ## What the voice sounds like in the body and in language
 
-Someone who recognizes many Explorer traits in themselves speaks faster when it's about a glimmering idea: asks questions, jumps between topics, hand and facial movements are lively. In the body, a "driving" excitement is common, a lack of a resting point, getting up from the chair. In speech, typical phrases are: "imagine if...", "what if...", "let's do it now."
+[példa] It is conceivable that someone who recognizes many Explorer traits in themselves speaks faster when it's about a glimmering idea: asks questions, jumps between topics, gestures vividly. In the body there may then be a "driving" excitement, a lack of a resting point, getting up from the chair. In speech, phrases like these may come up: "imagine if...", "what if...", "let's do it now." This is an illustration, not a description of how an Explorer-type person behaves; many people experience the same drive quite differently.
 
 ## Typical automatic thoughts
 
@@ -95,7 +95,9 @@ Your Explorer traits strengthen when you end up in a new environment, an unusual
 
 **Impulsivity.** Handling impulses is a separate question (see smi.impulsive); the Explorer traits are not identical with rashness.
 
-**Attention difficulty or a mood episode.** Behind high energy there can be a period without rest or another cause; this can't be decided from a questionnaire.
+**The other three trait groups.** Fisher's model describes four trait groups, and all of them are present in you (see fti.bld, fti.dir and fti.neg: the Builder, Director and Negotiator traits). The Explorer traits are about curiosity and seeking novelty, the Builder traits more about respect for tradition and order, the Director traits about analytical, competitive thinking, the Negotiator traits about empathy and connection. These are not types: you are not "one of them", and they do not exclude each other; your profile of all four gives the picture together. A high Explorer number can go with a high number on any of the others.
+
+**Attention difficulty or a mood episode.** High energy is not abnormal in itself: many people's lives are full of drive and ideas. It is worth checking that it is not a period without rest behind it: someone who barely sleeps for days yet is not tired, talks unusually much and fast, or makes financial or safety decisions they later cannot understand no longer looks like a trait picture but like a medical or psychological question. The same holds if lasting scatteredness of attention harms your work or your relationships. This cannot be decided from a questionnaire, and it is not the questionnaire's job; in such a case the family doctor or a psychologist is the first address (116-123 if you cannot bear it, 112 in immediate danger).
 
 ## Low, medium and high scores {d}
 

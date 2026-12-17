@@ -15,21 +15,25 @@ Dieser Teil untersucht, wie sehr du im Alltag erlebst, dass dein Handeln Gewicht
 
 ## Was die Skala misst und was nicht {d}
 
-Die Kompetenz-Erfüllung besteht aus vier Items, jedes bewertest du von 1 bis 5, und das Ergebnis ist der Mittelwert. Die Aussagen handeln davon, ob du dir sicher bist, ob du dich geschickt fühlst, ob du dich für fähig hältst, deine Ziele zu erreichen, und ob du auch schwierige Aufgaben lösen kannst. Alle vier Items sind positiv formuliert, deshalb gibt es hier kein umgekehrtes Item: Ein höherer Mittelwert bedeutet mehr Erfüllung.
+Die Kompetenz-Befriedigung besteht aus vier Items, jedes wird von 1 bis 5 bewertet, und das Ergebnis ist der Durchschnitt. Die Aussagen drehen sich darum, ob du dir deiner sicher bist, ob du dich geschickt fühlst, ob du dich fähig hältst, deine Ziele zu erreichen, und ob du auch schwierige Aufgaben lösen kannst. Alle vier Items sind positiv formuliert, daher gibt es hier kein umgepoltes Item: Ein höherer Durchschnitt bedeutet mehr Befriedigung.
 
-Die auf der Seite laufende Fassung ist die ungarischsprachige lokale Übersetzung des 24 Items umfassenden BPNSFS, den Chen und Kolleginnen und Kollegen (2015) veröffentlicht haben. Eine Validierung der ungarischen Fassung habe ich nicht gefunden. Zu Fassungen in anderen Sprachen gibt es Untersuchungen: Liga und Kolleginnen und Kollegen stützten 2020 bei 2204 italienischen Jugendlichen die Struktur mit sechs Faktoren, Cordeiro und Kolleginnen und Kollegen (2016) bei portugiesischen Studierenden, Holden und Kolleginnen und Kollegen (2025) bei 807 kanadischen Militärangehörigen. Diese Daten übertragen sich nicht automatisch auf die ungarische Übersetzung.
+Das liest du: „Ich bin sicher, dass ich Dinge gut machen kann.“ „Ich fühle mich geschickt in dem, was ich tue.“ „Ich fühle mich fähig, meine Ziele zu erreichen.“ „Ich habe das Gefühl, auch schwierige Aufgaben erfolgreich lösen zu können.“ Die ersten drei sind allgemein, die vierte fragt nach schwierigen Situationen. Keine davon handelt von einer bestimmten Aufgabe, sondern vom gegenwärtigen, mehr oder weniger beständigen Gefühl.
 
-Das Ergebnis hält fest, wie du dich selbst erlebst, nicht, ob deine fachliche Leistung wirklich gut ist. Auch eine erfahrene Fachkraft kann sich hilflos fühlen und ein Anfänger selbstsicher. Es ist auch nicht dasselbe wie Selbstwert und Selbstvertrauen: Die Frage ist, ob dein Handeln wirksam erscheint.
+[modell] Banduras Konzept der Selbstwirksamkeit unterscheidet sich davon darin, dass es sich meist auf eine bestimmte Aufgabe bezieht („Kann ich diese Präsentation schaffen?“). Hier geht es um das allgemeine Erleben, deshalb sind die beiden Konzepte verwandt, aber nicht austauschbar.
 
-Die Bereichsgrenzen um 2, 3 und 4 verwendet die Seite zur Orientierung; ein offizieller, aus der Forschung stammender Schwellenwert steht nicht dahinter.
+Die Version auf der Seite ist die lokale ungarische Übersetzung der vierundzwanzig Items umfassenden BPNSFS, die von Chen und Kolleginnen und Kollegen (2015) veröffentlicht wurde; vier ihrer Items gehören zu dieser Skala. Eine Validierung der ungarischen Fassung habe ich nicht gefunden. Es gibt Studien zu Fassungen in anderen Sprachen: Liga und Kollegen (2020) fanden die sechsfaktorielle Struktur bei 2204 italienischen 14- bis 28-Jährigen für Jugendliche und junge Erwachsene gleichwertig, Cordeiro und Kollegen (2016) bestätigten sie bei portugiesischen Studierenden und einer Stichprobe von Zwölftklässlern, Holden und Kollegen (2025) bei 807 kanadischen Militärangehörigen. Diese Daten übertragen sich nicht automatisch auf die ungarische Übersetzung.
+
+Das Ergebnis hält fest, wie du dich erlebst, nicht, ob deine berufliche Leistung wirklich gut ist. Auch eine erfahrene Fachkraft kann sich hilflos fühlen und ein Anfänger zuversichtlich. Es ist auch nicht dasselbe wie Selbstwert oder Selbstvertrauen: Die Frage ist, ob deine Handlungen wirksam erscheinen.
+
+Die Bandgrenzen um 2 und 4 benutzt die Seite zur Orientierung; kein offizieller, aus der Forschung stammender Schwellenwert steht dahinter.
 
 ## Wie es funktioniert {d}
 
-Nach der Theorie wächst die Kompetenz, wenn die Aufgabe eine Herausforderung bietet, aber lösbar erscheint, und du eine Rückmeldung bekommst, die von Anstrengung und Fortschritt handelt, nicht nur vom Ergebnis. Das Gefühl hängt von der Situation ab: Derselbe Mensch ist in der Küche selbstsicher und am runden Tisch unsicher.
+[modell] Nach der Selbstbestimmungstheorie (Ryan und Deci, 2000) wächst die Kompetenz, wenn die Aufgabe eine Herausforderung bietet, aber lösbar erscheint und du eine Rückmeldung bekommst, die von Anstrengung und Fortschritt handelt, nicht nur vom Ergebnis. Das Gefühl hängt von der Situation ab: Dieselbe Person ist in der Küche zuversichtlich und am runden Tisch unsicher.
 
-Erfüllung und Frustration sind im BPNSFS getrennte Skalen. Nach Liga und Kolleginnen und Kollegen (2020) lassen sich die beiden Seiten getrennt behandeln, weil sie getrennte Wirkungen haben können, und Cordeiro und Kolleginnen und Kollegen (2016) fanden, dass beide eigene Varianz im Wohl- und im Unwohlsein erklären, auch wenn die jeweils andere kontrolliert wurde. Huyghebaert-Zouaghi und Kolleginnen und Kollegen (2024) trennten bei Schülerinnen und Schülern einen dritten Zustand ab, die Nichterfüllung, was darauf hindeutet, dass „keine Erfüllung“ und „aktive Frustration“ nicht dasselbe sind.
+In der BPNSFS sind Befriedigung und Frustration getrennte Skalen. Nach Liga und Kollegen (2020) können die beiden Seiten getrennt behandelt werden, weil sie eigene Wirkungen haben können, und Cordeiro und Kollegen (2016) fanden in einer Längsschnittstichprobe von Schülern, dass sowohl Befriedigung als auch Frustration eigene Varianz im späteren Wohlbefinden und Unwohlsein erklären, auch nach Kontrolle des Ausgangsniveaus und der wechselseitigen Effekte. Huyghebaert-Zouaghi und Kollegen (2024) trennten bei Studierenden einen dritten Zustand, die Nicht-Erfüllung, ab, was darauf hindeutet, dass „keine Befriedigung“ und „aktive Frustration“ nicht dasselbe sind.
 
-[magyarázat] Die praktische Folge: Eine hohe Kompetenz-Erfüllung garantiert nicht, dass du keine Unsicherheit hast, und eine niedrige bedeutet nicht automatisch das Erleben von Scheitern. Es lohnt sich, die beiden Subskalen zusammen zu betrachten.
+[magyarázat] Die praktische Folge: Hohe Kompetenz-Befriedigung garantiert nicht, dass du keine Unsicherheit hast, und niedrige bedeutet nicht automatisch das Erleben von Scheitern. Es lohnt sich, die beiden Subskalen zusammen zu betrachten.
 
 ## Woher es kommen kann {d}
 
@@ -85,13 +89,15 @@ Auch ein hoher Wert kann brüchig sein: Wenn er an einen Erfolg gebunden ist, ka
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Es handelt sich um einen Mittelwert (1–5), und die Linien sind lokale Festlegungen.
+Es handelt sich um einen Durchschnitt (1–5), und die Linien sind lokale Vereinbarungen.
 
-**Niedrig (unter 2).** In letzter Zeit hast du selten Wirksamkeit gespürt. Das kann vorübergehend sein (neue Rolle, Burnout), aber es lohnt sich, auch die Frustrationsskala anzusehen.
+**Kompetenz-Befriedigung und -Frustration zusammen.** Sind beide hoch, kann das darauf hindeuten, dass du viel kannst und trotzdem stark zweifelst, etwa in einer neuen Rolle oder wenn viel auf dem Spiel steht. Ist die Befriedigung hoch und die Frustration niedrig, ist das das Bild einer Ressource. Sind beide niedrig, kann eher Gleichgültigkeit oder Rückzug im Hintergrund stehen, nicht unbedingt Unsicherheit. Alle drei Lesarten sind nur Möglichkeiten: Auch zusammen fällen die beiden Skalen kein Urteil, und deine eigene Situation kennst du.
 
-**Mittel (2–4).** Ein je nach Bereich wechselndes Gefühl: An manchen Stellen bist du dir sicher, an anderen nicht. Interessant ist, wo der Unterschied liegt.
+**Niedrig (unter 2).** In letzter Zeit hast du dich selten wirksam gefühlt. Das kann vorübergehend sein (neue Rolle, Burnout), aber es lohnt sich, auch die Frustrationsskala anzusehen.
 
-**Hoch (über 4).** Meist fühlst du dich wirksam. Das ist eine Ressource, aber keine Garantie für schwierige Situationen.
+**Mittel (2–4).** Ein je nach Bereich wechselndes Gefühl: An manchen Stellen bist du dir sicher, an anderen nicht. Es ist interessant, wo der Unterschied liegt.
+
+**Hoch (über 4).** Du fühlst dich meist wirksam. Das ist eine Ressource, aber keine Garantie für schwierige Situationen.
 
 ## Fallbeispiele
 

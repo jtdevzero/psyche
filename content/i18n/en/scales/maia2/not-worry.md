@@ -15,17 +15,23 @@ title: Not-Worrying (staying calm with bodily signals)
 
 The five items capture the emotional response to bodily signals: getting upset with pain, immediate worry from the thought "something is wrong", difficulty letting go of an unpleasant sensation, but also the ability to perceive calmly. The scale measures the relationship to the signals, not their number or strength.
 
-[kutatás] The second version of the questionnaire extended this scale with three new items (Mehling et al., 2018); I did not find a validation of the Hungarian translation. In the meta-analysis by Clemente and colleagues combining 71 studies, anxiety went together with negative evaluation of bodily signals, more frequent perception and heightened sensitivity, but did not go together with reading one's emotions from bodily signals (Clemente et al., 2024).
+The items read, in short: (11) you get upset when you feel pain; (12) you start to worry that something is wrong at any discomfort; (13) you can notice an unpleasant sensation without worrying; (14) you can stay calm when you feel discomfort or pain; (15) you cannot get it out of your head. Items 11, 12 and 15 are reversed: for these, the common answer "true" gives a lower score.
+
+The Not-Distracting subscale is the "partner" of this one, yet not the same: there the question is whether you suppress or avoid the sensation, here whether you worry about it. The two ways of coping can run in opposite directions (one turns away from the signal, the other clings to it), so it is worth looking at the two together.
+
+[kutatás] The second version of the questionnaire (MAIA-2) extended two scales with new items (Mehling et al., 2018): Not-Worrying became five instead of three items with two new ones, Not-Distracting six instead of three with three new ones, so the whole questionnaire grew from 32 to 37 items. The authors tested the new version on 1090 people (visitors of a London museum), and the reliability of Not-Distracting improved markedly, that of Not-Worrying only somewhat (Cronbach's alpha 0.67); I did not find a validation of the Hungarian translation. In the same sample, the relationship between Not-Worrying and Not-Distracting was negative (r = −0.25), that is, those who distract themselves less worried somewhat more. In the meta-analysis by Clemente and colleagues combining 71 studies, anxiety went together with negative evaluation of bodily signals, more frequent perception and heightened sensitivity, but did not go together with using bodily signals as cues to one's emotions (Clemente et al., 2024).
 
 With a high value, it is not that you do not attend to your body; rather, little worry accompanies your attention. A low value means neither an anxiety disorder nor illness fear. If there is a real symptom, worry can be justified, and a doctor needs to look at it.
 
 ## How it works {d}
 
-An unpleasant bodily signal is ambiguous: it can be a harmless fluctuation, tiredness, coffee, tension, but it can also be a warning. The brain looks for threat, and worry is what offers the worst explanation on a "better safe than sorry" basis.
+An unpleasant bodily signal is ambiguous: it can be a harmless fluctuation, tiredness, coffee, tension, but it can also be a warning.
+
+[modell] According to anxiety-focused approaches, attention tuned to threat tends to interpret an uncertain signal with the worst explanation, on a "better safe than sorry" basis. This is an explanatory model, not a measurement result about what happens in you.
 
 [modell] The loop: signal → threatening interpretation → heightened vigilance → muscle tension, rapid heartbeat, fast breathing → new signals → strengthening worry. Vigilance and bodily anxiety themselves produce sensations that seem to confirm the fear.
 
-[kutatás] According to the results of the sample living with chronic pain, the Not-Worrying subscale was one of the strongest independent predictors in the MAIA-2: its higher value went together with fewer central sensitisation symptoms and lower pain intensity (Colgan et al., 2022).
+[kutatás] In a sample of 280 people living with chronic pain and elevated central sensitisation scores, Not-Worrying, together with Not-Distracting, was an independent predictor of fewer central sensitisation symptoms and lower pain intensity (Colgan et al., 2022).
 
 [magyarázat] This is cross-sectional data, so it does not prove that reducing worry eases pain. It is, however, consistent with the assumption that the emotional response to signals also shapes the experience of pain.
 
@@ -97,7 +103,9 @@ Béla's rapid heartbeat is often accompanied by dizziness. For years he has avoi
 > "And the worry?"
 > "Well, that's there."
 
-[modell] Here the avoidance keeps the worry going. A medical examination of the signals can be one of the conditions of calm, regardless of the questionnaire result.
+[példa] Here the avoidance may keep the worry going. A medical examination of the signals can be one of the conditions of calm, regardless of the questionnaire result.
+
+[kérdés] What are you avoiding right now because you fear the answer, and what would be the first small step?
 
 ### Nóra, 23, communication student
 
@@ -107,7 +115,9 @@ With a headache Nóra immediately thinks of a brain tumour, and searches online 
 > "But?"
 > "But I can't let it go."
 
-[magyarázat] In Nóra's case the searching and the reassurance-seeking keep the loop going. A short, regulated time frame (for example ten minutes) and informing the family doctor can help.
+[példa] In Nóra's case the searching and the reassurance-seeking may keep the loop going. A short, regulated time frame (for example ten minutes) and informing the family doctor can help.
+
+[kérdés] How much calmer did you become after your last search, and how long did that last?
 
 **Seen together.** Lilla reassures herself, Béla avoids the thought, Nóra looks it up: the same worry lives in three habits, and each needs something different.
 

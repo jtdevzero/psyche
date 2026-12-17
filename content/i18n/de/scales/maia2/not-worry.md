@@ -13,21 +13,27 @@ title: Nicht-Sorgen (Ruhe bei Körpersignalen)
 
 ## Was die Skala misst und was nicht {d}
 
-Die fünf Items erfassen die emotionale Antwort auf Körpersignale: Aufgewühltsein bei Schmerz, sofortige Sorge beim Gedanken „etwas stimmt nicht“, Schwierigkeiten, eine unangenehme Empfindung loszulassen, aber auch die Fähigkeit zur ruhigen Wahrnehmung. Die Skala misst das Verhältnis zu den Signalen, nicht ihre Anzahl oder Stärke.
+Die fünf Items erfassen die emotionale Reaktion auf Körpersignale: Aufgewühltsein bei Schmerz, sofortige Sorge beim Gedanken „etwas stimmt nicht", Schwierigkeit, ein unangenehmes Empfinden loszulassen, aber auch die Fähigkeit, ruhig wahrzunehmen. Die Skala misst das Verhältnis zu den Signalen, nicht ihre Zahl oder Stärke.
 
-[kutatás] Die zweite Version des Fragebogens erweiterte diese Skala um drei neue Items (Mehling et al., 2018); eine Validierung der ungarischen Übersetzung habe ich nicht gefunden. In der Metaanalyse von Clemente und Kollegen, die 71 Studien zusammenfasst, ging Angst mit einer negativen Bewertung von Körpersignalen, häufigerer Wahrnehmung und erhöhter Empfindlichkeit einher, nicht aber damit, dass jemand seine Gefühle aus den Körpersignalen abliest (Clemente et al., 2024).
+Die Items lauten kurz: (11) bei Schmerz regst du dich auf; (12) bei jedem Unbehagen beginnst du zu sorgen, dass etwas nicht stimmt; (13) du bemerkst ein unangenehmes Empfinden, ohne dich zu sorgen; (14) du kannst ruhig bleiben, wenn du Unbehagen oder Schmerz spürst; (15) du bekommst es nicht aus dem Kopf. Die Items 11, 12 und 15 sind umgepolt: Hier ergibt die häufige Antwort „trifft zu" einen niedrigeren Wert.
 
-Bei einem hohen Wert geht es nicht darum, dass du nicht auf deinen Körper achtest; eher darum, dass deine Aufmerksamkeit kaum von Sorge begleitet wird. Auch ein niedriger Wert bedeutet weder eine Angststörung noch Krankheitsangst. Wenn ein echtes Symptom vorliegt, kann die Sorge berechtigt sein, und ein Arzt muss es ansehen.
+Die Subskala Nicht-Ablenken ist das „Gegenstück" dazu, aber nicht dasselbe: Dort geht es darum, ob du das Empfinden unterdrückst oder vermeidest, hier darum, ob du dich darüber sorgst. Die beiden Bewältigungsweisen können gegenläufig sein (die eine wendet sich vom Signal ab, die andere klammert sich daran), deshalb lohnt es sich, beide zusammen zu betrachten.
+
+[kutatás] Die zweite Version des Fragebogens (MAIA-2) hat zwei Skalen um neue Items erweitert (Mehling et al., 2018): Nicht-Sorgen wurde mit zwei neuen Items fünf statt drei Items lang, Nicht-Ablenken mit drei neuen Items sechs statt drei, sodass der gesamte Fragebogen von 32 auf 37 Items wuchs. Die Autoren erprobten die neue Version an 1090 Personen (Besucher eines Londoner Museums); die Reliabilität von Nicht-Ablenken verbesserte sich deutlich, die von Nicht-Sorgen nur etwas (Cronbachs Alpha 0,67); eine Validierung der ungarischen Übersetzung habe ich nicht gefunden. In derselben Stichprobe war der Zusammenhang zwischen Nicht-Sorgen und Nicht-Ablenken negativ (r = −0,25), das heißt, wer sich weniger ablenkte, sorgte sich etwas mehr. In der Metaanalyse von Clemente und Kollegen, die 71 Studien zusammenführt, ging Angst mit einer negativen Bewertung von Körpersignalen, häufigerer Wahrnehmung und erhöhter Empfindlichkeit einher, aber nicht damit, dass jemand Körpersignale als Hinweis auf die eigenen Gefühle nutzt (Clemente et al., 2024).
+
+Bei einem hohen Wert geht es nicht darum, dass du nicht auf deinen Körper achtest, sondern darum, dass deine Aufmerksamkeit kaum von Sorge begleitet wird. Ein niedriger Wert bedeutet weder eine Angststörung noch Krankheitsangst. Wenn ein echtes Symptom vorliegt, kann die Sorge berechtigt sein, und eine Ärztin oder ein Arzt muss es ansehen.
 
 ## Wie es funktioniert {d}
 
-Ein unangenehmes Körpersignal ist zweideutig: Es kann eine harmlose Schwankung sein, Müdigkeit, Kaffee, Anspannung, aber auch eine Warnung. Das Gehirn sucht nach Bedrohung, und die Sorge ist das, was nach dem Prinzip „sicher ist sicher“ die schlimmste Erklärung anbietet.
+Ein unangenehmes Körpersignal ist mehrdeutig: Es kann eine harmlose Schwankung sein, Müdigkeit, Kaffee, Anspannung, aber es kann auch eine Warnung sein.
+
+[modell] Nach angstbezogenen Ansätzen neigt eine auf Bedrohung eingestellte Aufmerksamkeit dazu, ein unsicheres Signal nach dem Prinzip „sicher ist sicher" mit der schlimmsten Erklärung zu deuten. Das ist ein Erklärungsmodell, kein Messergebnis darüber, was bei dir geschieht.
 
 [modell] Der Kreislauf: Signal → bedrohliche Deutung → erhöhte Wachsamkeit → Muskelanspannung, schneller Herzschlag, schnelles Atmen → neue Signale → verstärkte Sorge. Wachsamkeit und körperliche Angst erzeugen selbst Empfindungen, die die Furcht zu bestätigen scheinen.
 
-[kutatás] Nach den Ergebnissen der Stichprobe mit chronischen Schmerzen war die Subskala Nicht-Sorgen in der MAIA-2 einer der stärksten eigenständigen Prädiktoren: Ihr höherer Wert ging mit weniger Symptomen der zentralen Sensibilisierung und niedrigerer Schmerzintensität einher (Colgan et al., 2022).
+[kutatás] In einer Stichprobe von 280 Menschen mit chronischen Schmerzen und erhöhten Werten der zentralen Sensibilisierung war Nicht-Sorgen zusammen mit Nicht-Ablenken ein eigenständiger Prädiktor für weniger Symptome der zentralen Sensibilisierung und eine geringere Schmerzintensität (Colgan et al., 2022).
 
-[magyarázat] Das sind Querschnittsdaten, sie beweisen also nicht, dass eine Verringerung der Sorge den Schmerz lindert. Sie passen aber zu der Annahme, dass die emotionale Antwort auf Signale auch das Schmerzerleben formt.
+[magyarázat] Das sind Querschnittsdaten, sie beweisen also nicht, dass eine Verringerung der Sorge den Schmerz lindert. Sie passen aber zu der Annahme, dass die emotionale Reaktion auf Signale auch das Schmerzerleben formt.
 
 ## Woher es kommen kann {d}
 
@@ -97,7 +103,9 @@ Bélas schneller Herzschlag wird oft von Schwindel begleitet. Seit Jahren meidet
 > „Und die Sorge?“
 > „Na ja, die ist da.“
 
-[modell] Hier hält die Vermeidung die Sorge aufrecht. Eine ärztliche Abklärung der Signale kann eine der Bedingungen für Ruhe sein, unabhängig vom Ergebnis des Fragebogens.
+[példa] Hier kann die Vermeidung die Sorge aufrechterhalten. Eine ärztliche Abklärung der Signale kann eine der Bedingungen für Ruhe sein, unabhängig vom Ergebnis des Fragebogens.
+
+[kérdés] Was vermeidest du gerade, weil du die Antwort fürchtest, und was wäre der erste kleine Schritt?
 
 ### Nóra, 23, Kommunikationsstudentin
 
@@ -107,7 +115,9 @@ Bei Kopfschmerzen denkt Nóra sofort an einen Hirntumor und sucht stundenlang im
 > „Aber?“
 > „Aber ich kann es nicht loslassen.“
 
-[magyarázat] Bei Nóra halten das Suchen und die Suche nach Beruhigung den Kreislauf aufrecht. Ein kurzer, geregelter Zeitrahmen (zum Beispiel zehn Minuten) und die Information des Hausarztes können helfen.
+[példa] Bei Nóra können das Suchen und die Suche nach Beruhigung den Kreislauf aufrechterhalten. Ein kurzer, geregelter Zeitrahmen (zum Beispiel zehn Minuten) und die Information des Hausarztes können helfen.
+
+[kérdés] Wie viel ruhiger wurdest du nach deiner letzten Suche, und wie lange hielt das an?
 
 **Zusammen betrachtet.** Lilla beruhigt sich, Béla meidet den Gedanken, Nóra schlägt nach: Dieselbe Sorge lebt in drei Gewohnheiten, und jede braucht etwas anderes.
 

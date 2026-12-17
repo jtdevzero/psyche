@@ -45,13 +45,13 @@ Aus den zehn Aussagen geht nicht hervor, wie du so geworden bist, und es gibt ni
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Zu den Entdecker-Zügen gesellt sich oft der Wunsch nach Selbstständigkeit, Freiheit und Entdeckung. Die innere Spannung verläuft jedoch oft zwischen zwei Stimmen: „ich will nicht hängen bleiben“ und „ich will nicht alles von vorn anfangen“. Die eine verlangt Erlebnis, die andere Beständigkeit.
+[magyarázat] Mit den Entdecker-Zügen kann der Wunsch nach Selbstständigkeit, Freiheit und Entdeckung verbunden sein; das ist eine mögliche Lesart, kein gemessener Zusammenhang. Die innere Spannung verläuft jedoch oft zwischen zwei Stimmen: „ich will nicht hängen bleiben“ und „ich will nicht alles von vorn anfangen“. Die eine verlangt Erlebnis, die andere Beständigkeit.
 
-Ein weiterer Konflikt liegt zwischen Beziehungen und Neuheit: Deine Liebsten verlangen Sicherheit und Berechenbarkeit, du Schwung. Wenn ihr das gegeneinander ausspielt, verlieren beide Seiten die gute Seite des anderen.
+Ein weiterer Konflikt liegt zwischen Beziehungen und Neuheit: Deine Liebsten wünschen sich Sicherheit und Verlässlichkeit, du Schwung. Wenn ihr das gegeneinander ausspielt, verlieren beide Seiten die gute Seite des anderen.
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Wer viele Entdecker-Züge an sich erkennt, spricht schneller, wenn es um eine aufblitzende Idee geht: fragt, springt zwischen Themen, Hand- und Gesichtsbewegungen sind lebhaft. Im Körper ist eine „treibende“ Aufregung häufig, das Fehlen eines Ruhepunkts, das Aufstehen vom Stuhl. In der Sprache typisch: „stell dir vor, wenn…“, „was wäre, wenn…“, „machen wir es jetzt“.
+[példa] Es ist denkbar, dass jemand, der viele Entdecker-Züge an sich erkennt, schneller spricht, wenn es um eine aufblitzende Idee geht: fragt, springt zwischen Themen, gestikuliert lebhaft. Im Körper kann dann eine „treibende“ Aufregung da sein, das Fehlen eines Ruhepunkts, das Aufstehen vom Stuhl. In der Sprache können Wendungen wie diese vorkommen: „stell dir vor, wenn…“, „was wäre, wenn…“, „machen wir es jetzt“. Das ist eine Veranschaulichung, keine Beschreibung dessen, wie sich ein Mensch mit Entdecker-Zügen verhält; viele erleben denselben Antrieb ganz anders.
 
 ## Typische automatische Gedanken
 
@@ -91,11 +91,13 @@ Deine Entdecker-Züge verstärken sich, wenn du in eine neue Umgebung, eine unge
 
 **Entdecker-Zug und Extraversion.** Extraversion ist soziale Energie, die Entdecker-Züge sind die Vorliebe für Neugier und Neuheit. Du kannst sehr zurückhaltend und dennoch abenteuerlustig sein (zum Beispiel als allein Wandernde oder Wandernder).
 
-**Entdecker-Zug und Offenheit (Big Five).** Offenheit schließt auch theoretisches und ästhetisches Interesse ein, die Entdecker-Items handeln eher von Schwung und Spontaneität.
+**Entdecker-Zug und Offenheit (Big Five).** Offenheit umfasst auch theoretisches und ästhetisches Interesse, die Entdecker-Items dagegen eher Schwung und Spontaneität.
 
-**Impulsivität.** Der Umgang mit Impulsen ist eine eigene Frage (siehe smi.impulsive); die Entdecker-Züge sind nicht identisch mit Unbedachtheit.
+**Impulsivität.** Der Umgang mit Impulsen ist eine eigene Frage (siehe smi.impulsive); die Entdecker-Züge sind nicht gleichbedeutend mit Unbedachtheit.
 
-**Aufmerksamkeitsstörung oder Stimmungsepisode.** Hinter hoher Energie kann eine Zeit ohne Ruhe oder eine andere Ursache stehen; das lässt sich aus einem Fragebogen nicht entscheiden.
+**Die anderen drei Zuggruppen.** Fishers Modell beschreibt vier Zuggruppen, und alle sind bei dir vorhanden (siehe fti.bld, fti.dir und fti.neg: Baumeister-, Direktor- und Vermittler-Züge). Die Entdecker-Züge handeln von Neugier und der Suche nach Neuem, die Baumeister-Züge eher von Achtung vor Tradition und Ordnung, die Direktor-Züge vom analytischen, wettbewerbsorientierten Denken, die Vermittler-Züge von Empathie und Verbundenheit. Das sind keine Typen: Du „bist“ nicht eine davon, und sie schließen sich nicht aus; dein Profil aus allen vieren ergibt zusammen das Bild. Neben einer hohen Entdecker-Zahl kann auch jede andere hoch sein.
+
+**Aufmerksamkeitsstörung oder Stimmungsepisode.** Hohe Energie ist für sich genommen nicht krankhaft: Das Leben vieler Menschen ist voller Schwung und Ideen. Es lohnt sich zu prüfen, ob nicht eine Zeit ohne Ruhe dahintersteckt: Wer tagelang kaum schläft und trotzdem nicht müde ist, ungewöhnlich viel und schnell redet oder finanzielle oder Sicherheitsentscheidungen trifft, die er später nicht versteht, der wirkt nicht mehr wie ein Zugbild, sondern wie eine medizinische oder psychologische Frage. Dasselbe gilt, wenn anhaltende Zerstreutheit der Aufmerksamkeit deine Arbeit oder deine Beziehungen beeinträchtigt. Das lässt sich aus einem Fragebogen nicht entscheiden und ist auch nicht Aufgabe des Fragebogens; in so einem Fall ist die Hausärztin oder der Hausarzt oder ein Psychologe die erste Adresse (116-123, wenn du nicht mehr kannst, bei unmittelbarer Gefahr 112).
 
 ## Niedriger, mittlerer und hoher Wert {d}
 

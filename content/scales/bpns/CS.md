@@ -5,7 +5,7 @@ instrument: bpns
 tier: B
 status: mintafejezet
 review: nincs
-sources: [liga2020, cordeiro2016, holden2025, huyghebaert2024]
+sources: [chen2015, ryan2000, liga2020, cordeiro2016, holden2025, huyghebaert2024]
 related: [bpns.CF, bpns.AS, bpns.RS, saps.D, scs.total, ysq.fa, ysq.is]
 updated: 2026-12-15
 ---
@@ -24,17 +24,21 @@ Ez a rész azt vizsgálja, hogy a mindennapokban mennyire tapasztalod: a tetteid
 
 A kompetencia-kielégülés négy tételből áll, mindegyiket 1-től 5-ig értékeled, és az eredmény az átlag. Az állítások arról szólnak, hogy biztos vagy-e magadban, ügyesnek érzed-e magad, képesnek tartod-e magad a céljaid elérésére, és meg tudsz-e oldani nehéz feladatokat is. Mind a négy tétel pozitívan van megfogalmazva, ezért itt nincs fordított tétel: a magasabb átlag több kielégülést jelent.
 
-A felületen futó változat a Chen és munkatársai (2015) által közölt, huszonnégy tételes BPNSFS magyar nyelvű, helyi fordítása. A magyar változat validációját nem találtam. Más nyelvű változatokról vannak vizsgálatok: Liga és munkatársai 2020-ban 2204 olasz fiatalnál támogatták a hatfaktoros szerkezetet, Cordeiro és munkatársai (2016) portugál egyetemistáknál, Holden és munkatársai (2025) pedig 807 kanadai katonai személynél. Ezek az adatok nem terjednek át automatikusan a magyar fordításra.
+Pontosan ezt olvasod: „Biztos vagyok benne, hogy jól tudom csinálni a dolgokat.” „Ügyesnek érzem magam abban, amit csinálok.” „Képesnek érzem magam arra, hogy elérjem a céljaimat.” „Úgy érzem, sikeresen meg tudok oldani nehéz feladatokat is.” Az első három általános, a negyedik a nehéz helyzetre kérdez rá. Egyik sem egy konkrét feladatról szól, hanem a mostani, többé-kevésbé tartós érzésről.
+
+[modell] Bandura énhatékonyság-fogalma ettől abban különbözik, hogy rendszerint egy meghatározott feladatra vonatkozik („meg tudom-e csinálni ezt a prezentációt?”). Itt az általános átélés a kérdés, ezért a két fogalom rokon, de nem cserélhető fel.
+
+A felületen futó változat a Chen és munkatársai (2015) által közölt BPNSFS huszonnégy tételes, magyar nyelvű, helyi fordítása; ebből a skálából négy tétel tartozik ide. A magyar változat validációját nem találtam. Más nyelvű változatokról vannak vizsgálatok: Liga és munkatársai (2020) 2204 olasz, 14–28 éves fiatalnál találták egyenértékűnek a hatfaktoros szerkezetet a serdülő és a fiatal felnőtt korcsoportban, Cordeiro és munkatársai (2016) portugál egyetemistáknál és egy 12. évfolyamos diákmintán erősítették meg ugyanezt, Holden és munkatársai (2025) pedig 807 kanadai katonai személynél. Ezek az adatok nem terjednek át automatikusan a magyar fordításra.
 
 Az eredmény azt rögzíti, hogyan éled meg magad, nem azt, hogy a szakmai teljesítményed valóban jó-e. Egy tapasztalt szakember is érezheti magát tehetetlennek, egy kezdő pedig magabiztosnak. Nem azonos az önértékeléssel és az önbizalommal sem: az a kérdés, hogy a cselekvéseid hatékonynak tűnnek-e.
 
-A 2, 3 és 4 körüli sávhatárokat a felület használja tájékozódásra; hivatalos, kutatásból származó küszöb nincs mögöttük.
+A 2 és 4 körüli sávhatárokat a felület használja tájékozódásra; hivatalos, kutatásból származó küszöb nincs mögöttük.
 
 ## Hogyan működik {d}
 
-Az elmélet szerint a kompetencia akkor erősödik, ha a feladat kihívást ad, de megoldhatónak tűnik, és olyan visszajelzést kapsz, amely az erőfeszítésről és a haladásról szól, nem csak az eredményről. Az érzés a helyzettől függ: ugyanaz az ember a konyhában magabiztos, egy kerekasztalon bizonytalan.
+[modell] Az önmeghatározás-elmélet (Ryan és Deci, 2000) szerint a kompetencia akkor erősödik, ha a feladat kihívást ad, de megoldhatónak tűnik, és olyan visszajelzést kapsz, amely az erőfeszítésről és a haladásról szól, nem csak az eredményről. Az érzés a helyzettől függ: ugyanaz az ember a konyhában magabiztos, egy kerekasztalon bizonytalan.
 
-A kielégülés és a frusztráció a BPNSFS-ben külön skála. Liga és munkatársai (2020) szerint a két oldal külön kezelhető, mert külön hatásai lehetnek, Cordeiro és munkatársai (2016) pedig azt találták, hogy mindkettő egyedi szórást magyaráz a jóllétben és a rosszullétben akkor is, ha a másikat kontrollálták. Huyghebaert-Zouaghi és munkatársai (2024) diákoknál egy harmadik állapotot, a be nem teljesülést is elkülönítették, ami arra utal, hogy a „nincs kielégülés” és az „aktív frusztráció” nem ugyanaz.
+A kielégülés és a frusztráció a BPNSFS-ben külön skála. Liga és munkatársai (2020) szerint a két oldal külön kezelhető, mert külön hatásai lehetnek, Cordeiro és munkatársai (2016) pedig egy követéses diákmintán azt találták, hogy mind a kielégülés, mind a frusztráció egyedi szórást magyaráz a későbbi jóllétben és rosszullétben, a kiindulási szint és a kölcsönös hatások kontrollálása után is. Huyghebaert-Zouaghi és munkatársai (2024) diákoknál egy harmadik állapotot, a be nem teljesülést is elkülönítették, ami arra utal, hogy a „nincs kielégülés” és az „aktív frusztráció” nem ugyanaz.
 
 [magyarázat] Ennek gyakorlati következménye: a magas kompetencia-kielégülés nem garantálja, hogy nincs bizonytalanságod, és az alacsony nem jelenti automatikusan a kudarcélményt. Érdemes a két alskálát együtt nézni.
 
@@ -70,13 +74,13 @@ A magas pontszám is lehet törékeny: ha egy sikerhez kötött, akkor az első 
 
 ## Életterületek
 
-**Munka és tanulás.** A feladatok nehézsége, a kapott bizalom és a visszajelzések hangneme itt nagyon közvetlenül formálják az érzést.
+**Munka és tanulás.** A feladatok nehézsége, a kapott bizalom és a visszajelzések hangneme itt nagyon közvetlenül formálják az érzést. Konkrét helyzet: új szoftver bevezetése, vizsgaidőszak, visszatérés a munkába hosszabb szünet után. *Mit jelent:* hogy ezekben a helyzetekben mostanában mennyire érzed magad képesnek. *Mit nem jelent:* hogy valójában mennyit tudsz, vagy hogy máshol is így lenne.
 
-**Párkapcsolat és család.** Szülőként, partnerként is létezik kompetencia: „tudom, mit kell tennem, ha a gyerek rosszkedvű.”
+**Párkapcsolat és család.** Szülőként, partnerként is létezik kompetencia: „tudom, mit kell tennem, ha a gyerek rosszkedvű.” Új szülőként, egy költözés vagy egy családi válság után ez az érzés sokszor megingik, anélkül hogy ez a szülői vagy társi képességeidről bármit bizonyítana. *Mit jelent:* hogy most mennyire bízol a saját döntéseidben a családban. *Mit nem jelent:* hogy jó vagy rossz szülő, partner vagy.
 
-**Barátság és szabadidő.** A hobbi vagy sport gyakran biztonságos terep a fejlődés megtapasztalására.
+**Barátság és szabadidő.** A hobbi vagy sport gyakran biztonságos terep a fejlődés megtapasztalására: itt a hibának ritkán van komoly ára, és a haladás látszik.
 
-**Egészség.** Aki úgy érzi, képes változtatni az étkezésén vagy mozgásán, tovább kitart.
+**Egészség.** [magyarázat] Aki úgy érzi, képes változtatni az étkezésén vagy mozgásán, gyakran tovább kitart: a „menni fog” érzés a következő lépést is megkönnyítheti.
 
 ## Erősségek és vakfoltok
 
@@ -93,6 +97,8 @@ A magas pontszám is lehet törékeny: ha egy sikerhez kötött, akkor az első 
 ## Alacsony, közepes és magas pontszám {d}
 
 Átlagról van szó (1–5), és a vonalak helyi megegyezések.
+
+**Kompetencia-kielégülés és -frusztráció együtt.** Ha mindkettő magas, az arra utalhat, hogy sokat tudsz, mégis erős benned a kétely, például új szerepben vagy nagy tétnél. Ha a kielégülés magas, a frusztráció alacsony, az erőforrás-kép. Ha mindkettő alacsony, lehet, hogy inkább a közömbösség vagy a visszahúzódás áll a háttérben, nem feltétlenül a bizonytalanság. Mindhárom olvasat csak lehetőség: a két skála együtt sem mond ítéletet, és a saját helyzetedet te ismered.
 
 **Alacsony (2 alatt).** Az utóbbi időben ritkán éreztél hatékonyságot. Ez lehet átmeneti (új szerep, kiégés), de érdemes megnézni a frusztráció skálát is.
 
@@ -133,7 +139,7 @@ Mit érdemes megfigyelni? A folyamat és a tanulás is lehet erőforrás.
 
 ### Gyula, 63 éves, nyugdíjas karbantartó
 
-Gyula nyugdíjba vonult, és úgy érzi, a keze alól kikerült a hatékonyság. A unokája kérésére azonban megjavít egy biciklit, és hetek óta először érzi, hogy tud valamit.
+Gyula nyugdíjba vonult, és úgy érzi, a keze alól kikerült a hatékonyság. Az unokája kérésére azonban megjavít egy biciklit, és hetek óta először érzi, hogy tud valamit.
 
 > „Papa, te ezt honnan tudod?”
 > „Ötven évig ezt csináltam, kisfiam.”
@@ -176,7 +182,7 @@ Mondj másnak olyan visszajelzést, amely az erőfeszítésről szól.
 
 ### 4. Segítségkérés
 
-*Mire jó:* a segítségkérés begyakorlására. *Mennyi:* két hét.
+*Cél:* a segítségkérés begyakorlása. *Idő:* két hét.
 
 Kérj apró támogatást egy kollégádtól vagy ismerősödtől, és jegyezd fel, mit éreztél közben.
 

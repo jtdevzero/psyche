@@ -17,17 +17,21 @@ This part examines how much, in everyday life, you experience that your actions 
 
 Competence satisfaction consists of four items, each rated from 1 to 5, and the result is the average. The statements are about whether you feel sure of yourself, whether you feel skilled, whether you consider yourself capable of reaching your goals, and whether you can solve difficult tasks too. All four items are worded positively, so there is no reversed item here: a higher average means more satisfaction.
 
-The version running on the site is a local Hungarian translation of the twenty-four-item BPNSFS published by Chen and colleagues (2015). I did not find a validation of the Hungarian version. There are studies of versions in other languages: Liga and colleagues supported the six-factor structure in 2020 in 2204 Italian young people, Cordeiro and colleagues (2016) in Portuguese university students, and Holden and colleagues (2025) in 807 Canadian military personnel. These data do not automatically carry over to the Hungarian translation.
+This is what you read: "I am confident that I can do things well." "I feel capable at what I do." "I feel capable of achieving my goals." "I feel I can successfully complete difficult tasks." The first three are general, the fourth asks about difficult situations. None of them is about one specific task, but about the present, more or less lasting feeling.
+
+[modell] Bandura's concept of self-efficacy differs from this in that it usually refers to a defined task ("can I do this presentation?"). Here the question is the general experience, so the two concepts are related but not interchangeable.
+
+The version running on the site is the local Hungarian translation of the twenty-four-item BPNSFS published by Chen and colleagues (2015); four of its items belong to this scale. I did not find a validation of the Hungarian version. There are studies of versions in other languages: Liga and colleagues (2020) found the six-factor structure equivalent across adolescents and young adults in 2204 Italian 14–28-year-olds, Cordeiro and colleagues (2016) confirmed the same in Portuguese university students and a sample of 12th-grade students, and Holden and colleagues (2025) in 807 Canadian military personnel. These data do not automatically carry over to the Hungarian translation.
 
 The result records how you experience yourself, not whether your professional performance is really good. An experienced professional can feel helpless, and a beginner confident. It is not the same as self-esteem or self-confidence either: the question is whether your actions seem effective.
 
-The band limits around 2, 3 and 4 are used by the site for orientation; no official threshold from research stands behind them.
+The band limits around 2 and 4 are used by the site for orientation; no official threshold from research stands behind them.
 
 ## How it works {d}
 
-According to the theory, competence grows when the task offers a challenge but seems solvable, and when you receive feedback that is about effort and progress, not only about the result. The feeling depends on the situation: the same person is confident in the kitchen and insecure at a round table.
+[modell] According to self-determination theory (Ryan and Deci, 2000), competence grows when the task offers a challenge but seems solvable, and when you receive feedback that is about effort and progress, not only about the result. The feeling depends on the situation: the same person is confident in the kitchen and insecure at a round table.
 
-In the BPNSFS, satisfaction and frustration are separate scales. According to Liga and colleagues (2020), the two sides can be treated separately, because they may have separate effects, and Cordeiro and colleagues (2016) found that each explains unique variance in well-being and ill-being even when the other is controlled for. Huyghebaert-Zouaghi and colleagues (2024) separated in students a third state, non-fulfillment, which suggests that "no satisfaction" and "active frustration" are not the same.
+In the BPNSFS, satisfaction and frustration are separate scales. According to Liga and colleagues (2020), the two sides can be treated separately, because they may have separate effects, and Cordeiro and colleagues (2016), in a longitudinal sample of students, found that both satisfaction and frustration explain unique variance in later well-being and ill-being, even after controlling for baseline levels and reciprocal effects. Huyghebaert-Zouaghi and colleagues (2024) separated in students a third state, non-fulfillment, which suggests that "no satisfaction" and "active frustration" are not the same.
 
 [magyarázat] The practical consequence: high competence satisfaction does not guarantee that you have no insecurity, and low does not automatically mean the experience of failure. It is worth looking at the two subscales together.
 
@@ -86,6 +90,8 @@ A high score can also be fragile: if it is tied to a success, it can collapse at
 ## Low, medium and high score {d}
 
 This is an average (1–5), and the lines are local agreements.
+
+**Competence satisfaction and frustration together.** If both are high, it may suggest that you know a lot and yet doubt is strong in you, for example in a new role or when a lot is at stake. If satisfaction is high and frustration low, that is the resource picture. If both are low, it may be that indifference or withdrawal lies in the background rather than insecurity. All three readings are only possibilities: even together the two scales pass no judgment, and you know your own situation.
 
 **Low (below 2).** Lately you have rarely felt effective. This can be temporary (a new role, burnout), but it is worth looking at the frustration scale as well.
 
