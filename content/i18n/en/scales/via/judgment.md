@@ -19,6 +19,8 @@ In the local version of the VIA-72, three statements belong here: you think thin
 
 The items are not lines of the official VIA Inventory; the interface itself marks them as a model-based, short version. I did not find a Hungarian validity study, so do not measure the number against official results.
 
+[modell] Three items do not measure ability: in the VIA classification, judgment is related to the concepts of critical thinking and open-mindedness, but here you only learn how you see your own habits before a decision. The Big Five openness to experience (bf.O) is a different matter: it describes interest in new experiences and ideas, not the thoroughness of weighing things up.
+
 Three statements based on self-report are different from a thinking test. Toplak and colleagues (2011) found for the Cognitive Reflection Test (CRT) that, being a performance measure, it predicted results in tasks on heuristics and biases better than self-reports about thinking habits and better than measures of executive functions. The scale therefore shows what you consider yourself to be, not how you perform in a concrete decision situation.
 
 ## How it works {d}
@@ -171,7 +173,12 @@ For a question to be decided, write down the best three arguments for the side y
 
 *Aim:* measuring your own judgments afterwards. *Time:* one month.
 
-Write down your more important decisions, how sure you were of them, and what became of them later.
+Write down your more important decisions, how sure you were of them, and what became of them later. Keep three columns: the decision, how sure you were (in percent), and what became of it later. Two fictional sample rows:
+
+- I accept the new work task; 70%; three months later it felt like a good decision, the learning brought more than I expected.
+- I do not buy the used car; 80%; a repair not mentioned in the ad did come up with the next owner.
+
+After half a year, look back: do the decisions you were around 90% sure of tend to turn out well?
 
 *Be careful:* its aim must not be hindsight cleverness.
 

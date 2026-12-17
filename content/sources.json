@@ -288,9 +288,16 @@
     },
     "saggino2018": {
       "label": "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
-      "type": "Mérőeszköz-vizsgálat (olasz változat)",
+      "type": "Mérőeszköz-vizsgálat (148 klinikai és 918 nem klinikai fő)",
       "ref": "29636710",
       "year": 2018,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "29636710",
+        "doi": "10.3389/fpsyg.2018.00312",
+        "journal": "Front Psychol"
+      },
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
@@ -7850,6 +7857,24 @@
         "basis": "Crossref-rekord",
         "result": "részben alátámasztott",
         "note": "A szerzők, a cím és az év egyezik; absztrakt nem érhető el, a tartalmat a Jiang 2020 absztraktja támasztja alá."
+      }
+    },
+    "schmitt2014": {
+      "label": "Schmitt és mtsai · The consequences of perceived discrimination for psychological well-being: a meta-analytic review",
+      "type": "Metaanalízis (328 hatásméret, N = 144 246)",
+      "ref": "24547896",
+      "year": 2014,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "24547896",
+        "doi": "10.1037/a0035754",
+        "journal": "Psychol Bull"
+      },
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     }
   }

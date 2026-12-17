@@ -15,15 +15,19 @@ title: Rebell (Rebel)
 
 In den zwölf Situationen (Neujahr, Frist, ärztlicher Rat, Teamregel, To-do-Liste und weitere) wählst du aus vier Sätzen, und jeder steht für eine Tendenz. Der Rebell-Wert ist die Anzahl deiner Wahlen der dazugehörigen Sätze. Weil die vier Tendenzen zusammen zwölf ergeben, ist der Rebell-Wert nicht unabhängig von den anderen drei: Ist er hoch, muss ein anderer zwangsläufig niedriger sein.
 
-[kutatás] Zu dem Modell habe ich auf PubMed nur einen einzigen Artikel von 2017 gefunden, bei dem Rubin selbst Mitautorin ist: Er handelt von der Therapietreue von Patientinnen und Patienten und nennt die Reaktion auf Erwartungen als möglichen Schlüssel, ruft aber nur zu Forschung auf (Kirk et al., 2017).
+[kutatás] Zu dem Modell kennen wir nur einen einzigen in PubMed indizierten Artikel, im Jahrgang 2017 von Biomed Hub, bei dem Rubin selbst fünfte Autorin ist: Er handelt von der Therapietreue von Patientinnen und Patienten und nennt die Reaktion auf Erwartungen als möglichen Schlüssel, ruft laut Abstract aber nur zu Forschung auf (Kirk et al., 2017).
 
 [magyarázat] Die Einteilung wird also nicht durch psychometrische Forschung gestützt. Der Fragebogen ist unsere eigene Entwicklung, nicht das offizielle Quiz, und eine ungarische Validierung habe ich nicht gefunden.
 
 Er misst keinen Trotz, keinen Ungehorsam und kein krankhaftes Merkmal. Er zeigt auch nicht, woher dein Widerstand kommt, und auch nicht, ob hinter einem langen Aufschieben nicht etwas anderes steckt: Erschöpfung, gedrückte Stimmung, Aufmerksamkeitsschwierigkeiten. Deine Antworten können in einer anderen Woche auch anders ausfallen.
 
+[modell] Das Rebell-Muster wird durch zwei „Schalter“ gemeinsam beschrieben: Reagierst du auf äußere Erwartungen (Chef, Ärztin, Frist) und auf innere (dein eigener Neujahrsvorsatz, deine eigene To-do-Liste)? Beim Rebell lösen beide eher Widerstand aus; der Upholder nimmt beide an, der Obliger erfüllt äußere Erwartungen leicht, der Questioner handelt, wenn er den Grund versteht. Da die vier Zahlen zusammen zwölf ergeben, lies den Rebell-Wert im Verhältnis zu den anderen dreien: Ist auch der Questioner hoch, zählt wahrscheinlich eher der Grund als die Bitte selbst.
+
 ## Wie es funktioniert {d}
 
-Das Rebell-Muster ist durch eine innere Stimme geprägt, die schon den Satz „du musst das tun“ für sich genommen als Fessel empfindet. Die Ausnahme: wenn du selbst entscheidest. Erlebst du die Aufgabe als Wahl, kommt der Schwung; erlebst du sie als Erwartung, verfliegt er. Das ist nicht unbedingt eine bewusste Entscheidung, eher eine schnelle, instinktive Reaktion.
+Das Rebell-Muster ist durch eine innere Stimme geprägt, die schon den Satz „du musst das tun“ für sich genommen als Fessel empfindet. Die Ausnahme: wenn du selbst entscheidest. Erlebst du die Aufgabe als Wahl, kommt der Schwung; erlebst du sie als Erwartung, verfliegt er.
+
+[magyarázat] Möglicherweise ist diese Reaktion keine bewusste Entscheidung, sondern eine schnelle, instinktive Antwort; der Fragebogen misst das nicht.
 
 Ein möglicher Kreislauf: Jemand bittet oder schreibt vor, das Gefühl von Freiheit sinkt, das löst Widerstand aus, wegen des Widerstands bleibt die Aufgabe liegen, der Druck aus dem Umfeld wächst, was neuen Widerstand weckt. Der Kreislauf kann sich lösen, wenn statt der Erwartung eine Möglichkeit oder eine Wahl formuliert wird.
 
@@ -67,7 +71,7 @@ Im Hintergrund steht oft das Bedürfnis nach Freiheit, Selbstbestimmung und dem 
 
 **Freundschaft.** Spontane Treffen sind reizvoll, lange im Voraus abgestimmte Programme weniger.
 
-**Gesundheit.** Statt der ärztlichen „Vorschrift“ motiviert die eigene Entscheidung: dass du die Bewegungsform und die Ernährung wählst.
+**Gesundheit.** Statt der ärztlichen „Vorschrift“ motiviert die eigene Entscheidung: dass du die Bewegungsform und die Ernährung wählst. Vorsicht: Medikamente oder eine verordnete Behandlung solltest du nicht „aus Autonomie“ absetzen oder ändern. Löst das „Müssen“ Widerstand aus, besprich mit der Ärztin oder dem Arzt, was der verbindliche Kern ist und was du wählen kannst (Zeitpunkt, Form, Reihenfolge); Widerstand gegen ein Verbot ist kein Grund, Gegenanzeigen zu ignorieren.
 
 ## Stärken und blinde Flecken
 

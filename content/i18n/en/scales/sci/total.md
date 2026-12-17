@@ -33,6 +33,8 @@ The local Hungarian translation is not validated. The questionnaire does not mea
 
 [magyarázat] Physical causes may also come into play: pain, reflux, a side effect, a thyroid problem, sleep apnea or restless legs. A questionnaire cannot rule these out.
 
+[magyarázat] Sleep hygiene (light, coffee, screens, regular waking) and CBT-I are not the same. Hygiene is tidying basic habits; CBT-I is a structured programme: a sleep diary, matching time in bed to actual sleep, re-associating bed with sleep, and working with worrying thoughts. According to the ACP guideline, the first treatment of chronic insomnia is CBT-I, not medication (Qaseem et al., 2016). It is best done with a trained professional, coordinated with a doctor where needed; the exercises in this chapter do not replace it.
+
 ## Unmet needs and inner conflict
 
 The need for rest and safety. The inner conflict is stretched between "I have to sleep" and "I can't switch off", and the more you want it, the less it works.
@@ -65,6 +67,8 @@ A high SCI value indicates that your sleep currently mostly supports you; a blin
 The limits are local conventions, not published clinical values; the Hungarian version is not validated.
 
 **25-32:** your sleep is mostly good enough. **17-24:** there are harder periods; it is worth keeping a sleep diary. **0-16:** sleep causes lasting difficulties. This is not a diagnosis. If this has been the case for months, talk to your family doctor.
+
+The bands refer to whole scores and do not overlap: 16 is still the lowest band, 17 already the middle one. The 16 limit is the published cut-off (Espie et al.); the 24 and 25 limits are local divisions, not published values. Each of the eight items is worth 0-4 points; in the result, the "weak points" are the items where your answer scored 0 or 1, that is, where the difficulty is greatest. Two identical totals can therefore hide different problems: for one it is falling asleep, for the other the daytime effect.
 
 ## Cases
 
@@ -110,6 +114,8 @@ The exercises below concern general sleep habits; if they increase your anxiety,
 ### 1. A two-week sleep diary
 
 *Goal:* the real pattern. *Time:* 3 minutes each morning. Write down when you went to bed, when you got up, and how you felt.
+
+Sample row: "Monday: went to bed 23:15, fell asleep after about 45 minutes, woke twice, got up 6:30; tired in the morning, 2/5." You can add a line about coffee and evening screens. This is for mapping the pattern, not for precise measurement. *Careful:* if watching the clock at night makes it worse, estimate in the morning instead of measuring.
 
 ### 2. Evening wind-down
 

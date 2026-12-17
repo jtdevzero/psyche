@@ -22,7 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A havi felmérés kimerültségi blokkja a Koppenhágai Kiégés-kérdőívből kölcsönzi a személyes részt: hat kérdés, mindegyikre öt válasz adható a „soha” és a „mindig” között, és az átlagot kapod egy tizedesre kerekítve. Az eszköz a dán PUMA-vizsgálat (Borritz és mtsai 2006, 2391 résztvevő) mellett született. Magyar validációs közleményt nem találtam.
+A havi felmérés kimerültségi blokkja a Koppenhágai Kiégés-kérdőívből kölcsönzi a személyes részt: hat kérdés, mindegyikre öt válasz adható a „soha” és a „mindig” között, és az átlagot kapod egy tizedesre kerekítve. Az eszköz a dán PUMA-vizsgálat (Borritz és mtsai 2006) mellett született: a PubMed-absztrakt szerint 2391 alkalmazottat követtek emberi szolgáltatást nyújtó munkahelyeken. Magyar validációs közleményt nem ismerünk.
+
+A hat kérdés: fáradtnak érzed-e magad, fizikailag kimerültnek, érzelmileg kimerültnek, gondolod-e, hogy „ezt már nem bírom tovább”, elcsigázottnak érzed-e magad, gyengének és betegségre hajlamosnak. Mindegyikre öt válasz közül választasz: soha vagy szinte soha (0), ritkán (25), néha (50), gyakran (75), mindig (100). A havi szám a hat válasz átlaga, 0 és 100 között; minél magasabb, annál gyakoribb a kimerültség érzése.
 
 A skála a tartós kimerültség mértékét tapogatja ki, az okát nem. A fáradtság mögött állhat túlterhelés, alváshiány, betegség, gyász vagy lehangoltság. A havi állapotképben a szám mellé nincs diagnózis és nincs klinikai határérték.
 
@@ -92,27 +94,27 @@ A kimerültség akkor ugrik meg, amikor a terhelés hirtelen nő (új feladat, k
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A következő három tartomány csak segít olvasni a számot; sem szakmai küszöb, sem magyar adat nincs mögötte.
+A következő három tartomány csak segít olvasni a számot; sem szakmai küszöb, sem magyar adat nincs mögötte. Az alkalmazás nem sávoz: a tartományok a válaszcímkékből jönnek (a 25 a „ritkán”, az 50 a „néha”, a 75 a „gyakran”), helyi olvasási segédletként, nem validált.
 
-**Alacsony érték.** A hat tétel többségét ritkán érzed igaznak. Ez jelentheti azt is, hogy valóban kipihent vagy, és azt is, hogy hozzászoktál a fáradtsághoz.
+**Alacsony érték (kb. 0–25).** A hat tétel többségét ritkán érzed igaznak. Ez jelentheti azt is, hogy valóban kipihent vagy, és azt is, hogy hozzászoktál a fáradtsághoz.
 
-**Közepes érték.** Néha jelentkezik a lemerülés. Itt leginkább a változás iránya számít: ha két-három hónapja emelkedik, érdemes lépni, mielőtt a szám tovább nő.
+**Közepes érték (kb. 25–60).** Néha jelentkezik a lemerülés. Itt leginkább a változás iránya számít: ha két-három hónapja emelkedik, érdemes lépni, mielőtt a szám tovább nő. Olvasási szabályként (helyi, nem validált): tíz pontnál nagyobb emelkedés két egymás utáni hónapban megér egy kérdést, mi változott. Ennél kisebb ingadozást ne magyarázz túl, mert a hat kérdés átlaga hangulattól és az aktuális héttől is függ.
 
-**Magas érték.** A fáradtság gyakori, esetleg állandó. Betegségre ebből nem lehet következtetni, de ha hónapok óta így van, és a munkád vagy a kapcsolataid kárát látják, beszélj háziorvossal vagy pszichológussal.
+**Magas érték (kb. 60 fölött).** A fáradtság gyakori, esetleg állandó. Betegségre ebből nem lehet következtetni, de ha hónapok óta így van, és a munkád vagy a kapcsolataid kárát látják, beszélj háziorvossal vagy pszichológussal.
 
 ## Esetek
 
 A három szereplő kitalált, valódi személyhez nem kötődik; a te helyzeted másképp alakulhat.
 
-### Dóra, 38 éves, kórházi ápoló
+### Szabina, 38 éves, kórházi ápoló
 
-Dóra havonta kitölti a felmérést. Az utóbbi három hónapban a kimerültsége 40, 52, majd 64 lett, mióta kevesebben vannak az osztályon.
+Szabina havonta kitölti a felmérést. Az utóbbi három hónapban a kimerültsége 40, 52, majd 64 lett, mióta kevesebben vannak az osztályon.
 
 > „Mikor volt utoljára két szabad napod egymás után?”
 > „Hónapok óta nem. Nem is bánom, úgyis csak aludnék.”
-> „Ez a szám nem a gyengeséged, hanem hogy sok a terhelés.”
+> „Lehet, hogy a szám nem a gyengeségedet, hanem a terhelést is tükrözi.”
 
-Dóra vezetőjével beszél a beosztásról, és kér egy pihenőnapot a hétre.
+Szabina vezetőjével beszél a beosztásról, és kér egy pihenőnapot a hétre.
 
 [példa] A havi trend, nem az egyetlen szám vitte el a beszélgetést.
 
@@ -159,19 +161,19 @@ Négy apró próba jön, amelyek nem pótolják a szakmai segítséget. Ha valam
 
 ### 1. Havi szám mellé egy mondat
 
-*Idő:* havonta két perc. A szám mellé írd le, mi történt a hónapban. Három hónap után látszik, mi mozgatta.
+*Cél:* a szám mögötti okok észrevétele. *Idő:* havonta két perc. A szám mellé írd le, mi történt a hónapban. Három hónap után látszik, mi mozgatta. *Vigyázz:* egy mondat elég, ne elemezd túl.
 
 ### 2. Egy védett fél nap
 
-*Idő:* két hét. Jelölj ki egy fél napot, amikor semmi kötelező nincs, és tartsd be.
+*Cél:* valódi pihenés. *Idő:* két hét. Jelölj ki egy fél napot, amikor semmi kötelező nincs, és tartsd be. *Vigyázz:* ha nem tudod betartani, kisebb időtartammal próbáld újra.
 
 ### 3. Egy dolog le
 
-*Idő:* egy hónap. Válassz ki egy feladatot, amelyet elengedsz, továbbadsz vagy későbbre teszel.
+*Cél:* a terhelés csökkentése. *Idő:* egy hónap. Válassz ki egy feladatot, amelyet elengedsz, továbbadsz vagy későbbre teszel. *Vigyázz:* csak olyat, aminek a kimaradása nem veszélyez senkit.
 
 ### 4. Három név
 
-*Idő:* egy este. Írj három embert, akinek elmondhatod, hogy fáradt vagy. *Vigyázz:* ha a kimerültség mellett reménytelenség vagy halálvágy jelenik meg, ne maradj egyedül.
+*Cél:* a segítség elfogadásának előkészítése. *Idő:* egy este. Írj három embert, akinek elmondhatod, hogy fáradt vagy. *Vigyázz:* ha a kimerültség mellett reménytelenség vagy halálvágy jelenik meg, ne maradj egyedül.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -181,4 +183,4 @@ Háziorvosnál vagy pszichológusnál a helyed, ha a magas szám hónapok óta t
 
 [kutatás] Források: a kérdőív eredete (Borritz 2006), pszichometriai vizsgálata ápolók körében (Montgomery 2021), a kiégés fogalma (Maslach és Leiter 2016), kapcsolata a lehangoltsággal és szorongással (Koutsimani 2019; Bianchi 2015), következményei (Salvagioni 2017). Ezek csoportszintű, jórészt munkahelyi mintákon készültek.
 
-Ez a havi kép egy pillanatfelvétel; nem diagnózis, nem jóslat. A magyar szöveg validációját nem találtam. Az okot nem mutatja meg, azt neked, szükség esetén szakemberrel kell feltárni.
+Ez a havi kép egy pillanatfelvétel; nem diagnózis, nem jóslat. A magyar szöveg validációját nem ismerjük. Az okot nem mutatja meg, azt neked, szükség esetén szakemberrel kell feltárni.

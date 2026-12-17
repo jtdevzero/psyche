@@ -22,21 +22,25 @@ updated: 2026-12-15
 
 A tizenkét helyzetben (új év, határidő, orvosi javaslat, csapatszabály, teendőlista és más) négy mondat közül választasz, és mindegyik egy tendenciát jelöl. A Lázadó pont a hozzá tartozó mondatok választásainak száma. Mivel a négy tendencia összesen tizenkettőt ad, a Lázadó érték nem független a másik háromtól: ha ez magas, valamelyik másik szükségszerűen alacsonyabb.
 
-[kutatás] A modellhez PubMedben egyetlen cikket találtam, 2017-ből, amelynek társszerzője Rubin maga: a betegek terápiahűségéről szól, és az elvárásokra adott választ jelöli meg lehetséges kulcsnak, de csak kutatásra hív (Kirk és mtsai, 2017).
+[kutatás] A modellhez egyetlen, PubMedben indexelt cikket ismerünk: a Biomed Hub 2017-es számában jelent meg, ötödik szerzője Rubin maga. A betegek terápiahűségéről szól, az elvárásokra adott választ jelöli meg lehetséges kulcsnak, de az absztrakt szerint csak kutatásra hív (Kirk és mtsai, 2017).
 
 [magyarázat] Vagyis a besorolást nem támasztja alá pszichometriai kutatás. A kérdőív saját fejlesztésű, nem a hivatalos kvíz, magyar validációját nem találtam.
 
 Nem mér dacot, engedetlenséget vagy bármi kóros vonást. Az sem derül ki belőle, honnan ered az ellenállásod, és az sem, hogy egy hosszú halogatás mögött nem áll-e más: kimerültség, lehangoltság, figyelmi nehézség. A válaszaid egyik héten másmilyenek is lehetnek.
 
+[modell] A Lázadó mintát két „kapcsoló” együtt írja le: reagálsz-e a külső elvárásra (a főnök, az orvos, a határidő) és a belső elvárásra (a saját újévi fogadalmad, a saját teendőlistád). A Lázadónál mindkettő inkább ellenállást vált ki; a Megfelelő mindkettőt fogadja, a Kötelességtudó a külső elvárást könnyen teljesíti, a Kérdező pedig akkor lép, ha érti az indokot. Mivel a négy szám összege tizenkettő, a Lázadó pontot a másik háromhoz mérve érdemes olvasni: ha mellette a Kérdező is magas, valószínűleg az indok számít, nem maga a kérés.
+
 ## Hogyan működik {d}
 
-A Lázadó mintát az a belső hang jellemzi, amely a „meg kell csinálnod” mondatot önmagában is kötöttségként érzékeli. A kivétel: amikor te döntöd el. Ha a feladatot választásnak éled meg, a lendület megjön; ha elvárásnak, kiröppen. Ez nem feltétlenül tudatos döntés, inkább gyors, ösztönös reakció.
+A Lázadó mintát az a belső hang jellemzi, amely a „meg kell csinálnod” mondatot önmagában is kötöttségként érzékeli. A kivétel: amikor te döntöd el. Ha a feladatot választásnak éled meg, a lendület megjön; ha elvárásnak, elillan.
+
+[magyarázat] Lehetséges, hogy ez a reakció nem tudatos döntés, hanem gyors, ösztönös válasz; a kérdőív ezt nem méri.
 
 Egy lehetséges kör: valaki kér vagy előír, a szabadság érzése csökken, ez ellenállást vált ki, az ellenállás miatt a feladat elmarad, a környezet nyomása nő, ami újabb ellenállást kelt. A kör kiszakadhat, ha az elvárás helyett lehetőség vagy választás fogalmazódik meg.
 
 [kutatás] A pszichológiai reaktanciáról szóló áttekintés Brehm 1966-os elméletétől indul, és a szabadságot fenyegető helyzetekre adott reakciókat vizsgálja; megjegyzi, hogy sok kérdés még tisztázatlan (Steindl és mtsai, 2015).
 
-[kutatás] Két hallgatói kísérletben (N = 88 és 51) a tiltó szabály reaktanciát váltott ki, és a szabad evési szakaszban többet fogyasztottak, mint az, akinek csak javasoltak valamit (Stok és mtsai, 2015).
+[kutatás] Két hallgatói kísérletben (N = 88 és 51) a tiltó szabály reaktanciát váltott ki, és a szabad evési szakaszban a tiltást kapók többet fogyasztottak, mint azok, akiknek csak javasoltak valamit, vagy akik nem kaptak szabályt (Stok és mtsai, 2015).
 
 [magyarázat] A kísérlet egy csoko-evési helyzet, egyetemistákkal, ezért nem mondható ki belőle, hogy a Lázadó mintát igazolja. Annyit jelez, hogy a tiltás hangneme visszaüthet.
 
@@ -74,7 +78,7 @@ A háttérben gyakran a szabadság, az önrendelkezés és a „magam vagyok” 
 
 **Barátság.** A spontán találkozók vonzóak, a hosszú előre egyeztetett programok kevésbé.
 
-**Egészség.** Az orvosi „előírás” helyett a saját döntés motivál: az, hogy te választasz mozgásformát, étrendet.
+**Egészség.** Az orvosi „előírás” helyett a saját döntés motivál: az, hogy te választasz mozgásformát, étrendet. Vigyázz: a gyógyszert vagy az előírt kezelést nem érdemes „autonómiából” elhagyni vagy átírni. Ha a „kell” ellenállást vált ki, beszéld meg az orvossal, mi a kötelező mag és miben választhatsz (időpont, forma, sorrend); a tiltásra adott ellenállás nem ok arra, hogy az ellenjavallatokat figyelmen kívül hagyd.
 
 ## Erősségek és vakfoltok
 
@@ -102,7 +106,7 @@ Alább saját, oldalon belüli beosztást találsz; sem szakirodalomból, sem kl
 
 **3–5.** Egyes helyzetekben erős lehet, máshol nem. A kontextus számít.
 
-**6–12.** Válaszaid többségében az önrendelkezés viszi a prímet. Ezt nem javítani kell: inkább érdemes a célokat úgy megfogalmazni, hogy te válaszd őket.
+**6–12.** Válaszaid többségében az önrendelkezés a meghatározó. Ezt nem javítani kell: inkább érdemes a célokat úgy megfogalmazni, hogy te válaszd őket.
 
 Egyik sáv sem értékítélet.
 

@@ -61,7 +61,13 @@ Um das Gefühl, außen zu stehen, von einem echten Unterschied zu trennen, lohnt
 
 ## Wie sich das Außenstehen im Körper anfühlt
 
-Die körperlichen Erfahrungen des Außenstehens sind feiner als die von Scham oder Angst. Viele beschreiben Taubheit, Erschöpfung, ein „Verglasen“ des Raums, wenn viele Menschen um sie herum sind. Andere spüren, wie sich Schultern und Brust anspannen und wie sehr sie sich nach dem Alleinsein sehnen, während die Einsamkeit schmerzt. Neurowissenschaftlichen Untersuchungen zufolge können sozialer und körperlicher Schmerz teilweise dieselben Hirnareale betreffen, daher ist es nicht überraschend, dass Ausgrenzung tatsächlich als körperliche Erfahrung auftreten kann. Das Körpersignal hilft dir, früh zu bemerken: Hier würde ich mich jetzt zurückziehen, und dich zu fragen, was ich eigentlich möchte.
+Die körperlichen Erfahrungen des Außenstehens sind feiner als die von Scham oder Angst.
+
+[magyarázat] Manche beschreiben Taubheit, Erschöpfung, eine „Verglasung“ des Raums, wenn viele Menschen um sie sind. Andere spüren, wie sich Schultern oder Brust anspannen, und sehnen sich immer mehr nach dem Alleinsein, obwohl die Einsamkeit schmerzt. Das sind Alltagsberichte, keine gemessenen Häufigkeiten, und bei dir kann es anders sein.
+
+[kutatás] Nach Eisenbergers Überblick deuten neurowissenschaftliche Befunde darauf hin, dass soziale und körperliche Schmerzen teilweise gemeinsame Hirnrepräsentationen berühren, sodass es verständlich ist, dass Ausgrenzung auch als körperliches Erleben auftreten kann.
+
+[magyarázat] Das Körpersignal kann dir helfen, früh zu bemerken: Jetzt würde ich mich zurückziehen. Dann kannst du dich fragen, was du eigentlich möchtest.
 
 Es lohnt sich auch darauf zu achten, wie du über Gruppen sprichst. Wenn du oft die Unterscheidung „die“ und „ich“ benutzt („die kennen sich alle, und ich nicht“), steckt das Schema schon im Satzbau. Versuche, dort „wir“ zu sagen, wo es wirklich stimmt: Wir sitzen im selben Raum, wir hören dasselbe Thema. Das ist keine Lüge, sondern ein bewusstes Wahrnehmen von Gemeinsamkeiten, die das Schema automatisch herausfiltert.
 
@@ -107,6 +113,10 @@ Alle drei Abwehrformen verringern gleichermaßen die Chance auf die gegenteilige
 
 **Gemeinschaft und Identität.** Das Leben von Menschen aus einer Minderheit, von Einwander:innen, LGBTQ+-Personen, chronisch Kranken oder Menschen mit Behinderung kann voller Situationen sein, in denen das Außenstehen real ist. Dann sind Schema und Wirklichkeit miteinander verwoben, und das Ziel ist nicht, das Schema „auszuschalten“, sondern unterstützende Gemeinschaften zu finden.
 
+[kutatás] Die Metaanalyse von Schmitt und Kollegen (328 Effektstärken, N = 144 246) fand einen negativen Zusammenhang zwischen wahrgenommener Diskriminierung und psychischem Wohlbefinden (r = −0,23), stärker in benachteiligten Gruppen (r = −0,24) als in bevorzugten (r = −0,10) und auch in Längsschnittstudien nachweisbar (r = −0,15). Meyer (2003) beschrieb mit dem Begriff Minderheitenstress die Wirkung von Stigma, Vorurteilen und Diskriminierung auf die psychische Gesundheit lesbischer, schwuler und bisexueller Menschen; der Rahmen wird oft auch für andere Minderheiten diskutiert, doch diese Arbeit behandelt sie nicht.
+
+[magyarázat] Die realen Grenzen einer sozialen Situation sind selten nur eine innere Angelegenheit. Das ist nicht dein Schema, sondern eine Last aus deinem Umfeld: Das Gefühl, „anders“ zu sein, ist dann nicht unbedingt ein alter Irrtum, und Hilfe betrifft nicht nur das innere Muster, sondern auch sicherere, unterstützende Gemeinschaften.
+
 Wenn die Möglichkeiten zur Verbindung wirklich knapp sind, funktionieren kleine, wiederkehrende Situationen am besten: eine wöchentliche Gruppe, eine Werkstatt, ein Chor, ehrenamtliche Arbeit, ein Sportverein. Die Regelmäßigkeit ist deshalb wichtig, weil Vertrautheit langsam wächst und wir nach einem einzigen Mal selten das Gefühl haben, irgendwohin zu gehören. Es lohnt sich, vorab zu entscheiden, wie viele Male du dir gibst (zum Beispiel drei), bevor du urteilst. Die ersten Male sind fast immer peinlicher, als die wirkliche Situation sein wird.
 
 ## Stärken und blinde Flecken
@@ -119,7 +129,9 @@ Wenn die Möglichkeiten zur Verbindung wirklich knapp sind, funktionieren kleine
 
 **Introversion.** Ein introvertierter Mensch empfindet Zeit in Gesellschaft als erschöpfend, kann sich aber trotzdem zugehörig fühlen. Der Kern des Schemas ist das Fehlen von Zugehörigkeit, nicht, wie viel Gesellschaft du dir wünschst.
 
-**Einsamkeit.** Einsamkeit ist der Schmerz fehlender Beziehungen. Das Schema ist eine stabilere Überzeugung, die auch in sozialen Situationen bestehen bleibt.
+**Einsamkeit und Isolation.** Isolation ist der objektive Mangel an Beziehungen (wenige Menschen, seltene Treffen), Einsamkeit der gefühlte Mangel. Beide können sich auf vier Arten verbinden: wenige Beziehungen und kein Mangelgefühl (zum Beispiel jemand, der gern allein lebt); wenige Beziehungen und starkes Mangelgefühl (zum Beispiel nach dem Umzug in eine neue Stadt); viele Beziehungen und kein Mangelgefühl; viele Beziehungen und dennoch starkes Mangelgefühl (zum Beispiel jemand, der sich in einer großen Familie oder einem großen Betrieb fremd fühlt). Das Schema ist eine stabilere Überzeugung „Ich bin anders“, die auch in sozialen Situationen bestehen bleibt.
+
+**Soziale Isolation, Verlassenheit und Scham.** Das Verlassenheitsschema (ysq.ab) sagt: „Ich könnte den verlieren, den ich liebe“; Isolation sagt: „Ich gehöre nicht zu ihnen“. Das eine ist Angst vor dem Verlust einer Beziehung, das andere eine Fremdheit, die von Anfang an da war. Das Schema Unzulänglichkeit / Scham (ysq.ds) handelt von „Ich bin fehlerhaft“, Isolation von „Ich bin anders“. Alle drei können bei einer Person vorkommen, deshalb lohnt es sich, die Ergebnisse aller Schemata zusammen anzusehen.
 
 **Soziale Angst.** Dort steht die Angst vor Bewertung im Mittelpunkt, hier das Gefühl des Andersseins und Außenstehens. Sie treten oft gemeinsam auf.
 
@@ -191,6 +203,8 @@ Seine Tochter fragt:
 > „Ich will keine Last sein.“
 > „Bist du nicht. Du fehlst mir.“
 
+[magyarázat] Der Gedanke „Ich bin eine Last“ ist bei einsamen, trauernden Menschen häufig, und wenn Hoffnungslosigkeit dazukommt, muss er ernst genommen werden. Würde Gyula sagen, dass es keinen Sinn mehr hat oder dass es besser wäre, er wäre nicht mehr da, muss noch am selben Tag jemand davon erfahren: die Hausärztin oder der Hausarzt, die Familie oder der Telefondienst Lelki Elsősegély unter 116-123; bei unmittelbarer Gefahr die 112.
+
 Gyula geht schließlich zu einem Gesprächskreis, der für Verwitwete organisiert wird. Zuerst sagt er, dass das nichts für ihn sei. Beim dritten Mal bemerkt er, dass er sich dort nicht rechtfertigen muss.
 
 Was lohnt sich zu beobachten? Eine Gemeinschaft „Ähnlicher“ ist manchmal ein leichterer Einstieg als alte Freunde. Der Verlust ist kein Schema, aber der Rückzug und der Gedanke „Ich bin eine Last“ können in Richtung Schema lenken.
@@ -250,6 +264,12 @@ Schreib drei Dinge auf, in denen du anders bist als dein Umfeld. Schreib zu jede
 Bei der Linderung sozialer Isolation helfen selten große Gesten. Wirksamer ist die regelmäßige kleine Verbindung: ein wöchentlicher Termin, eine wiederkehrende gemeinsame Tätigkeit, eine Nachricht, auf die man nicht lang antworten muss. Sie senken die Schwelle zum Anfangen und bauen das Gefühl der Nähe nach und nach wieder auf.
 
 [kérdés] Mit wem hast du zuletzt ein paar Sätze gewechselt, nur weil es dir guttat und nicht, weil etwas zu erledigen war, und was bräuchte es, damit das diese Woche wieder passiert?
+
+## Wann du dir Hilfe holen solltest
+
+Das Gefühl, außen vor zu sein, ist an sich kein Problem und vergeht oft mit sozialen Situationen, Trauer oder einem Umzug. Fachliche Hilfe (Hausärztin oder Hausarzt, Psychologin oder Psychologe, Psychotherapeutin oder Psychotherapeut) braucht es, wenn wochenlange Niedergeschlagenheit, Freudlosigkeit oder Veränderungen von Schlaf oder Appetit dazukommen, wenn es den Alltag (Arbeit, Lernen) behindert oder wenn der Rückzug immer vollständiger wird. Besonders wichtig ist es, jemandem Bescheid zu sagen, wenn das Gefühl, anderen eine Last zu sein und dass niemand es bemerken würde, wenn du verschwändest, mit Hoffnungslosigkeit oder dem Gedanken verbunden ist, nicht leben zu wollen oder dir etwas anzutun. Sprich dann noch heute mit jemandem, dem du vertraust.
+
+Der Telefondienst Lelki Elsősegély ist unter 116-123 rund um die Uhr und kostenlos erreichbar. Bei unmittelbarer Gefahr ruf die 112 an. Bleib nicht allein, auch wenn es peinlich wirkt, um Hilfe zu bitten: Das Gefühl, außen vor zu sein, kann sich gerade durch das Aussprechen zu lösen beginnen.
 
 ## Literatur und Grenzen {d}
 

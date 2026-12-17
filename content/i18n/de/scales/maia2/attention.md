@@ -95,7 +95,9 @@ Vor einem Bühnenauftritt achtet Szabolcs auf seinen Atem, das ist Routine. An g
 > „Was ist der Unterschied?“
 > „Zu Hause steht nichts auf dem Spiel.“
 
-[modell] Bei Szabolcs ist die Fertigkeit vorhanden, sie ist an die Situation gebunden. Das Üben im Alltag kann eine Übertragung der schon bekannten Methode sein.
+[példa] Bei Szabolcs ist die Fertigkeit vorhanden, sie ist an die Situation gebunden. Das Üben im Alltag kann eine Übertragung der schon bekannten Methode sein.
+
+[kérdés] In welche Alltagssituation würdest du das übertragen, was du auf der Bühne schon kannst?
 
 ### Pál, 63, pensionierter Briefträger
 
@@ -105,7 +107,9 @@ Pál macht wegen Knieschmerzen Gymnastik. Wenn er Schmerz spürt, spannt er den 
 > „Hast du ausprobiert, deinen ganzen Körper wahrzunehmen?“
 > „Dass der Schmerz nur ein Teil von vielen ist?“
 
-[magyarázat] Item 21 der Skala fragt nach genau dieser Fertigkeit. Páls Physiotherapeut empfahl, sie zu üben, zusätzlich zu einer ärztlichen Abklärung der anhaltenden Knieschmerzen.
+[példa] Item 21 der Skala fragt nach genau dieser Fertigkeit. Páls Physiotherapeut empfahl, sie zu üben, zusätzlich zu einer ärztlichen Abklärung der anhaltenden Knieschmerzen.
+
+[kérdés] Was würdest du spüren, wenn du neben dem schmerzenden Teil auch eine neutrale Stelle deines Körpers suchen würdest?
 
 **Was die drei Fälle gemeinsam haben.** Vera lenkt die Aufmerksamkeit wegen Zeitmangels schwer, Szabolcs wegen der Situationsabhängigkeit, Pál wegen des Schmerzes; die Fertigkeit lässt sich bei allen dreien üben.
 

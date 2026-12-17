@@ -265,6 +265,17 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - Ellenőrzés: build-index, content-audit, content-trend, stamp-sw (--check), check, v4-test, content-lint, content-audit-test, consistency-test, perf-budget, translation-completeness, i18n-check --strict, verify-sources-test: mind zöld. Minden fejezet teljesíti a tartalmi minimumot, a közös szöveg 10% alatt.
 - A VERSION nem változott.
 
+## 10.68 – Lektori javítások (19. csomag)
+
+- Fejezetek: bfne.total, ft.R, imago.n51, maia2.attention, pulse.cbiP, sci.total, tas.DDF, via.judgment, ysq.si (9 fejezet, a lektori jelentés minden észrevételére válasz; a pontozás és a kérdőívfájlok változatlanok).
+- Forrásellenőrzés PubMed-rekordból: Kirk 2017 (Rubin ötödik szerző; a PMID késői indexelés, az év helyes), Stok 2015 (N = 88 és 51), Haase (online 2014, nyomtatásban 2016), Espie 2014 (30 941 fő; a ≤16 vágópont a szabad hozzáférésű teljes szövegben szerepel, az absztraktban nem), Borritz 2006 (2391 fő, a szöveg helyes), Toplak 2011, Arican-Dinc és Gable 2023, Honkalampi 2022 (DDF d = 0,44; DIF 0,64; EOT 0,19), Seah és Coifman 2022 (r = −0,15), Gaggero 2021 (N = 814), Berenguer 2019 (340 fő), Peng 2026 (143 vizsgálat, N = 80 285, r = 0,53), Saggino 2018 (148 klinikai + 918 nem klinikai).
+- Új forrás: schmitt2014 (PMID 24547896); a saggino2018 bejegyzés típusa és ellenőrzési mezői kiegészültek. A ysq.si olasz mintás állítása így forrással igazolt.
+- Ellentmondás-javítás: maia2.attention sávjai az alkalmazás öt sávjához (0–1, 1–2, 2–3, 3–4, 4–5) igazodnak; sci.total: a ≤16 határ közölt vágópont, nem „helyi konvenció”.
+- Biztonság: ysq.si külön „Mikor érdemes segítséget kérni?” szakaszt kapott (116-123, 112), Gyula esetéhez és a tizedik tételhez kapcsolódó segítségkérési jelzéssel; ft.R: gyógyszer/kezelés nem hagyható el „autonómiából”.
+- Bővítés: tétellisták és pontozás (pulse.cbiP), Imágó-párbeszéd lépései, két példa a kérés befogadására (imago.n51), CBT-I és alvási higiénia, alvásnapló mintasor (sci.total), árnyalatlista (tas.DDF), döntési napló sablon (via.judgment), 2×2 elszigeteltség–magány magyarázat és kisebbségi stressz (ysq.si).
+- Mért szám: közös szöveg aránya 5,2–8,5% (kilenc fejezet), az oldalon 7,7% alatt; a szint-minimum 264/264.
+- en/de: a szerkezetet (szakaszok, bekezdések, rétegek) mindkét nyelven igazítottuk (gépi fordítás), a sorbeli apróbb javítások egy része nem került át (lásd a jelentést).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

@@ -24,9 +24,11 @@ updated: 2026-12-15
 
 A VIA-72 helyi változatában ide három állítás tartozik: alaposan végiggondolod a dolgokat a döntés előtt, meg tudod vizsgálni egy kérdés több oldalát, és nem hozol elhamarkodott ítéleteket. A válaszok skálája a „nem”-től a „nagyon”-ig tart, az összeg három és tizenöt között lehet.
 
-A tételek nem a hivatalos VIA-Inventory sorai; a felület maga is modell-alapú, rövid változatként jelöli őket. Magyar érvényességi vizsgálatot nem találtam, így a számot ne mérd a hivatalos eredményekhez.
+A tételek nem a hivatalos VIA-Inventory sorai; a felület maga is modell-alapú, rövid változatként jelöli őket. Magyar érvényességi vizsgálatot nem ismerünk, így a számot ne mérd a hivatalos eredményekhez.
 
-Három önbevalláson alapuló mondat más, mint egy gondolkodási teszt. Toplak és mtsai (2011) a Kognitív Reflexió Tesztről (CRT) azt találták, hogy teljesítménymérés lévén a heurisztikák és torzítások feladataiban jobban jelezte előre az eredményt, mint a gondolkodási szokásokra vonatkozó önbeszámolók, és mint a végrehajtó funkciók mérései. A skála ezért azt mutatja, minek tartod magad, nem azt, hogyan teljesítesz egy konkrét döntési helyzetben.
+[modell] Három tétel nem méri a képességet: a VIA-rendszerezésben az ítélőképesség a kritikai gondolkodás és a nyitottság fogalmaival rokon, de itt csak annyi derül ki, hogyan látod a saját szokásaidat a döntés előtt. A Big Five tapasztalatnyitottsága (bf.O) más kérdés: az az új élmények és ötletek iránti érdeklődést írja le, nem a mérlegelés alaposságát.
+
+Három önbevalláson alapuló mondat más, mint egy gondolkodási teszt. Toplak és mtsai (2011) a Kognitív Reflexió Tesztről (CRT) azt találták, hogy teljesítménymérés lévén a heurisztikák és torzítások feladataiban jobban jelezte előre az eredményt, mint a kognitív képességek, a gondolkodási beállítódások és a végrehajtó funkciók mérései. A skála ezért azt mutatja, minek tartod magad, nem azt, hogyan teljesítesz egy konkrét döntési helyzetben.
 
 ## Hogyan működik {d}
 
@@ -34,13 +36,13 @@ Három önbevalláson alapuló mondat más, mint egy gondolkodási teszt. Toplak
 
 [kutatás] Mellers és mtsai (2015) előrejelzési versenyeken követték, kik tudnak pontosan becsülni geopolitikai eseményeket. A legjobbakat „szuperelőrejelzőkké” válogatták, és a pontosságuk évről évre megmaradt. A szerzők négy összefonódó magyarázatot találtak: kognitív képességek és stílus, feladatspecifikus készségek, motiváció és elköteleződés, valamint gazdag környezet. Szerintük a szuperelőrejelzők részben felfedezhetők, részben kialakíthatók.
 
-[magyarázat] Hétköznapi üzenetként: a jó ítélet nem pusztán adottság. Gyakorolt, visszajelzésre épülő szokás is, és ez a te esetedben is erősíthető. A tournamentek anyaga persze szűk terület, nem a magánéleti dilemmákat tükrözi.
+[magyarázat] Hétköznapi üzenetként: a jó ítélet nem pusztán adottság. Gyakorolt, visszajelzésre épülő szokás is, és ez a te esetedben is erősíthető. Az előrejelzési versenyek anyaga persze szűk terület, nem a magánéleti dilemmákat tükrözi.
 
 ## Honnan alakulhat ki {d}
 
 Az eredetet a kérdőív nem fedi fel; néhány együtt élő útvonalat érdemes végiggondolni.
 
-[modell] Egyik lehetséges útvonal az alkat: aki természetesen óvatosabb, kevésbé sodródik az első benyomással. Másik az otthoni és iskolai minta: ahol a „miért gondolod ezt?” kérdés természetes volt, ott a mérlegelés megszokottá válhatott; ahol az azonnali engedelmesség, ott a felnőtt kora is megtanulhatta, hogy a kétkedés kockázatos. A harmadik az élmény: egy rosszul sikerült döntés után sokan tanulnak meg lassabban dönteni.
+[modell] Egyik lehetséges útvonal az alkat: aki természetesen óvatosabb, kevésbé sodródik az első benyomással. Másik az otthoni és iskolai minta: ahol a „miért gondolod ezt?” kérdés természetes volt, ott a mérlegelés megszokottá válhatott; ahol az azonnali engedelmesség, ott felnőttként is megmaradhat az a tanult elv, hogy a kétkedés kockázatos. A harmadik az élmény: egy rosszul sikerült döntés után sokan tanulnak meg lassabban dönteni.
 
 [kutatás] Mellers és mtsai (2015) szerint az „enriched environment”, vagyis a visszajelzésben és vitában gazdag környezet hozzájárult a jó előrejelzéshez. Itt nem a gyerekkori hatásokról van szó, hanem a felnőttkori csapatmunkáról.
 
@@ -64,7 +66,7 @@ Tipikus belső konfliktus: egyik fél „még nem tudok eleget”, a másik „m
 
 Mérlegelésre késztet egy nagyobb anyagi döntés, egy vitás helyzet, ellentmondó információ, vagy az, hogy valaki gyorsan nyom egy megoldás felé. Gyorsabb, kevésbé gondos válaszra kényszerít az idő, a fáradtság, a sokféle feladat.
 
-[modell] Megküzdési minták. *Elkerülés:* a döntést halogatod, remélve, hogy a helyzet megoldja magát. *Behódolás:* az erősebb érvelőre hagyod a döntést. *Túlkompenzálás:* mindent kétszer is átelemzel, hogy ne érhessen vád.
+[modell] Sématerápiából kölcsönzött analógia (nem a VIA-ból származik, és nem mért): a nehéz döntési helyzetre három megküzdési mód adható. *Elkerülés:* a döntést halogatod, remélve, hogy a helyzet megoldja magát. *Behódolás:* az erősebb érvelőre hagyod a döntést. *Túlkompenzálás:* mindent kétszer is átelemzel, hogy ne érhessen vád.
 
 Fenntartó kör: a túlelemzés időt emészt, az idő nyomást teremt, a nyomás szorongást, a szorongás pedig még több elemzést kér.
 
@@ -96,7 +98,7 @@ Fenntartó kör: a túlelemzés időt emészt, az idő nyomást teremt, a nyomá
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az erősséghez az oldal nem ad értelmezési küszöböt. Az alábbi három szakasz az én javaslatom, hogy hogyan olvasd a 3–15-ös összeget; hivatalos érték nem áll mögötte.
+Az erősséghez az oldal nem ad értelmezési küszöböt. Az alábbi három szakasz szerkesztői javaslat arra, hogyan olvasd a 3–15-ös összeget; hivatalos érték nem áll mögötte.
 
 **Szerényebb összeg (3–7).** Kevésbé hasonlít rád ez a leírás. Lehet, hogy gyorsan, ösztönből döntesz, ami bizonyos helyzetben előny.
 
@@ -142,9 +144,9 @@ Nóra egy megbeszélés elején leírja a saját véleményét, mielőtt meghall
 
 ### Pál, 58 éves, gazdálkodó
 
-Pál évtizedek óta nem hisz el rögtön semmit, amit az újságok vagy az árusok mondanak. A fia szerint néha hajthatatlan, és új módszereket is elutasít.
+Pál évtizedek óta nem fogad el rögtön semmit, amit hall vagy olvas: előbb a saját szemével akar meggyőződni. Ez sokszor jól szolgálta, a fia szerint viszont néha hajthatatlan, és új módszereket is késve próbál ki.
 
-[példa] Pálnál a mérlegelő bizalmatlanság egyszerre védelem és akadály.
+[példa] Pálnál a mérlegelő óvatosság egyszerre védelem és akadály.
 
 > „Mikor változtattad meg utoljára a véleményed?”
 > „Amikor a szomszéd kipróbálta az új vetőmagot, és bejött.”
@@ -178,7 +180,12 @@ Egy eldöntendő kérdésnél írd le a legjobb három érvet az általad nem ke
 
 *Cél:* a saját ítéleteid visszamérése. *Idő:* egy hónap.
 
-Írd fel a fontosabb döntéseidet, mennyire voltál biztos bennük, és később mi lett belőle.
+Írd fel a fontosabb döntéseidet, mennyire voltál biztos bennük, és később mi lett belőle. Három oszlopot vezess: döntés, mennyire voltál biztos (százalékban), később mi lett. Két fiktív példasor:
+
+- Elfogadom az új munkahelyi feladatot; 70%; három hónap múlva jó döntésnek éreztem, a tanulás többet hozott, mint vártam.
+- Nem veszem meg a használt kocsit; 80%; a hirdetésben nem szereplő javítás valóban felmerült a következő tulajdonosnál.
+
+Fél év után nézd át: azok a döntések szoktak-e beválni, amelyekben 90% körül voltál biztos?
 
 *Vigyázz:* ne az utólagos okoskodás legyen a célja.
 
@@ -208,4 +215,4 @@ Ha a döntések előtti tépelődés egyre több időt visz el, az alvásod is m
 
 [magyarázat] Mellers és mtsai (2015) kutatása egyes szakértői feladatokról szól, Toplak és mtsai (2011) vizsgálata pedig laboratóriumi, jól körülírt feladatokról. Egyik sem a három helyi tétel érvényességét méri.
 
-Mire ne használd: három tétel durva kép, a magyar szöveg ellenőrizetlen, a szeletek tőlem származnak, szakember nem nézte át. Az erősségek nem versenyeznek, a szám nem diagnózis.
+Mire ne használd: három tétel durva kép, a magyar szöveg ellenőrizetlen, a sávok saját felosztások, szakember nem nézte át. Az erősségek nem versenyeznek, a szám nem diagnózis.
