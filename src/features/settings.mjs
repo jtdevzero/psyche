@@ -3,7 +3,7 @@
 // így a viselkedés megegyezik azzal, amikor a kód még az app.mjs-ben volt. A mentés, titkosítás és ütközéskezelés logikája változatlan.
 import {$,main} from '../core/dom.mjs'
 import {stateView} from '../ui/states.mjs'
-import {seal,unpack,mergeProfile,migrate7,dryRestore,draftConflicts,diffProfile} from '../../backup.mjs'
+import {seal,unpack,mergeProfile,migrate7,dryRestore,draftConflicts,planImport} from '../../backup.mjs'
 import {i18nLang} from '../../loader.mjs'
 import {markBackup} from './reminders.mjs'
 export function createSettings(ctx){
@@ -70,22 +70,23 @@ export function createSettings(ctx){
     if(ctx.locked||!pass.isConnected)return
     point=data;restore.hidden=false
     const found=draftConflicts(ctx.state,data),choices={}
+    for(const c of found)if(c.kind==='clash')await Promise.resolve(ctx.ensureTest?.(c.id)).catch(()=>{}) // a vitás tételek szövegéhez
     const sameIds=Object.keys(data.drafts).filter(id=>ctx.state.drafts[id]&&!found.some(c=>c.id===id)&&JSON.stringify(ctx.state.drafts[id].a)===JSON.stringify(data.drafts[id].a)).length
     const count=x=>Object.values(x.studio||{}).reduce((n,list)=>n+list.length,0)+Object.keys(x.log||{}).length+x.favorites.length+x.goals.length+x.history.length+x.notes.length+Object.keys(x.drafts).length
     const when=t=>t?new Date(t).toLocaleString('hu-HU'):'nincs időbélyeg'
     const recompute=()=>{
-     try{pending=mergeProfile(ctx.state,data,choices)}catch{
+     let plan;try{plan=planImport(ctx.state,data,choices,found);pending=plan.pending}catch{
       pending=null;apply.hidden=true
       message.textContent='Az ellenőrzött mentés nem egyesíthető a jelenlegi profillal. Ellenőrizd az aktív fókuszok számát. A teljes visszaállítás felülírja a profilt.'
       return false
      }
      const added=count(pending)-count(ctx.state)
-     const delta=diffProfile(ctx.state,pending),changed=delta.modified.length+delta.added.length // 10.80 · közös változáslista: a módosult jelölés és olvasási haladás is változás
-     const open=found.filter(c=>c.needsChoice&&!choices[c.id]).length
+     const delta=plan.delta,changed=delta.modified.length+delta.added.length // 10.80 · közös változáslista: a módosult jelölés és olvasási haladás is változás
+     const open=plan.open // tételenként: nyitott döntés
      preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(ctx.state.log||{}).length} · Új kedvenc: ${pending.favorites.length-ctx.state.favorites.length} · Új cél: ${pending.goals.length-ctx.state.goals.length} · Új mérés: ${pending.history.length-ctx.state.history.length} · Új jegyzet: ${pending.notes.length-ctx.state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(ctx.state.drafts).length} · Bővülő vagy cserélődő piszkozat (válasz vagy jelölés): ${delta.modified.filter(x=>x.startsWith('draft:')).length} · Bővülő meglévő megfigyelés (pl. olvasási haladás, útvonal): ${delta.modified.filter(x=>x.startsWith('log:')).length} · Azonos piszkozat, kihagyva: ${sameIds} · Kihagyva: ${count(data)-added}`
      apply.hidden=!(added||changed)
      apply.disabled=open>0
-     message.textContent=open?`Piszkozat-ütközés: ${open} esetben válassz, mielőtt hozzáadod.`:added||changed?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
+     message.textContent=open?`Piszkozat-ütközés: ${open} tételnél válassz, mielőtt hozzáadod. A nem vitás válaszok mindenképp megmaradnak.`:added||changed?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
      return true
     }
     conf.textContent=''
@@ -95,10 +96,21 @@ export function createSettings(ctx){
       const li=document.createElement('li'),sum=`helyi: ${c.local.n} válasz (${when(c.local.updated)}) · fájl: ${c.file.n} válasz (${when(c.file.updated)})`
       if(c.kind==='union'){li.textContent=`${c.id} piszkozat: nincs ellentmondó válasz, a két oldal válaszai egyesülnek, semmi nem vész el. ${sum}.`}
       else{
-       const sel=document.createElement('select');sel.setAttribute('aria-label',c.id+' piszkozat: melyik változat maradjon aktív')
-       for(const [v,t] of [['',c.auto?'Javasolt: '+(c.auto==='file'?'a fájlé':'a helyi'):'— válassz —'],['local','Megtartom a helyit'],['file','A fájlét választom']]){const o=document.createElement('option');o.value=v;o.textContent=t;sel.append(o)}
-       sel.onchange=()=>{if(sel.value)choices[c.id]=sel.value;else delete choices[c.id];recompute()}
-       li.append(`${c.id} piszkozat: eltérő válasz a(z) ${c.clash.join(', ')}. tételnél. ${sum}. A nem választott változat eltérő válaszai nem kerülnek a profilba (a fájlban megmaradnak, a helyi változatot előbb mentsd le). `,sel)
+       li.append(`${c.id} piszkozat: eltérő válasz a(z) ${c.clash.join(', ')}. tételnél. ${sum}. A csak az egyik oldalon szereplő válaszok mindenképp megmaradnak; csak a vitás tételekről döntesz. ${c.auto?'Javasolt: '+(c.auto==='file'?'a fájlé':'a helyi')+' (módosítható). ':''}`)
+       const t=ctx.tests?.[c.id],all=document.createElement('select')
+       all.setAttribute('aria-label',c.id+' piszkozat: minden vitás tétel')
+       for(const [v,x] of [['','Mind a vitásnál: — válassz —'],['local','Mind a vitásnál a helyi'],['file','Mind a vitásnál a fájlbeli']]){const o=document.createElement('option');o.value=v;o.textContent=x;all.append(o)}
+       const dl=document.createElement('ul'),sels=[]
+       for(const q of c.clash){
+        const row=document.createElement('li'),sel=document.createElement('select')
+        const item=t?.items?.find(it=>it.n===q),lab=side=>{const v=(side==='file'?data:ctx.state).drafts[c.id].a[q];return t&&item?(t.options(item).find(o=>o.v===v)?.l??String(v)):String(v)}
+        sel.setAttribute('aria-label',`${c.id} piszkozat, ${q}. tétel: melyik válasz maradjon`)
+        for(const [v,x] of [['',c.auto?'Javasolt: '+(c.auto==='file'?'a fájlé':'a helyi'):'— válassz —'],['local','Helyi: '+lab('local')],['file','Fájl: '+lab('file')]]){const o=document.createElement('option');o.value=v;o.textContent=x;sel.append(o)}
+        sel.onchange=()=>{const m=choices[c.id]=(typeof choices[c.id]==='object'?choices[c.id]:{});if(sel.value)m[q]=sel.value;else delete m[q];if(!Object.keys(m).length)delete choices[c.id];recompute()}
+        sels.push([q,sel]);row.append(`${q}. tétel${item?': '+String(item.t).replace(/<[^>]*>/g,'').slice(0,80):''} `,sel);dl.append(row)
+       }
+       all.onchange=()=>{if(all.value){choices[c.id]=Object.fromEntries(c.clash.map(q=>[q,all.value]));for(const [q,sel] of sels)sel.value=all.value}else{delete choices[c.id];for(const [,sel] of sels)sel.value=''}recompute()}
+       li.append(all,dl)
       }
       ul.append(li)
      }

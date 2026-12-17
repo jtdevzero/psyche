@@ -3135,6 +3135,61 @@
      "uiKeys": 2683
     }
    }
+  },
+  {
+   "sha": "b074668",
+   "date": "2026-12-17",
+   "version": "10.83",
+   "title": "10.83: kész státusz mind a 264 fejezetnek (CHANGELOG, verzió, generált fájlok)",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2683
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2683
+    }
+   }
   }
  ],
  "current": {
@@ -3180,12 +3235,12 @@
    "en": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2683
+    "uiKeys": 2687
    },
    "de": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2683
+    "uiKeys": 2687
    }
   }
  }

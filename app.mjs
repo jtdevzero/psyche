@@ -60,7 +60,7 @@ function idle(){
 for(const ev of ['pointerdown','keydown','input'])document.addEventListener(ev,idle)
 let skip1=1 // első megjelenítés: nincs main-fókusz, az első Tab a skip linkre esik
 // az app állapota a beállítások modulnak: élő getterek és setterek
-const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty})
+const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty,tests,ensureTest})
 window.addEventListener('beforeunload',e=>{if(pendingWrites){e.preventDefault();e.returnValue=''}})
 async function open(){
  if(temporary){notice('Privát mód · Frissítéskor az adatok eltűnnek.');statusLine.textContent='Privát mód';route();return}
@@ -317,14 +317,14 @@ function question(id){
  const eta=Math.max(0,Math.ceil((m.count-answered(id))*pace/60000))
  const missing=t.items.findIndex(x=>d.a[x.n]==null)
  const selected=d.a[i.n],safety=id==='phq9'&&d.a[9]>0
- panel(`<h1 class=sr>${esc(m.title)}</h1><div class="qhead"><a href="#info/${id}" class="tag" aria-label="Szünet: vissza a kérdőív leírásához">← Szünet</a><small>${i.n} / ${m.count} · ~${eta} perc</small>
+ panel(`<h1 class=sr>${esc(m.title)}</h1><div class="qhead"><a href="#info/${id}" class="tag" aria-label="Szünet: vissza a kérdőív leírásához">← Szünet</a><small>${i.n} / ${m.count} · ~${eta} perc</small><button class="tag" id="partsBtn" aria-controls="liveScores" aria-expanded="${liveTests.has(id)}">Részpontok</button>
  <details id="qtools" class="qtoolsbox" ${toolsOpen?'open':''}><summary>Eszközök</summary>
  <div class="row quiztools"><button id="zen7" aria-pressed="false">Fókusz</button><button id="fullscreen7">Teljes képernyő</button><label><input id="auto" type="checkbox" ${automatic?'checked':''}> Automatikus továbblépés</label><label>Tempó <select id="delay4" aria-label="Továbblépés ideje"><option value="0">Azonnal</option><option value="180">0,18 mp</option><option value="500">0,5 mp</option><option value="1000">1 mp</option></select></label></div>
  <div class="row markbar"><button id="mark" aria-pressed="${!!d.flags?.includes(i.n)}">${flagLabel(d,i.n)}</button><a class="tag" id="reviewLink" href="#${returnToReview?overview:'review/'+id}">Áttekintés · ${d.flags?.length||0} jelölt</a><a class="tag" href="#preview/${id}">${missing<0?'Eredmény':'Részeredmény'} ↗</a></div>
  <small>1–9 válaszadás · Backspace visszavonás</small>
- <details id="liveScores" ${liveTests.has(id)?'open':''}><summary>Élő részpontok</summary><div aria-live="polite"></div></details>
  <details id="jump"><summary>Kérdések · ${m.count-Object.keys(d.a).length} megválaszolatlan</summary><p>A színes gombok a megválaszolt kérdéseket jelölik.</p><div class="jumpgrid"></div>${missing>=0?'<button id="gap">Első üres kérdés →</button>':''}</details>
- </details></div>
+ </details>
+ <details id="liveScores" class="livebox" ${liveTests.has(id)?'open':''}><summary>Élő részpontok</summary><div aria-live="polite"></div></details></div>
  <progress value="${Object.keys(d.a).length}" max="${m.count}" aria-label="Haladás"></progress>
  <div class="qbody" data-len="${i.t.length>220?'xl':i.t.length>130?'l':'s'}">
  ${!returnToReview&&i.n>1&&(i.n-1)%30===0?'<a class="tag" href="#info/'+id+'">Tartanál szünetet? Folytathatod később →</a>':''}
@@ -345,7 +345,8 @@ function question(id){
  label7()
  document.onfullscreenchange=label7
  fullScreen.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{notice('A böngésző nem engedte a teljes képernyőt.')}}
- const move=pos=>{d.pos=pos;d.updated=Date.now();save();question(id);main.focus();scrollTo(0,0)}
+ // 10.82 · a nézetet csak akkor görgetjük vissza, ha a kérdés feje kicsúszott a látványból (rövid kérdésről rövidre nem ugrik a lap)
+ const move=pos=>{d.pos=pos;d.updated=Date.now();save();question(id);main.focus({preventScroll:true});const r=$('.qhead').getBoundingClientRect();if(r.top<0||r.bottom>window.innerHeight)window.scrollTo(0,0)}
  $('#delay4').value=String(delay4)
  $('#delay4').onchange=e=>delay4=+e.target.value
  $('#undo4').onclick=()=>{
@@ -358,6 +359,10 @@ function question(id){
  const live=$('#liveScores')
  const paint=()=>{if(!live.isConnected)return;if(live.open){liveTests.add(id);live.querySelector('div').innerHTML=livePanel(t,d)}else liveTests.delete(id)}
  live.ontoggle=paint;paint()
+ // 10.82 · közvetlen gomb: egy érintés nyitja/zárja az élő részpontokat (az Eszközök panelt nem kell kinyitni; a kérdés és a válasz nem változik)
+ const partsBtn=$('#partsBtn')
+ partsBtn.onclick=()=>{live.open=!live.open;partsBtn.setAttribute('aria-expanded',String(live.open))}
+ live.addEventListener('toggle',()=>partsBtn.setAttribute('aria-expanded',String(live.open)))
  $('#mark').onclick=e=>{
   toggleFlag(d,i.n)
   e.currentTarget.textContent=flagLabel(d,i.n)
