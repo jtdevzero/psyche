@@ -111,9 +111,9 @@ A sávokat mi húztuk, orvosi vagy kutatási határérték nem áll mögöttük;
 
 **Alacsony sáv (3 alatt).** A bizonytalanság ritkán szippant be. Mögötte állhat nyugodt biztonság, de állhat távolságtartás is.
 
-**Közepes (3–4).** Néha jelen van a hullámzás, a gyanakvás vagy az elmerülés, de van mozgástér mellette.
+**Közepes (3 vagy több, de 4 alatt).** Néha jelen van a hullámzás, a gyanakvás vagy az elmerülés, de van mozgástér mellette.
 
-**Magas és nagyon magas (4 fölött).** A kapcsolat nagy részét kitölti a fejedben és a kedvedben. Nem betegségjel és nem minősítés. Kérdezd meg magadtól, mi nyugtatna a visszajelzésen túl, és hogyan mondhatnád el ezt a társadnak.
+**Magas és nagyon magas (4 vagy több).** A kapcsolat nagy részét kitölti a fejedben és a kedvedben. Nem betegségjel és nem minősítés. Kérdezd meg magadtól, mi nyugtatna a visszajelzésen túl, és hogyan mondhatnád el ezt a társadnak.
 
 [magyarázat] A pontszám nem jelzi, hogy van-e veszély a kapcsolatban. Ha a féltékenységed ellenőrzésbe, fenyegetésbe, a másik korlátozásába vagy bántásba fordul, az szakember bevonását érdemli.
 

@@ -124,9 +124,9 @@ sáv: 5 | Erős | 4-tól
 
 **Nagyon alacsony vagy alacsony (3 alatt; a 2 alatti nagyon alacsony).** Kapcsolatodat nem a lassú, barátságból épülő történet jellemzi. Lehet, hogy gyors tűzzel indult, vagy gyakorlati megfontolással.
 
-**Közepes (3 vagy több, de 4 alatt).** A barátság és más elemek keverednek, és a kapcsolat története nem egyszerűen barátsági.
+**Mérsékelt (3 vagy több, de 4 alatt).** A barátság és más elemek keverednek, és a kapcsolat története nem egyszerűen barátsági.
 
-**Magas vagy nagyon magas (4 vagy több).** Közös történetetek és hangulatuk erősen barátság-színezetű. Ez nem szerelemhiány, csak másfajta szerelem. Megérheti rákérdezni, jut-e hely a vágyaknak is.
+**Erős (4 vagy több).** Közös történetetek és hangulatuk erősen barátság-színezetű. Ez nem szerelemhiány, csak másfajta szerelem. Megérheti rákérdezni, jut-e hely a vágyaknak is.
 
 Egyik sáv sem jelent jó vagy rossz kapcsolatot.
 

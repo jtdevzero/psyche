@@ -57,14 +57,6 @@ function efBand(score){
   if(score>=11)return{key:'mod',label:'Közepes ED',color:'#c97a4a',desc:'11–16 · Közepes erekciós zavar'};
   return{key:'severe',label:'Súlyos ED',color:'#7c2d3c',desc:'6–10 · Súlyos erekciós zavar'};
 }
-function subBand(dom, score){
-  const meta = DOMAINS[dom], pct = score/meta.max;
-  if(pct>=0.8)return{key:'high',label:'Magas',color:'#065f46'};
-  if(pct>=0.6)return{key:'good',label:'Jó',color:'#84cc16'};
-  if(pct>=0.4)return{key:'mid',label:'Közepes',color:'#b8912e'};
-  if(pct>=0.2)return{key:'low',label:'Alacsony',color:'#c97a4a'};
-  return{key:'verylow',label:'Nagyon alacsony',color:'#7c2d3c'};
-}
 function __run(){
   const scores={};
   ['EF','OF','SD','IS','OS'].forEach(d=>{scores[d]=scoreDomain(d);});
@@ -225,11 +217,6 @@ function totalBand(score){
   if(score<15)return{key:'typical',label:'Tipikus',color:'#065f46',desc:'Tájékozódó sáv (a 15 helyi megegyezés, nem publikált határérték) — enyhe disszociatív élmények széles körben előfordulnak'};
   if(score<30)return{key:'elevated',label:'Emelt',color:'#b8912e',desc:'Tájékozódó sáv — érdemes megfigyelni, ha zavar vagy distresszt okoz'};
   return{key:'clinical',label:'Klinikailag jelentős',color:'#7c2d3c',desc:'A 30-as szűrőértéket publikált vizsgálat használta (Carlson és mtsai, 1993); a helyi fordítás nem validált, az eredmény nem diagnózis — szakmai konzultáció javasolt'};
-}
-function subBand(score){
-  if(score<15)return{key:'low',label:'Alacsony',color:'#065f46'};
-  if(score<30)return{key:'mid',label:'Közepes',color:'#b8912e'};
-  return{key:'high',label:'Magas',color:'#7c2d3c'};
 }
 const SUB_META = {
   ABS:{name:'Abszorpció',en:'Absorption / Imaginative Involvement',items:9,desc:'Belemerülés, "elveszés" fantáziában, filmben, gondolatban. A legenyhébb és legelterjedtebb disszociáció-forma; sokszor együtt jár kreativitással.'},

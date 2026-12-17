@@ -193,7 +193,8 @@ const CHAPTER_BANDS={
  'tas.DDF':{lo:9,hi:14},
  'sdi.S':{lo:19,hi:29},'sdi.D':{lo:25,hi:39},
  'via.bravery':{lo:7,hi:12},'via.creativity':{lo:7,hi:12},'via.curiosity':{lo:7,hi:12},'via.gratitude':{lo:6,hi:11},
- 'uwes.total':{lo:2.88,hi:4.66}
+ 'uwes.total':{lo:2.88,hi:4.66},
+ 'las.eros':{lo:2.99,hi:4},'las.ludus':{lo:2.99,hi:4},'las.storge':{lo:2.99,hi:4},'las.pragma':{lo:2.99,hi:4},'las.mania':{lo:2.99,hi:4},'las.agape':{lo:2.99,hi:4}
 }
 for(const [key,exp] of Object.entries(CHAPTER_BANDS)){
  const [id,k]=key.split('.'),book=await loadReading(id)

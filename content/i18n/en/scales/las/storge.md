@@ -117,9 +117,9 @@ sáv: 5 | Strong | 4 and up
 
 **Very low or low (below 3).** Your relationship is not characterized by a slow story built on friendship. It may have started with a quick fire, or with practical consideration.
 
-**Medium (3–4).** Friendship and other elements are mixed, and the story of the relationship is not simply a friendship story.
+**Moderate (3 or more, below 4).** Friendship and other elements are mixed, and the story of the relationship is not simply a friendship story.
 
-**High or very high (above 4).** Your shared story and its mood are strongly colored by friendship. This is not a lack of love, just a different kind of love. It may be worth asking whether there is room for desires, too.
+**Strong (4 or more).** Your shared story and its mood are strongly colored by friendship. This is not a lack of love, just a different kind of love. It may be worth asking whether there is room for desires, too.
 
 Neither band means a good or a bad relationship.
 

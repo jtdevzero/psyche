@@ -219,13 +219,6 @@ function totalBand(score){
   if(score<=60)return{key:'possible',label:'Átmeneti tartomány',color:'#b8912e',desc:'Helyzettől függően nehezebb lehet az érzelmek felismerése és megnevezése — helyi olvasási sáv, nem diagnózis'};
   return{key:'yes',label:'Magasabb tartomány',color:'#7c2d3c',desc:'Gyakoribb nehézség az érzelmek felismerésében és megnevezésében — a 61-es határ a szakirodalomban használt érték, a helyi fordítás nem validált; nem diagnózis'};
 }
-function subBand(id, score){
-  const cutoffs={DIF:{high:18,max:35},DDF:{high:13,max:25},EOT:{high:23,max:40}};
-  const c=cutoffs[id];
-  if(score<=c.high*0.7)return{key:'low',label:'Alacsony',color:'#065f46'};
-  if(score<=c.high)return{key:'mid',label:'Közepes',color:'#b8912e'};
-  return{key:'high',label:'Magas',color:'#7c2d3c'};
-}
 const SUB_META={
   DIF:{name:'Érzelmek azonosításának nehézsége',short:'DIF',en:'Difficulty Identifying Feelings',max:35},
   DDF:{name:'Érzelmek leírásának nehézsége',short:'DDF',en:'Difficulty Describing Feelings',max:25},

@@ -115,9 +115,9 @@ A sávhatárok az oldal saját döntései; kutatási vagy klinikai küszöbre ne
 
 **Alacsony (3 alatt).** A játékosság, a titkos terület és a szabad mozgás most alig jellemzi a kapcsolatodat. Oka lehet az átláthatóság igénye, de a titkoktól való félelem is.
 
-**Közepes (3–4).** Néhány tétel igaz rád, néhány nem.
+**Közepes (3 vagy több, de 4 alatt).** Néhány tétel igaz rád, néhány nem.
 
-**Magas (4 fölött).** Lehet, hogy a kapcsolat kevéssé köt le, vagy sok olyan terület van, amelyet nem osztasz meg. Ez nem erkölcsi ítélet. Érdemes végiggondolni, mit gondol erről a társad, és mennyire közös ez az elképzelés.
+**Magas (4 vagy több).** Lehet, hogy a kapcsolat kevéssé köt le, vagy sok olyan terület van, amelyet nem osztasz meg. Ez nem erkölcsi ítélet. Érdemes végiggondolni, mit gondol erről a társad, és mennyire közös ez az elképzelés.
 
 Egyik sáv sem „rossz”, és egyik sem „jó”.
 

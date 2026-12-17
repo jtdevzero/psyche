@@ -4,7 +4,6 @@ import {makeTest,H} from '../engine.mjs'
 
 
 const SCALE5=[{v:1,l:'egyáltalán nem'},{v:2,l:'inkább nem'},{v:3,l:'részben'},{v:4,l:'inkább igen'},{v:5,l:'teljesen'}];
-const band5=m=>m>=4?'erős':m>=3?'mérsékelt':m>=2?'alacsony':'nagyon alacsony';
 
 /* ═══════════ 1. LOVE ATTITUDES SCALE — SHORT FORM ═══════════ */
 (function(){

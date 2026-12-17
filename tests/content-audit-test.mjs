@@ -31,6 +31,10 @@ const esc=x=>x.replace(/\./g,'\\.')
 assert.ok(gate.errors.some(e=>new RegExp(esc(cTier.slug)+'.*minimuma alatt').test(e)),gate.errors.join('|'))
 if(top.sharedPct>=10)assert.ok(gate.errors.some(e=>new RegExp(esc(top.slug)+'.*közös szöveg').test(e)),gate.errors.join('|'))
 // hibás tiers.json
+// 10.77 · leltár-szempontok: minden sávábra helyi/tájékozódó jelölést visel (nincs hivatalosnak látszó, jelöletlen határ); ábrák és fordítás-fedés számolva
+assert.deepEqual(out.filter(o=>o.bandLabelled===false).map(o=>o.slug),[],'jelöletlen sávábra')
+assert.ok(out.every(o=>o.figures&&Array.isArray(o.figures.types)&&o.translated))
+assert.equal(chapterParts('---\nid: x\ntitle: T\ninstrument: x\ntier: C\nstatus: vázlat\nreview: nincs\nsources: []\nupdated: 2026-12-14\n---\n## Mikor érdemes segítséget kérni?\n\nszöveg\n','x.md').helpSection,true)
 const broken=structuredClone(tiers);delete broken['bf.O'];broken['xx.yy']={tier:'A',status:'bevezető',review:'nincs'};broken['bf.C'].tier='Z'
 const bad=await audit({tiers:broken})
 assert.ok(bad.errors.some(e=>/hiányzó skála bf\.O/.test(e)));assert.ok(bad.errors.some(e=>/ismeretlen skála xx\.yy/.test(e)));assert.ok(bad.errors.some(e=>/érvénytelen szint bf\.C/.test(e)))
