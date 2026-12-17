@@ -9,7 +9,7 @@ title: Uncontrolled eating
 
 [modell] The nine statements of the uncontrolled eating scale ask two things at once: how much the sight, smell and company of food affect you, and how much you feel that control slips out of your hands while eating. The total is between 9 and 36, and you see it converted to 0–100 in the interface. A higher number: eating is more often driven by a cue or by hunger than by intention.
 
-[magyarázat] The scale passes no verdict on your appetite. It simply shows how much you let yourself be carried along when food is close, and this depends on many things: tiredness, tension, rules, habit.
+[magyarázat] The scale passes no verdict on your appetite. It shows how much you are carried along when food is close, and this depends on many things: tiredness, tension, rules, habit.
 
 [kérdés] In which situation do you feel most strongly that you are no longer the one directing your eating?
 
@@ -21,19 +21,19 @@ In the original Stunkard–Messick questionnaire, "disinhibition" and "hunger" w
 
 The scale does not measure the amount taken in, and does not establish that your eating is "too much". It does not distinguish ordinary large appetite from compulsive eating, and cannot indicate or rule out an eating disorder. The items do not probe the reason for eating either: they ask only how far you experience yourself as being in charge.
 
-We drew the bands ourselves; they do not mean clinical values.
+We drew the bands ourselves; they do not represent a clinical value. The three scales of the TFEQ-R18 (uncontrolled eating, emotional eating, cognitive restraint) measure different constructs, so their scores cannot be compared; the 0–100 conversion in the interface only helps reading within a scale and makes comparison between scales misleading.
 
 ## How it works {d}
 
 The pattern has two layers. The first is the quick, almost automatic response to food: a smell, an advertisement or a table of companions awakens appetite, even if you ate not long ago. The second is control: the ability to choose between the urge and the action. With a high score, the first is strong and the second weak or simply tired.
 
-[kutatás] Westenhoefer and colleagues (1994) carried out an ice cream experiment with 133 young women of normal weight. Those with a high "disinhibition" value ate more, regardless of their restraint; the full effect appeared only together when both values were high. According to the authors, the scale may rather measure a "proneness to eating problems".
+[kutatás] Westenhoefer and colleagues (1994) carried out an ice cream experiment with 133 young women of normal weight. Overeating after a preload (a milkshake) appeared only in those whose restraint and "disinhibition" values were both high. Those with high disinhibition, however, ate more regardless of their restraint. The authors therefore regarded the disinhibition scale as rather a measure of susceptibility to eating problems.
 
 [magyarázat] This is a single laboratory study with young women, but it shows well that loss of control is not a feature only of people who are strictly dieting.
 
-[kutatás] In the review by Giddens and colleagues (2023), which pooled seven brain imaging studies, under acute stress the activity of frontal areas involved in control decreased in people eating with loss of control.
+[kutatás] In the review by Giddens and colleagues (2023), which pooled seven brain imaging studies, under acute stress the activity of prefrontal areas involved in control and of the hippocampus decreased in people eating with loss of control.
 
-[magyarázat] The sample is small, the studies are mixed. It hints that tension and tiredness may directly weaken the brake; it is not a question of moral weakness.
+[magyarázat] The sample is small, the studies are mixed. It hints that tension may weaken the brake; it is not a question of moral weakness.
 
 ## Where it may come from {d}
 
@@ -47,17 +47,19 @@ The causes cannot be read from the number. What follows are four plausible expla
 
 [magyarázat] The fourth is the muddling of bodily signals: if you have not listened to hunger and fullness for a long time, it is harder to catch when it is enough.
 
-[kutatás] In a general French sample (529 adults), the reported energy intake in men rose with stronger uncontrolled eating, and the consumption of dietary fat was also tied to it (de Lauzon and colleagues, 2004).
+[kutatás] In a general French sample (529 adults), the reported energy intake in men rose with stronger uncontrolled eating, and in adults the consumption of dietary fat was also tied to it (de Lauzon and colleagues, 2004).
 
 [magyarázat] This is cross-sectional, self-reported data; it does not show what causes what.
 
 ## Unmet needs and inner conflict
 
-Behind loss of control there is often the need for rest, joy and arrival. Eating is the moment when you finally "don't have to be good".
+Behind loss of control there is often the need for rest, joy and arrival.
+
+[modell] For many people eating is the moment when they finally "don't have to be good".
 
 The inner conflict plays out between "I'm enjoying this now" and "I shouldn't have". Both voices are present at once, and the second often dampens the first already while eating.
 
-Another tension is the distance between your need and the expectation: someone who always keeps measure at work, in the family, in commitments, finds in food the one area where they can let themselves go.
+Another tension is the distance between your need and the expectation: someone who always keeps measure at work, in the family, in commitments, may find in food the one area where they can let themselves go.
 
 ## Typical automatic thoughts
 
@@ -68,7 +70,7 @@ Another tension is the distance between your need and the expectation: someone w
 - "I'm always hungry, something is wrong with me."
 - "If it's there, I have to eat it."
 
-The thoughts are not lies: the urge is real. The problem is with sentences of the "I ruined it" and "always" kind, because these make the next bite easier too.
+The urge is real; sentences of the "I ruined it" and "always" kind, however, may make the next bite easier too.
 
 ## Triggering situations and maintaining cycles
 
@@ -90,11 +92,11 @@ Typical situations: a restaurant or buffet, a festive table, watching a film, an
 
 **Friendship.** Eating together gives a social rhythm; the company "weighs in" on your eating.
 
-**Health.** Medications, hormonal change, sleep loss or pain can also change appetite; then it is worth talking to a doctor.
+**Health.** Medications (for example some antidepressants or steroids), hormonal change, sleep loss or pain can also change appetite. Talk to a doctor then, but do not stop a medication on your own.
 
 ## Strengths and blind spots
 
-*Strengths of a high score.* You enjoy food, you are sensitive to flavours and to the joy of eating together.
+*Strengths of a high score.* The scale does not measure strengths. Eating may be an important joy for you; only you can judge that.
 
 *Blind spots of a high score.* Shame and the "I've ruined it anyway" thought can reinforce the cycle; bodily signals may recede into the background.
 
@@ -108,7 +110,7 @@ Typical situations: a restaurant or buffet, a festive table, watching a film, an
 
 **Uncontrolled eating and emotional eating.** Emotional eating responds to a feeling (tfeq.EE), uncontrolled eating to a cue and to control.
 
-**Uncontrolled eating and restraint.** Timko and Perone (2006), in 433 women, saw that susceptibility to eating was not related to the intention to diet; the two patterns should be examined separately (tfeq.CR).
+**Uncontrolled eating and restraint.** Timko and Perone (2006), in 433 women, saw that susceptibility to overeating was not related to whether someone called themselves a dieter to lose or to maintain weight; restraint is a separate question (tfeq.CR).
 
 **Uncontrolled eating and eating disorder.** This scale does not screen. For binge-like or secret episodes, or ones with tormenting guilt, a professional can help with clarification.
 
@@ -120,7 +122,7 @@ In the interface a number between 0 and 100 appears. We divided it into three eq
 
 **Middle third.** In some situations (holiday, tiredness, company) the cue is stronger than the intention. Look at when.
 
-**Upper third.** You often feel that food is bigger than you. This does not make you weak, and it is not a diagnosis; if it has been weighing on you for a long time, tell someone.
+**Upper third.** The stimulus is often stronger than your intention. This does not make you weak, and it is not a diagnosis; if it has been weighing on you for a long time, tell someone.
 
 The bands are descriptive.
 
@@ -160,7 +162,7 @@ Notice: the need is legitimate, only the channel was narrow.
 
 ### Zoli, 56, retired
 
-Zoli eats together with his wife a lot. If she eats, he begins too, and has trouble stopping.
+Zoli eats together with his wife a lot. If his wife eats, he begins too, and has trouble stopping.
 
 [példa] The social cue (the other person eating) is stronger than his own hunger.
 
@@ -200,7 +202,7 @@ When you feel that control has been lost, note down: where you were, with whom, 
 
 *Aim:* a pause between the urge and the next bite. *Time:* three weeks.
 
-During a meal, put down your cutlery once, and ask yourself: how does it taste to me now? Then decide.
+During a meal, put down your cutlery once, and ask yourself: how does the taste feel now? Then decide.
 
 *Take care:* the point is not stopping, but attention.
 
@@ -218,11 +220,11 @@ For a familiar situation (dinner, a series), choose a frame in advance, for exam
 
 If you feel you have "ruined it", say this: "that happened, the next meal is new".
 
-*Take care:* if the sentence is empty, write down what happened and what would have helped.
+*Take care:* if the sentence is empty, write down what happened and what would have helped. If the exercise strengthens thoughts reminiscent of punishment, vomiting or laxatives, stop, and ask for help.
 
 ## When is it worth asking for help?
 
-Occasional letting go is usual. See a family doctor or a psychologist if you eat in binge-like bursts, in secret, or to the point of physical discomfort, if self-torment, vomiting or harsh punishment follow, if thoughts of eating rule your day, or if this has been going on for months. According to the review by Chang and colleagues (2026), many people find eating problems hard to recognise in themselves, and raising them earlier can help. If the inner pressure becomes unbearable, you can talk to someone on the 116-123 (Hungary) helpline, and in immediate danger to life 112 is what to do. If you are outside Hungary, call your local emergency number (112 in the EU).
+Occasional letting go is usual. See a family doctor or a psychologist if you eat in binge-like bursts, in secret, or to the point of physical discomfort, if self-torment, vomiting or harsh punishment follow, if thoughts of eating rule your day, or if this has been going on for months. With binge eating or bulimia, "compensating" by vomiting, laxatives, medication or fasting is also a sign. In Hungary the family doctor is the first step, and from there you can turn to a psychiatrist or psychologist. According to the review by Chang and colleagues (2026) of 14 qualitative studies from the UK, difficulty recognising an eating disorder in oneself and lack of knowledge of services are barriers, while education and a supportive community help. If the inner pressure becomes unbearable, you can talk to someone on the 116-123 (Hungary) helpline, and in immediate danger to life 112 is what to do. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## References and limits {d}
 

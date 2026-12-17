@@ -11,13 +11,13 @@ title: Selbstfreundlichkeit (SCS-SF)
 
 [magyarázat] Bei einem hohen Wert erreicht die Wärme oft auch dich, bei einem niedrigen selten. Als Charakterbild taugt keines von beiden: Es sind zwei Momentaufnahmen davon, in welchem Ton du mit dir sprichst, wenn es schwer ist.
 
-[kérdés] In welchem Ton würdest du dasselbe deinem besten Freund sagen, und was passiert in dir, wenn du denselben Satz zu dir selbst sagst?
+[modell] Freundlichkeit meint hier den Ton in schwierigen Momenten: ob du dich nach deinem Fehler oder Schmerz mit Verständnis oder kühl dir selbst zuwendest. Die zwei Aussagen geben nur ein grobes Bild, nutze sie deshalb als Gesprächsanstoß.
 
-Freundlichkeit meint hier den Ton in den schweren Momenten: ob du dich nach deinem Fehler oder deinem Schmerz eher verständnisvoll oder kalt dir selbst zuwendest. Die zwei Aussagen geben nur ein grobes Bild, nutze es deshalb als Gesprächsanlass.
+[kérdés] In welchem Ton würdest du dasselbe deinem besten Freund sagen, und was passiert in dir, wenn du denselben Satz zu dir selbst sagst?
 
 ## Was die Skala misst und was nicht {d}
 
-Die zwölf Aussagen der SCS-SF gliedern sich in sechs Subskalen, zu jeder gehören zwei Aussagen. Die zwei Aussagen zur Selbstfreundlichkeit lassen sich nach der hier verwendeten ungarischen Übersetzung so wiedergeben: Du bist geduldig und verständnisvoll mit den Teilen deiner Persönlichkeit, die du nicht magst; und in einer sehr schweren Zeit gibst du dir die Zuwendung, die du brauchst. Beide bewertest du von 1 („fast nie“) bis 5 („fast immer“) danach, wie sehr sie auf dich zutreffen. Das Ergebnis ist der Mittelwert der beiden Zahlen: Die Summe liegt zwischen 2 und 10, der Mittelwert geht in halben Punkten voran.
+Die zwölf Aussagen der SCS-SF gliedern sich in sechs Subskalen, zu jeder gehören zwei Aussagen: Selbstfreundlichkeit (SK), Selbstverurteilung (SJ), allgemein Menschliches (CH), Isolation (IS), Achtsamkeit (MI) und Überidentifikation (OI). Die zwei Aussagen zur Selbstfreundlichkeit lauten in der hier verwendeten ungarischen Übersetzung: „Ich bemühe mich, verständnisvoll und geduldig mit den Seiten meiner Persönlichkeit zu sein, die ich nicht mag“ und „Wenn ich eine sehr schwere Zeit durchmache, gebe ich mir die Fürsorge und Zärtlichkeit, die ich brauche.“ Beide bewertest du von 1 („fast nie“) bis 5 („fast immer“) danach, wie sehr sie auf dich zutreffen. Das Ergebnis ist der Mittelwert der beiden Zahlen: Die Summe liegt zwischen 2 und 10, der Mittelwert geht in halben Punkten voran.
 
 Die beiden Aussagen fragen nicht dasselbe. Die erste handelt von deinen Eigenschaften, von ruhigem Annehmen ohne Zurechtbessern. Die zweite von einer Handlung, wenn es schwer ist: Du gibst dir Zuwendung. Deshalb können Menschen mit demselben Mittelwert verschieden sein: Die 3,0 kann aus zwei Dreien kommen, aber auch aus einer Fünf und einer Eins.
 
@@ -27,11 +27,11 @@ Was das Ergebnis nicht zeigt: Es misst nicht, wie freundlich du zu anderen bist,
 
 ## Wie es funktioniert {d}
 
-Der Kreislauf beginnt im Moment des Fehlers. Etwas gelingt nicht oder tut weh, und deine Aufmerksamkeit setzt sich sofort in Bewegung. Ist die innere Stimme geduldig, wird die Situation tatsächlich kleiner: Du siehst, was passiert ist, und du siehst auch, dass es noch nicht um dich als Ganzes geht. Ist die Stimme hart, wächst der Fehler sofort zu einem Urteil.
+[modell] Der Kreislauf beginnt im Moment des Fehlers. Etwas gelingt nicht oder tut weh, und deine Aufmerksamkeit setzt sich sofort in Bewegung. Ist die innere Stimme geduldig, wird die Situation tatsächlich kleiner: Du siehst, was passiert ist, und du siehst auch, dass es noch nicht um dich als Ganzes geht. Ist die Stimme hart, wächst der Fehler sofort zu einem Urteil.
 
-Die körperliche Seite lässt sich schnell wahrnehmen. Bei der harten Stimme ziehen sich die Schultern hoch, die Brust wird eng, der Magen zuckt. Bei einer sanften Stimme verlangsamt sich oft der Atem, und es öffnet sich die Lücke, in der man abwägen kann. In dieser Lücke entscheidet sich, was du tust: Du rufst den Auftraggeber an und entschuldigst dich, oder du ziehst den Rollladen herunter und schaust drei Tage lang nicht in den Briefkasten.
+[modell] Die körperliche Seite lässt sich vielleicht schnell wahrnehmen. Bei der harten Stimme können sich die Schultern hochziehen, die Brust eng werden, der Magen zucken. Bei einer sanften Stimme verlangsamt sich oft der Atem, und es kann sich die Lücke öffnen, in der man abwägen kann. Das ist individuelle Erfahrung und ein Modell, keine gemessenen Daten. In dieser Lücke entscheidet sich, was du tust: Du rufst den Auftraggeber an und entschuldigst dich, oder du ziehst den Rollladen herunter und schaust drei Tage lang nicht in den Briefkasten.
 
-Auch die Folgen sind verschieden. Aus fünf Untersuchungen von Leary und Kollegen (2007) ging hervor, dass selbstmitfühlende Menschen nach unangenehmen Ereignissen weniger auseinanderfielen; in einem Experiment, das eine selbstmitfühlende Sichtweise hervorrief, erkannten die Teilnehmenden ihren eigenen Anteil an dem Geschehenen an, ohne von negativen Gefühlen überflutet zu werden. In einer anderen Untersuchung unterschätzten Menschen mit geringem Selbstmitgefühl ihre eigene, auf Video gesehene Leistung im Vergleich zu außenstehenden Beobachtern.
+[kutatás] Auch die Folgen sind verschieden. Aus fünf Untersuchungen von Leary und Kollegen (2007) ging hervor, dass selbstmitfühlende Menschen nach unangenehmen Ereignissen weniger auseinanderfielen; in einem Experiment, das eine selbstmitfühlende Sichtweise hervorrief, erkannten die Teilnehmenden ihren eigenen Anteil an dem Geschehenen an, ohne von negativen Gefühlen überflutet zu werden. In einer anderen Untersuchung unterschätzten Menschen mit geringem Selbstmitgefühl ihre eigene, auf Video gesehene Leistung im Vergleich zu außenstehenden Beobachtern.
 
 [kutatás] Breines und Chen (2012) untersuchten in vier Experimenten, was geschieht, wenn jemand nach einem Fehler eine selbstmitfühlende Perspektive erhält. In der Selbstmitgefühl-Gruppe zeigten die Teilnehmenden eine größere Bereitschaft, ihre Schwäche zu verbessern, lernten vor einem schweren Test nach dem ersten Misserfolg länger und hatten nach einem moralischen Vergehen eine stärkere Absicht zur Wiedergutmachung. Die Kontrolle war eine Bedingung, die den Selbstwert stärkte, und es gab auch solche ohne Intervention oder nur mit positiver Ablenkung.
 
@@ -43,13 +43,13 @@ Keine der zwölf Aussagen fragt nach der Vergangenheit, deshalb lässt sich dara
 
 [modell] Ein Strang ist die gehörte Stimme. Ein Kind macht sich oft zu eigen, wie mit ihm gesprochen wurde, wenn es einen Fehler gemacht hat: „Macht nichts, versuch es noch mal“ oder „Na, das hat nicht geklappt“. Ein Teil der inneren Sätze kann im Erwachsenenalter im selben Rhythmus ertönen. Nicht nur die Stimme der Eltern kann so haften bleiben, sondern auch die von Lehrkräften, Trainern, Mitschülern.
 
-[magyarázat] Der zweite Weg ist die auf Leistung beruhende Anerkennung. Wenn Aufmerksamkeit und Lob vor allem kamen, wenn etwas gut gelungen war, kann sich leicht der Eindruck bilden, dass Zuwendung ein Lohn für Leistung ist. In dieser Lage kann es fremd wirken, in einem schmerzhaften Moment Zärtlichkeit zu bekommen.
+[magyarázat] Der zweite Weg ist die auf Leistung beruhende Anerkennung. Wenn Aufmerksamkeit und Lob vor allem kamen, wenn etwas gut gelungen war, kann sich der Eindruck bilden, dass Zuwendung ein Lohn für Leistung ist. In dieser Lage kann es fremd wirken, in einem schmerzhaften Moment Zärtlichkeit zu bekommen.
 
 [magyarázat] Der dritte Faktor ist das Temperament: Bei jemandem, der empfindlicher auf Kritik reagiert, schlägt die innere Strenge härter ein, und er oder sie kann lernen, sich davor oder dahinter zu verstecken. Es handelt sich um eine Neigung, nicht um Schicksal; in einem schützenden Umfeld kann dieselbe Empfindlichkeit auch empfänglicher für Wärme und für feine Selbsterkenntnis machen.
 
 [magyarázat] Der vierte Strang ist spätere Erfahrung. Eine unterstützende Freundschaft, ein geduldiger Mentor, eine gute therapeutische Beziehung oder die Geburt eines Kindes können zeigen, wie Zuwendung ist. Es wirkt auch umgekehrt: Ein unbarmherziger Arbeitsplatz oder eine solche Beziehung kann die innere Stimme härter einstellen.
 
-[kutatás] Selbstfreundlichkeit lässt sich auch lernen. Neff und Germer (2013) testeten das achtwöchige Mindful-Self-Compassion-Programm in einer Pilotstudie und einer randomisierten Wartelisten-Studie (die zweite mit 52 Teilnehmenden): Die Teilnehmenden des Programms berichteten über einen größeren Zuwachs an Selbstmitgefühl als die auf der Warteliste, und dieser blieb nach sechs Monaten und nach einem Jahr erhalten. In der Zusammenfassung von 21 RCTs von Kirby und Kollegen (2017) zeigten mitgefühlsbasierte Interventionen einen mittleren Effekt auf das Selbstmitgefühl (d = 0,70, 13 Studien). Auf der Grundlage von 19 RCTs und 1350 Teilnehmenden fanden Wakelin und Kollegen (2022) eine mittlere Verringerung der Selbstkritik von g = 0,51, bei längeren Programmen eine größere.
+[kutatás] Selbstfreundlichkeit lässt sich auch lernen. Neff und Germer (2013) testeten das achtwöchige Mindful-Self-Compassion-Programm in einer Pilotstudie und einer randomisierten Wartelisten-Studie (die zweite mit 52 Teilnehmenden): Die Teilnehmenden des Programms berichteten über einen größeren Zuwachs an Selbstmitgefühl als die auf der Warteliste, und dieser blieb nach sechs Monaten und nach einem Jahr erhalten. In der Zusammenfassung von 21 RCTs von Kirby und Kollegen (2017) zeigten mitgefühlsbasierte Interventionen einen Effekt zwischen mittel und groß auf das Selbstmitgefühl (d = 0,70, 13 Studien). Auf der Grundlage von 19 RCTs und 1350 Teilnehmenden fanden Wakelin und Kollegen (2022) eine mittlere Verringerung der Selbstkritik von g = 0,51, bei längeren Programmen eine größere.
 
 [magyarázat] Die Stichproben sind klein, die meisten bestanden aus Freiwilligen, die sich gemeldet hatten, und das Ergebnis wurde durch Selbstauskunft gemessen, ähnlich der SCS-SF.
 
@@ -101,11 +101,11 @@ In allen dreien wiederholt sich dasselbe Muster: Der schwere Moment bekommt eine
 
 [kutatás] Zessin und Kollegen (2015) erhielten bei der Zusammenfassung von 79 Stichproben r = 0,47 zwischen Selbstmitgefühl und Wohlbefinden, MacBeth und Gumley (2012) an 20 Stichproben r = −0,54 mit seelischen Symptomen; beide untersuchten das gesamte Selbstmitgefühl, nicht die Selbstfreundlichkeit gesondert.
 
-*Stärken eines hohen Werts.* Nach Fehlern kommst du schneller wieder auf die Beine, bittest leichter um Hilfe und nimmst sie an, und für Veränderungen musst du dein eigenes Urteil nicht fürchten. Die Erfahrung, dass du dich an einem schweren Tag gut versorgen kannst, kann auch in Beziehungen Ruhe bringen.
+*Stärken eines hohen Werts.* Vielleicht kommst du nach Fehlern schneller wieder auf die Beine und bittest leichter um Hilfe oder nimmst sie an. Zwei Aussagen belegen das nicht; wenn es so ist, kann es auch in Beziehungen Ruhe bringen, wenn du dich an einem schweren Tag gut versorgst.
 
 *Blinde Flecken eines hohen Werts.* Die zwei Aussagen sind Selbstauskunft, deshalb kann hinter einem hohen Wert auch ein erwünschtes Selbstbild stehen. Freundlichkeit dient manchmal dazu, der unangenehmen Wahrheit auszuweichen: Wenn du über Verantwortung doch nicht sprechen kannst, umgeht die Zärtlichkeit die Wiedergutmachung. Im Experiment von Leary und Kollegen (2007) erkannten die Teilnehmenden bei der selbstmitfühlenden Sichtweise ihre Rolle an, die beiden schließen einander also nicht aus, sie verlangen nur gesonderte Aufmerksamkeit.
 
-*Stärken eines niedrigen Werts.* Du hast einen hohen Maßstab, bist empfindlich für Qualität und Folgen. In vielen Fällen ist Härte der Schatten der Gewissenhaftigkeit, und das lohnt sich zu bewahren.
+*Stärken eines niedrigen Werts.* Vielleicht hast du einen hohen Maßstab und bist empfindlich für Qualität. Das geht aus der Skala nicht hervor: Ein niedriger Wert und ein hoher Maßstab sind nicht dasselbe. Wenn es bei dir so ist, lohnt es sich, den Maßstab zu behalten; über den Ton lässt sich nachdenken.
 
 *Blinde Flecken eines niedrigen Werts.* Der Maßstab ersetzt oft die Freundlichkeit, nimmt aber nicht ihren Platz ein: Es gibt keine Zuflucht, wenn der Maßstab nicht erfüllt wird. Bei einem niedrigen Wert kommt es auch vor, dass jemand die eigene Härte genau sieht und auf diese Erkenntnis ein weiteres Urteil folgt.
 
@@ -125,7 +125,7 @@ In allen dreien wiederholt sich dasselbe Muster: Der schwere Moment bekommt eine
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Zur Deutung verwenden wir den Mittelwert der beiden Antworten. Der Mittelwert zweier Zahlen kann nur die Werte 1; 1,5; 2; … 5 annehmen. Die Grenzen der drei Bereiche (unter 2,5, zwischen 2,5 und 3,5, darüber) haben wir aus der üblichen Einteilung des gesamten Fragebogens übernommen, als lokale Vereinbarung. Ungarische Daten stützen sie nicht, und bei zwei Aussagen ist sie besonders grob.
+Zur Deutung verwenden wir den Mittelwert der beiden Antworten. Der Mittelwert zweier Zahlen kann nur die Werte 1; 1,5; 2; … 5 annehmen. Die Grenzen der drei Bereiche (unter 2,5, zwischen 2,5 und 3,5, darüber) haben wir als eigene, einfache Einteilung gezogen: Eine veröffentlichte Dreiteilung für die SCS-SF ist uns nicht bekannt. Ungarische Daten stützen sie nicht, und bei zwei Aussagen ist sie besonders grob.
 
 **Niedrig (Summe 2–4, Mittelwert höchstens 2).** In schweren Minuten meldet sich in dir selten Geduld oder Zuwendung. Das beschreibt deine jetzige Gewohnheit, keinen Mangel an Charakter. Wenn dir auch nur eine einzige Situation einfällt, in der es doch funktioniert hat, lohnt es sich, dort anzusetzen.
 
@@ -152,9 +152,7 @@ Nach einer Fehleranalyse fragt ihn sein Mentor:
 > „Und dir selbst?“
 > „Wie man so etwas übersehen kann.“
 
-Gergő kaut tagelang auf dem Unterschied herum. Zwei Wochen später schreibt er neben die Fehlertickets auch, was er gelernt hat und was er anders machen würde, statt eines Vorwurfs. Die Fehleranalysen werden schneller, und das Team beginnt, seine eigenen Verzögerungen früher zu melden.
-
-Gergő hat den Maßstab behalten und nur den Ton ausgetauscht, und dadurch wurden auch die Fehlermeldungen schneller.
+Gergő kaut tagelang auf dem Unterschied herum. Zwei Wochen später schreibt er neben die Fehlertickets auch, was er gelernt hat und was er anders machen würde, statt eines Vorwurfs. Die Fehleranalysen werden schneller, und das Team beginnt, seine eigenen Verzögerungen früher zu melden. Der Maßstab bleibt, nur der Ton ist ein anderer.
 
 [kérdés] Wem würdest du denselben Satz sagen, den du heute zu dir gesagt hast, und wie würde er für ihn oder sie klingen?
 
@@ -204,7 +202,7 @@ Das sind Vorschläge, keine verbindlichen Texte. Ändere sie so, dass sie auch i
 - Zu dir selbst, statt: „Ich habe kein Recht, müde zu sein.“ Versuche es so: „Heute war viel. So viel verdiene ich: zehn Minuten Stille.“
 - Zu deinem Partner oder deiner Partnerin, statt: „Kein Problem, ich regle das allein.“ Versuche es so: „Der heutige Tag hat mich erschöpft. Könntest du dich heute um das Abendessen kümmern?“
 - Zu einem Kollegen oder einer Kollegin, statt: „Entschuldigung, mein Fehler, ich bringe es gleich in Ordnung.“ Versuche es so: „Das habe ich übersehen, ich behebe es, und bis morgen sehe ich nach, wie man es verhindern kann.“
-- Zu einem Kind, wenn du aus der Fassung geraten bist, statt: „Entschuldige, du hast eine schlechte Mutter.“ Versuche es so: „Ich habe die Geduld verloren. Das ist meine Sache, nicht deine. Jetzt möchte ich neu anfangen.“
+- Zu einem Kind, wenn du aus der Fassung geraten bist, statt: „Entschuldige, ich war kein guter Elternteil.“ Versuche es so: „Ich habe die Geduld verloren. Das ist meine Sache, nicht deine. Jetzt möchte ich neu anfangen.“
 - Zu einem Freund oder einer Freundin: „Mir ist klar geworden, dass ich mit mir viel härter bin als mit dir. Würdest du mir helfen zu bemerken, wenn ich das tue?“
 
 ## Übungen
@@ -243,12 +241,20 @@ Sammle drei Sätze, die du zu dir zu sagen pflegst, wenn du einen Fehler machst.
 
 *Pass auf:* Wenn auch die zweite Fassung hart bleibt, erzwinge es nicht. Das ist häufig. Vielleicht schreibst du den „feinen“ Satz an einem anderen Tag.
 
+### 5. Selbstmitgefühl-Pause
+
+*Zeitbedarf:* drei Minuten, zwei Wochen lang einige Male pro Woche. *Wofür gut:* die drei Elemente von Neffs Modell zusammen auszuprobieren.
+
+Sag dir in einem schweren Moment: „Das tut jetzt weh“ (Achtsamkeit); „Andere waren auch schon in so einer Lage“ (allgemein Menschliches); lege dann die Hand auf die Brust und sprich einen freundlichen Satz: „Möge ich jetzt geduldig mit mir sein“ (Selbstfreundlichkeit).
+
+*Achte darauf:* Wenn die Sätze falsch wirken oder die Berührung unangenehm ist, lass die Geste weg und verwende nur die ersten zwei Sätze.
+
 ## Wann lohnt es sich, Hilfe zu suchen?
 
 Das Fehlen von Selbstfreundlichkeit ist bei den meisten Menschen keine Krankheit, sondern eine erlernte Gewohnheit. Wende dich aber an eine Fachperson, wenn die harte innere Stimme seit Wochen deine Arbeit, deinen Schlaf oder deine Beziehungen behindert; wenn du beim Gedanken an sanfte Worte erschrickst oder dir übel wird; oder wenn deine Stimmung dauerhaft gedrückt ist. Als erster Schritt eignen sich Psychologin oder Psychologe, Psychotherapeutin oder Psychotherapeut und Hausärztin oder Hausarzt. Wenn dir der Gedanke kommt, dir etwas anzutun, oder du nicht mehr leben willst, warte nicht, bis er vergeht: Der Telefondienst für seelische Erste Hilfe (Lelki Elsősegély) unter 116-123 (Ungarn) ist jederzeit erreichbar, und bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Die Abstracts von dreizehn Veröffentlichungen habe ich vollständig gelesen, bevor ich mich auf sie bezogen habe. Der Kurzfragebogen: Raes (2011), Neff (2019). Selbstmitgefühl und seelische Gesundheit: MacBeth und Gumley (2012), Zessin (2015), Muris und Petrocchi (2017), Muris und Otgaar (2023). Die Folgen einer sanften Haltung: Leary (2007), Breines und Chen (2012), Gilbert (2004). Entwickelbarkeit durch Übung: Neff und Germer (2013), Kirby (2017), Wakelin (2022); Überblick über das Modell: Neff (2023). Gruppenmittelwerte, großenteils aus Querschnitts- oder Labordaten von Studierenden und Freiwilligen.
+[kutatás] Der Kurzfragebogen: Raes (2011), Neff (2019). Selbstmitgefühl und seelische Gesundheit: MacBeth und Gumley (2012), Zessin (2015), Muris und Petrocchi (2017), Muris und Otgaar (2023). Die Folgen einer sanften Haltung: Leary (2007), Breines und Chen (2012), Gilbert (2004). Entwickelbarkeit durch Übung: Neff und Germer (2013), Kirby (2017), Wakelin (2022); Überblick über das Modell: Neff (2023). Gruppenmittelwerte, großenteils aus Querschnitts- oder Labordaten von Studierenden und Freiwilligen.
 
-Was kann dieses Kapitel nicht? Der ungarische Text der Aussagen ist eine lokale Übersetzung, eine offizielle ungarische Norm oder Validierung gibt es dazu nicht. Die Selbstfreundlichkeit besteht aus zwei Aussagen, deshalb verschiebt eine einzelne Antwort den Mittelwert um einen halben Punkt, und an einem schlechten Tag kannst du eine andere Zahl bekommen. Die Bereiche haben wir aus der üblichen Einteilung des Gesamtwerts geliehen, eine Schwelle aus der Fachliteratur steht nicht dahinter. Eine Fachpsychologin oder ein Fachpsychologe hat den Text nicht begutachtet. Die Zahl ist keine Diagnose und sagt nicht, was für ein Mensch du bist. Wenn die innere Stimme erschöpfend geworden ist, kann eine Fachperson helfen; wenn deine Welt enger wird, ist die Hilfelinie 116-123 (Ungarn) jederzeit erreichbar, bei unmittelbarer Gefahr die 112.
+Was kann dieses Kapitel nicht? Der ungarische Text der Aussagen ist eine lokale Übersetzung, eine offizielle ungarische Norm oder Validierung gibt es dazu nicht. Die Selbstfreundlichkeit besteht aus zwei Aussagen, deshalb verschiebt eine einzelne Antwort den Mittelwert um einen halben Punkt, und an einem schlechten Tag kannst du eine andere Zahl bekommen. Die Bereiche sind eine eigene, einfache Einteilung, eine Schwelle aus der Fachliteratur steht nicht dahinter. Eine Fachpsychologin oder ein Fachpsychologe hat den Text nicht begutachtet. Die Zahl ist keine Diagnose und sagt nicht, was für ein Mensch du bist. Wenn die innere Stimme erschöpfend geworden ist, kann eine Fachperson helfen; wenn deine Welt enger wird, ist die Hilfelinie 116-123 (Ungarn) jederzeit erreichbar, bei unmittelbarer Gefahr die 112.

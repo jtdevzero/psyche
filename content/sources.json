@@ -122,13 +122,24 @@
    "label": "Interpersonal supports for basic psychological needs",
    "type": "Metaanalízis",
    "ref": "38635183",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "body": {
    "label": "Mehling és mtsai · MAIA-2",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "30513087",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a MAIA-2 mintája: Science Museum London, N = 1090"
+   }
   },
   "traits": {
    "label": "Trajectories of Big Five Personality Traits",
@@ -3408,7 +3419,12 @@
    "label": "de Lauzon és mtsai · The Three-Factor Eating Questionnaire-R18 is able to distinguish among different eating patterns in a general population",
    "type": "Keresztmetszeti vizsgálat (529 felnőtt, 358 fiatal)",
    "ref": "15333731",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "malkkikeinanen2024": {
    "label": "Malkki-Keinänen és mtsai · Psychometric evaluation of three-factor eating questionnaire -R18 in aging Finnish men with increased risk for type 2 diabetes",
@@ -3432,19 +3448,35 @@
    "label": "Giddens és mtsai · The influence of stress on the neural underpinnings of disinhibited eating: a systematic review and future directions for research",
    "type": "Szisztematikus áttekintés (7 képalkotó vizsgálat)",
    "ref": "37310550",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a fejezet csak a stresszről szól, a fáradtságot az absztrakt nem említi"
+   }
   },
   "timko2006": {
    "label": "Timko és Perone · Rigid and flexible control of eating behavior and their relationship to dieting status",
    "type": "Keresztmetszeti vizsgálat (433 nő)",
    "ref": "17075235",
-   "year": 2006
+   "year": 2006,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "westenhoefer1994": {
    "label": "Westenhoefer és mtsai · Cognitive control of eating behaviour and the disinhibition effect",
    "type": "Laboratóriumi vizsgálat (133 nő)",
    "ref": "7826055",
-   "year": 1994
+   "year": 1994,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "arnow1995": {
    "label": "Arnow és mtsai · The Emotional Eating Scale: the development of a measure to assess coping with negative affect by eating",
@@ -3468,7 +3500,12 @@
    "label": "Chang és mtsai · Help-seeking and accessing treatment for eating disorders: a systematic review of qualitative studies with a focus on ethnic differences",
    "type": "Szisztematikus áttekintés (14 kvalitatív vizsgálat)",
    "ref": "43053096",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bancroft2003": {
    "label": "Bancroft és mtsai · Sexual risk-taking in gay men: the relevance of sexual arousability, mood, and sensation seeking",
@@ -3552,7 +3589,12 @@
    "label": "Józefacka és mtsai · Basic psychological needs satisfaction and frustration forming five profiles with associations to loneliness and relationship status",
    "type": "Empirikus vizsgálat",
    "ref": "42215697",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "pietrek2022": {
    "label": "Pietrek és mtsai · Basic psychological need satisfaction and frustration in major depressive disorder",
@@ -3654,7 +3696,13 @@
    "label": "Dunne és mtsai · Losing trust in body sensations: Interoceptive awareness and depression symptom severity among primary care patients",
    "type": "Keresztmetszeti vizsgálat (281 beteg)",
    "ref": "33601698",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "az önszabályozás összefüggése a többszörös összehasonlítás korrekciója után nem maradt szignifikáns"
+   }
   },
   "shah2016": {
    "label": "Shah és mtsai · Alexithymia, not autism, is associated with impaired interoception",
@@ -3906,7 +3954,12 @@
    "label": "McGrath · Scale- and item-level factor analyses of the VIA inventory of strengths",
    "type": "Pszichometriai vizsgálat (N = 458 998)",
    "ref": "22855509",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "mcgrath2023": {
    "label": "McGrath · A Summary of Construct Validity Evidence for Two Measures of Character Strengths",
@@ -3960,7 +4013,12 @@
    "label": "Ng és mtsai · The factor structure of the Values in Action Inventory of Strengths (VIA-IS): An item-level exploratory structural equation modeling (ESEM) bifactor analysis",
    "type": "Mérőeszköz-vizsgálat (447 573 fő)",
    "ref": "27736126",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "glueck2018": {
    "label": "Glück · Measuring Wisdom: Existing Approaches, Continuing Challenges, and New Developments",
@@ -4338,7 +4396,13 @@
    "label": "Bardi és Schwartz · Values and behavior: strength and structure of relations",
    "type": "Három empirikus vizsgálat",
    "ref": "15189583",
-   "year": 2003
+   "year": 2003,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a jóindulat csak csekély mértékben jelent meg a megfelelő viselkedésben"
+   }
   },
   "parksleduc2015": {
    "label": "Parks-Leduc és mtsai · Personality traits and personal values: a meta-analysis",
@@ -4818,7 +4882,13 @@
    "label": "Hayek és mtsai · Authoritative parenting stimulates academic achievement, also partly via self-efficacy and intention towards getting good grades",
    "type": "Követéses vizsgálat (345 serdülő, 6 hónap)",
    "ref": "35353817",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a „nem törődő” helyett az absztrakt „elhanyagoló” (neglectful) szülőket említi"
+   }
   },
   "fisher2015": {
    "label": "Fisher és mtsai · Four broad temperament dimensions: description, convergent validation correlations, and comparison with the Big Five",
@@ -4872,25 +4942,46 @@
    "label": "Boer és Fischer · How and when do personal values guide our attitudes and sociality? Explaining cross-cultural variability in attitude-value linkages",
    "type": "Metaanalízis (k = 91, N = 30 357, 31 ország)",
    "ref": "23339521",
-   "year": 2013
+   "year": 2013,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "nezlek2023": {
    "label": "Nezlek · The costs of ideological prosociality: Analyses of the European Social Survey from 2002 to 2018 find negative relationships between endorsing universalistic values and well-being and social capital",
    "type": "Keresztmetszeti elemzés (kilenc ESS-hullám)",
    "ref": "35860853",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "az univerzalizmus negatív összefüggése az életelégedettséggel és a boldogsággal"
+   }
   },
   "cieciuch2012": {
    "label": "Cieciuch és Schwartz · The number of distinct basic values and their structure assessed by PVQ-40",
    "type": "Mérőeszköz-vizsgálat (lengyel minta, N = 10 439)",
    "ref": "22329443",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bojanowska2021covid": {
    "label": "Bojanowska és mtsai · Changes in values and well-being amidst the COVID-19 pandemic in Poland",
    "type": "Követéses vizsgálat (N = 215)",
    "ref": "34525095",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bauer2012": {
    "label": "Bauer és mtsai · Cuing consumerism: situational materialism undermines personal and social well-being",
@@ -5382,19 +5473,35 @@
    "label": "Spitzer és mtsai · A brief measure for assessing generalized anxiety disorder: the GAD-7",
    "type": "Mérőeszköz-fejlesztés (2740 felnőtt, 15 alapellátó rendelő)",
    "ref": "16717171",
-   "year": 2006
+   "year": 2006,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kroenke2007": {
    "label": "Kroenke és mtsai · Anxiety disorders in primary care: prevalence, impairment, comorbidity, and detection",
    "type": "Kritériumstandard vizsgálat (965 beteg)",
    "ref": "17339617",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a 41% a szorongászavarral élőkre vonatkozik"
+   }
   },
   "akturk2025": {
    "label": "Aktürk és mtsai · Generalized Anxiety Disorder 7-item (GAD-7) and 2-item (GAD-2) scales for detecting anxiety disorders in adults",
    "type": "Cochrane-áttekintés (48 vizsgálat, 19 228 résztvevő)",
    "ref": "40130828",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hertenstein2019": {
    "label": "Hertenstein és mtsai · Insomnia as a predictor of mental disorders: A systematic review and meta-analysis",
@@ -5911,6 +6018,12 @@
    "type": "Az eredeti közlemény (RRS-10)",
    "ref": "https://doi.org/10.1023/A:1023910315561",
    "year": 2003
+  },
+  "chen2015": {
+   "label": "Chen és mtsai · Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+   "type": "Mérőeszköz-vizsgálat (négy kultúra)",
+   "ref": "https://doi.org/10.1007/s11031-014-9450-1",
+   "year": 2015
   }
  }
 }

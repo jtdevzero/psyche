@@ -22,9 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A hét tétel mindegyikére négy válasz adható: egyáltalán nem, néhány napon, a napok több mint felében, majdnem minden nap (0–3 pont). Az összpontszám 0–21. Az oldal a 0–4, 5–9, 10–14 és 15–21 sávokat használja, amelyeket Spitzer és munkatársai javasoltak a súlyosság olvasásához; ezek a határok az eredeti angol közleményből valók, a helyi magyar fordításra nem validáltak.
+A hét tétel: ideges, szorongó vagy feszült vagy; nem tudod abbahagyni vagy kordában tartani az aggódást; túl sokat aggódsz különféle dolgok miatt; nehezen lazulsz el; annyira nyugtalan vagy, hogy nehéz egy helyben ülnöd; könnyen bosszankodsz vagy ingerlékeny vagy; félsz, hogy valami szörnyű fog történni. Mindegyikre négy válasz adható: egyáltalán nem, néhány napon, a napok több mint felében, majdnem minden nap (0–3 pont). Az összpontszám 0–21. Az oldal a 0–4, 5–9, 10–14 és 15–21 sávokat használja, amelyeket Spitzer és munkatársai javasoltak a súlyosság olvasásához; ezek a határok az eredeti angol közleményből valók, a helyi magyar fordításra nem validáltak.
 
-Spitzer és munkatársai 2740 felnőtt kitöltését és 965 telefonos interjút használtak fel: a GAD-7 jó megbízhatóságot mutatott, és egy vágópontnál 89% érzékenységet és 82% fajlagosságot ért el. A Cochrane-áttekintés (48 vizsgálat, 19 228 fő) a 10-es határnál a generalizált szorongásra 0,64 érzékenységet és 0,91 fajlagosságot mutatott; bármely szorongászavarra az érzékenység 0,48 volt. Vagyis a skála egyes szorongásos állapotokat nem vesz észre, és hibás riasztás is előfordul.
+Spitzer és munkatársai 2740 alapellátási felnőtt beteg kitöltését és 965 telefonos interjút használtak fel: a GAD-7 jó megbízhatóságot mutatott, és egy vágópontnál 89% érzékenységet és 82% fajlagosságot ért el. A Cochrane-áttekintés (48 vizsgálat, 19 228 fő) a 10-es határnál a generalizált szorongásra 0,64 érzékenységet és 0,91 fajlagosságot mutatott; bármely szorongászavarra az érzékenység 0,48 volt. Vagyis a skála egyes szorongásos állapotokat nem vesz észre, és hibás riasztás is előfordul.
+
+A GAD-7 és a PHQ-9 (lehangoltság), illetve a GAD-2 (a GAD-7 első két tétele) nem ugyanazt méri: más konstruktumok, ezért a pontszámaik nem hasonlíthatók össze. A GAD-2 a GAD-7 rövidített szűrőváltozata, nem külön skála a hosszabb mellett.
 
 ## Hogyan működik {d}
 
@@ -32,13 +34,13 @@ Spitzer és munkatársai 2740 felnőtt kitöltését és 965 telefonos interjút
 
 [kutatás] Eysenck és munkatársai figyelmi kontroll elmélete szerint a szorongás a hatékony figyelemvezetést rontja; Hofmann és munkatársai az érzelemszabályozási nehézségek szerepét emelik ki a hangulati és szorongásos zavarokban.
 
-[magyarázat] Az aggódás sokszor „megoldás-kísérletnek” érződik, ezért marad meg: rövid időre azt az érzést adja, hogy tettél valamit. Közben tovább fenntartja a feszültséget.
+[modell] Az aggódás sokszor „megoldás-kísérletnek” érződik, ezért marad meg: rövid időre azt az érzést adhatja, hogy tettél valamit. Gyakran közben tovább fenntartja a feszültséget.
 
 ## Honnan alakulhat ki {d}
 
 Egyetlen pontszámból az eredet nem olvasható ki. Szóba jöhet a temperamentum, hosszabb stresszes időszak, kialvatlanság, koffein, testi betegség, gyógyszerhatás, élethelyzeti bizonytalanság, vagy az, hogy valaki korán megtanulta: éberen kell lennie.
 
-[kutatás] Kotov és munkatársai metaanalízise a nagy személyiségvonásokat kapcsolta össze a szorongásos, depressziós és szerhasználati zavarokkal. Kroenke és munkatársai alapellátási mintán (965 beteg) a vizsgáltak 19,5%-ánál találtak legalább egy szorongászavart, és 41%-uk nem kapott kezelést.
+[kutatás] Kotov és munkatársai metaanalízise a nagy személyiségvonásokat kapcsolta össze a szorongásos, depressziós és szerhasználati zavarokkal. Kroenke és munkatársai alapellátási mintán (965 beteg) a vizsgáltak 19,5%-ánál találtak legalább egy szorongászavart, és a szorongászavarral élők 41%-a nem kapott jelenleg kezelést.
 
 [magyarázat] Ezek csoportszintű adatok. A te szorongásod hátterében lehet a jelenlegi életszakasz, régi tapasztalat vagy mindkettő; a tünetek önmagukban egyiket sem bizonyítják.
 
@@ -54,7 +56,7 @@ A feszült aggódás alatt gyakran a biztonság, az előre látható világ és 
 - „Nem lehet ennyire nyugodtnak lenni, biztos van valami, amit nem látok.”
 - „Nem tudom abbahagyni a gondolkodást.”
 
-Az aggódás ellenőrzés-illúziót kelt: úgy érzed, hogy ha elég sokáig ismételgeted a rossz forgatókönyvet, megelőzöd. Közben fenntartja a tüneteket.
+[modell] Az aggódás gyakran ellenőrzés-illúziót kelt: úgy tűnik, hogy ha elég sokáig ismételgeted a rossz forgatókönyvet, megelőzöd. Közben úgy tűnik, fenntartja a tüneteket.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -72,11 +74,11 @@ A szorongás megugrik váratlan hír, új feladat, döntés, betegség, anyagi b
 
 **Test.** Izomfeszülés, gyomorpanasz, szapora szívverés, alvászavar.
 
-**Szokások.** Kávé, alkohol, nikotin ideiglenesen enyhíthet, hosszú távon ronthat.
+**Szokások.** Az alkohol és a nikotin ideiglenesen oldhat, a kávé pedig inkább fokozhatja a feszültséget; hosszú távon mindhárom ronthat.
 
 ## Erősségek és vakfoltok
 
-*Erősség.* A szorongó figyelem gyakran gondos, előrelátó, felelősségteljes. Ha nem mindent átível, a jó előkészület értékes.
+*Erősség.* A szorongó figyelem gyakran gondos, előrelátó, felelősségteljes. Ha nem akarsz mindent előre lefedni, a jó előkészület értékes.
 
 *Vakfolt.* A GAD-7 az aggódás gyakoriságát méri, a tartalmát nem. Nem látja a pánikrohamot, a társas szorongást, a kényszereket, a traumás emlékeket, és nem választja szét az aggódás okát. A szorongás és a lehangoltság gyakran együtt jár, és a kérdőív erről nem dönt.
 
@@ -84,7 +86,7 @@ A szorongás megugrik váratlan hír, új feladat, döntés, betegség, anyagi b
 
 **Szorongás és félelem.** A félelem jelen lévő veszélyre válaszol, a szorongás elképzeltre.
 
-**Szorongás és stressz.** A stressz kimenete a terhelés, a szorongás az előrejelzés. Mindkettő együtt is járhat.
+**Szorongás és stressz.** A stressz a jelenlegi terhelésre adott válasz, a szorongás a várt bajra való készülés. Mindkettő együtt is járhat.
 
 **Szorongás és lehangoltság.** A tünetek részben átfednek (alvás, koncentráció, fáradtság). Ha az örömtelenség vagy a reménytelenség áll előtérben, a kivizsgálás szakember dolga.
 
@@ -102,7 +104,7 @@ A sávhatárok (5, 10, 15) az eredeti publikációból valók, helyi fordításr
 
 **10–14: közepes.** A tünetek gyakoriak. A 10-es pont az, amelyet a szakirodalom leginkább használ szűrési határként; ez nem diagnózis, de érdemes háziorvossal vagy pszichológussal beszélni.
 
-**15–21: súlyos tünetgyakoriság.** A tünetek a napok nagy részében vannak jelen. Ez ugyancsak nem diagnózis, de szakember segítségét érdemes kérni, különösen ha az alvás, a munka vagy a kapcsolatok szenvednek. Ha pánik, tehetetlenség vagy kétségbeesett gondolatok jönnek, ne maradj egyedül.
+**15–21: súlyos tünetgyakoriság.** A tünetek a napok nagy részében vannak jelen. Ez ugyancsak nem diagnózis, de szakember segítségét érdemes kérni, különösen ha az alvás, a munka vagy a kapcsolatok szenvednek. Ha pánik, tehetetlenség vagy kétségbeesett gondolatok jönnek, ne maradj egyedül: hívhatod a 116-123-as Lelki Elsősegély Telefonszolgálatot, közvetlen veszélyben a 112-t.
 
 ## Esetek
 
@@ -113,11 +115,7 @@ Eszter, Károly és Lili kitalált alakok, a történetük csak példa.
 Eszter pontszáma 12. Évvégi zárás előtt nem alszik, a vállai felhúzva.
 
 > „Mikor kezdődött ez?”
-> „Két hónapja, amikor a vezetőm szólt, hogy átszervezés lesz.”
-> „És mit csinálsz, amikor jönnek a gondolatok?”
-> „Újra végigszámolom az egészet.”
-> „És utána?”
-> „Nem lesz jobb, csak fáradtabb.”
+> „Két hónapja, amikor a vezetőm szólt, hogy átszervezés lesz. Azóta újra végigszámolom az egészet, de nem lesz jobb, csak fáradtabb.”
 
 Eszter egy jegyzetfüzetbe írja az aggodalmait este, és másnap reggel válogatja, melyik valós.
 
@@ -132,7 +130,7 @@ Károly pontszáma 17, és a szív szorítását érzi. A háziorvosa EKG-t és 
 > „Nem szokott ilyen lenni. Csak mindig valami rossz történik, mintha tudnám.”
 > „A vizsgálat előtt nem lehet tudni, mi okozza, ezért nézzük a testi okokat is.”
 
-A vizsgálat negatív, ezután pszichológushoz megy.
+A vizsgálat negatív, ezután pszichológushoz megy. A szorítás akut mellkasi fájdalomnál vagy légszomjnál nem várhat: az ilyen tünet miatt azonnal orvosi ellátás kell, a 112 hívható.
 
 [példa] A szorongás testi tünetei miatt a testi kivizsgálás is fontos.
 
@@ -155,7 +153,7 @@ Lili beírja a naptárba a sétát, és két hét múlva egy barátjával megy.
 ## Kommunikációs példák
 
 - „Jól vagyok, csak fáradt” helyett: „Mostanában nagyon feszült vagyok, és nem tudom abbahagyni az aggódást.”
-- Önmagadnak ezt mondd a „Ne aggódj” helyett: „Most félek, és ez a félelem érthető.”
+- „Ne aggódj” helyett ezt mondd magadnak: „Most félek, és ez a félelem érthető.”
 - A kerülés helyett: „Megnézem, mi lenne a legkisebb lépés.”
 
 ## Gyakorlatok
@@ -180,7 +178,7 @@ Négy kis kísérlet a feszültség ellen, szakmai segítség nélkül is kipró
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a tünetek hetek óta fennállnak, az összeg 10 vagy több, vagy az alvásod, a munkád és a kapcsolataid romlanak, keresd fel a háziorvosodat vagy egy pszichológust. Ha a szorongás mellé reménytelenség, bántani akarás vagy halálvágy jön, vagy pánikroham ér, még ma kérj segítséget: a 116-123-as Lelki Elsősegély szám hívható, közvetlen veszélyben a 112.
+Mellkasi fájdalom, légszomj vagy ájulásközeli állapot esetén ne várj: azonnali orvosi ellátás kell, hívd a 112-t. Ha a tünetek hetek óta fennállnak, az összeg 10 vagy több, vagy az alvásod, a munkád és a kapcsolataid romlanak, keresd fel a háziorvosodat vagy egy pszichológust. Ha a szorongás mellé reménytelenség, bántani akarás vagy halálvágy jön, vagy pánikroham ér, még ma kérj segítséget: a 116-123-as Lelki Elsősegély szám hívható, közvetlen veszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 

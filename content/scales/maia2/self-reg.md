@@ -26,21 +26,23 @@ A négy tétel a megnyugvás különböző útjait nevezi meg: a belső nyugodt 
 
 Nem azt méri, hogy ténylegesen ezt teszed-e, hanem hogy szerinted mennyire jellemző rád. Nem mondja meg, mennyire hatékony, és nem különbözteti meg a testre figyelést más nyugtató módszerektől (séta, beszélgetés, zene). Két ember is lehet nyugodt egész más úton.
 
-A tételek helyi fordítások; a magyar változat vizsgálatáról nem tudok. A nyolc területet kimutató angol munka egy londyni múzeum látogatóin készült, és a Mehling-féle MAIA-2-re vonatkozik. A sávokat mi húztuk.
+A tételek helyi fordítások; a magyar változat vizsgálatáról nem tudok. A MAIA-2 nyolc területes szerkezetét megerősítő angol munka (Mehling és mtsai, 2018) a londoni Science Museum látogatóin készült (N = 1090). A sávokat mi húztuk.
+
+A MAIA-2 összesen 37 tételből áll, nyolc területre bontva. Ebből ez a fejezet csak az önszabályozás négy tételét (28–31.) tárgyalja; a többi hét terület külön fejezetben szerepel.
 
 Ez nem szorongás- vagy hangulatmérő, nem diagnosztikai eszköz. Alacsony átlag mellett is lehetsz jó szabályozó más úton, magas átlag mellett is lehetnek nehéz időszakaid. Ha a légzésre figyelés nálad inkább nyugtalanítónak érződik, a tétel „nem” lehet az igaz válasz.
 
 ## Hogyan működik {d}
 
-A mintázat egyszerű: a test jelez (szorít, gyorsul), te észreveszed, és olyan lépést teszel, amely a testtel dolgozik (lassabb kilégzés, lazítás, a talp érzékelése), majd a változást ellenőrzöd. Ha jól megy, a gondolat is lecsendesedik.
+A mintázat egyszerű: a test jelez (szorít, gyorsul), te észreveszed, és olyan lépést teszel, amely a testtel dolgozik (lassabb kilégzés, lazítás, a talp érzékelése), majd a változást ellenőrzöd. Ha jól megy, a gondolat is lecsendesedhet.
 
 [kutatás] Price és Hooven (2018) áttekintése szerint az érzelemszabályozás összefügg a belső testi jelzések érzékelésével, és a testi tudatosság képességeinek tanítása a szabályozást javíthatja. Az általuk ismertetett terápiás modell (MABT) a jelzések azonosítására, elérésére és értékelésére épül.
 
 [magyarázat] Ez gondolati keret, nem ígéret: hogy a te módszered működik-e, azt csak a kipróbálás mutatja meg.
 
-[kutatás] Egy 281 fős alapellátási mintán (Dunne és mtsai, 2021) a súlyosabb depressziót mutatók önszabályozási átlaga alacsonyabb volt (p < 0,05); a legszembetűnőbb eltérés viszont a testbizalomnál mutatkozott. Egyetlen időpontban mértek.
+[kutatás] Egy 281 fős alapellátási mintán (Dunne és mtsai, 2021) a közepes vagy súlyos depressziót mutatók önszabályozási átlaga alacsonyabb volt (p < 0,05); a legerősebb összefüggés viszont a testbizalomnál mutatkozott, és a p-értékek többszörös teszteléshez igazítása után csak az maradt szignifikáns. Egyetlen időpontban mértek.
 
-[magyarázat] Nem tudjuk, hogy a lehangoltság csökkentette-e az önszabályozást, vagy fordítva. A helyes olvasat: a test nyugtató használata és a hangulat valószínűleg összefügg, az irányt nem ismerjük.
+[magyarázat] Nem tudjuk, hogy a lehangoltság csökkentette-e az önszabályozást, vagy fordítva. A helyes olvasat: a test nyugtató használata és a hangulat összefügghet, az irányt nem ismerjük.
 
 ## Honnan alakulhat ki {d}
 
@@ -51,6 +53,8 @@ Azt, hogy a nyugtatás testi útja nálad miért jár könnyen vagy nehezen, a n
 [modell] A másik: ha valaki testi nyugtatást kapott, mint ölelés, ringatás, az később saját rutinná válhatott.
 
 [magyarázat] A harmadik: sport, jóga, éneklés vagy hangszer megtaníthatja, hogyan változik a légzés a feszültséggel. A negyedik: egy nehéz időszak megtanít kerülni a testet, mert minden érzet ijesztőnek tűnt; ez az önszabályozás ellen hat, de nem végleges.
+
+[modell] Ha a testre figyelés ijesztő vagy elborít (például nehéz élmény, disszociáció után), kezdj külső tárgyra figyeléssel: nézz körül, nevezz meg három dolgot a szobában, és csak utána közelíts a testedhez, lehetőleg szakember mellett. A testre figyelés nem kötelező út.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -66,7 +70,7 @@ Belső konfliktus: egy rész nyugalmat akar, egy másik fél, hogy ha lelassul, 
 - „Inkább gondolkodom, abból legalább van valami.”
 - „Biztos butaság ilyesmivel próbálkozni.”
 
-A gondolatok nem hibásak, de ha kizárják a kísérletet, megerősítik a hiedelmet.
+Ezek a gondolatok érthetők; csak annyit érdemes észrevenni, hogy ha kizárják a kísérletet, a hiedelem nem kerül próbára.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -90,13 +94,13 @@ A kiváltók: határidő, vita, vizsga, hosszú várakozás, éjszakai felriadá
 
 ## Erősségek és vakfoltok
 
-*Magas átlag erősségei:* gyorsabb helyreállás, nagyobb önbizalom a nehéz helyzetekben.
+*Magas átlag erősségei:* lehet, hogy gyorsabban helyreállsz, és nagyobb önbizalmad van a nehéz helyzetekben. Négy önbeszámolós tételből ez nem biztos.
 
 *Magas átlag vakfoltjai:* a testtel való nyugtatás kerüléssé válhat („csak lélegzem, nem foglalkozom a problémával”).
 
 *Alacsony átlag erősségei:* más módszereid lehetnek: beszélgetés, mozgás, írás.
 
-*Alacsony átlag vakfoltjai:* a feszültség tovább nőhet, mert nincs mivel megállítani.
+*Alacsony átlag vakfoltjai:* ha más eszközöd sincs, a feszültség tovább nőhet.
 
 ## Megkülönböztetés
 
@@ -110,11 +114,11 @@ A kiváltók: határidő, vita, vizsga, hosszú várakozás, éjszakai felriadá
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A négy tétel átlagát olvassuk 0 és 5 között. A 2,5 és 3,5 körüli vágópontok kényelmi felosztások az alkalmazásban; sem klinikai, sem hazai normaadat nem áll mögöttük.
+A négy tétel átlagát olvassuk 0 és 5 között. A vágópontok (alacsony: 2,5 alatt; közepes: 2,5–3,5; magas: 3,5 fölött) kényelmi felosztások az alkalmazásban; sem klinikai, sem hazai normaadat nem áll mögöttük.
 
-**Alacsony tartomány.** A testedhez ritkán nyúlsz megnyugvásért: lehet, hogy nem ismered ezt az utat, lehet, hogy mással csillapítod magad.
+**Alacsony tartomány (2,5 alatt).** A testedhez ritkán nyúlsz megnyugvásért: lehet, hogy nem ismered ezt az utat, lehet, hogy mással csillapítod magad.
 
-**Középső tartomány.** Van, hogy beválik, van, hogy nem. Érdemes lejegyezni, milyen napokon sikerül.
+**Középső tartomány (2,5–3,5).** Van, hogy beválik, van, hogy nem. Érdemes lejegyezni, milyen napokon sikerül.
 
 **Magas (3,5 fölött).** Támaszkodsz a testre. Figyelj arra, hogy ne kerüljön el a probléma tartalma.
 
@@ -148,9 +152,7 @@ Zsolt vizsgák előtt lemerevedik, és az éjszakák hosszúak.
 > „Ha lenne egy gombod, ami lecsendesít, mit tennél?”
 > „Elmennék futni.”
 
-[példa] Zsolt a futást tekintette szabályozásnak, a légzés követését futás közben kezdte.
-
-**Összegzés:** a testtel való nyugtatásnak sok formája van, és a saját utat meg kell találni.
+[példa] Zsolt a futást tekintette szabályozásnak, és futás közben kezdte követni a légzését: így a mozgásból a skála tételeihez illő gyakorlat lett.
 
 ## Kommunikációs példák
 
@@ -170,7 +172,7 @@ Ha a légzésre vagy a testre figyelés pánikot, szédülést vagy erős kellem
 
 Belégzés négy, kilégzés hat ütemre, ülve vagy állva.
 
-*Vigyázz:* ne erőltess; ha szédülsz, térj vissza a normál légzésre.
+*Vigyázz:* ne erőltess; ha szédülsz, térj vissza a normál légzésre. Légzőszervi vagy szívbetegségnél (például asztma, COPD) előbb egyeztess az orvosoddal.
 
 ### 2. Talp-pont
 
@@ -195,6 +197,8 @@ Keress a testedben egy kevésbé feszült részt (kéz, boka), és tartsd ott a 
 Jegyezd fel: mi volt a feszültség, mit tettél, mi változott 0–10 skálán.
 
 *Vigyázz:* ne pontozd az eredményt „jónak” vagy „rossznak”.
+
+Egy sor egy napra: *Mit észleltem?* (hol a test, mi változott) · *Feszültség előtte/utána* (0–10) · *Mit tettem?* A mintát csak te látod; a cél a tapasztalat, nem a teljesítmény.
 
 ## Mikor érdemes segítséget kérni?
 

@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A kontrollálatlan evés skála kilenc állítása két dolgot kérdez egyszerre: mennyire hat rád az étel látványa, illata és a társaság, és mennyire érzed úgy, hogy evés közben kicsúszik a kezedből az irányítás. Az összeg 9 és 36 között alakul, a felületen 0–100-ra váltva látod. Magasabb szám: az evést gyakrabban viszi az inger vagy az éhség, mint a szándék.
 
-[magyarázat] A skála nem mond ítéletet az étvágyadról. Egyszerűen megmutatja, mennyire hagyod magad sodortatni, ha az étel közel van, és ez sok mindentől függ: fáradtságtól, feszültségtől, szabályoktól, megszokástól.
+[magyarázat] A skála nem mond ítéletet az étvágyadról. Azt mutatja meg, mennyire sodor el az étel közelsége, és ez sok mindentől függ: fáradtságtól, feszültségtől, szabályoktól, megszokástól.
 
 [kérdés] Melyik helyzetben érzed legerősebbnek azt, hogy az evést már nem te irányítod?
 
@@ -28,19 +28,19 @@ Az eredeti Stunkard–Messick-féle kérdőívben a „gátlástalanság” és 
 
 A skála nem méri a bevitt mennyiséget, és nem állapítja meg, hogy az evésed „túl sok”. Nem különbözteti meg a szokásos nagy étvágyat a kényszerű evéstől, és nem tud étkezési zavart jelezni vagy kizárni. A tételek az evés okát sem firtatják: kizárólag azt kérdezik, mennyire éled meg úgy, hogy te irányítasz.
 
-A sávokat mi húztuk ki; klinikai értéket nem jelentenek.
+A sávokat mi húztuk meg; klinikai értéket nem jelentenek. A TFEQ-R18 három skálája (kontrollálatlan evés, érzelmi evés, kognitív visszafogás) más-más konstruktumot mér, ezért a pontszámaik nem hasonlíthatók össze; a felületi 0–100 átszámítás csak a skálán belüli olvasást segíti, a skálák közötti összevetést félrevezetővé teszi.
 
 ## Hogyan működik {d}
 
 A minta két rétegből áll. Az első az ételre adott gyors, szinte automatikus válasz: egy illat, egy reklám vagy egy asztaltársaság felkelti az étvágyat, még ha nemrég ettél is. A második a kontroll: az a képesség, hogy a késztetés és a cselekvés között tudsz választani. Magas pontnál az első erős, a második gyenge vagy éppen fáradt.
 
-[kutatás] Westenhoefer és mtsai (1994) 133 normál testsúlyú fiatal nővel végeztek jégkrémes kísérletet. Akiknek a „gátlástalanság” értéke magas volt, többet ettek, függetlenül a visszafogásuktól; a teljes hatás csak együtt jelentkezett, ha mindkét érték magas volt. A szerzők szerint a skála inkább az „evési problémákra való hajlamot” mérheti.
+[kutatás] Westenhoefer és mtsai (1994) 133 normál testsúlyú fiatal nővel végeztek jégkrémes kísérletet. Az elővétel (milkshake) utáni túlevés csak azoknál jelent meg, akiknek a visszafogás és a „gátlástalanság” értéke egyaránt magas volt. A magas gátlástalanságúak viszont a visszafogásuktól függetlenül többet ettek. A szerzők ezért a gátlástalanság skálát inkább az evési problémákra való fogékonyság mérőjének tartották.
 
 [magyarázat] Ez egyetlen laboratóriumi vizsgálat fiatal nőkkel, de jól mutatja, hogy a kontrollvesztés nem csak a szigorúan éhező emberek jellemzője.
 
-[kutatás] Giddens és mtsai (2023) áttekintésében, amely hét agyi képalkotó vizsgálatot fogott össze, heves stressz mellett a kontrollban szerepet játszó homloklebenyi területek aktivitása csökkent a kontrollvesztéssel evőknél.
+[kutatás] Giddens és mtsai (2023) áttekintésében, amely hét agyi képalkotó vizsgálatot fogott össze, akut stressz mellett a kontrollban szerepet játszó prefrontális területek és a hippokampusz aktivitása csökkent a kontrollvesztéssel evőknél.
 
-[magyarázat] A minta kicsi, a vizsgálatok vegyesek. Annyit sejtet, hogy a feszültség és a fáradtság közvetlenül gyengítheti a féket, nem erkölcsi gyengeségről van szó.
+[magyarázat] A minta kicsi, a vizsgálatok vegyesek. Annyit sejtet, hogy a feszültség gyengítheti a féket, nem erkölcsi gyengeségről van szó.
 
 ## Honnan alakulhat ki {d}
 
@@ -54,17 +54,19 @@ A számból az okok nem olvashatók ki. Ami következik, négy hihető magyaráz
 
 [magyarázat] A negyedik a testi jelzések összezavarodása: ha az éhséget és a jóllakottságot régóta nem hallgattad, nehezebb elkapni, mikor elég.
 
-[kutatás] Egy francia, általános mintán (529 felnőtt) a bejelentett energiabevitel a férfiaknál a kontrollálatlan evés erősödésével nőtt, és az étkezési zsír fogyasztása is ehhez kötődött (de Lauzon és mtsai, 2004).
+[kutatás] Egy francia, általános mintán (529 felnőtt) a bejelentett energiabevitel a férfiaknál a kontrollálatlan evés erősödésével nőtt, a felnőtteknél pedig a zsírfogyasztás is ehhez kötődött (de Lauzon és mtsai, 2004).
 
 [magyarázat] Ez keresztmetszeti, önbeszámolós adat; nem mutatja meg, mi minek az oka.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A kontrollvesztés mögött gyakran a pihenés, az öröm és a megérkezés szükséglete húzódik. Az evés az a pillanat, amikor végre „nem kell jónak lenni”.
+A kontrollvesztés mögött gyakran a pihenés, az öröm és a megérkezés szükséglete húzódik.
+
+[modell] Sokaknál az evés az a pillanat, amikor végre „nem kell jónak lenni”.
 
 A belső konfliktus a „most élvezem” és a „ezt nem lett volna szabad” között zajlik. A két hang egyszerre van jelen, és a második gyakran már evés közben lehangolja az elsőt.
 
-Egy másik feszültség az igényed és az elvárás közti távolság: aki mindig mértéket tart a munkában, a családban, a vállalásokban, annál az étel az egyetlen terület, ahol elengedheti magát.
+Egy másik feszültség az igényed és az elvárás közti távolság: aki mindig mértéket tart a munkában, a családban, a vállalásokban, annál lehet, hogy az étel az egyetlen terület, ahol elengedheti magát.
 
 ## Tipikus automatikus gondolatok
 
@@ -75,7 +77,7 @@ Egy másik feszültség az igényed és az elvárás közti távolság: aki mind
 - „Mindig éhes vagyok, valami baj van velem.”
 - „Ha ott van, meg kell ennem.”
 
-A gondolatok nem hazugságok: a késztetés valódi. A gond az „elrontottam” és a „mindig” jellegű mondatokkal van, mert ezek a következő falatot is megkönnyítik.
+A késztetés valódi; az „elrontottam” és a „mindig” jellegű mondatok viszont a következő falatot is megkönnyíthetik.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -97,11 +99,11 @@ Tipikus helyzetek: étterem vagy büfé, ünnepi asztal, filmnézés, egyedül m
 
 **Barátság.** A közös evés társas ritmust ad; a társaság „megél” az evésed fölött.
 
-**Egészség.** Gyógyszerek, hormonális változás, alváshiány vagy fájdalom az étvágyat is megváltoztathatja; ilyenkor érdemes orvossal beszélni.
+**Egészség.** Gyógyszerek (például egyes antidepresszánsok vagy szteroidok), hormonális változás, alváshiány vagy fájdalom az étvágyat is megváltoztathatja. Ilyenkor beszélj orvossal, de a gyógyszert ne hagyd abba önállóan.
 
 ## Erősségek és vakfoltok
 
-*Magas pontszám erősségei.* Élvezed az ételt, érzékeny vagy az ízekre és a közös evés örömére.
+*Magas pontszám erősségei.* A skála erősséget nem mér. Lehet, hogy az evés fontos öröm neked; ezt csak te tudod megítélni.
 
 *Magas pontszám vakfoltjai.* A szégyen és az „úgyis elrontottam” gondolat erősítheti a kört; a testi jelzések háttérbe szorulhatnak.
 
@@ -115,7 +117,7 @@ Tipikus helyzetek: étterem vagy büfé, ünnepi asztal, filmnézés, egyedül m
 
 **Kontrollálatlan evés és érzelmi evés.** Az érzelmi evés az érzésre ad választ (tfeq.EE), a kontrollálatlan evés az ingerre és az irányításra.
 
-**Kontrollálatlan evés és visszafogás.** Timko és Perone (2006) 433 nőnél azt látta, hogy az evésre való fogékonyság nem függött össze a diétázási szándékkal; a két minta külön vizsgálandó (tfeq.CR).
+**Kontrollálatlan evés és visszafogás.** Timko és Perone (2006) 433 nőnél azt látta, hogy a túlevésre való fogékonyság nem függött össze azzal, hogy valaki fogyni vagy súlyt tartani akaró diétázónak vallotta magát; a visszafogás külön kérdés (tfeq.CR).
 
 **Kontrollálatlan evés és étkezési zavar.** Ez a skála nem szűr. Rohamszerű, titkolt vagy kínzó bűntudattal járó epizódoknál szakember tud segíteni a tisztázásban.
 
@@ -127,7 +129,7 @@ A felületen 0–100 közötti szám áll. Három egyenlő részre osztottuk; ez
 
 **Középső harmad.** Néhány helyzetben (ünnep, fáradtság, társaság) az inger erősebb a szándéknál. Nézd meg, mikor.
 
-**Felső harmad.** Sokszor érzed úgy, hogy az étel nagyobb nálad. Ettől nem vagy gyenge, és ez nem diagnózis; ha régóta nyomaszt, szólj valakinek.
+**Felső harmad.** Sokszor erősebb az inger a szándékodnál. Ettől nem vagy gyenge, és ez nem diagnózis; ha régóta nyomaszt, szólj valakinek.
 
 A sávok leíró jellegűek.
 
@@ -167,7 +169,7 @@ Figyeld meg: az igény jogos, csak a csatorna szűk volt.
 
 ### Zoli, 56 éves, nyugdíjas
 
-Zoli a feleségével sokat étkezik. Ha a nő eszik, ő is kezd, és nehezen áll meg.
+Zoli a feleségével sokat étkezik. Ha a felesége eszik, ő is kezd, és nehezen áll meg.
 
 [példa] A társas jel (a másik evése) erősebb, mint a saját éhsége.
 
@@ -207,7 +209,7 @@ Amikor úgy érzed, hogy elveszett az irányítás, jegyezd fel: hol voltál, ki
 
 *Cél:* szünet a késztetés és a következő falat között. *Idő:* három hét.
 
-Étkezés közben egyszer tedd le az evőeszközt, és kérdezd meg magadtól: milyen az ízem most? Utána dönts.
+Étkezés közben egyszer tedd le az evőeszközt, és kérdezd meg magadtól: milyen az íz most? Utána dönts.
 
 *Vigyázz:* a tét nem a megállás, hanem a figyelem.
 
@@ -225,11 +227,11 @@ Egy ismert helyzetre (vacsora, sorozat) előre válassz egy keretet, például h
 
 Ha úgy érzed, „elrontottad”, mondd ezt: „ez volt, a következő étkezés új”.
 
-*Vigyázz:* ha a mondat üres, írd le, mi történt, és mi segített volna.
+*Vigyázz:* ha a mondat üres, írd le, mi történt, és mi segített volna. Ha a gyakorlat büntetést, hányást vagy hashajtózást idéző gondolatokat erősít, hagyd abba, és kérj segítséget.
 
 ## Mikor érdemes segítséget kérni?
 
-Az alkalmankénti elengedés szokásos. Háziorvoshoz vagy pszichológushoz fordulj, ha rohamszerűen, titokban vagy fizikai kellemetlenségig eszel, ha utána önmarcangolás, hányás vagy szigorú büntetés jön, ha az evés gondolatai uralják a napodat, vagy ha ez hónapok óta tart. Chang és mtsai (2026) áttekintése szerint az étkezési problémákat sokan nehezen ismerik fel magukon, és a korábbi szóbahozás segíthet. Ha a belső nyomás elviselhetetlenné válik, a 116-123-as lelki segélyvonalon beszélhetsz valakivel, közvetlen életveszélynél pedig a 112 a teendő.
+Az alkalmankénti elengedés szokásos. Háziorvoshoz vagy pszichológushoz fordulj, ha rohamszerűen, titokban vagy fizikai kellemetlenségig eszel, ha utána önmarcangolás, hányás vagy szigorú büntetés jön, ha az evés gondolatai uralják a napodat, vagy ha ez hónapok óta tart. Rohamevésnél, bulimiánál a hányással, hashajtóval, gyógyszerrel vagy koplalással való „kompenzálás” is jelzés. Magyarországon a háziorvos az első lépés, onnan pszichiáterhez vagy pszichológushoz fordulhatsz. Chang és mtsai (2026) brit, 14 kvalitatív vizsgálatot összegző áttekintése szerint az étkezési zavar önfelismerésének nehézsége és a szolgáltatások ismeretének hiánya akadály, az oktatás és a támogató közösség pedig segít. Ha a belső nyomás elviselhetetlenné válik, a 116-123-as lelki segélyvonalon beszélhetsz valakivel, közvetlen életveszélynél pedig a 112 a teendő.
 
 ## Szakirodalom és korlátok {d}
 

@@ -19,21 +19,23 @@ Die vier Aussagen benennen verschiedene Wege zur Beruhigung: einen ruhigen inner
 
 Er misst nicht, ob du das tatsächlich tust, sondern wie typisch es deiner Einschätzung nach für dich ist. Er sagt nicht, wie wirksam es ist, und er unterscheidet die Aufmerksamkeit auf den Körper nicht von anderen beruhigenden Methoden (Spaziergang, Gespräch, Musik). Zwei Menschen können auf ganz verschiedenen Wegen ruhig werden.
 
-Die Aussagen sind eine lokale Übersetzung; von einer Prüfung der ungarischen Fassung weiß ich nichts. Die englische Arbeit, die die acht Bereiche nachwies, wurde mit Besucherinnen und Besuchern eines Londoner Museums durchgeführt und bezieht sich auf das MAIA-2 nach Mehling. Die Bereichsgrenzen haben wir selbst gezogen.
+Die Aussagen sind eine lokale Übersetzung; von einer Prüfung der ungarischen Fassung weiß ich nichts. Die englische Arbeit, die die Struktur des MAIA-2 mit acht Bereichen bestätigte (Mehling et al., 2018), wurde mit Besucherinnen und Besuchern des Science Museum in London durchgeführt (N = 1090). Die Bereichsgrenzen haben wir selbst gezogen.
+
+Das MAIA-2 besteht insgesamt aus 37 Aussagen, aufgeteilt in acht Bereiche. Davon behandelt dieses Kapitel nur die vier Aussagen der Selbstregulation (28–31); die übrigen sieben Bereiche haben eigene Kapitel.
 
 Das ist kein Maß für Angst oder Stimmung und kein diagnostisches Instrument. Auch mit einem niedrigen Durchschnitt kannst du auf anderen Wegen gut regulieren, und auch mit einem hohen Durchschnitt kannst du schwere Zeiten haben. Wenn die Aufmerksamkeit auf den Atem bei dir eher beunruhigend wirkt, kann „nein“ die wahre Antwort auf die Aussage sein.
 
 ## Wie es funktioniert {d}
 
-Das Muster ist einfach: Der Körper meldet sich (er wird eng, er beschleunigt), du bemerkst es und tust etwas, das mit dem Körper arbeitet (langsameres Ausatmen, Lockern, die Fußsohlen spüren), und dann prüfst du die Veränderung. Wenn es gut läuft, beruhigen sich auch die Gedanken.
+Das Muster ist einfach: Der Körper meldet sich (er wird eng, er beschleunigt), du bemerkst es und tust etwas, das mit dem Körper arbeitet (langsameres Ausatmen, Lockern, die Fußsohlen spüren), und dann prüfst du die Veränderung. Wenn es gut läuft, können sich auch die Gedanken beruhigen.
 
 [kutatás] Nach dem Überblick von Price und Hooven (2018) hängt Emotionsregulation damit zusammen, innere Körpersignale wahrzunehmen, und das Erlernen von Körperwahrnehmungsfähigkeiten kann die Regulation verbessern. Das von ihnen beschriebene therapeutische Modell (MABT) beruht darauf, die Signale zu erkennen, zu erreichen und zu bewerten.
 
 [magyarázat] Das ist ein gedanklicher Rahmen, kein Versprechen: Ob deine Methode funktioniert, zeigt nur das Ausprobieren.
 
-[kutatás] In einer Stichprobe aus der Primärversorgung mit 281 Personen (Dunne et al., 2021) war der durchschnittliche Selbstregulationswert bei Menschen mit schwererer Depression niedriger (p < 0,05); am deutlichsten war der Unterschied jedoch beim Körpervertrauen. Gemessen wurde zu einem einzigen Zeitpunkt.
+[kutatás] In einer Stichprobe aus der Primärversorgung mit 281 Personen (Dunne et al., 2021) war der durchschnittliche Selbstregulationswert bei Menschen mit mittelschwerer oder schwerer Depression niedriger (p < 0,05); am stärksten war der Zusammenhang jedoch beim Körpervertrauen, und nach der Korrektur für Mehrfachvergleiche blieb nur dieser signifikant. Gemessen wurde zu einem einzigen Zeitpunkt.
 
-[magyarázat] Wir wissen nicht, ob die gedrückte Stimmung die Selbstregulation verringert hat oder umgekehrt. Die richtige Lesart: Das beruhigende Nutzen des Körpers und die Stimmung hängen wahrscheinlich zusammen, die Richtung kennen wir nicht.
+[magyarázat] Wir wissen nicht, ob die gedrückte Stimmung die Selbstregulation verringert hat oder umgekehrt. Die richtige Lesart: Das beruhigende Nutzen des Körpers und die Stimmung können zusammenhängen, die Richtung kennen wir nicht.
 
 ## Woher es kommen kann {d}
 
@@ -44,6 +46,8 @@ Warum der körperliche Weg der Beruhigung bei dir leicht oder schwer fällt, ver
 [modell] Ein anderer: Wenn jemand körperliche Beruhigung erfahren hat, etwa durch Umarmen oder Wiegen, kann daraus später eine eigene Routine werden.
 
 [magyarázat] Der dritte: Sport, Yoga, Singen oder ein Instrument können dich lehren, wie sich der Atem mit der Anspannung verändert. Der vierte: Eine schwere Zeit kann dich lehren, den Körper zu meiden, weil jede Empfindung beängstigend schien; das wirkt der Selbstregulation entgegen, ist aber nicht endgültig.
+
+[modell] Wenn die Aufmerksamkeit auf den Körper beängstigend ist oder überwältigt (zum Beispiel nach einem schwierigen Erlebnis oder nach Dissoziation), beginne damit, die Aufmerksamkeit auf einen äußeren Gegenstand zu richten: Sieh dich um, benenne drei Dinge im Raum und nähere dich erst danach deinem Körper, möglichst mit einer Fachperson. Die Aufmerksamkeit auf den Körper ist kein verpflichtender Weg.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -59,7 +63,7 @@ Innerer Konflikt: Ein Teil will Ruhe, ein anderer fürchtet, dass alles über di
 - „Ich denke lieber nach, davon habe ich wenigstens etwas.“
 - „Es ist bestimmt albern, so etwas auszuprobieren.“
 
-Die Gedanken sind nicht falsch, aber wenn sie den Versuch ausschließen, bestärken sie den Glaubenssatz.
+Diese Gedanken sind verständlich; es lohnt sich nur zu bemerken, dass der Glaubenssatz nicht auf die Probe gestellt wird, wenn sie den Versuch ausschließen.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -83,13 +87,13 @@ Die Auslöser: Abgabetermin, Streit, Prüfung, langes Warten, nächtliches Aufsc
 
 ## Stärken und blinde Flecken
 
-*Stärken eines hohen Durchschnitts:* schnellere Erholung, mehr Selbstvertrauen in schwierigen Situationen.
+*Stärken eines hohen Durchschnitts:* Vielleicht erholst du dich schneller und hast mehr Selbstvertrauen in schwierigen Situationen. Vier Selbstauskunfts-Aussagen belegen das nicht.
 
 *Blinde Flecken eines hohen Durchschnitts:* Die Beruhigung über den Körper kann zur Vermeidung werden („ich atme nur, ich beschäftige mich nicht mit dem Problem“).
 
 *Stärken eines niedrigen Durchschnitts:* Du hast vielleicht andere Methoden: Gespräch, Bewegung, Schreiben.
 
-*Blinde Flecken eines niedrigen Durchschnitts:* Die Anspannung kann weiter wachsen, weil es nichts gibt, womit du sie stoppen könntest.
+*Blinde Flecken eines niedrigen Durchschnitts:* Wenn du auch keine anderen Mittel hast, kann die Anspannung weiter wachsen.
 
 ## Abgrenzung
 
@@ -103,11 +107,11 @@ Die Auslöser: Abgabetermin, Streit, Prüfung, langes Warten, nächtliches Aufsc
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Wir lesen den Durchschnitt der vier Aussagen zwischen 0 und 5. Die Schwellen um 2,5 und 3,5 sind praktische Einteilungen in der App; weder klinische noch ungarische Normdaten stehen dahinter.
+Wir lesen den Durchschnitt der vier Aussagen zwischen 0 und 5. Die Schwellen (niedrig: unter 2,5; mittel: 2,5–3,5; hoch: über 3,5) sind praktische Einteilungen in der App; weder klinische noch ungarische Normdaten stehen dahinter.
 
-**Niedriger Bereich.** Du wendest dich selten an deinen Körper, um Ruhe zu finden: Vielleicht kennst du diesen Weg nicht, vielleicht beruhigst du dich auf andere Weise.
+**Niedriger Bereich (unter 2,5).** Du wendest dich selten an deinen Körper, um Ruhe zu finden: Vielleicht kennst du diesen Weg nicht, vielleicht beruhigst du dich auf andere Weise.
 
-**Mittlerer Bereich.** Manchmal klappt es, manchmal nicht. Es lohnt sich zu notieren, an welchen Tagen es gelingt.
+**Mittlerer Bereich (2,5–3,5).** Manchmal klappt es, manchmal nicht. Es lohnt sich zu notieren, an welchen Tagen es gelingt.
 
 **Hoch (über 3,5).** Du stützt dich auf deinen Körper. Achte darauf, dass dir der Inhalt des Problems nicht entgeht.
 
@@ -141,9 +145,7 @@ Vor Prüfungen erstarrt Zsolt, und die Nächte sind lang.
 > „Wenn du einen Knopf hättest, der dich beruhigt, was würdest du tun?“
 > „Ich würde laufen gehen.“
 
-[példa] Zsolt sah das Laufen als Regulation an und begann, beim Laufen seinem Atem zu folgen.
-
-**Zusammenfassung:** Die Beruhigung über den Körper hat viele Formen, und den eigenen Weg musst du selbst finden.
+[példa] Zsolt sah das Laufen als Regulation an und begann, beim Laufen seinem Atem zu folgen: So wurde aus der Bewegung eine Übung, die zu den Aussagen der Skala passt.
 
 ## Beispiele für die Kommunikation
 
@@ -163,7 +165,7 @@ Wenn die Aufmerksamkeit auf den Atem oder den Körper Panik, Schwindel oder star
 
 Auf vier Zählzeiten einatmen, auf sechs ausatmen, im Sitzen oder Stehen.
 
-*Vorsicht:* Erzwinge nichts; wenn dir schwindelig wird, kehre zum normalen Atmen zurück.
+*Vorsicht:* Erzwinge nichts; wenn dir schwindelig wird, kehre zum normalen Atmen zurück. Bei Atemwegs- oder Herzerkrankungen (zum Beispiel Asthma, COPD) sprich zuerst mit deiner Ärztin oder deinem Arzt.
 
 ### 2. Fußsohlenpunkt
 
@@ -188,6 +190,8 @@ Suche in deinem Körper eine weniger angespannte Stelle (Hand, Knöchel) und hal
 Notiere: Was war die Anspannung, was hast du getan, was hat sich auf einer Skala von 0–10 verändert.
 
 *Vorsicht:* Bewerte das Ergebnis nicht als „gut“ oder „schlecht“.
+
+Eine Zeile für einen Tag: *Was habe ich bemerkt?* (wo der Körper ist, was sich verändert hat) · *Anspannung davor/danach* (0–10) · *Was habe ich getan?* Das Muster siehst nur du; das Ziel ist Erfahrung, keine Leistung.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

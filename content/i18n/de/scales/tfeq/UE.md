@@ -9,7 +9,7 @@ title: Unkontrolliertes Essen
 
 [modell] Die neun Aussagen der Skala zum unkontrollierten Essen fragen zweierlei zugleich: wie stark Anblick, Geruch und Gesellschaft von Essen auf dich wirken und wie sehr du das Gefühl hast, dass dir beim Essen die Steuerung entgleitet. Die Summe liegt zwischen 9 und 36, und auf der Oberfläche siehst du sie auf 0–100 umgerechnet. Eine höhere Zahl: Das Essen wird öfter von einem Reiz oder vom Hunger getragen als von der Absicht.
 
-[magyarázat] Die Skala fällt kein Urteil über deinen Appetit. Sie zeigt einfach, wie sehr du dich mitreißen lässt, wenn Essen nahe ist, und das hängt von vielem ab: von Müdigkeit, Anspannung, Regeln, Gewohnheit.
+[magyarázat] Die Skala fällt kein Urteil über deinen Appetit. Sie zeigt, wie sehr dich die Nähe von Essen mitreißt, und das hängt von vielem ab: von Müdigkeit, Anspannung, Regeln, Gewohnheit.
 
 [kérdés] In welcher Situation spürst du am stärksten, dass du dein Essen nicht mehr selbst steuerst?
 
@@ -21,19 +21,19 @@ Im ursprünglichen Fragebogen von Stunkard und Messick waren „Enthemmung“ un
 
 Die Skala misst nicht die aufgenommene Menge und stellt nicht fest, dass dein Essen „zu viel“ ist. Sie unterscheidet nicht den gewöhnlichen großen Appetit vom zwanghaften Essen und kann weder eine Essstörung anzeigen noch ausschließen. Die Items fragen auch nicht nach dem Grund des Essens: Sie fragen ausschließlich, wie stark du erlebst, dass du es steuerst.
 
-Die Bereiche haben wir selbst gezogen; sie bedeuten keine klinischen Werte.
+Die Bereiche haben wir selbst gezogen; sie bedeuten keinen klinischen Wert. Die drei Skalen des TFEQ-R18 (unkontrolliertes Essen, emotionales Essen, kognitive Restriktion) messen unterschiedliche Konstrukte, ihre Werte lassen sich daher nicht vergleichen; die 0–100-Umrechnung in der Oberfläche hilft nur beim Lesen innerhalb einer Skala und macht den Vergleich zwischen Skalen irreführend.
 
 ## Wie es funktioniert {d}
 
 Das Muster besteht aus zwei Schichten. Die erste ist die schnelle, fast automatische Antwort auf Essen: Ein Geruch, eine Werbung oder ein Tisch voller Gesellschaft weckt den Appetit, auch wenn du vor Kurzem gegessen hast. Die zweite ist die Kontrolle: die Fähigkeit, zwischen Drang und Handlung zu wählen. Bei einem hohen Wert ist die erste stark und die zweite schwach oder gerade müde.
 
-[kutatás] Westenhoefer und Kollegen (1994) führten mit 133 normalgewichtigen jungen Frauen ein Eiscreme-Experiment durch. Wer einen hohen „Enthemmungs“-Wert hatte, aß mehr, unabhängig von seiner Restriktion; der volle Effekt zeigte sich nur gemeinsam, wenn beide Werte hoch waren. Nach Ansicht der Autoren misst die Skala eher die „Neigung zu Essproblemen“.
+[kutatás] Westenhoefer und Kollegen (1994) führten mit 133 normalgewichtigen jungen Frauen ein Eiscreme-Experiment durch. Das Mehressen nach einer Vorlast (einem Milchshake) trat nur bei denen auf, deren Restriktions- und „Enthemmungs“-Wert beide hoch waren. Wer einen hohen Enthemmungswert hatte, aß allerdings unabhängig von der Restriktion mehr. Die Autoren sahen die Enthemmungsskala deshalb eher als Maß für die Anfälligkeit für Essprobleme.
 
 [magyarázat] Das ist eine einzelne Laboruntersuchung mit jungen Frauen, aber sie zeigt gut, dass Kontrollverlust nicht nur ein Merkmal streng hungernder Menschen ist.
 
-[kutatás] Im Überblick von Giddens und Kollegen (2023), der sieben bildgebende Hirnstudien zusammenfasste, nahm bei Menschen, die mit Kontrollverlust essen, unter heftigem Stress die Aktivität der an der Kontrolle beteiligten Stirnhirnareale ab.
+[kutatás] Im Überblick von Giddens und Kollegen (2023), der sieben bildgebende Hirnstudien zusammenfasste, nahm bei Menschen, die mit Kontrollverlust essen, unter akutem Stress die Aktivität der an der Kontrolle beteiligten präfrontalen Areale und des Hippocampus ab.
 
-[magyarázat] Die Stichprobe ist klein, die Untersuchungen sind gemischt. Es deutet an, dass Anspannung und Müdigkeit die Bremse direkt schwächen können; es geht nicht um moralische Schwäche.
+[magyarázat] Die Stichprobe ist klein, die Untersuchungen sind gemischt. Es deutet an, dass Anspannung die Bremse schwächen kann; es geht nicht um moralische Schwäche.
 
 ## Woher es kommen kann {d}
 
@@ -47,17 +47,19 @@ Die Ursachen lassen sich der Zahl nicht entnehmen. Was folgt, sind vier plausibl
 
 [magyarázat] Die vierte ist die Verwirrung der Körpersignale: Wenn du lange nicht auf Hunger und Sättigung gehört hast, ist es schwerer zu erfassen, wann es genug ist.
 
-[kutatás] In einer allgemeinen französischen Stichprobe (529 Erwachsene) stieg bei Männern die berichtete Energieaufnahme mit stärkerem unkontrolliertem Essen, und auch der Verzehr von Nahrungsfett hing damit zusammen (de Lauzon und Kollegen, 2004).
+[kutatás] In einer allgemeinen französischen Stichprobe (529 Erwachsene) stieg bei Männern die berichtete Energieaufnahme mit stärkerem unkontrolliertem Essen, und bei Erwachsenen hing auch der Verzehr von Nahrungsfett damit zusammen (de Lauzon und Kollegen, 2004).
 
 [magyarázat] Das sind Querschnittsdaten aus Selbstauskunft; sie zeigen nicht, was wovon die Ursache ist.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter dem Kontrollverlust steht oft das Bedürfnis nach Ruhe, Freude und Ankommen. Das Essen ist der Moment, in dem man endlich „nicht brav sein muss“.
+Hinter dem Kontrollverlust steht oft das Bedürfnis nach Ruhe, Freude und Ankommen.
+
+[modell] Für viele ist das Essen der Moment, in dem man endlich „nicht brav sein muss“.
 
 Der innere Konflikt spielt sich zwischen „ich genieße das jetzt“ und „das hätte ich nicht tun sollen“ ab. Beide Stimmen sind gleichzeitig da, und die zweite drückt die erste oft schon beim Essen nieder.
 
-Eine weitere Spannung ist der Abstand zwischen deinem Bedürfnis und der Erwartung: Wer bei der Arbeit, in der Familie, bei Verpflichtungen immer Maß hält, für den ist das Essen der eine Bereich, in dem er sich gehen lassen kann.
+Eine weitere Spannung ist der Abstand zwischen deinem Bedürfnis und der Erwartung: Wer bei der Arbeit, in der Familie, bei Verpflichtungen immer Maß hält, für den ist das Essen vielleicht der eine Bereich, in dem er sich gehen lassen kann.
 
 ## Typische automatische Gedanken
 
@@ -68,7 +70,7 @@ Eine weitere Spannung ist der Abstand zwischen deinem Bedürfnis und der Erwartu
 - „Ich bin immer hungrig, mit mir stimmt etwas nicht.“
 - „Wenn es da ist, muss ich es aufessen.“
 
-Die Gedanken sind keine Lügen: Der Drang ist echt. Das Problem liegt bei Sätzen der Art „ich habe es verdorben“ und „immer“, denn sie erleichtern auch den nächsten Bissen.
+Der Drang ist echt; Sätze der Art „ich habe es verdorben“ und „immer“ können allerdings auch den nächsten Bissen erleichtern.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -90,11 +92,11 @@ Typische Situationen: Restaurant oder Büfett, festlicher Tisch, Filmabend, ein 
 
 **Freundschaft.** Gemeinsames Essen gibt einen sozialen Rhythmus; die Gesellschaft „wiegt“ über dein Essen mit.
 
-**Gesundheit.** Medikamente, hormonelle Veränderungen, Schlafmangel oder Schmerzen können auch den Appetit verändern; dann lohnt es sich, mit einer Ärztin zu sprechen.
+**Gesundheit.** Medikamente (zum Beispiel einige Antidepressiva oder Steroide), hormonelle Veränderungen, Schlafmangel oder Schmerzen können auch den Appetit verändern. Sprich dann mit einer Ärztin oder einem Arzt, setze aber ein Medikament nicht eigenmächtig ab.
 
 ## Stärken und blinde Flecken
 
-*Stärken eines hohen Werts.* Du genießt das Essen, bist empfänglich für Geschmack und die Freude am gemeinsamen Essen.
+*Stärken eines hohen Werts.* Die Skala misst keine Stärken. Vielleicht ist Essen für dich eine wichtige Freude; das kannst nur du beurteilen.
 
 *Blinde Flecken eines hohen Werts.* Scham und der Gedanke „ich habe es sowieso verdorben“ können den Kreislauf verstärken; Körpersignale können in den Hintergrund treten.
 
@@ -108,7 +110,7 @@ Typische Situationen: Restaurant oder Büfett, festlicher Tisch, Filmabend, ein 
 
 **Unkontrolliertes Essen und emotionales Essen.** Emotionales Essen antwortet auf ein Gefühl (tfeq.EE), unkontrolliertes Essen auf einen Reiz und auf die Steuerung.
 
-**Unkontrolliertes Essen und Restriktion.** Timko und Perone (2006) sahen bei 433 Frauen, dass die Anfälligkeit für Essen nicht mit der Diätabsicht zusammenhing; die beiden Muster sind getrennt zu untersuchen (tfeq.CR).
+**Unkontrolliertes Essen und Restriktion.** Timko und Perone (2006) sahen bei 433 Frauen, dass die Anfälligkeit für Überessen nicht damit zusammenhing, ob sich jemand als Diäthaltende oder Diäthaltender zum Abnehmen oder zum Gewichthalten bezeichnete; die Restriktion ist eine eigene Frage (tfeq.CR).
 
 **Unkontrolliertes Essen und Essstörung.** Diese Skala screent nicht. Bei anfallsartigen, heimlichen oder mit quälendem Schuldgefühl verbundenen Episoden kann eine Fachperson bei der Klärung helfen.
 
@@ -120,7 +122,7 @@ Auf der Oberfläche steht eine Zahl zwischen 0 und 100. Wir haben sie in drei gl
 
 **Mittleres Drittel.** In manchen Situationen (Fest, Müdigkeit, Gesellschaft) ist der Reiz stärker als die Absicht. Schau, wann.
 
-**Oberes Drittel.** Oft hast du das Gefühl, dass das Essen größer ist als du. Das macht dich nicht schwach, und es ist keine Diagnose; wenn es dich schon lange bedrückt, sprich mit jemandem.
+**Oberes Drittel.** Oft ist der Reiz stärker als deine Absicht. Das macht dich nicht schwach, und es ist keine Diagnose; wenn es dich schon lange bedrückt, sprich mit jemandem.
 
 Die Bereiche sind beschreibend.
 
@@ -160,7 +162,7 @@ Beachte: Das Bedürfnis ist berechtigt, nur der Kanal war eng.
 
 ### Zoli, 56, Rentner
 
-Zoli isst viel gemeinsam mit seiner Frau. Wenn sie isst, fängt auch er an und kann schwer aufhören.
+Zoli isst viel gemeinsam mit seiner Frau. Wenn seine Frau isst, fängt auch er an und kann schwer aufhören.
 
 [példa] Das soziale Signal (das Essen des anderen) ist stärker als sein eigener Hunger.
 
@@ -200,7 +202,7 @@ Wenn du das Gefühl hast, dass die Steuerung verloren gegangen ist, notiere: wo 
 
 *Ziel:* eine Pause zwischen Drang und nächstem Bissen. *Zeit:* drei Wochen.
 
-Leg während einer Mahlzeit einmal das Besteck ab und frag dich: Wie schmeckt es mir jetzt? Entscheide danach.
+Leg während einer Mahlzeit einmal das Besteck ab und frag dich: Wie schmeckt es jetzt? Entscheide danach.
 
 *Achte darauf:* Es geht nicht um das Innehalten, sondern um die Aufmerksamkeit.
 
@@ -218,11 +220,11 @@ Wähle für eine bekannte Situation (Abendessen, Serie) vorab einen Rahmen, zum 
 
 Wenn du das Gefühl hast, es „verdorben“ zu haben, sag dies: „Das war so, die nächste Mahlzeit ist neu.“
 
-*Achte darauf:* Wenn der Satz leer ist, schreib auf, was geschehen ist und was geholfen hätte.
+*Achte darauf:* Wenn der Satz leer ist, schreib auf, was geschehen ist und was geholfen hätte. Wenn die Übung Gedanken an Bestrafung, Erbrechen oder Abführmittel verstärkt, hör auf und hol dir Hilfe.
 
 ## Wann ist es sinnvoll, Hilfe zu suchen?
 
-Gelegentliches Loslassen ist üblich. Wende dich an eine Hausärztin oder einen Psychologen, wenn du anfallsartig, heimlich oder bis zum körperlichen Unbehagen isst, wenn danach Selbstvorwürfe, Erbrechen oder harte Bestrafung folgen, wenn Gedanken ans Essen deinen Tag beherrschen oder wenn das schon seit Monaten anhält. Nach dem Überblick von Chang und Kollegen (2026) erkennen viele Essprobleme bei sich nur schwer, und früheres Ansprechen kann helfen. Wenn der innere Druck unerträglich wird, kannst du bei der seelischen Hilfsnummer 116-123 (Ungarn) mit jemandem sprechen, bei unmittelbarer Lebensgefahr ist die 112 das Richtige. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Gelegentliches Loslassen ist üblich. Wende dich an eine Hausärztin oder einen Psychologen, wenn du anfallsartig, heimlich oder bis zum körperlichen Unbehagen isst, wenn danach Selbstvorwürfe, Erbrechen oder harte Bestrafung folgen, wenn Gedanken ans Essen deinen Tag beherrschen oder wenn das schon seit Monaten anhält. Bei Essanfällen oder Bulimie ist auch das „Ausgleichen“ durch Erbrechen, Abführmittel, Medikamente oder Fasten ein Zeichen. In Ungarn ist die Hausärztin oder der Hausarzt der erste Schritt, von dort kannst du dich an eine Psychiaterin oder einen Psychologen wenden. Nach dem Überblick von Chang und Kollegen (2026) über 14 qualitative Studien aus Großbritannien sind die Schwierigkeit, eine Essstörung bei sich zu erkennen, und mangelnde Kenntnis der Angebote Hindernisse, während Aufklärung und eine unterstützende Gemeinschaft helfen. Wenn der innere Druck unerträglich wird, kannst du bei der seelischen Hilfsnummer 116-123 (Ungarn) mit jemandem sprechen, bei unmittelbarer Lebensgefahr ist die 112 das Richtige. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 
