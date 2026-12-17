@@ -1927,6 +1927,12 @@ export const sourcesData8={
   "24451167",
   2014
  ],
+ "snell1991": [
+  "Snell és mtsai · Development of the Sexual Awareness Questionnaire: Components, reliability, and validity",
+  "Mérőeszköz-fejlesztés",
+  "https://doi.org/10.1007/bf00850140",
+  1991
+ ],
  "barlow1986": [
   "Barlow · Causes of sexual dysfunction: the role of anxiety and cognitive interference",
   "Elméleti áttekintés",

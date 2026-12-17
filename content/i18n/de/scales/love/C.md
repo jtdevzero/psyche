@@ -73,7 +73,7 @@ Empfindliche Zeitpunkte: Geburtstag, Jahrestag, Feiertage, die Heimkehr nach ein
 
 **Partnerschaft.** Feste und kleine Überraschungen können Aufmerksamkeit signalisieren. Wichtig ist, dass auch der andere versteht, was das Geschenk dir bedeutet, und es nicht als Geldfrage empfindet.
 
-**Familie.** In vielen Familien ist das traditionelle Schenken Teil der Liebe. Für Kinder und Großeltern kann es große emotionale Bedeutung bekommen.
+[modell] **Familie.** In vielen Familien ist das traditionelle Schenken Teil der Liebe. Für Kinder und Großeltern kann es große emotionale Bedeutung bekommen.
 
 **Arbeit.** Eine kleine anerkennende Geste, etwa ein kleines gemeinsames Geschenk der Kollegen, kann Verbindung schaffen. Für Geschäftsgeschenke können Regeln gelten.
 

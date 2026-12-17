@@ -29,7 +29,7 @@ The bands (very weak 0–16, weak 17–26, medium 27–40, strong 41–54) are h
 
 [kutatás] Andersen and colleagues explored men's sexual self-image in several studies, and according to their abstract the picture derives from earlier sexual experience, shows itself in current experiences, and also guides future behaviour.
 
-Openness becomes visible in a relationship through communication. Mallory's meta-analysis covers 93 studies, 38,499 people in total, all living in a current relationship. Sexual self-disclosure (telling the other what you like) was associated with sexual satisfaction at r = 0.39 and with relationship satisfaction at r = 0.28. The quality of communication was more strongly related to satisfaction (r = 0.52 and 0.43, respectively).
+[kutatás] Openness becomes visible in a relationship through communication. Mallory's meta-analysis covers 93 studies, 38,499 people in total, all living in a current relationship. Sexual self-disclosure (telling the other what you like) was associated with sexual satisfaction at r = 0.39 and with relationship satisfaction at r = 0.28. The quality of communication was more strongly related to satisfaction (r = 0.52 and 0.43, respectively).
 
 [magyarázat] This is not a result about the SSSS dimension but about couples' communication. It only hints that openness is useful for the relationship when it becomes an actual, good-quality conversation and does not remain an inner or general style.
 
@@ -108,7 +108,7 @@ Neither end is better: the fit depends on the needs of the two of you.
 
 ## Cases
 
-Bence, Viktor and Lajos are made-up characters; they show how the scale can be interpreted in three different life situations.
+Bence, Viktor, Gaspar and Réka are made-up characters; they show how the scale can be interpreted in four different life situations.
 
 ### Bence, 24, university student
 
@@ -142,23 +142,39 @@ Notice: even a single concrete sentence is a conversation.
 
 [kérdés] Which would be the shortest sentence you could comfortably say?
 
-### Lajos, 63, retired gardener
+### Gaspar, 63, retired gardener
 
-When he was younger Lajos was open, but lately he feels less experienced. After being widowed he is starting a new acquaintance, and he is unsure.
+When he was younger Gaspar was open, but lately he feels less experienced. After being widowed he is starting a new acquaintance, and he is unsure.
 
-[példa] Lajos's picture has changed with time and loss.
+[példa] Gaspar's picture has changed with time and loss.
 
 > "It used to come by itself, now I have to relearn everything."
 > "What would you take with you from the old?"
 > "The honesty. The rest I'll see."
 
-Lajos tells his family doctor what has changed, and with his acquaintance he moves at a pace that suits them both.
+Gaspar tells his family doctor what has changed, and with his acquaintance he moves at a pace that suits them both.
 
 Notice: openness can be started again; it does not disappear for good.
 
 [kérdés] From your earlier years, what would you carry on, and what would you leave behind?
 
-**Summary.** For Bence the theme is loud openness, for Viktor quiet reserve, for Lajos starting over, and for all three the conversation is the key.
+### Réka, 31, freelance translator
+
+Réka lives alone and is not in a relationship. She does not know whether the scale applies to her too, because the adjectives mostly tune into a relationship situation, and she talks about sexuality mainly with her girlfriends.
+
+[példa] For Réka part of the scale can be interpreted: "open" and "honest" are present in friendships too. For words that refer to a relationship or experience, however, the score shows not your lack but your situation. The studies were mostly done with samples of heterosexual people in relationships, so she is less reflected in them.
+
+> "I don't know if 'experienced' is true of me now."
+> "What does that word mean to you?"
+> "That I know what I like and can say it."
+
+Réka rereads the nine words with her own meanings.
+
+What is worth observing? You can give the meaning of the adjectives yourself; the score is not an official yardstick.
+
+[kérdés] Which adjective means something different to you than you would read at first glance?
+
+**Summary.** For Bence the theme is loud openness, for Viktor quiet reserve, for Gaspar starting over, for Réka her own words, and for each of them the conversation is the key.
 
 ## Communication examples
 

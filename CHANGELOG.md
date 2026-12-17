@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (15. csomag)
+
+- Kilenc fejezet lektori javítása és bővítése: bf.C (3532 szó, A), ecrrs.avd (1837), iief.SD (1725), love.C (2026), pss.E (1812), saq.SC (2512), ssss.OD (2001), via.honesty (1765), ysq.ma (3514, A); közös szöveg 5,9–9,4%, minden fejezet teljesíti a minimumot (audit/content.json).
+- A sávok a kérdőívfájlok kódjához igazodtak (bf.C öt sáv, iief.SD négy sáv, saq.SC négy sáv); a pontozás nem változott.
+- Új forrás: `snell1991` (Crossref-rekord alapján); az iief.SD-ből kikerült az ellenőrizhetetlen `sexuality`, a ysq.ma-ból a `schema` hivatkozás. Új esetek: Gergely (iief.SD), Dorina (saq.SC), Réka (ssss.OD); új szakasz: bf.C „Külső struktúra nagyon alacsony pontszámnál".
+- Az en/de fordítások szerkezete igazodik a magyarhoz (gépi fordítás, a módosított bekezdések szövege részben elavult lehet).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

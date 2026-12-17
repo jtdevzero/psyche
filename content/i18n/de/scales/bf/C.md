@@ -25,17 +25,17 @@ Die Skala sagt dir nicht, wie effektiv, geschickt oder erfolgreich du bist. Sie 
 
 ## Wie es funktioniert {d}
 
-Das Wesen der Gewissenhaftigkeit ist, dass deine Handlungen von längerfristigen Zielen gelenkt werden, nicht von der Laune des Augenblicks. Ein Mensch mit hohem Wert schiebt eine sofortige Belohnung häufiger zugunsten eines späteren Ergebnisses auf und folgt gern einer Regel. Ein Mensch mit niedrigem Wert reagiert flexibler auf den Moment.
+[modell] Der Kern der Gewissenhaftigkeit ist, dass deine Handlungen von längerfristigen Zielen geleitet werden, nicht von der Laune des Augenblicks. Ein Mensch mit hohem Wert schiebt eine unmittelbare Belohnung häufiger zugunsten eines späteren Ergebnisses auf und folgt Regeln lieber; ein Mensch mit niedrigem Wert reagiert flexibler auf den Moment. Das ist die Beschreibung des Fünf-Faktoren-Modells, kein von der Skala gemessener Mechanismus.
 
-Dieser Mechanismus wirkt auch bei Gewohnheiten: Wer gewissenhaft ist, dem kosten Tagesablauf, Liste und Frist in der Regel weniger Anstrengung, weil sie zur Gewohnheit geworden sind. Das Merkmal funktioniert teils von selbst, teils hängt es von bewusster Selbstkontrolle ab.
+[modell] Auch bei Gewohnheiten kann es so wirken: Wer hohe Gewissenhaftigkeit hat, dem kosten Tagesablauf, Liste und Frist in der Regel weniger Mühe, weil sie zur Gewohnheit geworden sind. Das Merkmal kann also einen automatischen und einen von bewusster Selbstkontrolle abhängigen Teil haben, doch deren Verhältnis misst der Fragebogen nicht.
 
-[példa] Zwei Studierende bereiten sich auf dieselbe Prüfung vor. Die eine teilt den Stoff drei Wochen vorher ein und lernt jeden Tag einen Teil. Der andere setzt sich in der letzten Woche daran und lernt nachts. Beide bestehen, aber die erste ist ruhiger, der zweite schläft weniger und ermüdet schneller.
+[példa] Zwei Studierende bereiten sich auf dieselbe Prüfung vor. Der eine teilt den Stoff drei Wochen vorher ein und lernt jeden Tag einen Teil. Der andere setzt sich erst in der letzten Woche daran und lernt nachts. Beide bestehen, aber der erste ist ruhiger, während der zweite weniger schläft und schneller müde wird.
 
-[kutatás] In Poropats (2009) Metaanalyse zeigten Gewissenhaftigkeit, Verträglichkeit und Offenheit einen signifikanten Zusammenhang mit der Studienleistung. Wo es untersucht wurde, war der Zusammenhang zwischen Gewissenhaftigkeit und Leistung größtenteils unabhängig von der Intelligenz; und nach Kontrolle der Schulabschlussnote trug die Gewissenhaftigkeit zur Vorhersage der Leistung an der Universität ebenso viel bei wie die Intelligenz.
+[kutatás] In der Metaanalyse von Poropat (2009) zeigten Gewissenhaftigkeit, Verträglichkeit und Offenheit einen signifikanten Zusammenhang mit der Studienleistung. Wo es untersucht wurde, war der Zusammenhang zwischen Gewissenhaftigkeit und Leistung weitgehend unabhängig von der Intelligenz; und nach Kontrolle der Schulleistung trug die Gewissenhaftigkeit zur Vorhersage der Hochschulleistung ebenso viel bei wie die Intelligenz.
 
-[magyarázat] Eine Erfolgsgarantie solltest du daraus nicht lesen: Es handelt sich um einen korrelativen Gruppendurchschnitt, der sich auf die schulische Leistung bezieht. Er legt nur nahe, dass Ausdauer und Organisation für sich genommen zählen, nicht nur, wie klug du bist.
+[magyarázat] Eine Erfolgsgarantie sollte man daraus nicht ablesen: Es handelt sich um einen korrelativen Gruppendurchschnitt, der sich auf die Schulleistung bezieht. Es deutet nur an, dass Ausdauer und Organisiertheit für sich zählen, nicht nur, wie klug man ist.
 
-Gewissenhaftigkeit ist auch nicht unabhängig von der Situation: Derselbe Mensch ist dort, wo ihm etwas wichtig ist, hervorragend organisiert, anderswo weniger. Neben dem Gesamtwert bemerke daher auch, in welchem Bereich dein System funktioniert und in welchem nicht.
+Gewissenhaftigkeit ist auch nicht unabhängig von der Situation: Derselbe Mensch ist dort, wo es ihm wichtig ist, hervorragend organisiert, anderswo weniger. Neben dem Gesamtwert achte deshalb auch darauf, in welchem Bereich dein System funktioniert und in welchem nicht.
 
 ## Woher es kommen kann {d}
 
@@ -53,7 +53,7 @@ Den Ursprung des Merkmals kann der Fragebogen nicht aufdecken. Was folgt, ist nu
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Zur Gewissenhaftigkeit gehört das Bedürfnis nach Kontrolle und Vorhersehbarkeit. Bei einem hohen Wert ist es das Bedürfnis, dass die Dinge an ihrem Platz sind und du dich auf dich verlassen kannst. Bei einem niedrigen Wert das Bedürfnis nach Freiheit und Flexibilität.
+[modell] Mit der Gewissenhaftigkeit kann das Bedürfnis nach Kontrolle und Vorhersehbarkeit verbunden sein. Bei einem hohen Wert ist es das Bedürfnis, dass die Dinge an ihrem Platz sind und du dich auf dich verlassen kannst. Bei einem niedrigen Wert kann das Bedürfnis nach Freiheit und Flexibilität im Vordergrund stehen.
 
 **Bei hoher Gewissenhaftigkeit** ist das Bedürfnis oft Beruhigung und das Akzeptieren von „gut genug“. Fehlt das, können Perfektionismus, Überlastung und ein schlechtes Gewissen beim Ausruhen auftreten.
 
@@ -95,11 +95,13 @@ Die Gewissenhaftigkeit tritt in Kraft, wenn eine Frist, eine Verantwortung, eine
 
 **Familie.** Die Regelmäßigkeit der Eltern gibt Kindern Sicherheit, aber starre Regeln können Spannung erzeugen. Ein zu lockeres Umfeld kann Unsicherheit verursachen.
 
-**Arbeit.** Gewissenhaftigkeit ist einer der stabilen Prädiktoren der Arbeitsleistung, und Verlässlichkeit ist ein Wert. Zu viel Gewissenhaftigkeit kann sich dagegen als Überstunden, Schwierigkeit beim Delegieren und Perfektionismus zeigen.
+**Arbeit.** Verlässlichkeit ist an den meisten Arbeitsplätzen ein Wert. Zu viel Gewissenhaftigkeit kann sich dagegen als Überstunden, Schwierigkeit beim Delegieren und Perfektionismus zeigen. [modell] Welche Folgen derselbe Wert hat, hängt auch vom Umfeld ab: In einem starren, kontrollierenden Umfeld gibt Regelmäßigkeit Sicherheit, erschwert aber Veränderung; in einem flexiblen, projektbasierten Umfeld kann auch ein lockerer Stil gut funktionieren, während für jemanden mit hohem Wert die Unvorhersehbarkeit eher eine Last sein kann. Regelmäßigkeit ist kein moralischer Maßstab: Du bist kein besserer Mensch, weil du deinen Kalender genauer führst.
 
-**Lernen.** Bei der Studienleistung ist Gewissenhaftigkeit eines der stärksten Persönlichkeitsmerkmale, und ausdauernde Arbeit hilft viel.
+**Lernen.** Nach der Zusammenfassung von Poropat (2009) zeigte Gewissenhaftigkeit zusammen mit Verträglichkeit und Offenheit einen signifikanten Zusammenhang mit der Studienleistung. Das ist ein Gruppendurchschnitt; ausdauernde Arbeit kann auch in der individuellen Situation viel helfen, ist aber keine Garantie.
 
 **Gesundheit.** Die Metaanalyse von Bogg und Roberts aus dem Jahr 2004 fand auf der Grundlage von 194 Studien, dass gewissenhaftigkeitsähnliche Merkmale mit allen riskanten Gesundheitsverhaltensweisen (Rauchen, übermäßiger Alkoholkonsum, riskantes Fahren, Gewalt, Drogenkonsum und andere) negativ, mit gesundheitsschützenden Verhaltensweisen positiv zusammenhingen. Der Zusammenhang ist korrelativ: Er bedeutet nicht, dass das Merkmal für sich genommen schützt.
+
+**Wohlbefinden.** [kutatás] Anglim und Kollegen (2020) fassten aus 462 Studien (insgesamt 334 567 Personen) zusammen, wie das Fünf-Faktoren-Modell und HEXACO mit subjektivem und psychologischem Wohlbefinden zusammenhängen. Nach dem Ergebnis sind Neurotizismus, Extraversion und Gewissenhaftigkeit am wichtigsten. [magyarázat] Gewissenhaftigkeit geht also im Durchschnitt mit besserem Wohlbefinden einher, doch das ist ein korrelativer Gruppenzusammenhang: Regelmäßigkeit ist weder Voraussetzung noch Garantie für Wohlbefinden, und in deinem Leben kann der Zusammenhang anders aussehen.
 
 **Geld und Alltag.** Ordnung hilft beim Erledigen von Rechnungen, Steuern und Behördenangelegenheiten, während ein niedriger Wert eine Herausforderung sein kann, wenn diese verstreut eintreffen.
 
@@ -121,28 +123,26 @@ Die Gewissenhaftigkeit tritt in Kraft, wenn eine Frist, eine Verantwortung, eine
 
 **Neurotizismus.** Neurotizismus misst die Häufigkeit negativer Gefühle und kann zusammen mit Gewissenhaftigkeit hoch sein: Dann treibt die Angst die Leistung an.
 
+[modell] **Kombinationen.** Bei hoher Gewissenhaftigkeit und hohem Neurotizismus ist Regelmäßigkeit oft auch eine Abwehr gegen Unsicherheit: Du kontrollierst viel, lässt schwer los, und dich treibt die Angst vor Fehlern, nicht die Freude am Ziel. Bei hoher Gewissenhaftigkeit und niedriger Offenheit ist die bewährte Ordnung bequem, doch Veränderung oder eine ungewöhnliche Lösung passt weniger leicht hinein. Bei niedriger Gewissenhaftigkeit und hoher Offenheit gibt es viele Ideen, aber für die Umsetzung braucht es einen äußeren Rahmen. Das sind beschreibende Muster, keine Typen; der Fragebogen zeigt die Ursache einer Kombination nicht, und du musst das Ergebnis für Neurotizismus bzw. Offenheit getrennt lesen.
+
 **Aufmerksamkeitsstörung.** Hinter ständiger Unorganisiertheit und Aufschieben kann auch eine Aufmerksamkeitsstörung im Erwachsenenalter stecken. Der Fragebogen entscheidet das nicht; wenn sie seit deiner Kindheit besteht und in mehreren Lebensbereichen Probleme macht, lohnt es sich, mit einer Fachperson darüber zu sprechen.
 
-**Depression.** Der Zusammenbruch von Motivation und Ausdauer kann auch in einem depressiven Zustand auftreten. In der Metaanalyse von Kotov und Kollegen (2010), die 175 Studien zusammenfasst, ging jede analysierte depressive, Angst- und Substanzgebrauchsgruppe mit niedrigerer Gewissenhaftigkeit einher (mittleres d = −1,01). Das ist kein Diagnoseinstrument und zeigt auch nicht die Richtung der Ursachen.
+**Depression.** Der Zusammenbruch von Motivation und Ausdauer kann auch in einem depressiven Zustand auftreten. In der Metaanalyse von Kotov und Kollegen (2010), die 175 Studien zusammenfasst, hatten die analysierten depressiven, Angst- und Substanzgebrauchsgruppen im Durchschnitt eine niedrigere Gewissenhaftigkeit (mittleres d = −1,01); der Zusammenhang war in Patientengruppen stärker als in Bevölkerungsstichproben. Das ist kein Diagnoseinstrument und zeigt auch nicht die Richtung der Ursachen.
 
-**Lebensabschnitt.** Mit einem kleinen Kind oder während einer Krankheit ist geringere Organisiertheit eine realistische Anpassung, keine Veränderung des Merkmals.
-
-Wichtig ist, dass der Wert auch die Lebenslage widerspiegelt: Wenn jetzt viel Belastung oder wenig Schlaf da ist, kann die Regelmäßigkeit vorübergehend nachlassen. Deshalb lohnt es sich, das Ergebnis nach einigen Monaten erneut auszufüllen und die beiden Werte zu vergleichen.
+**Lebensabschnitt.** Mit einem kleinen Kind, an einer neuen Arbeitsstelle, bei einem Umzug oder während einer Krankheit ist geringere Organisiertheit eine realistische Anpassung, keine Veränderung des Merkmals. Interessant ist deshalb nicht, wo du bei einem einzelnen Ausfüllen landest, sondern wie gut dein Stil zu deinen aktuellen Aufgaben passt; es lohnt sich, das Ergebnis nach einigen Monaten erneut auszufüllen und die beiden Werte zu vergleichen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die drei Bereiche (unter 30, 31–42, über 43) sind die eigenen der Plattform; eine veröffentlichte Norm stützt sie nicht.
+Die Plattform markiert fünf Bereiche (22 oder weniger, 23–30, 31–42, 43–50, 51 oder mehr); das sind lokale Vereinbarungen, die sich aus dem Umfang der Skala ergeben, und keine veröffentlichte Norm stützt sie. Für die Beschreibung werden die beiden äußeren Bereiche mit ihrem Nachbarn zusammengefasst.
 
-**Niedrig (unter 30).** Ein lockerer, flexiblerer Stil. Du folgst lieber dem Augenblick als dem Plan und erträgst Regeln und Routine schwerer.
+**Niedrig (30 oder weniger; auf der Plattform bis 22 „sehr niedrig“).** Ein lockerer, flexiblerer Stil. Du folgst lieber dem Augenblick als dem Plan und erträgst Regeln und Routine schwerer.
 
 **Mittel (31–42).** Du hast ein System und bleibst trotzdem biegsam. Die Situation bestimmt, wann du planst und wann du die Dinge laufen lässt.
 
-**Hoch (über 43).** Eine organisierte, ausdauernde, zielorientierte Funktionsweise. Du bringst in der Regel zu Ende, was du anfängst, und man kann sich auf dich verlassen.
+**Hoch (43 oder mehr; auf der Plattform ab 51 „sehr hoch“).** Eine organisierte, ausdauernde, zielorientierte Funktionsweise. Du bringst in der Regel zu Ende, was du anfängst, und man kann sich auf dich verlassen.
 
 Kein Bereich ist ein Urteil: Prüfe, ob dein Stil zu deinen Aufgaben und deinen Beziehungen passt.
 
-
-Es lohnt sich, den Wert auch an deinem eigenen Lebensabschnitt zu messen. Eine neue Arbeitsstelle, ein kleines Kind oder ein Umzug wirbeln die Regelmäßigkeit vorübergehend durcheinander, und davon kann auch der Wert schwanken. Interessant ist deshalb nicht, wo du bei einem einzelnen Ausfüllen landest, sondern wie gut dein Stil zu deinen aktuellen Aufgaben passt und was du mit wenig Energie durchhalten kannst.
 ## Die sechs Facetten der Gewissenhaftigkeit
 
 Die sechs Facetten sind nur ein Beispiel; aus zwei Items lässt sich kein verlässlicher Teilwert berechnen.
@@ -274,6 +274,10 @@ Was lohnt sich zu beobachten? Statt die Struktur zu verlieren, lernte Edit schri
 [kérdés] Wann hast du zuletzt eine Zeitspanne ungeplant verstreichen lassen, und was hast du dabei gefühlt?
 
 **Was zeigen die drei Geschichten zusammen?** Réka bekam eine ausgesprochene Grenze, Marci eine äußere Erinnerung, Edit langsame Freiheit. Alle drei Lösungen passten das Umfeld und die Gewohnheit an das Merkmal an, keine wollte das Merkmal austauschen.
+
+## Äußere Struktur bei einem sehr niedrigen Wert
+
+[modell] Wenn dein Wert sehr niedrig ist und das Anfangen seit Monaten schwerfällt, fehlt es nicht an Willenskraft: Eine äußere Struktur kann ersetzen, was das innere System nicht gibt. Ein gemeinsamer Plan kann aus drei Schritten bestehen. Zuerst zerlege die größte offene Aufgabe in Schritte, die je zehn Minuten dauern. Dann sag einem Partner, einer Kollegin oder einem Freund, welchen Schritt du bis wann übernimmst, und bitte darum, zum vereinbarten Zeitpunkt einfach nachzufragen. Zuletzt schaut euch am Ende der Woche gemeinsam an, was erledigt wurde und was hängen geblieben ist; das Hängenbleiben ist eine Information, kein Urteil. Wenn der Plan wochenlang nicht funktioniert oder du eine Aufmerksamkeitsstörung vermutest, hole dir eine fachliche Einschätzung, wie im Abschnitt „Wann lohnt es sich, Hilfe zu suchen?“ beschrieben.
 
 ## Beispiele für die Kommunikation
 

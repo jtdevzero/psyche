@@ -41,9 +41,11 @@ Why your score is just this much, the items do not reveal. A few conceivable pat
 
 [modell] One is natural tendency: some people generally analyze their inner states more, while others are less inclined to. Another is language: if sexuality was an unspeakable topic at home, at school or among friends, few words are available for naming what you feel, and an unnamed feeling stays less in your attention.
 
-[magyarázat] The third is protection: if desire was paired with shame, warning or a bad experience, attention may turn away from it. In that case, caution is the explanation, not indifference. The fourth is later experience: an intimate relationship, a good conversation, a book or therapy can open what was closed, and a hurtful situation can close it.
+[modell] The third is protection: if desire was paired with shame, warning or a bad experience, attention may turn away from it. In that case, caution is the explanation, not indifference. The fourth is later experience: an intimate relationship, a good conversation, a book or therapy can open what was closed, and a hurtful situation can close it.
 
-[kutatás] In 1986, Barlow discussed in a theoretical review the role of anxiety and cognitive interference among the causes of sexual dysfunction. From this it follows that the content and quality of attention are important, but how any one person's pattern came about cannot be read from it.
+[modell] Barlow's 1986 theoretical review discusses the role of anxiety and cognitive interference among the causes of sexual dysfunction. This is not a measured result but a model: it suggests that the content and quality of attention may be important, but how any one person's pattern came about cannot be read from it.
+
+If avoidance after sexual violence or abuse lies in the background, it is not a flaw and not "low awareness" but protection: attention turns away because inner signals may evoke pain or danger. There is no need to hurry, and it is not for you to solve alone. If the memory of abuse troubles you, or bodily sensations are frightening, ask for support from a confidential professional (psychologist, trauma-focused therapist, family doctor). If you feel hopeless or might harm yourself, call the Lelki Elsősegély Telefonszolgálat (116-123); in immediate danger, 112.
 
 ## Unmet needs and inner conflict
 
@@ -53,7 +55,7 @@ The tension appears between two sides: you would like to know exactly what you w
 
 ## How the voice sounds in the body and in language
 
-A person with high consciousness also describes their state in words: "right now I'm more calm", "this tension is somewhere else". With low consciousness it is more common that the feeling arrives only as a bodily signal (warmth, tightness, restlessness), the word for it is missing, or it stays general ("weird", "I don't know").
+[modell] A person with high consciousness also describes their state in words: "right now I'm more calm", "this tension is somewhere else". With low consciousness it is more common that the feeling arrives only as a bodily signal (warmth, tightness, restlessness), the word for it is missing, or it stays general ("weird", "I don't know").
 
 It can be useful to observe where the inner signal shows up first. This is not a diagnostic question, only one window of self-knowledge.
 
@@ -114,58 +116,74 @@ No range is a value judgment.
 
 ## Cases
 
-Réka, Tamás and Margit are not real people; their stories sketch three conceivable variations.
+Boglarka, Domokos, Ibolya and Dorina are not real people; their stories sketch four conceivable variations.
 
-### Réka, 34, accountant
+### Boglarka, 34, accountant
 
-Réka knows when her mood changes. She keeps a diary where she records bodily sensations and mood as well. This helps her, but in her relationship she sometimes feels that her partner finds it too analytical.
+Boglarka knows when her mood changes. She keeps a diary where she records bodily sensations and mood as well. This helps her, but in her relationship she sometimes feels that her partner finds it too analytical.
 
-[példa] Réka is very conscious, and she uses this well, but her partner does not process everything in the same way.
+[példa] Boglarka is very conscious, and she uses this well, but her partner does not process everything in the same way.
 
 > "You have words for everything, and I only have a feeling."
 > "And that feeling is good too, it doesn't need a word."
 > "Then tell me about it in whatever way is easy for you."
 
-Réka smiles, and in the following weeks she explains less and asks more.
+Boglarka smiles, and in the following weeks she explains less and asks more.
 
-What is worth noticing? Here, consciousness is not a competition with the partner, but a search for a shared language.
+What is worth observing? Awareness here is not a competition with the partner but a search for a shared language.
 
 [kérdés] How could you share your observations in a way that is comfortable for the other person too?
 
-### Tamás, 52, teacher
+### Domokos, 52, teacher
 
-Until now Tamás has hardly thought about his inner sexual world. After a long illness he began a new relationship, and now for the first time he feels that he does not know what he would like.
+Until now Domokos has hardly thought about his inner sexual world. After a long illness he started a new relationship, and for the first time he feels that he does not know what he wants.
 
-[példa] In Tamás's case, inner consciousness builds slowly. There is nothing wrong with him: until now he simply had nothing to find words for.
+[példa] In Domokos, inner awareness builds slowly. There is nothing wrong with him: he simply had nothing so far to find words for.
 
-> "I can't tell you what I would like."
-> "You don't have to right now. What did you feel when we were sitting on the shore?"
-> "Calm. And some kind of warmth."
+> "I can't tell you what I want."
+> "You don't have to now. What did you feel when we sat on the shore?"
+> "Calm. And some warmth."
 
-Tamás remarks: at the beginning, that much is enough.
+Domokos notes: at the beginning, even this is enough.
 
-Notice: here it was the small, concrete signs that moved things forward, not great self-analysis.
+What is worth observing? Here small, concrete signs moved things forward, not grand self-analysis.
 
 [kérdés] Which calm, pleasant moment last gave you a sign of what feels good?
 
-### Margit, 67, retired nurse
+### Ibolya, 67, retired postal worker
 
-For decades Margit avoided thinking about her sexual feelings, because in her family it was taboo. In her widowhood she is now interested, but ashamed.
+For decades Ibolya avoided thinking about her sexual feelings, because in her family this was taboo. Now, widowed, she is curious, but ashamed.
 
-[példa] For Margit, avoidance was protection. Now curiosity and shame are present at the same time.
+[példa] For Ibolya, avoidance was protection. Now curiosity and shame are present at the same time.
 
-> "At my age it's no longer proper to think about such things."
+> "At my age one shouldn't think about such things."
 > "Who said that?"
 > "My mother. But she hasn't been alive for a long time."
 > "Then today you can decide what suits you."
 
-Margit talks to her family doctor about some bodily changes, and buys a book.
+Ibolya talks to her family doctor about a few bodily changes, and buys a book.
 
-Notice: saying the shame out loud is also progress, and there is no need to hurry with it.
+What is worth observing? Saying the shame out loud is progress too, and there is no need to hurry with it.
 
-[kérdés] Which old "proper or not proper" rule would you carry on, and which would you let go?
+[kérdés] Which old "what's proper" rule would you carry on, and which would you let go?
 
-**What the three stories have in common:** consciousness is a tool, not a goal. Réka used it for a shared language, Tamás for a new beginning, Margit for loosening an old shame.
+### Dorina, 29, freelancer
+
+Dorina lives in a relationship with a woman, and she notices that the conversations around her mostly start from somewhere other than her own experience. It is hard for her to find words for what she feels, because the patterns she has seen do not feel like hers.
+
+[példa] For Dorina the difficulty is not a lack of awareness but a lack of shared language: much of the literature concerns heterosexual couples, so there are few yardsticks against which she could compare herself.
+
+> "I don't know if this means the same for me."
+> "Let's not start from the questions. What have you observed?"
+> "That before closeness, my mood changes first."
+
+Dorina starts describing in her own words what happens to her, and she discusses this with her partner.
+
+What is worth observing? The questionnaire's items do not fit every life situation; your own observation is valid even if the language of the scale is not exactly yours.
+
+[kérdés] Which word or image expresses your inner signal better than the questionnaire's sentences?
+
+**What the four stories have in common:** awareness is a tool, not a goal. Boglarka used it for a shared language, Domokos for a new beginning, Ibolya for dissolving old shame, Dorina for finding her own words.
 
 ## Communication examples
 
@@ -178,7 +196,7 @@ Possible sentences, not prescriptions.
 
 ## Exercises
 
-Four small experiments follow. If any of them brings up distressing memories, anxiety or strong shame, stop and turn to someone you trust or to a professional.
+Five small experiments follow. If any of them brings up distressing memories, anxiety or strong shame, stop and turn to someone you trust or to a professional.
 
 ### 1. Three-word diary
 
@@ -204,7 +222,15 @@ Write down ten words that describe different shades of attraction, mood and calm
 
 *Be careful:* sharing is not required.
 
-### 4. One sentence for your partner
+### 4. Slow body-sensation observation
+
+*What it is good for:* observing inner signals without pressure. *How long:* two weeks, twice a week, three minutes.
+
+Sit or lie down comfortably. First observe your breathing. Then scan your body from your feet to your head, and at each place note only: warm, cold, tense or relaxed. Do not look for sexual content; it is enough to notice what is there.
+
+*Be careful:* stop immediately if anxiety, dizziness, a distressing memory or numbness comes; open your eyes, look around and name three things you see. If this happens often, talk to a professional.
+
+### 5. One sentence for your partner
 
 *What it is good for:* letting inner observation pass into the relationship. *How long:* one week.
 

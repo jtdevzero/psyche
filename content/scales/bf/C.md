@@ -18,23 +18,23 @@ updated: 2026-12-15
 
 Az eredmény munkastílust ír le, nem helyezést: a rendszeresség és a rugalmasság egyaránt lehet erősség. A pontösszeg 12 és 60 közötti, a határok a felület saját megállapodásai.
 
-[magyarázat] A lelkiismeretesség nem azonos a perfekcionizmussal és a kötelességtudattal sem: a vonásnak hatféle aspektusa van, és közülük nem mind működik egyformán, ha a szorongás magas.
+[magyarázat] A lelkiismeretesség nem azonos a perfekcionizmussal és a kényszerességgel: a vonásnak hatféle aspektusa van, és közülük nem mind működik egyformán, ha a szorongás magas.
 
 [kérdés] Mikor segített a rendszerességed, és mikor kötött meg inkább, mint segített?
 
 ## Mit mér a skála, és mit nem {d}
 
-Ez a tartomány hat aspektusból áll, és mindegyikhez két tétel tartozik: önhatékonyság, rendszeretet, kötelességtudat, teljesítményre törekvés, önfegyelem, óvatosság. Tételenként egytől ötig jelölsz, így tizenkettőtől hatvanig juthatsz.
+Ez a tartomány hat aspektusból áll, és mindegyikhez két tétel tartozik: önhatékonyság, rendszeretet, kötelességtudat, teljesítményre törekvés, önfegyelem, óvatosság. Tételenként egytől ötig jelölsz, így tizenkettőtől hatvanig juthatsz. A tizenkét tételből hat fordított: itt a magasabb egyetértés alacsonyabb lelkiismeretességet jelent (például a „Rendetlen vagyok” vagy a „Halogatok”), és a felület ezt automatikusan megfordítja. Ha ezekre ellentétesen válaszolsz, mint az azonos aspektus másik tételére, az eredményed érezhetően ingadozik.
 
-Ez egy modell-alapú rövid változat az IPIP-szerkezet nyomán, nem a hivatalos NEO-tételsor. A magyar mondatok helyi fordítások, validációjukról nem találtam közlést. A 22, 30, 42 és 50-es határ a skála terjedelméből adódó belső konvenció, nem mért norma, ezért nem árulja el, a lakosságban hol helyezkedsz el.
+Ez egy modell-alapú rövid változat az IPIP-szerkezet nyomán, nem a hivatalos NEO-tételsor. A magyar mondatok helyi fordítások, validációjukról nem találtam közlést. A „Teljesítményre törekvés” aspektus egyik fordított tétele („Elégedett vagyok a jelenlegi teljesítményemmel”) valójában az elégedettséget méri, ami nem pontosan a törekvés ellentéte; ezt az aspektust ezért különösen óvatosan olvasd. A 22, 30, 42 és 50-es határ a skála terjedelméből adódó belső konvenció, nem mért norma, ezért nem árulja el, a lakosságban hol helyezkedsz el.
 
 A skála nem mondja meg, mennyire vagy hatékony, ügyes vagy sikeres. Nem méri az intelligenciát, a motivációt egy konkrét feladathoz, és nem azonos a kényszerességgel. Az önbeszámoló tükrözi, hogy rendszeresnek látod-e magad, ami hangulattól, életszakasztól és a környezeted elvárásaitól is függ. Egy hosszú, zűrös időszak után a pontszámod alacsonyabb lehet, mint egy rendezett időszakban.
 
 ## Hogyan működik {d}
 
-A lelkiismeretesség lényege az, hogy a cselekvéseidet a hosszabb távú célok irányítják, nem a pillanatnyi kedv. A magas pontszámú ember gyakrabban halasztja el az azonnali jutalmat a későbbi eredményért, és szívesen követ szabályt. Az alacsony pontszámú ember rugalmasabban reagál a pillanatra.
+[modell] A lelkiismeretesség lényege, hogy a cselekvéseidet a hosszabb távú célok irányítják, nem a pillanatnyi kedv. A magas pontszámú ember gyakrabban halasztja el az azonnali jutalmat a későbbi eredményért, és szívesebben követ szabályt; az alacsony pontszámú rugalmasabban reagál a pillanatra. Ez az Öt Faktor modell leírása, nem a skálából mért mechanizmus.
 
-Ez a mechanizmus működik a szokásokban is: aki lelkiismeretes, annak a napirend, a lista és a határidő rendszerint kevesebb erőfeszítésbe kerül, mert szokássá vált. A vonás részben magától működik, részben a tudatos önkontrollon múlik.
+[modell] A szokásokban is így működhet: akinél a lelkiismeretesség magas, annál a napirend, a lista és a határidő rendszerint kevesebb erőfeszítésbe kerülhet, mert szokássá vált. A vonásnak tehát lehet automatikus és tudatos, önkontrollon múló része is, de ezek arányát a kérdőív nem méri.
 
 [példa] Két diák ugyanarra a vizsgára készül. Az egyik három héttel előtte beosztja a tananyagot, és minden nap megtanul egy részt. A másik az utolsó héten ül neki, és éjszakánként tanul. Mindketten átmennek, de az első nyugodtabb, a második kevesebbet alszik, és gyorsabban fárad el.
 
@@ -48,19 +48,19 @@ A lelkiismeretesség a helyzettől sem független: ugyanaz az ember ott, ami fon
 
 A vonás eredetét a kérdőív nem képes feltárni. Ami következik, csak lehetséges magyarázat, és több is igaz lehet egyszerre.
 
-[kutatás] A Vukasović–Bratko-féle metaanalízis (2015) 62 független hatásméretből és több mint százezer emberből indult ki. A személyiségvonások különbségeinek átlagosan 40%-át írta a genetika, 60%-át a környezet számlájára; az ikervizsgálatokból 0,47, a család- és örökbefogadási vizsgálatokból 0,22 jött ki.
+[kutatás] A Vukasović–Bratko-féle metaanalízis (2015) 62 független hatásméretet összegzett, amelyek együtt több mint százezer résztvevőt képviseltek. A személyiségvonások egyéni különbségeinek átlagosan 40%-át írta a genetika, 60%-át a környezet számlájára; az ikervizsgálatokból 0,47, a család- és örökbefogadási vizsgálatokból 0,22 jött ki. Az átlag a személyiségmodellek egészére vonatkozik, a lelkiismeretességre külön szám ebből a leírásból nem olvasható ki.
 
 [magyarázat] Az, hogy a te lelkiismeretességed mekkora része alkati, az átlagból nem derül ki. Annyi látszik, hogy a vonás részben öröklött, részben a környezet alakítja.
 
-[modell] Az elmélet szerint a vonást erősítheti, ha gyerekként következetes keretet, kiszámítható napirendet, a feladatok befejezéséért járó elismerést és példát kaptál rendszeres felnőttektől. Gyengítheti a kaotikus vagy túlzottan szigorú környezet, ahol a szabályok önkényesek voltak. Egy további út a későbbi tapasztalat: a munka, a gyerekvállalás vagy egy fontos cél gyakran növeli a rendszerességet.
+[modell] Az elmélet szerint a vonást erősítheti, ha gyerekként következetes keretet, kiszámítható napirendet, a feladatok befejezéséért járó elismerést és példát kaptál rendszeres felnőttektől. Gyengítheti a kaotikus vagy túlzottan szigorú környezet, ahol a szabályok önkényesek voltak. Egy további lehetséges út a későbbi tapasztalat: egy új szerep vagy egy fontos cél több rendszerességet kívánhat, és ez szokássá is válhat.
 
-[kutatás] Roberts és munkatársai (2006) 92 hosszmetszeti mintát összegző elemzésében a lelkiismeretesség a fiatal felnőttkorban nőtt a legtöbbet, a társas dominanciával és az érzelmi stabilitással együtt; a hosszabb követésű és fiatalabb mintákban a változás nagyobb volt.
+[kutatás] Roberts és munkatársai (2006) 92 hosszmetszeti mintát összegző elemzésében a lelkiismeretesség, a társas dominancia és az érzelmi stabilitás átlagosan főként a fiatal felnőttkorban (20 és 40 éves kor között) nőtt. A vonásokat együtt nézve a hosszabb követésű és a fiatalabb kohorszú vizsgálatokban nagyobb volt a változás; ezt a lelkiismeretességre külön nem bontották.
 
-[magyarázat] A lelkiismeretesség tehát nem rögzített: az életkorral és a szerepekkel általában együtt nő, de az egyéni pálya eltérhet.
+[magyarázat] A lelkiismeretesség tehát nem rögzített: a csoportátlag szerint fiatal felnőttkorban emelkedhet, de az egyéni pálya eltérhet. Hogy ebben a munka, a gyerekvállalás vagy egy fontos cél szerepet játszik-e, az összefoglaló alapján nem állítható.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A lelkiismeretességhez a kontroll és a kiszámíthatóság szükséglete kötődik. Magas pontszámnál az, hogy a dolgok a helyükön legyenek, és számíthass magadra. Alacsony pontszámnál a szabadság és a rugalmasság szükséglete.
+[modell] A lelkiismeretességhez a kontroll és a kiszámíthatóság szükséglete kapcsolódhat. Magas pontszámnál az, hogy a dolgok a helyükön legyenek, és számíthass magadra. Alacsony pontszámnál a szabadság és a rugalmasság szükséglete állhat előtérben.
 
 **Magas lelkiismeretességnél** a szükséglet gyakran a megnyugvás és az „elég jó” elfogadása. Ha ez hiányzik, perfekcionizmus, túlterheltség és a pihenés bűntudata jelentkezhet.
 
@@ -102,11 +102,13 @@ A lelkiismeretesség akkor lép működésbe, ha határidő, felelősség, elvá
 
 **Család.** A szülők rendszeressége biztonságot ad a gyerekeknek, de a merev szabályok feszültséget szülhetnek. A túl laza közeg bizonytalanságot okozhat.
 
-**Munka.** A lelkiismeretesség a munkahelyi teljesítmény egyik stabil előrejelzője, és a megbízhatóság értéket jelent. A túlzott lelkiismeretesség viszont túlóraként, delegálási nehézségként és perfekcionizmusként jelenhet meg.
+**Munka.** A megbízhatóság a legtöbb munkahelyen értéket jelent. A túlzott lelkiismeretesség viszont túlóraként, delegálási nehézségként és perfekcionizmusként jelenhet meg. [modell] Hogy ugyanaz a pontszám milyen következménnyel jár, a környezettől is függ: merev, ellenőrző közegben a rendszeresség biztonságot ad, de a változást nehezíti, rugalmas, projektalapú közegben a lazább stílus is jól működhet, a magas pontszámúnak viszont több terhet jelenthet a kiszámíthatatlanság. A rendszeresség nem erkölcsi értékmérő: nem attól vagy jobb ember, hogy pontosabban vezeted a naptáradat.
 
-**Tanulás.** A tanulmányi teljesítménynél a lelkiismeretesség az egyik legerősebb személyiségjegy, és a kitartó munka sokat segít.
+**Tanulás.** Poropat (2009) összefoglalója szerint a tanulmányi teljesítménnyel a lelkiismeretesség a barátságossággal és a nyitottsággal együtt mutatott szignifikáns összefüggést. Ez csoportátlag; a kitartó munka egyéni helyzetben is sokat segíthet, de nem garancia.
 
 **Egészség.** Bogg és Roberts 2004-es metaanalízise 194 vizsgálat alapján azt találta, hogy a lelkiismeretesség-szerű vonások az összes kockázatos egészségmagatartással (dohányzás, túlzott alkoholfogyasztás, kockázatos vezetés, erőszak, kábítószer-használat és mások) negatívan, az egészségvédő magatartásokkal pozitívan függtek össze. A kapcsolat korrelációs: nem jelenti, hogy a vonás önmagában védelmet ad.
+
+**Jóllét.** [kutatás] Anglim és munkatársai (2020) 462 vizsgálatból (összesen 334 567 fő) összegezték, hogyan függ össze az Öt Faktor és a HEXACO a szubjektív és a pszichológiai jólléttel. Az eredmény szerint a neuroticizmus, az extraverzió és a lelkiismeretesség a leglényegesebb. [magyarázat] A lelkiismeretesség tehát átlagosan együtt jár a jobb jólléttel, de ez korrelációs csoportösszefüggés: a rendszeresség sem előfeltétele, sem garanciája a jóllétnek, és a te életedben a kapcsolat másképp alakulhat.
 
 **Pénz és mindennapok.** A rend a számlák, az adók és a hivatalos ügyek intézésében segít, míg az alacsony pontszám kihívás lehet, ha ezek szétszórtan érkeznek.
 
@@ -128,28 +130,26 @@ A lelkiismeretesség akkor lép működésbe, ha határidő, felelősség, elvá
 
 **Neuroticizmus.** A neuroticizmus a negatív érzelmek gyakoriságát méri, és a lelkiismeretességgel együtt is magas lehet: ilyenkor a szorongás hajtja a teljesítményt.
 
+[modell] **Együttállások.** Magas lelkiismeretesség és magas neuroticizmus mellett a rendszeresség gyakran a bizonytalanság elleni védekezés is: sokat ellenőrzöl, nehezen engedsz el, és a hiba félelme hajt, nem a cél öröme. Magas lelkiismeretesség és alacsony nyitottság mellett a bevált rend kényelmes, de a változás vagy a szokatlan megoldás nehezebben fér bele. Alacsony lelkiismeretesség és magas nyitottság mellett sok az ötlet, de a megvalósításhoz külső keret kell. Ezek leíró minták, nem típusok; a kérdőív az együttállás okát nem mutatja meg, és a Neuroticizmus, illetve a Nyitottság eredményét külön kell olvasnod.
+
 **Figyelemzavar.** Állandó szervezetlenség és halogatás mögött felnőttkori figyelemzavar is meghúzódhat. A kérdőív ezt nem dönti el; ha gyerekkorod óta jelen van, és több életterületen gondot okoz, érdemes szakemberrel átbeszélned.
 
-**Depresszió.** A motiváció és a kitartás összeomlása depressziós állapotban is jelentkezhet. Kotov és munkatársai (2010) 175 vizsgálatot összegző metaanalízisében minden elemzett depressziós, szorongásos és szerhasználati csoport alacsonyabb lelkiismeretességgel társult (átlagos d = -1,01). Ez nem diagnosztikai eszköz, és az okok irányát sem jelzi.
+**Depresszió.** A motiváció és a kitartás összeomlása depressziós állapotban is jelentkezhet. Kotov és munkatársai (2010) 175 vizsgálatot összegző metaanalízisében a vizsgált depressziós, szorongásos és szerhasználati csoportok átlagosan alacsonyabb lelkiismeretességűek voltak (átlagos d = -1,01); a betegcsoportokban a kapcsolat erősebb volt, mint a népességi mintákban. Ez nem diagnosztikai eszköz, és az okok irányát sem jelzi.
 
-**Életszakasz.** Kisgyerek mellett vagy betegség alatt az alacsonyabb szervezettség reális alkalmazkodás, nem vonásváltozás.
-
-Fontos, hogy a pontszám az élethelyzetet is tükrözi: ha most sok a teher vagy kevés az alvás, a rendszeresség átmenetileg romolhat. Ezért érdemes az eredményt több hónap múlva újra kitölteni, és a két értéket összevetni.
+**Életszakasz.** Kisgyerek mellett, új munkahelyen, költözéskor vagy betegség alatt az alacsonyabb szervezettség reális alkalmazkodás, nem vonásváltozás. Ezért nem az az érdekes, hogy egyetlen kitöltéskor hova esel, hanem hogy a stílusod mennyire illik a jelenlegi feladataidhoz; érdemes az eredményt több hónap múlva újra kitölteni, és a két értéket összevetni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv (30 alatt, 31–42, 43 fölött) a felület sajátja; publikált norma nem támasztja alá.
+A felület öt sávot jelöl (22 vagy kevesebb, 23–30, 31–42, 43–50, 51 vagy több); ezek a skála terjedelméből adódó helyi megállapodások, publikált norma nem támasztja alá őket. A leíráshoz a két szélső sávot a szomszédjával vontuk össze.
 
-**Alacsony (30 alatt).** Lazább, rugalmasabb stílus. Szívesebben követed a pillanatot, mint a tervet, és nehezebben viseled a szabályokat és a rutint.
+**Alacsony (30 vagy kevesebb; a felületen 22-ig „nagyon alacsony”).** Lazább, rugalmasabb stílus. Szívesebben követed a pillanatot, mint a tervet, és nehezebben viseled a szabályokat és a rutint.
 
 **Közepes (31–42).** Van rendszered, mégis hajlékony maradsz. A helyzet szabja meg, mikor tervezel, és mikor hagyod menni a dolgokat.
 
-**Magas (43 fölött).** Szervezett, kitartó, célorientált működés. Általában végigviszed, amit elkezdesz, és számíthatnak rád.
+**Magas (43 vagy több; a felületen 51-től „nagyon magas”).** Szervezett, kitartó, célorientált működés. Általában végigviszed, amit elkezdesz, és számíthatnak rád.
 
 Egyik sáv sem ítélet: azt vizsgáld, hogy a stílusod megfelel-e a feladataidnak és a kapcsolataidnak.
 
-
-Érdemes a pontszámot a saját életszakaszodhoz is mérni. Egy új munkahely, egy kisgyerek vagy egy költözés átmenetileg felforgatja a rendszerességet, és ettől a pontszám is ingadozhat. Ezért nem az az érdekes, hogy egyetlen kitöltéskor hova esel, hanem hogy a stílusod mennyire illik a jelenlegi feladataidhoz, és mi az, amit kevés energiával is meg tudsz tartani.
 ## A lelkiismeretesség hat aspektusa
 
 A hat aspektus csak példa; két tételből megbízható részpontot nem lehet kiszámolni.
@@ -174,9 +174,9 @@ A vonásnál gyakran fontosabb a rendszer, mint az akarat. A következő elvek s
 
 **Külső jelzések.** Naptár, lista, emlékeztető, megállapodás egy baráttal: a külső struktúra tehermentesíti a belső akaraterőt.
 
-**A „jó elég” szabálya.** Magas pontszámnál előre döntsd el, mikor van kész egy feladat. Ha a határ kimondott, könnyebb abbahagyni.
+**Az „elég jó” szabálya.** Magas pontszámnál előre döntsd el, mikor van kész egy feladat. Ha a határ kimondott, könnyebb abbahagyni.
 
-**Pihenés mint feladat.** Tedd a naptárba, és kezeld a többi feladat mellett fontos feladatként.
+**A pihenés beütemezése.** Írd be a naptárba, ahogy a megbeszéléseidet: ez is időpont, amelyet nem tolsz el.
 
 **Hibakezelés.** Ha kimarad egy nap, a következő napon folytasd. A szokás nem szakad meg egy kihagyástól.
 
@@ -190,7 +190,7 @@ A személyiségvonásokat sokáig állandónak hitték, de a kutatások ennél �
 
 ## Perfekcionizmus és kiégés
 
-A magas lelkiismeretesség jól ismert ára a túlhajtás. A kutatás nem azt állítja, hogy a lelkiismeretesség árt, hanem hogy szorongással és kontrollkényszerrel együtt a hajtás kimerítővé válhat.
+A magas lelkiismeretesség jól ismert ára a túlhajtás. [modell] Nem az a gond, hogy lelkiismeretes vagy: a szorongással és a kontrollkényszerrel együtt a hajtás válhat kimerítővé.
 
 **Hogyan ismerheted fel?** A feladat befejezése után sem érzel megnyugvást; mindig van, ami „még nem tökéletes”; a pihenést bűnnek éled meg; a hibák napokig foglalkoztatnak; másokat is a magad mércéjével mérsz.
 
@@ -202,7 +202,7 @@ A magas lelkiismeretesség jól ismert ára a túlhajtás. A kutatás nem azt á
 
 Alacsony pontszámnál gyakori a halogatás, ám ez nem sima lustaság. Mögötte kudarctól való félelem, homályos feladat, a kellemetlen érzés kerülése vagy fáradtság is lehet.
 
-**A kellemetlenség elkerülése.** A feladat rossz érzést vált ki, ezért az agy azonnali enyhülést keres. A halasztás ezt megadja, de a feszültség nő.
+**A kellemetlenség elkerülése.** A feladat kellemetlen érzést kelt, és a halasztás ezt rövid időre enyhíti. Közben a feszültség nő.
 
 **A feladat felbontása.** A túl nagy vagy elmosódott feladatot nehéz elkezdeni. Egy kézzelfogható, ötperces első lépés („megnyitom a dokumentumot, és leírom a címet”) lejjebb viszi a küszöböt.
 
@@ -224,13 +224,13 @@ Mindkét irány a hétköznapi működés része. Szakember akkor kell, ha a ren
 
 ## Esetek
 
-Réka, Marci és Edit kitalált szereplők, valós személyekre nem utalnak. Három elképzelhető utat rajzolnak, a tiéd más lehet.
+Vanda, Marci és Edit kitalált szereplők, valós személyekre nem utalnak. Három elképzelhető utat rajzolnak, a tiéd más lehet.
 
-### Réka, 34 éves, projektmenedzser
+### Vanda, 34 éves, projektmenedzser
 
-Réka a csapat „megbízható” embere: ő jegyzetel, ő küldi az emlékeztetőket, és az utolsó kört is ő ellenőrzi. A főnöke szerint nélküle szétesne a projekt. Réka azonban hónapok óta alig alszik, mert éjszaka is a teendőlistán jár az esze. Hétvégén is dolgozik, pihenés közben pedig bűntudata van.
+Vanda a csapat „megbízható” embere: ő jegyzetel, ő küldi az emlékeztetőket, és az utolsó kört is ő ellenőrzi. A főnöke szerint nélküle szétesne a projekt. Vanda azonban hónapok óta alig alszik, mert éjszaka is a teendőlistán jár az esze. Hétvégén is dolgozik, pihenés közben pedig bűntudata van.
 
-[példa] Rékánál a magas lelkiismeretesség a túlterheltség kockázatával jár. A vonás erősség, de a határok hiánya kimeríti.
+[példa] Vandánál a magas lelkiismeretesség a túlterheltség kockázatával jár. A vonás erősség, de a határok hiánya kimeríti.
 
 A kolléganője egy ebédnél megkérdezi:
 
@@ -238,7 +238,7 @@ A kolléganője egy ebédnél megkérdezi:
 > „Rosszul csinálnák.”
 > „Rosszul, vagy másképp?”
 
-Réka elgondolkodik. Átad egy feladatot a junior kollégának, és előre megmondja, mi a „jó elég”. A kolléga másképp csinálja, de határidőre kész. Réka megjegyzi: „Nem lett olyan, mint az enyém, de működik.”
+Vanda elgondolkodik. Átad egy feladatot a junior kollégának, és előre megmondja, mi az „elég jó”. A kolléga másképp csinálja, de határidőre kész. Vanda megjegyzi: „Nem lett olyan, mint az enyém, de működik.”
 
 Mit érdemes megfigyelni? Az „elég jó” előre kimondott határa és az átadás kis kísérlete csökkentette a kontrollkényszert.
 
@@ -280,7 +280,11 @@ Mit érdemes megfigyelni? A struktúra elvesztése helyett Edit fokozatosan tanu
 
 [kérdés] Mikor hagytad utoljára, hogy egy időszak tervezetlenül teljen, és mit éreztél?
 
-**Mit mutat a három történet együtt?** Réka kimondott határt, Marci külső emlékeztetőt, Edit lassú szabadságot kapott. Mindhárom megoldás a környezetet és a szokást igazította a vonáshoz, a vonást nem akarta kicserélni.
+**Mit mutat a három történet együtt?** Vanda kimondott határt, Marci külső emlékeztetőt, Edit lassú szabadságot kapott. Mindhárom megoldás a környezetet és a szokást igazította a vonáshoz, a vonást nem akarta kicserélni.
+
+## Külső struktúra nagyon alacsony pontszámnál
+
+[modell] Ha a pontszámod nagyon alacsony, és a nekikezdés hónapok óta nehéz, nem akaraterő-hiányról van szó: a külső struktúra pótolhatja, amit a belső rendszer nem ad. Egy közös terv három lépésből állhat. Először bontsd le a legnagyobb nyitott feladatot olyan lépésekre, amelyek egyenként tíz percesek. Másodszor mondd el egy társnak, kollégának vagy barátnak, melyik lépést mikorra vállalod, és kérd meg, hogy a megbeszélt időpontban egyszerűen rákérdezzen. Harmadszor a hét végén nézd meg együtt, mi készült el, és mi akadt el; az elakadás információ, nem ítélet. Ha a terv hetekig sem működik, vagy figyelemzavarra gyanakszol, a „Mikor érdemes segítséget kérni?” rész szerint kérj szakmai véleményt.
 
 ## Kommunikációs példák
 
@@ -330,6 +334,6 @@ Hetente egyszer nézd át, mi készült el, mi marad, és mit adhatsz át vagy t
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A szöveg hét áttekintést használ, témák szerint: egészségmagatartás (Bogg és Roberts, 2004), tanulmányi teljesítmény (Poropat, 2009), változás az életkorral (Roberts, 2006), beavatkozások (Roberts, 2017), genetika (Vukasović, 2015), pszichiátriai diagnózisok (Kotov, 2010) és jóllét (Anglim, 2020). Csoportszintű összegzések, ok-okozati irányt nem bizonyítanak.
+[kutatás] A szöveg hét áttekintést használ, témák szerint: egészségmagatartás (Bogg és Roberts, 2004), tanulmányi teljesítmény (Poropat, 2009), változás az életkorral (Roberts, 2006), beavatkozások (Roberts, 2017), genetika (Vukasović és Bratko, 2015), pszichiátriai diagnózisok (Kotov és mtsai, 2010) és jóllét (Anglim és mtsai, 2020). A munkahelyi teljesítményre vonatkozó állítást ebből a forráskészletből nem lehet alátámasztani, ezért a fejezet nem is tesz ilyet. Csoportszintű összegzések, ok-okozati irányt nem bizonyítanak.
 
 Három korlátot jegyezz meg: rövid, elméleti keretre épülő kérdőív; nem validált magyar fordítás; a sávok nem normák. Szakember a szöveget nem nézte át, diagnózist pedig nem ad. A lelkiismeretesség sem erény, sem hiba. Ha a rendszeresség kényszerré vált, vagy a napjaidat hosszan tartó kimerültség, szorongás vagy lehangoltság nehezíti, háziorvos vagy pszichológus segíthet. A Lelki Elsősegély (116-123) folyamatosan hívható, közvetlen veszélyben a 112.

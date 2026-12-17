@@ -73,7 +73,7 @@ Sensitive times: birthdays, anniversaries, holidays, coming home after a trip, a
 
 **Partnership.** Holidays and small surprises can signal attention. It is important that the other person also understands what the gift means to you, and doesn't feel it to be a question of money.
 
-**Family.** In many families traditional gift-giving is part of love. For children and grandparents it can take on great emotional meaning.
+[modell] **Family.** In many families traditional gift-giving is part of love. For children and grandparents it can take on great emotional meaning.
 
 **Work.** A small gesture of appreciation, such as a small shared gift from colleagues, can create connection. Rules may apply to business gifts.
 
