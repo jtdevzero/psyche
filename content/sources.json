@@ -4214,6 +4214,17 @@
    "ref": "32451764",
    "year": 2021
   },
+  "snyder1991": {
+   "label": "Snyder és mtsai · The will and the ways: development and validation of an individual-differences measure of hope",
+   "type": "Mérőeszköz-fejlesztés és validálás (remény: akaraterő és utak)",
+   "ref": "2037968",
+   "year": 1991,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
+  },
   "ruch2010": {
    "label": "Ruch és mtsai · Humor as a character strength among the elderly: empirical findings on age-related changes and its contribution to satisfaction with life",
    "type": "Keresztmetszeti vizsgálat (42 964 fő)",

@@ -23,7 +23,7 @@ The three bands are an invention of the interface, with no normative data behind
 
 ## How it works {d}
 
-According to the model, in the language of service, care is visible: someone takes on part of the burden, and this expresses time, effort and attention too. When it is missing, “just words” can feel empty, and when help arrives, the relationship can seem more secure.
+[modell] According to the model, in the language of service, care is visible: someone takes on part of the burden, and this expresses time, effort and attention too. When it is missing, “just words” can feel empty, and when help arrives, the relationship can seem more secure.
 
 [kutatás] In 2022, Mostova and colleagues studied 100 heterosexual couples. The couples filled in how they would like to receive and express love in the five languages. Those who expressed their feelings the way their partner would have liked were more satisfied with their relationship, and sexually as well. For the role of empathy they found some support only among men.
 
@@ -36,6 +36,10 @@ According to the model, in the language of service, care is visible: someone tak
 [kutatás] In 2019, Gillespie and colleagues, based on 10,236 online responses, found that the perceived fairness of housework and shared expenses is related to relationship satisfaction and sexual frequency. A situation judged unfair to oneself predicted relationship quality more strongly than one judged unfair to the partner, and fairness of shared expenses was a stronger predictor than fairness of housework.
 
 [magyarázat] The sample was voluntary, and other factors also shape the relationship. It does indicate, though, that help is not just a “nice gesture”: whether you experience the distribution as fair matters too.
+
+[kutatás] Coy and Rodriguez (2023) studied 84 couples, analysing both partners' data together: people typically misjudge their partner's preferred ways of receiving affection, and this bias affected how they expressed affection; those who understood their partner's preferences more accurately were more satisfied with the relationship.
+
+[magyarázat] That is, a spoken request may help more than guessing: what matters is not whether service is your main language, but whether your partner knows what feels good to you.
 
 ## Where it may come from {d}
 

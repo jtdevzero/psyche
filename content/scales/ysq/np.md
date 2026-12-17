@@ -16,7 +16,7 @@ updated: 2026-12-14
 
 [modell] A negativizmus és pesszimizmus séma azt jelenti, hogy a figyelmed tartósan a rossz oldalra áll: a veszteségre, a kudarcra, a hibára, a lehetséges bajra. A jó eseményeket kicsinyíted vagy átmenetinek látod, a rosszakat nagyítod, és a jövőt kedvezőtlenre becsülöd. Gyakran jár együtt aggodalmaskodással, óvatoskodással és azzal a hittel, hogy a bajra előre kell készülni.
 
-A pontszám azt mutatja, mennyire hangolódik rá a gondolkodásod a negatívra. Nem azt méri, hogy realista vagy-e: a reális gondolkodás a jót és a rosszat egyaránt látja. Itt a hangsúly eltolódik, és nehéz belőle kimozdulni.
+A pontszám azt mutatja, mennyire hangolódik rá a gondolkodásod a negatívra. Nem azt méri, hogy realista vagy-e: a reális gondolkodás a jót és a rosszat egyaránt látja. Itt a hangsúly eltolódik, és a séma-elmélet szerint ebből nehéz kimozdulni, mert a minta saját magát erősíti.
 
 [magyarázat] A pesszimizmus biztonságérzetet adhat („ha nem remélek, nem csalódom”), de ára van: a jó pillanatok nem töltenek fel, és a környezeted is elfáradhat.
 
@@ -24,13 +24,15 @@ A pontszám azt mutatja, mennyire hangolódik rá a gondolkodásod a negatívra.
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdések azt tapogatják, számítasz-e rá, hogy a dolgok rosszra fordulnak, mennyit időzöl a veszteségnél és a hibánál, és milyen nehezen tudsz örülni egy jó hírnek. Az 1–6-os válaszok átlaga az eredmény. Young sématerápiás elmélete adja a keretet; a tételek magyar változata helyi fordítás, hazai érvényességi vizsgálatot nem találtam.
+A 11 tétel témái: a jó időszak átmenetinek látása, a jó után várt rossz, az „elővigyázatosság nem elég” érzése, a pénzügyi és a döntési aggodalom (katasztrófa-gondolkodás), a kis döntéseken való rágódás, a védekező várakozás („ha eleve nem remélek, nem csalódom”), a negatív oldalra figyelés, a pesszimizmus önleírása, a környezet visszajelzése („aggodalmaskodónak tartanak”) és mások lelkesedésének lehűtése. Az 1–6-os válaszok átlaga az eredmény.
+
+Az átlag mellett kiegészítő mutató az is, hány tételnél jelöltél 5-öt vagy 6-ot (az eredményoldalon „x / 11 tétel erősen jellemző”-ként látod). Ez nem határérték és nem diagnózis, nem validált: csak azt mutatja meg, hány állítás áll közel hozzád a leginkább, és az átlag mellett árnyalhatja a képet (például ugyanaz az átlag eredhet sok közepes vagy kevés, de erős válaszból). Young sématerápiás elmélete adja a keretet; a tételek magyar változata helyi fordítás, hazai érvényességi vizsgálatot nem találtam.
 
 Nem azt méri, hogy depressziós vagy-e. A depresszió diagnózisa klinikai vizsgálatot kíván, és a kedvetlenség, alvásváltozás, érdektelenség és más tünetek együttesét jelenti. A pontszám csak a gondolkodás és a figyelem irányát mutatja. Nem azonos az aggodalmaskodással, a szorongásos zavarokkal és a valóban nehéz élethelyzettel, bár ezekkel kapcsolódhat. Aki nehéz időszakban él, reális okokból is magasabb értéket jelölhet.
 
 ## Hogyan működik {d}
 
-A séma lényege egy szűrő. A tapasztalatok közül azt veszed észre és tárolod el, ami a rossz végkimenetelt támasztja alá, a jót pedig kivételnek vagy szerencsének könyveled el. Ez a szűrő gyors és automatikus, ezért a gondolataid „tényeknek” tűnnek.
+[modell] A séma lényege egy szűrő. A tapasztalatok közül azt veszed észre és tárolod el, ami a rossz végkimenetelt támasztja alá, a jót pedig kivételnek vagy szerencsének könyveled el. Ez a szűrő gyors és automatikus, ezért a gondolataid „tényeknek” tűnnek.
 
 [példa] Valaki hallja a főnöke szavát: „Alapvetően elégedett vagyok, de a jelentés végén a számokat még finomítsd.” Három mondatból az utolsót viszi haza. Este azon gondolkodik, vajon rejtegetnek-e még többet, és másnap a kollégák arcát fürkészi.
 
@@ -46,9 +48,13 @@ A kérdőívből nem látszik, a te borúlátó szűrőd miből nőtt ki. Több 
 
 [modell] Az elmélet szerint a séma olyan környezetben erősödhet, ahol a negatív gondolkodás modell volt: a szülők aggodalmaskodtak, a bajt jósolták, a jót kétkedéssel fogadták („ne örülj korán”). Máshol a gyerek hirtelen veszteséggel, betegséggel vagy bizonytalan helyzettel találkozott, és megtanulta, hogy a jó nem tart sokáig. Egy további útvonal a kritikus közeg: ahol a hibákat észrevették, a sikert természetesnek vették, ott a figyelem a hibára hangolódott. Előfordul, hogy a pesszimizmus védekezés: a rossz előre elképzelése kisebbíti a váratlan csalódás fájdalmát.
 
+[modell] Az alkat is szerepet játszhat: aki érzelmileg reaktívabb, vagy hajlamosabb a negatív érzelmekre (a Big Five neuroticizmus dimenzióját lásd a bf.N fejezetben), ugyanabból a környezetből könnyebben von le borúlátó tanulságot. A jelenlegi körülmények is számítanak: tartós anyagi bizonytalanság, betegség, veszteség vagy kimerítő időszak a hangolódást átmenetileg a rossz felé tolhatja, még ha a múltad nyugodt is volt. Ezek közül egyik sem igazolt nálad, a kérdőív csak a mostani mintát mutatja.
+
 [kutatás] Hét adatbázisból összegyűjtött 24 vizsgálat (serdülők 10–18, fiatal felnőttek 19–29 évesek) alapján a sémák összesített mértéke és a depressziós tünetek között nagy korrelációt számoltak (r = 0,56; 95%-os CI: 0,49–0,63). A kapcsolat a leszakadás és elutasítás, a korlátozott önállóság és teljesítmény, illetve a másokra irányítottság területén kissé erősebbnek adódott. A kor és a nem nem módosította érdemben az eredményt.
 
-[magyarázat] A negativizmus séma nem szerepel az említett területek között a vizsgálatban elkülönítve, ezért ebből közvetlenül nem lehet rá következtetni; az eredmény általánosan azt mutatja, hogy a korai sémák és a depressziós tünetek együtt járnak. A korrelációs adat nem jelzi az irányt.
+[kutatás] Pilkington és munkatársai (2021) 33 vizsgálatot összegző metaanalízise szerint a felnőttek sémapontszámai közepes, kisebb-nagyobb korrelációt mutattak a gyermekkori elhanyagolással és bántalmazással (például az érzelmi elhanyagolással r = 0,16 és 0,51 között), de a 33 vizsgálatból csak egy volt longitudinális.
+
+[magyarázat] A negativizmus/pesszimizmus séma a Young-féle V. tartományba (túlzott éberség és gátlás) tartozik, amely nem tartozott a Tariq-féle három kiemelt terület közé; hogy a két metaanalízis ezt a sémát külön vizsgálta-e, az absztraktokból nem derül ki, ezért ezekből közvetlenül nem lehet rá következtetni. Az eredmények általánosan azt mutatják, hogy a korai sémák, a kedvezőtlen gyermekkori tapasztalatok és a depressziós tünetek együtt járnak, de a korrelációs adat nem jelzi az irányt, és nem azt, hogy nálad ez történt.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -106,7 +112,7 @@ A fenntartó kör: a negatív várakozás aggodalmat és elkerülést hoz, ez cs
 
 **Barátság.** A panaszkodás vagy a borúlátás fáraszthatja a környezetet, ezért a barátságok egy része eltávolodhat.
 
-**Egészség.** Kisebb tünetnél is a legrosszabbra gondolhatsz, vagy az orvoshoz sem mersz menni. Az aggodalom és az elkerülés egyaránt veszélyes.
+**Egészség.** Kisebb tünetnél is a legrosszabbra gondolhatsz, vagy az orvoshoz sem mersz menni. Mindkettő hátráltathatja, hogy időben segítséget kapj.
 
 **Pénz.** Az óvatosság hasznos lehet, de a kényszeres spórolás vagy a halogatott döntés is a negatív várakozás jele.
 
@@ -128,9 +134,11 @@ A fenntartó kör: a negatív várakozás aggodalmat és elkerülést hoz, ez cs
 
 **Valós nehézség.** Betegség, veszteség vagy szűkös anyagi helyzet reális alapot adhat a borúlátásnak. Ilyenkor nem a gondolkodás hibás, hanem a helyzet nehéz.
 
+**Védekező pesszimizmus és személyiségvonások.** [modell] A borúlátás néha tudatos stratégia: valaki szándékosan a rosszat képzeli el, hogy felkészüljön, és ez neki működik. Ez más, mint a séma, ahol a negatív várakozás automatikus és kimerít. Az általános, tartós hajlam a negatív érzelmekre a Big Five érzelmi instabilitása (lásd bf.N), a jövőbe vetett bizakodás pedig a VIA remény erőssége (lásd via.hope): ezek külön mérések, nem ugyanazt jelentik, mint ez a séma; a pontszámaikat ne olvasd egymásra.
+
 **Kulturális minták.** Néhol természetes a „ne dicsekedj, mert elszólod” hozzáállás. Séma akkor lehet belőle, ha már az örömtől is megfoszt.
 
-Az átlag mellett érdemes megnézni, mely tételeknél jelöltél magas értéket: a jövőre, a veszteségre vagy az örömre vonatkozó kérdéseknél. Ez megmutatja, melyik területen kell a legtöbb figyelem.
+Az átlag mellett érdemes megnézni, mely tételeknél jelöltél magas értéket: a jövőre, a veszteségre vagy az örömre vonatkozó kérdéseknél, valamint az 5–6-os válaszok számát (lásd fent). Ez megmutatja, melyik területen kell a legtöbb figyelem.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -146,17 +154,9 @@ A sávokat érdemes az idővel is összevetni: ha két-három hónap múlva újr
 
 ## A figyelem átállítása
 
-A negatív szűrő nem kapcsolható ki egy mozdulattal, de a figyelem irányítható. Az alábbi lépések apró gyakorlatok.
-
-**A jó észrevétele.** Nem tagadása a rossznak: a jó kiegészítő információ. Naponta jegyezz le három dolgot, ami jól ment, és mi járult hozzá, hogy sikerült.
-
-**Jóslat-ellenőrzés.** Írd le a rossz jóslatodat és az esélyét százalékban. Utána jegyezd fel, mi történt valójában. Néhány hét múlva látod, milyen gyakran vált be.
-
-**Aggódási idő.** Jelölj ki napi tíz percet az aggodalmakra, és a nap többi részében halaszd el őket erre az időre. Ez csökkentheti a folyamatos rágódást.
+A negatív szűrő nem kapcsolható ki egy mozdulattal, de a figyelem irányítható. A részletes lépéseket (három jó dolog, jóslat-napló, aggódási idő, az öröm megállítása) a Gyakorlatok szakasz írja le; itt az elv: a jó nem tagadása a rossznak, hanem kiegészítő információ, a jóslatot pedig érdemes az eredménnyel összevetni.
 
 **Terv a legrosszabbra.** Ha valami valóban aggaszt, írd le, mit tennél, ha bekövetkezne. A terv megnyugtat, mert a bizonytalanság helyett cselekvést ad.
-
-**Öröm megállítása.** Amikor jó dolog történik, maradj ott egy percig, mielőtt a következő gondolatra váltasz.
 
 ## Jövőkép és remény
 
@@ -182,6 +182,8 @@ Nem minden aggodalom ugyanaz. A megoldható aggodalomra („lejár az útlevelem
 
 Ha a borúlátás hetek óta rányomja a bélyegét a munkádra vagy a kapcsolataidra, ha semminek sem tudsz örülni, vagy a jövőtől tartva halogatod a fontos döntéseket, keress pszichológust vagy sématerápiában jártas szakembert. Ez nem kudarc: a mintát jól ismerik, és apró lépésekben lehet rajta alakítani.
 
+A borúlátás és a reménytelenség nem ugyanaz, de közel állhat egymáshoz. Ha az az érzésed, hogy semminek sincs értelme, hogy a jövőben nincs számodra jó, vagy ha az a gondolat jelenik meg, hogy nem érdemes élni, vagy bántani akarod magad, ne várj és ne maradj egyedül: hívd a 116-123-as Lelki Elsősegély Telefonszolgálatot, közvetlen veszélyben a 112-t, és mondd el valakinek, akiben bízol, vagy keresd fel a háziorvosodat.
+
 ## Hogyan beszélj a környezeteddel?
 
 A pesszimizmus a kapcsolatokban is megjelenik: a környezet gyakran a rossz híreket hallja tőled, és eltávolodik, vagy próbál lelket önteni beléd, ami frusztráló lehet mindkettőtöknek.
@@ -206,11 +208,11 @@ Előfordul, hogy a rossz várakozás beigazolódik. Ilyenkor a séma azt üzeni:
 
 ## Esetek
 
-Zsófi, Gergő és Edit kitalált személyek, valós emberre nem utalnak. Egy-egy lehetséges folyamatot mutatnak, a tiéd másképp is alakulhat.
+Zsófi, Gergő, Edit és Nóra kitalált személyek, valós emberre nem utalnak. Egy-egy lehetséges folyamatot mutatnak, a tiéd másképp is alakulhat.
 
 ### Zsófi, 30 éves, könyvelő
 
-Zsófi sikeresen letette a szakvizsgát, de hazafelé azon járt az esze, hogy a szóbeli utolsó kérdésére rosszul válaszolt. A barátnői gratuláltak, ő viszont azt mondta: „Biztos valami hiba volt a rendszerben.” Egy hétig nem kereste az eredményt, mert úgy érezte, ha rosszat lát, még rosszabb lesz.
+Zsófi sikeresen letette a szakvizsgát, de hazafelé azon járt az esze, hogy a szóbeli utolsó kérdésére rosszul válaszolt. A barátnői gratuláltak, ő viszont azt mondta: „Biztos valami hiba volt a pontozásban.” Napokig nem nyitotta ki az értékelő lapot, mert úgy érezte, ha hibát talál benne, még rosszabb lesz.
 
 [példa] Zsófinál a séma a jó eredményt is kétkedéssel fogadja, és a figyelem a lehetséges hibára szegeződik. Az elkerülés az eredmény megnézését is akadályozza.
 
@@ -222,7 +224,7 @@ A barátnője azt kérdezi:
 
 Zsófi elmosolyodik, és azt mondja: „Megcsináltam.” Este felírja a naplóba, hogy mi segített a vizsgán. Később mondja, hogy a szó hangosan kimondva furcsa volt, de jó.
 
-Mit érdemes megfigyelni? A kétkedés az örömöt is elvitte; a mondat kimondása és a felírás lehetővé tette, hogy a siker valóság legyen.
+A kétkedés az örömöt is elvitte; a mondat kimondása és a felírás lehetővé tette, hogy a siker valóság legyen.
 
 [kérdés] Mit mondanál egy barátodnak, ha azt hallanád tőle, amit magadnak mondasz?
 
@@ -238,15 +240,15 @@ A felesége egyszer megkérdezi:
 > „Nem tudom. Szerintem azt hiszik, hogy dühös vagyok.”
 > „Mondd el nekik.”
 
-Gergő a vacsoránál azt mondja a lányának: „Aggódom, hogy későn érsz haza, de örülök, hogy elmentél a barátaiddal.” A lánya meglepődik, és megölelte. Gergő megjegyzi: „Furcsa, hogy az aggodalmam szeretetnek hangzott.”
+Gergő a vacsoránál azt mondja a lányának: „Aggódom, hogy későn érsz haza, de örülök, hogy elmentél a barátaiddal.” A lánya meglepődik, és megöleli. Gergő megjegyzi: „Furcsa, hogy az aggodalmam szeretetnek hangzott.”
 
-Mit érdemes megfigyelni? Az aggodalom és az öröm kimondása együtt kevésbé volt fenyegető, mint a csak aggodalom. A környezet is másképp reagált.
+Az aggodalom és az öröm kimondása együtt kevésbé volt fenyegető, mint a csak aggodalom. A környezet is másképp reagált.
 
 [kérdés] Melyik aggodalmadat tudnád úgy kimondani, hogy közben a mögötte lévő szeretetet is hallják?
 
 ### Edit, 66 éves, nyugdíjas tanárnő
 
-Edit férje két éve meghalt. A lányai szeretnék elvinni nyaralni, de Edit mindig azt mondja: „Minek, úgyis csak baj lesz.” A kertjét is elhanyagolja, mert „már úgysem érdemes”. A lánya aggódik, de nem tudja, mit mondjon.
+Edit férje két éve meghalt. A lányai szeretnék elvinni nyaralni, de Edit mindig azt mondja: „Minek, úgyis csak baj lesz.” A kertjét is elhanyagolja, mert „már úgysem érdemes”. A lánya aggódik, de nem tudja, mit mondjon. Az a kérdés is felmerül, hogy ez még gyász és borúlátás-e, vagy már tartós lehangoltság.
 
 [példa] Editnél a gyász és a séma összefonódik: a veszteség a „nem érdemes remélni” gondolatot erősíti. Ebben az esetben nem csak séma, hanem gyász is jelen van, ami szakmai figyelmet kérhet.
 
@@ -256,13 +258,30 @@ A háziorvosa, aki az éves kontrollon megérzi a változást, megkérdezi:
 > „Hogy volt kinek főzni.”
 > „Van valaki, akinek most főzhetne?”
 
-Edit másnap felhívja a szomszédasszonyát, és meghívja ebédre. Később mondja a lányának: „Nem tudom, miért, de jó volt főzni.” Az orvos javasol gyászcsoportot is.
+A háziorvos közvetlenül rá is kérdez, hogy mostanában előfordul-e, hogy semminek sincs értelme, hogy nem érdemes élni, vagy hogy az életkedve megromlott. Edit azt mondja, a nehéz napokon a „minek” gondolata is eszébe jut, de nem akarja bántani magát. Az orvos ezt komolyan veszi: megbeszélik, kihez fordulhat, ha rosszabb lesz (a lánya, az orvos, a 116-123), és javasol pszichológust is.
 
-Mit érdemes megfigyelni? A veszteség feldolgozása és a séma külön szálak. A kis, konkrét tevékenység (főzés valakinek) hozta vissza az értelmet. Tartós lehangoltságnál szakember bevonása indokolt.
+Edit másnap felhívja a szomszédasszonyát, és meghívja ebédre. Később mondja a lányának: „Nem tudom, miért, de jó volt főzni.” Az orvos gyászcsoportot is javasol.
+
+A veszteség feldolgozása és a séma külön szálak. A kis, konkrét tevékenység (főzés valakinek) hozta vissza az értelmet, de nem helyettesíti a szakember bevonását: ha a „már úgysem érdemes” érzés tartósan megmarad, vagy az életkedv és az értelem érzése is elfogy, ne várj, kérj segítséget.
 
 [kérdés] Mi az, amit régen szívesen csináltál, és a „már úgysem érdemes” gondolat miatt abbahagytál?
 
-**Mit mutat a három történet együtt?** Zsófinál a siker, Gergőnél a szeretet, Editnél a kedv veszett el a negatív szűrő mögött. A fordulat mindhárom esetben egyetlen kimondott szóval vagy apró tettel kezdődött, és mellette ott állt valaki, aki nem vitatkozott a borúlátással, csak hozzátett egy másik szempontot.
+### Nóra, 23 éves, friss diplomás
+
+Nóra a diplomája után két hónapja keres munkát, nyolc helyre jelentkezett, kettőtől kapott visszajelzést, mindkettő elutasító volt. „Nem fogok állást találni” – mondja. A szülei szerint „túl borús”.
+
+[példa] Nóránál a negatív várakozás részben reális: a visszautasítások valódiak. A séma nem abban áll, hogy aggódik, hanem hogy az egyik kudarcból minden jövőbeli próbálkozásra következtet. Ennek ellenére érdemes a helyzetet is elismerni, nem csak a gondolkodást javítani.
+
+> „Hány helyre jelentkezhetnél még?”
+> „Nem tudom. Sokat. De minek?”
+> „Mit mondanál, ha egy barátnőd jelentkezett volna nyolc helyre, kettő nemet mondott?”
+> „Hogy még korai feladni.”
+
+Nóra kijelöl magának heti három jelentkezést, és mellé egy beszélgetést valakivel a szakmából. A bizonytalanság marad, de a „nem fogok” mondatot a „még nem találtam” váltja fel.
+
+[kérdés] Melyik kudarcból vontál le olyan következtetést, amit egyetlen eset még nem indokol?
+
+**Mit mutat a négy történet együtt?** Zsófinál a siker, Gergőnél a szeretet, Editnél a kedv, Nórának a reális jövőkép veszett el a negatív szűrő mögött. A fordulat mindhárom esetben egyetlen kimondott szóval vagy apró tettel kezdődött, és mellette ott állt valaki, aki nem vitatkozott a borúlátással, csak hozzátett egy másik szempontot.
 
 ## Kommunikációs példák
 
@@ -312,6 +331,6 @@ Ha valami jó történik, tarts egy perc szünetet, és vedd észre, hol és hog
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet két metaanalízisre épül: az egyik a rágódást vetette össze depressziós és bipoláris zavarban (12 vizsgálat, 2071 fő), a másik a sémák és a depresszió kapcsolatát nézte fiataloknál (24 vizsgálat). Csoportszintű eredmények, az ok-okozati irányt nem döntik el. A rágódás nem azonos a negativizmus sémával, és a pontszám betegséget nem jelez.
+[kutatás] A fejezet három metaanalízisre épül: az egyik a rágódást vetette össze depressziós és bipoláris zavarban (Kovács és mtsai, 2020; 12 vizsgálat, 2071 fő), a második a sémák és a depresszió kapcsolatát nézte fiataloknál (Tariq és mtsai, 2021; 24 vizsgálat), a harmadik a sémák és a gyermekkori kedvezőtlen élmények kapcsolatát (Pilkington és mtsai, 2021; 33 vizsgálat). A sématerápiás keret (Young) forrását, a Schema Therapy Institute weboldalát nem ellenőriztük részletesen. Csoportszintű eredmények, az ok-okozati irányt nem döntik el. A rágódás nem azonos a negativizmus sémával, és a pontszám betegséget nem jelez.
 
 Amit a fejezet nem tud: szakmai lektor nem olvasta át, diagnózist nem ad, és a sávhatárok nem mérésből származnak. Ha a borúlátás hetek óta nyomaszt, az alvásod, az étvágyad vagy a munkád megsínyli, esetleg önsértő gondolat is megjelenik, beszélj háziorvossal, pszichológussal vagy valakivel, akiben bízol. A Lelki Elsősegély Telefonszolgálat 116-123 éjjel-nappal hívható; közvetlen veszélyben a 112 a szám.

@@ -19,13 +19,15 @@ The result doesn't show whether you like people: an introvert can also be warm a
 
 The extraversion domain is part of the 60-item, IPIP-based Big Five questionnaire. It examines six facets, with two items per facet: friendliness toward new acquaintances, gregariousness, assertiveness, activity level, excitement seeking and cheerfulness. You answer on a scale of 1–5, and the total score of the domain falls between 12 and 60.
 
-Important: this is not the official NEO item set. The Hungarian translations have not been tested, and the limits of 22–30–42–50 follow only from the size of the scale and do not show where you stand relative to the population.
+Each of the six facets has two items: one asks about the presence of the trait and the other about its absence, so 6 of the 12 items are reverse-scored (for example "I keep my distance from others", "I avoid crowds", "I let others lead me"). The app handles this automatically; always mark how true the sentence is for you. The score is the sum of the 12 (already reversed) item values.
+
+Important: this is not the official NEO item set. The Hungarian translations have not been tested, and the upper limits of 22–30–42–50 follow only from the size of the scale and do not show where you stand relative to the population.
 
 The scale doesn't measure social skills, popularity or social anxiety, and it doesn't show whether you are happy. A temporary life situation, for example a new job, an illness or a move, can alter the self-report. It also happens that someone behaves more extraverted than they feel because of their role (sales, teaching).
 
 ## How it works {d}
 
-One common explanation of extraversion is that individual people respond differently to rewards and stimulation. An extraverted person experiences enthusiasm sooner and more strongly when meeting new people or taking action, so seeking out social situations reinforces itself. An introverted person becomes saturated sooner, and therefore seeks strong stimulation less often and for shorter periods.
+[modell] One common explanation of extraversion is that individual people respond differently to rewards and stimulation. An extraverted person experiences enthusiasm sooner and more strongly when meeting new people or taking action, so seeking out social situations reinforces itself. An introverted person becomes saturated sooner, and therefore seeks strong stimulation less often and for shorter periods.
 
 This is a difference of attunement, not of ability. An introvert can also give a presentation, and an extravert can also work alone, but the price is different: one needs to recover after company, the other after solitude.
 
@@ -129,15 +131,21 @@ Extraversion is activated in social and stimulation-rich situations: a party, te
 
 ## Low, medium and high scores {d}
 
-The bands of the total score of 12–60 (below 30, 31–42, above 43) are internal conventions, with no norm behind them.
+The five bands of the 12–60 total (12–22, 23–30, 31–42, 43–50, 51–60) are internal conventions, with no norm behind them.
 
-**Low (below 30).** The introverted side. Longer social situations tire you, and quiet and a smaller circle recharge you.
+**Very low (12–22).** The lowest part of the scale. Longer social situations tire you quickly, and quiet and the narrowest circle recharge you.
+
+**Low (23–30).** The introverted side. Longer social situations tire you, and quiet and a smaller circle recharge you.
 
 **Medium (31–42).** A balanced, "ambivert" profile. Sometimes company, sometimes solitude recharges you, depending on the situation.
 
-**High (above 43).** The extraverted side. Company, activity and stimulation give you energy, and seeking connection is natural.
+**High (43–50).** The extraverted side. Company, activity and stimulation give you energy, and seeking connection is natural.
 
-The bands don't grade you, and most people are in the middle range, but the questionnaire band doesn't prove this.
+**Very high (51–60).** The highest part of the scale. The lack of social experience and pace is soon noticeable, and being alone can be hard.
+
+A facet consists of two items, so its score ranges from 2 to 10. It only indicates a direction: 5–6 points can also mean split answers on the two items (for example you like being in company but do not seek it), while 2–3 or 9–10 points mean both items point the same way. No facet score grades you, and two items cannot give a reliable profile.
+
+The bands don't grade you. Whether most people fall in the middle range, the questionnaire band does not prove.
 
 ## The six facets of extraversion
 

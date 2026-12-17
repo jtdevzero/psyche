@@ -2749,6 +2749,12 @@ export const sourcesData8={
   "32451764",
   2021
  ],
+ "snyder1991": [
+  "Snyder és mtsai · The will and the ways: development and validation of an individual-differences measure of hope",
+  "Mérőeszköz-fejlesztés és validálás (remény: akaraterő és utak)",
+  "2037968",
+  1991
+ ],
  "ruch2010": [
   "Ruch és mtsai · Humor as a character strength among the elderly: empirical findings on age-related changes and its contribution to satisfaction with life",
   "Keresztmetszeti vizsgálat (42 964 fő)",

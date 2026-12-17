@@ -13,17 +13,19 @@ title: Daytime sleepiness (Epworth Sleepiness Scale total score)
 
 ## What the scale measures, and what it does not {d}
 
-Johns (1991) described a simple self-report questionnaire, tested on 180 adults: 30 healthy controls and 150 patients with sleep disorders. The score separated the healthy people from patients with obstructive sleep apnoea, narcolepsy and idiopathic hypersomnia, and it was related to sleep latency and to nocturnal breathing measures. People who only snored did not differ from the controls.
+[kutatás] Johns (1991) described a simple self-report questionnaire, tested on 180 adults: 30 healthy controls and 150 patients with sleep disorders. The score separated the healthy people from patients with obstructive sleep apnoea, narcolepsy and idiopathic hypersomnia, and it was related to sleep latency and to nocturnal breathing measures. People who only snored did not differ from the controls.
 
-[kutatás] According to Johns (1992), the one-factor structure appeared in 104 medical students and in 150 patients as well; internal consistency was Cronbach's α = 0.88, and the test-retest correlation after five months in healthy students was r = 0.82. In patients with apnoea, the score normalised after treatment.
+The eight situations: reading seated, watching TV, sitting inactive in a public place, riding as a passenger in a car for an hour, resting in the afternoon, talking while seated, sitting quietly after lunch (without alcohol) and stopping in a car in traffic. The situations also differ: if you would doze off while talking or driving (the last situation), that is a practical risk and worth taking especially seriously, while dozing in front of the TV is less so. The bands apply only to the total; we do not interpret single item scores separately.
+
+[kutatás] According to Johns (1992), the one-factor structure appeared in 104 medical students and in 150 patients as well; internal consistency was Cronbach's α = 0.88, and the test-retest correlation after five months in healthy students was r = 0.82. In another group of 54 patients with sleep apnoea, the initially high scores moved closer to the normal range after 3–9 months of continuous positive airway pressure (CPAP) treatment.
 
 What is measured is the general tendency to fall asleep, not tiredness, sleep deprivation or lack of energy. I did not find a validation of the local Hungarian translation.
 
 ## How it works {d}
 
-Two main routes lie behind daytime sleepiness. One is too little sleep: if you regularly sleep less than you need, your body builds up a debt night after night and collects it during the day. The other is poor quality of night-time sleep: if sleep is fragmented or breathing is interrupted, you can stay sleepy even after a long time in bed.
+[modell] Two main routes lie behind daytime sleepiness. One is too little sleep: if you regularly sleep less than you need, your body builds up a debt night after night and collects it during the day. The other is poor quality of night-time sleep: if sleep is fragmented or breathing is interrupted, you can stay sleepy even after a long time in bed.
 
-[modell] The two can add up: too little sleep together with disturbed breathing, or a stressful period with days propped up by coffee. This is why a high score alone does not tell you the cause.
+The two can add up: too little sleep together with disturbed breathing, or a stressful period with days propped up by coffee. This is why a high score alone does not tell you the cause.
 
 [kutatás] The link between apnoea and sleepiness is suggested by the fact that, in patients with apnoea, the ESS score correlated with night-time measures (Johns, 1991).
 

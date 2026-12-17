@@ -23,7 +23,7 @@ Die drei Bereiche sind eine Erfindung der Oberfläche, Normdaten stehen nicht da
 
 ## Wie es wirkt {d}
 
-Nach dem Modell ist in der Sprache der Hilfsbereitschaft die Fürsorge sichtbar: Jemand übernimmt einen Teil der Last, und das drückt auch Zeit, Mühe und Aufmerksamkeit aus. Wenn das ausbleibt, wirken „nur Worte“ leer, und wenn die Hilfe kommt, kann die Beziehung sicherer erscheinen.
+[modell] Nach dem Modell ist in der Sprache der Hilfsbereitschaft die Fürsorge sichtbar: Jemand übernimmt einen Teil der Last, und das drückt auch Zeit, Mühe und Aufmerksamkeit aus. Wenn das ausbleibt, wirken „nur Worte“ leer, und wenn die Hilfe kommt, kann die Beziehung sicherer erscheinen.
 
 [kutatás] Mostova und Mitarbeitende untersuchten 2022 100 heterosexuelle Paare. Die Paare füllten aus, wie sie Liebe in den fünf Sprachen erhalten und ausdrücken möchten. Zufriedener mit ihrer Beziehung, auch sexuell, waren diejenigen, die ihre Gefühle so ausdrückten, wie ihr Partner es sich gewünscht hätte. Für die Rolle der Empathie fanden sie nur bei den Männern eine gewisse Stütze.
 
@@ -36,6 +36,10 @@ Nach dem Modell ist in der Sprache der Hilfsbereitschaft die Fürsorge sichtbar:
 [kutatás] Gillespie und Mitarbeitende fanden 2019 auf der Grundlage von 10 236 Online-Antworten, dass die Beurteilung der Gerechtigkeit von Hausarbeit und gemeinsamen Ausgaben mit der Beziehungszufriedenheit und der sexuellen Häufigkeit zusammenhängt. Eine für sich selbst als ungerecht beurteilte Situation sagte die Beziehungsqualität stärker voraus als eine für den Partner als ungerecht beurteilte, und die Gerechtigkeit der gemeinsamen Ausgaben war ein stärkerer Prädiktor als die der Hausarbeit.
 
 [magyarázat] Die Stichprobe war freiwillig, und die Beziehung wird auch von anderen Faktoren geformt. Es deutet jedoch an, dass Hilfe nicht nur eine „nette Geste“ ist: Es zählt auch, ob du die Verteilung als gerecht erlebst.
+
+[kutatás] Coy und Rodriguez (2023) untersuchten 84 Paare und werteten die Daten beider Partner gemeinsam aus: Menschen schätzen die bevorzugten Arten, Zuneigung zu empfangen, bei ihrem Partner meist verzerrt ein, und diese Verzerrung beeinflusste, wie sie Zuneigung ausdrückten; wer die Präferenzen des Partners genauer verstand, war mit der Beziehung zufriedener.
+
+[magyarázat] Das heißt, eine ausgesprochene Bitte kann mehr helfen als Raten: Entscheidend ist nicht, ob Hilfsbereitschaft deine Hauptsprache ist, sondern ob dein Partner weiß, was dir guttut.
 
 ## Woher es kommen kann {d}
 

@@ -20,23 +20,25 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Johns (1991) egyszerű, önkitöltős kérdőívet írt le: 180 felnőttel, köztük 30 egészséges kontrollal és 150 alvászavarral élő beteggel. A pontszám elkülönítette az egészségeseket az obstruktív alvási apnoés, narkolepsziás és idiopátiás hiperszomniás betegektől, és összefüggött az alvási latenciával és az éjszakai légzési mutatókkal. Akik csak horkoltak, nem tértek el a kontrolloktól.
+[kutatás] Johns (1991) egyszerű, önkitöltős kérdőívet írt le: 180 felnőttel, köztük 30 egészséges kontrollal és 150 alvászavarral élő beteggel. A pontszám elkülönítette az egészségeseket az obstruktív alvási apnoés, narkolepsziás és idiopátiás hiperszomniás betegektől, és összefüggött az alvási latenciával és az éjszakai légzési mutatókkal. Akik csak horkoltak, nem tértek el a kontrolloktól.
 
-[kutatás] Johns (1992) szerint az egyfaktoros felépítés 104 orvostanhallgatónál és 150 betegnél is megjelent, a belső konzisztencia Cronbach α = 0,88, az öt hónap utáni újratesztelés korrelációja egészséges hallgatóknál r = 0,82 volt. Az apnoés betegek pontszáma a kezelés után normalizálódott.
+A nyolc helyzet: ülve olvasás, tévénézés, tétlen ülés nyilvános helyen, egyórás autóút utasként, délutáni pihenés, beszélgetés ülve, csendes ülés ebéd után (alkohol nélkül) és megállás az autóval a forgalomban. A helyzetek között is van különbség: ha beszélgetés közben vagy vezetés közben (az utolsó helyzet) is elaludnál, az gyakorlati kockázat, ezért különösen komolyan érdemes venni, a tévénézés közbeni bóbiskolás kevésbé. A sávok csak az összpontra vonatkoznak, az egyes tételek pontját külön nem értékeljük.
+
+[kutatás] Johns (1992) szerint az egyfaktoros felépítés 104 orvostanhallgatónál és 150 betegnél is megjelent, a belső konzisztencia Cronbach α = 0,88, az öt hónap utáni újratesztelés korrelációja egészséges hallgatóknál r = 0,82 volt. Egy másik csoportban, 54 alvási apnoés betegnél a kezdetben magas pontszám 3–9 hónapnyi orrmaszkos légnyomásos kezelés (CPAP) után közelebb került a normális tartományhoz.
 
 A mért dolog az általános elalvási hajlam, nem a fáradtság, a kialvatlanság vagy az energiahiány. A helyi magyar fordítás validációját nem találtam.
 
 ## Hogyan működik {d}
 
-A nappali álmosság mögött két fő útvonal áll. Az egyik a kevés alvás: ha rendszeresen kevesebbet alszol, mint amennyi kell, a szervezet éjszakánként adósságot gyűjt, és nappal behajtja. A másik az éjszakai alvás rossz minősége: ha az alvás tagolt vagy a légzés megszakad, hosszú ágyban töltött idő mellett is álmos maradhatsz.
+[modell] A nappali álmosság mögött két fő útvonal áll. Az egyik a kevés alvás: ha rendszeresen kevesebbet alszol, mint amennyi kell, a szervezet éjszakánként adósságot gyűjt, és nappal behajtja. A másik az éjszakai alvás rossz minősége: ha az alvás tagolt vagy a légzés megszakad, hosszú ágyban töltött idő mellett is álmos maradhatsz.
 
-[modell] A kettő összeadódhat: kevés alvás és közben zavart légzés, vagy stresszes időszak és kávéra épülő nappal. Ezért a magas pontszám önmagában nem mondja meg az okát.
+A kettő összeadódhat: kevés alvás és közben zavart légzés, vagy stresszes időszak és kávéra épülő nappal. Ezért a magas pontszám önmagában nem mondja meg az okát.
 
 [kutatás] Az apnoé és az álmosság összefüggésére utal, hogy az ESS-pontszám az apnoés betegeknél az éjszakai mutatókkal korrelált (Johns, 1991).
 
 ## Honnan alakulhat ki {d}
 
-[modell] A leggyakoribb okok: kevés alvási idő (műszak, kisgyerek, éjszakai munka), rendszertelen alvásrend, alkohol vagy egyes gyógyszerek mellékhatása. Testi oldalról szóba jöhet alvási apnoé, nyugtalan láb, pajzsmirigy- vagy vérszegénységi probléma, krónikus betegség.
+[modell] A leggyakoribb okok: kevés alvási idő (műszak, kisgyerek, éjszakai munka), rendszertelen alvásrend, alkohol vagy egyes gyógyszerek mellékhatása. Ha gyanítod, hogy a gyógyszered álmosít, ne hagyd abba, és ne változtass az adagon az orvosod tudta nélkül: beszéld meg vele. Testi oldalról szóba jöhet alvási apnoé, nyugtalan láb, pajzsmirigy- vagy vérszegénységi probléma, krónikus betegség.
 
 [magyarázat] Ritkábban az idegrendszeri eredetű hiperszomniák, például a narkolepszia állhatnak mögötte. A kérdőívből nem lehet megállapítani, hogy melyik az ok; az orvos a kórtörténet és szükség esetén alvásvizsgálat alapján dönt.
 
@@ -69,9 +71,9 @@ Az alacsony pontszám azt jelzi, hogy napközben többnyire éber vagy; vakfoltj
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A határok helyi tájékozódó sávok; a magyar változat nem validált.
+A határok helyi tájékozódó sávok; a magyar változat nem validált. A felosztás a közkeletű ESS-értelmezést követi, publikált forrását nem ellenőriztük, a Rosenthal–Dolan-tanulmány pedig a 10-es határ érzékenységéről szól, nem a sávokról.
 
-**0–10:** a nappali álmosság nem kiugró. **11–12:** enyhe. **13–15:** közepes. **16–24:** erős. Rosenthal és Dolan (2008) szerint az apnoé azonosításában a 10-es határ érzékenysége alacsony volt (66%), és klinikai mintán a 8-as határt javasolták (76%). A pontszám tehát nem zárja ki a problémát, ha alacsony, és nem jelent bizonyítékot, ha magas.
+**0–10:** a nappali álmosság nem kiugró (normál tartomány). **11–12:** enyhe. **13–15:** közepes. **16–24:** súlyos. Rosenthal és Dolan (2008) 268, apnoéval már diagnosztizált beteg adatait elemezte: az apnoé azonosításában (apnoé–hypopnoé index 5 vagy több) a javasolt 10-es határnál az érzékenység 66% volt, 8-nál 76%, ezért klinikai szűrésnél a 8-as határt javasolták. A pontszám tehát nem zárja ki a problémát, ha alacsony, és nem jelent bizonyítékot, ha magas.
 
 ## Esetek
 
@@ -84,7 +86,7 @@ Gábor 17 pontot kapott. Éjszaka horkol, reggel fejfájással ébred.
 > „Pár órával a felkelés után már alig bírom nyitva tartani a szemem.”
 > „Ezt orvossal érdemes kivizsgáltatni, főleg, hogy te vezetsz.”
 
-[magyarázat] Itt az apnoé gyanúja miatt egyértelműen orvos kell.
+[magyarázat] A magas pont, a horkolás és a reggeli fejfájás együtt az orvosi kivizsgálást indokolja, főleg vezetés mellett. Hogy mi az ok, azt a vizsgálat dönti el, nem a kérdőív.
 
 ### Zita, 25 éves, ápolóhallgató
 
@@ -99,7 +101,7 @@ Zita 12 pontot kapott. Éjszakai műszakok mellett tanul.
 
 Ilonka 6 pontot kapott. Mindig is „lassan indul”.
 
-> „Én bármikor el tudok aludni, de ez nem baj.”
+> „Csak délutáni pihenéskor és este a tévé előtt bóbiskolok el, máskor nem, és ez engem nem zavar.”
 > „Mégis elmondhatod az orvosodnak, ha valami változott.”
 
 [kérdés] Mikor volt utoljára olyan időszak, amikor frissebbnek éreztél magad?
@@ -132,7 +134,7 @@ Ha egy gyakorlat során szédülsz vagy rosszul érzed magad, hagyd abba; vezet�
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a nappali álmosság három hétnél is tovább tart, vezetés vagy munka közben elalszol, horkolsz és közben légzéskimaradásról számolnak be, vagy hirtelen erős alváslökések törnek rád, keresd fel a háziorvosodat; alvásvizsgálatra is szükség lehet. Ha úgy érzed, nem bírod tovább, a 116-123 Lelki Elsősegély segíthet; azonnali veszélyben a 112-t hívd.
+Ha a nappali álmosság három hétnél is tovább tart, vezetés vagy munka közben elalszol, horkolsz és közben légzéskimaradásról számolnak be, vagy hirtelen erős alváslökések törnek rád, keresd fel a háziorvosodat; alvásvizsgálatra is szükség lehet. Ha vezetés közben már majdnem elaludtál vagy elbóbiskoltál, addig ne vezess, amíg orvos meg nem nézett. Ha úgy érzed, nem bírod tovább, a 116-123 Lelki Elsősegély segíthet; azonnali veszélyben a 112-t hívd.
 
 ## Szakirodalom és korlátok {d}
 
