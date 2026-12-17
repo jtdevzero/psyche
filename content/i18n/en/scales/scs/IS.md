@@ -53,7 +53,9 @@ From two statements it is not possible to learn where the way you relate to your
 
 [magyarázat] This is a moderate, group-level association. It does not mean that someone who had a difficult childhood will necessarily be lonely, nor that a lonely adult surely comes from a difficult childhood. The isolation scale is narrower than loneliness: you can use these data only as a cautious background.
 
-[magyarázat] The second possibility is temperament. Boomsma and colleagues in 2007 estimated the heritability of loneliness from the data of Dutch twins: in the longitudinal analysis, the heritable part of the stable individual differences was 77% for the statement "I feel lonely" and 70% for "nobody loves me". The authors' earlier estimate based on adult twins was 48%. In the 2019 study by Abdellaoui and colleagues, covering nearly 30,000 adults, loneliness was most strongly associated with neuroticism (r = 0.55) and extraversion (r = −0.33), and the association was largely explained by neuroticism. This is about loneliness, not these two items, but it suggests that emotional sensitivity and social disposition may play a joint role.
+[kutatás] The second possibility is temperament. Boomsma and colleagues in 2007 estimated the heritability of loneliness from the data of Dutch twins: in the longitudinal analysis, the heritable part of the stable individual differences was 77% for the statement "I feel lonely" and 70% for "nobody loves me". The authors' earlier estimate based on adult twins was 48%. In the 2019 study by Abdellaoui and colleagues, covering nearly 30,000 adults, loneliness was most strongly associated with neuroticism (r = 0.55) and extraversion (r = −0.33), and the association was largely explained by neuroticism. This is about loneliness, not these two items, but it suggests that emotional sensitivity and social disposition may play a joint role.
+
+[magyarázat] The heritability percentage is a population-level estimate: it describes how much of the differences between individuals in the sample can be tied to genetic differences, not how much of it is "inherited" in you. The results suggest that emotional sensitivity and social disposition may play a joint role, but this is not fate.
 
 [magyarázat] The third possibility is a later life event: moving, a breakup, grief, illness, a job change, an environment where open honesty was punished. Even a temporary difficult period can intensify the feeling "I'm alone with this", even if it is otherwise not typical of you.
 
@@ -131,11 +133,15 @@ The shared effect of the three styles is that the experience "I'm alone in troub
 
 **Isolation and the social isolation schema.** The [ysq.si](ysq.si) is a schema, a concept of schema therapy, and describes the lasting lack of belonging, not the response to a bad moment. Reinhard and colleagues in 2022 found, in patients with persistent depression, a positive association between loneliness and several schema modes (Vulnerable Child, Detached Protector, Attacker, Punitive Parent), and a negative one with the Happy Child mode. The size of the social network was related only to the Happy Child mode. This is a clinical sample and does not apply to this scale.
 
+**Isolation and culture.** Neff and colleagues (2019) examined the structure of the Self-Compassion Scale in 20 samples, 13 of them non-English, and the structure supporting six subscales fitted well in all of them. This is about the structure of the item groups, not about whether the feeling that "the others are better off" or asking for help means the same everywhere. It may be that where difficulties are handled by the family or community, or where showing weakness is harder, withdrawal has a different meaning; you cannot read this from the number.
+
 **Isolation and introversion.** Someone who is withdrawn can also be fine alone. The [bf.E](bf.E) is the dimension of extraversion, that is, of social liveliness, and it does not reveal what you do when you get into trouble.
 
 ## Low, medium and high score {d}
 
 The lines are local conventions, and since they come from the average of two answers, a single modified answer moves them by half a point.
+
+Switching between the raw value and the value entering the total: in the total score the two items count reversed (6 − x), so a raw average of 1.0 → 5.0; 2.0 → 4.0; 3.0 → 3.0; 4.0 → 2.0; 5.0 → 1.0, and the half points likewise.
 
 **Low (average 1–2).** In a difficult situation you rarely feel that everyone else is happier than you, and that you have to bear the failure alone. This is often a sign of a good social network and a flexible self-image. Rarely it may also be that you are reluctant to admit loneliness.
 
@@ -248,9 +254,11 @@ Once a week send a short message to someone, not with a question but with a shar
 
 *Aim:* recognizing social bias. *Time needed:* three weeks, twice a week.
 
-When you feel isolated, draw three columns: what you thought, what supports it, what speaks against it. Then formulate a more balanced sentence. According to the meta-analysis by Masi and colleagues, in randomized trials the interventions that reduced loneliness most successfully were those that targeted maladaptive social thinking.
+When you feel isolated, draw three columns: what you thought, what supports it, what speaks against it. Then formulate a more balanced sentence. The aim of the exercise is a more balanced way of thinking.
 
 *Watch out:* if persistent low mood or hopelessness lies behind the thoughts, do not work on it alone.
+
+[kutatás] According to the meta-analysis by Masi and colleagues (2011), among interventions reducing loneliness in randomized trials, the most successful were those that targeted maladaptive social thinking.
 
 ## When is it worth asking for help?
 

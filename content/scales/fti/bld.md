@@ -26,19 +26,25 @@ Tíz állítás, egytől ötig terjedő válaszokkal: a szabályok és bevált r
 
 Itt nem a hivatalos FTI fut: annak ötvenhat tétele jogvédett, az itteni tíz mondat az oldal saját szövege. Hogy a kettő ugyanazt mérné, nem állítom, és magyar változat validálásáról sem találtam közleményt.
 
+[kutatás] Fisher és mtsai (2015) mintái társkereső oldalak tagjai voltak (az Egyesült Államokban 39 913 fő, hat további országban több mint 70 000), tehát nem a teljes népességet képviselik.
+
+[magyarázat] A hagyomány és a tekintély tisztelete kultúrától és kortól is függ, ezért ugyanaz a pontszám más közegben, más életkorban mást jelenthet.
+
 [magyarázat] Magas érték nem jelent „fegyelmezettebb” vagy „jobb” embert, alacsony érték nem jelent szabálytalant. A skála a tételekkel való azonosulásodat méri, nem azt, hogy valóban megbízható vagy rendezett vagy. Egy tizenöt perces önbevalláson ezt nem is lehetne.
 
 ## Hogyan működik {d}
 
 [modell] Fisher úgy írja le az Építő vonásokat, mint a tapasztalat, a szabályok és a közösség iránti megbízhatóságot, amely a szerotoninrendszerhez köthető. Hétköznapi képben: az ismert és kipróbált olyan kapaszkodó, amely csökkenti a bizonytalanságot.
 
-Egy lehetséges lánc: új helyzet vagy változás érkezik (kiváltó helyzet), a gondolat „mi a bevált út?”, a testben kontrollált nyugalom vagy enyhe feszültség, a viselkedés pedig ellenőrzés, tervezés, szabályokra támaszkodás. A következmény: kiszámítható működés, megbízhatóság, de változáskor fáradtság vagy ellenállás.
+[modell] Egy lehetséges lánc: új helyzet vagy változás érkezik (kiváltó helyzet), a gondolat „mi a bevált út?”, a testben kontrollált nyugalom vagy enyhe feszültség, a viselkedés pedig ellenőrzés, tervezés, szabályokra támaszkodás. A következmény: kiszámítható működés, megbízhatóság, de változáskor fáradtság vagy ellenállás.
 
 [kutatás] Fisher és munkatársai (2015) cikkükben nagy online mintákon és egy egyetemi csoporton igazolták, hogy a tételek négy csoportba esnek. A szerzők az FTI-t öt változóval vetették össze (nem, iskolai végzettség, vallási felekezet, politikai beállítottság, a szex fontossága a kapcsolatban). Az absztrakt nem részletezi, melyik dimenzió hogyan kapcsolódott ezekhez, ezért az Építő vonásokra vonatkozó irányt nem állítom. Az eredmények csoportszintűek.
 
-[kutatás] Brown és munkatársai (2013) két fMRI-vizsgálatban a „Normakövető” pontszám és a ventrolaterális prefrontális kéreg egy tartományának aktivitása között találtak együttjárást; ezt a szerzők a szerotoninhoz kötött normakövetéssel magyarázták. Ez egy értelmezés: a kéregterület aktivitása nem mond semmit a szerotonin szintjéről, és független megismétlést nem találtam.
+[kutatás] Brown és munkatársai (2013) két fMRI-vizsgálatban, amelyben szerelmi és kötődési érzéseket váltottak ki, a „Normakövető” pontszám és a ventrolaterális prefrontális kéreg egy tartományának aktivitása között találtak együttjárást; ezt a szerzők a szerotoninhoz kötött normakövetéssel magyarázták. Ez egy értelmezés: a kéregterület aktivitása nem mond semmit a szerotonin szintjéről, és független megismétlést nem találtam.
 
-[magyarázat] A szerotoninról tudott közvetlen adatok inkább a szorongás és a neuroticizmus körül gyűjtöttek eredményt, és ez más dolog, mint a normakövetés. Schinka és munkatársai 26 vizsgálatot elemezve nem találtak összefüggést a 5-HTTLPR és a vonásszorongás között az egész gyűjteményben; a Costa–McCrae neuroticizmus-skálával mérve kis hatás (d = 0,23) látszott. Sen és munkatársai 5629 fős mintán a neuroticizmussal találtak kapcsolatot, a kárkerüléssel nem. Egyik vizsgálat sem a „szabálykövetésről” szól.
+[kutatás] A szerotoninról tudott közvetlen genetikai adatok inkább a szorongás és a neuroticizmus körül gyűltek. Schinka és munkatársai (2004) 26 vizsgálatot elemezve nem találtak összefüggést a szerotonin-transzporter gén egyik változata (5-HTTLPR) és a vonásszorongás között az egész gyűjteményben; a Costa–McCrae neuroticizmus-skálával mérve kis hatás (d = 0,23) látszott. Sen és munkatársai (2004) 5629 fős mintán a neuroticizmussal találtak kapcsolatot, a kárkerüléssel nem.
+
+[magyarázat] Egyik vizsgálat sem a szabálykövetésről szól, ezért ezekből az Építő vonásra közvetlenül nem következik semmi.
 
 ## Honnan alakulhat ki {d}
 
@@ -48,7 +54,7 @@ Ennyi állításból nem tudható, honnan jön a rendszerszeretet. Több útvona
 
 Végül számít a közeg: családi hagyomány, vallásos közösség, munkahelyi szabályrendszer mind megerősítheti ezt az irányt. Fisher és mtsai (2015) a vallási és politikai beállítottságot is vizsgálták a kérdőív mellett, de ok-okozati irányt ez nem ad.
 
-[magyarázat] Így az Építő vonások inkább jellemzik a tanult és a kialakított rutinokat, mint egyetlen biológiai alapot, és a „szerotonin-típus” kifejezés nem szolgál magyarázatul.
+[magyarázat] Ezekből az adatokból nem dönthető el, mennyi a temperamentum és mennyi a tanult rutin. A „szerotonin-típus” kifejezés ezért nem szolgál magyarázatul.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -58,7 +64,7 @@ Egy másik konfliktus a hűség és a változás között van: a régi baráti k
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-Építő hangvétel: lassabb, megfontolt tempó, „előbb nézzük át”, „mi volt eddig?”, „ki felel érte?”. A testben stabil testtartás, kevesebb ugrálás, a kéz gyakran rendez, igazít. Feszültségben a váll és a nyak megmerevedhet.
+[modell] Az Építő hangvétel lehet lassabb, megfontolt: „előbb nézzük át”, „mi volt eddig?”, „ki felel érte?”. A testben előfordulhat stabil testtartás, és hogy a kéz rendez, igazít. Feszültségben a váll és a nyak megmerevedhet. Ez általános kép, nem mindenkinél ilyen.
 
 ## Tipikus automatikus gondolatok
 
@@ -80,11 +86,11 @@ Az Építő vonások erősödnek, ha nagy a felelősség, sok a tét, ha bizonyt
 
 **Párkapcsolat.** Hűséges, megbízható partner lehetsz; a spontán változtatás vagy a más tempó azonban súrlódást okozhat.
 
-**Barátság.** Kevés, de mély, hosszú barátságok. Az évfordulók, a megállapodások fontosak.
+**Barátság.** Előfordulhat, hogy kevesebb, de hosszú barátságot ápolsz. Az évfordulók, a megállapodások fontosak lehetnek.
 
 **Család.** Szokások, ünnepi hagyományok, közös étkezések; a tartalmuk akkor él, ha a többiek is magukévá tehetik.
 
-**Munka.** Pénzügy, jog, logisztika, egészségügy, közigazgatás: ott érzed jól magad, ahol a pontosság érték. Gyors átszervezés és szabálymódosítás a nehéz szakasz.
+**Munka.** Lehet, hogy ott érzed jól magad, ahol a pontosság érték (például pénzügy, jog, logisztika vagy közigazgatás), de a vonás nem köt foglalkozáshoz. Gyors átszervezés és szabálymódosítás a nehéz szakasz.
 
 **Egészség és test.** Rendszeres kontroll és napirend segít, de a túl szigorú rend (diéta, edzésterv) kimerítő is lehet.
 
@@ -96,11 +102,11 @@ Az Építő vonások erősödnek, ha nagy a felelősség, sok a tét, ha bizonyt
 
 ## Megkülönböztetés
 
-**Építő vonás és lelkiismeretesség (Big Five).** A lelkiismeretesség a céltudatosság és rendezettség; az Építő tételek ide a hagyomány, a hűség és a tekintély tisztelete is bekerül. Nem azonos.
+**Építő vonás és lelkiismeretesség (Big Five).** A lelkiismeretesség a céltudatosság és rendezettség; az Építő tételekbe a hagyomány, a hűség és a tekintély tisztelete is beletartozik. Nem azonos. Fisher és mtsai (2015) egy 215 fős egyetemi mintán az FTI-t a NEO-FFI-vel is összevetették, és megfelelő konvergens érvényességet találtak; az absztrakt a pontos korrelációkat nem közli, ezért az Építő–lelkiismeretesség kapcsolat számát nem tudom megadni.
 
 **Óvatosság és szorongás.** Az óvatos tervez; a szorongó aggodalmaskodik. A kérdőív e kettőt nem szedi szét.
 
-**Perfekcionizmus.** A magas mércék és az önkritika külön téma; ha a rend inkább kényszerként él benned, érdemes külön megnézni.
+**Perfekcionizmus.** A magas mércék és az önkritika külön téma. Ha a rend inkább kényszerként él benned, érdemes külön megnézni. Jel lehet, hogy a rendezés, ellenőrzés vagy tervezés napi órákat visz el, hogy a rendetlenség elviselhetetlen szorongást kelt, vagy hogy emiatt kerülsz feladatokat, kapcsolatot. Ezt egy kérdőív nem dönti el, és nem diagnózis; ha a rend uralni kezdi a napjaidat, pszichológussal vagy háziorvossal érdemes átbeszélni.
 
 **Konformitás és meggyőződés.** A normakövetés nem jelenti, hogy nincs saját véleményed.
 
@@ -115,6 +121,8 @@ Ezek a sávok az oldal házi beosztásai, mögöttük sem norma, sem klinikai ha
 **35 fölött.** A rend, a hűség és a megbízhatóság erősen jelen van. Érdemes figyelni arra, mikor válik a stabilitás merevséggé.
 
 Egyik tartomány sem erény vagy hiba; a helyzet dönti el, mi segít.
+
+[modell] A pont a négy Fisher-vonás közül csak az egyiket mutatja. Érdemes együtt nézni a Felfedező (fti.exp), az Irányító (fti.dir) és a Közvetítő (fti.neg) fejezetet is: mindenkiben mind a négy jelen van valamilyen mértékben. Ezek nem típusok, és az sem következik belőlük, hogy melyik „a te vonásod”. Magas Építő és magas Felfedező pontnál például lehet, hogy egyszerre vágysz rendre és újdonságra, ami belső vitát okozhat.
 
 ## Esetek
 
@@ -219,8 +227,8 @@ Ha a rendteremtés napi órákat visz el, a változás pánikot kelt, vagy a sza
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Ebben a fejezetben a modell leírása Fisher és mtsai (2015), az agyi adat Brown és mtsai (2013), a szerotonin–személyiség kérdés Schinka és mtsai (2004) és Sen és mtsai (2004) munkájára támaszkodik. A két Fisher-közlemény szerzői maguk dolgoztak ki a modellt; az Építő–szerotonin kapcsolatot független kutatócsoport általam talált tanulmánya nem erősíti meg.
+[kutatás] Ebben a fejezetben a modell leírása Fisher és mtsai (2015), az agyi adat Brown és mtsai (2013), a szerotonin–személyiség kérdés Schinka és mtsai (2004) és Sen és mtsai (2004) munkájára támaszkodik. Fisher és Brown közleményei a modellt kidolgozó kutatócsoporthoz tartoznak; az Építő–szerotonin kapcsolatot független kutatócsoport általam talált tanulmánya nem erősíti meg.
 
-A típusokról: Gerlach és mtsai (2018) szerint ez a szakmai vita máig nem zárult le, ezért „Építő típus” helyett vonásokat írok le.
+A típusokról: Gerlach és mtsai (2018) a személyiségtípusok létezését rendkívül vitatottnak nevezik; négy nagy adatbázison saját módszerükkel legalább négy típust találtak, ezek nem azonosak Fisher négy vonásával. Mivel a kérdés nyitott, „Építő típus” helyett vonásokat írok le.
 
 Fontos korlát még: a skála tíz, nem validált állításból áll, szakember nem nézte át, és a számod sem diagnózis, sem jóslat nem lehet. Ha hosszabb ideje nyomaszt a merevség, szólj háziorvosnak vagy pszichológusnak.

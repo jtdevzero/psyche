@@ -40,7 +40,7 @@ Az elszigeteltség érzése gyakran akkor lép be, amikor a lélek lejjebb eresz
 
 A kör lépései így követik egymást. Kiváltó esemény: kudarc, elutasítás vagy lehangoltság. Gondolat: „a többiek jobban vannak, ezt nekem kell cipelnem". Érzés: szégyen, fáradt keserűség, magány. Test: nehéz a mellkas, összeszorul a torok, lelassulnak a mozdulatok. Viselkedés: kevesebbet írsz, nem veszel részt, a kérdésre azt feleled, hogy „jól vagyok". Következmény: senki nem tudja meg, hogy nehéz, így nem is érkezik válasz, és a kimaradás megerősíti a kiinduló feltevést.
 
-[kutatás] Hawkley és Cacioppo 2010-es áttekintése szerint a magányérzés fokozza a társas fenyegetésre való éberséget és a sebezhetőség érzését, miközben növeli a kapcsolódás vágyát is. Az éberség befolyásolja a pszichológiai folyamatokat, rontja az alvás minőségét, és hosszú távon a megbetegedési kockázatot. A szerzők szerint a magány nem egyszerűen az egyedüllét. Cacioppo és Hawkley 2009-es összefoglalója hasonló mintát ír le: fokozott érzékenység a társas fenyegetésre és megerősítő torzítás, amely önvédő, de paradox módon önsorsrontó.
+[kutatás] Hawkley és Cacioppo 2010-es áttekintése szerint a magányérzés fokozza a társas fenyegetésre való éberséget és a sebezhetőség érzését, miközben növeli a kapcsolódás vágyát is. A társas fenyegetésre való, sokszor nem tudatos éberség megváltoztatja a lélektani folyamatokat, rontja az alvás minőségét, és hosszú távon növeli a megbetegedés kockázatát. A szerzők szerint a magány nem egyszerűen az egyedüllét. Cacioppo és Hawkley 2009-es összefoglalója hasonló mintát ír le: fokozott érzékenység a társas fenyegetésre és megerősítő torzítás, amely önvédő, de paradox módon önsorsrontó.
 
 [magyarázat] Ezek az eredmények a magányról általában szólnak, nem erről a két tételről. A mechanizmus mégis ismerős: ha a figyelem a fenyegetésre hangolódik, a „mindenki boldogabb" kép könnyen igazolódik, a kapcsolódás kockázatosabbnak tűnik, és egy lépéssel kevesebb történik felé.
 
@@ -48,7 +48,7 @@ A kör lépései így követik egymást. Kiváltó esemény: kudarc, elutasítá
 
 [magyarázat] A pontszámod nem jelent magányos életet, de a gondolkodási mintázat hasonló lehet. Annyit érdemes megjegyezni, hogy a „valószínűleg" szó a skála első állításában jól mutatja: a többiek boldogságáról feltevés, nem tudás.
 
-A körnek van enyhébb, hétköznapi formája is. Egy rossz nap után mindenki hajlamos kicsit visszahúzódni. Az elszigeteltség akkor válik tartóssá, ha a visszahúzódás szabállyá merevedik: „bajban nem szólok".
+A körnek van enyhébb, hétköznapi formája is. Egy rossz nap után mindenki hajlamos kicsit visszahúzódni. Az elszigeteltség akkor válik tartóssá, ha a visszahúzódás szabállyá merevedik: „bajban nem szólok". Példa a különbségre: aki egy elutasító levél után egy estére elhallgat, majd másnap mesél egy barátjának, még a hétköznapi formát éli. Aki hónapok óta senkinek sem mond semmit, mert „úgysem érdemes”, annál a hallgatás már szabállyá vált. Hogy melyik áll közelebb hozzád, azt nem a szám dönti el, hanem az, mi történik a rossz napok után.
 
 ## Honnan alakulhat ki {d}
 
@@ -60,7 +60,9 @@ Két állításból nem lehet megtudni, honnan ered az, ahogy a saját mélypont
 
 [magyarázat] Ez mérsékelt, csoportszintű kapcsolat. Nem jelenti, hogy akinek nehéz gyerekkora volt, szükségszerűen magányos lesz, és azt sem, hogy a magányos felnőtt biztosan nehéz gyerekkorból jön. Az elszigeteltség skála a magányosságnál szűkebb: ezeket az adatokat csak óvatos háttérként használhatod.
 
-[magyarázat] A második lehetőség a temperamentum. Boomsma és munkatársai 2007-ben holland ikrek adataiból becsülték a magányosság örökölhetőségét: a longitudinális elemzésben a „magányosnak érzem magam" állításnál 77%, a „senki nem szeret" állításnál 70% volt az állandó egyéni különbségek örökölhető része. A szerzők korábbi, felnőtt ikreken alapuló becslése 48% volt. Abdellaoui és munkatársai 2019-es, közel 30 ezer felnőttre kiterjedő vizsgálatában a magányosság a neuroticizmussal (r = 0,55) és az extraverzióval (r = −0,33) függött össze a legerősebben, és a kapcsolatot nagyrészt a neuroticizmus magyarázta. Ez a magányról szól, nem erről a két tételről, de azt sugallja, hogy az érzelmi érzékenység és a társas hajlam közös szerepet játszhat.
+[kutatás] A második lehetőség a temperamentum. Boomsma és munkatársai 2007-ben holland ikrek adataiból becsülték a magányosság örökölhetőségét: a longitudinális elemzésben a „magányosnak érzem magam" állításnál 77%, a „senki nem szeret" állításnál 70% volt az állandó egyéni különbségek örökölhető része. A szerzők korábbi, felnőtt ikreken alapuló becslése 48% volt. Abdellaoui és munkatársai 2019-es, közel 30 ezer felnőttre kiterjedő vizsgálatában a magányosság a neuroticizmussal (r = 0,55) és az extraverzióval (r = −0,33) függött össze a legerősebben, és a kapcsolatot nagyrészt a neuroticizmus magyarázta. Ez a magányról szól, nem erről a két tételről.
+
+[magyarázat] Az örökölhetőségi százalék népességi becslés: azt írja le, a mintában az egyének közti különbségek mekkora része köthető genetikai különbségekhez, nem azt, hogy nálad mennyi „öröklött”. Az eredmények azt sugallják, hogy az érzelmi érzékenység és a társas hajlam közös szerepet játszhat, de ez nem sorsszerű.
 
 [magyarázat] A harmadik lehetőség a későbbi életesemény: költözés, szakítás, gyász, betegség, munkahelyváltás, olyan közeg, ahol a nyílt őszinteséget büntették. Egy átmeneti nehéz időszak is felerősítheti az „egyedül vagyok vele" érzést, még ha egyébként nem jellemző.
 
@@ -124,11 +126,11 @@ A három stílus közös hatása, hogy a „bajban egyedül vagyok" élmény ön
 
 *Alacsonyabb pontszám erősségei.* Nehéz helyzetben könnyebb kapcsolódni, hamarabb kérsz segítséget, a kudarcot kevésbé éled meg személyes kivételként.
 
-*Alacsonyabb pontszám vakfoltjai.* Néha a tagadás is alacsony értéket ad: aki nem akarja bevallani a magányát, alacsonyra jelölhet. Másrészt előfordulhat, hogy a környezet támogatása természetesnek tűnik, és az, akinek nem ez jutott, kevésbé érti meg.
+*Alacsonyabb pontszám vakfoltjai.* Néha a tagadás is alacsony értéket ad: aki nem akarja bevallani a magányát, alacsonyra jelölhet. Másrészt előfordulhat, hogy a támogató környezetet természetesnek veszed, és nehezebben értesz meg olyat, akinek nem jutott ilyen.
 
 ## Megkülönböztetés
 
-**Elszigeteltség a skálán és magányosság.** A magányosság a kapcsolatok minőségével és mennyiségével való elégedetlenség tartós érzése. Ez a skála egyetlen helyzet (mélypont, kudarc) lélektani válaszát méri. Holt-Lunstad és munkatársai 2015-ös metaanalízise szerint mind az objektív elszigeteltség, mind a magányosság összefügg a korai halálozás nagyobb valószínűségével (OR 1,29 és 1,26), a két mérés között nem találtak különbséget. Ez népességi szintű kockázat, nem pontszámból kiszámítható előrejelzés.
+**Elszigeteltség a skálán és magányosság.** A magányosság a kapcsolatok minőségével és mennyiségével való elégedetlenség tartós érzése. Ez a skála egyetlen helyzet (mélypont, kudarc) lélektani válaszát méri. A kapcsolati hiány és a magányérzés népességi szinten egészségkockázattal is összefügg (Holt-Lunstad és mtsai, 2015; a számok a Szakirodalomban); ez nem pontszámból kiszámítható előrejelzés.
 
 **Elszigeteltség és objektív társas elszigeteltség.** Lehet valaki tele emberekkel, és mégis magányos, és fordítva. A skála az érzést méri, nem a kapcsolatok számát.
 
@@ -136,13 +138,17 @@ A három stílus közös hatása, hogy a „bajban egyedül vagyok" élmény ön
 
 **Elszigeteltség és a közös emberi tapasztalat.** A két alskála egymás ellentétes oldalán áll, de nem mechanikus tükörképe egymásnak. Muris és Petrocchi 2017-es metaanalízise (18 vizsgálat) szerint a negatív összetevők, köztük az elszigeteltség, erősebben kapcsolódtak a pszichopatológiához, mint a pozitívak. Muris és munkatársai 2024-ben fiatalok körében hasonlót találtak: a negatív önegyüttérzés nagy sebezhetőségi hatással járt a szorongásra és a depresszióra, a pozitív pedig mérsékelt védőhatással. Neff és mtsai (2019) viszont 20 minta alapján amellett érveltek, hogy az összpontszám és a hat alskála is használható. A tudományos vita folyik, ezért érdemes a [scs.CH](scs.CH) fejezetet is megnézni.
 
-**Elszigeteltség és társas izoláció séma.** A [ysq.si](ysq.si) séma, a sématerápia fogalma, a hovatartozás tartós hiányát írja le, nem egy rossz pillanat válaszát. Reinhard és munkatársai 2022-ben tartós depresszióban szenvedő betegeknél a magányosság és több sémamód (Sebezhető gyermek, Elszakadó védő, Támadó, Büntető szülő) között találtak pozitív összefüggést, a Boldog gyermek móddal pedig negatívat. A társas hálózat mérete csak a Boldog gyermek móddal függött össze. Ez klinikai minta, nem erre a skálára vonatkozik.
+**Elszigeteltség és társas izoláció séma.** A [ysq.si](ysq.si) séma, a sématerápia fogalma, a hovatartozás tartós hiányát írja le, nem egy rossz pillanat válaszát. Reinhard és munkatársai 2022-ben 62 tartós depresszióban szenvedő betegnél és 71 egészséges kontrollszemélynél a magányosság és több sémamód (Sebezhető gyermek, Elszakadó védő, Támadó, Büntető szülő) között találtak pozitív összefüggést, a Boldog gyermek és az Egészséges felnőtt móddal pedig negatívat, mindkét csoportban. A társas hálózat mérete csak a Boldog gyermek móddal függött össze (pozitívan). Ez keresztmetszeti adat, nem erre a skálára vonatkozik.
+
+**Elszigeteltség és kultúra.** Neff és mtsai (2019) 20 mintán, köztük 13 nem angol nyelvűn vizsgálták az Önegyüttérzés-skála szerkezetét, és a hat alskálát támogató szerkezet mindegyikben jól illeszkedett. Ez a tételcsoportok szerkezetéről szól, nem arról, hogy a „többiek jobban vannak” élmény vagy a segítségkérés mindenhol ugyanazt jelenti. Lehet, hogy ott, ahol a nehézséget a család vagy a közösség intézi, vagy ahol a gyengeség mutatása nehezebb, a visszahúzódásnak más jelentése van; ezt a számból nem tudod kiolvasni.
 
 **Elszigeteltség és introverzió.** Az is lehet jól egyedül, aki visszahúzódó. A [bf.E](bf.E) az extraverzió dimenziója, vagyis a társas élénkségé, és az sem derül ki belőle, mit teszel, ha bajba kerülsz.
 
 ## Alacsony, közepes és magas pontszám {d}
 
 A vonalak helyi megegyezések, és mivel két válasz átlagából jönnek, egyetlen módosított válasz fél pontot mozdít rajtuk.
+
+Váltás a nyers és az összpontszámba kerülő érték között: az összpontszámban a két tétel fordítva számít (6 − x), így a nyers átlag 1,0 → 5,0; 2,0 → 4,0; 3,0 → 3,0; 4,0 → 2,0; 5,0 → 1,0, a köztes félpontok ugyanígy.
 
 **Alacsony (átlag 1–2).** Nehéz helyzetben ritkán érzed azt, hogy mindenki más boldogabb nálad, és hogy egyedül kell viselned a kudarcot. Ez gyakran jó társas háló és rugalmas önképek jele. Ritkán az is lehet, hogy nem szívesen vallod be a magányt.
 
@@ -255,9 +261,11 @@ Hetente egyszer küldj egy rövid üzenetet valakinek, nem kérdéssel, hanem eg
 
 *Cél:* a társas torzítás felismerése. *Időigény:* három hét, hetente két alkalom.
 
-Amikor elszigeteltnek érzed magad, írj le három oszlopot: mit gondoltál, mi támasztja alá, mi mond ellene. Utána fogalmazz meg egy kiegyensúlyozottabb mondatot. Masi és munkatársai metaanalízise szerint a randomizált vizsgálatokban azok a magányt csökkentő beavatkozások jártak a legnagyobb sikerrel, amelyek a rosszul működő társas gondolkodást célozták.
+Amikor elszigeteltnek érzed magad, írj le három oszlopot: mit gondoltál, mi támasztja alá, mi mond ellene. Utána fogalmazz meg egy kiegyensúlyozottabb mondatot. A gyakorlat célja a kiegyensúlyozottabb gondolkodás.
 
 *Vigyázz:* ha a gondolatok mögött tartós lehangoltság vagy reménytelenség áll, ne egyedül dolgozz rajta.
+
+[kutatás] Masi és munkatársai (2011) metaanalízise szerint a randomizált vizsgálatokban a magányt csökkentő beavatkozások közül azok jártak a legnagyobb sikerrel, amelyek a rosszul működő társas gondolkodást célozták.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -265,6 +273,6 @@ Egy kudarc után szinte mindenki érez egy ideig egyedüllétet. Külső segíts
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: kizárólag olyan közlemények, amelyek absztraktját a PubMedben végigolvastuk. A skála születéséhez: Raes és mtsai (2011), Neff és mtsai (2019). A pozitív és negatív összetevők vitájához: Muris és Petrocchi (2017), Muris és mtsai (2024). A magány mechanizmusaihoz: Hawkley és Cacioppo (2010), Cacioppo és Hawkley (2009), Spithoven és mtsai (2017). A következményekhez: Holt-Lunstad és mtsai (2015), Cacioppo és mtsai (2010). A kialakulás lehetséges útjaihoz: Curtis és mtsai (2025), Boomsma és mtsai (2007), Abdellaoui és mtsai (2019). A klinikai háttérhez: Reinhard és mtsai (2022). A beavatkozásokhoz: Masi és mtsai (2011). Mind csoportszintű eredmény, a legtöbb a magányról és nem erről a két tételről szól.
+[kutatás] Források: kizárólag olyan közlemények, amelyek absztraktját a PubMedben végigolvastam. A skála születéséhez: Raes és mtsai (2011), Neff és mtsai (2019). A pozitív és negatív összetevők vitájához: Muris és Petrocchi (2017), Muris és mtsai (2024). A magány mechanizmusaihoz: Hawkley és Cacioppo (2010), Cacioppo és Hawkley (2009), Spithoven és mtsai (2017). A következményekhez: Holt-Lunstad és mtsai (2015), Cacioppo és mtsai (2010). A kialakulás lehetséges útjaihoz: Curtis és mtsai (2025), Boomsma és mtsai (2007), Abdellaoui és mtsai (2019). A klinikai háttérhez: Reinhard és mtsai (2022). A beavatkozásokhoz: Masi és mtsai (2011). Holt-Lunstad és mtsai (2015) szerint a társas izoláció (OR 1,29) és a magányosság (OR 1,26) egyaránt összefügg a korai halálozás nagyobb valószínűségével, a szubjektív és objektív mérés között nem találtak különbséget. Mind csoportszintű eredmény, a legtöbb a magányról és nem erről a két tételről szól.
 
 Korlátok. Itt mindössze két állítás szól, magyarul helyi fordításban, normák nélkül, saját sávhatárokkal. A nyers érték magasabb számnál több elszigeteltséget mutat, az összpontszámban viszont ugyanez a válasz megfordítva számít. Szakpszichológus a fejezetet nem olvasta át. A szám nem diagnózis, nem becsüli meg a magány vagy a depresszió esélyét, és nem helyettesíti azt a beszélgetést, amit egy bizalmasoddal folytathatnál. Ha a nehézség nem enyhül, háziorvos vagy pszichológus segíthet tovább.

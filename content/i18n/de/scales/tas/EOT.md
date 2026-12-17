@@ -29,6 +29,8 @@ Die Schwierigkeit zeigt sich, wenn das Gefühl selbst der Kern ist: in einer Tra
 
 [kutatás] In der Fragebogenuntersuchung von Gaggero und Kollegen hing die Schwierigkeit, Körpersignale wahrzunehmen, eher mit dem Identifizieren und Beschreiben von Gefühlen zusammen, mit dem außenorientierten Denken schwächer.
 
+[kutatás] In einer Stichprobe von 208 Personen fanden Brewer und Kollegen (2016) Alexithymie auch mit einer schwächeren selbstberichteten Wahrnehmung nicht emotionaler Körpersignale (etwa Hunger oder Temperatur) verbunden; das betrifft die Alexithymie insgesamt, zum EOT allein sah ich keine gesonderten Daten.
+
 [magyarázat] Das legt nahe, dass die EOT anderer Art ist als die beiden anderen Subskalen: Sie geht weniger um die Wahrnehmung innerer Signale, sondern eher um einen Stil der Aufmerksamkeit und der Haltung.
 
 ## Woher es kommen kann {d}
@@ -74,6 +76,8 @@ Die EOT lebt vor allem in Stress, unter Zeitdruck, im Streit und in Gesprächen,
 
 **Arbeit.** Sachlich, gut organisiert, aber die Stimmung im Team kann unbeachtet bleiben.
 
+**Geschlecht, Alter, Umfeld.** [modell] Das Muster „über Gefühle spricht man nicht“ kann vielerorts Teil der Sozialisation sein: In manchen Familien und Gemeinschaften wird von Jungen oder Männern eher Fürsorge in Taten erwartet, in anderen in Worten. Das sind Verallgemeinerungen, keine Regeln, und sie unterscheiden sich von Mensch zu Mensch stark; aus deinem Wert lässt sich nicht ablesen, woher dein eigener Stil kommt.
+
 **Elternschaft.** Das Muster zeigt sich beim Benennen der Gefühle des Kindes: Wenn du das Wort beibringst, lernt es das Kind auch.
 
 **Freundschaft.** Gemeinsame Aktivität (Wandern, Spielen, Arbeiten) ist die natürliche Form der Freundschaft, aber manchmal ist es gut, auch zu reden.
@@ -103,6 +107,8 @@ Die drei Bereiche für die Achter-Summe sind nur eine lokale Hilfe, ohne einer Q
 **Mittlere Summe.** Du wechselst flexibel zwischen Tatsachen und Gefühlen, je nach Situation. Das ist der häufigste Bereich.
 
 **Höhere Summe.** Du achtest eher auf die Tatsachen, auf das Anstehende und auf die Außenwelt. Das ist eine Stärke, besonders wenn eine Aufgabe zu lösen ist, und nur dann eine Schwierigkeit, wenn deine Beziehungen dir den Mangel an der emotionalen Seite zurückmelden oder du selbst deine Innenwelt als eng empfindest. Dann lohnt es sich, das Repertoire in kleinen Schritten und mit Neugier zu erweitern.
+
+[modell] Es lohnt sich, den EOT zusammen mit DIF (tas.DIF) und DDF (tas.DDF) zu lesen. Einige mögliche Profile, keine Typen: niedriger DIF und hoher EOT: Du erkennst deine Gefühle gut, richtest dich aber eher auf Fakten; das ist oft ein Stil, kein Mangel. Hoher DIF und hoher EOT: Gefühle zu erkennen fällt schwer, und deine Aufmerksamkeit richtet sich auch nach außen; Gefühle können dann in den Hintergrund treten, weil ihnen die Namen fehlen. Niedriger EOT und hoher DIF oder DDF: Du beschäftigst dich viel mit deiner Innenwelt, findest aber schwer Worte oder Namen; das kann erschöpfend sein. Alle drei niedrig: Du stimmst dich leicht auf deine Gefühle ein und drückst sie auch aus. Die Summen sind lokale Bänder und messen unterschiedliche Fragen, daher ist kein Profil eine Diagnose.
 
 ## Fallbeispiele
 

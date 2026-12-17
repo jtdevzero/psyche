@@ -53,7 +53,9 @@ Aus zwei Aussagen lässt sich nicht erfahren, woher deine Haltung zu deinen eige
 
 [magyarázat] Das ist ein mäßiger Zusammenhang auf Gruppenebene. Er bedeutet nicht, dass jemand mit einer schweren Kindheit zwangsläufig einsam wird, und auch nicht, dass ein einsamer Erwachsener sicher aus einer schweren Kindheit kommt. Die Isolationsskala ist enger gefasst als Einsamkeit: Diese Daten kannst du nur als vorsichtigen Hintergrund nutzen.
 
-[magyarázat] Die zweite Möglichkeit ist das Temperament. Boomsma und Kollegen schätzten 2007 anhand der Daten niederländischer Zwillinge die Erblichkeit von Einsamkeit: In der Längsschnittanalyse lag der erbliche Anteil der stabilen individuellen Unterschiede bei der Aussage „Ich fühle mich einsam" bei 77 % und bei „Niemand liebt mich" bei 70 %. Die frühere, auf erwachsenen Zwillingen beruhende Schätzung der Autoren lag bei 48 %. In der Studie von Abdellaoui und Kollegen aus dem Jahr 2019 mit knapp 30 000 Erwachsenen hing Einsamkeit am stärksten mit Neurotizismus (r = 0,55) und Extraversion (r = −0,33) zusammen, und der Zusammenhang wurde größtenteils durch Neurotizismus erklärt. Das handelt von Einsamkeit, nicht von diesen zwei Items, deutet aber an, dass emotionale Empfindsamkeit und soziale Neigung gemeinsam eine Rolle spielen können.
+[kutatás] Die zweite Möglichkeit ist das Temperament. Boomsma und Kollegen schätzten 2007 anhand der Daten niederländischer Zwillinge die Erblichkeit von Einsamkeit: In der Längsschnittanalyse lag der erbliche Anteil der stabilen individuellen Unterschiede bei der Aussage „Ich fühle mich einsam" bei 77 % und bei „Niemand liebt mich" bei 70 %. Die frühere, auf erwachsenen Zwillingen beruhende Schätzung der Autoren lag bei 48 %. In der Studie von Abdellaoui und Kollegen aus dem Jahr 2019 mit knapp 30 000 Erwachsenen hing Einsamkeit am stärksten mit Neurotizismus (r = 0,55) und Extraversion (r = −0,33) zusammen, und der Zusammenhang wurde größtenteils durch Neurotizismus erklärt. Das handelt von Einsamkeit, nicht von diesen zwei Items, deutet aber an, dass emotionale Empfindsamkeit und soziale Neigung gemeinsam eine Rolle spielen können.
+
+[magyarázat] Der Heritabilitätsprozentsatz ist eine Schätzung auf Bevölkerungsebene: Er beschreibt, welcher Teil der Unterschiede zwischen Individuen in der Stichprobe auf genetische Unterschiede zurückgeführt werden kann, nicht, wie viel davon bei dir „vererbt“ ist. Die Ergebnisse deuten darauf hin, dass emotionale Empfindlichkeit und soziale Veranlagung gemeinsam eine Rolle spielen können, aber das ist kein Schicksal.
 
 [magyarázat] Die dritte Möglichkeit ist ein späteres Lebensereignis: Umzug, Trennung, Trauer, Krankheit, Jobwechsel, ein Umfeld, in dem offene Ehrlichkeit bestraft wurde. Auch eine vorübergehende schwere Zeit kann das Gefühl „ich bin damit allein" verstärken, selbst wenn es sonst nicht typisch für dich ist.
 
@@ -131,11 +133,15 @@ Die gemeinsame Wirkung der drei Stile ist, dass sich das Erleben „in Not bin i
 
 **Isolation und das Schema Soziale Isolation.** Das [ysq.si](ysq.si) ist ein Schema, ein Begriff der Schematherapie, und beschreibt das anhaltende Fehlen von Zugehörigkeit, nicht die Antwort auf einen schlechten Moment. Reinhard und Kollegen fanden 2022 bei Patienten mit anhaltender Depression einen positiven Zusammenhang zwischen Einsamkeit und mehreren Schemamodi (Verletzbares Kind, Distanzierter Beschützer, Angreifer, Strafender Elternteil) und einen negativen mit dem Modus Glückliches Kind. Die Größe des sozialen Netzes hing nur mit dem Modus Glückliches Kind zusammen. Das ist eine klinische Stichprobe und gilt nicht für diese Skala.
 
+**Isolation und Kultur.** Neff und Kollegen (2019) untersuchten die Struktur der Self-Compassion-Skala an 20 Stichproben, 13 davon nicht englischsprachig, und die Struktur mit sechs Subskalen passte in allen gut. Das betrifft die Struktur der Itemgruppen, nicht die Frage, ob das Gefühl „den anderen geht es besser“ oder das Bitten um Hilfe überall dasselbe bedeutet. Möglich, dass Rückzug dort eine andere Bedeutung hat, wo Schwierigkeiten von Familie oder Gemeinschaft aufgefangen werden oder wo es schwerer ist, Schwäche zu zeigen; aus der Zahl kannst du das nicht ablesen.
+
 **Isolation und Introversion.** Auch wer zurückgezogen ist, kann allein gut zurechtkommen. Das [bf.E](bf.E) ist die Dimension der Extraversion, also der sozialen Lebendigkeit, und es geht daraus auch nicht hervor, was du tust, wenn du in Not gerätst.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Linien sind lokale Übereinkünfte, und da sie aus dem Durchschnitt zweier Antworten stammen, verschiebt eine einzige geänderte Antwort sie um einen halben Punkt.
+
+Umrechnung zwischen Rohwert und dem in den Gesamtwert eingehenden Wert: Im Gesamtwert zählen die beiden Items umgepolt (6 − x), der Roh-Mittelwert 1,0 → 5,0; 2,0 → 4,0; 3,0 → 3,0; 4,0 → 2,0; 5,0 → 1,0, die halben Punkte entsprechend.
 
 **Niedrig (Durchschnitt 1–2).** In einer schwierigen Lage hast du selten das Gefühl, dass alle anderen glücklicher sind als du und dass du das Scheitern allein tragen musst. Das ist oft ein Zeichen für ein gutes soziales Netz und flexible Selbstbilder. Selten kann es auch sein, dass du die Einsamkeit nicht gern zugibst.
 
@@ -248,9 +254,11 @@ Schick einmal pro Woche jemandem eine kurze Nachricht, nicht mit einer Frage, so
 
 *Ziel:* soziale Verzerrung erkennen. *Zeitaufwand:* drei Wochen, zweimal pro Woche.
 
-Wenn du dich isoliert fühlst, zeichne drei Spalten: was du gedacht hast, was dafür spricht, was dagegen spricht. Formuliere danach einen ausgewogeneren Satz. Nach der Metaanalyse von Masi und Kollegen waren in randomisierten Studien diejenigen Interventionen zur Verringerung von Einsamkeit am erfolgreichsten, die auf fehlangepasstes soziales Denken zielten.
+Wenn du dich isoliert fühlst, zeichne drei Spalten: was du gedacht hast, was dafür spricht, was dagegen spricht. Formuliere danach einen ausgewogeneren Satz. Ziel der Übung ist ein ausgewogeneres Denken.
 
 *Pass auf:* Wenn hinter den Gedanken anhaltende gedrückte Stimmung oder Hoffnungslosigkeit steht, arbeite nicht allein daran.
+
+[kutatás] Nach der Metaanalyse von Masi und Kollegen (2011) waren unter den Interventionen zur Verringerung von Einsamkeit in randomisierten Studien diejenigen am erfolgreichsten, die auf fehlangepasstes soziales Denken zielten.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

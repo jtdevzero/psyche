@@ -5,7 +5,7 @@ title: Sleep in the monthly snapshot (SCI-02, two questions)
 
 ## In brief {r}
 
-[példa] At the end of the month you enter that in most weeks you had trouble with sleep on three nights, and that poor sleep bothered you "somewhat". The screen shows 3 points on the 0-8 scale. You read it the other way around from the other indicators: here a higher number means better sleep.
+[példa] At the end of the month you enter that in most weeks you had trouble with sleep on three nights, and that poor sleep bothered you "somewhat". The screen shows 4 points on the 0-8 scale (three nights give 2 points, "somewhat" bothered gives 2 points). You read it the other way around from the other indicators: here a higher number means better sleep.
 
 [modell] The two questions of the monthly survey ask how often you have a sleep problem and how much it bothers you. This is the short two-question version of the Sleep Condition Indicator (SCI-02). According to the authors, it agrees closely with the total score of the original eight-question scale (r = 0.90).
 

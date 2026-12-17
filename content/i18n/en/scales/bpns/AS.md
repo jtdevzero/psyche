@@ -25,7 +25,7 @@ It leaves out whether you decided well, whether there was a real alternative, an
 
 The mechanism is simple, and yet easy to misunderstand. A sense of autonomy does not arise from having nothing to do, but from being able to stand behind what is your job. A person who takes a night shift for the sake of the family can experience strong satisfaction if it is their own decision. Another person who does the same thing "because they have to" will not.
 
-Three threads tend to go together. The first is understandability: you know why you do something, and the reason is yours. The second is room for choice: there are at least two viable paths, and not only one is allowed. The third is interest: at least part of your day consists of things that interest you for their own sake. The items of the scale capture these three threads.
+[modell] Three threads tend to go together. The first is understandability: you know why you do something, and the reason is yours. The second is room for choice: there are at least two viable paths, and not only one is allowed. The third is interest: at least part of your day consists of things that interest you for their own sake. The items of the scale capture these three threads.
 
 [kutatás] In 2024, Slemp and colleagues examined, in a meta-analysis of 881 independent samples containing 443,556 people, how environmental support relates to the satisfaction and frustration of basic needs. Support went together strongly positively with satisfaction and strongly negatively with frustration; well-being was also strongly linked to support. The results were largely stable across cultures, although the link between autonomy support and autonomous motivation weakened as individualism increased.
 
@@ -47,7 +47,7 @@ What laid the groundwork for this experience in your case cannot be read from fo
 
 ## Unmet needs and inner conflict
 
-If you score high on the scale, the need is largely met. The question is rather what it comes at the price of: often the need for security and connection may be on the other side of the scale. Someone who lives very freely sometimes leaves fewer secure points around them, and someone who chooses a lot can also err a lot.
+[modell] If you score high on the scale, the need is largely met. The question is rather what it comes at the price of: often the need for security and connection may be on the other side of the scale. Someone who lives very freely sometimes leaves fewer secure points around them, and someone who chooses a lot can also err a lot.
 
 A common form of inner conflict: "I want to be free, but I don't want to be left alone." The two needs do not exclude each other, but they create tension. The other variant: someone confuses autonomy with resistance and experiences every request as interference, even when they agree with it.
 
@@ -99,6 +99,8 @@ In the positive direction the maintaining loop builds up like this: a choice tha
 
 **Autonomy and comfort.** Someone who always chooses the easier path is not necessarily autonomous: they may only be avoiding.
 
+**Autonomy and community values.** [kutatás] In the meta-analysis by Slemp and colleagues (2024), the link between autonomy support and autonomous motivation was weaker in more individualistic samples, while the link between support and need satisfaction stayed largely stable across cultures. [magyarázat] Autonomy is therefore not the same as individual decision-making: in a community setting too you can experience it as your own when you own a decision made together. What applies to you cannot be read from the number.
+
 ## Low, medium and high score {d}
 
 We look at the average of the four answers. We set the limits ourselves; they are not clinical values.
@@ -110,6 +112,13 @@ We look at the average of the four answers. We set the limits ourselves; they ar
 **High (3.5 and above).** You mostly follow your own path. This is a strength, but if the frustration scale is also high, the picture is more nuanced.
 
 No band passes judgment; what matters is what can be moved in you and around you.
+
+[modell] It is worth reading autonomy satisfaction together with autonomy frustration (bpns.AF), because the two are separate axes. Four combinations:
+
+- **High satisfaction, low frustration.** You mostly follow your own path, and there is little coercion. This is the clearest pairing of the two scales.
+- **High satisfaction, high frustration.** In some things you are free, in others under pressure: for example your private life is yours, while your work feels like coercion. Breaking it down by area helps here.
+- **Low satisfaction, low frustration.** Nothing presses on you, but your own will is not visible either: this can be drifting, indifference, or simply a strict way of marking the items.
+- **Low satisfaction, high frustration.** The heaviest combination: little choice, much coercion. If it has been like this for weeks, it is worth talking it over with a professional as well.
 
 ## Cases
 

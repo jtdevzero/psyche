@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Szerda este kinyitod a naptáradat, és észreveszed, hogy a következő hétből két órát te foglaltál le magadnak, egy olyan dologra, amit nem kért tőled senki. Nem hatékonyságból, nem kötelességből: egyszerűen érdekel. Ez a kis felismerés sokat elárul arról, mit jelent az autonómia kielégülése.
 
-[modell] Az önmeghatározás-elmélet szerint az autonómia nem függetlenség és nem önfejűség, hanem az az érzés, hogy a tetteid mögött te állsz. Ez a skála négy állítással mér: azt kérdezi, mennyire érzed szabadnak a választásaidat, mennyire tükrözik a döntéseid azt, amit akarsz és aki vagy, és mennyire azzal töltöd az időt, ami valóban érdekel. Minden tételt 1-től 5-ig pontozol, az eredmény a négy válasz átlaga.
+[modell] Az önmeghatározás-elmélet szerint az autonómia az az érzés, hogy a tetteid mögött te állsz; ez más, mint a függetlenség vagy az önfejűség. A skála négy állítással mér: mennyire érzed szabadnak a választásaidat, mennyire tükrözik a döntéseid azt, amit akarsz és aki vagy, és mennyire azzal töltöd az időt, ami valóban érdekel. Minden tételt 1-től 5-ig pontozol, az eredmény a négy válasz átlaga.
 
 [magyarázat] Fontos, hogy ez a kielégülés oldala. A frusztrációt külön skála méri, és a kettő nem egymás tükörképe: lehetsz sokszor szabad és közben nyomás alatt is.
 
@@ -22,23 +22,23 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A négy állítás egyetlen élményt fog körül: a tetteim az enyémek. Az egyik a szabad választásról szól, kettő a döntések és az énkép egyezéséről, egy pedig az érdeklődés követéséről. Egyik tétel sincs megfordítva, tehát a magasabb válasz mindig több kielégülést jelent, és az eredmény 1 és 5 közötti átlag.
+A négy állítás egyetlen élményt fog körül: a tetteim az enyémek. A tételek saját fordításban így szólnak: „Úgy érzem, választhatok, és szabad vagyok abban, amibe belefogok” (szabad választás); „Úgy érzem, a döntéseim azt tükrözik, amit valóban akarok” (akarat); „Úgy érzem, a döntéseim azt fejezik ki, aki valójában vagyok” (énkifejezés); „Úgy érzem, azt csinálom, ami valóban érdekel” (érdeklődés). Egyik tétel sincs megfordítva, tehát a magasabb válasz mindig több kielégülést jelent, és az eredmény 1 és 5 közötti átlag.
 
-Négy tételből nem lehet részletes képet rajzolni. Ez a skála egy általános, életre vonatkozó benyomást rögzít, nem azt, hogy a munkádban, a párkapcsolatodban vagy a tanulmányaidban külön-külön mekkora a szabadságod. Egyetlen válasz is látványosan elmozdítja az átlagot, és más napon máshogy jelölnéd.
+Négy tételből nem lehet részletes képet rajzolni. A skála általános benyomást rögzít, nem azt, hogy a munkádban, a párkapcsolatodban vagy a tanulmányaidban külön-külön mekkora a szabadságod. Egyetlen válasz is látványosan elmozdítja az átlagot.
 
-Kimarad belőle, hogy jól döntöttél-e, volt-e valódi alternatíva, és mekkora külső kényszer vesz körül. Nem azonos a függetlenséggel sem: aki egyetért egy közösség szabályaival, azokat is sajátjaként élheti meg. A sávhatárokat (2,5 alatt, 2,5–3,4, 3,5-től) mi húztuk meg, publikált érték nincs mögöttük, és a magyar változat validálását sem találtam. Az olasz változaton Liga és munkatársai (2020) azt vizsgálták, hogy a hat skála külön is kezelhető, de ez a te számodra nem következtethető ki.
+Kimarad belőle, hogy jól döntöttél-e, volt-e valódi alternatíva, és mekkora külső kényszer vesz körül. Nem azonos a függetlenséggel sem: aki egyetért egy közösség szabályaival, azokat is sajátjaként élheti meg. A sávhatárokat (2,5 alatt, 2,5–3,4, 3,5-től) mi húztuk meg, publikált érték nincs mögöttük, és a magyar változat validálását sem találtam. Az olasz változaton, 2204 serdülő és fiatal felnőtt adatán Liga és munkatársai (2020) azt találták, hogy a kielégülés és a frusztráció alskálái külön is kezelhetők; ez csoportszintű eredmény, a te pontszámodról nem mond semmit.
 
 ## Hogyan működik {d}
 
 A mechanizmus egyszerű, és mégis könnyű félreérteni. Az autonómiaérzés nem attól jön létre, hogy semmit nem kell megtenned, hanem attól, hogy ami a dolgod, azt vállalni tudod. Egy ember, aki éjszakai műszakot vállal a családja miatt, megélhet erős kielégülést, ha ez az ő döntése. Egy másik, aki ugyanezt „muszájból” teszi, nem fogja.
 
-Három szál szokott együtt járni. Az első az érthetőség: tudod, miért teszel valamit, és az indok a tiéd. A második a választási tér: van legalább két járható út, és nem csak az egyik megengedett. A harmadik az érdeklődés: legalább a napod egy része olyan dolgokból áll, amelyek önmagukért érdekelnek. A skála tételei ezt a három szálat fogják meg.
+[modell] Három szál szokott együtt járni: az érthetőség (tudod, miért teszel valamit, és az indok a tiéd), a választási tér (van legalább két járható út) és az érdeklődés (a napod egy része önmagáért érdekes dolgokból áll). A skála tételei ebből a választást, az akaratot és az érdeklődést érintik; az érthetőséget közvetlenül nem kérdezik.
 
-[kutatás] Slemp és munkatársai 2024-ben 881 független mintát, 443 556 embert tartalmazó metaanalízisben vizsgálták, hogyan függ össze a környezet támogatása az alapszükségletek kielégülésével és frusztrációjával. A támogatás erősen pozitívan járt együtt a kielégüléssel és erősen negatívan a frusztrációval; a jóllét is erősen kapcsolódott a támogatáshoz. Az eredmények nagyrészt stabilak voltak a kultúrák között, bár az autonómiatámogatás és az autonóm motiváció kapcsolata az individualizmus növekedésével gyengült.
+[kutatás] Slemp és munkatársai 2024-ben 881 független mintát, 443 556 embert tartalmazó metaanalízisben vizsgálták, hogyan függ össze a környezet támogatása az alapszükségletek kielégülésével és frusztrációjával. A támogatás erősen pozitívan járt együtt a kielégüléssel és erősen negatívan a frusztrációval; a jóllét is erősen kapcsolódott a támogatáshoz. Az eredmények nagyrészt stabilak voltak a kultúrák között.
 
 [magyarázat] Eszerint az autonómiaérzés társas térben formálódik, nem pusztán belső adottság. Csoportátlagról van szó: a te életedre nem mondja meg, mi hat. Az irányt sem dönti el, vagyis hogy a támogatás emel-e a kielégülésen, vagy a kielégültebb emberek vonzanak több támogatást.
 
-[kutatás] 2026-os vizsgálatukban Józefacka és munkatársai 383, 18 és 75 év közötti felnőttnél a hat skálából öt mintázatot állapítottak meg. Kettő egyirányú volt (sok kielégülés és kevés frusztráció, illetve a fordítottja), a többi vegyes, például jó kapcsolódás mellett autonómia- és kompetenciafrusztrációval. A szerzők értelmezésében ez a két dimenzió függetlenségét támogatja.
+[kutatás] 2026-os vizsgálatukban Józefacka és munkatársai 383, 18 és 75 év közötti felnőtt kérdőíves adataiból öt mintázatot különítettek el. Kettő egyirányú volt (sok kielégülés és kevés frusztráció, illetve a fordítottja), egy átlagos, kettő pedig vegyes, például jó kapcsolódás mellett autonómia- és kompetenciafrusztrációval. A szerzők értelmezésében ez a két dimenzió függetlenségét támogatja.
 
 [magyarázat] Vagyis a magas autonómia-kielégülés mellett is maradhat nyomás. Ezért érdemes az autonómia-frusztrációról szóló fejezettel együtt olvasni.
 
@@ -48,15 +48,15 @@ Hogy nálad mi alapozta meg ezt az élményt, a négy válaszból nem olvasható
 
 [modell] Az egyik útvonal a korábbi választási lehetőségek: ha gyerekként vagy fiatalként kipróbálhattál dolgokat, tévedhettél, és nem kellett minden döntésedért magyarázkodnod, könnyebb lehetett megtanulnod, hogy a saját akaratod megbízható iránytű. A másik a mai közeg: egy munkahely, ahol van beleszólásod a módszerekbe, vagy egy kapcsolat, amelyben a döntések közösek, folyamatosan táplálja ezt az érzést.
 
-[modell] A harmadik útvonal az értékek tisztasága. Aki viszonylag világosan tudja, mi fontos neki, az kevésbé érzi, hogy mások akaratát teljesíti, mert a döntéseit hozzá tudja mérni. A negyedik a pillanatnyi állapot: kipihent, nyugodt időszakban könnyebb szabadnak érezni a választásokat, mint kimerülten.
+[modell] A harmadik útvonal az értékek tisztasága. Aki viszonylag világosan tudja, mi fontos neki, az kevésbé érzi, hogy mások akaratát teljesíti, mert a döntéseit hozzá tudja mérni. A negyedik a pillanatnyi állapot: kipihenten könnyebb szabadnak érezni a választásokat, mint kimerülten.
 
-[magyarázat] Egy magas pontszám mögött lehet kivételes szabadság is és szerény igény is: ha valaki keveset vár el magától és a környezetétől, kevesebb ütközéssel találkozik. Ez nem baj, de érdemes észrevenni.
+[magyarázat] Egy magas pontszám mögött lehet kivételes szabadság és szerény igény is: aki keveset vár el, kevesebb ütközéssel találkozik.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Ha a skálán magasra kerülsz, a szükséglet nagyrészt megvan. A kérdés inkább az, mivel az ár: sokszor a biztonság és a kapcsolódás szükséglete lehet a másik serpenyőben. Aki nagyon szabadon él, olykor kevesebb biztos pontot hagy maga körül, és aki sokat választ, sokat is tévedhet.
+[modell] Ha a skálán magasra kerülsz, a szükséglet nagyrészt megvan. A kérdés inkább az, mi az ára: lehet, hogy a biztonság és a kapcsolódás szükséglete kerül a másik serpenyőbe. Aki nagyon szabadon él, olykor kevesebb biztos pontot hagy maga körül.
 
-A belső konfliktus gyakori formája: „szabad akarok lenni, de nem akarok egyedül maradni”. A két igény nem zárja ki egymást, de feszültséget kelt. A másik változat: valaki az autonómiát az ellenállással keveri, és minden kérést beavatkozásként él meg, még akkor is, ha egyetért vele.
+A belső konfliktus gyakori formája: „szabad akarok lenni, de nem akarok egyedül maradni”. A másik változat: valaki az autonómiát az ellenállással keveri, és minden kérést beavatkozásként él meg, még akkor is, ha egyetért vele.
 
 ## Tipikus automatikus gondolatok
 
@@ -72,7 +72,7 @@ Alacsonyabb pontszámnál ezek a mondatok ritkábbak, és gyakran az ellenpárju
 
 [modell] Az autonómiaérzést erősítik: a megválasztott feladatok, az indoklással kért (nem parancsolt) kérések, a kísérletezés lehetősége és a megbeszélés, amelyben a véleményed számít. Gyengítik: a túlzott ellenőrzés, a rejtett elvárások és a folyamatos teljesítmény-összehasonlítás.
 
-A fenntartó kör pozitív irányban így épül: egy választás, amely beválik, növeli a bizalmat, ebből merészebb választás lesz, ahol a siker újabb bizonyíték. A negatív változat: ha egy választás rosszul sül el, és a környezet vagy te magad szidod érte, a következő döntést már óvatosabban hozod meg, és kisebb lesz a kielégülés.
+A fenntartó kör pozitív irányban így épül: egy választás, amely beválik, növeli a bizalmat, ebből merészebb választás lesz. A negatív változat: ha egy választás rosszul sül el, és szidod érte magad, a következő döntést óvatosabban hozod meg, és kisebb lesz a kielégülés.
 
 ## Életterületek
 
@@ -82,15 +82,15 @@ A fenntartó kör pozitív irányban így épül: egy választás, amely beváli
 
 **Család.** Szülőként vagy gyerekként is előfordulhat, hogy a szerepek előírják az utat; az autonómia akkor él, ha az előírást is magadénak tudod vállalni.
 
-**Tanulás.** Aki a tananyag egy részét saját érdeklődése szerint választhatja, általában többet is tud meg belőle.
+**Tanulás.** Előfordulhat, hogy ha a tananyag egy részét az érdeklődésed szerint választhatod, többet is megtartasz belőle.
 
-**Egészség.** Az életmód-változtatás tartósabb, ha a saját okod alapján teszed, nem külső nyomásra.
+**Egészség.** Lehet, hogy az életmód-változtatás tartósabb, ha a saját okod hajtja, nem külső nyomás.
 
 ## Erősségek és vakfoltok
 
 *Magas pontszám erősségei.* Önállóság, kezdeményezőkészség, a döntések vállalása, saját motiváció.
 
-*Magas pontszám vakfoltjai.* Nehezen kérhetsz segítséget, mert az a szabadság csökkenésének tűnhet; előfordulhat, hogy mások igényeit kevésbé veszed észre.
+*Magas pontszám vakfoltjai.* Előfordulhat, hogy nehezen kérsz segítséget, mert az a szabadság csökkenésének tűnhet, és hogy mások igényeit kevésbé veszed észre.
 
 *Alacsony pontszám erősségei.* Rugalmasság, alkalmazkodás, a közösségi szabályok tisztelete.
 
@@ -106,6 +106,8 @@ A fenntartó kör pozitív irányban így épül: egy választás, amely beváli
 
 **Autonómia és kényelem.** Aki mindig a könnyebb utat választja, nem biztos, hogy autonóm: lehet, hogy csak elkerül.
 
+**Autonómia és közösségi értékek.** [kutatás] Slemp és munkatársai (2024) metaanalízisében az autonómiatámogatás és az autonóm motiváció kapcsolata gyengébb volt az individualistább mintákban, miközben a támogatás és a szükséglet-kielégülés összefüggése a kultúrák között nagyrészt stabil maradt. [magyarázat] Az autonómia tehát nem azonos az egyéni döntéssel: közösségi közegben is megélheted úgy, hogy a közös döntést a magadénak vállalod. Hogy nálad mi a helyzet, a számból nem derül ki.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 A négy válasz átlagát nézzük. A határokat mi vettük fel, nem klinikai értékek.
@@ -118,13 +120,20 @@ A négy válasz átlagát nézzük. A határokat mi vettük fel, nem klinikai é
 
 Egyik sáv sem minősít; az a fontos, mi mozdítható benned és körülötted.
 
+[modell] Az autonómia-kielégülést érdemes az autonómia-frusztrációval (bpns.AF) együtt olvasni, mert a kettő külön tengely. Négy kombináció:
+
+- **Magas kielégülés, alacsony frusztráció.** Többnyire a saját utadat járod, és kevés a kényszer. Ez a két skála legegyértelműbb együttállása.
+- **Magas kielégülés, magas frusztráció.** Van, amiben szabad vagy, és van, amiben nyomás alatt: például a magánéleted a tiéd, a munkád viszont kényszernek tűnik. Itt a területenkénti bontás segít.
+- **Alacsony kielégülés, alacsony frusztráció.** Nem szorít semmi, de a saját akaratod sem látszik: ez lehet sodródás, közöny, vagy az is, hogy szigorúan jelöltél.
+- **Alacsony kielégülés, magas frusztráció.** A legterhesebb kombináció: kevés a választás, sok a kényszer. Ha hetek óta így van, érdemes szakemberrel is átbeszélni.
+
 ## Esetek
 
-Nem létező emberek következnek: azt mutatják, hányféle úton épülhet fel a szabadság élménye. A te utad eltérhet tőlük.
+Kitalált emberek: azt mutatják, hányféle úton épülhet fel a szabadság élménye. A te utad eltérhet.
 
 ### Réka, 38 éves, könyvelő
 
-Réka három éve dolgozik ugyanabban az irodában, de egyszer csak ajánlatot kap egy kisebb céghez. Sokáig húzza a döntést, mert a barátnője szerint kockázatos. Végül eldönti, hogy elmegy, és két hét múlva furcsa érzése lesz: nem a tavalyi nyugalmat érzi, hanem azt, hogy a napjai újra az övéi.
+Réka három éve dolgozik ugyanabban az irodában, de egyszer csak ajánlatot kap egy kisebb céghez. Sokáig húzza a döntést, mert a barátnője szerint kockázatos. Végül eldönti, hogy elmegy, és két hét múlva furcsa érzése támad: nem egyszerű megkönnyebbülést érez, hanem azt, hogy a napjai újra az övéi.
 
 [példa] Az átlaga 4,2 körül van, az utóbbi hetekben emelkedett.
 
@@ -158,10 +167,10 @@ Ottó évtizedekig vezetett egy csapatot, és nyugdíj előtt azon kapja magát,
 
 [példa] Ottó pontszáma közepes, és a tételek közül a legalacsonyabb az, hogy „azt csinálom, ami valóban érdekel”.
 
-> „Nem tudom, mit akarok csinálni, ha senki nem mondja meg.”
-> „Majd kiderül, ha van rá időd.”
+> Ottó: „Nem tudom, mit akarok csinálni, ha senki nem mondja meg.”
+> A felesége: „Majd kiderül, ha belekezdesz.”
 
-Az autonómia nemcsak engedély, hanem gyakorlás is: a választást tanulni kell.
+Az autonómia nemcsak engedély, hanem gyakorlás is.
 
 [kérdés] Mit választanál, ha holnap senki nem várna el tőled semmit?
 

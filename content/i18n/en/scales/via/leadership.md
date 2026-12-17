@@ -15,6 +15,8 @@ title: Leadership
 
 ## What the scale measures, and what it does not {d}
 
+[modell] In the VIA model, leadership is one of the 24 character strengths, in the justice virtue group, alongside teamwork (via.teamwork) and fairness (via.fairness). If you know the ranking of your VIA strengths from the official VIA questionnaire, use these three items only as a supplement: this short version does not replace the ranking, and it cannot tell whether leadership is among your top five strengths.
+
 The three statements of the local VIA version: you naturally take over the lead in a group, you are good at motivating others toward a common goal, and people follow you. The answers run from one to five, there is no reverse-scored item; the sum gives the score.
 
 This short, in-house version is not identical to the official VIA-IS questionnaire, and I did not find a validation of the Hungarian translation. The item "people follow me" asks about other people's behavior, that is, your own impression of how they see you.
@@ -29,7 +31,9 @@ The scale does not show whether you are a good leader. It does not separate dire
 
 [kutatás] Another experiment (Cheng et al., 2013) demonstrated two routes to gaining influence: dominance (instilling fear, force) and prestige (sharing expertise) both increased influence, but those who strove for prestige were liked, the dominant ones were not.
 
-[magyarázat] Both results measure at group level, and concern situations among strangers or acquaintances. They do show well, however, that leadership is not a single style.
+[kutatás] According to the meta-analysis on groups by Beal and colleagues (2003), the relation between group cohesion and performance was stronger when the workflow connected the members more tightly.
+
+[magyarázat] The results measure at group level and are not about your own leadership pattern. The Judge–Cheng results show that leadership is not a single style; from the Beal result it may, with caution, follow that one possible task of leadership is to attune the members to one another, but the study did not examine leaders.
 
 ## Where it may come from {d}
 
@@ -38,8 +42,6 @@ Where does it come from? The score does not reveal this, and several strands may
 [modell] One path is the early role: if as a child you were the organizer among siblings or in the class, leading may have become routine. Another is necessity: if in your family someone suddenly had to take over directing the care, you may have learned responsibility early, and this may have shown later in leading too. The third is recognition: if leading brought reward, it was strengthened.
 
 [magyarázat] The leader role can be gradual: many were not "born leaders," but were given an opportunity and grew into it. The score does not see this.
-
-[kutatás] According to the meta-analysis on groups by Beal and colleagues (2003), the relation between group cohesion and performance was stronger when the workflow connected the members more tightly. From this, with caution, it follows that one possible task of leadership is to attune the members to one another; the study did not examine this for leaders.
 
 ## Unmet needs and inner conflict
 
@@ -58,6 +60,8 @@ The typical contradiction: "I want to direct" and "I don't want to put pressure.
 ## Triggering situations and maintaining cycles
 
 It is called forth most by groups without a leader, deadlines, crises, and situations in which others look to you.
+
+[modell] Lasting leadership burden may also lead to burnout. Possible signs: it gets harder and harder to let go of work, constant tiredness, cynicism toward the team, feeling that you alone carry the responsibility. If this has lasted for weeks, or affects your sleep, eating or relationships, do not argue against it with the “a good leader can take it” principle: talk to a family doctor, a psychologist, or ask for relief at your workplace.
 
 [modell] With overuse, leadership may slide into domination or micromanagement, and the others become passive. With underuse, you withdraw while the group would need your direction. Both descriptions are cautious models, not judgments.
 
@@ -88,6 +92,8 @@ Maintaining cycle: you take over control, the others let you, you carry more and
 **Humility (via.humility).** Leadership and humility are not opposites: someone who is able to step back is often a better leader.
 
 **Extraversion (bf.E).** Assertiveness often goes with an extraverted personality, but not every leader is extraverted.
+
+**Leadership and cultural setting.** [kutatás] In the meta-analysis by Taras and colleagues (2010) of 598 studies (over 200,000 people), Hofstede's cultural value dimensions (including power distance) showed on average a small-to-medium (ρ = 0.18) relation with organizational outcomes, and this was stronger in managers than in students. [magyarázat] It follows that the image of leadership and the “right” leader behavior may also depend on the setting: where power distance is greater, the group expects something different from a leader than where relations are flatter. The three items do not reveal which setting counts for you.
 
 ## Low, medium and high scores {d}
 
@@ -190,6 +196,10 @@ Before you state a direction, ask one person what they think about it, and only 
 Ask a trusted coworker to say two things: how your leadership helps, how it gets in the way.
 
 *Be careful:* if the answer hurts, take a pause before you react.
+
+## When is it worth asking for help?
+
+If the weight of leadership wears you down, you have been exhausted or cynical for weeks, power disputes tear at your everyday life, or your sleep, appetite or mood worsens, talk to a family doctor, a psychologist or a trusted person. If your strength runs out or a self-harming thought comes, the Hungarian Lelki Elsősegély helpline, 116-123, can be called day and night; in immediate danger, 112.
 
 ## Literature and limits {d}
 

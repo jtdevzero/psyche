@@ -19,19 +19,25 @@ Ten statements, with answers from one to five: the importance of rules and prove
 
 The official FTI does not run here: its fifty-six items are protected, and the ten sentences here are this page's own text. I don't claim that the two measure the same thing, and I found no publication about validating a Hungarian version either.
 
+[kutatás] The samples of Fisher and colleagues (2015) were members of dating sites (39,913 people in the United States, more than 70,000 in six other countries), so they do not represent the whole population.
+
+[magyarázat] Respect for tradition and authority depends on culture and age as well, so the same score can mean something different in another setting or at another age.
+
 [magyarázat] A high value doesn't mean a more "disciplined" or "better" person, and a low value doesn't mean someone who breaks rules. The scale measures how much you identify with the statements, not whether you are actually reliable or orderly. A fifteen-minute self-report couldn't do that anyway.
 
 ## How it works {d}
 
 [modell] Fisher describes the Builder traits as reliability toward experience, rules and community, which can be tied to the serotonin system. In an everyday image: the familiar and tried is a handhold that reduces uncertainty.
 
-One possible chain: a new situation or change arrives (triggering situation), the thought is "what is the proven way?", in the body a controlled calm or mild tension, and the behavior is checking, planning, relying on rules. The consequence: predictable functioning, reliability, but fatigue or resistance when things change.
+[modell] One possible chain: a new situation or change arrives (triggering situation), the thought is "what is the proven way?", in the body a controlled calm or mild tension, and the behavior is checking, planning, relying on rules. The consequence: predictable functioning, reliability, but fatigue or resistance when things change.
 
 [kutatás] In their 2015 article, Fisher and colleagues confirmed, on large online samples and a university group, that the items fall into four groups. The authors compared the FTI with five variables (sex, level of education, religious denomination, political orientation, the importance of sex in a relationship). The abstract doesn't detail how each dimension related to these, so I don't claim a direction for the Builder traits. The results are at group level.
 
 [kutatás] In two fMRI studies, Brown and colleagues (2013) found co-occurrence between the "Social Norm Conformity" score and the activity of a region of the ventrolateral prefrontal cortex; the authors explained this with serotonin-linked norm-following. This is an interpretation: the activity of a cortical area says nothing about the level of serotonin, and I found no independent replication.
 
-[magyarázat] The direct data known about serotonin gathered results rather around anxiety and neuroticism, and that is a different thing from norm-following. Analyzing 26 studies, Schinka and colleagues found no association between 5-HTTLPR and trait anxiety across the whole collection; measured with the Costa–McCrae neuroticism scale, a small effect (d = 0.23) appeared. Sen and colleagues, in a sample of 5,629 people, found a link with neuroticism, not with harm avoidance. Neither study is about "rule-following."
+[kutatás] The direct genetic data known about serotonin gathered rather around anxiety and neuroticism. Schinka and colleagues (2004), analysing 26 studies, found no association between a variant of the serotonin transporter gene (5-HTTLPR) and trait anxiety across the whole collection; measured with the Costa–McCrae neuroticism scale a small effect (d = 0.23) appeared. Sen and colleagues (2004), in a sample of 5,629, found an association with neuroticism, but not with harm avoidance.
+
+[magyarázat] Neither study is about rule-following, so nothing follows directly from them for the Builder trait.
 
 ## Where it may come from {d}
 
@@ -51,7 +57,7 @@ Another conflict lies between loyalty and change: the old circle of friends, wor
 
 ## What the voice sounds like in the body and in language
 
-Builder tone: a slower, considered pace, "let's go over it first," "what was it until now?", "who is responsible for it?" In the body, a stable posture, less jumping around, hands that often tidy and adjust. Under tension, the shoulders and neck may stiffen.
+[modell] Builder tone: a slower, considered pace, "let's go over it first," "what was it until now?", "who is responsible for it?" In the body, a stable posture, less jumping around, hands that often tidy and adjust. Under tension, the shoulders and neck may stiffen.
 
 ## Typical automatic thoughts
 
@@ -108,6 +114,8 @@ These bands are this page's home-made divisions; behind them there is neither a 
 **Above 35.** Order, loyalty and reliability are strongly present. It is worth watching for when stability turns into rigidity.
 
 None of the ranges is a virtue or a fault; the situation decides what helps.
+
+[modell] The score shows only one of the four Fisher traits. It is worth reading together with the Explorer (fti.exp), Director (fti.dir) and Negotiator (fti.neg) chapters as well: everyone has all four to some degree. These are not types, and it does not follow from them which one is "your trait". With a high Builder and a high Explorer score, for example, you may long for order and novelty at once, which can cause an inner dispute.
 
 ## Cases
 

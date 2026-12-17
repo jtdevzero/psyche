@@ -5,7 +5,7 @@ title: Schlaf im Monatsbild (SCI-02, zwei Fragen)
 
 ## Kurz gefasst {r}
 
-[példa] Am Monatsende trägst du ein, dass du in den meisten Wochen an drei Nächten Probleme mit dem Schlaf hattest und dass dich der schlechte Schlaf „etwas“ gestört hat. Der Bildschirm zeigt 3 Punkte auf der Skala von 0 bis 8. Du liest sie andersherum als die anderen Indikatoren: Hier bedeutet eine höhere Zahl besseren Schlaf.
+[példa] Am Monatsende trägst du ein, dass du in den meisten Wochen an drei Nächten Probleme mit dem Schlaf hattest und dass dich der schlechte Schlaf „etwas“ gestört hat. Der Bildschirm zeigt 4 Punkte auf der Skala von 0 bis 8 (drei Nächte ergeben 2 Punkte, „etwas“ gestört ergibt 2 Punkte). Du liest sie andersherum als die anderen Indikatoren: Hier bedeutet eine höhere Zahl besseren Schlaf.
 
 [modell] Die beiden Fragen der Monatsbefragung betreffen die Häufigkeit des Schlafproblems und wie sehr es dich stört. Das ist die kurze Zwei-Fragen-Fassung des Sleep Condition Indicator (SCI-02). Laut den Autoren stimmt sie eng mit dem Gesamtwert der ursprünglichen Acht-Fragen-Skala überein (r = 0,90).
 
