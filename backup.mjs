@@ -193,12 +193,16 @@ function mergeDrafts(current={},incoming={},choices={}){
 // 10.81 · az import terve tiszta függvényből: ugyanezt használja az előnézet, az alkalmazás gomb és a teszt (nincs DOM, nincs írás).
 // found = draftConflicts(current,data); choices = {piszkozat: 'local'|'file'|{tétel:'local'|'file'}}
 export function planImport(current,data,choices={},found=draftConflicts(current,data)){
- const open=found.reduce((n,c)=>n+(c.kind==='clash'&&!c.auto?c.clash.filter(q=>!(record(choices[c.id])?choices[c.id][q]:choices[c.id])).length:0),0)
+ // 10.91 · J5: az automatikus nyertes csak javaslat (c.auto), a vitás tételt kifejezett döntés oldja fel: nincs döntés, nincs alkalmazás
+ const open=found.reduce((n,c)=>n+(c.kind==='clash'?c.clash.filter(q=>!(record(choices[c.id])?choices[c.id][q]:choices[c.id])).length:0),0)
  const pending=mergeProfile(current,data,choices),delta=diffProfile(current,pending)
- return {pending,delta,open,hasChanges:delta.added.length+delta.modified.length>0,canApply:open===0}
+ // 10.91 · J6 (első lépés): azonos kezdőnapú, de eltérő hosszú vagy azonosítójú program a jelenlegi séma szerint nem egyesül, a helyi marad; az előnézet megnevezi a kihagyottat
+ const skipped=Object.keys(data.log||{}).filter(k=>k.startsWith('route-')&&current.log?.[k]&&(current.log[k].values.length!==data.log[k].values.length||current.log[k].text!==data.log[k].text))
+  .map(k=>({key:k,local:{days:current.log[k].values.length,done:current.log[k].values.filter(Boolean).length},file:{days:data.log[k].values.length,done:data.log[k].values.filter(Boolean).length}}))
+ return {pending,delta,open,skipped,hasChanges:delta.added.length+delta.modified.length>0,canApply:open===0}
 }
 // 10.80 · közös változáslista a jelenlegi és a függő profil között: ugyanezt használja az előnézet és az alkalmazás gomb.
-// Új időbélyeg, sorrend vagy pozícióváltozás önmagában nem változás.
+// Új időbélyeg, sorrend vagy pozícióváltozás önmagában nem változás. A célok azonosítója az idő (az `id` a kérdőívet jelöli, azonos kérdőívhez több cél is tartozhat).
 export function diffProfile(current,pending){
  const out={added:[],modified:[]}
  for(const [id,d] of Object.entries(pending.drafts||{})){
@@ -212,7 +216,7 @@ export function diffProfile(current,pending){
   else if(!same({text:cur.text,values:cur.values},{text:x.text,values:x.values}))out.modified.push('log:'+k)
  }
  const keys=(list,f)=>new Set((list||[]).map(f))
- for(const [name,list,f] of [['history',pending.history,x=>x.time],['notes',pending.notes,x=>x.time],['goals',pending.goals,x=>x.id??x.time],['favorites',pending.favorites,x=>x]]){
+ for(const [name,list,f] of [['history',pending.history,x=>x.time],['notes',pending.notes,x=>x.time],['goals',pending.goals,x=>x.time],['favorites',pending.favorites,x=>x]]){
   const have=keys(current[name],f)
   for(const x of list||[])if(!have.has(f(x)))out.added.push(name+':'+f(x))
  }

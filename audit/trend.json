@@ -3412,10 +3412,10 @@
    }
   },
   {
-   "sha": "00b24d7",
+   "sha": "e4dea9e",
    "date": "2026-12-18",
    "version": "10.90",
-   "title": "wip 10.90: visszakövethető mintázat, tematikus kapcsolat jelzése, 7 és 30 napos útvonal",
+   "title": "10.90: visszakövethető mintázat, tematikus kapcsolat, 7/30 napos útvonal",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3467,10 +3467,10 @@
    }
   },
   {
-   "sha": "32d21a0",
+   "sha": "a2688a1",
    "date": "2026-12-18",
-   "version": "10.90",
-   "title": "wip 10.90: J6 additív útvonal-kulcs (-7, -30), több útvonal egymás mellett",
+   "version": "10.91",
+   "title": "wip 10.91: J4 célok változáslistája, J5 javaslat ≠ döntés, J6 kihagyott program megnevezése",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3522,10 +3522,10 @@
    }
   },
   {
-   "sha": "cf7ccb9",
+   "sha": "2f04882",
    "date": "2026-12-18",
-   "version": "10.90",
-   "title": "10.90: visszakövethető mintázat, tematikus kapcsolat, 7/30 napos útvonal, J6 additív kulcs",
+   "version": "10.91",
+   "title": "10.91: import J4/J5, kihagyott program megnevezése",
    "scales": 264,
    "tiers": {
     "A": {

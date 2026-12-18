@@ -144,5 +144,30 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
   const again=planImport(m,b);assert.equal(again.hasChanges,false);assert.equal(Object.keys(again.pending.log).length,2,'ismételt import nem duplikál')
   const old14=rt('route-2026-12-17',14,3,'start');assert.equal(Object.keys(mergeProfile(m,old14).log).length,3,'a régi 14 napos kulcs mellett is megmarad mindkettő')
  }
- console.log('10.80 import-egyesítés (J1, J2, J3): rendben')
+ // 10.91 · J4: azonos kérdőívhez tartozó külön célok külön rekordok; a változáslista a tényleges hozzáadást mutatja
+ {
+  const g=(time,text,id='bf')=>({...prof({}),drafts:{},goals:[{id,time,text,done:false,due:''}]})
+  const a=planImport(g(1,'A'),g(2,'B'));assert.equal(a.pending.goals.length,2);assert.deepEqual(a.delta.added,['goals:2']);assert.equal(a.hasChanges,true)
+  const again=planImport(a.pending,g(2,'B'));assert.equal(again.pending.goals.length,2);assert.equal(again.hasChanges,false,'azonos fájl ismételt importja nem ad új célt')
+  const same=planImport(g(5,'A'),g(5,'B'));assert.equal(same.pending.goals.length,2,'azonos időpontú, eltérő szövegű cél nem esik ki');assert.equal(same.hasChanges,true);assert.equal(same.delta.added.length,1)
+  const dup=planImport(g(5,'A'),g(5,'A'));assert.equal(dup.pending.goals.length,1);assert.equal(dup.hasChanges,false)
+ }
+ // 10.91 · J5: az automatikus nyertes csak javaslat; a vitás tételt kifejezett döntés oldja fel
+ {
+  const more=planImport(prof({1:0,2:1}),prof({1:1,3:1,4:2}),{});assert.equal(more.open,1);assert.equal(more.canApply,false,'több válasz esetén sem alkalmazható döntés nélkül')
+  const newer=planImport(prof({1:0},[],{}),{...prof({1:1}),drafts:{who5:{a:{1:1},flags:[],pos:0,updated:9}}},{});assert.equal(newer.open,1)
+  const two=planImport(prof({1:0,2:0}),prof({1:1,2:1,3:1}),{});assert.equal(two.open,2)
+  const one=planImport(prof({1:0,2:0}),prof({1:1,2:1,3:1}),{who5:{1:'file'}});assert.equal(one.open,1,'két vitás tételből egy döntés után egy marad nyitva');assert.equal(one.canApply,false)
+  const bulk=planImport(prof({1:0,2:0}),prof({1:1,2:1,3:1}),{who5:'file'});assert.equal(bulk.open,0);assert.equal(bulk.canApply,true)
+  const undone=planImport(prof({1:0,2:0}),prof({1:1,2:1,3:1}),{});assert.equal(undone.canApply,false,'visszavont döntés után újra tiltott')
+  assert.deepEqual(prof({1:0,2:0}).drafts.who5.a,{1:0,2:0},'a terv nem módosítja a helyi profilt')
+ }
+ // 10.91 · J6 első lépés (régi, utótag nélküli kulcsok): a kihagyott, azonos kezdőnapú program megnevezése (hossz, kész napok); eltérő kezdőnapú program nem kimaradt
+ {
+  const rt=(day,n,done)=>({...prof({}),drafts:{},log:{['route-'+day]:{time:1,text:n===14?'start':'start'+n,values:Array.from({length:n},(_,i)=>i<done?1:0)}}})
+  const p=planImport(rt('2026-12-17',7,2),rt('2026-12-17',30,5));assert.deepEqual(p.skipped,[{key:'route-2026-12-17',local:{days:7,done:2},file:{days:30,done:5}}])
+  assert.equal(planImport(rt('2026-12-17',7,2),rt('2026-12-18',30,5)).skipped.length,0)
+  assert.equal(planImport(rt('2026-12-17',14,2),rt('2026-12-17',14,5)).skipped.length,0,'azonos hosszú program egyesül, nem kimaradt')
+ }
+ console.log('10.80 import-egyesítés (J1–J5): rendben')
 }

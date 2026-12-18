@@ -58,6 +58,27 @@ try{
  assert.match(await page.innerText('#msg'),/1 tételnél válassz/)
  await sel.selectOption('file');assert.ok(await applyShown());await apply()
  x=await exported();assert.deepEqual(x.drafts.who5.a,{1:1,2:1,3:1},'minden egyedi válasz megmarad')
+ // J4: azonos kérdőívhez tartozó külön célok mindkettő megmarad; az előnézet a ténylegesen új célt mutatja; ismétlésnél nincs változás
+ const goal=(time,text)=>({id:'bf',time,text,done:false,due:''})
+ await inspect(file({goals:[goal(1,'Első cél')]}));assert.ok(await applyShown(),'új cél');await apply()
+ await inspect(file({goals:[goal(2,'Második cél')]}));assert.ok(await applyShown(),'azonos kérdőív, külön cél: alkalmazható változás')
+ assert.match(await page.innerText('#preview'),/Új cél: 1/);await apply()
+ x=await exported();assert.equal(x.goals.length,2,'mindkét cél megmarad')
+ await inspect(file({goals:[goal(2,'Második cél')]}));assert.ok(!await applyShown(),'azonos fájl ismételt importja nem új cél')
+ // J5: az automatikus nyertes csak javaslat: több válaszú fájlnál is kell döntés; két vitás tételből egy döntés után egy nyitva marad
+ await inspect(file({drafts:{who5:draft({1:0,2:0,3:0,4:1,5:1})}}))
+ const sels=page.locator('#draftConf li li select')
+ assert.equal(await sels.count(),3,'három vitás tétel')
+ assert.ok(!await applyShown(),'a javasolt nyertes mellett is kell döntés')
+ await sels.nth(0).selectOption('file');assert.ok(!await applyShown(),'egy döntés után még nyitva marad kettő')
+ assert.match(await page.innerText('#msg'),/2 tételnél válassz/)
+ await sels.nth(0).selectOption('');assert.ok(!await applyShown(),'a visszavont döntés újra tiltja az alkalmazást')
+ await page.getByLabel('who5 piszkozat: minden vitás tétel').selectOption('auto');assert.ok(await applyShown(),'a tömeges „javasolt” döntés kifejezett döntés');await apply()
+ x=await exported();assert.deepEqual(x.drafts.who5.a,{1:0,2:0,3:0,4:1,5:1})
+ // J6 első lépés: az azonos kezdőnapú, eltérő hosszú program kimarad, és az előnézet megnevezi
+ await inspect(file({log:{'route-2026-12-01':{time:5,text:'start7',values:[1,0,0,0,0,0,0]}}}))
+ assert.match(await page.innerText('#preview'),/Kihagyott program[^.]*2026-12-01 · helyi: 14 napos, 4 kész nap · fájl: 7 napos, 1 kész nap/,'a kihagyott program megnevezve')
+ assert.ok(!await applyShown(),'a kihagyott program nem ad alkalmazható változást')
  assert.deepEqual(errors,[])
  console.log('OK: böngészős import – jelölések, olvasási haladás, útvonal, tételenkénti döntés, ismétlés')
 }finally{await browser.close();await srv.close?.()}
