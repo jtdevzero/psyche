@@ -230,6 +230,30 @@ export function trace50(s,history,esc){
  const vals=[...new Set((s.used||[]).map(([,k])=>k))].map(k=>k==='*'?'összes skála átlaga':(row.d?.[k]?esc(row.d[k][0])+': '+num(row.d[k][1])+' ('+num(row.d[k][2])+'–'+num(row.d[k][3])+')':null)).filter(Boolean)
  return 'Mért érték · '+(vals.length?vals.join('; ')+' · ':'')+esc(when)
 }
+// 10.95 · Eltérő irányú jelzések: két mérés ugyanarra a témára eltérően jelez (az egyik átlépi a küszöböt, a másik nem). A küszöbök a meglévő mintaszabályokéi (új küszöb nincs); a jelzés nem hiba és nem ellentmondás, csak átgondolásra szóló kérdés.
+const TEN=[
+ {id:'att-anx',title:'Kötődési szorongás: két mérés eltérő irányt mutat',a:['ecr','anx',v=>v>=4.5,'ECR-R szorongás ≥ 4,5'],b:['kotodes','anx',v=>v>=50,'Mélytérkép: szorongás ≥ 50'],q:'Melyik kapcsolati helyzetre gondoltál az egyik, és melyikre a másik kitöltésnél?'},
+ {id:'att-avo',title:'Kötődési elkerülés: két mérés eltérő irányt mutat',a:['ecr','avd',v=>v>=4.5,'ECR-R elkerülés ≥ 4,5'],b:['kotodes','avo',v=>v>=50,'Mélytérkép: elkerülés ≥ 50'],q:'Közeli vagy távolabbi kapcsolatokra gondoltál kitöltéskor?'},
+ {id:'wb-stress',title:'Jóllét és stressz: eltérő irányú jelzés',a:['who5','total',v=>v<=48,'WHO-5 jóllét ≤ 48'],b:['pss','total',v=>v>=27,'PSS-10 ≥ 27'],q:'Az utolsó két hétre és az utolsó hónapra ugyanúgy emlékszel? Mi változott közben?'},
+ {id:'lonely-wb',title:'Magány és jóllét: eltérő irányú jelzés',a:['ucla','total',v=>v>=6,'UCLA-3 magányosság ≥ 6'],b:['who5','total',v=>v<=48,'WHO-5 jóllét ≤ 48'],q:'Van olyan kapcsolatod, amelyik a magány érzése mellett is tart? Mi hiányzik ebből?'}
+]
+export function tension50(history){
+ const row=id=>history.find(r=>r.id===id)
+ const out=[]
+ for(const t of TEN){
+  const ra=row(t.a[0]),rb=row(t.b[0]);if(!ra||!rb)continue
+  const va=ra.d?.[t.a[1]]?.[1],vb=rb.d?.[t.b[1]]?.[1];if(typeof va!=='number'||typeof vb!=='number')continue
+  const fa=t.a[2](va),fb=t.b[2](vb);if(fa===fb)continue
+  out.push({t,sides:[{test:t.a[0],key:t.a[1],label:t.a[3],value:va,fired:fa,row:ra},{test:t.b[0],key:t.b[1],label:t.b[3],value:vb,fired:fb,row:rb}]})
+ }
+ return out
+}
+export function tensionHtml50(list,esc){
+ if(!list.length)return ''
+ const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
+ return '<h2>Eltérő irányú jelzések</h2><p>Itt két mérésed ugyanarra a témára eltérően jelez: az egyik átlépi a szabály küszöbét, a másik nem. Ez nem hiba és nem ellentmondás a személyedben: a kérdőívek más szempontot mérnek, más időszakra kérdeznek, és más a küszöbük. Nem diagnózis és nem ok.</p>'+
+  list.map(({t,sides})=>'<article class="scene43"><h3>'+esc(t.title)+'</h3>'+sides.map(x=>'<p>'+esc(x.label)+' · '+(x.fired?'küszöb átlépve':'küszöb alatt')+'<br><small>Mért érték · '+esc(x.row.d[x.key][0])+': '+num(x.value)+' ('+num(x.row.d[x.key][2])+'–'+num(x.row.d[x.key][3])+') · '+esc(new Date(x.row.time).toLocaleDateString('hu-HU'))+'</small></p>').join('')+'<b>'+esc(t.q)+'</b></article>').join('')
+}
 export function patterns50(history){
  const store={}
  for(const r of history)if(!Object.hasOwn(store,r.id))store[r.id]=[adapt50(r)]
@@ -284,6 +308,7 @@ export function studio50({view,id,main,state,save,esc,C,notice,route}){
    '<div class="summary50"><b>'+fired.length+' jelzett minta</b> · '+locked.length+' még nem értékelhető · '+(25-locked.length-fired.length)+' nem érte el a küszöböt</div>'+
    (fired.length?'<h2>Kapcsolódó mérések</h2><p>A vonalak a jelzést adó kérdőíveket kötik össze a mintával. Kattints a mérésre az eredményhez. A kapcsolat tematikus: azt jelzi, hogy a kérdőívek ugyanarra a mintára utalnak, nem bizonyított statisztikai összefüggést.</p>'+fired.map(({r,hits})=>'<div class="branch6"><b>'+esc(r.title)+'</b><div>'+[...new Set(hits.map(s=>s.test))].map(k=>link('result/'+state.history.find(x=>x.id===k).time,C[k].n)).join('')+'</div></div>').join(''):'')+
    fired.map(({r,hits,nT})=>'<article class="scene43"><small>'+nT+' különböző kérdőív</small><h2>'+esc(r.title)+'</h2><p>'+esc(r.text)+'</p>'+fold('Mi alapján?','<p>Minden sor egy mentett mérésedből jön: a szabály küszöbe, a mért érték és a mérés dátuma. A jelzés a küszöb átlépését mutatja, nem diagnózist és nem okot.</p>'+hits.map(s=>'<p>'+esc(s.label)+'<br><small>'+trace50(s,state.history,esc)+'</small> '+link('result/'+state.history.find(x=>x.id===s.test).time,'Eredmény')+'</p>').join(''))+'<h3>Következő lépés</h3><p>'+esc(r.action)+'</p>'+note(r.q,r.title)+link('focus/'+r.id,'Fókuszba teszem')+'</article>').join('')+
+   tensionHtml50(tension50(state.history),esc)+
    '<h2>További minták</h2>'+rest.map(r=>fold(r.title+' · '+(locked.includes(r)?'hiányzó mérések':'küszöb alatt'),'<p>Legalább '+r.min+' különböző teszt jelzése szükséges.</p>'+testsFor(r.sig.map(s=>s.test)))).join(''))
  }
  if(view==='books'){

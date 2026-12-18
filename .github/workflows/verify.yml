@@ -44,6 +44,7 @@ jobs:
           node tests/ysq-extra-test.mjs
           node tests/new-instruments-test.mjs
           node tests/result-board-test.mjs
+          node tests/tension-test.mjs
           node tests/timeline-test.mjs
           node tests/use-test.mjs
           node tests/csv-export-test.mjs
@@ -89,6 +90,7 @@ jobs:
           node tests/browser-zoom-de-test.mjs
           node tests/browser-readmode-test.mjs
           node tests/browser-home-test.mjs
+          node tests/browser-tension-test.mjs
           node tests/browser-readmode-crisis-test.mjs
           node tests/browser-trace-test.mjs
           node tests/browser-portrait-test.mjs
