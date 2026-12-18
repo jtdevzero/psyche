@@ -2689,5 +2689,8 @@
  "A teljes profilmentés is (minden mérésed, jegyzeted, naplód)": "Auch die vollständige Profilsicherung (alle Messungen, Notizen und Tagebucheinträge)",
  "Az eszközt elhagyó fájl: a teljes profilmentés.": "Datei, die dieses Gerät verlässt: die vollständige Profilsicherung.",
  "Az eszközt elhagyó fájlok: a riport és a teljes profilmentés.": "Dateien, die dieses Gerät verlassen: der Bericht und die vollständige Profilsicherung.",
- "Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el.": "Datei, die dieses Gerät verlässt: nur der Bericht (ohne Einzelantworten). Dein vollständiges Profil verlässt das Gerät nicht."
+ "Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el.": "Datei, die dieses Gerät verlässt: nur der Bericht (ohne Einzelantworten). Dein vollständiges Profil verlässt das Gerät nicht.",
+ "Gyors olvasat": "Kurzfassung",
+ "Részletes olvasat": "Ausführliche Fassung",
+ "Olvasat mélysége": "Tiefe der Auswertung"
 }

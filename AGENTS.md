@@ -26,6 +26,7 @@ node tests/perf-budget-test.mjs   # teljesítménykeret (indulási JS, app.mjs m
 node tests/browser-routes-test.mjs  # régi és jelenlegi hash-útvonalak; új nézet csak a tests/lib-routes.mjs listájával együtt
 node tests/browser-axe-test.mjs     # axe-core (CI-ben: npm install --no-save axe-core)
 node tests/browser-zoom-de-test.mjs  # 200 %-os betűméret (de/en/hu), kérdésmodul első betöltése lassú hálózaton
+node tests/browser-readmode-test.mjs  # gyors / részletes olvasat az eredményoldalon
 node tools/visual-pairs.mjs     # képpár-regresszió (kézi átnézésre; --update új referenciához, a képeket ember nézze át)
 node tools/check-live.mjs --browser # éles oldal ellenőrzése merge után (CI: live-check.yml)
 node tools/build-index.mjs     # fejezetindex a content/scales-ből (--check a CI-ben)
