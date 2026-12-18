@@ -144,6 +144,22 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
   const again=planImport(m,b);assert.equal(again.hasChanges,false);assert.equal(Object.keys(again.pending.log).length,2,'ismételt import nem duplikál')
   const old14=rt('route-2026-12-17',14,3,'start');assert.equal(Object.keys(mergeProfile(m,old14).log).length,3,'a régi 14 napos kulcs mellett is megmarad mindkettő')
  }
+ // 10.96 · adaptív programok: az opcionális `meta` validációja, régi (meta nélküli) mentés, egyesítés, ismétlés
+ {
+  const rt=(meta,extra={})=>({...prof({}),drafts:{},log:{'route-2026-12-17':{time:5,text:'start',values:Array(14).fill(0),...(meta===undefined?{}:{meta}),...extra}}})
+  const okMeta={paused:'2026-12-20',skip:3,goal:'Séta',practice:'Három csúszka',min:15,refl:{0:'Jó',13:'Zárás'}}
+  assert.deepEqual(readProfile({version:1,...rt(okMeta)}).log['route-2026-12-17'].meta,okMeta,'az új mezők elfogadva és megmaradnak')
+  assert.equal('meta' in readProfile({version:1,...rt(undefined)}).log['route-2026-12-17'],false,'régi mentés meta nélkül változatlan')
+  assert.equal(readProfile({version:1,...rt({})}).log['route-2026-12-17'].meta,undefined,'üres meta eldobva')
+  for(const bad of [{goal:7},{min:0},{min:601},{paused:'2026-02-30'},{skip:-1},{refl:{14:'x'}},{refl:{0:1}},{foo:1},'x',null,[]])assert.throws(()=>readProfile({version:1,...rt(bad)}),/Érvénytelen/,JSON.stringify(bad))
+  assert.throws(()=>readProfile({version:1,...prof({}),drafts:{},log:{'day-2026-12-17':{time:5,text:'',values:Array(7).fill(1),meta:{goal:'x'}}}}),/Érvénytelen/,'meta csak útvonalon')
+  const cur=rt({goal:'A'}),inc=rt({goal:'B',min:9})
+  const m=mergeProfile(cur,inc);assert.equal(m.log['route-2026-12-17'].meta.goal,'A');assert.equal(m.log['route-2026-12-17'].meta.min,9)
+  assert.equal(planImport(m,inc).hasChanges,false,'ismételt import nem változtat')
+  assert.equal(planImport(rt(undefined),rt({goal:'B'})).hasChanges,true,'új meta változásként látszik')
+  assert.equal(mergeProfile(rt({goal:'A'}),rt(undefined)).log['route-2026-12-17'].meta.goal,'A')
+  const f=JSON.parse(JSON.stringify(rt(okMeta)));assert.equal(dryRestore(readProfile({version:1,...rt(undefined)}),readProfile({version:1,...f})).stable,true)
+ }
  // 10.91 · J4: azonos kérdőívhez tartozó külön célok külön rekordok; a változáslista a tényleges hozzáadást mutatja
  {
   const g=(time,text,id='bf')=>({...prof({}),drafts:{},goals:[{id,time,text,done:false,due:''}]})

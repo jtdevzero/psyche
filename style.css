@@ -961,6 +961,11 @@ body main h1.state10-t{margin:0 0 8px;letter-spacing:normal;font-family:var(--ty
 .rt66-go,.rt66 .tools :is(button,a){display:inline-flex;align-items:center;min-height:44px}
 .rt66-check{display:inline-flex;align-items:center;gap:8px;min-height:44px;min-width:44px;cursor:pointer}
 .rt66-check input{width:24px;height:24px}
+.rt66-plan{margin:1.2rem 0}
+.rt66-plan form{display:grid;gap:12px;max-width:42rem}
+.rt66-plan label{display:grid;gap:4px}
+.rt66-plan :is(input[type=text],input[type=number],textarea){min-height:44px;width:100%}.rt66-plan textarea{min-height:88px}
+.rt66-paused{border-left:4px solid var(--blue);padding:8px 12px}
 #main section.sp>h2,main>section.sp>h2{font-size:26px;margin:18px 0 8px}
 
 
