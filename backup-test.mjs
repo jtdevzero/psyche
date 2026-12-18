@@ -135,5 +135,14 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
   const mixed=mergeProfile(rt(14,'route-2026-12-01',3),rt(7,'route-2026-12-01',7));assert.equal(mixed.log['route-2026-12-01'].values.length,14);assert.equal(mixed.log['route-2026-12-01'].values.filter(Boolean).length,3,'eltérő hossznál a helyi marad, a kész napok nem vesznek el')
   assert.equal(diffProfile(rt(14,'route-2026-12-01',3),mixed).modified.length,0)
  }
+ // 10.90 · J6: azonos napi, eltérő hosszú programok külön kulcson megmaradnak, ismételt importnál nem duplikálódnak
+ {
+  const rt=(key,n,done,text)=>({...prof({}),drafts:{},log:{[key]:{time:1,text,values:Array.from({length:n},(_,i)=>i<done?1:0)}}})
+  const a=rt('route-2026-12-17-7',7,2,'start7'),b=rt('route-2026-12-17-30',30,5,'start30')
+  const m=mergeProfile(a,b);assert.deepEqual(Object.keys(m.log).sort(),['route-2026-12-17-30','route-2026-12-17-7'])
+  assert.equal(planImport(a,b).hasChanges,true)
+  const again=planImport(m,b);assert.equal(again.hasChanges,false);assert.equal(Object.keys(again.pending.log).length,2,'ismételt import nem duplikál')
+  const old14=rt('route-2026-12-17',14,3,'start');assert.equal(Object.keys(mergeProfile(m,old14).log).length,3,'a régi 14 napos kulcs mellett is megmarad mindkettő')
+ }
  console.log('10.80 import-egyesítés (J1, J2, J3): rendben')
 }

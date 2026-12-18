@@ -92,6 +92,18 @@ try{
   const [dl]=await Promise.all([p2.waitForEvent('download'),p2.click('#export')])
   const saved=JSON.parse(await readFile(await dl.path(),'utf8'));const k=Object.keys(saved.log).find(x=>x.startsWith('route-'))
   assert.equal(saved.log[k].values.length,len,'a mentés tartalmazza a '+len+' napos útvonalat')
+  if(len===7){ // J6: ugyanazon a napon másik hosszú útvonal indítható, az előző megmarad és folytatható
+   await p2.goto(srv.url+'#route');await p2.reload();await p2.waitForSelector('.rt66-list')
+   await p2.click('.rt66-new[data-len="30"]');await p2.waitForFunction(()=>document.querySelectorAll('.rt66-day').length===30)
+   assert.equal(await p2.evaluate(()=>[...document.querySelectorAll('.rt66 button,.rt66 a.btn')].map(e=>e.getBoundingClientRect()).filter(r=>r.width&&r.height&&r.height<43.5).length),0,'44 px-es célpontok a más útvonalaknál')
+   assert.match(await p2.locator('.rt66-others').innerText(),/7 napos · 1 \/ 7 kész/,'a 7 napos útvonal a listában, a pipával')
+   await p2.click('.rt66-pick');await p2.waitForFunction(()=>document.querySelectorAll('.rt66-day').length===7)
+   assert.equal(await p2.locator('.rt66-check input:checked').count(),1,'a 7 napos jelölései változatlanok')
+   await p2.click('.rt66-new[data-len="7"]');assert.equal(await p2.locator('.rt66-check input:checked').count(),1,'a mai, azonos hosszú útvonal nem törlődik újraindításkor')
+   await p2.goto(srv.url+'#settings');await p2.reload();await p2.waitForSelector('#export')
+   const [d2]=await Promise.all([p2.waitForEvent('download'),p2.click('#export')]);const sv=JSON.parse(await readFile(await d2.path(),'utf8'))
+   assert.deepEqual(Object.keys(sv.log).filter(x=>x.startsWith('route-')).map(x=>x.replace(/^route-\d{4}-\d\d-\d\d/,'')).sort(),['-30','-7'],'két külön kulcs a mentésben')
+  }
   await c2.close()
  }
  console.log('OK útvonal (7/14/30 napos): üres állapot, indítás, kipipálás, mentés-visszaállítás, régi mentés, menüoldalak, 44 px')
