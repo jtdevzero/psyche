@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.92 – Egyszerűbb importfelület (2026-12-18)
+
+- Az előnézet egy összegző mondattal kezdődik („N válaszról kell döntened” vagy „Hozzáadáskor … Semmi nem törlődik.”); csak a nem nulla csoportok jelennek meg.
+- A **teljes felülírás** külön, alapból zárt szakaszba került („Teljes felülírás (ritkán kell)”), magyarázattal; az egyesítés gombja nem keveredik vele.
+- Nem módosult: mentésformátum, egyesítési logika, pontozás.
+
 ## 10.91 – Import: célok, döntési kényszer, kihagyott program (2026-12-18)
 
 - **J4**: a célok változáslistája a célok időpontja alapján számol (a `id` a kérdőívet jelöli, nem a rekordot), így azonos kérdőívhez tartozó külön célok nem esnek egybe.
