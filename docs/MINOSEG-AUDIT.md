@@ -117,7 +117,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | via.teamwork | B | kész | 1832 | 9.3 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | via.fairness | B | kész | 1755 | 5.9 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | via.leadership | B | kész | 1730 | 9.3 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| via.forgiveness | B | kész | 1930 | 8.9 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| via.forgiveness | B | kész | 1930 | 8.6 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | via.humility | B | kész | 1852 | 7.6 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | via.prudence | B | kész | 1769 | 9.6 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | via.self_regulation | B | kész | 1870 | 9.6 | 6/6 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -214,11 +214,11 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | pulse.cbiP | C | kész | 1585 | 9.3 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pulse.ucla | C | kész | 1435 | 7.6 | 9/9 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pulse.sleep | C | kész | 1280 | 4.7 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| who5.total | C | kész | 1836 | 7.2 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| who5.total | C | kész | 1841 | 7.5 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pss.total | C | kész | 1296 | 9.8 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pss.H | B | kész | 1698 | 8.7 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pss.E | B | kész | 1812 | 6.7 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| cbi.P | B | kész | 1987 | 7.7 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| cbi.P | B | kész | 1987 | 8 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cbi.W | B | kész | 1763 | 6.8 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | brs.total | B | kész | 2076 | 7.2 | 9/9 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ucla.total | C | kész | 1199 | 8.1 | 6/6 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -251,7 +251,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | audit.C | B | kész | 1996 | 7 | 6/6 | 0 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | audit.D | B | kész | 2074 | 7.7 | 5/5 | 0 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | audit.H | B | kész | 2380 | 7 | 8/8 | 0 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| sas.total | C | kész | 1768 | 8.1 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| sas.total | C | kész | 1768 | 7.8 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | bscs.total | C | kész | 1814 | 7 | 6/6 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | maia2.noticing | B | kész | 1774 | 7.5 | 6/6 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | maia2.not-distract | B | kész | 1750 | 6.3 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -266,13 +266,13 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | sisses.sis2 | B | kész | 1997 | 5.7 | 9/9 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | kotodes.anx | A | kész | 4490 | 7.2 | 9/9 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | kotodes.avo | A | kész | 3864 | 8.2 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| ysq.ed | A | kész | 3509 | 7.2 | 8/8 | 3 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ysq.ed | A | kész | 3513 | 7.2 | 8/8 | 3 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.ab | A | kész | 3380 | 8.5 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.ma | A | kész | 3607 | 8.5 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.si | A | kész | 3646 | 6.9 | 12/12 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.ds | A | kész | 3495 | 7.7 | 9/9 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.su | A | kész | 3531 | 7.9 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| ysq.fa | A | kész | 3377 | 8.9 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ysq.fa | A | kész | 3388 | 8.6 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.di | A | kész | 3619 | 8.3 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.vh | A | kész | 3687 | 8.1 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.em | A | kész | 3526 | 8.2 | 5/5 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -285,7 +285,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | ysq.as | A | kész | 3422 | 7.7 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.np | A | kész | 3676 | 7.7 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.pu | A | kész | 3587 | 8.3 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| mspss.total | C | kész | 1115 | 9.8 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| mspss.total | C | kész | 1113 | 9.8 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | mspss.SO | B | kész | 1681 | 9.3 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | mspss.FA | B | kész | 1509 | 9.3 | 9/9 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | mspss.FR | B | kész | 1463 | 6.5 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
