@@ -1099,3 +1099,7 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 #fullRestore{margin-top:1.2rem;padding:.6rem .8rem;border:1px dashed var(--line,#8a8aa0);border-radius:10px}
 #fullRestore>summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 #fullRestore .danger{background:#8a1f2b;color:#fff;min-height:44px}
+/* 10.93 · kezdőlap: a bevezető kártya teljes szélességű, a másodlagos helyek összecsukva (a verziószám csak a láblécben) */
+#introSlot.intro40{max-width:none;margin:16px 0}
+.homeMore{margin:1rem 0}
+.homeMore>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--jade6,#176558)}
