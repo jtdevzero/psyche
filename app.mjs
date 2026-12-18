@@ -341,20 +341,20 @@ async function fillRecommendation(r,count){
  if(slot&&rec&&location.hash==='#result/'+r.time)slot.innerHTML=recommendationCard(rec,r.id)
 }
 // 10.88 · gyors / részletes olvasat: a gyors nézet a lényeget mutatja (veszélyjelzés, összegzés, változás, skálák), a részletes mindent; a választás helyben megmarad
-const readMode=()=>{try{return localStorage.getItem('psyche-read')==='quick'?'quick':'full'}catch{return 'full'}}
+const readMode=()=>{try{const v=localStorage.getItem('psyche-read');return v==='quick'||v==='brief'?v:'full'}catch{return 'full'}} // 10.94 · három szint: röviden / gyors olvasat / részletes olvasat
 const det=h=>h?'<div class="detail-only">'+h+'</div>':''
-function readToggle(){const q=readMode()==='quick';return `<div class="readmode" role="group" aria-label="Olvasat mélysége"><button type="button" data-readmode="quick" aria-pressed="${q}">Gyors olvasat</button><button type="button" data-readmode="full" aria-pressed="${!q}">Részletes olvasat</button></div>`}
+const qk=h=>h?'<div class="quick-only">'+h+'</div>':'' // csak a gyors és részletes szinten látszik
+function readToggle(){const m=readMode();return `<div class="readmode" role="group" aria-label="Olvasat mélysége">${[['brief','Röviden'],['quick','Gyors olvasat'],['full','Részletes olvasat']].map(([k,l])=>`<button type="button" data-readmode="${k}" aria-pressed="${m===k}">${l}</button>`).join('')}</div>`}
 function bindReadMode(){main.querySelectorAll('[data-readmode]').forEach(b=>b.addEventListener('click',()=>{const m=b.dataset.readmode;try{localStorage.setItem('psyche-read',m)}catch{}main.querySelector('.resultbody')?.setAttribute('data-mode',m);main.querySelectorAll('[data-readmode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}))}
 function result(r){
  const m=C[r.id],old=state.history.find(x=>x.id===r.id&&x.time<r.time)
  const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
  panel(`<a href="#history" class="tag">← Eredményeim</a><h1 class=h2like>${esc(m.title)}</h1><small>${stamp(r.time)}</small>
  ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${crisisBlock(crisisKindsOfRow(r))}${readToggle()}<div class="resultbody" data-mode="${readMode()}"><h3>${clean(r.h||'Skálaértékek')}</h3>${resultLead(r)}
- ${overviewRow(r,old,state.history.filter(x=>x.id===r.id&&x.time<=r.time).length)}${old?det(changeBoard(old,r,dateOnly)+ysqHighChange(old,r)):''}<div id="recSlot"></div>
+ ${overviewRow(r,old,state.history.filter(x=>x.id===r.id&&x.time<=r.time).length)}${old?det(changeBoard(old,r,dateOnly)+ysqHighChange(old,r)):''}${qk('<div id="recSlot"></div>')}
  ${det(scaleMap6(r,old)+trendPanels(state.history.filter(x=>x.id===r.id&&x.time<=r.time),stamp)+(r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)))}
  ${Object.keys(r.d).length?`<div class="detail-only"><label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><label> Időszak <select id="windowDays"><option value="0">Összes mérés</option><option value="30">30 nap</option><option value="90">90 nap</option><option value="365">365 nap</option></select></label><div id="trend"></div></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
- ${ysqHigh(r)}${det(resultGuide(r))}<h3>Mit jelentenek az eredményeid?</h3>
- ${Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join('')}
+ ${ysqHigh(r)}${det(resultGuide(r))}${qk('<h3>Mit jelentenek az eredményeid?</h3>'+Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join(''))}
  <a class="tag" href="#profile/${r.id}">Kapcsolódási térkép és saját célok →</a>${r.id==='gq6'&&r.d.total?`<p>Hat tétel átlaga · ${fmt(r.d.total[1]/6)} / 7</p>`:''}${det(sourceNote(r.id)+explorer(r)+personalReading(r)+relatedMap(r.id)+journalGuide(r.id)+insight(r))}</div>
  <div id="mailSlot"></div>
  <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>`)
