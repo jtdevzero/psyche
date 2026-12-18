@@ -26,7 +26,7 @@ A kérdőív öt pozitív megfogalmazású állításból áll: „Jókedvű és
 
 Topp és munkatársai 213 közlemény áttekintése szerint a WHO-5 az egyik legszélesebb körben használt kérdőív a szubjektív pszichológiai jóllét mérésére, harmincnál több nyelvre lefordították, és a szerzők szerint a depresszió szűrőeszközeként és kezelési kimenetként is megfelelő érvényességgel használható.
 
-Betegséget nem állapít meg, az okot nem keresi, és orvosi vagy pszichológiai vizsgálatot nem pótol. Azt sem mondja meg, mennyire vagy „boldog”: két hét jókedvét, nyugalmát és energiáját összegzi. A magyar változat validálásáról nincs ismert közlemény, helyi fordítás.
+Betegséget nem állapít meg, az okot nem keresi, és orvosi vagy pszichológiai vizsgálatot nem pótol. Azt sem mondja meg, mennyire vagy „boldog”: két hét jókedvét, nyugalmát és energiáját összegzi. Az itt használt magyar tételszöveg helyi fordítás, validálási adatait nem ellenőriztük.
 
 Az öt tétel egyenként: a jókedv és vidámság; a nyugalom és ellazultság; az aktivitás és energia; a kipihenten ébredés; és az, hogy a napjaid tele voltak-e érdeklődésedet felkeltő dolgokkal. Ha csak egy tétel alacsony (például a kipihentség), az inkább egy konkrét területre (alvás, terhelés) mutat, nem általános rossz közérzetre. Ha mind az öt alacsony, a kép tágabb, és érdemes mélyebben megnézni, mi billent meg.
 
@@ -76,15 +76,15 @@ Az utolsó mondat figyelmeztethet: a közérzet romlása ilyenkor csendben halmo
 
 Az érték ott esik, ahol az alvás, a terhelés vagy a kapcsolatok megbillennek: határidők, betegség, költözés, szakítás, gyász, évszakváltás.
 
-[modell] Fenntartó kör: kevés alvás → kevesebb energia → elmaradó mozgás és találkozás → kevesebb öröm → rosszabb alvás. A kör akkor is megállítható, ha csak az egyik elemhez nyúlsz.
+[modell] Fenntartó kör: kevés alvás → kevesebb energia → elmaradó mozgás és találkozás → kevesebb öröm → rosszabb alvás. A kör akkor is gyengülhet, ha csak az egyik elemhez nyúlsz.
 
 ## Életterületek
 
-**Munka.** A munkahelyi túlterhelés gyorsan lerontja az energiát és a nyugalmat (pss.H, cbi.P).
+**Munka.** A munkahelyi túlterhelés lerontja az energiát és a nyugalmat (pss.H, cbi.P).
 
 **Párkapcsolat.** A kapcsolati feszültség vagy a magány az öröm és a nyugalom tételein is megjelenhet.
 
-**Barátság.** A találkozások háttérbe szorulása gyakran előbb látszik a közérzeten, mint a munkán.
+**Barátság.** A találkozások háttérbe szorulása a munkánál előbb látszhat a közérzeten.
 
 **Család.** Kisgyerek vagy beteg hozzátartozó mellett az alvásra és a pihenésre alig marad idő.
 
@@ -98,15 +98,15 @@ Az érték ott esik, ahol az alvás, a terhelés vagy a kapcsolatok megbillennek
 
 ## Megkülönböztetés
 
-**Jóllét és lehangoltság.** A WHO-5 a pozitív oldalt méri, a PHQ-9 a tüneteket. Az alacsony WHO-5 mellett érdemes lehet a PHQ-9-et is kitölteni (Topp és mtsai szerint a WHO-5 szűrési célra is használatos, de nem helyettesíti a vizsgálatot).
+**Jóllét és lehangoltság.** A WHO-5 a pozitív oldalt méri, a PHQ-9 a tüneteket. Az alacsony WHO-5 mellett érdemes lehet a PHQ-9-et is kitölteni (Topp és mtsai szerint a WHO-5 szűrési célra is használatos; a szűrés nem helyettesíti a vizsgálatot).
 
-**Jóllét és stressz.** A PSS azt kérdezi, mennyire élted meg túlterheltnek az életed az elmúlt egy hónapban; a WHO-5 az elmúlt két hétre vonatkozik, és azt, hogy közben milyen volt a közérzeted (Cohen és mtsai, 1983; pss.H).
+**Jóllét és stressz.** A PSS azt kérdezi, mennyire élted meg túlterheltnek az életed az elmúlt egy hónapban; a WHO-5 az elmúlt két hétre vonatkozik, és azt kérdezi, milyen volt közben a közérzeted (Cohen és mtsai, 1983; pss.H).
 
-**Jóllét és kiégés.** A CBI a kimerültségre és a munkához kötött kimerülésre kérdez (cbi.P, cbi.W). A WHO-5 szélesebb, de kevésbé specifikus.
+**Jóllét és kiégés.** A CBI a személyes és a munkához kötött kimerültségre kérdez (cbi.P, cbi.W). A WHO-5 szélesebb, de kevésbé specifikus.
 
 **Jóllét és reziliencia.** A BRS a talpra állás gyorsaságát méri; a WHO-5 az aktuális közérzetet. Bonanno szerint a reziliencia stabil működést is jelenthet nehéz időben (brs.total).
 
-**Jóllét és életcél.** Az MLQ az értelem érzését méri, a WHO-5 a hangulati és energiaszintet (mlq.P, mlq.S).
+**Jóllét és életcél.** Az MLQ az értelem érzését méri, a WHO-5 a hangulatot és az energiaszintet (mlq.P, mlq.S).
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -138,7 +138,7 @@ A férje kérdezi:
 
 Lilla szombaton két órát alszik, majd kimegy a folyópartra. Három hét múlva az energia tétel egy fokkal magasabb.
 
-A kicsi, de tervezett pihenés elindította a fordulatot.
+A kicsi, de tervezett pihenés lehetett az első lépés a fordulat felé.
 
 [kérdés] Mire fordítanád most azt a két órát, ami csak a tiéd?
 
@@ -231,4 +231,4 @@ Ha az eredményed alacsony, és két-három hét után sem emelkedik, ha elvesze
 
 [magyarázat] Ismételt méréskor a pontszám természetes módon ingadozik; egy-két tétel eltérése már jelentős pontváltozást adhat (egy tétel 4 pontot), ezért kis különbségekből ne olvass ki változást. Hogy hány pont számít valódi javulásnak, azt ez a fejezet forrásból nem tudja megmondani. A vizsgálatok csoportszintűek, a magyar minta online, és nem mondják meg, nálad mi okozza a közérzetet. Az öt tétel nem látja a háttérben álló betegséget vagy élethelyzetet.
 
-Öt állítás, helyben fordítva; magyar vizsgálatról nincs ismert közlemény. A négy sáv az oldal saját segédlete, nem szakmai küszöb. Szakmai lektor még nem olvasta. Az eredmény nem diagnózis, nem jóslat, és vizsgálatot nem helyettesít.
+Öt állítás, helyben fordítva; a fordítás validálását nem ellenőriztük. A négy sáv az oldal saját segédlete, nem szakmai küszöb. Szakmai lektor még nem olvasta. Az eredmény nem diagnózis, nem jóslat, és vizsgálatot nem helyettesít.

@@ -34,13 +34,13 @@ Az összátlag az észlelt támogatás általános szintjét adja. Három külö
 
 ## Hogyan működik {d}
 
-[kutatás] A támogatás jótékony hatására két fő magyarázat létezik: a főhatás (a támogatás általában jót tesz) és a stresszpuffer-elmélet (főleg erős terhelésnél véd, lásd Cohen és Wills, 1985). Egy gyermekekre és serdülőkre vonatkozó metaanalízis a főhatást támogatta, a pufferhatást főleg krónikusan beteg fiataloknál találta meg (Rueger és mtsai, 2016).
+[kutatás] A támogatás jótékony hatására két fő magyarázat létezik: a főhatás (a támogatás általában jót tesz) és a stresszpuffer-elmélet (főleg erős terhelésnél véd, lásd Cohen és Wills, 1985). Egy gyermekekre és serdülőkre vonatkozó, a depresszióval való összefüggést vizsgáló metaanalízis a főhatást támogatta, a pufferhatást főleg krónikusan beteg fiataloknál találta meg (Rueger és mtsai, 2016).
 
 [kutatás] Egy nagy metaanalízisben (148 vizsgálat, 308 849 résztvevő) az erősebb társas kapcsolatokkal élők túlélési esélye másfélszeres volt (OR = 1,50; Holt-Lunstad és mtsai, 2010), de ez a társas beágyazottság tágabb mérőire vonatkozik, nem az MSPSS-re.
 
 [magyarázat] Az összátlag azt jelzi, mire számítasz; azt nem, hogy a felkínált segítséget el is tudod-e fogadni.
 
-[modell] Az észlelt és a ténylegesen kapott támogatás eltérhet: az előbbi a segítség elérhetőségébe vetett bizalom, az utóbbi az, amit valójában kapsz, és a két érték eltérhet. Aki sokat számít másokra, de kevésszer kéri őket, hiányt élhet át akkor is, ha a háló ott van; aki sokat kap, de nem érzi biztosnak, szintén. A segítségkérés kulturálisan is eltér: van, ahol a családon belüli támasz természetes, máshol a kérés a teherré válás félelmével jár, és a kérdőív erre nem kérdez.
+[modell] Az észlelt és a ténylegesen kapott támogatás eltérhet: az előbbi a segítség elérhetőségébe vetett bizalom, az utóbbi az, amit valójában kapsz. Aki sokat számít másokra, de kevésszer kéri őket, hiányt élhet át akkor is, ha a háló ott van; aki sokat kap, de nem érzi biztosnak, szintén. A segítségkérés kulturálisan is eltér: van, ahol a családon belüli támasz természetes, máshol a kérés a teherré válás félelmével jár, és a kérdőív erre nem kérdez.
 
 ## Honnan alakulhat ki {d}
 
@@ -74,7 +74,7 @@ Magas összátlagnál a támogatás erőforrás. A vakfolt, hogy a magas szám m
 
 **Támogatás és magány.** Az UCLA-3 a társaság hiányát kérdezi; az MSPSS a segítség elérhetőségének érzetét. **Észlelt és kapott támogatás.** A kettő eltérhet, mert más a háttere. **Támogatás és szükségletek kielégülése.** A BPNSFS kapcsolódás-skálája azt kérdezi, mennyire élsz át összetartozást.
 
-**A három alskála külön.** Az összátlag mellett érdemes a jelentős másik (mspss.SO), a család (mspss.FA) és a barátok (mspss.FR) átlagát is nézni. Néhány példa, nem szabály: ha a jelentős másik alacsony, a család és a barátok magas, a legközelebbi, bizalmas kapcsolat hiányozhat, miközben a tágabb háló él. Ha a család alacsony, a barátok magas, lehet, hogy a támasz választott kapcsolatokból jön. Ha a barátok alacsony, de a jelentős másik és a család magas, a támogatásod kevés emberre épül, és az törékeny lehet. Az alskálák három-három tételből állnak, ezért már egyetlen válasz is érezhetően elmozdítja őket.
+**A három alskála külön.** Az összátlag mellett érdemes a jelentős másik (mspss.SO), a család (mspss.FA) és a barátok (mspss.FR) átlagát is nézni. Néhány példa, nem szabály: ha a jelentős másik alacsony, a család és a barátok magas, a legközelebbi, bizalmas kapcsolat hiányozhat, miközben a tágabb háló él. Ha a család alacsony, a barátok magas, lehet, hogy a támasz választott kapcsolatokból jön. Ha a barátok alacsony, de a jelentős másik és a család magas, a támogatásod kevés emberre épül, és az törékeny lehet. Az alskálák négy-négy tételből állnak, ezért már egyetlen válasz is érezhetően elmozdítja őket.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -97,7 +97,7 @@ Anna összátlaga 5,0, de a jelentős másik alskálán 2,0, a családén és a 
 
 ### Tibor, 52 éves, ingázó dolgozó
 
-Tibor átlaga 3,2. A család messze él, a barátok kevesen vannak, a kollégák cserélődnek.
+Tibor átlaga 3,2. A család messze él, kevés a barát, a kollégák cserélődnek.
 
 > „Mindent egyedül oldok meg.”
 > „Ki ismerne annyira, hogy észrevegye, ha baj van?”
@@ -129,7 +129,7 @@ Ha egy gyakorlat kedvedet szegi, állj meg és keress egy embert, akivel beszél
 
 ### 2. Egy hiányzó forrás
 
-*Cél:* a leggyengébb forrás megértése. *Időigény:* tíz perc. Gondold át, hogyan látod ezt a kapcsolatot, és mit szeretnél tőle másképp. Nem a hibát keresed, hanem az árnyalatokat.
+*Cél:* a leggyengébb forrás megértése. *Időigény:* tíz perc. Gondold át, hogyan látod ezt a kapcsolatot, és mit szeretnél tőle másképp. Az árnyalatokat keresed, nem a hibát.
 
 ### 3. Egy új kérés
 
