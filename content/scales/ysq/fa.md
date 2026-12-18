@@ -114,6 +114,15 @@ Főleg ott kapcsol be, ahol megmérnek: vizsgán, állásinterjún, határidő e
 
 A három stílus közös vonása, hogy elveszi a lehetőséget az új tapasztalatra: aki sosem próbálkozik, nem tudja meg, mire képes. Aki mindig túlkészül, nem tudja meg, elég lett volna-e kevesebb.
 
+~~~ábra cycle
+cím: A kudarcséma köre
+leírás: Egy lehetséges kör, nem szabály: a séma a megmérettetésnél kapcsol be, a három megküzdési stílus mindegyike elveszi az új tapasztalat lehetőségét.
+lépés: Megmérnek | vizsga, interjú, határidő, összevetés
+lépés: A séma bekapcsol | a kudarcérzés megjelenik
+lépés: Megküzdés | behódolás, elkerülés vagy túlkompenzálás
+lépés: Elmarad az új tapasztalat | nem derül ki, mire vagy képes
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A kudarcséma a kapcsolatban is megjelenhet: úgy érzed, nem vagy elég jó társ, szülő vagy kereső. Sokan többet vállalnak a kelleténél, hogy bizonyítsanak, vagy elkerülik a közös terveket, mert félnek a kudarctól.

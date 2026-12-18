@@ -8,7 +8,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 
 - Fejezet: 264; státusz: kész 264, mintafejezet 0, vázlat 0, bevezető 0
 - 15 szakasz: 264/264 · szintminimum: 264/264 · közös szöveg < 10 %: 264/264 · minden forrás ellenőrzött: 264/264
-- Segítségkérő szakasz: 264/264 · ábra: 252/264 · en és de fordítás: 264/264
+- Segítségkérő szakasz: 264/264 · ábra: 255/264 · en és de fordítás: 264/264
 - Magyar szöveg lektorálása (a tulajdonos közlése, nem csatolt dokumentum): szakpszichológus 264, belső 0, nincs 0
 - En/de anyanyelvi átnézés: 0/264 (gépi fordítás).
 
@@ -20,19 +20,16 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | des.ABS | szándékosan nincs | Krízis-közeli DES-II alskála: ábra nincs. |
 | des.AMN | szándékosan nincs | Krízis-közeli DES-II alskála: ábra nincs. |
 | des.DPD | szándékosan nincs | Krízis-közeli DES-II alskála: ábra nincs. |
-| nsss.PA | pótlandó (jelölt) | A partner- és aktivitásfókusz viszonya (két tengely) szemléltethető lenne. Még nem készült el. |
 | phq9.total | szándékosan nincs | Önsértésre utaló tétel miatt krízisblokkos eredmény: ábra nincs. |
 | audit.total | szándékosan nincs | Veszélyes szerhasználati szűrés, krízisblokkos: ábra nincs. |
 | audit.C | szándékosan nincs | AUDIT alskála, krízis-közeli: ábra nincs. |
 | audit.D | szándékosan nincs | AUDIT alskála, krízis-közeli: ábra nincs. |
 | audit.H | szándékosan nincs | AUDIT alskála, krízis-közeli: ábra nincs. |
-| ysq.fa | pótlandó (jelölt) | A séma körforgása (kiváltó helyzet – gondolat – megküzdés – következmény) ábrával jobban követhető lenne, mint a többi YSQ-fejezetben. Még nem készült el. |
-| mspss.total | pótlandó (jelölt) | A három támogatási forrás (család, barátok, jelentős másik) ábrája segítené az értelmezést. Még nem készült el. |
 
 ## Lektorálási sor
 
 1. En/de anyanyelvi átnézés: minden fejezet (a projekt végi emberi lépés).
-2. Ábra-jelöltek: nsss.PA, ysq.fa, mspss.total.
+2. Ábra-jelöltek: .
 3. A forrás-állításegyezés (a hivatkozott kutatás tényleg alátámasztja-e az állítást) szúrópróbával, emberi lektorral.
 
 ## 264 sor
@@ -75,7 +72,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | ssss.OD | B | kész | 2001 | 6.7 | 3/3 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | nsss.total | C | kész | 2420 | 8.5 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | nsss.EGO | B | kész | 1996 | 7.4 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| nsss.PA | B | kész | 2024 | 7.4 | 4/4 | 0 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| nsss.PA | B | kész | 2024 | 7.4 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | saq.SC | B | kész | 2512 | 9.4 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | saq.SM | B | kész | 2165 | 7.9 | 6/6 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | saq.SA | B | kész | 1792 | 8.8 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -275,7 +272,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | ysq.si | A | kész | 3646 | 6.9 | 12/12 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.ds | A | kész | 3495 | 7.7 | 9/9 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.su | A | kész | 3531 | 7.9 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| ysq.fa | A | kész | 3377 | 8.9 | 5/5 | 0 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ysq.fa | A | kész | 3377 | 8.9 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.di | A | kész | 3619 | 8.3 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.vh | A | kész | 3687 | 8.1 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.em | A | kész | 3526 | 8.2 | 5/5 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -288,7 +285,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | ysq.as | A | kész | 3422 | 7.7 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.np | A | kész | 3676 | 7.7 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ysq.pu | A | kész | 3587 | 8.3 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| mspss.total | C | kész | 1115 | 9.8 | 8/8 | 0 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| mspss.total | C | kész | 1115 | 9.8 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | mspss.SO | B | kész | 1681 | 9.3 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | mspss.FA | B | kész | 1509 | 9.3 | 9/9 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | mspss.FR | B | kész | 1463 | 6.5 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |

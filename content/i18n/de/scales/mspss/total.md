@@ -9,6 +9,14 @@ title: Wahrgenommene soziale Unterstützung (MSPSS-Gesamtmittelwert)
 
 [modell] Die zwölf MSPSS-Aussagen tasten ab, wie viel Hilfe du in einer Notlage von deinem Umfeld erwartest. Sie ordnen sich in drei Gruppen: eine besondere Person, Familie und Freunde. Du antwortest auf einer siebenstufigen Skala, und der Mittelwert der zwölf Antworten ergibt das Gesamtergebnis. Eine höhere Zahl bedeutet mehr wahrgenommene Unterstützung, aber auch die drei Quellen verdienen einen eigenen Blick.
 
+~~~ábra wheel
+cím: Die drei Quellen der Unterstützung
+leírás: Eine Strukturabbildung: Der Gesamtmittelwert ist der Durchschnitt der zwölf Aussagen, und die drei Quellen lassen sich auch als einzelne Subskalen ansehen, weil der Gesamtmittelwert verdecken kann, dass eine stark und eine andere schwach ist.
+szelet: Bedeutsame Person | eigene Subskala (mspss.SO)
+szelet: Familie | eigene Subskala (mspss.FA)
+szelet: Freunde | eigene Subskala (mspss.FR)
+~~~
+
 [kérdés] Wenn dir von den drei Quellen nur eine bliebe, welche würdest du am meisten vermissen?
 
 ## Was die Skala misst und was nicht {d}

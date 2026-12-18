@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.89 – Három hiányzó fejezetábra (2026-12-18)
+
+- **Új ábrák** (magyar, angol és német fájlban azonos szerkezettel): `ysq.fa` – a kudarcséma köre (`cycle`), `nsss.PA` – a partner- és aktivitásfókuszú elégedettség két forrása (`matrix`, elméleti szemléltetés, nem mért kategória és nem határérték), `mspss.total` – a három támogatási forrás (`wheel`, az alskálákra mutat).
+- Az ábrák csak azt szemléltetik, ami a fejezet szövegében már szerepel; új állítás, szám, forrás nincs. Az angol és német ábraszöveg gépi fordítás, nem lektorált.
+- A minőségi audit „pótlandó” listája üres: az ábra nélküli 9 fejezet mind szándékosan az (krízis-közeli).
+- Nem módosult: mentésformátum, pontozás.
+
 ## 10.88 – Gyors és részletes olvasat az eredményoldalon (2026-12-18)
 
 - **Új:** az eredményoldalon „Gyors olvasat” / „Részletes olvasat” kapcsoló. A gyors nézet a veszélyjelzést (a kapcsoló fölött, nem rejthető el), az összegzést, a kiemeléseket, a magas YSQ-sémákat és a skálakártyákat mutatja; a részletes (alapértelmezett, a korábbi viselkedés) mindent: változástábla, skálatérkép, idősor, kézikönyv, forrás, kapcsolódó témák, napló-ötletek. A választás helyben megmarad (`psyche-read`, nem része a mentésnek), billentyűvel és ≥ 44 px-es célponttal elérhető, nyomtatásban minden látszik.

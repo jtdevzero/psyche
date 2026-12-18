@@ -107,6 +107,15 @@ Es schaltet sich vor allem dort ein, wo du gemessen wirst: bei Prüfungen, Vorst
 
 Den drei Stilen ist gemeinsam, dass sie die Möglichkeit neuer Erfahrung nehmen: Wer es nie versucht, erfährt nicht, wozu er fähig ist. Wer sich immer übermäßig vorbereitet, erfährt nicht, ob weniger genügt hätte.
 
+~~~ábra cycle
+cím: Der Kreislauf des Versagensschemas
+leírás: Ein möglicher Kreislauf, keine Regel: Das Schema schaltet sich dort ein, wo du gemessen wirst, und jeder der drei Bewältigungsstile nimmt die Möglichkeit einer neuen Erfahrung.
+lépés: Du wirst gemessen | Prüfung, Vorstellungsgespräch, Frist, Vergleich
+lépés: Das Schema schaltet sich ein | das Gefühl des Versagens taucht auf
+lépés: Bewältigung | Unterwerfung, Vermeidung oder Überkompensation
+lépés: Keine neue Erfahrung | es bleibt offen, wozu du fähig bist
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Das Versagensschema kann sich auch in der Beziehung zeigen: Du hast das Gefühl, kein guter Partner, Elternteil oder Verdiener zu sein. Viele übernehmen mehr als nötig, um sich zu beweisen, oder meiden gemeinsame Pläne, weil sie das Scheitern fürchten.
