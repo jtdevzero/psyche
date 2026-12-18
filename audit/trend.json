@@ -3577,10 +3577,10 @@
    }
   },
   {
-   "sha": "8dc18e3",
+   "sha": "7787d97",
    "date": "2026-12-18",
    "version": "10.93",
-   "title": "wip 10.93: kezdőlap rendezése",
+   "title": "10.93: kezdőlap rendezése, háromszintű eredményolvasat",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3632,10 +3632,10 @@
    }
   },
   {
-   "sha": "c1adfca",
+   "sha": "42eb7fc",
    "date": "2026-12-18",
-   "version": "10.93",
-   "title": "wip 10.93: háromszintű olvasat, krízis-teszt mindhárom szinten",
+   "version": "10.94",
+   "title": "wip 10.94: portré dátum, háló szöveges változata, teszt",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3687,10 +3687,10 @@
    }
   },
   {
-   "sha": "c1dd4ea",
+   "sha": "c7ed360",
    "date": "2026-12-18",
-   "version": "10.93",
-   "title": "10.93: kezdőlap rendezése, háromszintű olvasat",
+   "version": "10.94",
+   "title": "10.94: portré dátummal, a háló szöveges változata",
    "scales": 264,
    "tiers": {
     "A": {
