@@ -23,52 +23,83 @@ export const ROUTE_DAYS66=[
  ['Az eddigi térkép','Nézd át a Profilomat: mit mutatnak az eddigi mérések, és mi az, ami meglepett? A mintázatok feltételes magyarázatok, nem ítéletek.','portrait','Profilom megnyitása'],
  ['Zárás és újramérés','Ha szeretnéd, töltsd ki újra a WHO-5-öt, és nézd meg a két mérést egymás mellett. Két hét után egy újramérés nem bizonyítja, hogy a gyakorlatok okozták a változást, hiszen sok minden alakítja a hangulatot. Arra jó, hogy lásd, mi változott, és erről mit gondolsz.','compare/who5','Mérések összevetése']
 ]
+// 10.90 · 7 és 30 napos változat. Nincs új szakmai tartalom: a 7 napos a 14 napos útvonal hét lépéséből áll, a 30 napos a 14 napos lépéseit
+// ismétli és egészíti ki heti visszanézéssel. A szövegek szerkesztett átvételek (szakmai átnézésre várnak); a szabályok ugyanazok: nincs pontszám, sorozat, büntetés.
+const D=ROUTE_DAYS66
+const WEEK_LOOK=n=>['Visszanézés','Nézd meg az idővonalat: mit vettél észre '+n+'? Melyik napok voltak könnyebbek, és mi volt bennük közös?','timeline','Idővonal megnyitása']
+export const ROUTE_DAYS7=[D[0],D[1],D[2],D[3],D[7],WEEK_LOOK('a héten'),D[11]]
+export const ROUTE_DAYS30=[...D.slice(0,13),
+ ['Zárás és újramérés (két hét)',D[13][1],D[13][2],D[13][3]],
+ D[5],D[2],D[3],D[7],D[9],D[5],WEEK_LOOK('a harmadik héten'),D[0],D[2],D[3],
+ ['Életkerék újra',D[10][1],D[10][2],D[10][3]],D[5],D[12],
+ ['A cél áttekintése','Nézd meg az eddigi célodat: haladtál-e vele? Ha kell, módosítsd vagy válts egy kisebbre. Nem kell, hogy sikerüljön, a megfigyelés is számít.','profile','Célok megnyitása'],D[5],
+ ['Zárás és újramérés','Ha szeretnéd, töltsd ki újra a WHO-5-öt, és nézd meg a mérést az elsővel egymás mellett. Egy hónap után egy újramérés nem bizonyítja, hogy a gyakorlatok okozták a változást, hiszen sok minden alakítja a hangulatot. Arra jó, hogy lásd, mi változott, és erről mit gondolsz.','compare/who5','Mérések összevetése']]
+export const ROUTES66={7:{id:'start7',days:ROUTE_DAYS7,name:'7 napos',word:'hét'},14:{id:ROUTE_ID66,days:ROUTE_DAYS66,name:'14 napos',word:'tizennégy'},30:{id:'start30',days:ROUTE_DAYS30,name:'30 napos',word:'harminc'}}
 // Helyi naptári nap ÉÉÉÉ-HH-NN alakban
 export const dayStr66=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 const dayNum66=k=>{const [y,m,d]=k.split('-').map(Number);return Math.round(Date.UTC(y,m-1,d)/86400000)}
-export const routeKey66=day=>'route-'+day
+// 10.90 · J6: a 14 napos kulcs a régi alakú (`route-ÉÉÉÉ-HH-NN`), a 7 és 30 napos hossz-utótagot kap (`-7`, `-30`), így az azonos napon indított, eltérő hosszú programok nem ütköznek
+export const routeKey66=(day,len=ROUTE_LEN66)=>'route-'+day+(len===ROUTE_LEN66?'':'-'+len)
+export const routeDay66=key=>key.slice(6,16)
 // A legutóbb indított útvonal: [kulcs, bejegyzés] vagy null; csak érvényes alakú bejegyzés számít
 export function activeRoute66(log={}){
- const rows=Object.entries(log).filter(([k,x])=>/^route-\d{4}-\d\d-\d\d$/.test(k)&&Array.isArray(x?.values)&&x.values.length===ROUTE_LEN66).sort(([a],[b])=>b.localeCompare(a))
+ const rows=Object.entries(log).filter(([k,x])=>/^route-\d{4}-\d\d-\d\d(?:-(?:7|30))?$/.test(k)&&Array.isArray(x?.values)&&Object.hasOwn(ROUTES66,x.values.length)&&(k.length===16||k.endsWith('-'+x.values.length))).sort(([a,x],[b,y])=>b.slice(0,16).localeCompare(a.slice(0,16))||(y.time||0)-(x.time||0))
  return rows[0]||null
 }
-export function startRoute66(log,day=dayStr66(),now=Date.now()){
- const key=routeKey66(day)
- log[key]={time:now,text:ROUTE_ID66,values:Array(ROUTE_LEN66).fill(0)}
+// Az összes érvényes útvonal (legutóbb használt elöl); a kulcs és a bejegyzés
+export function allRoutes66(log={}){
+ return Object.entries(log).filter(([k,x])=>/^route-\d{4}-\d\d-\d\d(?:-(?:7|30))?$/.test(k)&&Array.isArray(x?.values)&&Object.hasOwn(ROUTES66,x.values.length)&&(k.length===16||k.endsWith('-'+x.values.length)))
+  .sort(([a,x],[b,y])=>(y.time||0)-(x.time||0)||b.localeCompare(a))
+}
+// Egy másik útvonal folytatása: csak az időbélyeg frissül, a jelölések változatlanok
+export function selectRoute66(log,key,now=Date.now()){
+ const x=log[key];if(!x||!allRoutes66({[key]:x}).length)return false
+ log[key]={time:now,text:x.text,values:x.values.slice()};return true
+}
+export function startRoute66(log,day=dayStr66(),now=Date.now(),len=ROUTE_LEN66){
+ if(!Object.hasOwn(ROUTES66,len))len=ROUTE_LEN66
+ const key=routeKey66(day,len)
+ log[key]={time:now,text:ROUTES66[len].id,values:Array(len).fill(0)}
  return key
 }
 export function toggleDay66(log,key,i,now=Date.now()){
  const x=log[key]
- if(!x||!Number.isInteger(i)||i<0||i>=ROUTE_LEN66)return false
+ if(!x||!Number.isInteger(i)||i<0||i>=x.values.length)return false
  const values=x.values.slice();values[i]=values[i]?0:1
  log[key]={time:now,text:x.text,values}
  return true
 }
 // Hányadik napnál tartasz a kezdés óta (0-tól; a 13 fölött 13): a „mai” nap jelölésére, a kimaradtakat nem számolja le
-export const elapsed66=(key,today=dayStr66())=>Math.max(0,Math.min(ROUTE_LEN66-1,dayNum66(today)-dayNum66(key.slice(6))))
+export const elapsed66=(key,today=dayStr66(),len=ROUTE_LEN66)=>Math.max(0,Math.min(len-1,dayNum66(today)-dayNum66(routeDay66(key))))
 // A következő teendő: a mai napig esedékes legkorábbi nem kész nap, ha nincs, az első nem kész nap; kész útvonalnál null
 export function nextDay66(x,elapsed){
  const open=x.values.map((v,i)=>v?-1:i).filter(i=>i>=0)
  return open.find(i=>i<=elapsed)??open[0]??null
 }
+function otherHtml66(log,activeKey){
+ const others=allRoutes66(log).filter(([k])=>k!==activeKey)
+ const starts=[7,14,30].map(n=>`<button type="button" class="rt66-new" data-len="${n}">${n} napos · új, ma</button>`).join('')
+ return `<section class="rt66-others"><h2>Más útvonalak</h2>${others.length?'<ul>'+others.map(([k,x])=>`<li>${esc(routeDay66(k))} · ${x.values.length} napos · ${x.values.filter(Boolean).length} / ${x.values.length} kész <button type="button" class="rt66-pick" data-key="${esc(k)}">Folytatom</button></li>`).join('')+'</ul>':'<p>Több útvonal egymás mellett is futhat, a jelölések külön tárolódnak. Új útvonal nem törli a régit.</p>'}<div class="tools">${starts}</div></section>`
+}
 export function routeHtml66(log,today=dayStr66()){
  const act=activeRoute66(log)
- if(!act)return `<section class="pane rt66"><span class="tag">14 NAPOS ÚTVONAL</span><h1>Hol kezdjem?</h1>
- <p>Tizennégy nap, naponta egy apró lépés: egy-két perc, néha egy hosszabb mérés. Az útvonal ismerkedés a platformmal és önmagaddal, nem kúra és nem diagnózis.</p>
+ if(!act)return `<section class="pane rt66"><span class="tag">ÚTVONAL</span><h1>Hol kezdjem?</h1>
+ <p>Naponta egy apró lépés: egy-két perc, néha egy hosszabb mérés. Válassz hosszt: 7, 14 vagy 30 nap. Az útvonal ismerkedés a platformmal és önmagaddal, nem kúra és nem diagnózis.</p>
  <p>Nincs pontszám, sorozat vagy határidő. Ha kihagysz egy napot, a lépés ott marad, és bármikor pótolhatod.</p>
- <button class="btn" id="rt66start">Elindítom ma</button>
+ <div class="tools"><button class="btn" id="rt66start7">7 napos · elindítom ma</button><button class="btn" id="rt66start">14 napos · elindítom ma</button><button class="btn" id="rt66start30">30 napos · elindítom ma</button></div>
  <p><a href="#start">Rövid útvonalak célhoz kötve →</a></p></section>`
- const [key,x]=act,el=elapsed66(key,today),next=nextDay66(x,el),done=x.values.filter(Boolean).length
- const nowDay=dayNum66(today)-dayNum66(key.slice(6))
- return `<section class="pane rt66"><span class="tag">14 NAPOS ÚTVONAL · ${done} / ${ROUTE_LEN66} KÉSZ</span><h1>Hol kezdjem?</h1>
- <p>Kezdés: ${esc(key.slice(6))}. ${nowDay>=ROUTE_LEN66?'A tizennégy nap eltelt, de a hátralévő lépések bármikor megcsinálhatók.':'Ma a(z) '+(el+1)+'. nap.'} Ami kimaradt, nem baj: a lépés vár rád.</p>
- <progress max="${ROUTE_LEN66}" value="${done}" aria-label="Kész lépések"></progress>
- ${done===ROUTE_LEN66?'<p role="status">Végigmentél az útvonalon. Nézd meg, mi változott, és mit viszel tovább a napjaidba.</p>':''}
- <ol class="rt66-list">${ROUTE_DAYS66.map(([t,d,h,b],i)=>{
+ const [key,x]=act,LEN=x.values.length,R=ROUTES66[LEN],el=elapsed66(key,today,LEN),next=nextDay66(x,el),done=x.values.filter(Boolean).length
+ const nowDay=dayNum66(today)-dayNum66(routeDay66(key))
+ return `<section class="pane rt66"><span class="tag">${R.name.toUpperCase()} ÚTVONAL · ${done} / ${LEN} KÉSZ</span><h1>Hol kezdjem?</h1>
+ <p>Kezdés: ${esc(routeDay66(key))}. ${nowDay>=LEN?'A(z) '+R.word+' nap eltelt, de a hátralévő lépések bármikor megcsinálhatók.':'Ma a(z) '+(el+1)+'. nap.'} Ami kimaradt, nem baj: a lépés vár rád.</p>
+ <progress max="${LEN}" value="${done}" aria-label="Kész lépések"></progress>
+ ${done===LEN?'<p role="status">Végigmentél az útvonalon. Nézd meg, mi változott, és mit viszel tovább a napjaidba.</p>':''}
+ <ol class="rt66-list">${R.days.map(([t,d,h,b],i)=>{
   const m=/^info\/(.+)$/.exec(h),min=m&&catalog[m[1]]?.min
   return `<li class="rt66-day${x.values[i]?' rt66-done':''}${i===next?' rt66-next':''}"><div><b>${i+1}. nap · ${esc(t)}</b>${i===next?' <span class="tag">Következő</span>':''}<p>${esc(d)}</p>
   <a class="btn rt66-go" href="#${esc(h)}">${esc(b)}${min?' · kb. '+min+' perc':''} →</a></div>
   <label class="rt66-check"><input type="checkbox" data-i="${i}"${x.values[i]?' checked':''}> Kész</label></li>`}).join('')}</ol>
+ ${otherHtml66(log,key)}
  <div class="tools"><button id="rt66again">Újrakezdem ma</button><a href="#growth">← Fejlődés</a></div>
  <small>A kész jelölés csak nálad tárolódik, a mentésbe is bekerül. Egy újramérés nem bizonyítja, hogy az útvonal okozta a változást.</small></section>`
 }
@@ -76,8 +107,15 @@ const useMod66=globalThis.psycheUse??={}
 useMod66.routeView=({main,state,save})=>{
  const draw=()=>{
   main.innerHTML=routeHtml66(state.log||{})
-  main.querySelector('#rt66start')?.addEventListener('click',()=>{state.log??={};startRoute66(state.log);save();draw()})
-  main.querySelector('#rt66again')?.addEventListener('click',()=>{if(!confirm('Új útvonalat indítasz ma, az eddigi jelölések nem látszanak majd. Folytatod?'))return;state.log??={};startRoute66(state.log);save();draw()})
+  for(const [sel,len] of [['#rt66start',14],['#rt66start7',7],['#rt66start30',30]])main.querySelector(sel)?.addEventListener('click',()=>{state.log??={};startRoute66(state.log,undefined,undefined,len);save();draw()})
+  main.querySelectorAll('.rt66-pick').forEach(b=>b.addEventListener('click',()=>{selectRoute66(state.log,b.dataset.key);save();draw()}))
+  main.querySelectorAll('.rt66-new').forEach(b=>b.addEventListener('click',()=>{
+   const len=+b.dataset.len,key=routeKey66(dayStr66(),len);state.log??={}
+   if(state.log[key])selectRoute66(state.log,key) // a mai, azonos hosszú útvonal már létezik: folytatjuk, a jelölések nem törlődnek
+   else startRoute66(state.log,undefined,undefined,len)
+   save();draw()
+  }))
+  main.querySelector('#rt66again')?.addEventListener('click',()=>{if(!confirm('Új útvonalat indítasz ma, az eddigi jelölések nem látszanak majd. Folytatod?'))return;const cur=activeRoute66(state.log||{});state.log??={};startRoute66(state.log,undefined,undefined,cur?cur[1].values.length:14);save();draw()})
   main.querySelectorAll('.rt66-check input').forEach(c=>c.addEventListener('change',()=>{
    const act=activeRoute66(state.log||{});if(!act)return
    toggleDay66(state.log,act[0],+c.dataset.i);save();draw()

@@ -108,9 +108,10 @@ export function readProfile(file){
    requireValid(!key.startsWith('checkin-')||x.values.length===3)
    // 10.65 · 14 napos útvonal: `route-ÉÉÉÉ-HH-NN` (kezdőnap), values = 14 elem (0 = nincs kész, 1 = kész), text = útvonal-azonosító
    // 10.85 · az útvonal hossza 7, 14 vagy 30 nap lehet (a hossz a values hossza); a 14 napos mentések változatlanul érvényesek
-   requireValid(!key.startsWith('route-')||ROUTE_LENS.includes(x.values.length)&&x.values.every(v=>v<=1)&&/^[a-z0-9]{1,12}$/.test(x.text))
+   // 10.90 · J6: a 7 és 30 napos útvonal kulcsa hossz-utótagot kap (`route-ÉÉÉÉ-HH-NN-7`, `-30`), az utótag a values hosszával egyezik; a régi, utótag nélküli kulcsok (14, korábban 7/30 is) érvényesek maradnak
+   requireValid(!key.startsWith('route-')||ROUTE_LENS.includes(x.values.length)&&x.values.every(v=>v<=1)&&/^[a-z0-9]{1,12}$/.test(x.text)&&(key.length===16||key.endsWith('-'+x.values.length)&&/^route-\d{4}-\d\d-\d\d-(?:7|30)$/.test(key)))
    if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')||key.startsWith('route-')){
-    const day=key.slice(key.indexOf('-')+1)
+    const day=key.startsWith('route-')?key.slice(6,16):key.slice(key.indexOf('-')+1)
     requireValid(/^\d{4}-\d\d-\d\d$/.test(day)&&Number.isFinite(Date.parse(day))&&new Date(day).toISOString().slice(0,10)===day)
    }else if(key.startsWith('exercise-'))requireValid(/^exercise-(?:[0-9]|1\d)-\d+$/.test(key))
    else if(key.startsWith('read-'))requireValid(PROGRESS_RE.test(x.text)&&x.values.length===0)
