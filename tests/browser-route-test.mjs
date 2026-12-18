@@ -106,5 +106,47 @@ try{
   }
   await c2.close()
  }
+ // 10.96 · adaptív programok: szünet/folytatás, törlés megerősítéssel, export, napi beállítás (külön, üres profilon)
+ {
+  const c3=await browser.newContext({viewport:{width:390,height:800},acceptDownloads:true}),p3=await c3.newPage()
+  const dlg=[];let answer=true;p3.on('dialog',d=>{dlg.push(d.message());answer?d.accept():d.dismiss()});p3.on('pageerror',e=>errors.push(String(e)))
+  const small3=()=>p3.evaluate(()=>[...document.querySelectorAll('.rt66 button,.rt66 a.btn,.rt66 input:not([type=hidden]):not([type=checkbox]),.rt66 textarea,.rt66 .rt66-check')].map(e=>e.getBoundingClientRect()).filter(r=>r.width&&r.height&&r.height<43.5).length)
+  const saved3=async()=>{await p3.goto(srv.url+'#settings');await p3.reload();await p3.waitForSelector('#export');const [d]=await Promise.all([p3.waitForEvent('download'),p3.click('#export')]);return JSON.parse(await readFile(await d.path(),'utf8'))}
+  await p3.goto(srv.url+'#route');await p3.waitForSelector('#rt66start7');await p3.click('#rt66start7');await p3.waitForSelector('.rt66-list')
+  await p3.click('.rt66-new[data-len="14"]');await p3.waitForFunction(()=>document.querySelectorAll('.rt66-day').length===14)
+  await p3.locator('.rt66-check input').first().check()
+  // napi beállítás: mentés, újratöltés után megmarad; minden mező opcionális
+  await p3.fill('#rt66goal','Egy rövid séta');await p3.fill('#rt66prac','Három csúszka');await p3.fill('#rt66min','15');await p3.fill('#rt66refl','Könnyebb volt, mint vártam')
+  await p3.click('#rt66save');await p3.waitForFunction(()=>document.querySelector('#rt66msg')?.textContent.includes('mentve'))
+  await p3.reload();await p3.waitForSelector('#rt66plan')
+  assert.equal(await p3.inputValue('#rt66goal'),'Egy rövid séta');assert.equal(await p3.inputValue('#rt66prac'),'Három csúszka');assert.equal(await p3.inputValue('#rt66min'),'15');assert.equal(await p3.inputValue('#rt66refl'),'Könnyebb volt, mint vártam','a napi beállítás újratöltés után megmarad')
+  assert.equal(await p3.locator('.rt66-check input:checked').count(),1,'a jelölés nem változott')
+  assert.equal(await small3(),0,'44 px-es célpontok a napi beállításnál és a műveleteknél')
+  await p3.fill('#rt66refl','');await p3.click('#rt66save');await p3.waitForFunction(()=>document.querySelector('#rt66msg')?.textContent.includes('mentve'))
+  assert.equal(await p3.inputValue('#rt66goal'),'Egy rövid séta','üres reflexióval is menthető')
+  // szünet és folytatás
+  await p3.click('#rt66pause');await p3.waitForSelector('#rt66resume');assert.equal(await p3.locator('.rt66-paused').count(),1)
+  await p3.reload();await p3.waitForSelector('#rt66resume');assert.equal(await p3.locator('#rt66pause').count(),0,'a szünet újratöltés után megmarad')
+  assert.match(await p3.locator('.rt66 > p').first().innerText(),/szünetel/)
+  let sv=await saved3();let k14=Object.keys(sv.log).find(x=>/^route-\d{4}-\d\d-\d\d$/.test(x));assert.ok(sv.log[k14].meta.paused,'a mentésben szerepel a szünet');assert.equal(sv.log[k14].values.length,14)
+  await p3.goto(srv.url+'#route');await p3.waitForSelector('#rt66resume');await p3.click('#rt66resume');await p3.waitForSelector('#rt66pause');assert.equal(await p3.locator('.rt66-paused').count(),0)
+  // export: önálló JSON, amit az import visszaolvas
+  const [dl]=await Promise.all([p3.waitForEvent('download'),p3.click('#rt66exp')])
+  assert.match(dl.suggestedFilename(),/^psyche-utvonal-\d{4}-\d\d-\d\d\.json$/)
+  const ex=JSON.parse(await readFile(await dl.path(),'utf8'));assert.deepEqual(Object.keys(ex.log),[k14],'csak az aktív útvonal van a fájlban');assert.equal(ex.log[k14].meta.goal,'Egy rövid séta');assert.equal(ex.log[k14].values.filter(Boolean).length,1)
+  const c4=await browser.newContext({viewport:{width:390,height:800}}),p4=await c4.newPage();p4.on('dialog',d=>d.accept())
+  await p4.goto(srv.url+'#settings');await p4.waitForSelector('#inspect')
+  await p4.setInputFiles('#backupFile',{name:'r.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(ex))})
+  await p4.click('#inspect');await p4.waitForSelector('#apply');await p4.click('#apply');await p4.waitForFunction(()=>document.querySelector('#msg').textContent.includes('frissült'))
+  await p4.goto(srv.url+'#route');await p4.waitForSelector('.rt66-day');assert.equal(await p4.locator('.rt66-check input:checked').count(),1,'az exportált útvonal visszaolvasható');await p4.reload();await p4.waitForSelector('#rt66goal');assert.equal(await p4.inputValue('#rt66goal'),'Egy rövid séta');await c4.close()
+  // törlés: megszakítva nem töröl, megerősítve csak az adott útvonalat törli
+  answer=false;dlg.length=0;await p3.goto(srv.url+'#route');await p3.waitForSelector('#rt66del');await p3.click('#rt66del')
+  assert.match(dlg.at(-1),/Véglegesen/);assert.match(dlg.at(-1),/nem vonható vissza/)
+  assert.equal(await p3.locator('.rt66-day').count(),14,'megszakított törlés nem töröl');sv=await saved3();assert.equal(Object.keys(sv.log).filter(x=>x.startsWith('route-')).length,2)
+  answer=true;await p3.goto(srv.url+'#route');await p3.waitForSelector('#rt66del');await p3.click('#rt66del')
+  await p3.waitForFunction(()=>document.querySelectorAll('.rt66-day').length===7)
+  sv=await saved3();assert.deepEqual(Object.keys(sv.log).filter(x=>x.startsWith('route-')).map(x=>x.replace(/^route-\d{4}-\d\d-\d\d/,'')),['-7'],'csak a 14 napos törlődött, a 7 napos megmaradt')
+  await c3.close()
+ }
  console.log('OK útvonal (7/14/30 napos): üres állapot, indítás, kipipálás, mentés-visszaállítás, régi mentés, menüoldalak, 44 px')
 }finally{await browser.close();srv.close()}

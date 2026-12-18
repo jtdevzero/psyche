@@ -24,6 +24,60 @@ function mergeStudio50(a,b){
 }
 // Pontozási verzió kérdőívenként: a kotodes 2-es verziója (10.71) javította a mentalizáció és a szerzett biztonság fordított pontozását.
 export const ROUTE_LENS=[7,14,30]
+// 10.96 · az útvonal-bejegyzés opcionális `meta` mezője; a modul nem külön fájl, hogy az induló modulok száma ne nőjön (a lusta útvonalnézet innen olvassa)
+// A régi `{time,text,values}` alak változatlan, a `meta` nélküli bejegyzés érvényes marad.
+// Régi alkalmazásverzió a `meta` mezőt az olvasáskor eldobja, a bejegyzés többi része (kulcs, values, text) betölthető marad.
+//  paused   ÉÉÉÉ-HH-NN: a szünet kezdőnapja (hiányzik, ha a program fut)
+//  skip     egész szám: a korábbi szünetek napjainak összege (a „mai nap” számításából kimarad)
+//  goal     napi cél, rövid szabad szöveg (≤ 200)
+//  practice gyakorlat: a program egyik lépésének címe vagy saját szöveg (≤ 200)
+//  min      időkeret percben (1–600)
+//  refl     opcionális reflexió napok szerint: {"0": "szöveg"} (a kulcs a nap sorszáma 0-tól, ≤ 1000 karakter, a program hosszáig)
+const DAY_RE66=/^\d{4}-\d\d-\d\d$/
+const realDay=s=>typeof s==='string'&&DAY_RE66.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s
+const isObj66=x=>!!x&&typeof x==='object'&&!Array.isArray(x)
+export const META_KEYS66=['paused','skip','goal','practice','min','refl']
+export function metaValid66(m,len){
+ if(!isObj66(m))return false
+ if(!Object.keys(m).every(k=>META_KEYS66.includes(k)))return false
+ if('paused' in m&&!realDay(m.paused))return false
+ if('skip' in m&&!(Number.isInteger(m.skip)&&m.skip>=0&&m.skip<=36500))return false
+ for(const k of ['goal','practice'])if(k in m&&!(typeof m[k]==='string'&&m[k].length<=200))return false
+ if('min' in m&&!(Number.isInteger(m.min)&&m.min>=1&&m.min<=600))return false
+ if('refl' in m){
+  if(!isObj66(m.refl))return false
+  for(const [i,t] of Object.entries(m.refl))if(!(/^\d{1,2}$/.test(i)&&+i<len&&typeof t==='string'&&t.length<=1000))return false
+ }
+ return true
+}
+// Tiszta másolat: üres értékek elmaradnak, így a „semmi nem kötelező” a tárolásban is igaz; üres meta helyett undefined
+export function cleanMeta66(m,len){
+ if(!isObj66(m))return undefined
+ const o={}
+ if(realDay(m.paused))o.paused=m.paused
+ if(Number.isInteger(m.skip)&&m.skip>0)o.skip=Math.min(m.skip,36500)
+ for(const k of ['goal','practice'])if(typeof m[k]==='string'&&m[k].trim())o[k]=m[k].trim().slice(0,200)
+ if(Number.isInteger(m.min)&&m.min>=1&&m.min<=600)o.min=m.min
+ if(isObj66(m.refl)){
+  const r={}
+  for(const [i,t] of Object.entries(m.refl))if(/^\d{1,2}$/.test(i)&&+i<len&&typeof t==='string'&&t.trim())r[i]=t.trim().slice(0,1000)
+  if(Object.keys(r).length)o.refl=r
+ }
+ return Object.keys(o).length?o:undefined
+}
+// Két oldal meta-ja egyesítésnél: a szüneteltetés állapota (paused, skip) a frissebb oldalé; a többi mezőnél a helyi érték nyer, a hiányzót a fájl pótolja;
+// a reflexiók napok szerint egyesülnek. Ismételt egyesítés ugyanazt adja.
+export function mergeMeta66(cur,inc,len,curNewer=true){
+ const a=cleanMeta66(cur,len),b=cleanMeta66(inc,len)
+ if(!a||!b)return a||b
+ const o={...b,...a}
+ if(b.refl||a.refl)o.refl={...b.refl,...a.refl}
+ const win=curNewer?a:b
+ delete o.paused;delete o.skip
+ if(win.paused)o.paused=win.paused
+ o.skip=win.skip||0
+ return cleanMeta66(o,len)
+}
 export const scoringRevision=id=>id==='kotodes'?2:1
 export function migrate7(data){
  for(const r of data.history)if(r.revision==null)r.revision=1
@@ -110,13 +164,15 @@ export function readProfile(file){
    // 10.85 · az útvonal hossza 7, 14 vagy 30 nap lehet (a hossz a values hossza); a 14 napos mentések változatlanul érvényesek
    // 10.90 · J6: a 7 és 30 napos útvonal kulcsa hossz-utótagot kap (`route-ÉÉÉÉ-HH-NN-7`, `-30`), az utótag a values hosszával egyezik; a régi, utótag nélküli kulcsok (14, korábban 7/30 is) érvényesek maradnak
    requireValid(!key.startsWith('route-')||ROUTE_LENS.includes(x.values.length)&&x.values.every(v=>v<=1)&&/^[a-z0-9]{1,12}$/.test(x.text)&&(key.length===16||key.endsWith('-'+x.values.length)&&/^route-\d{4}-\d\d-\d\d-(?:7|30)$/.test(key)))
+   // 10.96 · opcionális `meta` (szüneteltetés, napi cél, gyakorlat, időkeret, reflexió): csak útvonalon, ismert mezőkkel; a `meta` nélküli (régi) bejegyzés változatlanul érvényes
+   requireValid(x.meta===undefined||key.startsWith('route-')&&metaValid66(x.meta,x.values.length))
    if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')||key.startsWith('route-')){
     const day=key.startsWith('route-')?key.slice(6,16):key.slice(key.indexOf('-')+1)
     requireValid(/^\d{4}-\d\d-\d\d$/.test(day)&&Number.isFinite(Date.parse(day))&&new Date(day).toISOString().slice(0,10)===day)
    }else if(key.startsWith('exercise-'))requireValid(/^exercise-(?:[0-9]|1\d)-\d+$/.test(key))
    else if(key.startsWith('read-'))requireValid(PROGRESS_RE.test(x.text)&&x.values.length===0)
    else requireValid(key==='custom-0'||/^custom-1-\d+$/.test(key)&&Object.hasOwn(catalog,x.text)||key==='custom-2'&&x.values.length===3&&x.values.every(v=>v<=1)||/^custom-3-[0-2]$/.test(key)&&x.values.length===0)
-   log[key]={time:x.time,text:x.text,values:x.values}
+   log[key]={time:x.time,text:x.text,values:x.values,...(x.meta!==undefined&&cleanMeta66(x.meta,x.values.length)?{meta:cleanMeta66(x.meta,x.values.length)}:{})}
   }
  }
  return {...(file.studio?{studio:studioState50(file.studio)}:{}),...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
@@ -130,7 +186,8 @@ function mergeLog(current={},incoming={}){
    // a két oldal kész napjai egyesülnek
    // eltérő hosszú vagy azonosítójú útvonal ugyanazon a kezdőnapon: nem keverjük össze, a helyi marad (a fájl útvonala a fájlban megmarad)
    if(current[k].values.length!==incoming[k].values.length||current[k].text!==incoming[k].text)continue
-   log[k]={time:Math.max(current[k].time,incoming[k].time),text:current[k].text,values:current[k].values.map((v,i)=>Math.max(v,incoming[k].values[i]||0))}
+   const meta=mergeMeta66(current[k].meta,incoming[k].meta,current[k].values.length,current[k].time>=incoming[k].time)
+   log[k]={time:Math.max(current[k].time,incoming[k].time),text:current[k].text,values:current[k].values.map((v,i)=>Math.max(v,incoming[k].values[i]||0)),...(meta?{meta}:{})}
    continue
   }
   if(!KEY_RE.test(k))continue
@@ -213,7 +270,7 @@ export function diffProfile(current,pending){
  for(const [k,x] of Object.entries(pending.log||{})){
   const cur=current.log?.[k]
   if(!cur)out.added.push('log:'+k)
-  else if(!same({text:cur.text,values:cur.values},{text:x.text,values:x.values}))out.modified.push('log:'+k)
+  else if(!same({text:cur.text,values:cur.values,meta:cur.meta},{text:x.text,values:x.values,meta:x.meta}))out.modified.push('log:'+k)
  }
  const keys=(list,f)=>new Set((list||[]).map(f))
  for(const [name,list,f] of [['history',pending.history,x=>x.time],['notes',pending.notes,x=>x.time],['goals',pending.goals,x=>x.time],['favorites',pending.favorites,x=>x]]){

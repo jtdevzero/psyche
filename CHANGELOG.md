@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.96 – Adaptív programkezelés a 7, 14 és 30 napos útvonalaknál (2026-12-18)
+
+- **Szüneteltetés és folytatás:** szünet alatt nem számít le elmaradt napot; folytatáskor onnan megy tovább. Kész útvonal nem szüneteltethető.
+- **Törlés:** egy útvonal végleges törlése kifejezett megerősítéssel, csak az adott útvonalat érinti.
+- **Export:** egy útvonal önálló JSON-fájlként, hálózati forgalom nélkül; a meglévő import visszaolvassa.
+- **Napi beállítás:** napi cél, gyakorlat (lépéscímből vagy saját), időkeret percben és opcionális reflexió; minden mező üresen hagyható.
+- **Mentésformátum:** a `route-…` kulcs és a `values` hossza változatlan; a bejegyzés egy új, **opcionális** `meta` mezőt kap. A régi mentések változatlanul érvényesek. **Régebbi alkalmazásverzió** az új exportot betölti, de a `meta` mezőt eldobja (szünet és napi beállítás elvész, az útvonal és a jelölések megmaradnak).
+- A lépésszövegek nem módosultak; a kezelőfelület szövegei szakmai átnézésre várnak.
+
 ## 10.95 – Eltérő irányú jelzések, ajánlások egy helyen (2026-12-18)
 
 - **Mintázatok: „Eltérő irányú jelzések”.** Ha két mérés ugyanarra a témára eltérően jelez (az egyik átlépi a szabály küszöbét, a másik nem), a nézet megmutatja mindkét mért értéket tartománnyal és dátummal. A küszöbök a meglévő mintaszabályokéi, **új küszöb nincs**. Négy szabály: kötődési szorongás (ECR-R / Mélytérkép), kötődési elkerülés, jóllét és stressz (WHO-5 / PSS-10), magány és jóllét (UCLA-3 / WHO-5). A szöveg kimondja: nem hiba, nem ellentmondás a személyben, nem diagnózis és nem ok. Egy mérésből nincs jelzés. **A szabálylista és a szövegek szakmai átnézésre várnak.**
