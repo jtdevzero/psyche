@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.91 – Import: célok, döntési kényszer, kihagyott program (2026-12-18)
+
+- **J4**: a célok változáslistája a célok időpontja alapján számol (a `id` a kérdőívet jelöli, nem a rekordot), így azonos kérdőívhez tartozó külön célok nem esnek egybe.
+- **J5**: az automatikus nyertes csak javaslat. Minden vitás tételről kifejezett döntés kell, addig a „Betöltés” nem ír semmit; a tömeges döntés külön „a javasolt” lehetőséggel is elérhető.
+- **J6 első lépés**: a régi, utótag nélküli kulcson kihagyott, azonos kezdőnapú, eltérő hosszú program az előnézetben megnevezve jelenik meg (hossz, kész napok). Az új, utótagos kulcsoknál (10.90) ez nem fordul elő.
+- Nem módosult: mentésformátum, pontozás.
+
 ## 10.90 – Visszakövethető mintázat, 7 és 30 napos útvonal (2026-12-18)
 
 - **Mintázatok „Mi alapján?”**: a jelzés mellett megjelenik a mért érték, a tartomány és a dátum; a szöveg kimondja, hogy a küszöb átlépését jelzi, nem diagnózist és nem okot.
