@@ -1091,11 +1091,15 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 
 /* 10.88 · gyors / részletes olvasat */
 .readmode{display:flex;gap:6px;margin:10px 0 4px;flex-wrap:wrap}.readmode button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:inherit;font:inherit;font-weight:600;cursor:pointer}.readmode button[aria-pressed=true]{background:var(--accentRead,#12685f);color:#fff;border-color:transparent}.dark .readmode button[aria-pressed=true]{color:#0e292c;background:#97e5d5}
-.detail-only{display:contents}.resultbody[data-mode=quick] .detail-only{display:none}
-@media print{.readmode{display:none}.resultbody[data-mode=quick] .detail-only{display:contents}}
+.detail-only,.quick-only{display:contents}.resultbody[data-mode=quick] .detail-only,.resultbody[data-mode=brief] :is(.detail-only,.quick-only){display:none}
+@media print{.readmode{display:none}.resultbody[data-mode] :is(.detail-only,.quick-only){display:contents}}
 /* 10.92 · import-előnézet: összegzés, csak a nem nulla csoportok; a teljes felülírás külön szakasz */
 .importhead{font-weight:600;margin:.4rem 0}
 .importgroups{margin:.2rem 0 .6rem;padding-left:1.2rem}
 #fullRestore{margin-top:1.2rem;padding:.6rem .8rem;border:1px dashed var(--line,#8a8aa0);border-radius:10px}
 #fullRestore>summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 #fullRestore .danger{background:#8a1f2b;color:#fff;min-height:44px}
+/* 10.93 · kezdőlap: a bevezető kártya teljes szélességű, a másodlagos helyek összecsukva (a verziószám csak a láblécben) */
+#introSlot.intro40{max-width:none;margin:16px 0}
+.homeMore{margin:1rem 0}
+.homeMore>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--jade6,#176558)}
