@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.95 – Eltérő irányú jelzések, ajánlások egy helyen (2026-12-18)
+
+- **Mintázatok: „Eltérő irányú jelzések”.** Ha két mérés ugyanarra a témára eltérően jelez (az egyik átlépi a szabály küszöbét, a másik nem), a nézet megmutatja mindkét mért értéket tartománnyal és dátummal. A küszöbök a meglévő mintaszabályokéi, **új küszöb nincs**. Négy szabály: kötődési szorongás (ECR-R / Mélytérkép), kötődési elkerülés, jóllét és stressz (WHO-5 / PSS-10), magány és jóllét (UCLA-3 / WHO-5). A szöveg kimondja: nem hiba, nem ellentmondás a személyben, nem diagnózis és nem ok. Egy mérésből nincs jelzés. **A szabálylista és a szövegek szakmai átnézésre várnak.**
+- **Navigáció:** az ajánlások (`#center`) egyetlen névvel és helyen szerepelnek („Mi fér bele ma?” a kezdőlapon); a Továbbiak oldal nem listázza másodszor „Ajánlások” néven. Az útvonal változatlanul működik.
+- Új tesztek: `tension-test`, `browser-tension-test`; bővített `browser-home-test`. Nem módosult: mentésformátum, pontozás.
+
 ## 10.94 – Portré dátummal, a háló szöveges változata (2026-12-18)
 
 - **Portré:** a kitöltött kérdőívek jelölése mellett a legutóbbi mérés dátuma látszik; kimondott szabály: egy mérésből nem számolunk változást, ahhoz legalább két mérés kell ugyanazzal a kérdőívvel.
