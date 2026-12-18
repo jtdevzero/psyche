@@ -222,6 +222,14 @@ function adapt50(r){
  const primary=['U','Q','O','R'].filter(k=>r.d[k]).sort((a,b)=>r.d[b][1]-r.d[a][1])[0]
  return {...r,x:{primary}}
 }
+export function trace50(s,history,esc){
+ const row=history.find(x=>x.id===s.test)
+ if(!row)return ''
+ const num=n=>typeof n==='number'?n.toLocaleString('hu-HU',{maximumFractionDigits:2}):'–'
+ const when=new Date(row.time).toLocaleDateString('hu-HU')
+ const vals=[...new Set((s.used||[]).map(([,k])=>k))].map(k=>k==='*'?'összes skála átlaga':(row.d?.[k]?esc(row.d[k][0])+': '+num(row.d[k][1])+' ('+num(row.d[k][2])+'–'+num(row.d[k][3])+')':null)).filter(Boolean)
+ return 'Mért érték · '+(vals.length?vals.join('; ')+' · ':'')+esc(when)
+}
 export function patterns50(history){
  const store={}
  for(const r of history)if(!Object.hasOwn(store,r.id))store[r.id]=[adapt50(r)]
@@ -274,8 +282,8 @@ export function studio50({view,id,main,state,save,esc,C,notice,route}){
   const rest=all.filter(r=>!fired.some(f=>f.r===r))
   open('Visszatérő mintázatok','A legutóbbi mentett eredményekből dolgozunk. Egy teszt mintánként egyszer számít. A jelzések önreflexióra szolgálnak, nem diagnózisok.',
    '<div class="summary50"><b>'+fired.length+' jelzett minta</b> · '+locked.length+' még nem értékelhető · '+(25-locked.length-fired.length)+' nem érte el a küszöböt</div>'+
-   (fired.length?'<h2>Kapcsolódó mérések</h2><p>A vonalak a jelzést adó kérdőíveket kötik össze a mintával. Kattints a mérésre az eredményhez.</p>'+fired.map(({r,hits})=>'<div class="branch6"><b>'+esc(r.title)+'</b><div>'+[...new Set(hits.map(s=>s.test))].map(k=>link('result/'+state.history.find(x=>x.id===k).time,C[k].n)).join('')+'</div></div>').join(''):'')+
-   fired.map(({r,hits,nT})=>'<article class="scene43"><small>'+nT+' különböző kérdőív</small><h2>'+esc(r.title)+'</h2><p>'+esc(r.text)+'</p>'+fold('Mi alapján?',hits.map(s=>'<p>'+esc(s.label)+' '+link('result/'+state.history.find(x=>x.id===s.test).time,'Eredmény')+'</p>').join(''))+'<h3>Következő lépés</h3><p>'+esc(r.action)+'</p>'+note(r.q,r.title)+link('focus/'+r.id,'Fókuszba teszem')+'</article>').join('')+
+   (fired.length?'<h2>Kapcsolódó mérések</h2><p>A vonalak a jelzést adó kérdőíveket kötik össze a mintával. Kattints a mérésre az eredményhez. A kapcsolat tematikus: azt jelzi, hogy a kérdőívek ugyanarra a mintára utalnak, nem bizonyított statisztikai összefüggést.</p>'+fired.map(({r,hits})=>'<div class="branch6"><b>'+esc(r.title)+'</b><div>'+[...new Set(hits.map(s=>s.test))].map(k=>link('result/'+state.history.find(x=>x.id===k).time,C[k].n)).join('')+'</div></div>').join(''):'')+
+   fired.map(({r,hits,nT})=>'<article class="scene43"><small>'+nT+' különböző kérdőív</small><h2>'+esc(r.title)+'</h2><p>'+esc(r.text)+'</p>'+fold('Mi alapján?','<p>Minden sor egy mentett mérésedből jön: a szabály küszöbe, a mért érték és a mérés dátuma. A jelzés a küszöb átlépését mutatja, nem diagnózist és nem okot.</p>'+hits.map(s=>'<p>'+esc(s.label)+'<br><small>'+trace50(s,state.history,esc)+'</small> '+link('result/'+state.history.find(x=>x.id===s.test).time,'Eredmény')+'</p>').join(''))+'<h3>Következő lépés</h3><p>'+esc(r.action)+'</p>'+note(r.q,r.title)+link('focus/'+r.id,'Fókuszba teszem')+'</article>').join('')+
    '<h2>További minták</h2>'+rest.map(r=>fold(r.title+' · '+(locked.includes(r)?'hiányzó mérések':'küszöb alatt'),'<p>Legalább '+r.min+' különböző teszt jelzése szükséges.</p>'+testsFor(r.sig.map(s=>s.test)))).join(''))
  }
  if(view==='books'){
