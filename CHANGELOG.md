@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.88 – Gyors és részletes olvasat az eredményoldalon (2026-12-18)
+
+- **Új:** az eredményoldalon „Gyors olvasat” / „Részletes olvasat” kapcsoló. A gyors nézet a veszélyjelzést (a kapcsoló fölött, nem rejthető el), az összegzést, a kiemeléseket, a magas YSQ-sémákat és a skálakártyákat mutatja; a részletes (alapértelmezett, a korábbi viselkedés) mindent: változástábla, skálatérkép, idősor, kézikönyv, forrás, kapcsolódó témák, napló-ötletek. A választás helyben megmarad (`psyche-read`, nem része a mentésnek), billentyűvel és ≥ 44 px-es célponttal elérhető, nyomtatásban minden látszik.
+- Nincs új szakmai szöveg: csak a meglévő szakaszok csoportosítása. Az en/de felirat gépi fordítás, nem lektorált.
+- **Teszt:** új `tests/browser-readmode-test.mjs` (CI-ben). YSQ-eredmény gyors nézetben 8362 → 6002 px magas (fiktív minta, 390 px).
+- Nem módosult: mentésformátum, pontozás, tartalom.
+
 ## 10.87 – Ellenőrzetlen területek lezárása: 200 %-os betűméret, lassú hálózat, sötét képpárok (2026-12-17)
 
 - **Hiba javítva (sötét képpár átnézésekor találtam):** a Részpontok panelben a kártya felirata, címe és értéke összetapadt, mert a `.quiztools` szabály `list-item`-re állította a kártya fejlécét. Javítva (`#liveScores .readCard>summary`), a képpárok frissítve.
