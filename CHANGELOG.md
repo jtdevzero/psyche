@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.93 – Kezdőlap rendezése, háromszintű eredményolvasat (2026-12-18)
+
+- **Kezdőlap:** a verziószám csak a láblécben látszik; a bevezető kártya a hero szélességében van; a kilenc másodlagos hivatkozás a „További helyek” összecsukható szakaszba került (elérhető maradt).
+- **Eredményolvasat három szinten:** Röviden (cím, vezérmondat, áttekintő sor) · Gyors olvasat · Részletes olvasat. Az alapértelmezés a részletes, a nyomtatás mindent mutat.
+- A krízisblokk mindhárom szinten látszik és nem rejthető el (új teszt: `browser-readmode-crisis-test`, szintetikus PHQ-9 22 pont).
+- Új teszt: `browser-home-test`. Nem módosult: mentésformátum, pontozás.
+
 ## 10.92 – Egyszerűbb importfelület (2026-12-18)
 
 - Az előnézet egy összegző mondattal kezdődik („N válaszról kell döntened” vagy „Hozzáadáskor … Semmi nem törlődik.”); csak a nem nulla csoportok jelennek meg.
