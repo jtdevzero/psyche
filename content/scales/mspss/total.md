@@ -16,6 +16,14 @@ updated: 2026-12-16
 
 [modell] Az MSPSS tizenkét állítása azt tapogatja le, hogy bajban mekkora segítségre számítasz a környezetedtől. Három csoportba rendeződnek: jelentős másik, család, barátok. Hétfokozatú skálán felelsz, és a tizenkét válasz átlaga adja az összeredményt. Magasabb szám több észlelt támogatást jelent, de a három forrás külön is megér egy pillantást.
 
+~~~ábra wheel
+cím: A három támogatási forrás
+leírás: Szerkezeti ábra: az összátlag a tizenkét állítás átlaga, a három forrás külön alskálaként is megnézhető, mert az összátlag elfedheti, hogy az egyik erős, a másik gyenge.
+szelet: Jelentős másik | külön alskála (mspss.SO)
+szelet: Család | külön alskála (mspss.FA)
+szelet: Barátok | külön alskála (mspss.FR)
+~~~
+
 [kérdés] Ha a három forrásból csak egy lenne, melyik hiányozna a legjobban?
 
 ## Mit mér a skála, és mit nem {d}

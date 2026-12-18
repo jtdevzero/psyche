@@ -6,7 +6,7 @@
   "shared10": 264,
   "sourcesVerified": 264,
   "help": 264,
-  "figure": 252,
+  "figure": 255,
   "enDe": 264
  },
  "status": {
@@ -42,11 +42,6 @@
    "why": "Krízis-közeli DES-II alskála: ábra nincs."
   },
   {
-   "slug": "nsss.PA",
-   "verdict": "pótlandó (jelölt)",
-   "why": "A partner- és aktivitásfókusz viszonya (két tengely) szemléltethető lenne. Még nem készült el."
-  },
-  {
    "slug": "phq9.total",
    "verdict": "szándékosan nincs",
    "why": "Önsértésre utaló tétel miatt krízisblokkos eredmény: ábra nincs."
@@ -70,16 +65,6 @@
    "slug": "audit.H",
    "verdict": "szándékosan nincs",
    "why": "AUDIT alskála, krízis-közeli: ábra nincs."
-  },
-  {
-   "slug": "ysq.fa",
-   "verdict": "pótlandó (jelölt)",
-   "why": "A séma körforgása (kiváltó helyzet – gondolat – megküzdés – következmény) ábrával jobban követhető lenne, mint a többi YSQ-fejezetben. Még nem készült el."
-  },
-  {
-   "slug": "mspss.total",
-   "verdict": "pótlandó (jelölt)",
-   "why": "A három támogatási forrás (család, barátok, jelentős másik) ábrája segítené az értelmezést. Még nem készült el."
   }
  ],
  "rows": [
@@ -1065,7 +1050,7 @@
    "sharedPct": 7.4,
    "sources": 4,
    "sourcesVerified": 4,
-   "figures": 0,
+   "figures": 1,
    "bandLabelled": null,
    "cases": 4,
    "exercises": 4,
@@ -1075,12 +1060,12 @@
     "shared10": true,
     "sourcesVerified": true,
     "help": true,
-    "figure": false,
+    "figure": true,
     "enDe": true
    },
    "humanHu": "szakpszichológus (a tulajdonos közlése)",
    "humanEnDe": "nincs (gépi fordítás, anyanyelvi átnézés nem történt)",
-   "figureNote": "pótlandó (jelölt): A partner- és aktivitásfókusz viszonya (két tengely) szemléltethető lenne. Még nem készült el."
+   "figureNote": null
   },
   {
    "slug": "saq.SC",
@@ -6465,7 +6450,7 @@
    "sharedPct": 8.9,
    "sources": 5,
    "sourcesVerified": 5,
-   "figures": 0,
+   "figures": 1,
    "bandLabelled": null,
    "cases": 3,
    "exercises": 4,
@@ -6475,12 +6460,12 @@
     "shared10": true,
     "sourcesVerified": true,
     "help": true,
-    "figure": false,
+    "figure": true,
     "enDe": true
    },
    "humanHu": "szakpszichológus (a tulajdonos közlése)",
    "humanEnDe": "nincs (gépi fordítás, anyanyelvi átnézés nem történt)",
-   "figureNote": "pótlandó (jelölt): A séma körforgása (kiváltó helyzet – gondolat – megküzdés – következmény) ábrával jobban követhető lenne, mint a többi YSQ-fejezetben. Még nem készült el."
+   "figureNote": null
   },
   {
    "slug": "ysq.di",
@@ -6816,7 +6801,7 @@
    "sharedPct": 9.8,
    "sources": 8,
    "sourcesVerified": 8,
-   "figures": 0,
+   "figures": 1,
    "bandLabelled": null,
    "cases": 3,
    "exercises": 4,
@@ -6826,12 +6811,12 @@
     "shared10": true,
     "sourcesVerified": true,
     "help": true,
-    "figure": false,
+    "figure": true,
     "enDe": true
    },
    "humanHu": "szakpszichológus (a tulajdonos közlése)",
    "humanEnDe": "nincs (gépi fordítás, anyanyelvi átnézés nem történt)",
-   "figureNote": "pótlandó (jelölt): A három támogatási forrás (család, barátok, jelentős másik) ábrája segítené az értelmezést. Még nem készült el."
+   "figureNote": null
   },
   {
    "slug": "mspss.SO",

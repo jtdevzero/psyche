@@ -35,8 +35,8 @@
   "totalWords": 585588,
   "uniqueWords": 546730,
   "sectionsFull": 264,
-  "withFigures": 252,
-  "figuresTotal": 294,
+  "withFigures": 255,
+  "figuresTotal": 297,
   "bandsUnlabelled": 0,
   "noHelp": 0,
   "partlyTranslated": 0,
@@ -2602,8 +2602,10 @@
     "of": 15
    },
    "figures": {
-    "n": 0,
-    "types": []
+    "n": 1,
+    "types": [
+     "matrix"
+    ]
    },
    "bandLabelled": null,
    "helpSection": true,
@@ -2635,7 +2637,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "sourceKeys": [
     "stulhofer2010",
     "mallory2022",
@@ -16400,8 +16402,10 @@
     "of": 15
    },
    "figures": {
-    "n": 0,
-    "types": []
+    "n": 1,
+    "types": [
+     "cycle"
+    ]
    },
    "bandLabelled": null,
    "helpSection": true,
@@ -16433,7 +16437,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -17282,8 +17286,10 @@
     "of": 15
    },
    "figures": {
-    "n": 0,
-    "types": []
+    "n": 1,
+    "types": [
+     "wheel"
+    ]
    },
    "bandLabelled": null,
    "helpSection": true,
@@ -17312,7 +17318,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "sourceKeys": [
     "zimet1988",
     "zimet1990",

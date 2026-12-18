@@ -36,6 +36,17 @@ A tételek magyar megfogalmazása helyi munka, szó szerinti egyeztetés az ered
 
 [modell] Az elégedettség ebben a dimenzióban két forrásból áll össze: abból, amit a másik tesz vagy nem tesz, és abból, amit közösen csináltok. A két forrás összeolvad, de nem azonos: lehet, hogy a partnered kezdeményez és kreatív, mégis kevés a közös idő, vagy fordítva.
 
+~~~ábra matrix
+cím: A két forrás a partner- és aktivitásfókuszú elégedettségben
+leírás: Elméleti szemléltetés a fejezet modelljéből, nem mért kategória és nem határérték: a két forrás összeolvad, de nem azonos, ezért az egyik lehet erős a másik gyengesége mellett.
+x: Amit közösen csináltok
+y: Amit a másik tesz
+negyed: A másik sokat tesz, kevés a közös idő | a partnered kezdeményez és kreatív, mégis kevés a közös idő
+negyed: Mindkét forrás erős | a másik tesz, és közösen is sokat csináltok
+negyed: Mindkét forrás gyenge | a másik keveset tesz, és közös idő is kevés
+negyed: Sok a közös idő, a másik keveset tesz | a közös tevékenység megvan, a másik részéről kevés a kezdeményezés
+~~~
+
 [kutatás] Mallory (2022) metaanalízise 93 vizsgálatra és 38 499 emberre épül: a páron belüli szexuális beszélgetés pozitívan függött össze a kapcsolati elégedettséggel (r = 0,37), valamint a szexuálissal (r = 0,43). A beszélgetés minősége (r = 0,52) erősebben kapcsolódott a szexuális elégedettséghez, mint a beszélgetések gyakorisága (r = 0,31).
 
 [magyarázat] Ez nem az NSSS adatai, hanem a kapcsolati kommunikációról szóló összefoglaló, de értelmezhető: az elégedettség a partneri tételeknél nem csak azon múlik, mit csinál a másik, hanem azon is, mennyire beszéltek róla. A kutatás szerint azok, akik jobban beszélnek róla, átlagosan elégedettebbek; hogy nálad mi okoz mit, ebből nem tudhatjuk.

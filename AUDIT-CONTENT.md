@@ -18,7 +18,7 @@
 | Szint-minimumot teljesítő skála | 264 / 264 (100%) |
 | „Kész” státuszú fejezet | 264 |
 | Mind a 15 szakaszt tartalmazó fejezet | 264 |
-| Ábrát tartalmazó fejezet (ábra összesen) | 252 (294) |
+| Ábrát tartalmazó fejezet (ábra összesen) | 255 (297) |
 | Jelöletlen (helyi/nem publikált) sávábra | 0 |
 | Segítségkérő szakasz nélküli fejezet | 0 |
 | en vagy de fordítás nélküli fejezet | 0 |
@@ -77,7 +77,7 @@ Forrásjegyzék: 779 forrás, ebből ellenőrzött: 779. A forrásellenőrzés l
 | Nyitott-Direkt (`ssss.OD`) | SSSS | B | kész | szakpszichológus | 154 | 935 | 2001 | 11 | 1898 | 6.7 | 15/15 | 4 | 4 | 3 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Szexuális elégedettség (`nsss.total`) | NSSS | C | kész | szakpszichológus | 125 | 1076 | 2420 | 13 | 2228 | 8.5 | 15/15 | 4 | 4 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Ego-fókuszú (`nsss.EGO`) | NSSS | B | kész | szakpszichológus | 140 | 1155 | 1996 | 10 | 1890 | 7.4 | 15/15 | 3 | 4 | 4 | igen | 1 (bands) | igen | igen | igen | 2026-12-17 |
-| Partner- és aktivitásfókuszú (`nsss.PA`) | NSSS | B | kész | szakpszichológus | 130 | 1019 | 2024 | 11 | 1906 | 7.4 | 15/15 | 4 | 4 | 4 | igen | – | – | igen | igen | 2026-12-17 |
+| Partner- és aktivitásfókuszú (`nsss.PA`) | NSSS | B | kész | szakpszichológus | 130 | 1019 | 2024 | 11 | 1906 | 7.4 | 15/15 | 4 | 4 | 4 | igen | 1 (matrix) | – | igen | igen | 2026-12-18 |
 | Szexuális Tudatosság (`saq.SC`) | SAQ | B | kész | szakpszichológus | 142 | 1086 | 2512 | 13 | 2302 | 9.4 | 15/15 | 4 | 5 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Szexuális Monitorozás (`saq.SM`) | SAQ | B | kész | szakpszichológus | 131 | 1064 | 2165 | 11 | 2028 | 7.9 | 15/15 | 4 | 4 | 6 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Vonzerő-Tudatosság (`saq.SA`) | SAQ | B | kész | szakpszichológus | 121 | 893 | 1792 | 9 | 1660 | 8.8 | 15/15 | 3 | 4 | 5 | igen | 1 (bands) | igen | igen | igen | 2026-12-17 |
@@ -277,7 +277,7 @@ Forrásjegyzék: 779 forrás, ebből ellenőrzött: 779. A forrásellenőrzés l
 | Társas Izoláció (`ysq.si`) | YSQ-L | A | kész | szakpszichológus | 154 | 1182 | 3646 | 19 | 3429 | 6.9 | 15/15 | 3 | 4 | 12 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Fogyatékosság / Szégyen (`ysq.ds`) | YSQ-L | A | kész | szakpszichológus | 155 | 1192 | 3495 | 18 | 3261 | 7.7 | 15/15 | 3 | 4 | 9 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Társas Nemkívánatosság (`ysq.su`) | YSQ-L | A | kész | szakpszichológus | 167 | 1134 | 3531 | 18 | 3283 | 7.9 | 15/15 | 3 | 4 | 8 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
-| Teljesítmény Kudarc (`ysq.fa`) | YSQ-L | A | kész | szakpszichológus | 166 | 1051 | 3377 | 17 | 3097 | 8.9 | 15/15 | 3 | 4 | 5 | igen | – | – | igen | igen | 2026-12-17 |
+| Teljesítmény Kudarc (`ysq.fa`) | YSQ-L | A | kész | szakpszichológus | 166 | 1051 | 3377 | 17 | 3097 | 8.9 | 15/15 | 3 | 4 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-18 |
 | Funkcionális Függőség (`ysq.di`) | YSQ-L | A | kész | szakpszichológus | 155 | 1103 | 3619 | 19 | 3347 | 8.3 | 15/15 | 3 | 4 | 4 | igen | 1 (flow) | – | igen | igen | 2026-12-17 |
 | Sérülékenység (`ysq.vh`) | YSQ-L | A | kész | szakpszichológus | 150 | 1321 | 3687 | 19 | 3427 | 8.1 | 15/15 | 3 | 5 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Behálózottság (`ysq.em`) | YSQ-L | A | kész | szakpszichológus | 189 | 1161 | 3526 | 18 | 3273 | 8.2 | 15/15 | 3 | 4 | 5 | igen | 2 (bands, cycle) | igen | igen | igen | 2026-12-17 |
@@ -290,7 +290,7 @@ Forrásjegyzék: 779 forrás, ebből ellenőrzött: 779. A forrásellenőrzés l
 | Elismerés Keresése (`ysq.as`) | YSQ-L | A | kész | szakpszichológus | 161 | 1161 | 3422 | 18 | 3193 | 7.7 | 15/15 | 3 | 4 | 5 | igen | 1 (wheel) | – | igen | igen | 2026-12-17 |
 | Negativizmus (`ysq.np`) | YSQ-L | A | kész | szakpszichológus | 184 | 1274 | 3676 | 19 | 3437 | 7.7 | 15/15 | 4 | 4 | 4 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Büntető Készenlét (`ysq.pu`) | YSQ-L | A | kész | szakpszichológus | 175 | 1037 | 3587 | 18 | 3330 | 8.3 | 15/15 | 4 | 4 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
-| Észlelt társas támogatás (MSPSS) (`mspss.total`) | MSPSS | C | kész | szakpszichológus | 86 | 547 | 1115 | 6 | 1026 | 9.8 | 15/15 | 3 | 4 | 8 | igen | – | – | igen | igen | 2026-12-17 |
+| Észlelt társas támogatás (MSPSS) (`mspss.total`) | MSPSS | C | kész | szakpszichológus | 86 | 547 | 1115 | 6 | 1026 | 9.8 | 15/15 | 3 | 4 | 8 | igen | 1 (wheel) | – | igen | igen | 2026-12-18 |
 | Jelentős másik (`mspss.SO`) | MSPSS | B | kész | szakpszichológus | 132 | 725 | 1681 | 9 | 1542 | 9.3 | 15/15 | 3 | 4 | 8 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Család (`mspss.FA`) | MSPSS | B | kész | szakpszichológus | 143 | 746 | 1509 | 8 | 1399 | 9.3 | 15/15 | 3 | 4 | 9 | igen | 2 (cycle, template) | – | igen | igen | 2026-12-17 |
 | Barátok (`mspss.FR`) | MSPSS | B | kész | szakpszichológus | 140 | 736 | 1463 | 8 | 1399 | 6.5 | 15/15 | 3 | 4 | 8 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |

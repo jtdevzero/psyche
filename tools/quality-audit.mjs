@@ -15,9 +15,6 @@ export const NO_FIGURE={
  'audit.C':['szándékosan nincs','AUDIT alskála, krízis-közeli: ábra nincs.'],
  'audit.D':['szándékosan nincs','AUDIT alskála, krízis-közeli: ábra nincs.'],
  'audit.H':['szándékosan nincs','AUDIT alskála, krízis-közeli: ábra nincs.'],
- 'ysq.fa':['pótlandó (jelölt)','A séma körforgása (kiváltó helyzet – gondolat – megküzdés – következmény) ábrával jobban követhető lenne, mint a többi YSQ-fejezetben. Még nem készült el.'],
- 'nsss.PA':['pótlandó (jelölt)','A partner- és aktivitásfókusz viszonya (két tengely) szemléltethető lenne. Még nem készült el.'],
- 'mspss.total':['pótlandó (jelölt)','A három támogatási forrás (család, barátok, jelentős másik) ábrája segítené az értelmezést. Még nem készült el.']
 }
 export function build(content,sources){
  const ok=new Set(Object.entries(sources.sources||{}).filter(([,v])=>v.status==='ellenőrzött').map(([k])=>k))

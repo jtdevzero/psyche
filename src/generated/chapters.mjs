@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="eb9bb12d91a4"
+export const chapterVersion="f903665405a2"
 export const chapterIndex={
 "apo.A":{"title":"Felelősség vállalása (bocsánatkérési nyelv)","instrument":"apo","tier":"B","status":"kész","review":"szakpszichológus","updated":"2026-12-15"},
 "apo.F":{"title":"Bocsánat kérése (bocsánatkérési nyelv)","instrument":"apo","tier":"B","status":"kész","review":"szakpszichológus","updated":"2026-12-15"},

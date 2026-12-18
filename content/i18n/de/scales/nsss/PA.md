@@ -29,6 +29,17 @@ Die ungarische Formulierung der Aussagen ist lokale Arbeit, ein wörtlicher Abgl
 
 [modell] Die Zufriedenheit setzt sich in dieser Dimension aus zwei Quellen zusammen: aus dem, was der andere tut oder nicht tut, und aus dem, was ihr gemeinsam macht. Die beiden Quellen verschmelzen, sind aber nicht identisch: Dein Partner oder deine Partnerin kann die Initiative ergreifen und kreativ sein, und trotzdem gibt es wenig gemeinsame Zeit, oder umgekehrt.
 
+~~~ábra matrix
+cím: Die zwei Quellen der partner- und aktivitätsbezogenen Zufriedenheit
+leírás: Eine theoretische Veranschaulichung aus dem Modell des Kapitels, keine gemessene Kategorie und kein Grenzwert: Die zwei Quellen fließen zusammen, sind aber nicht identisch, darum kann eine stark sein, während die andere schwach ist.
+x: Was ihr gemeinsam tut
+y: Was die andere Person tut
+negyed: Die andere Person tut viel, wenig gemeinsame Zeit | dein Partner ergreift die Initiative und ist kreativ, doch die gemeinsame Zeit ist knapp
+negyed: Beide Quellen stark | die andere Person tut viel, und ihr tut auch viel gemeinsam
+negyed: Beide Quellen schwach | die andere Person tut wenig, und die gemeinsame Zeit ist ebenfalls knapp
+negyed: Viel gemeinsame Zeit, die andere Person tut wenig | das gemeinsame Tun ist da, von der anderen Seite kommt aber wenig Initiative
+~~~
+
 [kutatás] In Mallorys Zusammenfassung, die auf 93 Studien und knapp 38 500 Menschen beruht, ging sexuelle Kommunikation innerhalb von Paaren mäßig mit Zufriedenheit einher. Dabei hing die Qualität der Kommunikation (r = 0,52) deutlich stärker mit der sexuellen Zufriedenheit zusammen als die Zahl der Gespräche (r = 0,31).
 
 [magyarázat] Das sind keine Daten der NSSS, sondern eine Zusammenfassung zur Beziehungskommunikation, aber sie lässt sich deuten: Die Zufriedenheit bei den Partneraussagen hängt nicht nur davon ab, was der andere tut, sondern auch davon, wie viel ihr darüber sprecht. Eine durchschnittliche, kommunikative Beziehung ist oft zufriedener als eine gute, aber unausgesprochene.

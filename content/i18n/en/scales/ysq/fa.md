@@ -107,6 +107,15 @@ It switches on mainly where you are measured: at exams, job interviews, before d
 
 What the three styles have in common is that they take away the chance for new experience: someone who never tries doesn't find out what they are capable of. Someone who always over-prepares doesn't find out whether less would have been enough.
 
+~~~ábra cycle
+cím: The cycle of the failure schema
+leírás: One possible cycle, not a rule: the schema switches on where you are measured, and each of the three coping styles removes the chance of a new experience.
+lépés: You are measured | exam, interview, deadline, comparison
+lépés: The schema switches on | the feeling of failure appears
+lépés: Coping | surrender, avoidance or overcompensation
+lépés: No new experience | it stays unclear what you are capable of
+~~~
+
 ## Areas of life
 
 **Partnership.** The failure schema can show up in a relationship too: you feel you are not good enough as a partner, parent or earner. Many take on more than necessary to prove themselves, or avoid shared plans because they fear failure.

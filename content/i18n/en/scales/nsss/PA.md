@@ -29,6 +29,17 @@ The Hungarian wording of the items is local work, no word-for-word reconciliatio
 
 [modell] In this dimension satisfaction is made up of two sources: of what the other person does or doesn't do, and of what you do together. The two sources merge, but are not identical: your partner may take the initiative and be creative, and yet there is little time together, or the other way around.
 
+~~~ábra matrix
+cím: The two sources of partner- and activity-focused satisfaction
+leírás: A theoretical illustration from the chapter's model, not a measured category and not a cut-off: the two sources merge but are not identical, so one can be strong while the other is weak.
+x: What you do together
+y: What the other person does
+negyed: The other does a lot, little shared time | your partner initiates and is creative, yet there is little shared time
+negyed: Both sources strong | the other does a lot, and you also do a lot together
+negyed: Both sources weak | the other does little, and shared time is also scarce
+negyed: Much shared time, the other does little | the shared activity is there, but there is little initiative from the other side
+~~~
+
 [kutatás] In Mallory's summary, built on 93 studies and close to 38,500 people, sexual communication within couples was moderately associated with satisfaction. Within this, the quality of communication (r = 0.52) was much more strongly linked to sexual satisfaction than the number of conversations (r = 0.31).
 
 [magyarázat] This is not data from the NSSS, but a summary on relationship communication; still, it can be interpreted: for the partner items, satisfaction depends not only on what the other does, but also on how much you talk about it. An average, communicative relationship is often more satisfied than a good but unspoken one.

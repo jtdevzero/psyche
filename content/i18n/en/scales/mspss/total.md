@@ -9,6 +9,14 @@ title: Perceived social support (MSPSS total mean)
 
 [modell] The twelve MSPSS statements probe how much help you expect from the people around you when you are in trouble. They fall into three groups: a significant other, family and friends. You answer on a seven-point scale, and the mean of the twelve answers gives the total result. A higher number means more perceived support, but the three sources deserve a separate look too.
 
+~~~ábra wheel
+cím: The three sources of support
+leírás: A structural illustration: the overall mean is the average of the twelve statements, and the three sources can also be viewed as separate subscales, because the overall mean can hide that one is strong and another weak.
+szelet: Significant other | separate subscale (mspss.SO)
+szelet: Family | separate subscale (mspss.FA)
+szelet: Friends | separate subscale (mspss.FR)
+~~~
+
 [kérdés] If you could keep only one of the three sources, which one would you miss most?
 
 ## What the scale measures, and what it does not {d}
