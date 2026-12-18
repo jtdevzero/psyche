@@ -28,9 +28,11 @@ node tests/browser-axe-test.mjs     # axe-core (CI-ben: npm install --no-save ax
 node tests/browser-zoom-de-test.mjs  # 200 %-os betűméret (de/en/hu), kérdésmodul első betöltése lassú hálózaton
 node tests/browser-readmode-test.mjs  # röviden / gyors / részletes olvasat az eredményoldalon
 node tests/browser-home-test.mjs        # kezdőlap: verziószám, összecsukott másodlagos helyek
+node tests/browser-visual-unity-test.mjs  # vizuális egység: egységes kártyasugár/-árnyék, 44 px-es nagyítógombok, nincs túlcsordulás
 node tests/browser-readmode-crisis-test.mjs  # krízisblokk mindhárom olvasati szinten
 node tests/browser-trace-test.mjs     # visszakövethető mintázat (mért érték, dátum) és a tematikus kapcsolat jelzése
 node tests/browser-portrait-test.mjs   # portré: mérés dátuma, törlés frissíti; háló szöveges változata
+node tests/browser-import-abort-test.mjs  # megszakított / be nem fejezett import semmit nem ír a profilba (6 eset)
 node tests/browser-tension-test.mjs  # eltérő irányú jelzések a Mintázatok nézeten (tests/tension-test.mjs: a szabályok)
 node tools/visual-pairs.mjs     # képpár-regresszió (kézi átnézésre; --update új referenciához, a képeket ember nézze át)
 node tools/check-live.mjs --browser # éles oldal ellenőrzése merge után (CI: live-check.yml)

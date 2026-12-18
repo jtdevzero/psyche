@@ -14,23 +14,23 @@ updated: 2026-12-14
 
 [példa] Megkaptad az eredményt: jó lett, sőt, a csoport egyik legjobbja. Egy percig örülsz, aztán jön a gondolat: biztos könnyű volt a feladat, vagy csak szerencséd volt. Közben már a következő megmérettetésre gondolsz, ahol minden ki fog derülni. A siker nem pihenést hozott, hanem a következő vizsga lehetőségét.
 
-[modell] A teljesítmény kudarc sémája azt a tartós meggyőződést írja le, hogy a képességeim elmaradnak másokétól, ezért előbb-utóbb kudarcot vallok, vagy hogy már most is kudarcot vallok, akár a tanulásban, a munkában, a sportban vagy a hétköznapi feladatokban. Nem arról van szó, hogy valaki valóban gyengébben teljesít: a séma a hozzáértés megítélését színezi át.
+[modell] A teljesítmény kudarc sémája azt a tartós meggyőződést írja le, hogy a képességeim elmaradnak másokétól, ezért előbb-utóbb kudarcot vallok, vagy hogy már most is kudarcot vallok, akár a tanulásban, a munkában, a sportban vagy a hétköznapi feladatokban. A séma nem feltétlenül jelent valóban gyengébb teljesítményt: a hozzáértés megítélését színezi át.
 
 A szám a saját megítélésedet mutatja: a valódi eredményességedről keveset árul el, és arról sem, hogy a környezeted elvárásai észszerűek-e.
 
-[magyarázat] A séma sokszor éppen a legjobban teljesítőket is utoléri: a kimagasló eredmény mellett az a gyanú maradhat meg, hogy a következő alkalommal kiderül az igazság. Ezért a kudarcérzés nem mindig a gyenge teljesítmény következménye.
+[magyarázat] Előfordul, hogy a séma a legjobban teljesítőket is utoléri: a kimagasló eredmény mellett az a gyanú maradhat meg, hogy a következő alkalommal kiderül az igazság. Ezért a kudarcérzés nem mindig a gyenge teljesítmény következménye.
 
 [kérdés] Mikor éreztél utoljára valódi elégedettséget egy eredményed után, és mi történt utána?
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív azt kérdezi, hogy tudásban, ügyességben és eredményben mennyivel látod magad mások mögött, és mennyire számítasz arra, hogy a következő próbálkozás is félresikerül. A válaszokat egytől hatig pontozod, és az átlag lesz az eredmény. A keretet Young sématerápiája adja. A magyar mondatok saját fordítások, az angol eredetivel egyenként nem vetettem össze őket. A felület kilenc tételt tartalmaz ehhez a sémához. Az átlag mellett kiegészítő mutató, hány tételre adtál 5-ös vagy 6-os választ, és ennek aránya a kilencből; ez nem határérték, csak azt mutatja, mennyire következetes a séma erős jelenléte. A szakirodalomban erre nincs publikált klinikai vágópont.
+A kérdőív azt kérdezi, hogy tudásban, ügyességben és eredményben mennyivel látod magad mások mögött, és mennyire számítasz arra, hogy a következő próbálkozás is félresikerül. A válaszokat egytől hatig pontozod, és az átlag lesz az eredmény. A keretet Young sématerápiája adja. A magyar mondatok saját fordítások, az angol eredetivel tételenként nem vetettük össze őket, a helyi fordítás nem validált. A felület kilenc tételt tartalmaz ehhez a sémához. Az átlag mellett kiegészítő mutató, hány tételre adtál 5-ös vagy 6-os választ, és ennek aránya a kilencből; ez nem határérték, csak azt mutatja, mennyire következetes a séma erős jelenléte. Publikált klinikai vágópontot nem használunk.
 
 Három dologra figyelj. Nem a tényleges teljesítményedet méri, hanem a róla alkotott meggyőződésedet, és a kettő közötti eltérés gyakran nagy: kiváló eredményekkel rendelkező emberek is magas pontszámot kaphatnak. Nem méri a motivációdat vagy az akaraterődet. És nem dönti el, hogy egy adott kudarcod mögött képességhiány, rossz körülmény vagy pusztán szerencsétlenség áll-e.
 
 ## Hogyan működik {d}
 
-A séma egyfajta belső könyvelőként viselkedik: a sikert a „szerencse” rovatba, a hibát a „bizonyíték” rovatba írja. Mivel a hiba ott marad, a siker pedig elillan, az egyenleg mindig negatív.
+A séma egyfajta belső könyvelőként viselkedik: a sikert a „szerencse” rovatba, a hibát a „bizonyíték” rovatba írja. Mivel a hiba ott marad, a siker pedig elillan, az egyenleg rendre negatív.
 
 [példa] A főnököd szerint a prezentációd jó volt, két ponton viszont pontosítani kell. Te csak a két pontot hallod. Este átírod az egészet, hajnalig dolgozol, és másnap kimerülten, de megnyugodva adod le. A főnök nem érti, miért kellett ennyit dolgoznod, és legközelebb nagyobb feladatot bíz rád. Te ebből azt veszed ki, hogy a félelmed jogos volt: csak az utolsó pillanatban mentettél meg valamit.
 
@@ -40,7 +40,7 @@ A séma egyfajta belső könyvelőként viselkedik: a sikert a „szerencse” r
 
 Két helyen lehet közbeavatkozni: ha az eredményről szóló belső ítéletet észreveszed, és ha a „még többet kell dolgoznom” reflex helyett előre kijelölt, kisebb lépést választasz.
 
-[modell] A kudarcsémát a figyelem szelektivitása is táplálhatja. Aki az eredményeit „szerencsének” könyveli el, a hibáit pedig „bizonyítéknak”, az idővel egyoldalú képet épít: a siker kivételnek, a kudarc szabálynak tűnik. Ez a belső könyvelés nem tudatos döntés, hanem begyakorolt értelmezési szokás, és éppen ezért lehet változtatni rajta: ha tudatosan két oszlopba írod az eredményeket és az okaikat, hamar látszik, mennyire nem egyenlő a mérleg.
+[modell] A kudarcsémát a figyelem szelektivitása is táplálhatja. Aki az eredményeit „szerencsének” könyveli el, a hibáit pedig „bizonyítéknak”, az idővel egyoldalú képet épít: a siker kivételnek, a kudarc szabálynak tűnik. Ez a belső könyvelés nem tudatos döntés, hanem begyakorolt értelmezési szokás, és éppen ezért lehet változtatni rajta: ha tudatosan két oszlopba írod az eredményeket és az okaikat, gyakran jól látszik, mennyire nem egyenlő a mérleg.
 
 ## Honnan alakulhat ki {d}
 
@@ -48,7 +48,7 @@ A múltadról a kérdőív semmit sem tud, ezért ami következik, csak hipotéz
 
 [modell] Az elmélet szerint olyan környezetből nőhet ki, ahol a gyereket gyakran mérték másokhoz, szigorúan pontozták, a hibáit kiemelték, a sikerét magától értetődőnek vették, vagy a szeretet a jegyeken múlt. Számíthat az is, ha a gyerek tanulási nehézséggel, figyelemzavarral vagy lassabb ütemmel birkózott, és ezt senki sem ismerte fel, így ő magát „butának” hitte. Egy korábbi, mások előtt átélt kudarc (felelés, vizsga, kiesés) szintén nyomot hagyhat.
 
-[kutatás] Pilkington és munkatársai metaanalízise (33 vizsgálat) kapcsolatot talált az ártalmas gyerekkori élmények és a korai maladaptív sémák között, általában; a Teljesítmény Kudarc sémára vonatkozó külön eredményt itt nem állítok. Mivel az adatok többnyire emlékekre épülnek és keresztmetszetiek, a teljesítményérzés eredetéről egyénre szabottan nem mondanak semmit.
+[kutatás] Pilkington és munkatársai metaanalízise (33 vizsgálat) kapcsolatot talált az ártalmas gyerekkori élmények és a korai maladaptív sémák között, általában; a Teljesítmény Kudarc sémára vonatkozó külön eredményt itt nem közlünk. Mivel az adatok többnyire emlékekre épülnek és keresztmetszetiek, a teljesítményérzés eredetéről egyénre szabottan nem mondanak semmit.
 
 [magyarázat] Ezek az utak össze is érhetnek. Egy tehetséges gyerek, akit mindig a testvéréhez hasonlítottak, megtanulhatta, hogy sosem elég jó. Egy másiknak, akinek a tanulás tényleg nehezebben ment, a felnőttek kritikája adhatta a végkövetkeztetést. Felnőttként egy elbocsátás, egy megbukott vizsga vagy egy kiégés is felélesztheti a mintát. És az is lehet, hogy a mostani környezet valóban túl magas vagy változó elvárásokat támaszt.
 
@@ -70,11 +70,11 @@ Hiányzik a hozzáértés élménye és a védett próbálkozás lehetősége: a
 
 ## Hogyan néz ki a kudarcfélelem a testben
 
-[magyarázat] A teljesítménytől való félelem sokaknál feszültségként, gyomorszorulásként, rossz alvásként jelenhet meg. Vizsga vagy leadás előtt egyesek rosszul lehetnek, mások halogatnak, és az utolsó percekben kapkodnak. Van, aki elkészülés után sem tud megnyugodni, és újra meg újra ellenőrzi a munkáját. A testi jelzés abban segíthet, hogy korán észrevedd: a félelem gyakran azt jelzi, hogy fontos neked, nem azt, hogy rosszul csinálod. A különbség sokat számít, mert az első leállít, a második mozgásba hozhat.
+[magyarázat] A teljesítménytől való félelem sokaknál feszültségként, gyomorszorulásként, rossz alvásként jelenhet meg. Vizsga vagy leadás előtt egyesek rosszul lehetnek, mások halogatnak, és az utolsó percekben kapkodnak. Van, aki elkészülés után sem tud megnyugodni, és újra meg újra ellenőrzi a munkáját. A testi jelzés abban segíthet, hogy korán észrevedd: a félelem azt is jelezheti, hogy fontos neked, nem csak azt, hogy rosszul csinálod. A különbség sokat számít: ha rossz jelnek érted, leállíthat, ha azt látod benne, hogy fontos neked, mozgásba hozhat.
 
 ## Siker és kudarc másképp mérve
 
-[modell] A kudarcérzés gyakran egyetlen mércére épül: az eredményre. Egy egyszerű gondolkodási keret szerint egy teljesítmény okait több helyen kereshetjük: a képességben, a ráfordított erőfeszítésben, a feladat nehézségében és a szerencsében (ez a tulajdonítás kutatásának ismert felosztása; itt nem hivatkozom külön forrásra). Ebből kettő rajtad kívül vagy csak részben rajtad múlik. A munka és a tudás befolyásolható, a körülmények (ki értékel, mennyi idő van, milyen az aznapi állapotod, mekkora a verseny) és a szerencse kevésbé. Ha egy kudarc után ezeket végiggondolod, a „hibás vagyok” helyett gyakran konkrét, javítható kérdés marad: több időre volt szükség, más felkészülési mód kellett, vagy egyszerűen nehéz volt a helyzet.
+[modell] A kudarcérzés gyakran egyetlen mércére épül: az eredményre. Egy egyszerű gondolkodási keret szerint egy teljesítmény okait több helyen kereshetjük: a képességben, a ráfordított erőfeszítésben, a feladat nehézségében és a szerencsében (ez a tulajdonítás kutatásának ismert felosztása; ehhez itt nincs külön forrás). Ebből kettő rajtad kívül vagy csak részben rajtad múlik. A munka és a tudás befolyásolható, a körülmények (ki értékel, mennyi idő van, milyen az aznapi állapotod, mekkora a verseny) és a szerencse kevésbé. Ha egy kudarc után ezeket végiggondolod, a „hibás vagyok” helyett gyakran konkrét, javítható kérdés marad: több időre volt szükség, más felkészülési mód kellett, vagy egyszerűen nehéz volt a helyzet.
 
 [magyarázat] Hasznos az „elég jó” mérce is. Nem arról van szó, hogy leszállítod az igényed, hanem hogy előre meghatározod, mi számít kielégítő eredménynek, és ennél megállsz. Aki mindig a lehető legjobbat követeli, sosem mondhatja, hogy kész van. Egy előre kitűzött, konkrét határ legalább lehetőséget ad a befejezésre és az elégedettségre.
 
@@ -82,9 +82,9 @@ Végül érdemes különválasztani az eredményt a tanulástól. Aki kezd valam
 
 ## A halogatás és a séma
 
-[modell] A halogatás sokaknál a kudarcfélelem egyik látható jele lehet (nem az egyetlen oka). Aki fél attól, hogy a munkája nem lesz elég jó, hajlamos az utolsó pillanatra hagyni, mert így a gyenge eredményt a kevés időre foghatja, nem a képességeire. Ez rövid távon védi az önképet, hosszú távon viszont megerősíti a sémát, mert a kapkodás tényleg rosszabb eredményhez vezet.
+[modell] A halogatás sokaknál a kudarcfélelem egyik látható jele lehet (nem az egyetlen oka). Aki fél attól, hogy a munkája nem lesz elég jó, hajlamos az utolsó pillanatra hagyni, mert így a gyenge eredményt a kevés időre foghatja, nem a képességeire. Ez rövid távon védi az önképet, hosszú távon viszont megerősíti a sémát, mert a kapkodás rosszabb eredményhez vezethet.
 
-A kiút nem az akaraterő fokozása, hanem a feladat felosztása és a kezdés megkönnyítése. Az első lépés legyen olyan kicsi, hogy a félelem alig reagáljon rá: megnyitni a dokumentumot, felírni három pontot, megnézni az első kérdést. A kezdés után a feszültség gyakran csökken, mert a feladat valósága kisebb, mint a róla alkotott kép. Érdemes megfigyelni és feljegyezni ezt a tapasztalatot is: az a gondolat, hogy „nem tudom elkezdeni”, legtöbbször gyorsabban elmúlik a munka közben, mint ahogy a halogatás idején gondolnád.
+A kiút nem az akaraterő fokozása, hanem a feladat felosztása és a kezdés megkönnyítése. Az első lépés legyen olyan kicsi, hogy a félelem alig reagáljon rá: megnyitni a dokumentumot, felírni három pontot, megnézni az első kérdést. A kezdés után a feszültség gyakran csökken, mert a feladat valósága kisebb, mint a róla alkotott kép. Érdemes megfigyelni és feljegyezni ezt a tapasztalatot is: az a gondolat, hogy „nem tudom elkezdeni”, gyakran gyorsabban elmúlik a munka közben, mint ahogy a halogatás idején gondolnád.
 
 ## Tipikus automatikus gondolatok
 
@@ -98,7 +98,7 @@ A kudarcfélelem tipikus belső mondatai; hallhatod őket, anélkül hogy igazat
 - „Nem vagyok elég okos ehhez.”
 - „Minek kezdjek bele, ha úgysem sikerül?”
 
-Az utolsó gondolat azért veszélyes, mert a halogatást indokolja, és a halogatás aztán tényleg rosszabb eredményhez vezet, ami a sémát igazolja.
+Az utolsó gondolat azért problémás, mert a halogatást indokolja, a halogatás pedig rosszabb eredményhez vezethet, ami a sémát látszólag igazolja.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -153,7 +153,7 @@ lépés: Elmarad az új tapasztalat | nem derül ki, mire vagy képes
 
 **Harmadszor írd le a visszajelzésből levonható két javító lépést.** A feladat így előrevisz, nem csak fáj.
 
-**Negyedszer jegyezd meg a pozitív visszajelzést is.** Ez ellensúlyozza a séma szelektív emlékezetét: ha a dicséretet nem rögzíted, a mérleg mindig a kritika felé billen.
+**Negyedszer jegyezd meg a pozitív visszajelzést is.** Ez ellensúlyozhatja a séma szelektív emlékezetét: ha a dicséretet nem rögzíted, a mérleg mindig a kritika felé billen.
 
 ## Megkülönböztetés
 
@@ -165,7 +165,7 @@ lépés: Elmarad az új tapasztalat | nem derül ki, mire vagy képes
 
 **Funkcionális függőség és Negativizmus.** A Funkcionális függőség (ysq.di) azt a meggyőződést írja le, hogy segítség nélkül nem boldogulnál; a Teljesítmény Kudarcnál az a középpont, hogy másoknál rosszabbul teljesítesz. A Negativizmus (ysq.np) a rossz kimenetekre figyelő, pesszimista látásmód általában, nem csak a teljesítményre.
 
-**Imposztor-érzés.** [magyarázat] Hétköznapi elnevezés arra az érzésre, hogy a sikered nem jogos, és ki fog derülni, hogy nem érdemled. Nem diagnózis, és nem külön séma; a Teljesítmény Kudarccal átfedhet, de ahhoz, hogy ezt megmondjam, forrásom itt nincs.
+**Imposztor-érzés.** [magyarázat] Hétköznapi elnevezés arra az érzésre, hogy a sikered nem jogos, és ki fog derülni, hogy nem érdemled. Nem diagnózis, és nem külön séma; a Teljesítmény Kudarccal átfedhet, de ennek megállapításához itt nincs forrás.
 
 **Tanulási nehézség vagy figyelemzavar.** Ha a nehézség tartós, és főleg tanuláskor jelentkezik (olvasás, számolás, figyelem), szakember vizsgálja ki. Ilyenkor a séma lehet másodlagos, és a támogatás nem kizárólag lelki.
 
@@ -223,19 +223,19 @@ Marcell eltűnődik. Végül elvállal egy kisebb, ideiglenes projektvezetést. 
 
 Mit érdemes megfigyelni? Marcell már rendelkezett a szükséges tapasztalattal, de nem vette észre, mert a séma kivette a képességei közül.
 
-[kérdés] Mit csinálsz már most, amit másoknak is hasznosnak találsz, de saját magad nem számolsz?
+[kérdés] Mit csinálsz már most, amit mások hasznosnak találnak, de te magad nem veszel számításba?
 
 ### Anna, 17 éves, gimnazista
 
-Anna tanulási nehézséggel küzd (olvasás), de ezt nem vallja be senkinek. A dolgozatokra hosszan készül, mégis sokszor gyengén sikerülnek. A tanárai szerint lusta, ő pedig kezd ebben hinni. A következő félévben jelentkezni akar egy kiválasztott tárgyra, de nem meri.
+Anna úgy érzi, nehezen olvas, de ezt nem vallja be senkinek. A dolgozatokra hosszan készül, mégis sokszor gyengén sikerülnek. A tanárai szerint lusta, ő pedig kezd ebben hinni. A következő félévben jelentkezni akar egy kiválasztott tárgyra, de nem meri.
 
-[példa] Annánál a séma és a valós nehézség összefonódik: a tanulási zavar valós, de a „buta vagyok” következtetés nem következik belőle. A teljesítményt rontja, hogy a megoldást a „még többet kell tanulnom” jelenti, nem a tanulási módszer vagy a támogatás.
+[példa] Annánál a séma és egy valós nehézség összefonódik: az olvasási nehézség valós élmény, de a „buta vagyok” következtetés nem következik belőle. A teljesítményt rontja, hogy a megoldást a „még többet kell tanulnom” jelenti számára, nem a tanulási módszer vagy a támogatás.
 
 Egy iskolapszichológus megkérdezi:
 
 > „Mikor olvasol könnyebben, és mikor nehezebben?”
-> „Ha hangosan olvasom, vagy ha meghallgatom. Gyorsan feledkezem a sorokról.”
-> „Ez arról is szól, hogyan dolgozza fel a szöveget az agyad, és az olvasás nehézségéről, nem arról, hogy buta vagy.”
+> „Ha hangosan olvasom, vagy ha meghallgatom. Könnyen elveszítem a sort.”
+> „Lehet, hogy az olvasásod nehézségéről van szó, és ezt érdemes kivizsgálni. Attól még nem vagy buta.”
 
 Anna megbeszéli a tanáraival a vizsgálatot, és pár hónap múlva megkapja az első támogatott módszert. A jegyei nem ugrásszerűen javulnak, de Anna először mondja azt: „nem lusta vagyok, máshogy kell tanulnom.”
 
@@ -243,7 +243,7 @@ Mit érdemes megfigyelni? A segítség keresése nem a kudarc beismerése volt, 
 
 [kérdés] Mi az, amiben valódi nehézséged van, és amiről nem kértél még segítséget?
 
-**Mit mutat a három történet együtt?** Flóra túldolgozza magát, Marcell visszalép, Anna elbújik a nehézsége mögött. Mindhármuknál volt valós alap, és a séma ebből az egész személyre szóló következtetést vonta le. A változást nem a nagy siker hozta, hanem egy kisebb, kontrollált próbálkozás vagy a nehézség pontos megnevezése.
+**Mit mutat a három történet együtt?** Flóra túldolgozza magát, Marcell visszalép, Anna elbújik a nehézsége mögött. Mindhármuknál volt valami valós kiindulópont (egy kisebb hiba, egy bizonytalanság, egy nehézség), és a séma ebből az egész személyre szóló következtetést vonta le. A változást nem a nagy siker hozta, hanem egy kisebb, kontrollált próbálkozás vagy a nehézség pontos megnevezése.
 
 ## Kommunikációs példák
 
@@ -281,7 +281,7 @@ Vegyél elő egy kis tétű feladatot. Előre határozd meg a ráfordítandó id
 
 Írd le egy kudarcélményedet két oszlopba: mi történt (tények), és mit mond ez rólad (ítélet). Keress egy másik magyarázatot is.
 
-*Vigyázz:* ha az ítéletek oszlopát túl nehéz kitölteni, tedd félre, és beszélj valakivel.
+*Biztonsági megjegyzés:* ha az ítéletek oszlopát túl nehéz kitölteni, tedd félre, és beszélj valakivel.
 
 ### 4. Levél a kudarc után
 
@@ -295,7 +295,7 @@ Vegyél elő egy kis tétű feladatot. Előre határozd meg a ráfordítandó id
 
 Az „elég jó” nem alacsony mérce, hanem előre kimondott mérce: megmondod, mi számít kielégítő eredménynek, és ott megállsz. Két példa: egy beadandónál az „elég jó”, ha a kért részek mind benne vannak, kétszer átolvastad, és a határidő előtt leadod, nem az, hogy minden mondatot háromszor átírtál. Egy munkahelyi prezentációnál az „elég jó”, ha a három fő üzenet érthető, nem az, hogy minden lehetséges kérdésre van kész válaszod. Gyakorold a 2. gyakorlattal: előre írd le a mércét, és utána hasonlítsd össze a valósággal, hogyan érezted magad.
 
-[kérdés] Ha holnapra döntened kellene arról, mi az a három dolog, amiben szeretnél fejlődni, és mi az a három, amiben már elég jó vagy, melyik lista lenne könnyebb? A különbség sokat elárul arról, hol vezeted a mérleget szigorúbban, és hová érdemes vinni a figyelmed.
+[kérdés] Ha holnapra döntened kellene arról, mi az a három dolog, amiben szeretnél fejlődni, és mi az a három, amiben már elég jó vagy, melyik lista lenne könnyebb? A különbség jelezhet valamit arról, hol vezeted a mérleget szigorúbban, és hová érdemes vinni a figyelmed.
 
 ## Szakirodalom és korlátok {d}
 

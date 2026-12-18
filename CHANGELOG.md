@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.97 – Vizuális egység, importpróba, tartalmi mintavétel (2026-12-18)
+
+- **Vizuális egység (mért):** a `.panel` kártya a többi kártyaszint tokenjeit kapta (sugár 22 → 20 px, azonos árnyék; Eredményeim, Napló, Idősor, Beállítások, Eredmény); a hálónézet nagyítógombjai 44 px szélesek. Új teszt: `browser-visual-unity-test` (19 nézet, 4 téma/szélesség kombináció). A kezdőlapon kívüli főnézeteken axe-core 0 hiba. **Nem javított, jelzett:** h1→h3 címsorugrások több nézeten, a kártyabeágyazás mélysége (szerkezeti átalakítás, szemrevételezett kiadásba való).
+- **Importpróba:** új `browser-import-abort-test` – megszakított vagy be nem fejezett import semmit nem ír a profilba (oldal elhagyása, döntés nélküli hozzáadás, fájl/jelszó cseréje, hibás jelszó és sérült fájl, elutasított teljes felülírás, próbavisszaállítás). Valódi hibát nem talált, kód nem változott; mutációs próbával igazolt, hogy a teszt a védelem kiiktatásakor elbukik.
+- **Tartalmi mintavétel** (YSQ ED, YSQ FA, MSPSS, WHO-5; csak a magyar szöveg, a szerkezet változatlan): hibás mondatok és ragok javítása; diagnózis-szerű és túlzó állítások puhítása (pl. a FA „Anna” esetében); az MSPSS alskálánként négy (nem három) tételének javítása; a WHO-5 önellentmondó magyar validálási közlésének javítása; hiányzó „helyi fordítás nem validált” jelzés pótlása. **Szakmai (pszichológus) lektorálást nem helyettesít**, az angol és német változat az új magyar szöveghez képest elavult (a fordítás a projekt végén készül újra).
+- **Jelzett, nem javított:** a `zimet1990`, `topp2015`, `nguyen2024`, `arican2023` forrásokhoz nincs tartalmi egyezés-igazolás a `sources.json`-ban; a `schema` és `papp2017mspss` forrás igazolása „nem ellenőrzött”; a WHO-5 Részletesen szintje 823 szó (a C-szint táblázat szerint 300–600).
+- Nem módosult: mentésformátum, pontozás.
+
 ## 10.96 – Adaptív programkezelés a 7, 14 és 30 napos útvonalaknál (2026-12-18)
 
 - **Szüneteltetés és folytatás:** szünet alatt nem számít le elmaradt napot; folytatáskor onnan megy tovább. Kész útvonal nem szüneteltethető.
