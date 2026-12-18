@@ -363,7 +363,7 @@ body.dark{--radar-grid:#6f878e;--jade6:#95ebd6;--mist6:#1c3c45;--gold6:#f6cd91;b
 body main :is(h1,h2,h3,button,summary,input,select,textarea){font-family:var(--type)}
 body main h2{letter-spacing:-.03em;line-height:1.18}
 body main h3{line-height:1.35}
-body main :is(.card,.pane,.readCard,.paper){box-shadow:var(--shadow6);border-radius:20px}
+body main :is(.card,.pane,.panel,.readCard,.paper){box-shadow:var(--shadow6);border-radius:20px}
 body main .readCard{margin-block:14px}
 body main .readCard summary{scroll-margin:100px}
 body main .welcome,.atlas6{background:radial-gradient(ellipse at 82% 45%,#255c65,transparent 58%),linear-gradient(115deg,#102037,#133e48);color:#f3fbfc;border:1px solid #7998a43b;border-radius:28px;overflow:hidden}
@@ -1103,3 +1103,5 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 #introSlot.intro40{max-width:none;margin:16px 0}
 .homeMore{margin:1rem 0}
 .homeMore>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--jade6,#176558)}
+/* 10.98 · vizuális egység: a nagyítás gombjai a 44 px-es célpontot is elérik */
+main .tools button:is(#minus7,#plus7){min-width:44px}

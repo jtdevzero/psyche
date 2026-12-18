@@ -90,6 +90,7 @@ jobs:
           node tests/browser-zoom-de-test.mjs
           node tests/browser-readmode-test.mjs
           node tests/browser-home-test.mjs
+          node tests/browser-visual-unity-test.mjs
           node tests/browser-tension-test.mjs
           node tests/browser-readmode-crisis-test.mjs
           node tests/browser-trace-test.mjs
