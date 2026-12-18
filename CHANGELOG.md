@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.94 – Portré dátummal, a háló szöveges változata (2026-12-18)
+
+- **Portré:** a kitöltött kérdőívek jelölése mellett a legutóbbi mérés dátuma látszik; kimondott szabály: egy mérésből nem számolunk változást, ahhoz legalább két mérés kell ugyanazzal a kérdőívvel.
+- **Kapcsolati háló:** az ábra szöveges változata listaként (`role=list`) is elérhető, a még nem mért kérdőívek „még nincs mérés” jelzéssel; a tematikus kapcsolat jelzése és az ok-okozati állítás hiánya tesztelt.
+- A mérés törlése után a portré frissül (tesztelt).
+- Új teszt: `browser-portrait-test`. Nem módosult: mentésformátum, pontozás.
+- Nem épült meg: ellentmondás-jelzés a térképen (jóváhagyott szabálylista kell hozzá).
+
 ## 10.93 – Kezdőlap rendezése, háromszintű eredményolvasat (2026-12-18)
 
 - **Kezdőlap:** a verziószám csak a láblécben látszik; a bevezető kártya a hero szélességében van; a kilenc másodlagos hivatkozás a „További helyek” összecsukható szakaszba került (elérhető maradt).
