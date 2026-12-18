@@ -776,7 +776,7 @@ function portrait(){
  const count=ids.filter(k=>latest(k)).length
  const hits=patterns50(state.history).fired
  main.innerHTML=`<div class="row"><h1>Profilom 360°</h1><a class="tag" href="#patterns">Mintázatok · ${hits.length} jelzés →</a></div>
- <a class="pill9" href="#insight9">Tesztek közös nézete ↗</a>${portrait6(clusters,latest,C,index,hits)}${nav7()}
+ <a class="pill9" href="#insight9">Tesztek közös nézete ↗</a>${portrait6(clusters,latest,C,index,hits,stamp)}${nav7()}
  <a class="btn" href="#profile">Skálák és célok →</a>
  <div class="tools"><a href="#card">Profilkártya</a><a href="#series">Idősorok</a><a href="#history">Eredményeim</a><a href="#compare">Összehasonlítás</a><a href="#reports">Riportok</a><button id="portraitPrint">PDF / nyomtatás</button></div>
  <p>${count} / ${ids.length} teszt · A sávok a kitöltöttséget mutatják. A témáknak nincs közös pontszámuk.</p>
