@@ -8,10 +8,10 @@
    "A": {
     "scales": 55,
     "meetMinimum": 55,
-    "avgDeep": 3634,
+    "avgDeep": 3635,
     "avgShort": 174,
     "avgDetailed": 1386,
-    "avgShared": 8.5
+    "avgShared": 8.4
    },
    "B": {
     "scales": 169,
@@ -32,8 +32,8 @@
   },
   "ready": 264,
   "sharedPctSite": 7.9,
-  "totalWords": 585588,
-  "uniqueWords": 546730,
+  "totalWords": 585606,
+  "uniqueWords": 546757,
   "sectionsFull": 264,
   "withFigures": 255,
   "figuresTotal": 297,
@@ -5640,10 +5640,10 @@
     "deep": 1930,
     "essay": 0,
     "total": 1930,
-    "unique": 1787,
+    "unique": 1792,
     "readMinutes": 10
    },
-   "sharedPct": 8.9,
+   "sharedPct": 8.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -12396,14 +12396,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 104,
-    "detailed": 821,
-    "deep": 1836,
+    "detailed": 823,
+    "deep": 1841,
     "essay": 0,
-    "total": 1836,
-    "unique": 1750,
+    "total": 1841,
+    "unique": 1749,
     "readMinutes": 10
    },
-   "sharedPct": 7.2,
+   "sharedPct": 7.5,
    "sections": {
     "found": 15,
     "of": 15
@@ -12441,7 +12441,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "sourceKeys": [
     "topp2015",
     "nguyen2024",
@@ -12678,10 +12678,10 @@
     "deep": 1987,
     "essay": 0,
     "total": 1987,
-    "unique": 1875,
+    "unique": 1869,
     "readMinutes": 10
    },
-   "sharedPct": 7.7,
+   "sharedPct": 8,
    "sections": {
     "found": 15,
     "of": 15
@@ -14920,10 +14920,10 @@
     "deep": 1768,
     "essay": 0,
     "total": 1768,
-    "unique": 1647,
+    "unique": 1652,
     "readMinutes": 9
    },
-   "sharedPct": 8.1,
+   "sharedPct": 7.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -15958,10 +15958,10 @@
    "words": {
     "short": 158,
     "detailed": 1217,
-    "deep": 3509,
+    "deep": 3513,
     "essay": 0,
-    "total": 3509,
-    "unique": 3287,
+    "total": 3513,
+    "unique": 3291,
     "readMinutes": 18
    },
    "sharedPct": 7.2,
@@ -16007,7 +16007,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -16034,7 +16034,7 @@
     "deep": 3380,
     "essay": 0,
     "total": 3380,
-    "unique": 3119,
+    "unique": 3120,
     "readMinutes": 17
    },
    "sharedPct": 8.5,
@@ -16388,15 +16388,15 @@
    "review": "szakpszichológus",
    "structure": "Markdown (content/scales)",
    "words": {
-    "short": 166,
-    "detailed": 1051,
-    "deep": 3377,
+    "short": 163,
+    "detailed": 1052,
+    "deep": 3388,
     "essay": 0,
-    "total": 3377,
-    "unique": 3097,
+    "total": 3388,
+    "unique": 3118,
     "readMinutes": 17
    },
-   "sharedPct": 8.9,
+   "sharedPct": 8.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -17274,10 +17274,10 @@
    "words": {
     "short": 86,
     "detailed": 547,
-    "deep": 1115,
+    "deep": 1113,
     "essay": 0,
-    "total": 1115,
-    "unique": 1026,
+    "total": 1113,
+    "unique": 1024,
     "readMinutes": 6
    },
    "sharedPct": 9.8,
