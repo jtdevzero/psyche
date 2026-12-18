@@ -3467,10 +3467,10 @@
    }
   },
   {
-   "sha": "a2688a1",
+   "sha": "a012361",
    "date": "2026-12-18",
    "version": "10.91",
-   "title": "wip 10.91: J4 célok változáslistája, J5 javaslat ≠ döntés, J6 kihagyott program megnevezése",
+   "title": "10.91: import J4/J5, kihagyott program megnevezése",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3522,10 +3522,10 @@
    }
   },
   {
-   "sha": "2f04882",
+   "sha": "a4a36bf",
    "date": "2026-12-18",
-   "version": "10.91",
-   "title": "10.91: import J4/J5, kihagyott program megnevezése",
+   "version": "10.92",
+   "title": "10.92: egyszerűbb importfelület",
    "scales": 264,
    "tiers": {
     "A": {
