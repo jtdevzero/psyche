@@ -28,6 +28,7 @@ node tests/browser-axe-test.mjs     # axe-core (CI-ben: npm install --no-save ax
 node tests/browser-zoom-de-test.mjs  # 200 %-os betűméret (de/en/hu), kérdésmodul első betöltése lassú hálózaton
 node tests/browser-readmode-test.mjs  # röviden / gyors / részletes olvasat az eredményoldalon
 node tests/browser-home-test.mjs        # kezdőlap: verziószám, összecsukott másodlagos helyek
+node tests/browser-visual-unity-test.mjs  # vizuális egység: egységes kártyasugár/-árnyék, 44 px-es nagyítógombok, nincs túlcsordulás
 node tests/browser-readmode-crisis-test.mjs  # krízisblokk mindhárom olvasati szinten
 node tests/browser-trace-test.mjs     # visszakövethető mintázat (mért érték, dátum) és a tematikus kapcsolat jelzése
 node tests/browser-portrait-test.mjs   # portré: mérés dátuma, törlés frissíti; háló szöveges változata
