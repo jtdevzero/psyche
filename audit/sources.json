@@ -1,10 +1,10 @@
 {
- "generatedOn": "2026-12-18",
+ "generatedOn": "2026-12-17",
  "networkRan": true,
  "total": 779,
- "verified": 777,
+ "verified": 779,
  "mismatched": 0,
- "notRun": 2,
+ "notRun": 0,
  "sources": {
   "origins81": {
    "label": "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
@@ -13681,8 +13681,15 @@
    "ref": "https://doi.org/10.1016/S0092-6566(02)00534-2",
    "kind": "doi",
    "storedYear": 2003,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: HTTP 429"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Individual differences in uses of humor and their relation to psychological well-being: Development of the Humor Styles Questionnaire",
+    "firstAuthor": "Martin",
+    "year": 2003
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
   },
   "schmitt2014": {
    "label": "Schmitt és mtsai · The consequences of perceived discrimination for psychological well-being: a meta-analytic review",
@@ -13866,8 +13873,15 @@
    "ref": "https://doi.org/10.1080/02678370500297720",
    "kind": "doi",
    "storedYear": 2005,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: HTTP 429"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Copenhagen Burnout Inventory: A new tool for the assessment of burnout",
+    "firstAuthor": "Kristensen",
+    "year": 2005
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
   },
   "martos2012": {
    "label": "Martos és Konkolÿ Thege · Those who search and those who find – Assessing the presence of and search for the meaning in life with the Hungarian version of the Meaning in Life Questionnaire",

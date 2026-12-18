@@ -7,7 +7,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 ## Összesítés
 
 - Fejezet: 264; státusz: kész 264, mintafejezet 0, vázlat 0, bevezető 0
-- 15 szakasz: 264/264 · szintminimum: 264/264 · közös szöveg < 10 %: 264/264 · minden forrás ellenőrzött: 261/264
+- 15 szakasz: 264/264 · szintminimum: 264/264 · közös szöveg < 10 %: 264/264 · minden forrás ellenőrzött: 264/264
 - Segítségkérő szakasz: 264/264 · ábra: 255/264 · en és de fordítás: 264/264
 - Magyar szöveg lektorálása (a tulajdonos közlése, nem csatolt dokumentum): szakpszichológus 264, belső 0, nincs 0
 - En/de anyanyelvi átnézés: 0/264 (gépi fordítás).
@@ -124,7 +124,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | via.beauty | B | kész | 1958 | 8.2 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | via.gratitude | B | kész | 1899 | 9 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | via.hope | B | kész | 1742 | 9.8 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| via.humor | B | kész | 1598 | 7.4 | 2/3 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| via.humor | B | kész | 1598 | 7.4 | 3/3 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | via.spirituality | B | kész | 1693 | 6.8 | 6/6 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | las.eros | B | kész | 2185 | 7.3 | 9/9 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | las.ludus | B | kész | 1928 | 9 | 8/8 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -218,8 +218,8 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | pss.total | C | kész | 1296 | 9.8 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pss.H | B | kész | 1698 | 8.7 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pss.E | B | kész | 1812 | 6.7 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| cbi.P | B | kész | 1987 | 8 | 9/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
-| cbi.W | B | kész | 1763 | 6.8 | 6/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| cbi.P | B | kész | 1987 | 8 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| cbi.W | B | kész | 1763 | 6.8 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | brs.total | B | kész | 2076 | 7.2 | 9/9 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ucla.total | C | kész | 1199 | 8.1 | 6/6 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | mlq.P | B | kész | 1861 | 8.4 | 9/9 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
