@@ -18,6 +18,7 @@ try{
  // törlés után a portré frissül
  await page.goto(srv.url+'#result/'+(T0+2e5));await page.reload();await page.waitForSelector('#deleteScore')
  page.once('dialog',d=>d.accept());await page.click('#deleteScore');await page.waitForFunction(()=>location.hash==='#history')
+ await page.waitForTimeout(2500) // a törlés mentése nem várja meg a nézetváltást; a lassú CI-gépen a tárolóírás később ér véget
  let left=1 // a mentés aszinkron: lassú gépen a törlés írása később ér véget, ezért néhányszor újratöltünk
  for(let i=0;i<8&&left;i++){await page.goto(srv.url+'#portrait/1');await page.reload();await page.waitForSelector('.atlas6');left=await page.locator('.atlas6 a[href="#result/'+(T0+2e5)+'"]').count();if(left)await page.waitForTimeout(750)}
  assert.equal(left,0,'a törölt mérés eltűnik a portréról')
