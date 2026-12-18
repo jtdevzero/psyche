@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.90 – Visszakövethető mintázat, 7 és 30 napos útvonal (2026-12-18)
+
+- **Mintázatok „Mi alapján?”**: a jelzés mellett megjelenik a mért érték, a tartomány és a dátum; a szöveg kimondja, hogy a küszöb átlépését jelzi, nem diagnózist és nem okot.
+- **Kapcsolati térkép**: a kapcsolat tematikus, nem bizonyított statisztikai összefüggés (a mintázatoknál és a térképnézetben is).
+- **7 és 30 napos útvonal** a meglévő 14 napos lépésekből szerkesztve. A szövegek szerkesztett átvételek, **szakmai átnézésre várnak**.
+- **Útvonalkulcs (J6)**: a 14 napos kulcs változatlan (`route-ÉÉÉÉ-HH-NN`), a 7 és 30 napos `-7`, illetve `-30` utótagot kap, így azonos kezdőnapon több útvonal is élhet egymás mellett; a régi mentések érvényesek maradnak. Régebbi alkalmazásváltozat az utótagos kulcsot nem ismeri fel (visszafelé nem teljes kompatibilitás).
+- Új teszt: `tests/browser-trace-test.mjs`; bővített `route-test`, `backup-test`, `browser-route-test`.
+
 ## 10.89 – Három hiányzó fejezetábra (2026-12-18)
 
 - **Új ábrák** (magyar, angol és német fájlban azonos szerkezettel): `ysq.fa` – a kudarcséma köre (`cycle`), `nsss.PA` – a partner- és aktivitásfókuszú elégedettség két forrása (`matrix`, elméleti szemléltetés, nem mért kategória és nem határérték), `mspss.total` – a három támogatási forrás (`wheel`, az alskálákra mutat).
