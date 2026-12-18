@@ -31,12 +31,15 @@ export function createSettings(ctx){
  function backupControls(){
   const message=$('#msg'),pass=$('#pass'),file=$('#backupFile'),apply=$('#apply'),preview=$('#preview')
   const restore=document.createElement('button')
-  restore.hidden=true;restore.textContent='Teljes profil visszaállítása ebből a fájlból'
-  apply.after(restore)
+  restore.hidden=true;restore.textContent='Teljes profil visszaállítása ebből a fájlból';restore.className='danger'
+  const full=document.createElement('details');full.id='fullRestore';full.hidden=true // 10.92 · a teljes felülírás külön, lenyitható szakasz: nem az egyesítés része
+  const fs=document.createElement('summary');fs.textContent='Teljes felülírás (ritkán kell)'
+  const fp=document.createElement('p');fp.textContent='Ez nem egyesít: a jelenlegi profil minden adatát lecseréli a fájl tartalmára, a frissebb bejegyzéseket is. Csak akkor használd, ha előbb mentetted a jelenlegi profilt.'
+  full.append(fs,fp,restore);apply.after(full)
   let pending=null,point=null,currentPlan=null
   const fail=(key,detail)=>{message.textContent='';$('#stateSlot').innerHTML=stateView(key,{detail})}
   const conf=document.createElement('div');conf.id='draftConf';preview.after(conf)
-  const reset=()=>{conf.textContent='';pending=null;currentPlan=null;point=null;restore.hidden=true;apply.hidden=true;apply.disabled=false;preview.textContent='';message.textContent='';$('#stateSlot').innerHTML=''}
+  const reset=()=>{conf.textContent='';pending=null;currentPlan=null;point=null;restore.hidden=true;full.hidden=true;full.open=false;apply.hidden=true;apply.disabled=false;preview.textContent='';message.textContent='';$('#stateSlot').innerHTML=''}
   file.onchange=pass.oninput=reset
   $('#lock').onclick=async e=>{
    const b=e.currentTarget
@@ -68,7 +71,7 @@ export function createSettings(ctx){
     const data=migrate7(await unpack(JSON.parse(await f.text()),pass.value))
     if(!ctx.db)throw Error()
     if(ctx.locked||!pass.isConnected)return
-    point=data;restore.hidden=false
+    point=data;restore.hidden=false;full.hidden=false
     const found=draftConflicts(ctx.state,data),choices={}
     for(const c of found)if(c.kind==='clash')await Promise.resolve(ctx.ensureTest?.(c.id)).catch(()=>{}) // a vitás tételek szövegéhez
     const sameIds=Object.keys(data.drafts).filter(id=>ctx.state.drafts[id]&&!found.some(c=>c.id===id)&&JSON.stringify(ctx.state.drafts[id].a)===JSON.stringify(data.drafts[id].a)).length
@@ -84,11 +87,18 @@ export function createSettings(ctx){
      const delta=plan.delta,changed=delta.modified.length+delta.added.length // 10.80 · közös változáslista: a módosult jelölés és olvasási haladás is változás
      currentPlan=plan
      const open=plan.open // tételenként: nyitott döntés
-     preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(ctx.state.log||{}).length} · Új kedvenc: ${pending.favorites.length-ctx.state.favorites.length} · Új cél: ${pending.goals.length-ctx.state.goals.length} · Új mérés: ${pending.history.length-ctx.state.history.length} · Új jegyzet: ${pending.notes.length-ctx.state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(ctx.state.drafts).length} · Bővülő vagy cserélődő piszkozat (válasz vagy jelölés): ${delta.modified.filter(x=>x.startsWith('draft:')).length} · Bővülő meglévő megfigyelés (pl. olvasási haladás, útvonal): ${delta.modified.filter(x=>x.startsWith('log:')).length} · Azonos piszkozat, kihagyva: ${sameIds} · Kihagyva: ${count(data)-added}`
-     if(plan.skipped.length)preview.textContent+=' · Kihagyott program (azonos kezdőnap, eltérő hossz): '+plan.skipped.map(x=>x.key.slice(6)+' · helyi: '+x.local.days+' napos, '+x.local.done+' kész nap · fájl: '+x.file.days+' napos, '+x.file.done+' kész nap').join('; ')+'. A helyi program marad, a fájlbeli nem kerül be.'
+     const n=(a,b)=>a-b,mod=pre=>delta.modified.filter(x=>x.startsWith(pre)).length
+     const groups=[['Új megfigyelés',n(Object.keys(pending.log||{}).length,Object.keys(ctx.state.log||{}).length)],['Új kedvenc',n(pending.favorites.length,ctx.state.favorites.length)],['Új cél',n(pending.goals.length,ctx.state.goals.length)],['Új mérés',n(pending.history.length,ctx.state.history.length)],['Új jegyzet',n(pending.notes.length,ctx.state.notes.length)],['Új piszkozat',n(Object.keys(pending.drafts).length,Object.keys(ctx.state.drafts).length)],['Bővülő vagy cserélődő piszkozat (válasz vagy jelölés)',mod('draft:')],['Bővülő meglévő megfigyelés (pl. olvasási haladás, útvonal)',mod('log:')],['Azonos piszkozat, kihagyva',sameIds]].filter(([,v])=>v>0) // 10.92 · a nullás csoport nem jelenik meg
+     preview.textContent=''
+     const head=document.createElement('p');head.className='importhead'
+     head.textContent=open?`${open} válaszról kell döntened, mielőtt hozzáadod.`:added||changed?`Hozzáadáskor ${added>0?added+' új elem kerül be':'a meglévő elemek bővülnek'}${changed?'; '+changed+' meglévő tétel módosul':''}. Semmi nem törlődik.`:'Nincs új adat a mentésben.'
+     preview.append(head)
+     if(groups.length){const ul=document.createElement('ul');ul.className='importgroups';for(const [l,v] of groups){const li=document.createElement('li');li.textContent=`${l}: ${v}`;ul.append(li)};preview.append(ul)}
+     if(count(data)-added>0){const k=document.createElement('p');k.className='muted';k.textContent=`Kihagyva (már megvan, vagy nem vihető át): ${count(data)-added}`;preview.append(k)}
+     if(plan.skipped.length){const k=document.createElement('p');k.textContent='Kihagyott program (azonos kezdőnap, eltérő hossz): '+plan.skipped.map(x=>x.key.slice(6)+' · helyi: '+x.local.days+' napos, '+x.local.done+' kész nap · fájl: '+x.file.days+' napos, '+x.file.done+' kész nap').join('; ')+'. A helyi program marad, a fájlbeli nem kerül be.';preview.append(k)}
      apply.hidden=!(added||changed)
      apply.disabled=open>0
-     message.textContent=open?`Piszkozat-ütközés: ${open} tételnél válassz, mielőtt hozzáadod. A nem vitás válaszok mindenképp megmaradnak.`:added||changed?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
+     message.textContent=open?`Piszkozat-ütközés: ${open} tételnél válassz. A nem vitás válaszok mindenképp megmaradnak, és az „Új adatok hozzáadása” addig nem ír semmit.`:added||changed?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
      return true
     }
     conf.textContent=''

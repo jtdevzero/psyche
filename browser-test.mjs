@@ -65,9 +65,10 @@ try{
  await page.setInputFiles('#backupFile',await download.path())
  await page.fill('#pass','test-password-7')
  await page.click('#inspect')
- await page.waitForSelector('#apply + button')
+ await page.waitForSelector('#fullRestore summary');await page.click('#fullRestore summary') // 10.92 · a teljes felülírás külön, zárt szakaszban van
+ await page.waitForSelector('#fullRestore button')
  page.once('dialog',d=>d.accept())
- await Promise.all([page.waitForEvent('load'),page.click('#apply + button')])
+ await Promise.all([page.waitForEvent('load'),page.click('#fullRestore button')])
  await page.waitForSelector('#inspect')
  await view('pairs7/2','#pairTopic7')
  await view('lab7/20','#form7')

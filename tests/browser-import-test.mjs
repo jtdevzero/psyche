@@ -55,13 +55,17 @@ try{
  const sel=page.locator('#draftConf li li select')
  assert.equal(await sel.count(),1,'egyetlen vitás tétel')
  assert.ok(!await applyShown(),'nyitott döntéssel nem alkalmazható')
- assert.match(await page.innerText('#msg'),/1 tételnél válassz/)
+ assert.match(await page.innerText('#msg'),/1 tételnél válassz/);assert.match(await page.innerText('#preview'),/1 válaszról kell döntened/,'egyetlen döntési szám')
  await sel.selectOption('file');assert.ok(await applyShown());await apply()
  x=await exported();assert.deepEqual(x.drafts.who5.a,{1:1,2:1,3:1},'minden egyedi válasz megmarad')
  // J4: azonos kérdőívhez tartozó külön célok mindkettő megmarad; az előnézet a ténylegesen új célt mutatja; ismétlésnél nincs változás
  const goal=(time,text)=>({id:'bf',time,text,done:false,due:''})
  await inspect(file({goals:[goal(1,'Első cél')]}));assert.ok(await applyShown(),'új cél');await apply()
  await inspect(file({goals:[goal(2,'Második cél')]}));assert.ok(await applyShown(),'azonos kérdőív, külön cél: alkalmazható változás')
+ // 10.92: összegző mondat, nullás csoport nincs, a teljes felülírás külön, alapból zárt szakasz
+ {const t=await page.innerText('#preview');assert.match(t,/Hozzáadáskor .*Semmi nem törlődik/);assert.doesNotMatch(t,/: 0(\s|$)/,'nullás csoport nem jelenik meg')
+  assert.ok(await page.locator('#fullRestore').isVisible(),'a teljes felülírás külön szakasz');assert.ok(!await page.locator('#fullRestore button').isVisible(),'alapból zárt, a gomb nem látszik')
+  assert.equal(await page.locator('#fullRestore').evaluate(e=>e.closest('#preview')||e.previousElementSibling===document.querySelector('#preview')),false)}
  assert.match(await page.innerText('#preview'),/Új cél: 1/);await apply()
  x=await exported();assert.equal(x.goals.length,2,'mindkét cél megmarad')
  await inspect(file({goals:[goal(2,'Második cél')]}));assert.ok(!await applyShown(),'azonos fájl ismételt importja nem új cél')

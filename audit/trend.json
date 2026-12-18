@@ -3467,10 +3467,10 @@
    }
   },
   {
-   "sha": "a2688a1",
+   "sha": "a012361",
    "date": "2026-12-18",
    "version": "10.91",
-   "title": "wip 10.91: J4 célok változáslistája, J5 javaslat ≠ döntés, J6 kihagyott program megnevezése",
+   "title": "10.91: import J4/J5, kihagyott program megnevezése",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3522,10 +3522,120 @@
    }
   },
   {
-   "sha": "2f04882",
+   "sha": "a4a36bf",
    "date": "2026-12-18",
-   "version": "10.91",
-   "title": "10.91: import J4/J5, kihagyott program megnevezése",
+   "version": "10.92",
+   "title": "10.92: egyszerűbb importfelület",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2694
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2694
+    }
+   }
+  },
+  {
+   "sha": "14dca97",
+   "date": "2026-12-18",
+   "version": "10.92",
+   "title": "10.92: generált fájlok",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2694
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2694
+    }
+   }
+  },
+  {
+   "sha": "4472718",
+   "date": "2026-12-18",
+   "version": "10.92",
+   "title": "10.92: a régi böngészőteszt a zárt teljes-felülírás szakaszt nyitja",
    "scales": 264,
    "tiers": {
     "A": {
