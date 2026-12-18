@@ -18,9 +18,11 @@ try{
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),w+' px: nincs vízszintes túlcsordulás')
   await ctx.close()
  }
- // 10.95 · az ajánlások egyetlen névvel és helyen: a kezdőlap „Mi fér bele ma?” csempéje; a Továbbiak nem listázza másodszor
+ // 10.95 · az ajánlások egyetlen néven szerepelnek („Mi fér bele ma?”) a kezdőlapon és a Továbbiak tárgymutatóban is; a régi „Ajánlások” név nincs
  {const page=await (await browser.newContext({viewport:{width:1280,height:900}})).newPage()
   await page.goto(srv.url+'#today');await page.waitForSelector('.welcome');assert.ok(await page.locator('main a[href="#center"]').count()>=1,'a kezdőlapon elérhető')
-  await page.goto(srv.url+'#more');await page.reload();await page.waitForSelector('main h1');assert.equal(await page.locator('main a[href="#center"]').count(),0,'a Továbbiak oldalon nincs másodszor');assert.doesNotMatch(await page.locator('main').innerText(),/Ajánlások/)}
+  await page.goto(srv.url+'#more');await page.reload();await page.waitForSelector('main h1')
+  assert.equal(await page.locator('main a[href="#center"]').count(),1,'a Továbbiak tárgymutatóban egyszer szerepel')
+  assert.match(await page.locator('main a[href="#center"]').innerText(),/Mi fér bele ma\?/);assert.doesNotMatch(await page.locator('main').innerText(),/Ajánlások/)}
  console.log('OK: kezdőlap – verziószám a láblécben, összecsukott másodlagos helyek, 44 px, nincs túlcsordulás')
 }finally{await browser.close();await srv.close?.()}
