@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs
-export const sourcesCheckedOn8="2026-12-17"
+export const sourcesCheckedOn8="2026-12-18"
 export const sourcesData8={
  "origins81": [
   "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",

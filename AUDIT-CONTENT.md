@@ -35,7 +35,7 @@
 
 ## Források
 
-Forrásjegyzék: 779 forrás, ebből ellenőrzött: 779. A forrásellenőrzés lefutott.
+Forrásjegyzék: 779 forrás, ebből ellenőrzött: 777. A forrásellenőrzés lefutott.
 
 ## Skálák
 
