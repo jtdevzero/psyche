@@ -40,13 +40,14 @@ export function compass6(groups,latest,index=0){
   return `<a href="#portrait/${i}" aria-label="${i+1}. ${safe6(name)} · ${count}/${list.length}" aria-current="${index===i?'true':'false'}"><title>${safe6(name)}</title><path d="${wedge(55,140)}" fill="${c}" fill-opacity="${index===i?.32:.1}" stroke="${c}" stroke-opacity="${index===i?1:.35}"/>${list.map((k,j)=>'<path d="'+wedge(59+80*j/list.length,56+80*(j+1)/list.length)+'" fill="'+c+'" opacity="'+(latest(k)?1:.12)+'"/>').join('')}<circle cx="${x}" cy="${y}" r="14" fill="${index===i?c:'#234055'}"/><text x="${x}" y="${+y+4}" text-anchor="middle" fill="${index===i?'#122934':'white'}" font-size="12">${i+1}</text></a>`
  }).join('')+'<g transform="translate(180 180)" fill="none" stroke="#87ead5" stroke-width="1.4">'+Array.from({length:8},(_,i)=>'<ellipse rx="14" ry="38" transform="rotate('+i*22.5+')"/>').join('')+'</g></svg>'
 }
-export function portrait6(groups,latest,C,index,hits){
+export function portrait6(groups,latest,C,index,hits,stamp){
  const i=Number.isInteger(index)&&groups[index]?index:0
  const [name,question,list]=groups[i],complete=list.filter(k=>latest(k)),pending=list.filter(k=>!latest(k)).sort((a,b)=>C[a].min-C[b].min)
  const related=hits.filter(f=>f.hits.some(h=>list.includes(h.test)))
  return `<section class="atlas6"><div>${compass6(groups,latest,i)}</div><div class="detail6"><small>ÖNISMERETI TÉRKÉP · ${i+1} / ${groups.length}</small><h2>${safe6(name)}</h2><p>${safe6(question)}</p><p><strong>${complete.length} / ${list.length}</strong> kitöltött kérdőív · A színes mezők a kitöltést jelzik.</p>
- <div class="tools">${complete.map(k=>'<a href="#result/'+latest(k).time+'">'+safe6(C[k].n)+' ↗</a>').join(' ')}</div>
+ <div class="tools">${complete.map(k=>'<a href="#result/'+latest(k).time+'">'+safe6(C[k].n)+(stamp?' · '+safe6(stamp(latest(k).time)):'')+' ↗</a>').join(' ')}</div>
  ${related.length?'<a href="#patterns">'+related.length+' kapcsolódó mintázat →</a>':''}
+ ${complete.length?'<p class="muted">Minden megnevezett mérés a legutóbbi eredményed a saját dátumával. Egy mérésből nem számolunk változást; ahhoz legalább két mérés kell ugyanazzal a kérdőívvel.</p>':''}
  <div class="tools">${pending.length?'<a class="btn" href="#info/'+pending[0]+'">'+safe6(C[pending[0]].n)+' · '+C[pending[0]].min+' perc →</a>':''}<a href="#overview/${i}">Téma megnyitása →</a></div>
  <label>Terület kiválasztása <select id="theme6">${groups.map(([n],j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+(j+1)+' · '+safe6(n)+'</option>').join('')}</select></label></div></section>
  <div class="tabs50"><a href="#summary6">Személyes összegzés</a><a href="#plan6/${i}">Fejlődési útvonal</a><a href="#journal6">Közös idővonal</a><a href="#demo6">Mintaprofil</a></div>`

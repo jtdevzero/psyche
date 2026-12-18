@@ -91,6 +91,7 @@ jobs:
           node tests/browser-home-test.mjs
           node tests/browser-readmode-crisis-test.mjs
           node tests/browser-trace-test.mjs
+          node tests/browser-portrait-test.mjs
           node tests/browser-chapter-test.mjs
           node tests/browser-bundle-test.mjs
           node tests/browser-therapist-test.mjs
