@@ -34,7 +34,7 @@ Három dolgot nem mér. Nem mér diagnózist: egy magas érték nem jelent beteg
 
 A séma egyfajta előre betöltött elvárás. Nem gondolkodsz el rajta minden alkalommal, hanem a helyzetek értelmezése mögött dolgozik. A következő kör ezért ismerős lehet: valami történik, megjelenik egy gondolat, utána érzés és testi jelzés, aztán valamilyen viselkedés, végül egy következmény, amely vagy megerősíti az elvárást, vagy észrevétlenül elmegy mellette.
 
-[példa] Kedden azt írod a barátodnak, hogy borzasztó napod volt. Háromórás késéssel válaszol: „Szia, bocs, dolgom volt, minden oké?” A gondolatod: „Úgysem érdekli igazán.” Az érzés tompa szomorúság, a testi jelzés a mellkas szorulása, és mintha elnehezülne a kéz. A viselkedés: azt válaszolod, hogy „semmi komoly”. A következmény: a barátod megnyugodva rátér másra, te pedig azt fogod tapasztalni, hogy tényleg nem érdekelte. A rövid válaszodnak is szerepe volt ebben, ahogy a barát késésének is.
+[példa] Kedden azt írod a barátodnak, hogy borzasztó napod volt. Háromórás késéssel válaszol: „Szia, bocs, dolgom volt, minden oké?” A gondolatod: „Úgysem érdekli igazán.” Az érzés tompa szomorúság, a testi jelzés a mellkas szorulása, a kezed pedig mintha elnehezülne. A viselkedés: azt válaszolod, hogy „semmi komoly”. A következmény: a barátod megnyugodva rátér másra, te pedig azt fogod tapasztalni, hogy tényleg nem érdekelte. A rövid válaszodnak is szerepe volt ebben, ahogy a barát késésének is.
 
 ~~~ábra cycle
 cím: A keddi üzenet köre
@@ -64,7 +64,7 @@ Az érzelmi depriváció eredetéről érdemes óvatosan beszélni, mert többf�
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A séma mögött három alapvető szükséglet áll, és a három nem ugyanaz.
+A sématerápia szerint a séma mögött három alapvető szükséglet áll, és a három nem ugyanaz.
 
 **Gondoskodás.** Az a tapasztalat, hogy valaki észrevesz, melletted van, és nem kell mindent magadnak megoldanod. Ez lehet ölelés, de lehet az is, hogy valaki átveszi a mosogatást, amikor látja, hogy kimerültél.
 
@@ -88,7 +88,7 @@ Ezek a mondatok a séma lehetséges belső hangjai. Nem kell mindegyiknek ismer�
 - „Már megszoktam, nincs is szükségem rá.”
 - „Ha tényleg fontos lennék, nem kellene megkérnem.”
 
-A hetedik gondolat különösen figyelemre méltó. Azt a várakozást fejezi ki, hogy a másiknak kérés nélkül is tudnia kell, mire van szükséged. Ez a vágy érthető, a gyakorlatban azonban gyakran azt eredményezi, hogy a másik nem kap esélyt a válaszra.
+A hetedik gondolat azt a várakozást fejezi ki, hogy a másiknak kérés nélkül is tudnia kell, mire van szükséged. Ez a vágy érthető, a gyakorlatban azonban gyakran azt eredményezi, hogy a másik nem kap esélyt a válaszra.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -106,7 +106,7 @@ A fenntartó kör mindegyik stílusnál hasonló: a megküzdés rövid távon ke
 
 ## Életterületek
 
-**Párkapcsolat.** Itt a legerősebb a séma hatása, mert a közelség és a támogatás elvárása itt a legnagyobb. Előfordul, hogy valaki olyan párt választ, aki szintén tartózkodó. Eleinte a nyugalom vonzó lehet, később, ha nehéz időszak jön, az egyik fél a teret adást látja gondoskodásnak, a másik elhagyatottságnak.
+**Párkapcsolat.** Itt gyakran a legerősebb a séma hatása, mert a közelség és a támogatás elvárása itt a legnagyobb. Előfordul, hogy valaki olyan párt választ, aki szintén tartózkodó. Eleinte a nyugalom vonzó lehet, később, ha nehéz időszak jön, az egyik fél a tér adását tartja gondoskodásnak, a másik elhagyatottságnak.
 
 [kutatás] Egy 228 pár (mindkét fél) bevonásával végzett 35 napos naplóvizsgálat és egyéves követés szerint az, aki több gyerekkori rossz bánásmódról számolt be, átlagosan kevésbé érezte úgy, hogy a párja gondoskodik róla, érti és érvényesnek tartja őt. Az érzelmi elhanyagolás emléke ezen felül azzal járt együtt, hogy az illető által érzékelt gondoskodás, megértés és megerősítés az egy év alatt jobban csökkent. Ez önbevallás, páros minta, és nem jelent okot vagy ítéletet egyik fél felől sem.
 
@@ -120,7 +120,7 @@ A fenntartó kör mindegyik stílusnál hasonló: a megküzdés rövid távon ke
 
 A séma körüli megküzdési minták nem hibák. Valamikor észszerű válaszok voltak egy környezetben, amelyben a kérésnek kevés esélye volt.
 
-*Erősségek.* Ha magadra ismersz ebben, lehet, hogy megbízható, önálló és jól szervezett vagy, és ki tudod szolgálni mások igényeit. Lehet, hogy figyelmesen hallgatsz, mert tudod, milyen érzés, ha valakit nem hallanak meg. Előfordul, hogy a saját hiányérzetedből erős együttérzés lesz, és jó barát vagy szülő válik belőle.
+*Erősségek.* Ha magadra ismersz ebben, lehet, hogy megbízható, önálló és jól szervezett vagy, és ki tudod szolgálni mások igényeit. Lehet, hogy figyelmesen hallgatsz, mert tudod, milyen érzés, ha valakit nem hallanak meg. Előfordul, hogy a saját hiányérzetedből erős együttérzés lesz, és jó barát vagy szülő válik belőled.
 
 *Vakfoltok.* A leggyakoribb, hogy a kéretlen támogatás lehetőségét már előre kizárod. Egy másik, hogy a saját fáradtságodat későn veszed észre. Megtörténhet az is, hogy a környezeted túl önállónak lát, és nem ajánl segítséget, ami megerősíti az érzésedet, hogy egyedül vagy. A harmadik vakfolt a visszatérő minta: ugyanolyan típusú kapcsolatba kerülsz újra, és közben nem veszed észre, hogy a választásod is hozzájárul.
 
@@ -134,7 +134,7 @@ A séma körüli megküzdési minták nem hibák. Valamikor észszerű válaszok
 
 **Introverzió vagy önállóság.** Ha szívesen vagy egyedül, és közben nem hiányzik a közelség, valószínűleg nem a séma működik. A különbség az érzésben van: az introvertált ember kellemesen tölti az egyedüllétet, az érzelmi depriváció esetén az egyedüllét mellett hiányérzet is van.
 
-**Alexitímia.** Ha nem tudod megnevezni, mire van szükséged, mert az érzéseidet is nehezen ismered fel, az nem azonos az érzelmi deprivációval. Az alexitímia az érzelmek felismerésének és megnevezésének nehézsége; a deprivációnál tudod, mit hiányolsz, de nem számítasz arra, hogy megkapod. A kettő együtt is előfordulhat, és az SMI Egészséges felnőtt fejezetében Fanni esete az előbbire hasonlít. Ha bizonytalan vagy, egy szakember segíthet szétválasztani.
+**Alexitímia.** Ha nem tudod megnevezni, mire van szükséged, mert az érzéseidet is nehezen ismered fel, az nem azonos az érzelmi deprivációval. Az alexitímia az érzelmek felismerésének és megnevezésének nehézsége; a deprivációnál tudod, mit hiányolsz, de nem számítasz arra, hogy megkapod. A kettő együtt is előfordulhat, és az SMI Egészséges felnőtt fejezetében Fanni esete inkább a megnevezés nehézségéhez áll közel. Ha bizonytalan vagy, egy szakember segíthet szétválasztani.
 
 **Depresszió vagy kimerültség.** Hosszan tartó kedvetlenség, alvászavar, energiavesztés idején minden támogatásigény erősebbnek tűnhet. Ilyenkor érdemes szakembert is bevonni, mert a séma és a hangulati állapot nem választható szét egyetlen kérdőívvel.
 
