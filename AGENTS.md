@@ -31,6 +31,7 @@ node tests/browser-home-test.mjs        # kezdőlap: verziószám, összecsukott
 node tests/browser-readmode-crisis-test.mjs  # krízisblokk mindhárom olvasati szinten
 node tests/browser-trace-test.mjs     # visszakövethető mintázat (mért érték, dátum) és a tematikus kapcsolat jelzése
 node tests/browser-portrait-test.mjs   # portré: mérés dátuma, törlés frissíti; háló szöveges változata
+node tests/browser-import-abort-test.mjs  # megszakított / be nem fejezett import semmit nem ír a profilba (6 eset)
 node tests/browser-tension-test.mjs  # eltérő irányú jelzések a Mintázatok nézeten (tests/tension-test.mjs: a szabályok)
 node tools/visual-pairs.mjs     # képpár-regresszió (kézi átnézésre; --update új referenciához, a képeket ember nézze át)
 node tools/check-live.mjs --browser # éles oldal ellenőrzése merge után (CI: live-check.yml)
