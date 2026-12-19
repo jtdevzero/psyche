@@ -275,7 +275,7 @@ Schreib auf, bevor du eine Aufgabe beginnst, wann du sie als fertig ansiehst: we
 
 Trag die Ruhe in deinen Kalender ein, genau wie einen Termin: Geh spazieren, hör Musik, schau aus dem Fenster. Miss nicht, was du erreichst, nutze es nicht aus. Notiere danach, was in dir aufgetaucht ist.
 
-*Gib acht:* Wenn starke Schuldgefühle auftauchen, ist das ein Zeichen der Stimme. Antworte ihr nicht mit Argumenten, benenne nur: „Das ist die Stimme.“
+*Achtung:* Wenn starke Schuldgefühle auftauchen, ist das ein Zeichen der Stimme. Antworte ihr nicht mit Argumenten, benenne nur: „Das ist die Stimme.“ Wenn ein anhaltendes Gefühl der Wertlosigkeit, Hoffnungslosigkeit oder selbstverletzende Gedanken kommen, hör auf und hol dir Hilfe (siehe den nächsten Abschnitt).
 
 ### 4. Maßstab und Wert
 

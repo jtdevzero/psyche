@@ -217,7 +217,7 @@ Sag täglich eine Meinung oder Bitte, die du früher heruntergeschluckt hättest
 
 Übe den Satz „Das übernehme ich jetzt nicht“ ohne Erklärung.
 
-*Achtung:* Wenn das Gegenüber aufgebracht oder bedrohlich ist, streite nicht allein mit ihm.
+*Achtung:* Wenn das Gegenüber aufgebracht oder bedrohlich ist, streite nicht allein mit ihm. In einem gewaltvollen oder einschüchternden Umfeld ist das Grenzensetzen keine Übung: Den Sicherheitsplan solltest du mit Unterstützung einer Fachperson ausarbeiten.
 
 ### 3. Ein unvorbereitetes Ja
 

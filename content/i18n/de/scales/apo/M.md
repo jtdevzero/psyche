@@ -210,7 +210,7 @@ Schreib eine konkrete Kränkung auf und liste in zwei Spalten auf: was sich erse
 
 Frag den anderen, was er als Wiedergutmachung ansehen würde, und sag, was du übernehmen kannst.
 
-*Pass auf:* Die Antwort kann „nichts“ sein, auch das lässt sich anhören.
+*Achtung:* Die Antwort kann „nichts“ sein, auch das lässt sich anhören. Wenn das Gegenüber verletzend oder kontrollierend ist oder du dich vor ihm fürchtest, bitte nicht allein um Wiedergutmachung: Sprich zuerst mit einer Fachperson oder einer Vertrauensperson.
 
 ### 3. Eine angemessene Geste
 
@@ -226,7 +226,7 @@ Denk an eine kleinere Kränkung und überlege dir dazu eine angemessene, echte G
 
 Sprich in einer Entschuldigung auch das Bedauern aus und verpflichte dich zu einer konkreten Tat. Beobachte, was sich ändert.
 
-*Pass auf:* Wenn die Tat ausbleibt, untergräbt das die Glaubwürdigkeit der nächsten Entschuldigung.
+*Achtung:* Wenn die Tat ausbleibt, untergräbt das die Glaubwürdigkeit der nächsten Entschuldigung. Wenn man von dir eine Tat verlangen würde, vor der du dich fürchtest oder die nicht dein Fehler ist, kannst du Nein sagen und dir Hilfe holen.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

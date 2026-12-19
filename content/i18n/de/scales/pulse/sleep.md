@@ -160,7 +160,7 @@ Vier kleine Versuche, kein Ersatz für eine Fachperson. Wenn Angst, gedrückte S
 
 ### 2. Feste Aufstehzeit
 
-*Zeit:* drei Wochen. Steh zur selben Zeit auf, auch am Wochenende, auch wenn du schlecht geschlafen hast.
+*Zeit:* drei Wochen. Steh zur selben Zeit auf, auch am Wochenende, auch wenn du schlecht geschlafen hast. *Achtung:* Setz dich nicht schläfrig ans Steuer; bei Schichtarbeit erzwinge keine starre Aufstehzeit, wenn sie deine Sicherheit gefährdet.
 
 ### 3. Sorgennotiz
 

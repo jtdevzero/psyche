@@ -215,7 +215,7 @@ Zeichne zwei Spalten: was ich weiß (Fakten), was ich fühle (Gefühle). Sieh na
 
 Wähle höchstens drei Bedingungen aus, über die du nicht verhandelst. Den Rest nenne „Wunsch“.
 
-*Achtung:* Wenn du alles als nicht verhandelbar empfindest, kann das auf Angst hindeuten.
+*Achtung:* Wenn du fast alles als nicht verhandelbar empfindest, kann Angst dahinterstehen; dann lohnt es sich, mit jemandem zu sprechen.
 
 ### 3. Das Gespräch über die Zukunft
 

@@ -208,7 +208,7 @@ Sag deiner Partnerin oder deinem Partner, wodurch du dich sicher fühlst, und fr
 
 Wenn du merkst, dass sich dein Begehren zurückzieht, halte inne und frag dich: Gibt es wirklich Gefahr, oder ist es nur Gewohnheit? Schreib es auf.
 
-*Pass auf:* Wenn die Gefahr oder das Gefühl von Zwang real ist, hör auf dich.
+*Achtung:* Ein „Nein“ ist für sich genommen Grund genug, du musst es nicht begründen. Wenn du eine echte Gefahr oder das Gefühl von Zwang bemerkst, hör auf dich.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

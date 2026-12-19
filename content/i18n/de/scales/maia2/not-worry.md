@@ -153,7 +153,7 @@ Vier Versuche, keine Behandlung. Wenn die Angst dabei wächst, halte an und been
 
 ### 3. Langes Ausatmen
 
-*Ziel:* die körperliche Erregung beruhigen. *Zeit:* drei Minuten. Atme bis vier ein, bis sechs aus. *Achtung:* Wenn dir schwindlig wird, wechsle zu normaler Atmung.
+*Ziel:* die körperliche Erregung beruhigen. *Zeit:* drei Minuten. Atme bis vier ein, bis sechs aus. *Achtung:* Wenn dir schwindlig wird, wechsle zu normaler Atmung. Wenn du merkst, dass du bei jedem körperlichen Signal danach greifst und dich nur sicher fühlst, wenn du es gemacht hast, ist das schon Sicherheitsverhalten: Dann mach es lieber seltener und sprich mit einer Fachperson darüber.
 
 ### 4. Drei Erklärungen
 

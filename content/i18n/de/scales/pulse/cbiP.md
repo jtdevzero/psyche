@@ -163,19 +163,19 @@ Hier kommen vier kleine Versuche, die professionelle Hilfe nicht ersetzen. Wenn 
 
 ### 1. Ein Satz neben der Monatszahl
 
-*Zeit:* zwei Minuten im Monat. Schreib neben die Zahl, was im Monat passiert ist. Nach drei Monaten siehst du, was sie bewegt hat.
+*Ziel:* die Gründe hinter der Zahl bemerken. *Zeit:* zwei Minuten im Monat. Schreib neben die Zahl, was im Monat passiert ist. Nach drei Monaten siehst du, was sie bewegt hat. *Achtung:* Ein Satz genügt, analysiere nicht zu viel.
 
 ### 2. Ein geschützter halber Tag
 
-*Zeit:* zwei Wochen. Leg einen halben Tag fest, an dem nichts Verpflichtendes ansteht, und halte ihn ein.
+*Ziel:* echte Erholung. *Zeit:* zwei Wochen. Leg einen halben Tag fest, an dem nichts Verpflichtendes ansteht, und halte ihn ein. *Achtung:* Wenn du ihn nicht einhalten kannst, versuche es mit einer kürzeren Dauer erneut.
 
 ### 3. Eine Sache weglegen
 
-*Zeit:* ein Monat. Wähle eine Aufgabe, die du loslässt, abgibst oder auf später verschiebst.
+*Ziel:* die Belastung verringern. *Zeit:* ein Monat. Wähle eine Aufgabe, die du loslässt, abgibst oder auf später verschiebst. *Achtung:* Nur eine, deren Ausbleiben niemanden gefährdet.
 
 ### 4. Drei Namen
 
-*Zeit:* ein Abend. Schreib drei Menschen auf, denen du sagen kannst, dass du müde bist. *Pass auf:* Wenn zur Erschöpfung Hoffnungslosigkeit oder Todeswunsch hinzukommt, bleib nicht allein.
+*Ziel:* das Annehmen von Hilfe vorbereiten. *Zeit:* ein Abend. Schreib drei Menschen auf, denen du sagen kannst, dass du müde bist. *Achtung:* Wenn zur Erschöpfung Hoffnungslosigkeit oder Todeswunsch hinzukommt, bleib nicht allein.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

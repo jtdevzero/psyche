@@ -212,7 +212,7 @@ Schreib drei Dinge auf, zu denen dein Körper fähig ist.
 
 Schreib auf, was du gesehen hast (Tatsache) und was du dazu gedacht hast (Deutung).
 
-*Vorsicht:* Glaub nicht jede Deutung.
+*Achtung:* Glaub nicht jede Deutung.
 
 ### 4. Spielerische Aufmerksamkeit
 
