@@ -2,7 +2,8 @@
 // Két változat: ügyfélnek (csökkentett adattartalom: nincs ülésjegyzet, címke, következő lépés) és terapeutának (jegyzetekkel).
 // A kimenet helyben készül, a böngésző nyomtatási nézetéből PDF-be menthető. Nincs hálózat, nincs új függőség.
 const thRepEsc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
-const thRepDay=t=>new Date(t).toISOString().slice(0,10)
+import {localDayStr} from '../core/format.mjs'
+const thRepDay=localDayStr
 const thRepNum=n=>Number.isFinite(n)?String(Math.round(n*100)/100).replace('.',','):'–'
 
 export function thReportHtml(client,{titles={},withNotes=false,now=Date.now(),crisisBlock=()=>''}={}){

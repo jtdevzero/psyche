@@ -2,7 +2,7 @@
 // mentés megosztása a rendszer megosztás-lapján (ha a böngésző tudja), különben letöltés. Lusta modul: csak a Beállítások nézetben töltődik.
 // Az utolsó mentés ideje eszközszintű localStorage kulcs (nem része a mentésnek), lásd reminders.mjs. Nincs hálózati küldés.
 /* global File */
-import {esc} from '../core/format.mjs'
+import {esc,localDayStr} from '../core/format.mjs'
 import {backupDevice,markBackup,BK50_DAYS} from './reminders.mjs'
 const MB50=1048576,DAY50=86400000
 const num50=(v,d=0)=>v.toLocaleString('hu-HU',{maximumFractionDigits:d,useGrouping:false})
@@ -13,7 +13,7 @@ export function usageText(est){
  return q>=1024?`${used} MB használatban, kb. ${num50(q/1024,q>=10240?0:1)} GB elérhető`:`${used} MB használatban, kb. ${Math.round(q)} MB elérhető`
 }
 export const exportText50=state=>JSON.stringify({version:1,...state},null,2)
-const fileName50=now=>'psyche-'+new Date(now).toISOString().slice(0,10)+'.json'
+const fileName50=now=>'psyche-'+localDayStr(now)+'.json'
 export function canShareFile(nav=globalThis.navigator,mk=(t,n)=>new File([t],n,{type:'application/json'})){
  try{return typeof nav?.share==='function'&&typeof nav.canShare==='function'&&nav.canShare({files:[mk('{}','psyche.json')]})}catch{return false}
 }

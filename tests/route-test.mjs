@@ -121,4 +121,14 @@ assert.equal(startRoute66({},'2026-12-01',1,99)&&'route-2026-12-01','route-2026-
  for(const bad of [{goal:5},{min:0},{min:601},{min:1.5},{paused:'2026-13-01'},{skip:-1},{refl:{14:'x'}},{refl:{0:5}},{refl:[]},{ismeretlen:1},'x',[],{goal:'x'.repeat(201)},{refl:{0:'x'.repeat(1001)}}])
   assert.throws(()=>readProfile({...plain,log:{'route-2026-12-01':{time:1,text:'start',values:Array(14).fill(0),meta:bad}}}),/Érvénytelen/,JSON.stringify(bad).slice(0,40))
 }
+// 10.99 · az „Újrakezdem ma” (startRoute66 azonos napra és hosszra) nem írja felül a futó útvonalat: jelölések és napi beállítások megmaradnak
+{
+ const lg={},k=startRoute66(lg,'2026-12-01',1000);toggleDay66(lg,k,0,1100);toggleDay66(lg,k,2,1200);setDaily66(lg,k,{goal:'Cél',practice:'Gyakorlat',day:0})
+ const before=JSON.stringify(lg[k].values),meta=JSON.stringify({...lg[k],time:0})
+ const k2=startRoute66(lg,'2026-12-01',5000)
+ assert.equal(k2,k);assert.equal(JSON.stringify(lg[k].values),before,'a jelölések elvesztek')
+ assert.equal(JSON.stringify({...lg[k],time:0}),meta,'a napi beállítások (meta) elvesztek')
+ assert.equal(lg[k].time,5000,'az útvonal ki van választva (friss időbélyeg)');assert.equal(activeRoute66(lg)[0],k)
+ const k7=startRoute66(lg,'2026-12-01',6000,7);assert.notEqual(k7,k);assert.equal(JSON.stringify(lg[k].values),before,'a másik hosszú útvonal indítása nem érintheti')
+}
 console.log('OK útvonal (7/14/30 napos): logika, üres és kész állapot, escape, mentés-ellenőrzés')

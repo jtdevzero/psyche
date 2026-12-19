@@ -11,6 +11,13 @@ assert.equal(measures(selected).delta,30)
 assert.equal(measures(seriesFor(rows,'a','p',last)).median,50)
 assert.equal(measures([]),null)
 assert.equal(seriesFor([last],'a','p',last).length,1)
+// 10.99 · más pontozási revízióval mért sor nem kerül ugyanabba az idősorba (a revízió nélküli sor az 1-es)
+{
+ const r2={...row(100,50),revision:2},old={...row(70,20),revision:1},bare=row(60,30)
+ assert.deepEqual(seriesFor([r2,old,bare],'a','p',r2).map(x=>x.value),[50],'a 2. revízió nem keveredik az 1.-gyel')
+ assert.deepEqual(seriesFor([r2,old,bare],'a','p',old).map(x=>x.value),[30,20],'a revíziómező nélküli sor az 1-es revízió (a horgonynál idősebb)')
+ assert.deepEqual(seriesFor([{...r2,time:101*day},r2],'a','p',{...r2,time:101*day}).length,2)
+}
 for(const t of Object.values(tests)){
  const raw=Object.fromEntries(t.items.map(i=>[i.n,t.options(i)[0].v]))
  const x={id:t.id,scales:Object.entries(t.evaluate(raw).d)}

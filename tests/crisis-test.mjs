@@ -41,3 +41,12 @@ assert.match(crisisBlock(['self-harm']),/háziorvos/)
 assert.notEqual(crisisBlock(['self-harm'],'self'),crisisBlock(['self-harm'],'therapist'))
 assert.equal(crisisBlock([]),'')
 console.log('OK: krízisblokk – PHQ-9 9. tétel, PHQ-9 ≥ 20, AUDIT ≥ 20, régi mentés, két nézet')
+
+// 10.99 · PHQ-9 részeredmény: csak az 1–9. tétel pontoz, a 10. (funkcionális) nem számít és nem kell hozzá
+{
+ const a=Object.fromEntries([1,2,3,4,5,6,7,8].map(n=>[n,3]));a[9]=0
+ assert.deepEqual(crisisKindsOfDraft('phq9',tests,a),['severe-mood'],'1–8=3, 9=0, 10. üres: 24 pont, súlyos')
+ assert.deepEqual(crisisKindsOfDraft('phq9',tests,{...a,10:0}),['severe-mood'])
+ assert.deepEqual(crisisKindsOfDraft('phq9',tests,{...a,10:3,1:0,2:0,3:0}),[],'a 10. tétel nem ad pontot')
+ assert.deepEqual(crisisKindsOfDraft('phq9',tests,{...a,8:undefined}),[],'hiányos 1–9. tétel: még nincs összeg')
+}

@@ -3,7 +3,7 @@ export function seriesFor(rows,id,key,anchor,days=0){
  const ref=anchor.d[key]
  if(!ref)return []
  const start=days?anchor.time-days*86400000:-Infinity
- return rows.filter(x=>x.id===id&&x.time>=start&&x.time<=anchor.time&&Object.hasOwn(x.d,key)&&[0,2,3].every(n=>x.d[key][n]===ref[n]))
+ return rows.filter(x=>x.id===id&&x.time>=start&&x.time<=anchor.time&&(x.revision??1)===(anchor.revision??1)&&Object.hasOwn(x.d,key)&&[0,2,3].every(n=>x.d[key][n]===ref[n]))
  .sort((a,b)=>a.time-b.time).map(x=>({time:x.time,value:x.d[key][1]}))
 }
 export function measures(series){

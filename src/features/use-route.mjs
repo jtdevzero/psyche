@@ -62,6 +62,8 @@ export function selectRoute66(log,key,now=Date.now()){
 export function startRoute66(log,day=dayStr66(),now=Date.now(),len=ROUTE_LEN66){
  if(!Object.hasOwn(ROUTES66,len))len=ROUTE_LEN66
  const key=routeKey66(day,len)
+ // ugyanazon a napon, azonos hosszúsággal már futó útvonalat nem írunk felül (a jelölések és a napi beállítások megmaradnak): azt választjuk ki
+ if(log[key]&&allRoutes66({[key]:log[key]}).length){selectRoute66(log,key,now);return key}
  log[key]={time:now,text:ROUTES66[len].id,values:Array(len).fill(0)}
  return key
 }
@@ -190,7 +192,7 @@ useMod66.routeView=({main,state,save})=>{
    const v=id=>main.querySelector(id).value
    if(setDaily66(state.log,a[0],{goal:v('#rt66goal'),practice:v('#rt66prac'),min:v('#rt66min'),day:+v('#rt66rday'),refl:v('#rt66refl')})){save();draw();const m=main.querySelector('#rt66msg');if(m)m.textContent='A beállítás mentve.';main.querySelector('#rt66save')?.focus()}
   })
-  main.querySelector('#rt66again')?.addEventListener('click',()=>{if(!confirm(dlg('Új útvonalat indítasz ma, az eddigi jelölések nem látszanak majd. Folytatod?')))return;const cur=activeRoute66(state.log||{});state.log??={};startRoute66(state.log,undefined,undefined,cur?cur[1].values.length:14);save();draw()})
+  main.querySelector('#rt66again')?.addEventListener('click',()=>{const cur=activeRoute66(state.log||{});state.log??={};const same=cur&&cur[0]===routeKey66(dayStr66(),cur[1].values.length);if(same){const m=main.querySelector('#rt66msg');if(m)m.textContent='Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.';return};if(!confirm(dlg('Új útvonalat indítasz ma, az eddigi jelölések nem látszanak majd. Folytatod?')))return;startRoute66(state.log,undefined,undefined,cur?cur[1].values.length:14);save();draw()})
   main.querySelectorAll('.rt66-check input').forEach(c=>c.addEventListener('change',()=>{
    const act=activeRoute66(state.log||{});if(!act)return
    toggleDay66(state.log,act[0],+c.dataset.i);save();draw()

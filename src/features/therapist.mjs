@@ -6,7 +6,7 @@ import {thReportHtml} from './therapist-report.mjs'
 import {dlg} from '../core/i18n.mjs'
 const thS={vault:null,password:'',store:null,idle:null,sealed:undefined,busy:false,rev:0,base:'',conflict:false,stale:false,main:null,redo:null}
 const thEsc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
-const thDay=t=>{const d=new Date(t);return Number.isNaN(d.getTime())?'–':d.toISOString().slice(0,10)}
+const thDay=t=>{const d=new Date(t);if(Number.isNaN(d.getTime()))return '–';d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)} // helyi nap, nem UTC
 // A memóriából törlünk mindent, ami az egész tároló nyílt szövegét tartaná (a `base` a teljes tároló JSON-ja).
 const thWipeMem=()=>{thS.vault=null;thS.password='';thS.base='';thS.redo=null}
 // Importfájl beolvasása: ugyanaz az 50 MB-os korlát, mint a saját profil importjánál; a beolvasás előtt ellenőrizzük a méretet.

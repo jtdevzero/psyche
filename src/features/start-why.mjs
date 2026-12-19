@@ -65,7 +65,7 @@ export function explainSteps({list,C,state,latest,started,answered,related=()=>n
 // A legutóbbi mérés gyakorlatajánlójának magyarázata: a skálák kitöltöttség szerinti sorrendje, a fejezet meglétével.
 export function explainExercise(r,hasChapter){
  if(!r)return {kind:'none',rows:[]}
- if(r.safety)return {kind:'safety',rows:[]}
+ if(r.safety||crisisKindsOfRow(r).length)return {kind:'safety',rows:[]}
  const rows=rankScales(r).slice(0,3).map(s=>({...s,pct:Math.round(s.p*100),chapter:!!hasChapter(r.id+'.'+s.key)}))
  return {kind:'scales',rows}
 }
@@ -76,7 +76,7 @@ export function whyView({state,C,clusters,index,latest,started,answered,hasChapt
  const i=Math.max(0,Math.min(clusters.length-1,Number.isInteger(index)?index:0))
  const [title,question,list]=clusters[i]
  const ex=explainSteps({list,C,state,latest,started,answered,related})
- const r=state.history.find(x=>!x.safety)||state.history[0]
+ const r=state.history.find(x=>!x.safety&&!crisisKindsOfRow(x).length)||state.history[0]
  const xe=explainExercise(r,hasChapter)
  const kinds=crisisKindsOfHistory(state.history)
  return `<section class="pane why10s"><span class="tag">MIÉRT EZT AJÁNLJUK?</span><h1>Az ajánlások szabályai</h1>
