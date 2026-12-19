@@ -29,7 +29,7 @@ import {setChapterLang,getChapter,hasChapter,loadChapter} from './src/features/c
 import {chapterIndex,chapterVersion} from './src/generated/chapters.mjs'
 import {prefetchLanguage} from './src/core/lang-cache.mjs'
 import {catalog as C} from './catalog.mjs'
-import {$,main,statusLine} from './src/core/dom.mjs'
+import {$,main,statusLine,watchHeadingLevels} from './src/core/dom.mjs'
 import {esc,clean,stamp,norm,fmt,dateOnly,deltaText,VERSION} from './src/core/format.mjs'
 import {paths,prompts,courses,stages,references,weekPrompts,practiceActions,practiceLabels,traits} from './src/features/tables.mjs'
 import {plot,radar} from './src/ui/charts-pure.mjs'
@@ -950,4 +950,5 @@ function route(){
 }
 readingHooks(main,()=>location.hash.startsWith('#result/')?state.history.find(x=>x.time===+location.hash.split('/')[1]):completedPreview())
 offline()
+watchHeadingLevels()
 open().then(()=>window.onhashchange=route)
