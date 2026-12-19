@@ -93,13 +93,13 @@ Die ersten beiden Gedanken sind die natürliche Stimme eines hohen Maßstabs; de
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Grenzen sind lokale Konventionen. Die Subskala ist eine Summe zwischen 4 und 28.
+Die Grenzen sind lokale Konventionen. Die Subskala ist eine Summe zwischen 4 und 28. Die Oberfläche verwendet zwei Schnitte: Bei der Subskala Hohe Maßstäbe liegt die Grenze bei 20, bei der Diskrepanz bei 16, und aus der Kombination beider ergeben sich vier Profile. Darüber hinaus gibt die Oberfläche keine weiteren Bänder an, deshalb erfindet auch dieses Kapitel keine neuen.
 
-**Niedrig (unter 12).** Die Exzellenz treibt dich weniger an. Das kann eine flexible, lockerere Haltung sein, aber auch ein Mangel an Einsatz oder nachlassende Motivation.
+**Unter 20 (Hohe Maßstäbe).** Dein Maßstab ist nicht auffallend hoch. Das kann eine flexible, lockerere Haltung sein, aber auch das Fehlen von Einsätzen oder nachlassende Motivation. Ist die Diskrepanz hoch (16 oder mehr), zeigt die Oberfläche das Profil „Unzufriedenheit ohne hohen Maßstab“: Die Wurzel deiner Unzufriedenheit liegt dann eher in deinem Selbstwert als in deinen Erwartungen.
 
-**Mittel (12–19).** In manchen Bereichen hast du einen hohen Maßstab, in anderen nicht. Das ist ein flexibles Profil.
+**20 oder mehr (Hohe Maßstäbe).** Dein Maßstab ist hoch. Ob das eine Ressource oder eine Last ist, entscheidet die Diskrepanz (saps.D): Unter 16 ergibt die Oberfläche das Profil „Hoher Maßstab, zufrieden“, bei 16 oder mehr „Belastender Perfektionismus“. Nach der Forschung ist das Bild bei niedriger Diskrepanz günstiger.
 
-**Hoch (über 20).** Dein Maßstab ist hoch. Ob das eine Ressource oder eine Last ist, entscheidet die Diskrepanz (saps.D): Bei niedriger Diskrepanz ist das Bild nach der Forschung günstiger.
+Das vierte Profil, „Kein Perfektionist“, erscheint, wenn beide Subskalen unter der Grenze liegen.
 
 ~~~ábra matrix
 cím: Die vier Profile: Maßstab und Diskrepanz

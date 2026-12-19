@@ -104,7 +104,7 @@ Hinter Pragma kann das Bedürfnis nach Vorhersagbarkeit, Sicherheit und Verantwo
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Grenzen hat die Seite festgelegt; lies sie nicht als Norm oder klinischen Schwellenwert. Der Wert ist der 1–5-Durchschnitt der vier Antworten.
+Die Grenzen hat die Seite festgelegt (genau 4,0 fällt schon in den Bereich „stark“, genau 3,0 in „mäßig“, 2,0 in „niedrig“); lies sie nicht als Norm oder klinischen Schwellenwert. Der Wert ist der 1–5-Durchschnitt der vier Antworten.
 
 ~~~ábra bands
 cím: Die Bänder des Pragma-Durchschnitts
@@ -121,7 +121,7 @@ sáv: 5 | Stark | ab 4
 
 **Niedrig (zwischen 2 und 3).** Einige praktische Gesichtspunkte kamen vor, entschieden aber nicht.
 
-**Mittel (3–4).** Hintergrund und Zukunft waren ein Gesichtspunkt, aber nicht der einzige. In vielen längeren Beziehungen ist das typisch.
+**Mäßig (3 bis unter 4).** Hintergrund und Zukunft waren ein Gesichtspunkt, aber nicht der einzige.
 
 **Stark (4 oder mehr).** Bei der Wahl deines Partners oder deiner Partnerin hat die praktische Passung viel gezählt. Das ist noch keine Kälte oder Berechnung; es genügt zu prüfen, ob auch die emotionale Seite Raum bekommt.
 
@@ -215,7 +215,7 @@ Zeichne zwei Spalten: was ich weiß (Fakten), was ich fühle (Gefühle). Sieh na
 
 Wähle höchstens drei Bedingungen aus, über die du nicht verhandelst. Den Rest nenne „Wunsch“.
 
-*Achtung:* Wenn du alles als nicht verhandelbar empfindest, kann das auf Angst hindeuten.
+*Achtung:* Wenn du fast alles als nicht verhandelbar empfindest, kann Angst dahinterstehen; dann lohnt es sich, mit jemandem zu sprechen.
 
 ### 3. Das Gespräch über die Zukunft
 

@@ -129,13 +129,13 @@ Die Hingabe kann durch eine sinnvolle Rückmeldung, eine neue Herausforderung od
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Dieser Subskala ordnet die Oberfläche keinen Bereich zu, daher habe ich die drei Bereiche aus den Orientierungswerten der gesamten Skala geliehen; das ist eine lokale Vereinbarung.
+Dieser Subskala ordnet die Oberfläche keinen Bereich zu, daher haben wir die drei Bereiche aus den Orientierungswerten der gesamten Skala geliehen (laut Kopf des Fragebogens unter 2,88, 2,89–4,66 beziehungsweise über 4,66); das ist eine lokale, sehr orientierende Vereinbarung, keine ungarische Norm.
 
-**Niedrig (unter 2,9).** Die Arbeit begeistert dich wenig, du findest sie nicht wichtig oder keinen Anlass für Stolz. Das kann auch vorübergehend sein.
+**Niedrig (unter 2,88).** Die Arbeit begeistert dich wenig, du findest sie nicht wichtig oder keinen Anlass für Stolz. Das kann auch vorübergehend sein.
 
-**Mittel (2,9–4,7).** Bei manchen Aufgaben ist die Begeisterung da, bei anderen nicht, und von Zeit zu Zeit taucht die Frage „lohnt es sich?" auf.
+**Mittel (2,89–4,66).** Bei manchen Aufgaben ist die Begeisterung da, bei anderen nicht, und von Zeit zu Zeit taucht die Frage „lohnt es sich?“ auf.
 
-**Hoch (über 4,7).** Du empfindest deine Arbeit als wichtig und inspirierend und bist stolz darauf. Es lohnt sich zu prüfen, ob du auch Werten außerhalb der Arbeit Raum lässt.
+**Hoch (über 4,66).** Du empfindest deine Arbeit als wichtig und inspirierend und bist stolz darauf. Es lohnt sich zu prüfen, ob du auch Werten außerhalb der Arbeit Raum lässt.
 
 Die Bereiche sind keine Werturteile, sie halten nur dein Verhältnis in der letzten Zeit fest.
 

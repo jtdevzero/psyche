@@ -63,7 +63,7 @@ lépés: Angst | bindet Aufmerksamkeit zu Hause und bei der Arbeit
 
 ## Lebensbereiche
 
-**Arbeit:** Verspätungen, liegen gebliebene Aufgaben, nachlassende Aufmerksamkeit. **Partnerschaft:** Streit über die Verteilung der häuslichen Last wirkt sich auf die Arbeit aus. **Kinder oder ältere Angehörige:** Der Zeitbedarf der Pflege kann unvorhersehbar sein. **Gesundheit:** Anhaltende Anspannung wirkt sich auch auf Schlaf und Energie aus.
+**Arbeit:** Verspätungen, liegen gebliebene Aufgaben, nachlassende Aufmerksamkeit. **Partnerschaft:** Streit über die Verteilung der häuslichen Last wirkt sich auf die Arbeit aus. **Kinder oder ältere Angehörige:** Der Zeitbedarf der Pflege kann unvorhersehbar sein. **Gesundheit:** Anhaltende Anspannung wirkt sich auch auf Schlaf und Energie aus. **Homeoffice:** Die Grenze zwischen Zuhause und Arbeitsplatz kann verschwimmen; deshalb lohnt es sich, Beginn und Ende der Arbeitszeit bewusst festzulegen und mit der Familie zu besprechen, wann du erreichbar bist. **Freundinnen, Freunde und Gemeinschaft:** Wenn du deinen Freundinnen und Freunden nicht sagen kannst, was zu Hause los ist, bleibt die Last allein bei dir.
 
 ## Stärken und blinde Flecken
 

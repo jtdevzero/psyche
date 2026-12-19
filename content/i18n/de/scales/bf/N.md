@@ -147,9 +147,9 @@ lépés: Stärkere Vermeidung | der Kreislauf verengt das Leben
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Eine höhere Gesamtsumme (12–60) bedeutet größere Reaktivität. Die Bereiche unter 30, von 31 bis 42 und über 43 sind lokale Festlegungen der Plattform, keine Normen.
+Eine höhere Gesamtsumme (12–60) bedeutet größere Reaktivität. Die Bereiche 30 Punkte oder weniger, 31–42 und über 43 sind lokale Festlegungen der Plattform, keine Normen. Die Plattform benennt die beiden äußeren Bänder zusätzlich gesondert (bis 22 Punkte „sehr niedrig“, ab 51 „sehr hoch“), sodass insgesamt fünf Bänder erscheinen; in der Beschreibung liest du drei zusammengefasste Bänder.
 
-**Niedrig (unter 30).** Stabiles emotionales Funktionieren. Stress wirft dich weniger aus der Bahn, und du kehrst schnell zur Ruhe zurück.
+**Niedrig (30 oder weniger).** Stabiles emotionales Funktionieren. Stress wirft dich weniger aus der Bahn, und du kehrst schnell zur Ruhe zurück.
 
 **Mittel (31–42).** Der typische Bereich. Es gibt Wellen, die von der Situation und von der Müdigkeit abhängen.
 

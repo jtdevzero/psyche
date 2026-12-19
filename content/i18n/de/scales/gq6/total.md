@@ -124,11 +124,11 @@ Der aufrechterhaltende Kreislauf ist meist die Verbindung von „nichts ist genu
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereiche (35 oder weniger, 36–38, 39 oder mehr) sind Orientierungshilfen der Seite; laut der Seite beruhen sie auf der Verteilung einer amerikanischen Erwachsenenstichprobe. Die Zahl ist quellenmäßig nicht überprüft, an einer ungarischen Stichprobe wurde sie nicht erprobt, einen klinischen Grenzwert gibt es dahinter nicht.
+Die Bereiche (35 oder weniger, 36–38, 39 oder mehr) sind Orientierungshilfen der Seite; laut der Seite beruhen sie auf der Verteilung einer amerikanischen Erwachsenenstichprobe, zeigen also, wo du im Vergleich zu dieser Stichprobe stehst. Die Zahl ist quellenmäßig nicht überprüft, an einer ungarischen Stichprobe wurde sie nicht erprobt, einen klinischen Grenzwert gibt es dahinter nicht. Bei einer Summe zwischen 6 und 42 sind auch 35 Punkte im Durchschnitt 5,8 von 7, also starke Zustimmung.
 
 **Im Vergleich zur US-Stichprobe seltener erlebte Dankbarkeit (6–35).** Innerhalb der Stichprobe liegst du im unteren Viertel, aber das heißt nicht, dass du wenig empfindest: Auch 35 Punkte sind hohe Zustimmung. Wenn der Wert dennoch niedrig ist, deutet er oft auf eine belastete Zeit hin und nicht auf einen Charakterfehler. Es lohnt sich zu schauen, was deine Aufmerksamkeit woandershin zieht.
 
-**Mittel (36–38).** Dankbarkeit ist manchmal da, manchmal tritt sie in den Hintergrund. Das ist der häufigste Bereich und eine gute Grundlage für die Feinabstimmung.
+**Mittel (36–38).** Innerhalb der amerikanischen Stichprobe das obere Ende der unteren Hälfte. Dankbarkeit ist manchmal da, manchmal tritt sie in den Hintergrund, und das ist eine gute Grundlage für die Feinabstimmung.
 
 **Stark (39–42).** Dankbarkeit ist häufig. Das ist eine Stärke, aber kein Pflichtziel: Wenn hinter dem hohen Wert ein Anpassungszwang steht, lohnt es sich, auch das anzuschauen.
 

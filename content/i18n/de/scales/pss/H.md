@@ -71,7 +71,7 @@ lépés: Weniger Kontrolle | du hast die Dinge noch weniger im Griff
 
 ## Lebensbereiche
 
-**Partnerschaft.** Es kann als Gereiztheit oder als Schweigen auftauchen, und dein Partner bezieht es leicht auf sich. **Arbeit.** Es wächst am meisten dort, wo die Prioritäten oft wechseln und du nicht mitreden kannst. **Familie.** In den Jahren mit kleinen Kindern gehört Unvorhersehbarkeit natürlich dazu, deshalb zeigt der Wert auch die Umstände.
+**Partnerschaft.** Es kann als Gereiztheit oder als Schweigen auftauchen, und dein Partner bezieht es leicht auf sich. **Arbeit.** Es wächst am meisten dort, wo die Prioritäten oft wechseln und du nicht mitreden kannst. **Familie.** In den Jahren mit kleinen Kindern gehört Unvorhersehbarkeit natürlich dazu, deshalb zeigt der Wert auch die Umstände. **Gesundheit.** Anhaltende Hilflosigkeit kann sich auch in Schlaf, Essen und Anspannung zeigen; wenn solche körperlichen Zeichen dauerhaft auftreten, kann auch eine Ärztin oder ein Arzt helfen. **Freundschaft.** Wer sich hilflos fühlt, sagt Treffen oft ab, um nicht noch eine Verpflichtung zu haben; die Freundin oder der Freund versteht das leicht als Ablehnung, deshalb lohnt es sich auszusprechen, was gerade los ist.
 
 ## Stärken und blinde Flecken
 
@@ -139,7 +139,7 @@ Die Übungen sind klein. Wenn eine davon den Druck eher erhöht, als dass sie ih
 
 ### 1. Hand und nicht Hand
 
-*Wofür es gut ist:* Du siehst, was zu dir gehört und was nicht. *Wie viel:* zehn Minuten pro Woche. Auf einem Blatt zwei Spalten: In die eine kommt, was du ändern kannst, in die andere, was nicht. *Pass auf:* Mach dir wegen der zweiten Spalte keine Vorwürfe.
+*Wofür es gut ist:* Du siehst, was zu dir gehört und was nicht. *Wie viel:* zehn Minuten pro Woche. Auf einem Blatt zwei Spalten: In die eine kommt, was du ändern kannst, in die andere, was nicht. Ein ausgefülltes Beispiel: „Was ich ändern kann: meine erste Stunde am Morgen, wann ich E-Mails ansehe, eine Bitte an meine Chefin. Was nicht: dass sich die Prioritäten ändern, dass mein Kollege krank ist.“ *Achtung:* Mach dir wegen der zweiten Spalte keine Vorwürfe.
 
 ### 2. Ein Schritt
 

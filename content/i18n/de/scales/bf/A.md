@@ -151,7 +151,7 @@ Den Wert beeinflusst auch deine Lage: Ein andauernder Konflikt bei der Arbeit od
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereiche unter 30, von 31 bis 42 und über 43 sind die eigene Einteilung der Plattform und beruhen nicht auf einer Norm.
+Die Bereiche 12–30, 31–42 und 43–60 sind die eigene Einteilung der Plattform und beruhen nicht auf einer Norm. Die Plattform teilt das untere und das obere Band noch einmal (bei 22 beziehungsweise 50 Punkten), für die Beschreibung genügen aber die drei.
 
 ~~~ábra bands
 cím: Die fünf Bänder der Verträglichkeit
@@ -165,11 +165,11 @@ sáv: 50 | Hoch | 43–50
 sáv: 60 | Sehr hoch | 51–60
 ~~~
 
-**Niedrig (unter 30).** Ein kritischerer, wettbewerbsorientierterer, offenerer Stil. Du bist nicht naiv und richtest dich nicht um jeden Preis nach den Erwartungen anderer.
+**Niedrig (12–30).** Ein kritischerer, wettbewerbsorientierterer, offenerer Stil. Möglicherweise richtest du dich weniger um jeden Preis nach den Erwartungen anderer und beobachtest die Absichten anderer misstrauischer.
 
 **Mittel (31–42).** Ausgewogen. Du arbeitest zusammen, kannst aber auch für dich einstehen, und die Situation bestimmt, welchen Stil du wählst.
 
-**Hoch (über 43).** Ein kooperativer, vertrauensvoller, empathischer Stil. Harmonie und Fürsorge sind dir wichtig.
+**Hoch (43–60).** Ein kooperativer, vertrauensvoller, empathischer Stil. Harmonie und Fürsorge sind dir wichtig.
 
 Kein Bereich ist besser als der andere. Die Frage ist, ob dein Stil zu deinen Beziehungen passt und ob du bei Bedarf wechseln kannst.
 

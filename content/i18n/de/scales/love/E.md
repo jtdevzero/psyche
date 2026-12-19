@@ -215,7 +215,7 @@ Wähle eine Situation, in der Berührung guttun würde. Formuliere sie in einem 
 
 Vereinbart eine Zeit (morgens oder bei der Heimkehr) und haltet eine zehnsekündige Umarmung. Redet dabei nicht.
 
-*Achtung:* Wenn sich einer von euch unwohl fühlt, verkürzt sie oder ändert die Form.
+*Achtung:* Wenn sich einer von euch unwohl fühlt, verkürzt die Übung oder ändert die Form.
 
 ### 4. Einsame Tage
 

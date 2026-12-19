@@ -119,7 +119,7 @@ Die folgenden Bereiche sind eigene Lesehilfen der Seite, keine veröffentlichten
 
 **Mäßiger Bereich.** Bei bestimmten Aufgaben schiebst du regelmäßig auf, kommst aber meist trotzdem zurecht.
 
-**Starker und sehr starker Bereich.** Das Aufschieben schadet häufig deinem Wohlbefinden oder deiner Effektivität. Das ist kein Urteil. In einer schwedischen randomisierten Studie (Rozental et al., 92 Studierende) zeigte schweres Aufschieben mit kognitiver Verhaltenstherapie, in Internet- oder Gruppenform, eine große durchschnittliche Besserung, doch ihre klinische Bedeutung muss noch untersucht werden.
+**Starker und sehr starker Bereich.** Das Aufschieben schadet häufig deinem Wohlbefinden oder deiner Effektivität. Das ist kein Urteil. In der randomisierten Studie von Rozental und Mitarbeitenden erhielten 92 Studierende mit schwerem Aufschieben acht Wochen lang kognitive Verhaltenstherapie (selbstgeleitet, internetbasiert oder in der Gruppe). Die Effektstärke innerhalb der Gruppe war groß (d = 1,29 und 1,24), bei der Nachuntersuchung galten 46,7 % der Teilnehmenden als gebessert, doch laut den Autorinnen und Autoren muss die klinische Bedeutung des Ergebnisses noch untersucht werden. Das bezieht sich auf Studierende und nicht auf den IPS-Wert, und es ist kein Versprechen.
 
 ## Fallbeispiele
 

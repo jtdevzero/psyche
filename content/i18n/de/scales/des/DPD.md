@@ -104,7 +104,7 @@ Drei lokale Bereiche helfen beim Lesen des Durchschnitts.
 
 **Hoch (30 oder mehr).** Die Entfremdung ist häufig und störend. Das ist noch keine Diagnose, aber es ist gut, es mit einer Fachperson zu besprechen, besonders wenn es dir den Alltag erschwert.
 
-[kutatás] Nach den Metaanalysen (Lyssenko u. a., 2018; Kate u. a., 2020) streuen die DES-Durchschnitte zwischen Gruppen und auch zwischen Ländern, deshalb ist der mittlere Bereich nicht selten. Die Bereiche der Plattform sind keine veröffentlichten Schwellen.
+[kutatás] Die Metaanalysen betreffen die Durchschnitte des gesamten DES: Nach der Zusammenfassung von 216 Untersuchungen durch Lyssenko u. a. (2018) unterscheiden sich die Durchschnitte der verschiedenen diagnostischen Gruppen stark (bei dissoziativen Störungen über 35, bei mehreren anderen Störungen über 15), Kate u. a. (2020) sahen in Studierendenstichproben erhebliche Unterschiede zwischen Ländern. Diese Daten beziehen sich auf die gesamte Skala, nicht auf die sechs Items umfassende Subskala und nicht auf die hier verwendeten Bänder 15 und 30. Die Bänder der Plattform sind keine veröffentlichten Schwellen.
 
 ## Fallbeispiele
 

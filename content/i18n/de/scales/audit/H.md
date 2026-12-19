@@ -102,13 +102,13 @@ Die Folgen zeigen sich oft bei besonderen Anlässen, nach einer langen Woche ode
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die drei Bereiche sind hier eine hausinterne Lesehilfe, ohne veröffentlichten Grenzwert dahinter: 0 Punkte, 1–5 Punkte, über 6 Punkte. Für die Gesamtpunktzahl des ganzen AUDIT nutzt die Seite Bereiche, die sich an das WHO-Handbuch anlehnen, aber eine Validierung der ungarischen Übersetzung habe ich nicht gefunden.
+Die drei Bereiche sind hier eine hausinterne Lesehilfe, ohne veröffentlichten Grenzwert dahinter: 0 Punkte, 1–5 Punkte, 6 oder mehr Punkte. Beachte, dass bei den Items 9 und 10 auch die Antwort „ja, aber nicht im letzten Jahr“ 2 Punkte zählt; hinter einer kleineren Summe kann also auch ein älteres Ereignis stehen. Für die Gesamtpunktzahl des ganzen AUDIT nutzt die Seite Bereiche, die sich an das WHO-Handbuch anlehnen, aber eine Validierung der ungarischen Übersetzung habe ich nicht gefunden.
 
-**0 Punkte.** Im letzten Jahr hast du diese Folgen nicht erlebt. Das ist eine gute Nachricht, bedeutet aber nicht, dass der Alkohol in deinem Leben keine Rolle spielt.
+**0 Punkte.** Die dazugehörigen Folgen sind nicht aufgetreten (bei den Items 9–10 auch früher nicht). Das ist eine gute Nachricht, bedeutet aber nicht, dass der Alkohol in deinem Leben keine Rolle spielt.
 
-**1–5 Punkte.** Eine oder zwei Folgen kamen vor. Das ist für sich genommen nicht alarmierend, aber es lohnt sich zu beobachten, was damit zusammenhängt, und mit jemandem darüber zu sprechen, dem du vertraust.
+**1–5 Punkte.** Eine oder zwei Folgen kamen vor, bei den Items 9–10 auch schon früher. Das ist für sich genommen nicht alarmierend, aber es lohnt sich zu beobachten, was damit zusammenhängt, und mit jemandem darüber zu sprechen, dem du vertraust.
 
-**Über 6 Punkte.** Mehrere Folgen sind aufgetreten, oder häufig. Dann lohnt es sich, sich Zeit dafür zu nehmen, dass jemand bei einem ruhigen, urteilsfreien Überblick hilft: ein Hausarzt oder eine Hausärztin oder eine Suchtfachperson. Wenn die Summe des gesamten AUDIT hoch ist, erscheint der Krisen-Unterstützungstext unten zusätzlich gesondert.
+**6 oder mehr Punkte.** Mehrere Folgen sind aufgetreten, oder häufig. Dann lohnt es sich, sich Zeit dafür zu nehmen, dass jemand bei einem ruhigen, urteilsfreien Überblick hilft: eine Hausärztin oder ein Hausarzt oder eine Suchtfachperson. Wenn die Summe des gesamten AUDIT hoch ist, erscheint der Krisen-Unterstützungstext unten zusätzlich gesondert.
 
 ## Fälle
 

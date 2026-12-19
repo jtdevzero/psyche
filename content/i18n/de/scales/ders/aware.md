@@ -165,7 +165,7 @@ Die Bänder ergeben sich aus dem Durchschnitt der drei Items: unter 2,5, zwische
 
 **Deutlicher Mangel (11–15).** Deine Gefühle erreichen dein Bewusstsein meist nicht, oder du lässt sie nicht an dich heran. Das ist keine Krankheit und kein Fehler, es kann Abwehr oder bloße Gewohnheit sein. Wenn du dabei erschöpft, ausgebrannt, innerlich leer bist oder deine körperlichen Beschwerden ungewöhnlich häufig sind, sprich mit jemandem und lass sie auch ärztlich abklären. In der Stichprobe von Hallion und Kolleginnen und Kollegen, die eine Behandlung suchten, war die Messung des Bewusstheits-Bereichs am wenigsten zuverlässig, daher ist eine hohe Zahl kein Urteil, sondern ein Ausgangspunkt.
 
-Eine einzelne Zahl sollte man nicht für sich allein deuten. Vergleiche sie mit dem Klarheits-Bereich und mit dem Gesamtwert: Wenn die Bewusstheit hoch ist, die übrigen aber niedrig, ist wahrscheinlich die Aufmerksamkeit der schwache Punkt; wenn alles hoch ist, ist die gesamte Regulation erschöpft.
+Eine einzelne Zahl sollte man nicht für sich allein deuten. Vergleiche sie mit dem Klarheits-Bereich und mit dem Gesamtwert, aber auf derselben Skala: Bei den Bereichen schaust du auf den Durchschnitt der drei Items (1–5), beim Gesamtwert auf den Durchschnitt der achtzehn Items. Wenn der Durchschnitt der Bewusstheit hoch ist, der der übrigen aber niedrig, kann die Aufmerksamkeit der schwache Punkt sein; wenn der Durchschnitt in mehreren Bereichen hoch ist, zeigen sich an mehreren Stellen Schwierigkeiten, das ist aber keine Diagnose.
 
 ## Fallbeispiele
 

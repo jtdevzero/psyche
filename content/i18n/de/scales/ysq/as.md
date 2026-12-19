@@ -135,11 +135,11 @@ Der aufrechterhaltende Kreislauf: Die Bestätigung beruhigt vorübergehend, was 
 
 Der Durchschnitt liegt zwischen 1 und 6. Die 2,7 und die 4,3 sind die eigenen Bandgrenzen dieser Seite, keine veröffentlichten klinischen Grenzwerte.
 
-**Niedrig.** Die Rückmeldung von außen bereitet Freude, entscheidet aber nicht darüber, wie viel du von dir hältst. Es ist dir nicht gleichgültig, was man sagt, aber du wählst aus, was du ernst nimmst.
+**Niedrig (unter 2,7).** Die Rückmeldung von außen bereitet Freude, entscheidet aber nicht darüber, wie viel du von dir hältst. Es ist dir nicht gleichgültig, was man sagt, aber du wählst aus, was du ernst nimmst.
 
-**Mittel.** In bestimmten Situationen (Arbeit, soziale Medien, neue Gruppe) lastet die Beurteilung stärker auf dir. Es lohnt sich herauszufinden, wo sie am stärksten ist.
+**Mittel (2,7–4,3).** In bestimmten Situationen (Arbeit, soziale Medien, neue Gruppe) lastet die Beurteilung stärker auf dir. Es lohnt sich herauszufinden, wo sie am stärksten ist.
 
-**Hoch.** Das Jagen nach Anerkennung steuert oft deine Entscheidungen und deine Stimmung. Das ist keine Eitelkeit und keine Diagnose; es deutet darauf hin, dass es sich lohnen kann, ein wenig daran zu arbeiten, deinen eigenen inneren Maßstab zu stärken.
+**Hoch (über 4,3).** Das Jagen nach Anerkennung steuert oft deine Entscheidungen und deine Stimmung. Das ist keine Eitelkeit und keine Diagnose; es deutet darauf hin, dass es sich lohnen kann, ein wenig daran zu arbeiten, deinen eigenen inneren Maßstab zu stärken.
 
 Es lohnt sich, dieses Abwägen auch im Tagebuch zu verfolgen: in welcher Situation es sich einschaltet und wie lange es dauert, bis es abklingt.
 

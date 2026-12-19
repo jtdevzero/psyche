@@ -97,13 +97,13 @@ Der aufrechterhaltende Kreislauf: Das Getränk gibt kurzfristig ein gutes Gefüh
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Für diese Subskala gibt es keinen veröffentlichten Schwellenwert; die folgenden drei Stufen sind lediglich eine Lesehilfe, eine hausinterne Festlegung, auf der Grundlage einer lokalen Übersetzung, die nicht validiert ist.
+Für diese Subskala gibt es keinen veröffentlichten Schwellenwert. Die folgenden drei Stufen sind eine hausinterne Vereinbarung: das ungefähr gleich große Drittel des Bereichs 0–12 (0–4, 5–8, 9–12), als Lesehilfe, auf der Grundlage einer lokalen Übersetzung, nicht validiert. Die veröffentlichten AUDIT-C-Trennwerte hängen von Stichprobe und Geschlecht ab, und Reinert und Allen halten auch die 8-Punkte-Grenze des vollständigen AUDIT für senkenswert; deshalb übernimmt die Oberfläche sie nicht.
 
-**Niedrig.** Häufigkeit und übliche Menge des Konsums im letzten Jahr erscheinen mäßig. Das bedeutet keinen Schutz: Wenn du bei den Fragen zu Kontrolle oder Folgen höher gepunktet hast, sind auch diese wichtig.
+**Niedrig (0–4).** Du hast im letzten Jahr seltener getrunken, und dann kleinere Mengen. Das bedeutet keinen Schutz: Wenn du bei den Fragen zu Kontrolle oder Folgen höher gepunktet hast, sind auch diese wichtig.
 
-**Mittel.** Der Konsum spielt in deinem Leben eine bedeutende Rolle. Es lohnt sich zu schauen, an welche Situationen er gebunden ist und wie du dich damit fühlst.
+**Mittel (5–8).** Du trinkst regelmäßig, oder dann mehr. Es lohnt sich zu schauen, an welche Situationen es gebunden ist und wie du dich damit fühlst.
 
-**Hoch.** Das Getränk ist oft, vielleicht in größeren Mengen, präsent. Das ist kein Urteil. Wenn dein AUDIT-Gesamtwert 20 erreicht, zeigt die Seite einen unterstützenden Informationsblock, und ein Gespräch mit der Hausärztin oder dem Hausarzt oder einer Suchtberatung kann ein guter Schritt sein.
+**Hoch (9–12).** Alkohol ist oft, vielleicht in größeren Mengen, präsent. Das ist kein Urteil. Wenn dein AUDIT-Gesamtwert 20 erreicht, zeigt die Seite einen unterstützenden Informationsblock. Ein Gespräch mit der Hausärztin oder dem Hausarzt oder einer Suchtberatung kann ein guter Schritt sein.
 
 ## Fälle
 

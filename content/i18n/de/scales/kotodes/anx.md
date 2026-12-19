@@ -325,7 +325,7 @@ Es folgen vier Versuche. Wenn bei der Übung starke Angst, Panik, anhaltende Nie
 
 Wenn du den Drang zum Kontrollieren oder zu einer weiteren Nachricht spürst, schreib die Uhrzeit auf und warte neun Minuten. Atme währenddessen langsam oder bewege dich ein wenig. Entscheide danach, ob du die Nachricht noch brauchst.
 
-*Gib acht:* Das Ziel ist nicht das Zurückhalten, sondern dass du die Entscheidung wählst. Wenn es ein Zeichen für eine echte Gefahr gibt, handle sofort.
+*Achtung:* Das Ziel ist nicht das Zurückhalten, sondern dass du die Entscheidung wählst. Wenn es ein Zeichen für eine echte Gefahr gibt, handle sofort. Das Telefon, den Aufenthaltsort oder die Nachrichten des anderen zu kontrollieren ist keine Beruhigung: Für den anderen ist es eine Kränkung, und es verschlechtert auch die Beziehung.
 
 ### 2. Signal, Geschichte, Körper
 

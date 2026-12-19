@@ -72,7 +72,7 @@ Ein niedriger Wert zeigt, dass du tagsüber meist wach bist; der blinde Fleck is
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Grenzen sind lokale Orientierungsbereiche; die ungarische Fassung ist nicht validiert.
+Die Grenzen sind lokale Orientierungsbereiche; die ungarische Fassung ist nicht validiert. Die Einteilung folgt der gängigen ESS-Auslegung, eine veröffentlichte Quelle dafür haben wir nicht überprüft, und die Studie von Rosenthal und Dolan handelt von der Sensitivität des Grenzwerts 10, nicht von den Bändern.
 
 ~~~ábra bands
 cím: Die Punktzahl der Tagesschläfrigkeit
@@ -84,7 +84,7 @@ sáv: 15 | Mittel | 13–15
 sáv: 24 | Schwer | 16–24
 ~~~
 
-**0–10:** Die Tagesschläfrigkeit fällt nicht aus dem Rahmen. **11–12:** leicht. **13–15:** mittel. **16–24:** stark. Nach Rosenthal und Dolan (2008) war die Sensitivität des Grenzwerts 10 bei der Erkennung von Apnoe gering (66 %), und in einer klinischen Stichprobe wurde der Grenzwert 8 vorgeschlagen (76 %). Ein niedriger Wert schließt also ein Problem nicht aus, und ein hoher ist kein Beweis dafür.
+**0–10:** Die Tagesschläfrigkeit fällt nicht aus dem Rahmen (Normalbereich). **11–12:** leicht. **13–15:** mittel. **16–24:** schwer. Rosenthal und Dolan (2008) analysierten die Daten von 268 Patientinnen und Patienten, bei denen eine Apnoe bereits diagnostiziert war: Bei der Erkennung einer Apnoe (Apnoe-Hypopnoe-Index 5 oder mehr) betrug die Sensitivität beim vorgeschlagenen Grenzwert 10 66 %, bei 8 dagegen 76 %; deshalb wurde für das klinische Screening der Grenzwert 8 vorgeschlagen. Ein niedriger Wert schließt ein Problem also nicht aus, und ein hoher ist kein Beweis dafür.
 
 ## Fallbeispiele
 

@@ -96,7 +96,7 @@ Die Schwierigkeit zeigt sich vor allem in Situationen, in denen plötzlich oder 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Seite kennzeichnet drei Bereiche: bis 51, 52–60 und über 61. Das sind keine veröffentlichten Grenzwerte, sie helfen nur bei der Orientierung.
+Die Seite kennzeichnet drei Bereiche: bis 51, 52–60 und ab 61. Die Grenze 61 ist ein in der Literatur verwendeter Wert (Franz u. a. 2008), die übrigen sind lokale Einteilungen; die ungarische Übersetzung ist nicht validiert, und die Bänder sind keine Diagnosen.
 
 ~~~ábra bands
 cím: Die drei Bereiche der TAS-20-Gesamtsumme
@@ -108,11 +108,11 @@ sáv: 60 | Mittlerer Bereich | 52–60
 sáv: 100 | Höherer Bereich | 61–100
 ~~~
 
-**Der erste Bereich.** Du weißt meist, was in dir vorgeht, und kannst es auch aussprechen. Das ist keine Garantie dafür, dass du dich immer genau siehst.
+**Niedrigerer Bereich (bis 51).** Du weißt meist, was in dir vorgeht, und kannst es auch aussprechen. Das ist keine Garantie dafür, dass du dich immer genau siehst.
 
-**Eine mittlere Summe.** In bestimmten Situationen, zum Beispiel bei Wut oder Müdigkeit, verschwimmt das Bild.
+**Mittlerer Bereich (52–60).** In bestimmten Situationen, zum Beispiel bei Wut oder Müdigkeit, verschwimmt das Bild.
 
-**Der dritte Bereich.** Gefühle zu erkennen und auszusprechen, stockt oft. Das ist ein Bereich, den man entwickeln kann, kein Charakterfehler: Beobachtung, das Verfolgen von Körpersignalen und ein geduldiges Gegenüber können viel beitragen. Wenn die Zahl auch deine momentane Belastung widerspiegelt, kann sie sich mit dem Nachlassen der Belastungen verändern.
+**Höherer Bereich (ab 61).** Gefühle zu erkennen und auszusprechen, stockt oft. Das ist ein Bereich, den man entwickeln kann, kein Charakterfehler: Beobachtung, das Verfolgen von Körpersignalen und ein geduldiges Gegenüber können viel beitragen. Wenn die Zahl auch deine momentane Belastung widerspiegelt, kann sie sich mit dem Nachlassen der Belastungen verändern.
 
 ## Fälle
 
