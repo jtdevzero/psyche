@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.98 – Fordítási kör (angol, német) és címsorhierarchia (2026-12-19)
+
+- **Hosszabb szövegek mindkét nyelven teljesek:** az `i18n-prose-check` szerint en és de is 2996/2996 szöveg (31 398 szó); korábban 2882/2996 (114 hiányzott: esetek, könyvtár, jelenetek, esszék, gyakorlatok).
+- **Javított magyar fejezetek újrafordítva (en és de):** YSQ ED, YSQ FA, MSPSS, WHO-5; a GRIT PE és az UWES VI bekezdésszáma a magyarral egyezik (96 és 120).
+- **Német fejezetek szinkronja (részleges):** 77 fejezetben a sávhatárok, a biztonsági sorok és a környezeti bekezdések a magyarhoz igazítva; hibás számok javítva (pl. SAPS, AUDIT H, TAS, UWES DE, SAS), a VIA „remény" fejezetben a krízisszöveg (116-123, 112) visszakerült, 22 gyakorlatban a „Vigyázz" figyelmeztetés. A három magyar birtokos végű névalak javítva, a teljességi teszt ismert maradéklistája üres (0).
+- **Felületi szótár:** az en/ui.json és de/ui.json a 10.92–10.97 kiadások új szövegeivel és a futásidőben talált, eddig fordítatlan feliratokkal bővült (forráscímkék, hivatkozások szerzői kötőszavai, kártyák, útvonaloldal). Felmérés a futó oldalon fiktív profillal: a fordítatlan szövegek száma 2726-ról 665-re csökkent (angol, 29 nézet).
+- **Címsorhierarchia:** minden nézeten pontosan egy h1, és nincs szintugrás (aria-level normalizáló a `src/core/dom.mjs`-ben, a megjelenés nem változik); új `tests/browser-headings-test.mjs` (56 korábbi h1→h3 ugrás → 0).
+- **Szándékosan kihagyva:** a 160 karakternél vágott felmérési kulcsok, a több szövegcsomópontra tört mondatok és a nem ellenőrzött könyvcímek nem kerültek a szótárba; a `confirm()` ablakok és a nem csomópontos szövegek magyarul maradnak (kódváltoztatás kell).
+- **Nem történt meg:** anyanyelvi lektorálás (en, de); a német hosszú blokkok teljes újrafordítása (158 blokk legalább 38%-kal rövidebb a magyarnál); az angol fejezetek blokkszintű összevetése a magyarral.
+- Nem módosult: mentésformátum, pontozás, krízisszabályok.
+
 ## 10.97 – Vizuális egység, importpróba, tartalmi mintavétel (2026-12-18)
 
 - **Vizuális egység (mért):** a `.panel` kártya a többi kártyaszint tokenjeit kapta (sugár 22 → 20 px, azonos árnyék; Eredményeim, Napló, Idősor, Beállítások, Eredmény); a hálónézet nagyítógombjai 44 px szélesek. Új teszt: `browser-visual-unity-test` (19 nézet, 4 téma/szélesség kombináció). A kezdőlapon kívüli főnézeteken axe-core 0 hiba. **Nem javított, jelzett:** h1→h3 címsorugrások több nézeten, a kártyabeágyazás mélysége (szerkezeti átalakítás, szemrevételezett kiadásba való).
