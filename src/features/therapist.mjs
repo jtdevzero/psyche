@@ -164,10 +164,10 @@ ${list.length?'<ul class="thList">'+list.map(c=>`<li><a href="#therapist/c/${thE
  main.querySelectorAll('[data-thdel]').forEach(b=>b.onclick=async()=>{
   const id=b.dataset.thdel,c=Object.hasOwn(v.clients,id)?v.clients[id]:null
   if(!c)return
-  const typed=prompt('A végleges törléshez írd be a kódot: '+c.code)
+  const typed=prompt(dlg('A végleges törléshez írd be a kódot: {code}',{code:c.code}))
   if(typed===null)return
   if(typed.trim()!==c.code){THQ('#thMsg').textContent='A kód nem egyezik, a törlés nem történt meg.';return}
-  if(!confirm('Végleges törlés: '+c.code+'. Az adat nem állítható vissza. Folytatod?'))return
+  if(!confirm(dlg('Végleges törlés: {code}. Az adat nem állítható vissza. Folytatod?',{code:c.code})))return
   try{thDeleteClient(v,id);await thPersist();redo()}catch(err){THQ('#thMsg').textContent=err.message}
  })
  THQ('#thIdle').onchange=async e=>{v.settings.idleMin=Number(e.target.value);await thPersist();thStartIdle()}

@@ -791,7 +791,7 @@ function today(){
 
  // 10.99 · mai kártya: lusta modul; hibánál a kezdőlap a kártya nélkül is teljes
  const pd=active?practiceEntries(active).findIndex(x=>!x):-1
- import('./src/features/today-card.mjs').then(m=>{
+;(typeof todayCardModel==='function'?Promise.resolve({todayCardModel,todayCardHtml}):import('./src/features/today-card.mjs')).then(m=>{
   const slot=$('#todayCardSlot');if(!slot||locked||stale)return
   const model=m.todayCardModel({state,ids,C,started,answered,latest,related,dueKinds:dueReminders(state).map(r=>r.kind),activePractice:active&&pd>=0?{id:active,day:pd}:null,today:localDay()})
   slot.outerHTML=m.todayCardHtml(model,{crisisBlock,crisisKindsOfRow})
