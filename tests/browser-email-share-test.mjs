@@ -76,7 +76,7 @@ try{
  // 3. krízisre utaló eredmény: a levélben csak a támogatási sor, a riportfájlban a blokk
  {
   const {ctx,page}=await fresh({share:true});await load(page,crisisFile)
-  await page.goto(url+'#result/'+(T0+3e5));await page.waitForSelector('#mail70Go')
+  await page.goto(url+'#result/'+(T0+3e5));await page.click('.quietReveal');await page.waitForSelector('#mail70Go')
   await page.uncheck('#mail70Bk');await page.click('#mail70Go');await page.waitForFunction(()=>window.__mail.shared.length)
   const t=(await mail(page)).shared[0];assert.ok(!FORBID.test(t.text+t.title),t.text);assert.match(t.text,/116-123/);assert.match(t.text,/112/);assert.equal(t.names.length,1)
   await ctx.close()

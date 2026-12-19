@@ -20,7 +20,7 @@ import {dueReminders,remindersHtml,remindersPage,reminderPrefs,setReminderPrefs,
 import {auditPage} from './src/features/audit-page.mjs'
 import {auditPublic} from './src/generated/audit-public.mjs'
 import {seal,unpack,mergeProfile,migrate7,scoringRevision} from './backup.mjs'
-import {crisisKinds,crisisKindsOfRow,crisisBlock,crisisRows,loadCrisisLang} from './src/features/crisis.mjs'
+import {quietOpen,quietClose,bindQuiet,crisisKinds,crisisKindsOfRow,crisisBlock,crisisRows,loadCrisisLang} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
 import {thTaskView} from './src/features/therapist-task.mjs'
@@ -363,14 +363,15 @@ function result(r){
  const m=C[r.id],old=state.history.find(x=>x.id===r.id&&x.time<r.time)
  const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
  panel(`<a href="#history" class="tag">← Eredményeim</a><h1 class=h2like>${esc(m.title)}</h1><small>${stamp(r.time)}</small>
- ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${crisisBlock(crisisKindsOfRow(r))}${readToggle()}<div class="resultbody" data-mode="${readMode()}"><h3>${clean(r.h||'Skálaértékek')}</h3>${resultLead(r)}
+ ${crisisBlock(crisisKindsOfRow(r))}${quietOpen(crisisKindsOfRow(r))}${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${readToggle()}<div class="resultbody" data-mode="${readMode()}"><h3>${clean(r.h||'Skálaértékek')}</h3>${resultLead(r)}
  ${overviewRow(r,old,state.history.filter(x=>x.id===r.id&&x.time<=r.time).length)}${old?det(changeBoard(old,r,dateOnly)+ysqHighChange(old,r)):''}${qk('<div id="recSlot"></div>')}
  ${det(scaleMap6(r,old)+trendPanels(state.history.filter(x=>x.id===r.id&&x.time<=r.time),stamp)+(r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)))}
  ${Object.keys(r.d).length?`<div class="detail-only"><label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><label> Időszak <select id="windowDays"><option value="0">Összes mérés</option><option value="30">30 nap</option><option value="90">90 nap</option><option value="365">365 nap</option></select></label><div id="trend"></div></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
  ${ysqHigh(r)}${det(resultGuide(r))}${qk('<h3>Mit jelentenek az eredményeid?</h3>'+Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join(''))}
  <a class="tag" href="#profile/${r.id}">Kapcsolódási térkép és saját célok →</a>${r.id==='gq6'&&r.d.total?`<p>Hat tétel átlaga · ${fmt(r.d.total[1]/6)} / 7</p>`:''}${det(sourceNote(r.id)+explorer(r)+personalReading(r)+relatedMap(r.id)+journalGuide(r.id)+insight(r))}</div>
  <div id="mailSlot"></div>
- <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>`)
+ <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>${quietClose(crisisKindsOfRow(r))}`)
+ bindQuiet(main)
  useRun('mountMail',{el:$('#mailSlot'),getRows:()=>[r],state},location.hash)
  fillRecommendation(r,state.history.filter(x=>x.id===r.id&&x.time<r.time).length)
  bindMap6(main);bindReadMode()

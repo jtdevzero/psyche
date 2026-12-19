@@ -1114,3 +1114,5 @@ main .tools button:is(#minus7,#plus7){min-width:44px}
 .todayCard{margin:0 0 16px;display:grid;gap:6px}.todayCard h2{margin:2px 0}.todayCard .todayWhy{margin:0;max-width:70ch;color:var(--muted)}
 .todayCard .tools{align-items:center;margin-top:8px}.todayCard .todayAlt{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .dark .todayCard .todayAlt{color:#b8baff}.todayCard .crisis{margin:8px 0}
+/* 10.99 · csendes mód: nyugodt mondat és egy gomb a krízisblokk alatt; a részletes eredmény alapból rejtett */
+.quiet{margin:18px 0 8px}.quiet .quietNote{color:inherit;font-size:1.0625rem;line-height:1.6;max-width:68ch;margin:0 0 14px}.quiet .quietReveal{min-height:44px}.quietBody[hidden]{display:none}.quietBody:focus{outline:none}
