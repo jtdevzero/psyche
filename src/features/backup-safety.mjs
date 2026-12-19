@@ -56,7 +56,7 @@ export async function mountBackupSafety(ctx,el){
   q('#bkQuota').textContent=usageText(s.est)
   q('#bkAsk').hidden=!(s.supported&&!s.persisted&&typeof navigator.storage.persist==='function')
  }
- (globalThis.psycheUse?.mountMail?Promise.resolve():import('./use-mail.mjs')).then(()=>globalThis.psycheUse.mountMail({el:q('#bkMail'),state:ctx.state,kind:'backup'})).catch(()=>{})
+ (globalThis.psycheUse?.mountMail?Promise.resolve():import('./use-mail.mjs')).then(()=>globalThis.psycheUse.mountMail({el:q('#bkMail'),getState:()=>ctx.state,kind:'backup'})).catch(()=>{})
  paint()
  q('#bkAsk').onclick=async()=>{
   const b=q('#bkAsk');b.disabled=true

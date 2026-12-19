@@ -114,9 +114,10 @@ export async function deliver70({files,lang='hu',rows=[],withBackup=false,kind='
  return {via:'mailto',subject,body,url}
 }
 const ml70Icon='<svg class="mail70-i" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>'
-// Felület. a: {el, getRows:()=>rows, getReport?:()=>object|null, state, kind?}; kind 'backup': csak mentés (Beállítások).
+// Felület. a: {el, getRows:()=>rows, getReport?:()=>object|null, state | getState:()=>state, kind?}; a getState a küldés pillanatában olvassa az állapotot (a csatolt mentés nem lehet régebbi, mint a képernyő); kind 'backup': csak mentés (Beállítások).
 export function mountMail(a){
- const {el,state}=a;if(!el)return
+ const {el}=a;if(!el)return
+ const curState=()=>typeof a.getState==='function'?a.getState():a.state
  const backupOnly=a.kind==='backup',getRows=a.getRows||(()=>[])
  el.innerHTML=`<section class="pane mail70" aria-labelledby="mail70h"><h3 id="mail70h">${ml70Icon} Küldés e-mailben</h3>
  <p>A levélbe rövid, nem diagnosztikai összefoglaló kerül, tételes válaszok nélkül. A részletek a csatolt fájlokban vannak. Az alkalmazás nem küld hálózati kérést: a levelet a leveleződ küldi el.</p>
@@ -148,7 +149,7 @@ export function mountMail(a){
   b.disabled=true
   try{
    const rows=getRows(),report=backupOnly?null:a.getReport?a.getReport():reportFile70(rows)
-   const files=await files70({report,state,withBackup,password:withBackup?pw:''})
+   const files=await files70({report,state:curState(),withBackup,password:withBackup?pw:''})
    const lang=pickLang(),r=await deliver70({files,lang,rows,withBackup,kind:backupOnly?'backup':'result'})
    if(!el.isConnected)return
    if(r.via==='cancelled')out.textContent='Megszakítottad, nem történt küldés.'
