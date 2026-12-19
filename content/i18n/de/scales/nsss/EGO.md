@@ -108,13 +108,13 @@ Der Kreislauf wirkt auch in die Gegenrichtung: Eine gute Erfahrung bringt mehr O
 
 Der Wert ist die Summe der zehn Aussagen (10–50). Die Grenzen sind lokale Konventionen; für die Skala gibt es keine ungarischen Vergleichsdaten.
 
-**Niedrig (unter 30).** Du bist mit deinem eigenen sexuellen Erleben deutlich unzufrieden. Das kann vorübergehend sein (Krankheit, Stress, Beziehungskrise) und auch anhaltend. Es lohnt sich zu unterscheiden, bei welcher Aussage der Wert am tiefsten fällt.
+**Niedrig (unter 30).** Mit deinem eigenen sexuellen Erleben bist du eher unzufrieden oder höchstens neutral (29 Punkte entsprechen im Durchschnitt 2,9 pro Aussage). Das kann vorübergehend sein (Krankheit, Stress, Beziehungskrise) und auch anhaltend. Es lohnt sich zu unterscheiden, bei welcher Aussage der Wert am tiefsten fällt.
 
 **Mittel (30–39).** Deine Erfahrung ist gemischt: Es gibt gute und weniger gute Teile. Die Aussagen einzeln durchzugehen zeigt, wo es sich lohnen würde anzufangen.
 
 **Hoch (über 40).** Du bist von deiner eigenen Seite her zufrieden. Das garantiert nicht, dass es dein Partner oder deine Partnerin auch ist, deshalb lohnt es sich, auch die andere Subskala anzusehen.
 
-Kein Band ist ein Urteil. Die Frage ist immer, was du für gut genug hältst.
+Kein Band ist ein Urteil.
 
 ## Fallbeispiele
 

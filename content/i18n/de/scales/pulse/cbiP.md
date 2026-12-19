@@ -96,13 +96,13 @@ lépés: Noch mehr Müdigkeit | der Kreislauf beginnt von vorn
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die folgenden drei Bereiche helfen nur beim Lesen der Zahl; weder ein fachlicher Schwellenwert noch ungarische Daten stehen dahinter.
+Die folgenden drei Bereiche helfen nur beim Lesen der Zahl; weder ein fachlicher Schwellenwert noch ungarische Daten stehen dahinter. Die App bildet keine Bänder: Die Bereiche ergeben sich aus den Antwortbezeichnungen (25 ist „selten“, 50 „manchmal“, 75 „oft“), als lokale Lesehilfe, nicht validiert.
 
-**Niedriger Wert.** Die meisten der sechs Aussagen empfindest du selten als zutreffend. Das kann bedeuten, dass du tatsächlich ausgeruht bist, aber auch, dass du dich an die Müdigkeit gewöhnt hast.
+**Niedriger Wert (ca. 0–25).** Die meisten der sechs Aussagen empfindest du selten als zutreffend. Das kann bedeuten, dass du tatsächlich ausgeruht bist, aber auch, dass du dich an die Müdigkeit gewöhnt hast.
 
-**Mittlerer Wert.** Manchmal macht sich Leere bemerkbar. Hier zählt vor allem die Richtung der Veränderung: Steigt der Wert seit zwei, drei Monaten, lohnt es sich zu handeln, bevor er weiter wächst.
+**Mittlerer Wert (ca. 25–60).** Manchmal macht sich Leere bemerkbar. Hier zählt vor allem die Richtung der Veränderung: Steigt der Wert seit zwei, drei Monaten, lohnt es sich zu handeln, bevor er weiter wächst. Als Leseregel (lokal, nicht validiert): Ein Anstieg um mehr als zehn Punkte in zwei aufeinanderfolgenden Monaten ist eine Frage wert, was sich verändert hat. Kleinere Schwankungen solltest du nicht überdeuten, denn der Durchschnitt der sechs Fragen hängt auch von der Stimmung und der aktuellen Woche ab.
 
-**Hoher Wert.** Die Müdigkeit ist häufig, vielleicht ständig da. Auf eine Krankheit lässt sich daraus nicht schließen, aber wenn es seit Monaten so ist und deine Arbeit oder deine Beziehungen darunter leiden, sprich mit einer Hausärztin, einem Hausarzt oder einer Psychologin.
+**Hoher Wert (ca. über 60).** Die Müdigkeit ist häufig, vielleicht ständig da. Auf eine Krankheit lässt sich daraus nicht schließen, aber wenn es seit Monaten so ist und deine Arbeit oder deine Beziehungen darunter leiden, sprich mit einer Hausärztin, einem Hausarzt oder einer Psychologin.
 
 ## Fälle
 

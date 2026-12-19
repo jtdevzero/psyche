@@ -113,13 +113,13 @@ lépés: Weniger Lernen | die Aufmerksamkeit verblasst weiter
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereiche (unter 18, 18–26, 27–35, über 36) sind eigene Konventionen, der Wert ist die Summe der neun Aussagen (9–45).
+Die Bereiche der Oberfläche (17 oder weniger, 18–26, 27–35, 36–45) sind eigene Konventionen, der Wert ist die Summe der neun Aussagen (9–45).
 
-**Sehr niedrig und niedrig (unter 27).** Du achtest wenig auf deine sexuellen inneren Zustände oder suchst dafür gewöhnlich keine Worte. Das kann ein natürlicher Stil sein, Abwehr oder die Lenkung der Aufmerksamkeit auf einen anderen Bereich. Wenn es dich nicht stört, gibt es nichts zu ändern.
+**Sehr niedrig und niedrig (26 oder weniger; auf der Oberfläche gilt ab 18 „niedrig“).** Du achtest wenig auf deine sexuellen inneren Zustände oder suchst dafür gewöhnlich keine Worte. Das kann ein natürlicher Stil sein, Abwehr oder die Lenkung der Aufmerksamkeit auf einen anderen Bereich. Wenn es dich nicht stört, gibt es nichts zu ändern.
 
 **Mittel (27–35).** Je nach Situation bemerkst du deine Gefühle und denkst darüber nach. In vielen Situationen zeigt es einfach, dass sich deine Aufmerksamkeit flexibel bewegt.
 
-**Hoch (über 36).** Du beschäftigst dich viel und gern mit deiner inneren sexuellen Welt. Das kann reiche Selbsterkenntnis sein, aber auch Überanalyse. Was davon es ist, entscheidet sich daran, ob es Erleichterung oder Spannung bringt.
+**Hoch (36–45).** Du beschäftigst dich viel und gern mit deiner inneren sexuellen Welt. Das kann reiche Selbsterkenntnis sein, aber auch Überanalyse. Was davon es ist, entscheidet sich daran, ob es Erleichterung oder Spannung bringt.
 
 Kein Bereich ist ein Werturteil.
 

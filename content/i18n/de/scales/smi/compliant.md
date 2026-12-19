@@ -150,9 +150,9 @@ Der Mittelwert liegt zwischen 1 und 6. Die Bereichsgrenzen (um 2, 3, 4 und 5) ha
 
 **Sehr niedrig und niedrig (unter 3).** Gehorsame Anpassung ist bei dir selten. Das kann auf starke Selbstbestimmung und sichere Grenzen hinweisen, aber es kann auch sein, dass die Schwierigkeit auf der entgegengesetzten, starreren Seite liegt: Du gibst schwer nach, auch wenn es sich lohnen würde. Der Modus des Unterwürfigen wirkt zudem manchmal verdeckt (mit Aufschieben oder Schweigen statt Neinsagen), und das erfassen die fünf Items nicht.
 
-**Mittel (3–4).** Manchmal, in bestimmten Situationen oder mit bestimmten Menschen, passt du dich mehr an als nötig. Hier lohnt es sich zu schauen, in wessen Nähe das vorkommt: bei der Chefin, beim Partner, bei einem Elternteil?
+**Mittel (3,0–3,9).** Manchmal, in bestimmten Situationen oder mit bestimmten Menschen, passt du dich mehr an als nötig. Hier lohnt es sich zu schauen, in wessen Nähe das vorkommt: bei der Chefin, beim Partner, bei einem Elternteil?
 
-**Hoch und sehr hoch (über 4).** Gehorsame Anpassung bestimmt oft dein Leben, und vielleicht kennst du auch ihre Folgen: Müdigkeit, Groll, das Gefühl, deine Stimme verloren zu haben. Das ist kein Fehler, sondern eine erlernte Strategie, die dir einst vielleicht geholfen hat und die man auch anders lernen kann. Wenn hinter dem Gehorsam Angst, Drohung oder Misshandlung stehen, bleib nicht allein: Such dir eine Fachperson oder ruf die 116-123 (Ungarn) an, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+**Hoch und sehr hoch (ab 4,0).** Gehorsame Anpassung bestimmt oft dein Leben, und vielleicht kennst du auch ihre Folgen: Müdigkeit, Groll, das Gefühl, deine Stimme verloren zu haben. Das ist kein Fehler, sondern eine erlernte Strategie, die dir einst vielleicht geholfen hat und die man auch anders lernen kann. Wenn hinter dem Gehorsam Angst, Drohung oder Misshandlung stehen, bleib nicht allein: Such dir eine Fachperson oder ruf die 116-123 (Ungarn) an, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 Die Zahl zeigt, wie häufig dieses Muster ist; über deinen Wert sagt sie nichts aus.
 

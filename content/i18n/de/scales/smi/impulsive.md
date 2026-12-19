@@ -136,7 +136,7 @@ Die überkompensierende Strenge ist besonders häufig: Der Modus des Strafenden 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereiche (unter beziehungsweise über 2, 3, 4 und 5) sind lokale Vereinbarungen, keine klinischen Schwellenwerte. Bei fünf Items verschiebt eine Antwort den Durchschnitt um 0,2.
+Die Bänder (sie verlaufen bei 2, 3, 4 und 5 Punkten: unter 2 sehr niedrig, 2–2,99 niedrig, 3–3,99 mittel, 4–4,99 hoch, 5 oder mehr sehr hoch) sind lokale Vereinbarungen, keine klinischen Schwellenwerte. Bei fünf Items verschiebt eine Antwort den Durchschnitt um 0,2.
 
 ~~~ábra bands
 cím: Die Bänder des Durchschnitts „Impulsives Kind“
@@ -154,7 +154,7 @@ sáv: 6 | Sehr hoch | ab 5
 
 **Mittel (3–3,99).** Der Zustand führt von Zeit zu Zeit. Wahrscheinlich gibt es Situationen, in denen du leichter ausrutschst (müde, gestresst, in einer bestimmten Umgebung), und solche, in denen nicht. Es lohnt sich herauszufinden, welche das sind.
 
-**Hoch und sehr hoch (über 4).** Der Zustand steuert oft. Das heißt nicht, dass du krank oder hilflos bist. Es zeigt an, dass in deinem Alltag häufig das „Jetzt“ siegt, und es lohnt sich zu prüfen, welchen Schaden und welchen Vorteil es bringt. Wenn die Folgen dauerhaft sind (Schulden, Verlust von Beziehungen, Substanzgebrauch, Unfallgefahr), suche fachliche Hilfe.
+**Hoch (4–4,99) und sehr hoch (5 oder mehr).** Der Zustand steuert oft. Das heißt nicht, dass du krank oder hilflos bist. Es zeigt an, dass in deinem Alltag häufig das „Jetzt“ siegt, und es lohnt sich zu prüfen, welchen Schaden und welchen Vorteil es bringt. Wenn die Folgen dauerhaft sind (Schulden, Verlust von Beziehungen, Substanzgebrauch, Unfallgefahr), suche fachliche Hilfe.
 
 Das Ergebnis handelt von der letzten Zeit. Nach einem abgeschlossenen schweren halben Jahr kann der Punktwert bei erneuter Messung anders sein.
 

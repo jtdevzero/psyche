@@ -113,7 +113,7 @@ lépés: Erleichterung | verstärkt die nächste Vorsicht
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die drei Bereiche sind eine lokale Hilfe, keine Schwelle aus der Fachliteratur: Ein Mittelwert von 1,0–2,0 ist niedriger, 2,1–3,0 mittel, 3,1–4,0 höher.
+Die drei Bereiche sind eine lokale Hilfe, keine Schwelle aus der Fachliteratur: Ein Mittelwert bis höchstens 2,0 ist niedriger, über 2,0 bis höchstens 3,0 mittel, über 3,0 ein höherer Mittelwert.
 
 **Niedrigerer Mittelwert.** Äußere Umstände kühlen deine Erregung selten ab. Das kann Unbefangenheit sein, aber es lohnt sich zu prüfen, ob du trotzdem an Schutz und an die Gefühle des anderen denkst.
 

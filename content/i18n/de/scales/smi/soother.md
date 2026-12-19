@@ -141,7 +141,7 @@ Nach dem Modusmodell gehört der Ablenkende Selbstberuhiger zu den vermeidenden 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereiche (2, 3, 4, 5) wurden von den Redakteuren der Anwendung festgelegt, eine klinische Untersuchung steht nicht dahinter. Schon eine einzige Antwort kippt den Durchschnitt um 0,2, baue deshalb nicht auf Zehntel.
+Die Grenzen (2, 3, 4, 5) wurden von den Redakteurinnen und Redakteuren der Anwendung festgelegt, eine klinische Untersuchung steht nicht dahinter. Die Oberfläche verwendet fünf Bänder: unter 2 sehr niedrig, zwischen 2 und 3 niedrig, zwischen 3 und 4 mittel, zwischen 4 und 5 hoch, 5 oder mehr sehr hoch. Schon eine einzige Antwort kippt den Durchschnitt um 0,2, baue deshalb nicht auf Zehntel.
 
 **Unter 2.** Das unangenehme Gefühl erreicht dich meist, und du weichst ihm gewöhnlich nicht aus. Das kann ein guter emotionaler Kontakt sein, es kann aber auch sein, dass deine Gewohnheiten nicht zu den fünf Fragen passen: zum Beispiel wenn bei dir ein einziges, nicht genanntes Mittel (Spielen, Einkaufen) der Fluchtweg ist.
 
@@ -149,9 +149,9 @@ Die Bereiche (2, 3, 4, 5) wurden von den Redakteuren der Anwendung festgelegt, e
 
 **Zwischen 3 und 4.** Unter Druck lenkst du dich regelmäßig ab. Es lohnt sich schon, die Auslöser zu benennen und vorab zu überlegen, was die andere Wahl sein könnte.
 
-**Zwischen 4 und 5.** Die Flucht ist die allgemeine Antwort auf schwere Momente. Dann lohnt es sich, mit jemandem zu sprechen und zu überdenken, was sie kostet: Zeit, Geld, Schlaf, Beziehungen, Gesundheit.
+**Zwischen 4 und 5 (hoch).** Die Flucht ist die allgemeine Antwort auf schwere Momente. Dann lohnt es sich, mit jemandem zu sprechen und zu überdenken, was sie kostet: Zeit, Geld, Schlaf, Beziehungen, Gesundheit.
 
-**Über 5.** Der Modus übernimmt fast immer die Führung. Das ist kein schlechtes Zeichen und kein Urteil, aber ein Gespräch mit einer Fachperson lohnt sich hier ernsthaft. Besonders, wenn die Gewohnheit deine Gesundheit oder deine Sicherheit gefährdet.
+**5 oder mehr.** Die Oberfläche nennt dies das Band „sehr hoch / dominant“: Der Modus ist im Alltag oft präsent. Das ist kein Urteil, aber ein Gespräch mit einer Fachperson lohnt sich hier schon, besonders wenn die Gewohnheit deine Gesundheit oder deine Sicherheit gefährdet.
 
 Die Berechnung ist eine Selbstauskunft über das letzte halbe Jahr. Eine Zeit der Trauer, Überlastung oder Genesung von einer Krankheit kann den Wert auffällig erhöhen, und ein ruhiger Monat kann ihn senken.
 

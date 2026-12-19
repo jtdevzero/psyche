@@ -103,13 +103,13 @@ Der aufrechterhaltende Kreislauf: Kontrollverlust, Scham, eine neue Absicht, dan
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Einen veröffentlichten Schwellenwert gibt es nicht; die drei Stufen sind die eigene Lesehilfe der Seite, gestützt auf eine lokale Übersetzung, ohne Validierung.
+Einen veröffentlichten Schwellenwert gibt es nicht; die folgenden drei Stufen (0–2, 3–6, 7–12 Punkte im Bereich 0–12) sind die eigene Einteilung der Seite, kein veröffentlichter Grenzwert, gestützt auf eine lokale Übersetzung, ohne Validierung. Da die fünf Antworten 0–4 Punkte wert sind („monatlich“ 2, „wöchentlich“ 3 Punkte), bedeutet der Bereich 3–6 ungefähr ein monatliches bis wöchentliches Vorkommen, und mehr als 6 Punkte, dass mehrere Items wöchentlich oder häufiger zutreffen. Beim dritten Item, dem „Morgentrunk“, verdient schon eine einzige Antwort über null Aufmerksamkeit, auch wenn die Summe niedrig ist.
 
-**Niedrig.** Im letzten Jahr kam es selten vor, dass sich deine Absicht und dein Verhalten trennten. Das ist beruhigend, aber auch die beiden anderen Bereiche zählen.
+**Niedrig (0–2).** Im letzten Jahr kam es selten vor, dass sich deine Absicht und dein Verhalten trennten. Das ist beruhigend, aber auch die beiden anderen Bereiche zählen.
 
-**Mittel.** Es kam vor, dass du deine Absicht nicht halten konntest oder Aufgaben liegen blieben. Es lohnt sich zu bemerken, was dazu geführt hat und mit wem du das besprechen könntest.
+**Mittel (3–6).** Es kam vor, dass du deine Absicht nicht halten konntest oder Aufgaben liegen blieben. Es lohnt sich zu bemerken, was dazu geführt hat und mit wem du das besprechen könntest.
 
-**Hoch.** Absicht und Tat trennen sich oft, oder auch der Morgentrunk kommt vor. Das ist kein Vorwurf, eher ein Signal, dass es gut wäre, auch mit einer Fachperson darüber zu sprechen. Wenn dein AUDIT-Gesamtwert mindestens 20 beträgt, zeigt die Seite einen gesonderten Unterstützungsblock.
+**Hoch (7–12).** Absicht und Tat trennen sich oft, oder auch der Morgentrunk kommt vor. Das ist kein Vorwurf, eher ein Signal, dass es gut wäre, auch mit einer Fachperson darüber zu sprechen. Wenn dein AUDIT-Gesamtwert mindestens 20 beträgt, zeigt die Seite einen gesonderten Unterstützungsblock.
 
 ## Fälle
 

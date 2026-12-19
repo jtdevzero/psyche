@@ -98,7 +98,7 @@ Aufrechterhaltender Kreislauf: Die Lücke erschreckt, die Angst verschlechtert d
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Plattform verwendet drei Bereiche, um den Durchschnitt zu lesen, und sie sind keine medizinischen Schwellen.
+Die Plattform verwendet drei Bänder, um den Durchschnitt zu lesen. Das sind keine medizinischen Schwellen und keine veröffentlichten Grenzwerte, sondern lokale Vereinbarungen, die für die ungarische Übersetzung nicht validiert sind. Auch dort, wo der Fragebogen bei der Gesamtpunktzahl die Bezeichnung „klinisch bedeutsam“ verwendet, ist das keine Diagnose: Es bedeutet, dass es sich lohnt, das Ergebnis mit einer Fachperson durchzugehen.
 
 **Niedrig (unter 15).** Seltene Lücken, das Gedächtnis ist meist durchgehend.
 
@@ -106,7 +106,7 @@ Die Plattform verwendet drei Bereiche, um den Durchschnitt zu lesen, und sie sin
 
 **Hoch (30 oder mehr).** Häufige, störende Lücken. Das bedeutet keine Diagnose, ist aber ein guter Grund, mit der Hausärztin oder dem Hausarzt auch die körperlichen Möglichkeiten durchzugehen.
 
-[kutatás] Die von Lyssenko u. a. (2018) zusammengetragenen Durchschnitte lagen bei dissoziativen Störungen über 35, in vielen anderen Gruppen über 15, deshalb sagt eine einzelne Zahl für sich wenig. Die Bereiche der Plattform sind keine veröffentlichten Grenzwerte.
+[kutatás] Lyssenko u. a. (2018) fassten die Daten von 216 Untersuchungen mit 15 219 Personen zusammen: Der Durchschnitt des gesamten DES lag bei dissoziativen Störungen über 35, bei PTBS, Borderline-Persönlichkeitsstörung und Konversionsstörung über 25, in vielen anderen Gruppen über 15, bei bipolaren Störungen bei 14,8. Eine einzelne Zahl sagt deshalb für sich wenig. Das sind Gruppendurchschnitte für die Gesamtpunktzahl, nicht für die Subskala Amnesie.
 
 ## Fallbeispiele
 

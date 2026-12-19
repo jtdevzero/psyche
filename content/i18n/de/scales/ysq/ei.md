@@ -17,7 +17,7 @@ Der Wert zeigt, wie vertraut dir diese innere Regel ist. Er sagt nicht, was du f
 
 ## Was die Skala misst und was nicht {d}
 
-Die Fragen ertasten, wie riskant oder schwierig du es findest, Gefühle zu zeigen, und wie sehr du Nüchternheit, Selbstbeherrschung und Zurückhaltung schätzt. Aus den sechsstufigen Antworten wird ein Durchschnitt. Die theoretische Grundlage ist Youngs Schematherapie; die ungarischen Sätze sind lokale Übersetzungen, die nicht Item für Item mit dem englischen Original verglichen wurden.
+Die Fragen ertasten, wie riskant oder schwierig du es findest, Gefühle zu zeigen, und wie sehr du Nüchternheit, Selbstbeherrschung und Zurückhaltung schätzt. Aus den sechsstufigen Antworten wird ein Durchschnitt. Die theoretische Grundlage ist Youngs Schematherapie; die ungarischen Sätze haben wir selbst übersetzt und nicht Item für Item mit dem englischen Original verglichen. In Youngs System gehört das Schema zum Bereich „Übermäßige Wachsamkeit und Gehemmtheit“, neben Unerbittliche Maßstäbe (ysq.us), Negativität/Pessimismus und den Schemata der Bestrafung; unter den nahen Verwandten fragen die Unerbittlichen Maßstäbe (ysq.us) nach der Leistung, die Emotionale Deprivation (ysq.ed) nach dem Mangel und Unzulänglichkeit/Scham (ysq.ds) nach dem Selbstwert.
 
 Unter den Items gehen drei um die Angst vor Wut und Kontrollverlust, zum Beispiel: „Ich mache mir Sorgen, dass ich jemanden ernsthaft verletze, wenn meine Wut außer Kontrolle gerät.“ Wenn du diesen Satz siehst, heißt das nicht, dass du zu Gewalt neigst: Zum Schema gehört, dass Wut gefährlicher erscheint, als sie wirklich ist. Wenn du aber tatsächlich jemanden verletzt oder verletzen würdest, warte nicht: Such dir Hilfe (siehe den Abschnitt „Wann lohnt es sich, Hilfe zu suchen“).
 
@@ -173,7 +173,7 @@ Wenn neben dem Zurückhalten von Gefühlen anhaltende Niedergeschlagenheit, kör
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Das Ergebnis ist der Durchschnitt zwischen 1 und 6. Die Grenzen (2,7 und 4,3) hat die Seite nach den äußeren Dritteln der Skala gezogen; es sind keine veröffentlichten Werte.
+Das Ergebnis ist der Durchschnitt zwischen 1 und 6. Die Grenzen (2,7 und 4,3) hat die Seite nach den äußeren Dritteln der Skala gezogen (die Drittelungspunkte des Bereichs 1–6 liegen bei 2,67 und 4,33); es sind keine veröffentlichten Werte. Ergänzend siehst du, bei wie vielen Items du 5 oder 6 angekreuzt hast (hier: bei wie vielen der neun Items du etwas als „stark zutreffend“ empfindest) und welchen Anteil das ausmacht; das ist kein Grenzwert und kein roher klinischer Hinweis, es zeigt nur, welche Aussagen am stärksten auf dich passen. Der Durchschnitt und dieser Anteil können auseinanderliegen: Es kann bei kleinem Durchschnitt ein, zwei starke Items geben oder bei mittlerem Durchschnitt viele mittlere Antworten.
 
 ~~~ábra bands
 cím: Die Bänder des Durchschnitts „Emotionale Gehemmtheit“

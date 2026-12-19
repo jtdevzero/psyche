@@ -163,13 +163,13 @@ Die Aufgabe des Modus ist also nicht, dass du immer gelassen bist, sondern dass 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Der Durchschnitt liegt zwischen 1 und 6. Die fünf Bereiche (unter 2, 2–3, 3–4, 4–5, über 5) hat die Oberfläche festgelegt, sie stützen sich nicht auf einen Grenzwert aus der Literatur.
+Der Durchschnitt liegt zwischen 1 und 6. Die Oberfläche verwendet fünf Bereiche: sehr niedrig (unter 2,0), niedrig (2,0–2,99), mittel (3,0–3,99), hoch (4,0–4,99) und sehr hoch (5,0 oder mehr). Die Grenzen hat die Oberfläche festgelegt, sie stützen sich nicht auf einen Grenzwert aus der Literatur; die folgenden drei Beschreibungen fassen sie zusammen.
 
-**Sehr niedrig und niedrig (unter 3).** Du siehst, dass der überlegte, mit den Gefühlen zusammenarbeitende Zustand nur selten auftritt. Vielleicht bist du in letzter Zeit gehetzt oder erschöpft, vielleicht ist es eine längere Erfahrung. Die Skala kann das nicht unterscheiden. Das ist keine schlechte Nachricht: Diese Fähigkeiten lassen sich üben, und die Übungen beginnen mit kleinen Schritten. Wenn schon die kurze Selbstbeobachtung schwerfällt, lohnt es sich, mit jemandem zu sprechen.
+**Sehr niedrig und niedrig (unter 3,0).** Du siehst, dass der überlegte, mit den Gefühlen zusammenarbeitende Zustand nur selten auftritt. Vielleicht bist du in letzter Zeit gehetzt oder erschöpft, vielleicht ist es eine längere Erfahrung. Die Skala kann das nicht unterscheiden. Das ist keine schlechte Nachricht: Diese Fähigkeiten lassen sich üben, und die Übungen beginnen mit kleinen Schritten. Wenn schon die kurze Selbstbeobachtung schwerfällt, lohnt es sich, mit jemandem zu sprechen.
 
-**Mittel (3–4).** Der weise Zustand ist manchmal erreichbar, besonders in weniger belasteten Situationen. Die meisten Menschen sind hier. Es lohnt sich zu untersuchen, wo es leicht geht und wo es fehlt: bei der Arbeit, in der Partnerschaft, mit der Familie, abends oder morgens?
+**Mittel (3,0–3,99).** Der weise Zustand ist manchmal erreichbar, besonders in weniger belasteten Situationen. Es lohnt sich zu untersuchen, wo es leicht geht und wo es fehlt: bei der Arbeit, in der Partnerschaft, mit der Familie, abends oder morgens?
 
-**Hoch und sehr hoch (über 4).** Du kannst das Verlangsamen und das Benennen oft erreichen. Zwei Fragen sind dann noch nützlich: ob die Gelassenheit nicht zu viel kostet, ob also im Hintergrund unterdrückte Wut oder Traurigkeit steht; und ob der hohe Wert nicht das gewünschte Bild ist. Wenn eine der fünf Aussagen („Ich bin mitfühlend mit mir“) auffallend niedrig ist, während die anderen hoch sind, kann dort der interessanteste Widerspruch liegen.
+**Hoch und sehr hoch (4,0 oder mehr).** Du kannst das Verlangsamen und das Benennen oft erreichen. Zwei Fragen sind dann noch nützlich: ob die Gelassenheit nicht zu viel kostet, ob also im Hintergrund unterdrückte Wut oder Traurigkeit steht; und ob der hohe Wert nicht das gewünschte Bild ist. Wenn eine der fünf Aussagen („Ich bin mitfühlend mit mir“) auffallend niedrig ist, während die anderen hoch sind, kann dort der interessanteste Widerspruch liegen.
 
 Der Wert ist kein Maß für Charakter oder Wert. Nutze die Zahl am besten als Erfahrung: Wann war es zuletzt schwer zu verlangsamen, und was hat geholfen?
 

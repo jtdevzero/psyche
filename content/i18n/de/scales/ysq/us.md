@@ -17,7 +17,7 @@ Der Wert zeigt, wie vertraut dir die innere „Du musst mehr tun“-Stimme ist. 
 
 ## Was die Skala misst und was nicht {d}
 
-Die Fragen zielen darauf, wie stark du das Gefühl hast, immer mehr leisten zu müssen, wie schwer es dir fällt, innezuhalten und dich auszuruhen, und wie unnachgiebig du mit deinen Fehlern bist. Der Durchschnitt ergibt das Ergebnis.
+Der Fragebogen enthält zu diesem Schema 16 Aussagen mit sechsstufiger Antwort (1: trifft überhaupt nicht zu, 6: trifft vollkommen zu); es gibt kein umgekehrt gepoltes Item, der Durchschnitt ergibt das Ergebnis. Die Items decken folgende Bereiche ab: den Zwang, immer mehr zu leisten, und die Schwierigkeit innezuhalten und auszuruhen, die Unerbittlichkeit gegenüber Fehlern („wenn ich Fehler mache, verdiene ich strenge Kritik“), den Wettbewerb (Item 14) sowie die Wichtigkeit von Geld und sozialer Stellung (Item 15). Außerdem gibt es Items, die nach den Folgen fragen: wie Beziehungen und Gesundheit unter dem großen Druck leiden. Der Wert umfasst also mehr als den Umgang mit Ruhe und Fehlern: Auch das Bedürfnis nach Wettbewerb und Status fließt ein.
 
 Neben dem Durchschnitt ist der ergänzende Indikator die Zahl der Antworten 5–6 („überwiegend“ und „vollkommen zutreffend“) von den 16 Items und ihr Anteil. Er ist keine Grenze und kein neuer Wert; er zeigt nur, ob der Durchschnitt auf wenigen sehr starken oder auf vielen mäßig starken Antworten beruht.
 

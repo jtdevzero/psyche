@@ -115,7 +115,7 @@ sáv: 12 | Häufig | 9–12
 
 **Selten (0–3).** Gemeinsame Zeit war selten deine erste Wahl. Möglicherweise sind andere Kanäle stärker, oder das Zusammensein fehlt dir im Moment nicht.
 
-**Mittel (4–8).** Aufmerksamkeit und gemeinsame Zeit sind wichtig, aber nicht das Einzige, was wesentlich ist. Das ist der häufigste Bereich.
+**Mittel (4–8).** Aufmerksamkeit und gemeinsame Zeit sind wichtig, aber nicht das Einzige, was wesentlich ist. Das ist der mittlere Bereich der Skala: Würdest du in allen zwölf Paaren aufs Geratewohl wählen, läge der durchschnittliche Wert bei etwa 6.
 
 **Häufig (9–12).** Präsenz rückt bei dir oft nach vorn. Wenn dein jetziges Leben das nicht zulässt, lohnt es sich, konkrete, kleine Termine zu planen und zu besprechen, was als „echtes“ Zusammensein zählt.
 

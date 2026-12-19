@@ -109,7 +109,7 @@ Nach der Forschung ist die Kommunikation in der Beziehung hier entscheidend. Nac
 
 Der Wert ist die Summe der sieben Items (0–42). Die Grenzen sind eigene Konventionen.
 
-**Sehr schwach und schwach (unter 20).** Deine Sexualität handelt nicht von Stärke, Führung oder Bestimmtheit. Das kann ein zärtlicher, vorsichtiger, egalitärer Stil sein. Wenn es dich stört, dass es dir schwerfällt zu bitten oder Nein zu sagen, lohnt es sich, das gesondert anzusehen.
+**Sehr schwach und schwach (0–20).** Deine Sexualität handelt nicht von Stärke, Führung oder Bestimmtheit. Das kann ein zärtlicher, vorsichtiger, egalitärer Stil sein. Wenn es dich stört, dass es dir schwerfällt zu bitten oder Nein zu sagen, lohnt es sich, das gesondert anzusehen.
 
 **Mittel (21–31).** Bestimmtheit hängt von der Situation ab: Manchmal lebst du sie, manchmal ziehst du dich zurück.
 

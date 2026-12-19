@@ -102,9 +102,9 @@ Aus den sechs Aussagen ergibt sich eine Summe von 1 bis 30. Die folgenden Zeilen
 
 **26–30.** In den letzten vier Wochen war die Funktion bei den meisten Gelegenheiten ungestört. Das ist keine Garantie: Daneben kann ein Gefühl der Unsicherheit bestehen.
 
-**22–25 und 17–21.** Zeitweise oder häufiger gab es Schwierigkeiten. Es lohnt sich zu schauen, wann, in welcher Situation und was hilft.
+**22–25.** Die Veröffentlichung von 1999 beschreibt diesen Bereich als leichtere Schwierigkeit: Manchmal klappte es nicht so, wie du es gern gehabt hättest. Es lohnt sich zu schauen, wann, in welcher Situation und was hilft.
 
-**11–16 und unter 10.** Die Schwierigkeit war häufig oder durchgehend. Das bedeutet keine Diagnose, aber es ist berechtigt, bei deiner Ärztin oder deinem Arzt einen Termin zu machen. Wenn die Antworten „nicht versucht“ einen großen Teil des Wertes ausmachen, ist der Wert weniger aussagekräftig.
+**17–21.** Hier sind die Schwierigkeiten schon häufiger oder hartnäckiger, im Bereich zwischen leicht und mittel. Es lohnt sich, Zeit darauf zu verwenden, was hinter dem Muster steckt, und mit jemandem oder mit der Ärztin oder dem Arzt zu sprechen.
 
 **11–16 und 10 oder weniger.** Die Schwierigkeit war häufig oder dauerhaft. Das bedeutet keine Diagnose, aber ein Termin bei deiner Ärztin oder deinem Arzt ist angebracht. Wenn die Antworten „nicht versucht“ den größten Teil des Wertes ausmachen, ist der Wert weniger aussagekräftig.
 

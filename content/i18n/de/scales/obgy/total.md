@@ -111,7 +111,7 @@ Die Kapitel erläutern die fünf Bereiche gesondert; hier steht nur das Gesamtbi
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die drei Bereiche setzt die Seite bei 2,8 und 3,8 fest, eine Forschungsgrundlage gibt es nicht.
+Die drei Bänder setzt die Seite bei 2,8 und 3,8 fest, eine Forschungsgrundlage gibt es nicht. Genau 2,8 gehört noch zum unteren Band, genau 3,8 schon zum Band „stark“.
 
 ~~~ábra bands
 cím: Die drei Bänder des praktischen Selbstvertrauens
@@ -125,9 +125,9 @@ sáv: 5 | Stark | ab 3,8
 
 **Entwickelbares praktisches Selbstvertrauen (2,8 oder weniger).** In mehreren Bereichen vermeidest du oder schluckst herunter, was du gern sagen oder tun würdest. Es lohnt sich, einen Bereich zu wählen, in dem der kleinste Schritt möglich ist.
 
-**Mittel (2,8–3,8).** An manchen Stellen klappt es, an anderen nicht. Die Ansicht der Bereiche nebeneinander bringt hier am meisten.
+**Mittel (über 2,8, unter 3,8).** An manchen Stellen klappt es, an anderen nicht. Die Ansicht der fünf Bereiche nebeneinander bringt hier am meisten.
 
-**Stark (über 3,8).** In den meisten Bereichen stehst du ein, ergreifst die Initiative, gehst mit Fehlern um. Es lohnt sich zu prüfen, ob das nicht zulasten des Zuhörens oder der Besonnenheit geht.
+**Stark (3,8 oder mehr).** In den meisten Bereichen stehst du ein, ergreifst die Initiative, gehst mit Fehlern um. Es lohnt sich zu prüfen, ob das nicht zulasten des Zuhörens oder der Besonnenheit geht.
 
 Der Gesamtmittelwert kann Unterschiede verdecken: Das Mittel aus einem starken und einem schwachen Bereich ist mittel, bedeutet aber eine andere Lage.
 

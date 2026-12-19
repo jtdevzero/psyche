@@ -140,7 +140,7 @@ Die drei Figuren sind erfunden, keine echten Personen.
 
 Dóra springt in jeder Schicht für andere ein und organisiert auch zu Hause alles. Ihre Freunde mögen sie, aber ihren Geburtstag haben nur zwei mit ihr gefeiert. Immer öfter fühlt sie sich ausgehöhlt.
 
-[példa] Dórás Wohlwollen ist hoch, aber das Bitten fällt ihr schwerer als das Geben. Die Erschöpfung kann zeigen, dass die Grenze fehlt.
+[példa] Dóras Wohlwollen ist hoch, aber das Bitten fällt ihr schwerer als das Geben. Die Erschöpfung kann zeigen, dass die Grenze fehlt.
 
 Eine Kollegin fragt sie:
 

@@ -103,15 +103,15 @@ lépés: Neue Anspannung | und wieder das Handy
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Seite verwendet vier Bereiche: unter 22, 22–30, 31–32 und über 33. Die 31 und die 33 erinnern an die Trennwerte, die Kwon und Kolleginnen und Kollegen für Jugendliche erarbeitet haben, die Seite wendet aber für alle dasselbe an. Das ist eine Vereinfachung, keine klinische Grenze.
+Die Seite verwendet vier Bereiche: 21 oder weniger, 22–30, 31–32 und 33 oder mehr Punkte. Die 31 und die 33 erinnern an die Trennwerte, die Kwon und Kolleginnen und Kollegen für Jugendliche erarbeitet haben, die Seite wendet aber für alle dasselbe an. Das ist eine Vereinfachung, keine klinische Grenze.
 
 **Kontrollierte Nutzung (unter 22).** Das Handy dient meist so, wie du es willst. Trotzdem kann es Situationen geben, in denen du doch abrutschst.
 
-**Mäßige Bindung (22–30).** Einige Aussagen treffen oft zu. Die meisten Erwachsenen fallen hierher. Es lohnt sich zu schauen, welche Aussage den Wert trägt.
+**Mäßige Bindung (22–30).** Einige Aussagen treffen oft zu. Es lohnt sich zu schauen, welche Aussage den Wert trägt. Es gibt keine Bevölkerungsnorm, das heißt also nicht, dass das bei vielen Menschen üblich ist.
 
 **Grenzfall (31–32).** Du bewegst dich um den Trennwert der Autoren. Die Frage ist, ob dich das stört.
 
-**Problematische Nutzung (über 33).** Die meisten Aussagen treffen oft zu. Das ist keine Krankheit, aber ein Zeichen: Es kann sich lohnen, mit kleinen Schritten zu experimentieren, und wenn es nicht klappt, Hilfe zu suchen.
+**Problematische Nutzung (33 oder mehr).** Mehrere Aussagen treffen oft zu. Das ist keine Krankheit, aber ein Zeichen: Es kann sich lohnen, mit kleinen Schritten zu experimentieren, und wenn es nicht klappt, Hilfe zu suchen.
 
 ## Fälle
 

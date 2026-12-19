@@ -70,13 +70,13 @@ Lärmige Umgebung, Benachrichtigungen, langes Sitzen, Müdigkeit, Streit. Ein au
 
 ## Abgrenzung
 
-**Aufmerksamkeitsregulation und Bemerken.** Das eine ist bewusstes Lenken, das andere die Tatsache der Wahrnehmung. **Aufmerksamkeitsregulation und Nicht-Ablenken.** Letzteres ist die Offenheit für unangenehme Signale, Ersteres die Fähigkeit der Aufmerksamkeit. **Aufmerksamkeitsregulation und allgemeine Konzentration.** Sich auf ein Projekt zu konzentrieren und auf den Körper zu achten sind zwei getrennte Fertigkeiten. **Aufmerksamkeitsregulation und Aufmerksamkeitsdefizitstörung.** Wenn die Aufmerksamkeit dauerhaft sowohl bei der Arbeit als auch im Leben schwierig ist, untersucht das dieser Fragebogen nicht; eine Fachperson kann Orientierung geben.
+**Aufmerksamkeitsregulation und Bemerken.** Das eine ist bewusstes Lenken, das andere die Tatsache der Wahrnehmung. **Aufmerksamkeitsregulation und Selbstregulation.** Die Subskala Selbstregulation fragt, ob du dich beruhigst, wenn du auf deinen Körper achtest („Ich kann meine Anspannung mit dem Atem verringern.“); die Aufmerksamkeitsregulation fragt nur, ob du deine Aufmerksamkeit dorthin bringen und dort halten kannst. Jemand kann seine Aufmerksamkeit gut lenken und dabei trotzdem keine Ruhe spüren. **Aufmerksamkeitsregulation und Nicht-Ablenken.** Letzteres ist die Offenheit für unangenehme Signale, Ersteres die Fähigkeit der Aufmerksamkeit. Sechs Items der einen Skala sind umgekehrt formuliert („Ich lenke meine Aufmerksamkeit von unangenehmen Empfindungen ab.“), die sieben Items der anderen sind gerade formuliert („Wenn meine Aufmerksamkeit abschweift, kann ich sie zu meinem Körper zurückholen.“). **Aufmerksamkeitsregulation und allgemeine Konzentration.** Sich auf ein Projekt zu konzentrieren und auf den Körper zu achten sind zwei getrennte Fertigkeiten. **Aufmerksamkeitsregulation und Aufmerksamkeitsdefizitstörung.** Wenn die Aufmerksamkeit dauerhaft sowohl bei der Arbeit als auch im Leben schwierig ist, untersucht das dieser Fragebogen nicht; eine Fachperson kann Orientierung geben.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die folgenden drei Bereiche sind eine lokale Einteilung, keine validierten Bänder; ein veröffentlichter Grenzwert steht nicht dahinter, und ungarische Normdaten habe ich nicht gefunden.
+Die App teilt den Durchschnitt der sieben Items in fünf gleich breite Bereiche ein; das ist eine lokale Einteilung, kein validiertes Band, ein veröffentlichter Grenzwert steht nicht dahinter, und ungarische Normdaten kennen wir nicht.
 
-**Niedrig (unter 2,0).** Es fällt dir schwer oder selten, deine Aufmerksamkeit auf deinen Körper zu lenken. Es kann an fehlender Übung liegen, aber auch daran, dass die fraglichen Situationen (Lärm, Schmerz) schwierig sind. **Mittel (2,0–3,5).** In ruhiger Lage geht es, in störender Umgebung ist es schwerer. **Hoch (über 3,5).** Du kannst die Aufmerksamkeit in der Regel auf den Körper lenken und dort bleiben. Wenn zugleich das Bemerken niedrig ist, lohnt es sich zu prüfen, ob die Aufmerksamkeit nicht zu theoretisch ist.
+**0 bis unter 1 (sehr niedrig).** Du kannst deine Aufmerksamkeit selten auf den Körper lenken; es kann an fehlender Übung liegen oder daran, dass die fraglichen Situationen (Lärm, Schmerz) schwierig sind. **1 bis unter 2 (niedrig).** In günstiger Umgebung gelingt es manchmal, in störender kaum. **2 bis unter 3 (mittel).** In ruhiger Lage geht es, in störender Umgebung ist es schwerer. **3 bis unter 4 (hoch).** Du kannst die Aufmerksamkeit in der Regel auf den Körper lenken und dort bleiben. **4–5 (sehr hoch).** Deine Aufmerksamkeit kehrt in den meisten Situationen flexibel zurück. Wenn zugleich das Bemerken niedrig ist, lohnt es sich zu prüfen, ob die Aufmerksamkeit nicht zu theoretisch ist.
 
 Das ist keine Bewertung deiner Fähigkeit: Die Aufmerksamkeit hängt auch von der Tageszeit, von Schlafmangel und von der Stimmung ab.
 
@@ -131,11 +131,11 @@ Pál macht wegen Knieschmerzen Gymnastik. Wenn er Schmerz spürt, spannt er den 
 
 ## Übungen
 
-Sie sind zum Ausprobieren da, keine Behandlung. Wenn die Aufmerksamkeit auf den Körper Angst, Schwindel oder beunruhigende Erinnerungen mit sich bringt, hör auf und richte die Aufmerksamkeit nach außen.
+Sie sind zum Ausprobieren da, keine Behandlung. Wenn die Aufmerksamkeit auf den Körper Angst, Schwindel oder beunruhigende Erinnerungen mit sich bringt, hör auf und richte die Aufmerksamkeit nach außen. Wenn die Körperaufmerksamkeit für dich belastend ist oder schwierige Erinnerungen weckt, nutze einen äußeren Anker: Benenne drei Dinge, die du siehst, zwei Geräusche, die du hörst, und nimm einen Gegenstand (Schlüssel, Becher) in die Hand, achte auf sein Gewicht und seine Temperatur. Das ist keine Therapie; wenn es dich oft aufwühlt, sprich mit einer Fachperson darüber.
 
 ### 1. Eine Minute Atmen
 
-*Ziel:* die Aufmerksamkeit halten. *Zeit:* zwei Wochen, täglich eine Minute. Zähle die Ausatmungen bis zehn; wenn du den Faden verlierst, fang von vorn an. *Achtung:* Es gibt kein falsches Ergebnis.
+*Ziel:* die Aufmerksamkeit halten. *Zeit:* zwei Wochen, täglich eine Minute. Zähle die Ausatmungen bis zehn; wenn du den Faden verlierst, fang von vorn an. Wenn das Schließen der Augen unangenehm ist, setz dich aufrecht hin, lass die Augen offen und schau auf einen Punkt am Boden, der nicht anstrengt. *Achtung:* Es gibt kein falsches Ergebnis.
 
 ### 2. Rückkehr markieren
 

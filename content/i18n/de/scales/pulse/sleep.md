@@ -94,7 +94,7 @@ Hier bedeutet eine größere Zahl besseren Schlaf. Die folgenden Abschnitte gebe
 
 **Hoch (6–8).** Der Schlaf bereitet selten Probleme und stört dich nicht sehr. Das heißt nicht, dass es nie eine schlechte Nacht geben wird.
 
-**Mittel (3–5).** Du hast mehrmals pro Woche Probleme, und es stört dich etwas. Hier zählt der Verlauf: Wenn es sich seit drei Monaten verschlechtert, lohnt es sich, Routine und Belastungen zu ändern.
+**Mittel (3–5).** Zum Beispiel hast du zwei, drei Nächte pro Woche Probleme, und es stört dich etwas; den Punktwert kann auch eine andere Kombination ergeben. Hier zählt der Verlauf: Wenn es sich seit drei Monaten verschlechtert, lohnt es sich, Routine und Belastungen zu ändern.
 
 **Niedrig (0–2).** Ein häufiges und störendes Schlafproblem. Wenn es seit mehreren Wochen anhält, sprich mit einer Hausärztin oder einem Hausarzt; zur Behandlung von Schlaflosigkeit gibt es auch eine wirksame Methode ohne Medikamente (Trauer et al. 2015: Die kognitive Verhaltenstherapie bei Schlaflosigkeit verbesserte die Einschlafzeit und die Schlafeffizienz).
 

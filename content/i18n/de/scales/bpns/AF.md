@@ -123,7 +123,7 @@ sáv: 5 | hoch | ab 3,5
 
 **Niedrig (unter 2,5).** Du hast selten das Gefühl, aus Zwang zu leben. Dein Zeitplan kann frei sein, es kann aber auch sein, dass nur wenige Erwartungen auf dir lasten.
 
-**Mittel (2,5–3,4).** An manchen Stellen drückt es, an anderen nicht. Es lohnt sich, durchzugehen, wo was zutrifft.
+**Mittel (2,5–3,49).** An manchen Stellen drückt es, an anderen nicht. Es lohnt sich, durchzugehen, wo was zutrifft.
 
 **Hoch (ab 3,5).** Du fühlst dich oft oder stark unter Druck. Das ist keine Diagnose, aber es lohnt sich, anzusehen, was sich ändern lässt und was nicht. Wenn es anhält und Erschöpfung, Schlafstörungen oder Lustlosigkeit dazukommen, sprich mit einer Fachperson.
 

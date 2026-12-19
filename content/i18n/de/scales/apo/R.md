@@ -106,7 +106,7 @@ Der Kreislauf beruhigt sich, wenn der Entschuldigende sich mit Gefühl und mit F
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Dreiteilung (0–2, 3–5, 6–8) ist eine Bequemlichkeitslösung und keine Messnorm. Sie zeigt, wie viele der acht Bedauern-Aussagen du überzeugender fandest.
+Die Dreiteilung (0–2, 3–5, 6–8) ist eine Bequemlichkeitslösung und keine Messnorm. Sie zeigt, wie viele der acht Bedauern-Aussagen du überzeugender fandest. Für sich genommen sagt sie wenig: Schau sie zusammen mit dem vollständigen Profil der fünf Kategorien an, denn eine 6 beim Bedauern und eine 6 bei der Wiedergutmachung erzählen unterschiedliche Geschichten. Sind zwei, drei Kategorien hoch, hältst du mehrere Zeichen für glaubwürdig; sticht eine heraus, sind die übrigen nur „Grundrauschen“. Bei den zwanzig Punkten ist ein Wert um 4 nicht „durchschnittlich“, er zeigt nur eine gleichmäßige Verteilung an.
 
 **Niedrig (0–2).** Das Bedauern entscheidet für dich selten über die Glaubwürdigkeit; andere Elemente, etwa die Tat oder die Verantwortung, sind wichtiger.
 

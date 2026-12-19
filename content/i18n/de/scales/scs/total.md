@@ -141,7 +141,7 @@ Den Mittelwert kann auch die momentane Stimmung verschieben: Eine schlechte Woch
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die App verwendet drei Bereiche: unter 2,5, zwischen 2,5 und 3,5 und über 3,5. Das sind orientierende Gruppen, für die Kurzform gibt es keine ungarische Norm, betrachte sie nicht als fachliche Grenzwerte.
+Die Oberfläche teilt in drei Bänder: unter 2,5, zwischen 2,5 und 3,5, über 3,51. Der Fragebogen nennt sie „Neffs Bänder“, ihre Quelle haben wir aber nicht überprüft: Sie erinnern an die orientierenden Gruppen, die für die lange Form mit 26 Items bekannt sind, und für die Version mit 12 Items sind sie nicht validiert. Eine ungarische Norm gibt es nicht, betrachte sie nicht als fachliche Grenzwerte.
 
 **Niedrig (unter 2,5).** Die innere Stimme ist oft härter, verschlossener oder angespannter als das, was du anderen sagen würdest. Das ist keine Störung, sondern eine Gewohnheit, und oft war sie irgendwann nützlich. Es lohnt sich zu sehen, welche Seite schwerer wiegt: das Fehlen von Wärme (wenig Selbstfreundlichkeit, wenig gemeinsame Menschlichkeit) oder das Vorhandensein von Strenge (Selbstverurteilung, Isolation, Überidentifikation).
 

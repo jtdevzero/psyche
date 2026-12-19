@@ -95,7 +95,7 @@ Eine Stärke kann die Aufmerksamkeit für die Signale des anderen und die Bereit
 
 **4–7.** Wechselnde Häufigkeit. Es lohnt sich zu schauen, was die leichteren Gelegenheiten von den schwereren unterschied.
 
-**0–3.** Seltener oder ausbleibender Orgasmus und Samenerguss. Wenn es keine sexuelle Gelegenheit gab, ist die niedrige Zahl kein Zeichen einer Schwierigkeit. Wenn es eine gab und es dich stört, ist ein ärztliches oder therapeutisches Gespräch angezeigt. Die Bereichsgrenzen sind lokale Vereinbarungen, die ungarische Fassung ist nicht validiert.
+**0–3.** Seltener oder ausbleibender Orgasmus und Samenerguss, sowohl bei frühem als auch bei spätem Verlauf, denn die Skala fragt nur nach der Häufigkeit. Wenn es keine sexuelle Gelegenheit gab, ist die niedrige Zahl kein Zeichen einer Schwierigkeit. Wenn es eine gab und es dich stört, ist ein ärztliches oder therapeutisches Gespräch angezeigt. Das Kapitel verwendet drei Bereiche, die Ergebnisseite teilt feiner in fünf Stufen ein (8+, 6–7, 4–5, 2–3, 0–1 Punkte); beides sind lokale Vereinbarungen, keine veröffentlichten Grenzwerte, und die ungarische Fassung ist nicht validiert.
 
 ~~~ábra bands
 cím: Die fünf Bänder der Orgasmusfunktion

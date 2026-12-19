@@ -17,7 +17,7 @@ Die Zahl zeigt, wie vertraut dir die Verflechtung ist. Sie sagt nicht, dass dein
 
 ## Was die Skala misst und was nicht {d}
 
-Die Items fragen, wie sehr du dich mit einer nahestehenden Person verschmolzen fühlst, wie schwer es ist, deine eigenen Gefühle und Ziele von den ihren zu trennen, und wie verloren du dich in der Distanz fühlen würdest. Aus den sechsstufigen Antworten wird ein Durchschnitt. Der Hintergrund ist Youngs Schematherapie-Theorie; der ungarische Text ist eine eigene Übersetzung, nicht Item für Item überprüft.
+Die elf Items der Skala Verstrickung handeln vor allem von der Verflechtung mit deinen Eltern und deinem Partner oder deiner Partnerin: Es ist schwer, sich zu lösen, ihr redet euch ins Leben hinein, ihr könnt kaum etwas verschweigen, ohne ein schlechtes Gewissen zu haben, ihr sprecht täglich miteinander, du hast keine eigene Identität, deine Eltern leben durch dich, es ist schwer, Abstand zu halten, es ist schwer, deine Sichtweise abzugrenzen, du hast kein unabhängiges Privatleben, und du spürst den Kummer deiner Eltern, wenn du allein lebtest. Die Items fragen nicht nach Freundinnen und Freunden und nicht nach deinen Kindern; wenn du dort ein solches Muster erlebst, misst der Fragebogen es nicht. Der Durchschnitt der sechsstufigen Antworten ergibt den Wert. Den Hintergrund bildet Youngs Schematherapie-Theorie; der ungarische Text ist eine eigene Übersetzung, nicht Item für Item überprüft.
 
 Drei Dinge lohnt es sich klar zu sehen. Die Verflechtung ist nach dem Wert eine Überzeugung, keine Bewertung der Familie oder der Beziehung: Wer in einer engen Familie lebt und das mit gutem Gefühl erlebt, hat nicht unbedingt einen hohen Wert. Er urteilt nicht über deine Eltern oder deinen Partner: Das Schema zeigt dein eigenes inneres Erleben an. Und er trennt nicht, ob die Situation aus deinem Schema, aus den realen Bedürfnissen der Beziehung (Krankheit, Pflege) oder aus kultureller Tradition stammt.
 
@@ -159,7 +159,7 @@ In Gesprächen über das Schema Verstrickung ist ein häufiges Missverständnis,
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Aus den sechsstufigen Items berechnen wir einen Durchschnitt. Das Band unter 2,7 und das Band über 4,3 sind die äußeren Drittel des Bereichs; diese Einteilung haben wir selbst festgelegt.
+Aus den sechsstufigen Items berechnen wir einen Durchschnitt. Die Drittel des Bereichs 1–6 liegen bei etwa 2,7 und 4,3 (2,67 und 4,33); das Band unter 2,7 und das Band über 4,3 sind jeweils das äußere Drittel, diese Einteilung haben wir selbst festgelegt, eine Forschungsschwelle steht nicht dahinter. Neben dem Durchschnitt zeigen wir bei den YSQ-Ergebnissen als ergänzende Kennzahl auch, bei wie vielen Items du 5 oder 6 geantwortet hast und welchen Anteil der Items das ausmacht; das ist kein Grenzwert, sondern ein Hinweis darauf, wo sich die stärksten Antworten häufen.
 
 ~~~ábra bands
 cím: Die Bänder des Durchschnitts „Verstrickung“
@@ -171,11 +171,11 @@ sáv: 4.3 | Mittel | 2,7–4,3
 sáv: 6 | Hoch | über 4,3
 ~~~
 
-**Niedrig.** Nähe und Eigenständigkeit sind im Gleichgewicht: In deinen Beziehungen kannst du ein eigener Mensch bleiben.
+**Niedrig (unter 2,7).** Nähe und Eigenständigkeit sind im Gleichgewicht: In deinen Beziehungen kannst du ein eigener Mensch bleiben.
 
-**Mittel.** In bestimmten Beziehungen (Elternteil, Partner, enger Freund) ist die Verstrickung stärker, anderswo nicht. Es lohnt sich zu schauen, in welcher Beziehung es schwer ist, die Grenzen zu halten.
+**Mittel (zwischen 2,7 und 4,3).** In bestimmten Beziehungen (Elternteil, Partner, enger Freund) ist die Verstrickung stärker, anderswo nicht. Es lohnt sich zu schauen, in welcher Beziehung es schwer ist, die Grenzen zu halten.
 
-**Hoch.** Das Gefühl der Verstrickung ist oft vorhanden und beeinflusst deine Entscheidungen. Das ist keine Krankheit und kein Fehler deiner Beziehung; es lohnt sich, an deiner eigenen Stimme und deinen Grenzen zu arbeiten, bei Bedarf mit einer Fachperson. Der Fragebogen hält den augenblicklichen Zustand fest: Eine Krise, Krankheit oder ein Verlust kann ihn vorübergehend erhöhen.
+**Hoch (über 4,3).** Das Gefühl der Verstrickung ist oft vorhanden und beeinflusst deine Entscheidungen. Das ist keine Krankheit und kein Fehler deiner Beziehung; es lohnt sich, an deiner eigenen Stimme und deinen Grenzen zu arbeiten, bei Bedarf mit einer Fachperson. Der Fragebogen hält den augenblicklichen Zustand fest: Eine Krise, Krankheit oder ein Verlust kann ihn vorübergehend erhöhen.
 
 ## Fallbeispiele
 

@@ -17,7 +17,7 @@ Der Wert zeigt, wie stark dieses innere „Das steht mir zu“-Gefühl dich best
 
 ## Was die Skala misst und was nicht {d}
 
-Hier beurteilst du Aussagen wie die, ob dir eine Sonderbehandlung zusteht, wie schwer du Regeln und Grenzen aushältst und wie wichtig es dir ist, dass deine Umgebung nach deinem Willen verläuft. Das Ergebnis ist der Durchschnitt der sechsstufigen Bewertungen. Den Hintergrund bildet Youngs Schematherapie-Theorie; die ungarische Fassung der Items wurde vor Ort übersetzt, Validitätsdaten aus Ungarn habe ich nicht gefunden.
+Hier beurteilst du Aussagen wie die, ob dir eine Sonderbehandlung zusteht, wie schwer du Regeln und Grenzen aushältst und wie wichtig es dir ist, dass deine Umgebung nach deinem Willen verläuft. Das Ergebnis ist der Durchschnitt der sechsstufigen (1–6) Antworten auf die elf Items; es gibt kein umgekehrt gepoltes Item. Als ergänzende Kennzahl zeigt die Oberfläche die Anzahl und den Anteil der Antworten 5–6 („x / 11 Items“); das ist kein Grenzwert, es zeigt nur, bei wie vielen Items du eine starke Zustimmung empfunden hast. Den Hintergrund bildet Youngs Schematherapie-Theorie; die ungarische Fassung der Items wurde vor Ort übersetzt, Validitätsdaten aus Ungarn habe ich nicht gefunden.
 
 Das Ergebnis ist kein Anzeichen für eine narzisstische Persönlichkeitsstörung und auch keine Diagnose. Aus einem einzigen Fragebogen lässt sich nicht feststellen, wie jemand mit anderen umgeht. Die Skala erfasst die innere Überzeugung, nicht das Verhalten: Jemand kann einen hohen Wert haben und im Umfeld trotzdem freundlich und aufmerksam wirken, und umgekehrt. Ein hoher Wert kann auch vorübergehend sein, etwa bei starkem Stress, Müdigkeit oder Kränkung. Die Selbstauskunft ist außerdem ein heikles Thema: Viele möchten „akzeptabler“ erscheinen und schätzen sich deshalb womöglich zu niedrig ein.
 
@@ -140,11 +140,11 @@ Der aufrechterhaltende Kreislauf: Die Forderung wird erfüllt oder es folgt Gekr
 
 Der Skalendurchschnitt liegt zwischen 1 und 6. Die Grenzen 2,7 und 4,3 sind eine interne Festlegung dieser Oberfläche; ein veröffentlichter klinischer Schwellenwert steht nicht dahinter.
 
-**Niedrig.** Du weißt in der Regel, dass die Regeln für alle gelten, und kannst Grenzen aushalten. Das heißt nicht, dass du nie gekränkt bist, sondern dass du dich schnell wieder fängst.
+**Niedrig (unter 2,7).** Du weißt in der Regel, dass die Regeln für alle gelten, und kannst Grenzen aushalten. Das heißt nicht, dass du nie gekränkt bist, sondern dass du dich schnell wieder fängst.
 
-**Mittel.** In bestimmten Situationen (Schlange stehen, Streit in der Beziehung, eine Regel bei der Arbeit) tritt das Gefühl „Das steht mir zu“ stärker auf. Es lohnt sich zu schauen, wann und mit wem.
+**Mittel (zwischen 2,7 und 4,3).** In bestimmten Situationen (Schlange stehen, Streit in der Beziehung, eine Regel bei der Arbeit) tritt das Gefühl „Das steht mir zu“ stärker auf. Es lohnt sich zu schauen, wann und mit wem.
 
-**Hoch.** Dein eigener Anspruch geht oft den Grenzen und dem Bedürfnis des anderen vor. Das ist keine Diagnose und kein Urteil; es ist ein Hinweis, dass es sehr helfen kann, Gegenseitigkeit zu üben und Geduld zu stärken.
+**Hoch (über 4,3).** Dein eigener Anspruch geht oft den Grenzen und dem Bedürfnis des anderen vor. Das ist keine Diagnose und kein Urteil; es ist ein Hinweis, dass es sehr helfen kann, Gegenseitigkeit zu üben und Geduld zu stärken.
 
 ## Gegenseitigkeit üben
 
