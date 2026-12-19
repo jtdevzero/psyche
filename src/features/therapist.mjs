@@ -1,6 +1,6 @@
 // Terapeutamód nézetei (docs/MASTER-PROMPT.md, 10/B pont). A saját profil állapotához nem nyúl:
 // a saját `state`-et nem kapja meg, és semmit nem ír a saját tárolóba.
-/* global File */
+/* global File, prompt */
 import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thUnassign,thRecordResult,thDeleteClient,thSortedClients,thSeries,thExportClient,thImportClient,thIdleLock,thOpenStore,thIssueTask,thRevokeTask,thImportReturn,thMergeVaults,TH_MIN_PASSWORD,TH_MAX_BYTES} from '../core/therapist.mjs'
 import {thReportHtml} from './therapist-report.mjs'
 import {dlg} from '../core/i18n.mjs'
