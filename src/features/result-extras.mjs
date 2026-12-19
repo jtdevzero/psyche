@@ -1,5 +1,6 @@
 // 10.19 · Eredmény: összkép sor, két mérés összevetése („Mi változott?”), gyakorlatajánló.
 // Tiszta függvények: minden megjelenő szöveg escape-elve, a pontozást nem érintik, eltérő skálákat nem vetnek össze.
+import {crisisKindsOfRow} from './crisis.mjs'
 const esc19a=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const num19a=v=>Number(v).toLocaleString('hu-HU',{maximumFractionDigits:2})
 const signed19a=v=>(v>0?'+':v<0?'−':'')+num19a(Math.abs(v))
@@ -120,7 +121,7 @@ export function pickExercise(ch,seed=0){
 // A skálák sorrendje a tartomány kitöltöttsége szerint; a gyakorlatajánló és a #why nézet is ezt használja.
 export const rankScales=r=>Object.entries(r.d).map(([key,[label,v,min,max]])=>({key,label,p:share19a(v,min,max)})).sort((a,b)=>b.p-a.p||a.key.localeCompare(b.key))
 export function recommendation(r,getChapter,priorCount=0){
- if(!r||r.safety)return null
+ if(!r||r.safety||crisisKindsOfRow(r).length)return null
  const list=rankScales(r)
  for(const s of list){
   const ch=getChapter(r.id+'.'+s.key)

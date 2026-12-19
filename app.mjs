@@ -20,7 +20,7 @@ import {dueReminders,remindersHtml,remindersPage,reminderPrefs,setReminderPrefs,
 import {auditPage} from './src/features/audit-page.mjs'
 import {auditPublic} from './src/generated/audit-public.mjs'
 import {seal,unpack,mergeProfile,migrate7,scoringRevision} from './backup.mjs'
-import {crisisKinds,crisisKindsOfRow,crisisBlock,crisisRows,loadCrisisLang} from './src/features/crisis.mjs'
+import {crisisKinds,crisisKindsOfRow,crisisKindsOfDraft,crisisBlock,crisisRows,loadCrisisLang} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
 import {thTaskView} from './src/features/therapist-task.mjs'
@@ -58,6 +58,7 @@ function idle(){
  if(db?.encrypted)idleTimer=setTimeout(lockNow,5*60000)
 }
 for(const ev of ['pointerdown','keydown','input'])document.addEventListener(ev,idle)
+for(const ev of ['wheel','scroll','touchmove'])document.addEventListener(ev,idle,{passive:true,capture:true}) // olvasás közbeni görgetés is aktivitás
 let skip1=1 // első megjelenítés: nincs main-fókusz, az első Tab a skip linkre esik
 // az app állapota a beállítások modulnak: élő getterek és setterek
 const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty,tests,ensureTest})
@@ -186,7 +187,7 @@ function pairView(id){
  panel(`<span class="tag">ÖSSZEHASONLÍTÁS</span><h1 class="h2v">${esc(C[id].title)}</h1>${crisisRows(list)}
  <div class="pairFields"><label>Kérdőív<select id="pairTest">${available.map(k=>`<option value="${k}" ${k===id?'selected':''}>${esc(C[k].title)}</option>`).join('')}</select></label><label>Első mérés<select id="first">${options}</select></label><label>Második mérés<select id="second">${options}</select></label></div>
  <div id="differences" aria-live="polite"></div><p>A változás az adott skála pontjaiban értendő. Önmagában nem bizonyít javulást vagy romlást. Csak azonos kérdőív, azonos skála és azonos pontozási verzió vethető össze.</p><div class="tools"><button id="pairPrint">Nyomtatás / PDF</button><a href="#history">Eredményeim</a></div>`)
- $('#pairTest').onchange=e=>location.hash='compare/'+e.target.value
+ $('#pairTest').onchange=e=>stay('pairTest','compare/'+e.target.value)
  $('#first').value='1'
  function draw(){
   const a=list[+$('#first').value],b=list[+$('#second').value]
@@ -276,7 +277,7 @@ function previewTest(id){
  <p>${answers.length} / ${t.items.length} válasz${left?' · '+left+' van hátra':''}</p></div>
  <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="38" fill="none" stroke="#ffffff30" stroke-width="6"/><circle cx="45" cy="45" r="38" fill="none" stroke="#9ce6cf" pathLength="100" stroke-width="6" stroke-linecap="round" stroke-dasharray="${answers.length*100/t.items.length} 100" transform="rotate(-90 45 45)"/><text x="45" y="51" fill="#fff" text-anchor="middle" font-weight="700" font-size="17">${answers.length>0&&answers.length*100<t.items.length?'&lt;1':Math.floor(answers.length*100/t.items.length)}%</text></svg></div>
  ${!full?'<button id="resume" class="btn">Folytatás az első üres kérdéstől →</button>':''}</div>
- ${crisisBlock(crisisKinds(id,{answers:d.a,total:full?full.d.total[1]:NaN}))}
+ ${crisisBlock(id==='phq9'?crisisKindsOfDraft(id,tests,d.a):crisisKinds(id,{answers:d.a,total:full?full.d.total[1]:NaN}))}
  ${responseStyle6(t,d.a)}
  ${full?`<p>${clean(full.h)}</p><p>Mentés után a pontszámok az előzményekbe kerülnek, a tételes válaszokat és a jelöléseket töröljük.</p>${id==='imago'?'<label class="savePortrait"><input type="checkbox" id="keepPortrait"> A három Imágó-rangsor szövegét is megőrzöm a profilomban és a teljes mentésben. Enélkül később csak az összegzés és a kiemelt szükségletek pontjai maradnak meg.</label>':''}${id==='kotodes'?'<label class="savePortrait"><input type="checkbox" id="saveAttachment"> Megőrzöm a részletes kötődési mutatókat és a kapcsolati helyzetek jelzéseit a profilban és a teljes mentésben. Ezek szükségesek a fejlesztési terv későbbi megnyitásához. Enélkül csak a két fő pontszám és a stílus marad meg.</label>':''}<button class="btn" id="finish">Eredmény mentése és megnyitása</button>`:`<small>Az előnézet nem kerül a mérési előzményekbe.</small>`}
  ${full?Object.entries(full.d).map(([key,final])=>scoreFold(id,{key,name:final[0],value:final[1]},{final})).join(''):
@@ -303,10 +304,13 @@ function question(id){
  const u=globalThis.psycheUse??={},hash=location.hash
  if(questionRun){questionRun(id);return}
  main.innerHTML='<p role="status">Kérdések betöltése…</p>'
- ;(u.createQuestion?Promise.resolve():import('./src/features/question.mjs')).then(()=>{
-  questionRun??=u.createQuestion({get state(){return state},get tests(){return tests},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},C,main,panel,save,notice,answered,flagLabel,toggleFlag,questionState,questionTimings})
-  if(!locked&&!stale&&location.hash===hash)questionRun(id)
- }).catch(()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A kérdések nem töltődtek be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>'})
+ ;(u.createQuestion?Promise.resolve():import('./src/features/question.mjs')).then(()=>true,()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A kérdések nem töltődtek be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>';return false}).then(ok=>{
+  if(!ok)return
+  try{
+   questionRun??=u.createQuestion({get state(){return state},get tests(){return tests},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},C,main,panel,save,notice,answered,flagLabel,toggleFlag,questionState,questionTimings})
+   if(!locked&&!stale&&location.hash===hash)questionRun(id)
+  }catch(e){console.error(e);if(!locked&&!stale)main.innerHTML='<p role="alert">A kérdőív megjelenítése nem sikerült. Frissítsd az oldalt; a megkezdett válaszaid a készüléken maradnak.</p><a href="#today">Kezdőlap</a>'}
+ })
 }
 // 10.87 · tétlen időben előre betöltjük a kérdésmodult (lassú hálózaton az első kérdés ne várakozzon); adattakarékos módban nem
 if(!navigator.connection?.saveData)(globalThis.requestIdleCallback||(f=>setTimeout(f,2500)))(()=>{if(!globalThis.psycheUse?.createQuestion)import('./src/features/question.mjs').catch(()=>{})},{timeout:5000})
@@ -329,7 +333,7 @@ function insight(r){
 }
 // A fejezetek lustán töltődnek: a legmagasabb skálák fejezetét töltjük be
 async function fillRecommendation(r,count){
- if(r.safety)return
+ if(r.safety||crisisKindsOfRow(r).length)return
  const slugs=Object.entries(r.d).map(([k,[,v,lo,hi]])=>[k,(v-lo)/(hi-lo)]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(x=>r.id+'.'+x[0]).filter(hasChapter).slice(0,3)
  let rec=null
  for(const slug of slugs){
@@ -742,8 +746,9 @@ const introDue=()=>!introSeen()&&!state.history.length&&!state.notes.length&&!Ob
 function introClose(){introMem=true;try{if(!temporary)localStorage.setItem('psyche-intro','1')}catch{}}
 function useRun(name,a,hash){
  const u=globalThis.psycheUse??={}
- ;(u[name]?Promise.resolve():import('./src/features/use-'+(/^(mountIntro|introView)$/.test(name)?'intro':name==='routeView'?'route':/^(reports|synthesis|atlas)View$/.test(name)?'reports':name==='mountMail'?'mail':'views')+'.mjs')).then(()=>{if(!locked&&!stale&&(!hash||location.hash===hash))u[name](a)})
- .catch(()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>'})
+ const loaded=(u[name]?Promise.resolve():import('./src/features/use-'+(/^(mountIntro|introView)$/.test(name)?'intro':name==='routeView'?'route':/^(reports|synthesis|atlas)View$/.test(name)?'reports':name==='mountMail'?'mail':'views')+'.mjs')).then(()=>true,()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>';return false})
+ // a betöltés hibája hálózati üzenet; a megjelenítés hibája külön: nem „kapcsolatot ellenőrizz”, hanem naplózott, saját üzenet
+ loaded.then(async ok=>{if(!ok||locked||stale||(hash&&location.hash!==hash))return;try{await u[name](a)}catch(e){console.error(e);if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet megjelenítése nem sikerült. Frissítsd az oldalt; ha a hiba marad, készíts mentést a Beállításokban.</p><a href="#today">Kezdőlap</a>'}})
 }
 function today(){
  const done=ids.filter(k=>latest(k)),draft=ids.filter(started).sort((a,b)=>(state.drafts[b].updated||0)-(state.drafts[a].updated||0))[0]
@@ -855,9 +860,9 @@ function seriesView(parts){
  ${keys.length?`<label>Skála<select id="serKey">${keys.map(k=>`<option value="${esc(k)}" ${k===key?'selected':''}>${clean(latestRow.d[k][0])}</option>`).join('')}</select></label>`:''}</div>
  ${figure||`<p>Ebben a témakörben még nincs ismételt mérés. Két mérés között legalább néhány napnak érdemes eltelnie. ${esc(title)} kérdőívei: ${list.map(k=>esc(C[k].n)).join(', ')}.</p><a class="btn" href="#home">Kérdőív választása</a>`}
  <p class="note10">Check-in sávok: ${Object.keys(state.log||{}).some(k=>k.startsWith('checkin-'))?'a napi check-in heti átlaga látszik az ábra alatt.':'még nincs check-in; a <a href="#checkin">napi check-in</a> után itt jelenik meg a heti átlag.'}</p>`)
- $('#serTheme').onchange=()=>{location.hash='series/'+$('#serTheme').value}
- if($('#serTest'))$('#serTest').onchange=()=>{location.hash='series/'+themeIx+'/'+$('#serTest').value}
- if($('#serKey'))$('#serKey').onchange=()=>{location.hash='series/'+themeIx+'/'+test+'/'+$('#serKey').value}
+ $('#serTheme').onchange=()=>stay('serTheme','series/'+$('#serTheme').value)
+ if($('#serTest'))$('#serTest').onchange=()=>stay('serTest','series/'+themeIx+'/'+$('#serTest').value)
+ if($('#serKey'))$('#serKey').onchange=()=>stay('serKey','series/'+themeIx+'/'+test+'/'+$('#serKey').value)
 }
 function quality(){
  main.innerHTML='<h1>Forrásjegyzék</h1><p>Az ellenőrzés az adatlapokra és a technikai pontozási próbákra terjed ki. A magyar változatok független szakmai ellenőrzése és a felhasználási engedélyek vizsgálata mind a 62 esetben nyitott. A saját gyakorlatok külön találhatók a Műhelyben.</p>'+ids.map(k=>`<details class="pane"><summary>${esc(C[k].title)} · ${references[k]?'forrásjegyzettel':'ellenőrzésre vár'}</summary><p>${clean(C[k].ver)}</p><p>${clean(C[k].limit)}</p>${sourceNote(k)}<a class="tag" href="#info/${k}">Adatlap →</a></details>`).join('')
@@ -865,6 +870,9 @@ function quality(){
 
 const siteNav=[['today','Kezdőlap'],['home','Felfedezés'],['portrait','Profilom'],['growth','Fejlődés'],['more','Továbbiak']]
 $('nav').innerHTML=siteNav.map(([path,label],i)=>'<a href="#'+path+'">'+navIcon(i)+label+'</a>').join('')
+// választó (select) általi hashváltás: a route után a fókusz ugyanazon a választón marad, és nem görget a tetejére
+let soft=null
+function stay(id,hash){soft=[id,'#'+hash];location.hash=hash}
 function route(){
  if(locked||stale)return
 
@@ -946,8 +954,19 @@ function route(){
  else if(view==='history')panel('<div class="row"><h1 class="h2v">Eredményeim</h1><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+crisisRows(state.history)+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
  else if(view==='home')home()
  else panel(stateView(view==='result'?'noResult':'noView',{h1:1}))
- skip1?skip1=0:main.focus();scrollTo(0,0)
+ if(soft&&soft[1]===location.hash){$('#'+soft[0])?.focus({preventScroll:true});soft=null} // a nézeten belüli választó: a fókusz a választón marad, nincs ugrás a tetejére
+ else{soft=null;skip1?skip1=0:main.focus();scrollTo(0,0)}
+ guardCrisis()
 }
+// Krízisblokk egy helyen: minden nézet, amely mentett eredményt (pontszámot, sávcímkét) mutat, megkapja a blokkot, ha a profilban van krízisjelzés.
+// Ahol a nézet már saját blokkot rajzolt, nem kerül mellé második. Az #result nézet csak a saját sorát jelzi (nem a profil többi sorát). Az aszinkron nézetek (lusta modul) a MutationObserveren át is kapják. Nem kapcsolható ki.
+const CRISIS_VIEWS=new Set(['profile','overview','summary6','journal6','timeline','map','book7','compare','history','card','series','month','program','reports','portrait','network','patterns','periods','growth'])
+function guardCrisis(){
+ if(locked||stale||!main.firstChild||main.querySelector('.crisis'))return
+ if(!CRISIS_VIEWS.has(location.hash.slice(1).split('/')[0]))return
+ const html=crisisRows(state.history||[]);if(html)main.insertAdjacentHTML('afterbegin',html)
+}
+new MutationObserver(guardCrisis).observe(main,{childList:true})
 readingHooks(main,()=>location.hash.startsWith('#result/')?state.history.find(x=>x.time===+location.hash.split('/')[1]):completedPreview())
 offline()
 watchHeadingLevels()

@@ -28,8 +28,10 @@ export function crisisKindsOfRow(row){
 // Piszkozatból (válaszok: tételszám → opciók indexe, a PHQ-9-nél 0–3, ami megegyezik a pontértékkel)
 export function crisisKindsOfDraft(id,tests,a){
  if(id==='phq9'){
-  const total=Object.values(a||{}).reduce((s,v)=>s+(Number(v)||0),0)
-  const complete=tests.phq9.items.every(i=>a?.[i.n]!=null)
+  // csak az 1–9. tétel pontoz; a 10. (funkcionális) tétel nem számít bele, és megválaszolása sem kell
+  const scored=tests.phq9.items.filter(i=>i.n<=9)
+  const total=scored.reduce((s,i)=>s+(Number(a?.[i.n])||0),0)
+  const complete=scored.every(i=>a?.[i.n]!=null)
   return crisisKinds(id,{answers:a,total:complete?total:NaN})
  }
  if(id==='des'){

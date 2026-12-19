@@ -3,6 +3,7 @@
 // tételek értéke sem külön oszlopban (csak a skála összesített értéke szerepel). A fájl helyben készül, hálózat nincs.
 // Az eredmény titkosítatlan fájl: a felületen figyelmeztetés áll.
 import {pickLang} from '../core/i18n.mjs'
+import {localDayStr} from '../core/format.mjs'
 // Képletinjekció elleni védelem: a táblázatkezelő a =, +, -, @, tabulátor vagy CR kezdetű cellát képletnek venné, ezért aposztróf kerül elé.
 export const FORMULA=/^[=+\-@\t\r]/
 export function csvCell(v,sep=';'){
@@ -24,7 +25,7 @@ export function buildCsv(rows,titles={},{format='hu',lang='hu'}={}){
  const head=HEADERS[lang]||HEADERS.hu
  const out=[head.map(h=>csvCell(h,sep)).join(sep)]
  for(const r of [...rows].sort((a,b)=>a.time-b.time||String(a.id).localeCompare(String(b.id)))){
-  const date=new Date(r.time).toISOString().slice(0,10)
+  const date=localDayStr(r.time)
   for(const [,v] of Object.entries(r.d||{})){
    const [name,value,min,max]=v
    out.push([csvCell(r.id,sep),csvCell(titles[r.id]||'',sep),csvCell(name,sep),date,numCell(value,dec),numCell(min,dec),numCell(max,dec)].join(sep))

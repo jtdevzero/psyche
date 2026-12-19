@@ -8,7 +8,7 @@
 import {seal} from '../../backup.mjs'
 import {catalog as ml70C} from '../../catalog.mjs'
 import {pickLang} from '../core/i18n.mjs'
-import {esc} from '../core/format.mjs'
+import {esc,localDayStr} from '../core/format.mjs'
 import {crisisKindsOfRow,HELPLINE,EMERGENCY} from './crisis.mjs'
 export const ML70_MAX_BODY=1500
 export const ML70_MIN_PASSWORD=12
@@ -40,7 +40,7 @@ const ML70_TEXT={
   support:`Wenn du eine schwere Zeit durchmachst: ${HELPLINE.name} (Ungarn), ${HELPLINE.number}, kostenlos, rund um die Uhr. Bei akuter Gefahr ruf die ${EMERGENCY} an.`,
   therapist:'Die angehängte Datei ist eine passwortverschlüsselte PSYCHE-Klientendatei. Sende das Passwort nicht in dieser Nachricht.',backupOnly:'Die angehängte Datei ist eine Sicherung meines PSYCHE-Profils.'}
 }
-const ml70day=t=>new Date(t).toISOString().slice(0,10)
+const ml70day=localDayStr
 // vezérlő- és sortörés-karakterek, szögletes zárójelek nélkül: a levél egyszerű szöveg, a cím- és fejléc-injektálás kizárva
 const ml70clean=s=>String(s??'').replace(/[\u0000-\u001f\u007f<>]/g,' ').replace(/\s+/g,' ').trim()
 export const ml70Crisis=rows=>rows.some(r=>crisisKindsOfRow(r).length>0)

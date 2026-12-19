@@ -48,6 +48,8 @@ assert.deepEqual(seen.schema,['ysq'])
 // veszélyjelzéses eredménynél a következő lépés a támogatási blokkra mutat, nincs külön link
 const phq={id:'phq9',time:1,d:{total:['Összpontszám',21,0,27]},safety:true}
 assert.ok(resultGuide(phq).includes('támogatási blokk')&&!/href=/.test(resultGuide(phq)))
+// 10.99 · a krízist nem a safety jelző, hanem a krízisjelzések döntik el: PHQ-9 ≥ 20 / AUDIT ≥ 20 / DES-II ≥ 30 jelző nélkül is támogatás, nincs „Következő lépés” link
+for(const row of [{id:'phq9',time:1,d:{total:['Összpont',22,0,27]},safety:false},{id:'audit',time:1,d:{total:['Összpont',25,0,40]},safety:false},{id:'des',time:1,d:{total:['Összpont',35,0,100]},safety:false}])assert.ok(resultGuide(row).includes('támogatási blokk')&&!/href=/.test(resultGuide(row)),row.id)
 // a skálanév escape-elve kerül a mondatba
 const xss={id:'bf',time:1,d:{a:['<i>x</i>',1,0,2],b:['y',2,0,2],c:['z',1,0,2]},safety:false}
 assert.ok(!resultLead(xss).includes('<i>x'))

@@ -5,7 +5,7 @@ import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thUnas
 import {thReportHtml} from './therapist-report.mjs'
 const thS={vault:null,password:'',store:null,idle:null,sealed:undefined,busy:false,rev:0,base:'',conflict:false,stale:false,main:null,redo:null}
 const thEsc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
-const thDay=t=>new Date(t).toISOString().slice(0,10)
+const thDay=t=>{const d=new Date(t);d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)} // helyi nap, nem UTC
 const THQ=s=>document.querySelector(s)
 
 export const thIsOpen=()=>!!thS.vault
