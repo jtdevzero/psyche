@@ -13,8 +13,21 @@ const packs=readdirSync(join(root,'src/generated')).filter(f=>/^ch-[a-z0-9]+\.mj
 // a sw.js asset-listája tiszta JSON-szerű tömb (az analysis-test is JSON-ként olvassa), ezért nincs benne jelölő komment: a csomag-sorok a chapters.mjs után állnak
 const packLine=/^  "\.\/src\/generated\/ch-[a-z0-9]+\.mjs",\n/gm
 const withPacks=sw.replace(packLine,'').replace('  "./src/generated/chapters.mjs",\n',m=>m+packs.join('\n')+'\n')
-const packsStale=withPacks!==sw
-sw=withPacks
+// a loader.mjs `sources` táblájának content/*.mjs moduljait dinamikus import tölti, ezért a statikus gráfban nem látszanak: az asset-listába automatikusan kerülnek
+const loaderText=readFileSync(join(root,'loader.mjs'),'utf8')
+const loaderBlock=loaderText.match(/const sources=\{([\s\S]*?)\n\}/)
+if(!loaderBlock)throw new Error('loader.mjs: nem található a sources tábla')
+const loaderMods=[...new Set([...loaderBlock[1].matchAll(/:\s*"([^"]+\.mjs)"/g)].map(x=>'./content/'+x[1]))].sort()
+let withMods=withPacks
+const missingMods=loaderMods.filter(f=>!withMods.includes('  "'+f+'",\n'))
+if(missingMods.length){
+ const lastContent=[...withMods.matchAll(/^  "\.\/content\/[a-z0-9-]+\.mjs",\n/gm)].pop()
+ if(!lastContent)throw new Error('sw.js: nincs content/*.mjs sor, ahová a hiányzó modulok kerülhetnének')
+ const at=lastContent.index+lastContent[0].length
+ withMods=withMods.slice(0,at)+missingMods.map(f=>'  "'+f+'",\n').join('')+withMods.slice(at)
+}
+const packsStale=withMods!==sw
+sw=withMods
 const m=sw.match(/const assets=\[([\s\S]*?)\n\]/)
 if(!m)throw new Error('sw.js: nem található az assets lista')
 const assets=[...m[1].matchAll(/"([^"]+)"/g)].map(x=>x[1])
@@ -31,6 +44,7 @@ while(queue.length){
  }
 }
 for(const f of seen)if(!files.includes(f))errors.push('az asset-listából hiányzik: '+f)
+for(const f of loaderMods)if(!files.includes(normalize(f)))errors.push('az asset-listából hiányzik a loader által töltött modul: '+f)
 // index.html: modulepreload a teljes statikus importgráfra, hogy a böngésző ne láncban (importról importra) töltse a ~45 modult
 const indexPath=join(root,'index.html')
 const indexHtml=readFileSync(indexPath,'utf8')

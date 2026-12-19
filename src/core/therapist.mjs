@@ -12,6 +12,10 @@ const thUtf8=new TextEncoder()
 const thB64=bytes=>{let s='';for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));return btoa(s)}
 const thUnB64=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0))
 const thFail=msg=>{throw new Error(msg)}
+// Importkorlátok: ugyanaz az 50 MB, mint a saját profil importjánál, és darabszám-korlát az ügyfélfájl elemeire.
+export const TH_MAX_BYTES=50*1024*1024
+export const TH_MAX_SESSIONS=5000,TH_MAX_RESULTS=5000,TH_MAX_TASKS=1000,TH_MAX_ASSIGNED=300
+const thHas=(o,k)=>!!o&&typeof o==='object'&&Object.hasOwn(o,k)
 
 async function thDerive(password,salt){
  const key=await crypto.subtle.importKey('raw',thUtf8.encode(password),'PBKDF2',false,['deriveKey'])
@@ -28,6 +32,7 @@ async function thSealJson(kind,format,data,password){
 }
 async function thOpenJson(kind,format,file,password){
  if(file?.format!==format)thFail('Ez nem terapeutamódos fájl.')
+ if(typeof file.payload!=='string'||file.payload.length>Math.ceil(TH_MAX_BYTES*4/3)+8)thFail('A fájl meghaladja az 50 MB-os importkorlátot.')
  const salt=thUnB64(file.salt),iv=thUnB64(file.iv)
  if(salt.length!==16||iv.length!==12)thFail('A fájl sérült.')
  let bytes
@@ -78,7 +83,7 @@ export function thAddClient(vault,{code,alias=''}){
  vault.clients[id]={id,code,alias:clean,created:Date.now(),sessions:[],assigned:[],results:[],tasks:[]}
  return id
 }
-const thClient=(vault,id)=>vault.clients[id]||thFail('Ismeretlen ügyfél.')
+const thClient=(vault,id)=>thHas(vault.clients,id)?vault.clients[id]:thFail('Ismeretlen ügyfél.')
 const thTag=t=>String(t).trim().slice(0,30)
 export function thAddSession(vault,cid,{date,minutes,tags=[],intensity,note='',next=''}){
  const c=thClient(vault,cid)
@@ -111,10 +116,12 @@ export function thDeleteClient(vault,cid){
 export const thSortedClients=vault=>Object.values(vault.clients).sort((a,b)=>a.code.localeCompare(b.code,'hu'))
 // Idősor: ugyanazon kérdőív ismételt kitöltései időrendben, az első mérőszám változásával.
 export function thSeries(client,test){
- const rows=client.results.filter(r=>r.test===test).sort((a,b)=>a.time-b.time)
+ const rows=client.results.filter(r=>r&&r.test===test).sort((a,b)=>a.time-b.time)
  return rows.map((r,i)=>{
-  const keys=Object.keys(r.d),first=keys[0],val=first?r.d[first][1]:null,prev=i&&first&&rows[i-1].d[first]?rows[i-1].d[first][1]:null
-  return {id:r.id,time:r.time,label:first?r.d[first][0]:'',value:val,change:prev==null||val==null?null:Math.round((val-prev)*100)/100}
+  const dd=thIsRec(r.d)?r.d:{},keys=Object.keys(dd).filter(k=>Array.isArray(dd[k])),first=keys[0]
+  const num=a=>Number.isFinite(a?.[1])?a[1]:null
+  const val=first?num(dd[first]):null,pd=i&&first&&thIsRec(rows[i-1].d)?rows[i-1].d[first]:null,prev=Array.isArray(pd)?num(pd):null
+  return {id:r.id,time:r.time,label:first&&typeof dd[first][0]==='string'?dd[first][0]:'',value:val,change:prev==null||val==null?null:Math.round((val-prev)*100)/100}
  })
 }
 
@@ -124,9 +131,10 @@ export async function thImportClient(vault,file,password){
  const c=await thOpenJson('client',TH_CLIENT_FORMAT,file,password)
  if(!thValidCode(c?.code)||!Array.isArray(c.sessions)||!Array.isArray(c.results)||!Array.isArray(c.assigned))thFail('Az ügyfélfájl hibás.')
  thCheckAlias(c.alias)
+ if(c.sessions.length>TH_MAX_SESSIONS||c.results.length>TH_MAX_RESULTS||c.assigned.length>TH_MAX_ASSIGNED||(Array.isArray(c.tasks)&&c.tasks.length>TH_MAX_TASKS))thFail('Az ügyfélfájl túl sok elemet tartalmaz (legfeljebb '+TH_MAX_SESSIONS+' ülés, '+TH_MAX_RESULTS+' eredmény, '+TH_MAX_TASKS+' feladat).')
  if(Object.values(vault.clients).some(x=>x.code.toLowerCase()===c.code.toLowerCase()))thFail('Ilyen kódú ügyfél már van a tárolóban.')
  const id=thId()
- vault.clients[id]={id,code:c.code,alias:c.alias||'',created:Number.isFinite(c.created)?c.created:Date.now(),sessions:c.sessions.map(thImportSession).filter(Boolean),assigned:c.assigned.filter(t=>typeof t==='string'&&/^[A-Za-z0-9_-]{1,40}$/.test(t)),results:c.results.map(thImportResult).filter(Boolean),tasks:(Array.isArray(c.tasks)?c.tasks:[]).map(thImportTask).filter(Boolean)}
+ vault.clients[id]={id,code:c.code,alias:c.alias||'',created:thTime(c.created),sessions:c.sessions.map(thImportSession).filter(Boolean),assigned:c.assigned.filter(t=>typeof t==='string'&&/^[A-Za-z0-9_-]{1,40}$/.test(t)),results:c.results.map(thImportResult).filter(Boolean),tasks:(Array.isArray(c.tasks)?c.tasks:[]).map(thImportTask).filter(Boolean)}
  return id
 }
 
@@ -137,19 +145,32 @@ const thNonceRe=/^[0-9a-f]{32}$/,thTestRe=/^[A-Za-z0-9_-]{1,40}$/
 const thCrisisKinds=['self-harm','severe-mood','substance']
 // Importált elemek szűrése: csak a thAddSession, thRecordResult és thIssueTask által írt mezők maradnak meg; ismeretlen mező (pl. teljes név, e-mail) nem kerül a tárolóba.
 const thJson=x=>JSON.parse(JSON.stringify(x))
+// Idő: véges, pozitív és legfeljebb egy nappal a jövőben; minden más (pl. ±1e300, Date-tartományon kívüli) a mostani idő.
+const thTime=t=>typeof t==='number'&&Number.isFinite(t)&&t>0&&t<=Date.now()+864e5?t:Date.now()
+const thIsRec=x=>!!x&&typeof x==='object'&&!Array.isArray(x)
+// Az eredmény `d` tábla: kulcs → [címke, érték, min, max]. Az érvénytelen elem kimarad; szöveg a számmezőkbe nem kerülhet.
+function thCleanD(d){
+ const out={}
+ for(const [k,a] of Object.entries(d)){
+  if(!/^[A-Za-z0-9_-]{1,40}$/.test(k)||k in Object.prototype||!Array.isArray(a)||a.length!==4||typeof a[0]!=='string'||![a[1],a[2],a[3]].every(x=>typeof x==='number'&&Number.isFinite(x)))continue
+  out[k]=[a[0].slice(0,200),a[1],a[2],a[3]]
+  if(Object.keys(out).length>=400)break
+ }
+ return out
+}
 function thImportSession(s){
  if(!s||typeof s!=='object'||!/^\d{4}-\d{2}-\d{2}$/.test(s.date||''))return null
  const m=Number(s.minutes),i=s.intensity==null?null:Number(s.intensity)
  if(!Number.isFinite(m)||m<1||m>600)return null
- return {id:String(s.id||'s'+Date.now().toString(36)).slice(0,40),time:Number.isFinite(s.time)?s.time:Date.now(),date:s.date,minutes:m,tags:(Array.isArray(s.tags)?s.tags:[]).map(thTag).filter(Boolean).slice(0,8),intensity:i!==null&&Number.isInteger(i)&&i>=0&&i<=10?i:null,note:String(s.note??'').slice(0,5000),next:String(s.next??'').slice(0,1000)}
+ return {id:String(s.id||'s'+Date.now().toString(36)).slice(0,40),time:thTime(s.time),date:s.date,minutes:m,tags:(Array.isArray(s.tags)?s.tags:[]).map(thTag).filter(Boolean).slice(0,8),intensity:i!==null&&Number.isInteger(i)&&i>=0&&i<=10?i:null,note:String(s.note??'').slice(0,5000),next:String(s.next??'').slice(0,1000)}
 }
 function thImportResult(r){
- if(!r||typeof r!=='object'||!thTestRe.test(r.test||'')||typeof r.d!=='object'||!r.d)return null
- return {id:String(r.id||'r'+Date.now().toString(36)).slice(0,40),time:Number.isFinite(r.time)?r.time:Date.now(),test:r.test,d:thJson(r.d),h:String(r.h??'').slice(0,500),crisis:[...new Set((Array.isArray(r.crisis)?r.crisis:[]).filter(k=>thCrisisKinds.includes(k)))],...(r.ext&&typeof r.ext==='object'?{ext:thJson(r.ext)}:{})}
+ if(!r||typeof r!=='object'||!thTestRe.test(r.test||'')||!thIsRec(r.d))return null
+ return {id:String(r.id||'r'+Date.now().toString(36)).slice(0,40),time:thTime(r.time),test:r.test,d:thCleanD(r.d),h:String(r.h??'').slice(0,500),crisis:[...new Set((Array.isArray(r.crisis)?r.crisis:[]).filter(k=>thCrisisKinds.includes(k)))],...(thIsRec(r.ext)&&JSON.stringify(r.ext).length<=20000?{ext:thJson(r.ext)}:{})}
 }
 function thImportTask(t){
  if(!t||typeof t!=='object'||!thNonceRe.test(t.nonce||''))return null
- return {nonce:t.nonce,tests:(Array.isArray(t.tests)?t.tests:[]).filter(x=>thTestRe.test(x||'')).slice(0,60),issued:Number.isFinite(t.issued)?t.issued:Date.now(),used:t.used??null,revoked:!!t.revoked}
+ return {nonce:t.nonce,tests:(Array.isArray(t.tests)?t.tests:[]).filter(x=>thTestRe.test(x||'')).slice(0,60),issued:thTime(t.issued),used:t.used?thTime(t.used):null,revoked:!!t.revoked}
 }
 const thNonce=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('')
 export async function thIssueTask(vault,cid,tests,password){
@@ -172,7 +193,6 @@ export async function thOpenTask(file,password){
  if(!d||!thNonceRe.test(d.nonce)||!thValidCode(d.code)||!Array.isArray(d.tests)||!d.tests.length||d.tests.length>60||!d.tests.every(t=>typeof t==='string'&&thTestRe.test(t)))thFail('A feladatfájl hibás.')
  return {nonce:d.nonce,code:d.code,tests:d.tests,issued:Number(d.issued)||0}
 }
-const thIsRec=x=>!!x&&typeof x==='object'&&!Array.isArray(x)
 export function thCleanResult(r,allowed){
  if(!thIsRec(r)||typeof r.test!=='string'||!allowed.includes(r.test)||!thIsRec(r.d))thFail('A visszaadott eredmény hibás.')
  const d={}
@@ -187,7 +207,7 @@ export function thCleanResult(r,allowed){
   if(!thIsRec(r.ext)||JSON.stringify(r.ext).length>20000)thFail('A visszaadott eredmény hibás.')
   out.ext=JSON.parse(JSON.stringify(r.ext))
  }
- const t=Number(r.time);out.time=Number.isFinite(t)&&t>0&&t<=Date.now()+864e5?t:Date.now()
+ out.time=thTime(Number(r.time))
  return out
 }
 export async function thSealReturn(task,results,password){
@@ -198,7 +218,7 @@ export async function thSealReturn(task,results,password){
 export async function thImportReturn(vault,file,password){
  const d=await thOpenJson('return',TH_RETURN_FORMAT,file,password)
  if(!d||!thNonceRe.test(d.nonce)||!Array.isArray(d.results)||!d.results.length||d.results.length>60)thFail('A visszaadott fájl hibás.')
- const c=Object.values(vault.clients).find(x=>x.tasks.some(t=>t.nonce===d.nonce))||thFail('Ehhez a fájlhoz nincs kiadott feladat ebben a tárolóban.')
+ const c=Object.values(vault.clients).find(x=>Array.isArray(x.tasks)&&x.tasks.some(t=>t.nonce===d.nonce))||thFail('Ehhez a fájlhoz nincs kiadott feladat ebben a tárolóban.')
  const task=c.tasks.find(t=>t.nonce===d.nonce)
  if(c.code.toLowerCase()!==String(d.code).toLowerCase())thFail('A fájl kódja nem egyezik a feladat ügyfelével.')
  if(task.revoked)thFail('A feladatot visszavonták.')
@@ -301,8 +321,8 @@ export function thMergeVaults(base,local,remote){
   return order?res.sort(order):res
  }
  for(const id of Object.keys(L.clients)){
-  if(B.clients[id]&&!R.clients[id])continue
-  if(!B.clients[id]&&!R.clients[id]){
+  if(thHas(B.clients,id)&&!thHas(R.clients,id))continue
+  if(!thHas(B.clients,id)&&!thHas(R.clients,id)){
    const c=thJson(L.clients[id]);let code=c.code,n=2
    while(Object.values(out.clients).some(x=>x.code.toLowerCase()===code.toLowerCase())){const suf='-'+n++;code=c.code.slice(0,16-suf.length)+suf}
    if(code!==c.code){notes.push(c.code+' → '+code);c.code=code}
@@ -310,7 +330,7 @@ export function thMergeVaults(base,local,remote){
   }
  }
  for(const id of Object.keys(R.clients)){
-  const r=out.clients[id],l=L.clients[id],b=B.clients[id]
+  const r=out.clients[id],l=thHas(L.clients,id)?L.clients[id]:undefined,b=thHas(B.clients,id)?B.clients[id]:undefined
   if(b&&!l){delete out.clients[id];continue}
   if(!l)continue
   const bb=b||{sessions:[],assigned:[],results:[],tasks:[]}

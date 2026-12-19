@@ -18,7 +18,7 @@ const fresh=async({share,lang}={})=>{
   const f=window.fetch;window.fetch=function(u,...a){if(!/^(\.\/|\/|http:\/\/127\.0\.0\.1)/.test(String(u)))window.__mail.net++;return f.call(this,u,...a)}
   if(share){
    navigator.canShare=d=>!!d?.files?.length
-   navigator.share=async d=>{window.__mail.shared.push({names:d.files.map(x=>x.name),text:d.text,title:d.title,sizes:d.files.map(x=>x.size)})}
+   navigator.share=async d=>{window.__mail.shared.push({names:d.files.map(x=>x.name),text:d.text,title:d.title,sizes:d.files.map(x=>x.size),texts:[]});const rec=window.__mail.shared.at(-1);d.files.forEach(f=>f.text().then(t=>rec.texts.push(t)))}
   }else{try{Object.defineProperty(navigator,'canShare',{value:undefined,configurable:true});Object.defineProperty(navigator,'share',{value:undefined,configurable:true})}catch{}}
  },{share,lang})
  const page=await ctx.newPage()
@@ -90,6 +90,15 @@ try{
   await page.goto(url+'#settings');await page.waitForSelector('#bkMail #mail70Go');assert.equal(await page.locator('#bkMail #mail70Bk').count(),0)
   await page.fill('#bkMail #mail70P1','fiktiv-jelszo-123');await page.fill('#bkMail #mail70P2','fiktiv-jelszo-123');await page.click('#bkMail #mail70Go')
   await page.waitForFunction(()=>window.__mail.shared.length>1);assert.deepEqual((await mail(page)).shared[1].names.length,1);await ctx.close()
+ }
+ // 4b. 10.99 regresszió: a Beállítások e-mailes mentése a munkamenet közben hozzáadott adatot is tartalmazza (a mount utáni ctx.state-cserét is látja)
+ {
+  const {ctx,page}=await fresh({share:true});await page.goto(url+'#settings');await page.waitForSelector('#bkMail #mail70Go')
+  const MARK='Fiktív-jegyzet-'+Date.now()
+  await load(page,{...seedFile,notes:[{id:null,time:T0+7e5,text:MARK}]})
+  await page.waitForSelector('#bkMail #mail70Go');await page.click('#bkMail #mail70Go')
+  await page.waitForFunction(()=>window.__mail.shared.length&&window.__mail.shared.at(-1).texts.length)
+  const sent=(await mail(page)).shared.at(-1).texts.join('\n');assert.ok(sent.includes(MARK),'a csatolt mentésből hiányzik a munkamenetben hozzáadott jegyzet');await ctx.close()
  }
  // 5. en nyelv
  {

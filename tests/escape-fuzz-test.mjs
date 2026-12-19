@@ -212,6 +212,12 @@ try{
  Object.assign(w.clients[cid].sessions[0],{teljesNev:FUZZ[0],id:FUZZ[1]})
  w.clients[cid].assigned.push(FUZZ[0],'nincs-ilyen-teszt')
  w.clients[cid].results.push({id:FUZZ[1],time:1700000000500,test:FUZZ[2],d:{total:[FUZZ[0],1,0,2]},h:FUZZ[3],crisis:['<img src=x onerror=window.__pwn=17>']})
+ // 10.99 · STRING az érték-mezőben (d[k][1]) és más megjelenített mezőkben, érvénytelen időpontok, null/nem tömb `d`-elemek: a betöltés után nem lehet futtatható elem, és az ügyfél megnyitható marad
+ w.clients[cid].results.push({id:'r-x1',time:1700000000600,test:'phq9',d:{total:['x','<b data-pwn=1>..</b>',0,27]},h:'<b data-pwn=1>h</b>',crisis:[]})
+ w.clients[cid].results.push({id:'r-x2',time:1e300,test:'phq9',d:{total:['<i data-pwn=1>','<b data-pwn=1>',0,27],q:null,r:'<b data-pwn=1>'},h:'',crisis:[]})
+ w.clients[cid].results.push({id:'r-x3',time:-5e300,test:'audit',d:{total:[FUZZ[0],'<b data-pwn=1>',0,40]},h:'',crisis:[]})
+ w.clients[cid].sessions.push({id:'s-x',time:1e300,date:'2026-12-06',minutes:5,tags:[],intensity:null,note:'',next:''})
+ w.clients[cid].tasks.push({nonce:'a'.repeat(32),tests:['phq9'],issued:9e15,used:1e300,revoked:false})
  const file=await thExportClient(w,cid,PW2)
  await go('therapist');await page.waitForSelector('#thImp')
  await page.setInputFiles('#thFile',{name:'ugyfel.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(file))});await page.fill('#thFpw',PW2);await page.click('#thImp button')
@@ -221,12 +227,15 @@ try{
  if(!afterImport.h.startsWith('#therapist/c/'))problems.push('ügyfélfájl-import nem fejeződött be: '+afterImport.msg)
  else{
   await settle();await audit('terapeutamód: importált ügyfél')
+  assert.equal(await page.locator('[data-pwn]').count(),0,'importált ügyfélfájl HTML-t injektált a nézetbe')
+  assert.ok(await page.locator('#thDel').count()>0,'az importált, érvénytelen időpontú ügyfél nem nyílik meg')
   for(const sel of ['#thPdfC','#thPdfT']){await page.click(sel).catch(()=>{});await page.waitForTimeout(250);await audit('importált ügyfél nyomtatás '+sel)}
  }
  // hash-fuzz a terapeutamódban (a tároló nyitva)
  const cidIn=await page.evaluate(()=>location.hash.split('/')[2]||'')
  for(const h of HASH_FUZZ){for(const p of ['c/'+h,'c/'+cidIn+'/fill/'+h,'c/'+cidIn+'/'+h,h]){await go('therapist/'+p);await audit('terapeutamód hash '+p.slice(0,30))}}
  await go('therapist');await audit('terapeutamód lista')
+ assert.equal(await page.locator('[data-pwn]').count(),0)
  const listText=await page.locator('main').innerText()
  assert.ok(listText.includes('K-FZ1')&&listText.includes('K-FZ2'),'az ügyféllista nem mutatja a fuzz-ügyfeleket')
  await page.click('#thLockNow');await page.waitForSelector('#thUnlock');await audit('terapeutamód zárolva')
