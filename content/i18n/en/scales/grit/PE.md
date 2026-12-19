@@ -60,13 +60,11 @@ With a high score, the inner conflict stretches between "one more round" and "en
 ## Typical automatic thoughts
 
 **With a high score:**
-
 - "I can't stop what I've started."
 - "I'll rest when it's done."
 - "If I give up, that's weakness."
 
 **With a low score:**
-
 - "It won't work out anyway."
 - "This is too hard, why force it."
 - "Others can handle it better."

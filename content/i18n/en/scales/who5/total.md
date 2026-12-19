@@ -19,7 +19,7 @@ The questionnaire consists of five positively worded statements: "I have felt ch
 
 According to the review of 213 publications by Topp and colleagues, the WHO-5 is one of the most widely used questionnaires for measuring subjective psychological well-being; it has been translated into more than thirty languages, and the authors say it can be used with adequate validity both as a screening tool for depression and as a treatment outcome.
 
-It does not diagnose illness, does not look for the cause, and does not replace a medical or psychological examination. Nor does it tell you how "happy" you are: it sums up your good mood, calm and energy over two weeks. No publication on the validation of the Hungarian version is known; it is a local translation.
+It does not diagnose illness, does not look for the cause, and does not replace a medical or psychological examination. Nor does it tell you how "happy" you are: it sums up your good mood, calm and energy over two weeks. The Hungarian item wording used here is a local translation, and we have not checked its validation data.
 
 The five items one by one: good spirits and cheerfulness; calm and relaxation; activity and energy; waking up rested; and whether your days were filled with things that interested you. If only one item is low (for example feeling rested), it points more to a specific area (sleep, load) than to a general low mood. If all five are low, the picture is broader, and it is worth looking more deeply at what has tipped the balance.
 
@@ -69,15 +69,15 @@ The last sentence can serve as a warning: in such a case the decline in how you 
 
 The value drops where sleep, load or relationships tip out of balance: deadlines, illness, moving, a breakup, grief, a change of season.
 
-[modell] A maintaining cycle: little sleep → less energy → skipped exercise and meetings → less joy → worse sleep. The cycle can be stopped even if you only touch one of the elements.
+[modell] A maintaining cycle: little sleep → less energy → skipped exercise and meetings → less joy → worse sleep. The cycle can weaken even if you only touch one of the elements.
 
 ## Areas of life
 
-**Work.** Overload at work quickly drains energy and calm (pss.H, cbi.P).
+**Work.** Overload at work drains energy and calm (pss.H, cbi.P).
 
 **Relationship.** Tension in the relationship or loneliness can also show up in the items on joy and calm.
 
-**Friendship.** Meetings being pushed aside often show up in how you feel before they show up at work.
+**Friendship.** When meetings get pushed aside, it may show up in how you feel before it shows up at work.
 
 **Family.** With a small child or a sick relative, there is hardly any time left for sleep and rest.
 
@@ -91,15 +91,15 @@ The value drops where sleep, load or relationships tip out of balance: deadlines
 
 ## Distinctions
 
-**Well-being and low mood.** The WHO-5 measures the positive side, the PHQ-9 the symptoms. With a low WHO-5 it may be worth filling in the PHQ-9 as well (according to Topp and colleagues, the WHO-5 is also used for screening, but it doesn't replace an examination).
+**Well-being and low mood.** The WHO-5 measures the positive side, the PHQ-9 the symptoms. With a low WHO-5 it may be worth filling in the PHQ-9 as well (according to Topp and colleagues, the WHO-5 is also used for screening, screening does not replace an examination).
 
 **Well-being and stress.** The PSS asks how overloaded you experienced your life to be; the WHO-5 asks how you felt in the meantime (Cohen and colleagues, 1983; pss.H).
 
-**Well-being and burnout.** The CBI asks about exhaustion and work-related exhaustion (cbi.P, cbi.W). The WHO-5 is broader but less specific.
+**Well-being and burnout.** The CBI asks about personal and work-related exhaustion (cbi.P, cbi.W). The WHO-5 is broader but less specific.
 
 **Well-being and resilience.** The BRS measures how quickly you bounce back; the WHO-5 how you feel at present. According to Bonanno, resilience can also mean stable functioning in hard times (brs.total).
 
-**Well-being and purpose in life.** The MLQ measures the sense of meaning, the WHO-5 the level of mood and energy (mlq.P, mlq.S).
+**Well-being and purpose in life.** The MLQ measures the sense of meaning, the WHO-5 mood and the level of energy (mlq.P, mlq.S).
 
 ## Low, medium and high score {d}
 
@@ -131,7 +131,7 @@ Her husband asks:
 
 On Saturday Lilla sleeps for two hours, then goes out to the riverbank. Three weeks later the energy item is one step higher.
 
-What is worth noticing? Small but planned rest started the turn.
+What is worth noticing? Small but planned rest may have been the first step toward the turn.
 
 [kérdés] What would you spend those two hours on that are only yours right now?
 
@@ -224,4 +224,4 @@ If your result is low and doesn't rise after two or three weeks, if joy is lost,
 
 [magyarázat] The studies are group-level, the Hungarian sample is online, and they don't tell you what causes how you feel. Five items can't see the illness or life situation in the background.
 
-Five statements, translated locally; I found no Hungarian study for it. The four bands are this page's own aid, not a professional threshold. No expert reviewer has read it yet. The result is not a diagnosis, not a prediction, and it doesn't replace an examination.
+Five statements, translated locally; we have not checked the validation of the translation. The four bands are this page's own aid, not a professional threshold. No expert reviewer has read it yet. The result is not a diagnosis, not a prediction, and it doesn't replace an examination.
