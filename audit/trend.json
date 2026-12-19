@@ -4455,6 +4455,61 @@
      "uiKeys": 4895
     }
    }
+  },
+  {
+   "sha": "6732c60",
+   "date": "2026-12-19",
+   "version": "10.99",
+   "title": "10.99: böngészős teljesítménykeret 68 → 70 kérés (indoklással)",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4895
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4895
+    }
+   }
   }
  ],
  "current": {
