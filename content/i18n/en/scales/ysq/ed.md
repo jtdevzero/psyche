@@ -27,7 +27,7 @@ There are three things it does not measure. It does not measure a diagnosis: a h
 
 A schema is a kind of preloaded expectation. You do not think about it every time. It works in the background of how you interpret situations. The following loop may therefore feel familiar: something happens, a thought appears, then a feeling and a bodily signal, then some behavior, and finally a consequence that either confirms the expectation or passes by it unnoticed.
 
-[példa] On Tuesday you write to your friend that you had a terrible day. Three hours later he replies: “Hi, sorry, I was busy, is everything okay?” Your thought: “He doesn’t really care anyway.” The feeling is a dull sadness, the bodily signal is a tightness in the chest, and your hands seem to grow heavy. The behavior: you answer “nothing serious.” The consequence: your friend relaxes and moves on to something else, and you come away with the experience that he really didn’t care. Your short reply played a part in this, just as your friend’s delay did.
+[példa] On Tuesday you write to your friend that you had a terrible day. Three hours later he replies: “Hi, sorry, I was busy, is everything okay?” Your thought: “He doesn’t really care anyway.” The feeling is a dull sadness, the bodily signal is a tightness in the chest, and your hands feel as if they are growing heavy. The behavior: you answer “nothing serious.” The consequence: your friend relaxes and moves on to something else, and you come away with the experience that he really didn’t care. Your short reply played a part in this, just as your friend’s delay did.
 
 ~~~ábra cycle
 cím: The cycle of the Tuesday message
@@ -57,7 +57,7 @@ It is worth speaking carefully about the origins of emotional deprivation, becau
 
 ## Unmet needs and inner conflict
 
-Three basic needs stand behind the schema, and the three are not the same.
+According to schema therapy, three basic needs stand behind the schema, and the three are not the same.
 
 **Nurturance.** The experience that someone notices you, is by your side, and that you do not have to solve everything alone. This can be a hug, but it can also be someone taking over the washing-up when they see you are exhausted.
 
@@ -81,7 +81,7 @@ These sentences are possible inner voices of the schema. They do not all have to
 - “I’m used to it already, I don’t even need it.”
 - “If I were really important, I wouldn’t have to ask.”
 
-The seventh thought deserves particular attention. It expresses the expectation that the other person should know what you need without being asked. This wish is understandable, but in practice it often means the other person gets no chance to respond.
+The seventh thought expresses the expectation that the other person should know what you need without being asked. This wish is understandable, but in practice it often means the other person gets no chance to respond.
 
 ## Triggering situations and maintaining loops
 
@@ -99,7 +99,7 @@ The maintaining loop is similar for every style: in the short term, coping means
 
 ## Areas of life
 
-**Romantic relationship.** The schema’s effect is strongest here, because the expectation of closeness and support is greatest here. It happens that someone chooses a partner who is also reserved. At first the calm may be attractive, but later, when a hard period comes, one partner sees giving space as care, while the other sees it as abandonment.
+**Romantic relationship.** The schema’s effect is often strongest here, because the expectation of closeness and support is greatest here. It happens that someone chooses a partner who is also reserved. At first the calm may be attractive, but later, when a hard period comes, one partner takes giving space to be care, while the other takes it to be abandonment.
 
 [kutatás] According to a 35-day diary study and one-year follow-up involving 228 couples (both partners), a person who reported more childhood mistreatment felt on average less that their partner cared for, understood, and validated them. In addition, the memory of emotional neglect was associated with that person’s own perception of the partner’s care, understanding and validation dropping more over the year. This is self-report in a couple sample, and it does not imply cause or blame on either side.
 
@@ -113,7 +113,7 @@ The maintaining loop is similar for every style: in the short term, coping means
 
 The coping patterns around the schema are not flaws. At one time they were reasonable responses in an environment where a request had little chance.
 
-*Strengths.* Many people with this pattern are reliable, independent, well organized, and able to meet others’ needs. They listen with excellent attentiveness, because they know exactly what it feels like when no one hears you. Many shape a strong compassion out of their own sense of lack, and become good friends or parents.
+*Strengths.* If you recognize yourself in this, you may be reliable, independent and well organized, and able to meet others’ needs. You may listen attentively, because you know what it feels like when no one hears you. Sometimes your own sense of lack turns into strong compassion, and you become a good friend or parent.
 
 *Blind spots.* The most common is that you rule out the possibility of unrequested support in advance. Another is that you notice your own tiredness late. It may also happen that the people around you see you as too independent and do not offer help, which confirms your feeling that you are alone. The third blind spot is the recurring pattern: you end up in the same type of relationship again, and do not notice that your own choice contributes to it.
 
@@ -127,7 +127,7 @@ The coping patterns around the schema are not flaws. At one time they were reaso
 
 **Introversion or independence.** If you like being alone and do not miss closeness, the schema is probably not at work. The difference lies in the feeling: an introverted person spends time alone pleasantly, while with emotional deprivation there is a sense of lack alongside the solitude.
 
-**Alexithymia.** If you cannot name what you need because you also find it hard to recognize your feelings, that is not the same as emotional deprivation. Alexithymia is a difficulty in recognizing and naming emotions; with deprivation you know what you miss, but do not expect to get it. The two can occur together, and Fanni's case in the SMI Healthy Adult chapter resembles the former. If you are unsure, a professional can help tell them apart.
+**Alexithymia.** If you cannot name what you need because you also find it hard to recognize your feelings, that is not the same as emotional deprivation. Alexithymia is a difficulty in recognizing and naming emotions; with deprivation you know what you miss, but do not expect to get it. The two can occur together, and Fanni's case in the SMI Healthy Adult chapter is closer to the difficulty with naming. If you are unsure, a professional can help tell them apart.
 
 **Depression or exhaustion.** During prolonged low mood, sleep problems, or loss of energy, any need for support can seem stronger. In such a case it is worth involving a professional too, because the schema and the mood state cannot be separated by a single questionnaire.
 
