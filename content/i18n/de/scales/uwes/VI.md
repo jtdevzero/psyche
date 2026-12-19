@@ -58,13 +58,11 @@ Bei hoher Vitalität ist das verborgene Bedürfnis das Maß: dass du deine Energ
 ## Typische automatische Gedanken
 
 **Bei niedriger Vitalität:**
-
 - „Alle halten das aus, nur ich werde müde.“
 - „Am Wochenende erhole ich mich schon wieder.“
 - „Diese Woche halte ich noch durch.“
 
 **Bei hoher Vitalität:**
-
 - „Jetzt läuft es gut, das muss ich nutzen.“
 - „Wenn ich langsamer mache, verliere ich den Schwung.“
 - „Zum Ausruhen ist später sowieso noch Zeit.“
