@@ -22,8 +22,8 @@ Józefacka Garcelán Credé Pérez López Díaz Antérion Beltrán Géza Júlia 
 const LOAN=new Set(['néni','bácsi','lecsó','Lecsó','café','Café','Megvalósító','Gyorsindító','Júnior'])
 // 6) ismert maradékok: „fájl: token”; új elem nem vehető fel (lásd MAX_KNOWN)
 // Magyar birtokos végződéssel képzett névalakok a német szövegben (a fordítás javítása külön lépés):
-const KNOWN=['de/scales/pulse/ucla.md: Nórás','de/scales/pvq/BE.md: Dórás','de/scales/ysq/ss.md: Máriás']
-const MAX_KNOWN=3
+const KNOWN=[]
+const MAX_KNOWN=0
 
 // ---- Heurisztika ----
 const ACC=/[áéíóúőűÁÉÍÓÚŐŰ]/

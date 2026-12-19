@@ -7,23 +7,23 @@ title: Versagen
 
 [példa] Du hast das Ergebnis bekommen: Es ist gut, sogar eines der besten in der Gruppe. Eine Minute lang freust du dich, dann kommt der Gedanke: Die Aufgabe war bestimmt leicht, oder du hattest einfach Glück. Währenddessen denkst du schon an die nächste Prüfung, bei der alles herauskommen wird. Der Erfolg hat keine Ruhe gebracht, sondern die Möglichkeit der nächsten Prüfung.
 
-[modell] Das Versagensschema beschreibt die anhaltende Überzeugung, dass meine Fähigkeiten hinter denen anderer zurückbleiben, sodass ich früher oder später scheitere oder schon jetzt scheitere, sei es beim Lernen, bei der Arbeit, im Sport oder bei alltäglichen Aufgaben. Es geht nicht darum, dass jemand tatsächlich schlechter abschneidet: Das Schema färbt die Beurteilung der eigenen Kompetenz ein.
+[modell] Das Versagensschema beschreibt die anhaltende Überzeugung, dass meine Fähigkeiten hinter denen anderer zurückbleiben, sodass ich früher oder später scheitere oder schon jetzt scheitere, sei es beim Lernen, bei der Arbeit, im Sport oder bei alltäglichen Aufgaben. Das Schema bedeutet nicht unbedingt, dass jemand tatsächlich schlechter abschneidet: Es färbt die Beurteilung der eigenen Kompetenz ein.
 
 Die Zahl zeigt deine eigene Einschätzung: Über deine tatsächliche Leistungsfähigkeit sagt sie nichts und auch nicht darüber, ob die Erwartungen deines Umfelds vernünftig sind.
 
-[magyarázat] Das Schema holt oft gerade die Leistungsstärksten ein: Neben einem herausragenden Ergebnis kann der Verdacht bleiben, dass beim nächsten Mal die Wahrheit herauskommt. Das Gefühl des Versagens ist deshalb nicht immer die Folge schwacher Leistung.
+[magyarázat] Es kommt vor, dass das Schema gerade die Leistungsstärksten einholt: Neben einem herausragenden Ergebnis kann der Verdacht bleiben, dass beim nächsten Mal die Wahrheit herauskommt. Das Gefühl des Versagens ist deshalb nicht immer die Folge schwacher Leistung.
 
 [kérdés] Wann hast du zuletzt nach einem Ergebnis echte Zufriedenheit gespürt, und was geschah danach?
 
 ## Was die Skala misst und was nicht {d}
 
-Wir fragen, wie weit du dich in Wissen, Geschick und Ergebnis hinter anderen siehst und wie sehr du damit rechnest, dass auch der nächste Versuch misslingt. Du bewertest die Antworten von eins bis sechs, und der Durchschnitt ist das Ergebnis. Den Rahmen liefert Youngs Schematherapie. Die ungarischen Sätze sind eigene Übersetzungen; wir haben sie nicht Item für Item mit dem englischen Original verglichen.
+Wir fragen, wie weit du dich in Wissen, Geschick und Ergebnis hinter anderen siehst und wie sehr du damit rechnest, dass auch der nächste Versuch misslingt. Du bewertest die Antworten von eins bis sechs, und der Durchschnitt ist das Ergebnis. Den Rahmen liefert Youngs Schematherapie. Die ungarischen Sätze sind eigene Übersetzungen; wir haben sie nicht Item für Item mit dem englischen Original verglichen, die lokale Übersetzung ist nicht validiert. Die Oberfläche enthält neun Items zu diesem Schema. Als ergänzender Kennwert wird zum Mittelwert gezeigt, bei wie vielen Items du mit 5 oder 6 geantwortet hast und welchen Anteil das an den neun ausmacht; das ist kein Grenzwert, sondern zeigt nur, wie durchgängig das Schema stark vorhanden ist. Einen veröffentlichten klinischen Cut-off verwenden wir nicht.
 
 Bei der Skala ist Vorsicht gegenüber drei Missverständnissen angebracht. Sie misst nicht deine tatsächliche Leistung, sondern deine Überzeugung davon, und der Abstand zwischen beidem ist oft groß: Auch Menschen mit hervorragenden Ergebnissen können einen hohen Wert erreichen. Sie misst nicht deine Motivation oder Willenskraft. Und sie entscheidet nicht, ob hinter einem bestimmten Scheitern von dir mangelnde Fähigkeit, schlechte Umstände oder schlicht Pech stehen.
 
 ## Wie es funktioniert {d}
 
-Das Schema verhält sich wie eine Art innerer Buchhalter: Den Erfolg schreibt es in die Spalte „Glück“, den Fehler in die Spalte „Beweis“. Weil der Fehler stehen bleibt und der Erfolg verfliegt, ist die Bilanz immer negativ.
+Das Schema verhält sich wie eine Art innerer Buchhalter: Den Erfolg schreibt es in die Spalte „Glück“, den Fehler in die Spalte „Beweis“. Weil der Fehler stehen bleibt und der Erfolg verfliegt, fällt die Bilanz regelmäßig negativ aus.
 
 [példa] Dein Chef sagt, deine Präsentation sei gut gewesen, an zwei Stellen müsse sie aber genauer werden. Du hörst nur die zwei Stellen. Am Abend schreibst du alles um, arbeitest bis zum Morgengrauen und gibst es am nächsten Tag erschöpft, aber beruhigt ab. Dein Chef versteht nicht, warum du so viel arbeiten musstest, und überträgt dir beim nächsten Mal eine größere Aufgabe. Du ziehst daraus den Schluss, dass deine Angst berechtigt war: Du hast nur im letzten Moment etwas gerettet.
 
@@ -33,7 +33,7 @@ Das Schema verhält sich wie eine Art innerer Buchhalter: Den Erfolg schreibt es
 
 An zwei Stellen kannst du eingreifen: wenn du das innere Urteil über das Ergebnis bemerkst und wenn du statt des Reflexes „Ich muss noch mehr arbeiten“ einen vorher festgelegten, kleineren Schritt wählst.
 
-[modell] Das Versagensschema wird auch durch die Selektivität der Aufmerksamkeit genährt. Wer seine Ergebnisse als „Glück“ und seine Fehler als „Beweis“ verbucht, baut mit der Zeit ein einseitiges Bild auf: Der Erfolg erscheint als Ausnahme, das Scheitern als Regel. Diese innere Buchführung ist keine bewusste Entscheidung, sondern eine eingeübte Deutungsgewohnheit, und gerade deshalb lässt sie sich verändern: Wenn du Ergebnisse und ihre Ursachen bewusst in zwei Spalten einträgst, sieht man schnell, wie ungleich die Bilanz ist.
+[modell] Das Versagensschema wird auch durch die Selektivität der Aufmerksamkeit genährt. Wer seine Ergebnisse als „Glück“ und seine Fehler als „Beweis“ verbucht, baut mit der Zeit ein einseitiges Bild auf: Der Erfolg erscheint als Ausnahme, das Scheitern als Regel. Diese innere Buchführung ist keine bewusste Entscheidung, sondern eine eingeübte Deutungsgewohnheit, und gerade deshalb lässt sie sich verändern: Wenn du Ergebnisse und ihre Ursachen bewusst in zwei Spalten einträgst, wird oft gut sichtbar, wie ungleich die Bilanz ist.
 
 ## Woher es kommen kann {d}
 
@@ -41,7 +41,7 @@ An zwei Stellen kannst du eingreifen: wenn du das innere Urteil über das Ergebn
 
 [modell] Der Theorie zufolge kann es aus einem Umfeld erwachsen, in dem das Kind oft an anderen gemessen, streng benotet wurde, seine Fehler hervorgehoben und sein Erfolg als selbstverständlich genommen wurden oder die Zuneigung von den Noten abhing. Auch kann es eine Rolle spielen, wenn das Kind mit einer Lernschwierigkeit, Aufmerksamkeitsproblemen oder einem langsameren Tempo zu kämpfen hatte und das niemand erkannte, sodass es sich selbst für „dumm“ hielt. Ein früheres Scheitern vor anderen (Abfragen, Prüfung, Ausscheiden) kann ebenfalls Spuren hinterlassen.
 
-[kutatás] Eine Metaanalyse zu belastenden Kindheitserfahrungen und Schemata fand einen Zusammenhang zwischen beiden. Da die Daten meist auf Erinnerungen beruhen und Querschnittsdaten sind, sagen sie nichts darüber aus, woher das Leistungsgefühl im Einzelfall stammt.
+[kutatás] Die Metaanalyse von Pilkington und Kolleginnen und Kollegen (33 Studien) fand allgemein einen Zusammenhang zwischen schädlichen Kindheitserfahrungen und frühen maladaptiven Schemata; ein gesondertes Ergebnis zum Schema Leistungsversagen teilen wir hier nicht mit. Da die Daten meist auf Erinnerungen beruhen und Querschnittsdaten sind, sagen sie nichts darüber aus, woher das Leistungsgefühl im Einzelfall stammt.
 
 [magyarázat] Diese Wege können auch zusammentreffen. Ein begabtes Kind, das immer mit dem Geschwister verglichen wurde, kann gelernt haben, dass es nie gut genug ist. Bei einem anderen, dem das Lernen wirklich schwerer fiel, kann die Kritik der Erwachsenen den Schlusspunkt gesetzt haben. Im Erwachsenenalter können auch eine Kündigung, eine nicht bestandene Prüfung oder ein Burnout das Muster wiederbeleben. Und es ist auch möglich, dass das jetzige Umfeld tatsächlich zu hohe oder wechselnde Erwartungen stellt.
 
@@ -63,11 +63,11 @@ Es fehlen die Erfahrung von Kompetenz und die Möglichkeit geschützten Ausprobi
 
 ## Wie Versagensangst im Körper aussieht
 
-[magyarázat] Die Angst vor Leistung schlägt oft als Anspannung, Magendrücken und schlechter Schlaf auf den Körper durch. Vor einer Prüfung oder Abgabe wird manchen buchstäblich schlecht, andere schieben auf und hetzen in den letzten Minuten. Manche kommen auch nach der Fertigstellung nicht zur Ruhe und prüfen ihre Arbeit immer wieder. Das Körpersignal hilft dir, früh zu bemerken: Die Angst bedeutet nicht, dass du es falsch machst, sondern dass es dir wichtig ist. Der Unterschied zählt viel, denn das eine bremst dich aus, das andere kann dich in Bewegung bringen.
+[magyarázat] Die Angst vor Leistung schlägt oft als Anspannung, Magendrücken und schlechter Schlaf auf den Körper durch. Vor einer Prüfung oder Abgabe wird manchen buchstäblich schlecht, andere schieben auf und hetzen in den letzten Minuten. Manche kommen auch nach der Fertigstellung nicht zur Ruhe und prüfen ihre Arbeit immer wieder. Das Körpersignal kann dir helfen, früh zu bemerken: Die Angst kann auch anzeigen, dass es dir wichtig ist, nicht nur, dass du es falsch machst. Der Unterschied zählt viel: Verstehst du sie als schlechtes Zeichen, kann sie dich ausbremsen; siehst du darin, dass es dir wichtig ist, kann sie dich in Bewegung bringen.
 
 ## Erfolg und Scheitern anders messen
 
-[modell] Das Gefühl des Versagens beruht oft auf einem einzigen Maßstab: dem Ergebnis. Dabei hat jede Leistung drei Bestandteile, von denen zwei außerhalb von dir oder nur zum Teil von dir abhängen. Der erste ist die investierte Arbeit und das Wissen, die du beeinflussen kannst. Der zweite sind die Umstände: wer bewertet, wie viel Zeit da ist, wie du an dem Tag beisammen bist, wie stark die Konkurrenz ist. Der dritte ist das Glück. Wenn du nach einem Scheitern alle drei Faktoren durchdenkst, bleibt statt „Ich bin schuld“ oft eine konkrete, behebbare Frage: Es brauchte mehr Zeit, eine andere Art der Vorbereitung, oder die Lage war einfach schwierig.
+[modell] Das Gefühl des Versagens beruht oft auf einem einzigen Maßstab: dem Ergebnis. Nach einem einfachen Denkrahmen lassen sich die Ursachen einer Leistung an mehreren Stellen suchen: in der Fähigkeit, im eingesetzten Aufwand, in der Schwierigkeit der Aufgabe und im Glück (das ist die bekannte Einteilung aus der Attributionsforschung; eine eigene Quelle gibt es dafür hier nicht). Zwei davon hängen außerhalb von dir oder nur zum Teil von dir ab. Arbeit und Wissen kannst du beeinflussen, die Umstände (wer bewertet, wie viel Zeit da ist, wie du an dem Tag beisammen bist, wie stark die Konkurrenz ist) und das Glück weniger. Wenn du nach einem Scheitern all das durchdenkst, bleibt statt „Ich bin schuld“ oft eine konkrete, behebbare Frage: Es brauchte mehr Zeit, eine andere Art der Vorbereitung, oder die Lage war einfach schwierig.
 
 [magyarázat] Nützlich ist auch der Maßstab „gut genug“. Es geht nicht darum, deine Ansprüche zu senken, sondern darum, vorher festzulegen, was als zufriedenstellendes Ergebnis gilt, und dort aufzuhören. Wer stets das bestmögliche Ergebnis verlangt, kann nie sagen, dass er fertig ist. Eine vorher gesetzte konkrete Grenze gibt zumindest die Möglichkeit, abzuschließen und zufrieden zu sein.
 
@@ -75,9 +75,9 @@ Schließlich lohnt es sich, das Ergebnis vom Lernen zu trennen. Wer etwas anfän
 
 ## Aufschieben und das Schema
 
-[modell] Aufschieben ist oft das häufigste sichtbare Zeichen der Versagensangst. Wer fürchtet, dass seine Arbeit nicht gut genug wird, neigt dazu, sie auf den letzten Moment zu verschieben, denn so kann er ein schwaches Ergebnis auf die knappe Zeit schieben und nicht auf seine Fähigkeiten. Das schützt kurzfristig das Selbstbild, bestärkt aber langfristig das Schema, weil die Hetze tatsächlich zu einem schlechteren Ergebnis führt.
+[modell] Aufschieben kann bei vielen eines der sichtbaren Zeichen der Versagensangst sein (nicht die einzige Ursache). Wer fürchtet, dass seine Arbeit nicht gut genug wird, neigt dazu, sie auf den letzten Moment zu verschieben, denn so kann er ein schwaches Ergebnis auf die knappe Zeit schieben und nicht auf seine Fähigkeiten. Das schützt kurzfristig das Selbstbild, bestärkt aber langfristig das Schema, weil die Hetze zu einem schlechteren Ergebnis führen kann.
 
-Der Ausweg ist nicht mehr Willenskraft, sondern die Aufgabe aufzuteilen und den Beginn zu erleichtern. Der erste Schritt soll so klein sein, dass die Angst kaum darauf reagiert: das Dokument öffnen, drei Punkte aufschreiben, die erste Frage anschauen. Nach dem Beginn sinkt die Anspannung typischerweise, weil die Wirklichkeit der Aufgabe kleiner ist als das Bild von ihr. Es lohnt sich, auch diese Erfahrung zu beobachten und festzuhalten: Der Gedanke „Ich kann nicht anfangen“ vergeht bei der Arbeit meist schneller, als du es beim Aufschieben denkst.
+Der Ausweg ist nicht mehr Willenskraft, sondern die Aufgabe aufzuteilen und den Beginn zu erleichtern. Der erste Schritt soll so klein sein, dass die Angst kaum darauf reagiert: das Dokument öffnen, drei Punkte aufschreiben, die erste Frage anschauen. Nach dem Beginn sinkt die Anspannung oft, weil die Wirklichkeit der Aufgabe kleiner ist als das Bild von ihr. Es lohnt sich, auch diese Erfahrung zu beobachten und festzuhalten: Der Gedanke „Ich kann nicht anfangen“ vergeht bei der Arbeit oft schneller, als du es beim Aufschieben denkst.
 
 ## Typische automatische Gedanken
 
@@ -91,7 +91,7 @@ Typische innere Sätze der Versagensangst; du kannst sie hören, ohne ihnen rech
 - „Ich bin nicht klug genug dafür.“
 - „Warum überhaupt anfangen, wenn es sowieso nicht klappt?“
 
-Der letzte Gedanke ist deshalb gefährlich, weil er das Aufschieben begründet, und das Aufschieben führt dann tatsächlich zu einem schlechteren Ergebnis, was das Schema bestätigt.
+Der letzte Gedanke ist deshalb problematisch, weil er das Aufschieben begründet, das Aufschieben aber zu einem schlechteren Ergebnis führen kann, was das Schema scheinbar bestätigt.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -146,7 +146,7 @@ lépés: Keine neue Erfahrung | es bleibt offen, wozu du fähig bist
 
 **Schreibe drittens zwei verbessernde Schritte auf, die sich aus der Rückmeldung ableiten lassen.** So bringt dich die Aufgabe voran und schmerzt nicht nur.
 
-**Merke dir viertens auch die positive Rückmeldung.** Das gleicht das selektive Gedächtnis des Schemas aus: Wenn du das Lob nicht festhältst, kippt die Waage immer zur Kritik hin.
+**Merke dir viertens auch die positive Rückmeldung.** Das kann das selektive Gedächtnis des Schemas ausgleichen: Wenn du das Lob nicht festhältst, kippt die Waage immer zur Kritik hin.
 
 ## Abgrenzung
 
@@ -158,7 +158,7 @@ lépés: Keine neue Erfahrung | es bleibt offen, wozu du fähig bist
 
 **Funktionale Abhängigkeit und Negativität.** Die Funktionale Abhängigkeit (ysq.di) beschreibt die Überzeugung, ohne Hilfe nicht zurechtzukommen; beim Leistungsversagen steht im Mittelpunkt, dass du schlechter abschneidest als andere. Negativität (ysq.np) ist eine pessimistische, auf schlechte Ausgänge gerichtete Sichtweise im Allgemeinen, nicht nur auf Leistung.
 
-**Hochstaplergefühl.** [magyarázat] Eine Alltagsbezeichnung für das Gefühl, dass dein Erfolg nicht berechtigt ist und sich herausstellen wird, dass du ihn nicht verdienst. Es ist keine Diagnose und kein eigenes Schema; es kann sich mit dem Leistungsversagen überschneiden, aber um mehr zu sagen, habe ich hier keine Quelle.
+**Hochstaplergefühl.** [magyarázat] Eine Alltagsbezeichnung für das Gefühl, dass dein Erfolg nicht berechtigt ist und sich herausstellen wird, dass du ihn nicht verdienst. Es ist keine Diagnose und kein eigenes Schema; es kann sich mit dem Leistungsversagen überschneiden, aber um das festzustellen, gibt es hier keine Quelle.
 
 **Lernschwierigkeit oder Aufmerksamkeitsstörung.** Wenn die Schwierigkeit anhält und vor allem beim Lernen auftritt (Lesen, Rechnen, Aufmerksamkeit), lass sie von einer Fachperson abklären. Dann kann das Schema sekundär sein, und die Unterstützung ist nicht ausschließlich seelisch.
 
@@ -216,19 +216,19 @@ Marcell überlegt. Schließlich übernimmt er eine kleinere, befristete Projektl
 
 Was lohnt es sich zu beobachten? Marcell hatte die nötige Erfahrung bereits, bemerkte sie aber nicht, weil das Schema sie aus seinen Fähigkeiten herausgenommen hatte.
 
-[kérdés] Was tust du schon jetzt, das andere nützlich finden, du selbst aber nicht mitzählst?
+[kérdés] Was tust du schon jetzt, das andere nützlich finden, du selbst aber nicht mitrechnest?
 
 ### Anna, 17, Gymnasiastin
 
-Anna hat eine Lernschwierigkeit (Lesen), gesteht das aber niemandem. Auf Arbeiten bereitet sie sich lange vor, trotzdem fallen sie oft schwach aus. Ihre Lehrer sagen, sie sei faul, und sie beginnt, daran zu glauben. Im nächsten Halbjahr will sie sich für ein bestimmtes Fach anmelden, traut sich aber nicht.
+Anna hat das Gefühl, sich mit dem Lesen schwerzutun, gesteht das aber niemandem. Auf Arbeiten bereitet sie sich lange vor, trotzdem fallen sie oft schwach aus. Ihre Lehrer sagen, sie sei faul, und sie beginnt, daran zu glauben. Im nächsten Halbjahr will sie sich für ein bestimmtes Fach anmelden, traut sich aber nicht.
 
-[példa] Bei Anna sind das Schema und eine echte Schwierigkeit miteinander verflochten: Die Lernstörung ist real, aber der Schluss „Ich bin dumm“ folgt daraus nicht. Die Leistung leidet darunter, dass die Lösung „Ich muss noch mehr lernen“ lautet und nicht Lernmethode oder Unterstützung.
+[példa] Bei Anna sind das Schema und eine echte Schwierigkeit miteinander verflochten: Die Leseschwierigkeit ist ein echtes Erleben, aber der Schluss „Ich bin dumm“ folgt daraus nicht. Die Leistung leidet darunter, dass die Lösung für sie „Ich muss noch mehr lernen“ lautet und nicht Lernmethode oder Unterstützung.
 
 Eine Schulpsychologin fragt:
 
 > „Wann liest du leichter, und wann schwerer?“
-> „Wenn ich laut lese oder zuhöre. Ich verliere schnell die Zeilen.“
-> „Das hat mit dem Lernstil und der Schwierigkeit beim Lesen zu tun, nicht damit, dass du dumm bist.“
+> „Wenn ich laut lese oder zuhöre. Ich verliere leicht die Zeile.“
+> „Vielleicht geht es um deine Schwierigkeit beim Lesen, und das lohnt sich abzuklären. Dumm bist du deshalb nicht.“
 
 Anna bespricht mit ihren Lehrern eine Abklärung und bekommt einen Monat später ihre erste unterstützte Methode. Ihre Noten springen nicht, aber zum ersten Mal sagt Anna: „Ich bin nicht faul, ich muss anders lernen.“
 
@@ -236,7 +236,7 @@ Was lohnt es sich zu beobachten? Die Suche nach Hilfe war kein Eingeständnis de
 
 [kérdés] Wobei hast du eine echte Schwierigkeit und hast dir noch keine Hilfe geholt?
 
-**Was zeigen die drei Geschichten zusammen?** Flóra arbeitet zu viel, Marcell tritt zurück, Anna versteckt sich hinter ihrer Schwierigkeit. Bei allen dreien gab es eine reale Grundlage, und das Schema zog daraus einen Schluss über die ganze Person. Die Veränderung brachte nicht ein großer Erfolg, sondern ein kleinerer, kontrollierter Versuch oder das genaue Benennen der Schwierigkeit.
+**Was zeigen die drei Geschichten zusammen?** Flóra arbeitet zu viel, Marcell tritt zurück, Anna versteckt sich hinter ihrer Schwierigkeit. Bei allen dreien gab es einen realen Ausgangspunkt (einen kleineren Fehler, eine Unsicherheit, eine Schwierigkeit), und das Schema zog daraus einen Schluss über die ganze Person. Die Veränderung brachte nicht ein großer Erfolg, sondern ein kleinerer, kontrollierter Versuch oder das genaue Benennen der Schwierigkeit.
 
 ## Beispiele für die Kommunikation
 
@@ -274,7 +274,7 @@ Nimm dir eine Aufgabe mit kleinem Einsatz vor. Lege vorher die aufzuwendende Zei
 
 Schreibe ein Erlebnis des Scheiterns in zwei Spalten auf: was geschehen ist (Fakten) und was das über dich aussagt (Urteil). Suche auch eine andere Erklärung.
 
-*Achtung:* Wenn die Spalte der Urteile zu schwer auszufüllen ist, leg sie beiseite und sprich mit jemandem.
+*Sicherheitshinweis:* Wenn die Spalte der Urteile zu schwer auszufüllen ist, leg sie beiseite und sprich mit jemandem.
 
 ### 4. Brief nach dem Scheitern
 
@@ -288,7 +288,7 @@ Schreibe einen Brief an einen Freund, der dasselbe Scheitern erlebt hat wie du. 
 
 „Gut genug“ ist kein niedriger Maßstab, sondern ein vorher ausgesprochener Maßstab: Du legst fest, was als zufriedenstellendes Ergebnis gilt, und hörst dort auf. Zwei Beispiele: Bei einer Abgabe ist „gut genug“, wenn alle verlangten Teile enthalten sind, du sie zweimal durchgelesen hast und vor der Frist abgibst, nicht dass du jeden Satz dreimal umgeschrieben hast. Bei einer Präsentation bei der Arbeit ist „gut genug“, wenn die drei Hauptbotschaften verständlich sind, nicht dass du auf jede mögliche Frage eine fertige Antwort hast. Übe es mit der 2. Übung: Schreibe den Maßstab vorher auf und vergleiche dann, wie du dich gefühlt hast, mit der Wirklichkeit.
 
-[kérdés] Wenn du bis morgen entscheiden müsstest, in welchen drei Dingen du dich verbessern möchtest und in welchen drei du schon gut genug bist, welche Liste wäre leichter? Der Unterschied verrät viel darüber, wo du die Waage strenger führst und wohin es sich lohnt, deine Aufmerksamkeit zu lenken.
+[kérdés] Wenn du bis morgen entscheiden müsstest, in welchen drei Dingen du dich verbessern möchtest und in welchen drei du schon gut genug bist, welche Liste wäre leichter? Der Unterschied kann etwas darüber verraten, wo du die Waage strenger führst und wohin es sich lohnt, deine Aufmerksamkeit zu lenken.
 
 ## Literatur und Grenzen {d}
 

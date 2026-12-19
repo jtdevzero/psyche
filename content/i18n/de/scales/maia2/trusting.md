@@ -180,7 +180,7 @@ Reihenfolge der Übungen: Beginne mit den Übungen 1 und 2, und prüfe vor der 3
 
 Suche eine Stelle (Hand, Fuß), an der die Empfindung neutral oder angenehm ist, und halte deine Aufmerksamkeit eine Minute lang dort.
 
-*Vorsicht:* Wenn es keine gibt, sieh dich im Zimmer um.
+*Achtung:* Wenn du keinen solchen Ort findest, richte deine Aufmerksamkeit auf die Umgebung.
 
 ### 2. Dankessatz
 

@@ -145,7 +145,7 @@ Einer der hartnäckigsten Kreisläufe ist, dass du dich wegen des unklaren Gefü
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bänder werden vom Durchschnitt der drei Items bestimmt, die Trennlinien liegen bei 2,5 und 3,5. Es handelt sich um eine lokale Übereinkunft: Eine wissenschaftliche Schwelle steht nicht dahinter, und sie wurde auch an keiner ungarischen Stichprobe erprobt.
+Die App gibt für die Subskala kein eigenes Band an: Der Fragebogen nennt Bänder für den vollständigen Durchschnitt aller 18 Items (die Trennlinien liegen bei 2,5 und 3,5). Die folgenden drei Bereiche übertragen diese Grenze auf die drei Items (Durchschnitt unter 2,5: 3–7 Punkte, zwischen 2,5 und 3,5: 8–10, über 3,5: 11–15). Das ist eine beschreibende Lesart, kein gemessenes Band: Es handelt sich um eine lokale Übereinkunft, eine wissenschaftliche Schwelle steht nicht dahinter, und sie wurde auch an keiner ungarischen Stichprobe erprobt.
 
 **Wenig Verwirrung (3–7).** Die drei Aussagen treffen größtenteils nicht auf dich zu: Du weißt meist, was du fühlst, und findest dich darin zurecht. Es ist gut zu wissen, dass das eine Selbsteinschätzung ist und die Genauigkeit nicht sicher. Wenn du dich manchmal trotzdem irrst (zum Beispiel Wut für Traurigkeit hältst), ist auch das natürlich.
 

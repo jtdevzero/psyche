@@ -137,7 +137,7 @@ Das Schema lässt sich oft nur von außen bemerken, durch Hinweise des Umfelds: 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Wir mitteln die sechsstufigen Antworten; 2,7 und 4,3 sind die eigenen Bereichsgrenzen dieser Seite, keine klinischen Schwellenwerte.
+Wir mitteln die sechsstufigen Antworten; 2,7 und 4,3 sind das untere und das obere Drittel des Bereichs 1–6, die eigenen Lesegrenzen dieser Seite, kein klinischer Schwellenwert und keine veröffentlichte Norm. Anzahl und Anteil der Antworten 5–6 sind eine ergänzende Kennzahl, kein Grenzwert.
 
 ~~~ábra bands
 cím: Lesebereiche für den Durchschnitt der Selbstaufopferung
@@ -273,7 +273,7 @@ Was lohnt sich zu beobachten? Schema und Trauer sind getrennte Fäden. Die Entde
 
 [kérdés] Was hast du früher gern gemacht, bevor die Bedürfnisse anderer deinen Tag bestimmt haben?
 
-**Was zeigen die drei Geschichten zusammen?** Máriás Körper, Bálints Reizbarkeit, Ágnes' Leere zeigten an, dass die Bilanz nicht tragbar war. Bei allen dreien begann die Veränderung mit einer Frage („Ich habe dich gefragt“, „Wann hast du dich zuletzt ausgeruht?“), einem kleinen Schritt und einem Menschen, der die Fürsorge nicht infrage stellte, sondern auch die Fürsorgende oder den Fürsorgenden sah.
+**Was zeigen die drei Geschichten zusammen?** Márias Körper, Bálints Reizbarkeit, Ágnes' Leere zeigten an, dass die Bilanz nicht tragbar war. Bei allen dreien begann die Veränderung mit einer Frage („Ich habe dich gefragt“, „Wann hast du dich zuletzt ausgeruht?“), einem kleinen Schritt und einem Menschen, der die Fürsorge nicht infrage stellte, sondern auch die Fürsorgende oder den Fürsorgenden sah.
 
 ## Beispiele für Kommunikation
 

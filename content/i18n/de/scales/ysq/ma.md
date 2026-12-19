@@ -7,7 +7,7 @@ title: Misstrauen / Missbrauch
 
 [példa] Eine Kollegin bietet dir unerwartet an, dir eine Aufgabe abzunehmen. Du wärst dankbar, aber als Erstes fällt dir ein, was sie dafür wohl will. Du sprichst es nicht aus, sondern lehnst höflich ab. Später grübelst du, ob du vielleicht zu vorsichtig warst. Oder du hast genau richtig entschieden. Du kannst es nicht klären, und diese Unsicherheit zehrt.
 
-[modell] Nach der Schematherapie liegt der Kern des Schemas Misstrauen / Missbrauch in einer ständigen Wachsamkeit: Andere werden dich wahrscheinlich verletzen, ausnutzen, demütigen oder betrügen, und sie tun das absichtlich oder aus grober Nachlässigkeit. In diesem Modell ist das Schema kein fehlerhaftes Denken, sondern ein Schutzrahmen, der irgendwann einmal vernünftig gewesen sein kann.
+[modell] Nach der Schematherapie liegt der Kern des Schemas Misstrauen / Missbrauch in einer ständigen Wachsamkeit: Andere werden dich wahrscheinlich verletzen, ausnutzen, demütigen oder betrügen, und sie tun das absichtlich oder aus grober Nachlässigkeit. In diesem Modell ist das Schema kein fehlerhaftes Denken, sondern ein Schutzrahmen, der irgendwann einmal vernünftig gewesen sein kann. Nach der Theorie der Schematherapie können Kindheitstrauma und Vernachlässigung zu frühen maladaptiven Schemata führen (siehe Pilkington et al., 2021), und das Schema ruft Bewältigungsstile hervor; das ist Theorie, keine Tatsache, die sich aus dem Fragebogen ergibt.
 
 Die Zahl, die du erhältst, hält nur fest, wie sehr die Aussagen über Argwohn auf dich zutreffen. Sie sagt nicht, ob dich jemand verletzt hat, und auch nicht, ob dein heutiges Umfeld sicher ist. Dieses Kapitel hilft dir zu überlegen, wann Vorsicht dir dient und wann sie die Möglichkeit von Verbindung ausschließt.
 
@@ -142,7 +142,7 @@ lépés: Weitere Bestätigung | der andere zieht sich zurück, das Misstrauen w�
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Der Durchschnitt wird aus sechsstufigen Antworten berechnet; das niedrige Band unter 2,7 und das hohe über 4,3 sind unsere Wahl, kein veröffentlichter Grenzwert.
+Den Durchschnitt berechnen wir aus sechsstufigen Antworten; das niedrige Band unter 2,7 und das hohe über 4,3 sind unsere Wahl (die äußeren Drittel der Skala), kein veröffentlichter Schwellenwert. Die Oberfläche zeichnet beim Durchschnitt keine Bänder, sie zeigt nur den Durchschnitt und die Anzahl der Antworten 5 und 6; die obigen Beschreibungen dienen der Orientierung.
 
 **Niedrig.** Die meisten Aussagen passen nicht auf dich. Grundsätzlich bist du gutgläubig, rechnest nicht damit, ausgenutzt zu werden, kannst aber wachsam bleiben, wenn die Lage es verlangt.
 

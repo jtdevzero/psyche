@@ -75,7 +75,7 @@ lépés: Sich entfernendes Selbstbild | noch weiter von Zärtlichkeit weg
 
 ## Lebensbereiche
 
-**Partnerschaft.** Zärtlichkeit und sexuelle Nähe können die beiden Menschen verbinden. **Alleinsein.** Die liebevolle Seite besteht auch dann, wenn du gerade keine Partnerin oder keinen Partner hast. **Arbeit.** Sie zeigt sich dort selten, obwohl Empathie und Freundlichkeit auch Eigenschaften am Arbeitsplatz sind. **Freundschaft.** Emotionale Wärme ist auch hier die Grundlage der Verbindung.
+**Partnerschaft.** Zärtlichkeit und sexuelle Nähe können die beiden Menschen verbinden. In einer langen Beziehung kann sich auch verändern, wie sehr du diese Worte aussprichst: Nach der anfänglichen Begeisterung wechseln viele Paare zu Gesten des Alltags, wie der Fall von Laci zeigt. **Nach einer Trennung.** Dann können dein Bedürfnis nach Zärtlichkeit und dein Vertrauen getrennte Wege gehen: Möglicherweise ist die liebevolle Seite da, aber für das Eingehen von Risiken fehlt die Kraft. Ágnes’ Geschichte ist eine solche Situation. **Alleinsein.** Die liebevolle Seite besteht auch dann, wenn du gerade keine Partnerin oder keinen Partner hast; sie kann sich in Freundschaft, Fürsorge und Zärtlichkeit zu dir selbst zeigen. **Arbeit.** Sie zeigt sich dort selten, obwohl Empathie und Freundlichkeit auch Eigenschaften am Arbeitsplatz sind. **Freundschaft.** Emotionale Wärme ist auch hier die Grundlage der Verbindung.
 
 ## Stärken und blinde Flecken
 

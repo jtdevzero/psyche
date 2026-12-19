@@ -184,7 +184,7 @@ Leg das Telefon beiseite, stell eine offene Frage und hör der Antwort nur zu.
 
 Einmal am Tag sendest auch du ein winziges Signal: eine Frage, eine Berührung, eine Bemerkung.
 
-*Pass auf:* Erwarte keine sofortige Erwiderung; das Muster lässt sich erst nach einigen Wochen sehen.
+*Achtung:* Erwarte keine sofortige Erwiderung; das Muster lässt sich erst nach einigen Wochen sehen. Wenn dein Partner oder deine Partnerin wochenlang auf nichts reagiert, sollte die Antwort nicht das Weiterführen der Übung sein, sondern ein ehrliches Gespräch oder eine Paartherapie.
 
 ### 4. Gemeinsame Besprechung
 

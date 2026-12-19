@@ -129,15 +129,15 @@ Beispielzeile: „Montag: um 23:15 ins Bett, Einschlafen nach etwa 45 Minuten, z
 
 ### 2. Abendliches Herunterfahren
 
-*Ziel:* ein Übergang vom Tag. *Zeit:* 30 Minuten. Gedämpfteres Licht, eine Tätigkeit ohne Bildschirm.
+*Ziel:* ein Übergang vom Tag. *Zeit:* 30 Minuten. Gedämpfteres Licht, eine Tätigkeit ohne Bildschirm. *Achtung:* Werde nicht zwanghaft; wenn ein Abend ausfällt, ist das nicht schlimm.
 
 ### 3. Gedankenparkplatz
 
-*Ziel:* das abendliche Grübeln auslagern. *Zeit:* 10 Minuten. Schreib deine Aufgaben und deine Sorgen auf.
+*Ziel:* das abendliche Grübeln auslagern. *Zeit:* 10 Minuten. Schreib deine Aufgaben und deine Sorgen auf. *Achtung:* Wenn das Schreiben aufwühlt, genügt die Liste der Aufgaben.
 
 ### 4. Morgenlicht
 
-*Ziel:* den Tagesrhythmus festigen. *Zeit:* 15 Minuten. Geh morgens ins Tageslicht.
+*Ziel:* den Tagesrhythmus festigen. *Zeit:* 15 Minuten. Geh morgens ins Tageslicht. *Achtung:* Wenn das Licht oder das frühe Aufstehen wegen deiner Stimmung schwerfällt, sprich mit einer Ärztin oder einem Arzt.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

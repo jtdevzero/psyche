@@ -215,7 +215,7 @@ Schreib auf, was dir Energie nimmt: Arbeit, Schlaf, Alkohol, Sorgen. Wähle eine
 
 Sammle, seit wann dein Verlangen nachgelassen hat, welche Medikamente du nimmst und wie du schläfst.
 
-*Achtung:* das ist eine ärztliche Frage, beginne deshalb nicht auf eigene Faust eine Hormon- oder sonstige Kur.
+*Achtung:* Das ist eine ärztliche Frage, beginne deshalb nicht auf eigene Faust eine Hormon- oder sonstige Kur. Wenn du ein ärztlich verschriebenes Medikament nimmst (zum Beispiel ein Antidepressivum oder ein blutdrucksenkendes Mittel), setze es nicht ab und ändere es nicht von dir aus; sprich mit der Ärztin oder dem Arzt über die Veränderung des Verlangens, denn die Behandlung lässt sich oft anpassen.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

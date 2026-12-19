@@ -110,13 +110,13 @@ lépés: Die Angst bleibt | es zeigt sich nicht, dass sie auszuhalten ist
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Drei Grenzen teilen die Bereiche (18, 27, 36); der Wert ist die Summe der neun Antworten.
+Drei Schnitte teilen die Bereiche (bei 18, 27 und 36 Punkten beginnt jeweils das nächste Band); der Wert ist die Summe der neun Antworten.
 
-**Sehr niedrig und niedrig (unter 27).** Die Frage, was andere über dich denken, quält dich selten. Dahinter kann innere Ruhe stehen, aber auch Gleichgültigkeit.
+**Sehr niedrig (9–17) und niedrig (18–26).** Die Frage, was andere über dich denken, quält dich selten. Dahinter kann innere Ruhe stehen, aber auch Gleichgültigkeit.
 
 **Mittel (27–35).** In bestimmten Situationen, zum Beispiel bei einem neuen Partner, meldet sich die Sorge, beherrscht die Situation aber in der Regel nicht.
 
-**Hoch (über 36).** Die Meinung des anderen beschäftigt dich oft. Das ist keine Krankheit, aber wenn es die Gegenwärtigkeit oder die Beziehung erschwert, lohnt es sich, sich damit zu befassen. Bei anhaltender Funktionsschwierigkeit oder starker Angst hol dir Hilfe.
+**Hoch (36–45).** Die Meinung des anderen beschäftigt dich oft. Das ist keine Krankheit, aber wenn es die Gegenwärtigkeit oder die Beziehung erschwert, lohnt es sich, sich damit zu befassen. Bei anhaltender Funktionsschwierigkeit oder starker Angst hol dir Hilfe.
 
 Kein Bereich stellt eine Rangordnung auf.
 

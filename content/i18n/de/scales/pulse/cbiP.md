@@ -96,13 +96,13 @@ lépés: Noch mehr Müdigkeit | der Kreislauf beginnt von vorn
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die folgenden drei Bereiche helfen nur beim Lesen der Zahl; weder ein fachlicher Schwellenwert noch ungarische Daten stehen dahinter.
+Die folgenden drei Bereiche helfen nur beim Lesen der Zahl; weder ein fachlicher Schwellenwert noch ungarische Daten stehen dahinter. Die App bildet keine Bänder: Die Bereiche ergeben sich aus den Antwortbezeichnungen (25 ist „selten“, 50 „manchmal“, 75 „oft“), als lokale Lesehilfe, nicht validiert.
 
-**Niedriger Wert.** Die meisten der sechs Aussagen empfindest du selten als zutreffend. Das kann bedeuten, dass du tatsächlich ausgeruht bist, aber auch, dass du dich an die Müdigkeit gewöhnt hast.
+**Niedriger Wert (ca. 0–25).** Die meisten der sechs Aussagen empfindest du selten als zutreffend. Das kann bedeuten, dass du tatsächlich ausgeruht bist, aber auch, dass du dich an die Müdigkeit gewöhnt hast.
 
-**Mittlerer Wert.** Manchmal macht sich Leere bemerkbar. Hier zählt vor allem die Richtung der Veränderung: Steigt der Wert seit zwei, drei Monaten, lohnt es sich zu handeln, bevor er weiter wächst.
+**Mittlerer Wert (ca. 25–60).** Manchmal macht sich Leere bemerkbar. Hier zählt vor allem die Richtung der Veränderung: Steigt der Wert seit zwei, drei Monaten, lohnt es sich zu handeln, bevor er weiter wächst. Als Leseregel (lokal, nicht validiert): Ein Anstieg um mehr als zehn Punkte in zwei aufeinanderfolgenden Monaten ist eine Frage wert, was sich verändert hat. Kleinere Schwankungen solltest du nicht überdeuten, denn der Durchschnitt der sechs Fragen hängt auch von der Stimmung und der aktuellen Woche ab.
 
-**Hoher Wert.** Die Müdigkeit ist häufig, vielleicht ständig da. Auf eine Krankheit lässt sich daraus nicht schließen, aber wenn es seit Monaten so ist und deine Arbeit oder deine Beziehungen darunter leiden, sprich mit einer Hausärztin, einem Hausarzt oder einer Psychologin.
+**Hoher Wert (ca. über 60).** Die Müdigkeit ist häufig, vielleicht ständig da. Auf eine Krankheit lässt sich daraus nicht schließen, aber wenn es seit Monaten so ist und deine Arbeit oder deine Beziehungen darunter leiden, sprich mit einer Hausärztin, einem Hausarzt oder einer Psychologin.
 
 ## Fälle
 
@@ -163,19 +163,19 @@ Hier kommen vier kleine Versuche, die professionelle Hilfe nicht ersetzen. Wenn 
 
 ### 1. Ein Satz neben der Monatszahl
 
-*Zeit:* zwei Minuten im Monat. Schreib neben die Zahl, was im Monat passiert ist. Nach drei Monaten siehst du, was sie bewegt hat.
+*Ziel:* die Gründe hinter der Zahl bemerken. *Zeit:* zwei Minuten im Monat. Schreib neben die Zahl, was im Monat passiert ist. Nach drei Monaten siehst du, was sie bewegt hat. *Achtung:* Ein Satz genügt, analysiere nicht zu viel.
 
 ### 2. Ein geschützter halber Tag
 
-*Zeit:* zwei Wochen. Leg einen halben Tag fest, an dem nichts Verpflichtendes ansteht, und halte ihn ein.
+*Ziel:* echte Erholung. *Zeit:* zwei Wochen. Leg einen halben Tag fest, an dem nichts Verpflichtendes ansteht, und halte ihn ein. *Achtung:* Wenn du ihn nicht einhalten kannst, versuche es mit einer kürzeren Dauer erneut.
 
 ### 3. Eine Sache weglegen
 
-*Zeit:* ein Monat. Wähle eine Aufgabe, die du loslässt, abgibst oder auf später verschiebst.
+*Ziel:* die Belastung verringern. *Zeit:* ein Monat. Wähle eine Aufgabe, die du loslässt, abgibst oder auf später verschiebst. *Achtung:* Nur eine, deren Ausbleiben niemanden gefährdet.
 
 ### 4. Drei Namen
 
-*Zeit:* ein Abend. Schreib drei Menschen auf, denen du sagen kannst, dass du müde bist. *Pass auf:* Wenn zur Erschöpfung Hoffnungslosigkeit oder Todeswunsch hinzukommt, bleib nicht allein.
+*Ziel:* das Annehmen von Hilfe vorbereiten. *Zeit:* ein Abend. Schreib drei Menschen auf, denen du sagen kannst, dass du müde bist. *Achtung:* Wenn zur Erschöpfung Hoffnungslosigkeit oder Todeswunsch hinzukommt, bleib nicht allein.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

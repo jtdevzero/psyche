@@ -146,7 +146,7 @@ Sie sind zum Ausprobieren da, keine therapeutische Behandlung. Wenn der Schmerz 
 
 ### 2. Zehn Sekunden beim Signal
 
-*Ziel:* das unangenehme Signal aushalten. *Zeit:* eine Woche, einmal am Tag. Schalte bei einem leichten Signal (Ziehen im Nacken, Hunger) nicht sofort um, sondern bleib zehn Sekunden dabei. *Achtung:* Übe nicht bei scharfem Schmerz.
+*Ziel:* das unangenehme Signal aushalten. *Zeit:* eine Woche, einmal am Tag. Schalte bei einem leichten Signal (Ziehen im Nacken, Hunger) nicht sofort um, sondern bleib zehn Sekunden dabei. Geh schrittweise vor: In den ersten Tagen wähle nur ein ganz leichtes Signal, eines, das sich auch währenddessen aushalten lässt. Wenn das Signal stärker wird oder Angst dazukommt, lenke deine Aufmerksamkeit sofort auf etwas anderes und beende die Übung. Nach einer Woche geh höchstens bis zu zwanzig Sekunden. *Achtung:* Übe nicht bei scharfem Schmerz, Brustschmerzen, Atem- oder Herzbeschwerden.
 
 ### 3. Bewusste Pause
 

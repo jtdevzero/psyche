@@ -106,9 +106,9 @@ lépés: Mehr Hoffnung | stärkeres Vertrauen
 
 Der Wert liegt zwischen 3 und 15; die Bereiche hat die Oberfläche aus Bequemlichkeit gewählt.
 
-**3–6.** Das Vertrauen in die Zukunft ist jetzt blass. Das kann ein vorübergehender Zustand sein, eine schwere Zeit oder die Spur einer tieferen gedrückten Stimmung. Wenn dein Leben seit längerer Zeit hoffnungslos erscheint, lohnt es sich, mit einer Fachperson zu sprechen.
+**3–6.** Das Vertrauen in die Zukunft ist jetzt blass. Das kann ein vorübergehender Zustand sein, eine schwere Zeit oder die Spur einer tieferen gedrückten Stimmung. Wenn dein Leben seit längerer Zeit hoffnungslos erscheint, lohnt es sich, mit einer Fachperson zu sprechen. Wenn zur Hoffnungslosigkeit auch der Gedanke kommt, dass es sich nicht lohnt zu leben, warte nicht: Lies den Abschnitt „Wann lohnt es sich, Hilfe zu suchen?“ und ruf die 116-123 an (Lelki Elsősegély, ungarischer Krisentelefondienst), bei unmittelbarer Gefahr die 112.
 
-**7–10.** Zuversicht ist da, schwankt aber. Für viele Menschen ist das der realistische, vorsichtige Bereich.
+**7–10.** Zuversicht ist da, schwankt aber. Für diese Skala gibt es keine ungarischen Vergleichsdaten, deshalb können wir nicht sagen, wie häufig dieser Bereich ist; die Einteilung ist nur lokal.
 
 **11–15.** Die Hoffnung ist stark. Es lohnt sich zu prüfen, ob daneben auch konkrete Schritte stehen.
 

@@ -62,7 +62,7 @@ Fristen, unerwartete Ausgaben, Krankheit in der Familie, eine unterbrochene Rout
 
 ## Lebensbereiche
 
-**Arbeit:** das Verhältnis von Belastung und Mitspracherecht. **Familie:** das Gleichgewicht zwischen Fürsorge und eigener Zeit. **Partnerschaft:** Eine müde Stimmung kippt schnell in Streit.
+**Arbeit:** das Verhältnis von Belastung und Mitspracherecht. Wenn die Fristen wachsen, während du bei Entscheidungen nicht mitreden kannst, kann der Wert leicht steigen. **Familie und Fürsorge:** das Gleichgewicht zwischen Fürsorge und eigener Zeit. Bei einem kranken Elternteil, einem kleinen Kind oder der Versorgung anderer bleibt kaum Erholung, und das kann sich von Monat zu Monat aufstauen. **Finanzielle Lage:** Unsicherheit, unbezahlte Rechnungen und unerwartete Ausgaben machen den Monat unvorhersehbar. **Partnerschaft:** Eine müde Stimmung kippt schnell in Streit.
 
 ## Stärken und blinde Flecken
 

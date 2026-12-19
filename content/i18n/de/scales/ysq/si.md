@@ -15,9 +15,9 @@ Dein Wert zeigt nur, wie vertraut dir dieses Erleben ist. Er zeigt nicht, ob mit
 
 ## Was die Skala misst und was nicht {d}
 
-Die Fragen erkunden, wie sehr du dich als andersartig, außenstehend und isoliert in Gemeinschaften erlebst. Der Durchschnitt der sechsstufigen Antworten ergibt das Ergebnis. Die Theorie stammt aus Youngs Schematherapie; die ungarischen Items sind unsere eigene Übersetzung und wurden nicht Zeile für Zeile mit dem Original abgeglichen.
+Die zehn Items untersuchen, wie sehr du dich in Gemeinschaften als anders, außenstehend, isoliert erlebst („Ich passe nirgends hin.“, „Ich fühle mich immer außerhalb der Gruppe.“, „Niemand versteht mich wirklich.“). Das Ergebnis ist der Durchschnitt der sechsstufigen Antworten (1 = trifft überhaupt nicht zu, 6 = trifft vollkommen zu). Ergänzend schreibt die App auch aus, bei wie vielen der zehn Items du 5 oder 6 angekreuzt hast und welchen Anteil das ausmacht. Anzahl und Anteil sind ein beschreibender Hinweis darauf, bei wie vielen Items du die Aussage als stark zutreffend erlebst; sie sind kein Grenzwert, kein Band und kein diagnostisches Zeichen. Das zehnte Item („Wenn ich morgen verschwände, würde es niemand bemerken.“) berührt die schmerzhaftere Seite fehlender Zugehörigkeit; wenn es stark auf dich zutrifft, lies zusammen damit den Abschnitt zur Hilfesuche am Ende des Kapitels. Die Theorie stammt aus Youngs Schematherapie; die ungarischen Items sind unsere Übersetzung, ein zeilenweiser Abgleich mit dem Original hat nicht stattgefunden.
 
-[kutatás] In einer Untersuchung mit einer italienischen Stichprobe füllten insgesamt mehr als tausend Menschen den langen Fragebogen aus. Pro Skala ergaben sich konsistente Ergebnisse, der gesamte theoretische Aufbau bestätigte sich jedoch nicht vollständig. Von einer Untersuchung in Ungarn wissen wir nichts.
+[kutatás] Saggino et al. (2018) untersuchten an einer italienischen Stichprobe mit 148 klinischen und 918 nicht klinischen Teilnehmenden den langen YSQ-L3 (alle Schemata zusammen, nicht nur diese Skala). Laut den Autorinnen und Autoren zeigte die interne Konsistenz (Cronbachs Alpha) bei allen Schemata bedeutsame Werte, der Fragebogen trennte die klinische von der nicht klinischen Gruppe, die geprüften Faktormodelle schienen aber nicht wirklich angemessen, auch wenn sich das hierarchische Modell als das beste erwies. Der gesamte theoretische Aufbau bestätigte sich also nicht vollständig. Von einer Untersuchung in Ungarn wissen wir nichts.
 
 Drei Grenzen sind gut zu kennen. Die Skala zählt nicht, wie viele Menschen um dich sind: Die Forschung unterscheidet zwischen sozialer Isolation, also dem objektiven Fehlen von Beziehungen, und Einsamkeit, dem Gefühl, dass etwas fehlt. Die Skala kommt Letzterem näher, misst es aber auch nicht über die Zahl der Beziehungen. Sie misst weder deinen Mut noch deine sozialen Fähigkeiten. Und sie sagt dir nicht, ob dein Gefühl, außen zu stehen, berechtigt ist: In einer neuen Stadt, in einer Minderheit oder in einer geschlossenen Gemeinschaft stimmt „Ich bin anders“ oft einfach.
 
@@ -153,7 +153,7 @@ Wenn die Möglichkeiten zur Verbindung wirklich knapp sind, funktionieren kleine
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Aus sechsstufigen Items wird ein Durchschnitt gebildet. Den Bereich unter 2,7 nennen wir niedrig, den über 4,3 hoch; diese Grenzen sind die eigenen Einteilungen der App.
+Aus sechsstufigen Items wird ein Durchschnitt gebildet. Den Bereich unter 2,7 nennen wir niedrig, den über 4,3 hoch; diese Grenzen sind die eigenen Einteilungen der App. Anzahl und Anteil der Antworten 5 und 6 sind ein ergänzendes Signal und gelten nicht als Grenzwert.
 
 **Niedrig.** Im Allgemeinen spürst du, dass du deinen Platz hast und anderen ähnelst. In einer bestimmten Gruppe kannst du dich natürlich einmal außenstehend fühlen, das ist kein Problem.
 

@@ -140,7 +140,7 @@ Rozália bespricht mit ihrer Tochter einen Besuch und erzählt auch dem Arzt vom
 
 ### Nóra, 22, Studentin
 
-Nórás Wert ist 6, sie trifft pro Woche zehn Menschen und fühlt sich trotzdem ausgeschlossen.
+Nóras Wert ist 6, sie trifft pro Woche zehn Menschen und fühlt sich trotzdem ausgeschlossen.
 
 > „Wie viele haben dich in letzter Zeit eingeladen?“
 > „Viele. Aber ich bin nur dabei, ich gehöre nicht dazu.“

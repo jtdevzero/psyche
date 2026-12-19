@@ -58,13 +58,11 @@ With high vigor, the hidden need is for measure: that you don't have to keep pro
 ## Typical automatic thoughts
 
 **With low vigor:**
-
 - "Everyone copes, only I get tired."
 - "I'll rest it off at the weekend."
 - "I'll push through this week too."
 
 **With high vigor:**
-
 - "It's going well now, I have to make use of it."
 - "If I slow down, I'll lose the momentum."
 - "There will be time to rest later anyway."

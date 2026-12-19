@@ -195,7 +195,7 @@ Wähle eine der vier Aufgaben. Wenn Panik oder starke Angst aufkommt, werde lang
 *Ziel:* den Einsatz senken. *Zeit:* drei Wochen, einmal pro Woche.
 Schreib eine Treppe immer größerer Initiativen auf und mach pro Woche eine Stufe.
 
-*Pass auf:* nimm nur kleine, umkehrbare Schritte auf.
+*Achtung:* Nimm nur kleine, umkehrbare Schritte auf.
 
 ### 2. Die 70-%-Regel
 

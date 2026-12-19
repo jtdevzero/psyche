@@ -149,11 +149,11 @@ So sehen die drei Bewältigungsformen aus. Das Fügen ist maximale Hingabe: lang
 
 Der Durchschnitt bewegt sich zwischen 1 und 6; die fünf Bereiche wurden hier gezogen, dahinter stehen weder eine Norm noch eine Forschungsschwelle.
 
-**Sehr niedrig und niedrig (unter 3).** Die fordernde Stimme hat sich in den letzten Monaten selten gemeldet. Möglicherweise bist du in einer Lebensphase, in der Ruhe leichter fällt, oder deine Maßstäbe sind schon nachsichtig. Es kann sein, dass die Items deine Erfahrung nicht abdecken, weil der Druck nicht die Form des „Muss“ annimmt, sondern zum Beispiel zu Angst wird.
+**Sehr niedrig und niedrig (unter 3; die beiden getrennten Bänder: unter 2 beziehungsweise 2,0–2,99).** Die fordernde Stimme hat sich in den letzten Monaten selten gemeldet. Möglicherweise bist du in einer Lebensphase, in der Ruhe leichter fällt, oder deine Maßstäbe sind schon nachsichtig. Es kann sein, dass die Items deine Erfahrung nicht abdecken, weil der Druck nicht die Form des „Muss“ annimmt, sondern zum Beispiel zu Angst wird.
 
-**Mittel (3–4).** Die Stimme meldet sich in manchen Situationen (Deadline, Bewertung, neue Rolle) und schweigt zu anderen Zeiten. Eine gute erste Frage: Was schaltet sie ein, und was schaltet sie aus?
+**Mittel (3,0–3,99).** Die Stimme meldet sich in manchen Situationen (Deadline, Bewertung, neue Rolle) und schweigt zu anderen Zeiten. Eine gute erste Frage: Was schaltet sie ein, und was schaltet sie aus?
 
-**Hoch und sehr hoch (über 4).** Der fordernde Zustand ist oft, manchmal ständig da. Das bedeutet keine Krankheit, eher dass der Antrieb Teil deines Alltags ist und einen Preis haben kann. Wenn Erschöpfung, Schlafstörung, körperliche Symptome oder Niedergeschlagenheit lange anhalten, wende dich an die Hausärztin, den Hausarzt oder eine Psychologin, einen Psychologen, damit sich klärt, was nicht nur mit Leistung zu tun hat.
+**Hoch und sehr hoch (ab 4,0; die beiden getrennten Bänder: 4,0–4,99 beziehungsweise ab 5).** Der fordernde Zustand ist oft, manchmal ständig da. Das bedeutet keine Krankheit, eher dass der Antrieb Teil deines Alltags ist und einen Preis haben kann. Wenn Erschöpfung, Schlafstörung, körperliche Symptome oder Niedergeschlagenheit lange anhalten, wende dich an die Hausärztin, den Hausarzt oder eine Psychologin, einen Psychologen, damit sich klärt, was nicht nur mit Leistung zu tun hat.
 
 Kein Bereich ist ein Verdienst oder ein Makel. Es kommt darauf an, ob die Stimme einen Schalter hat oder ununterbrochen läuft.
 
@@ -275,7 +275,7 @@ Schreib auf, bevor du eine Aufgabe beginnst, wann du sie als fertig ansiehst: we
 
 Trag die Ruhe in deinen Kalender ein, genau wie einen Termin: Geh spazieren, hör Musik, schau aus dem Fenster. Miss nicht, was du erreichst, nutze es nicht aus. Notiere danach, was in dir aufgetaucht ist.
 
-*Gib acht:* Wenn starke Schuldgefühle auftauchen, ist das ein Zeichen der Stimme. Antworte ihr nicht mit Argumenten, benenne nur: „Das ist die Stimme.“
+*Achtung:* Wenn starke Schuldgefühle auftauchen, ist das ein Zeichen der Stimme. Antworte ihr nicht mit Argumenten, benenne nur: „Das ist die Stimme.“ Wenn ein anhaltendes Gefühl der Wertlosigkeit, Hoffnungslosigkeit oder selbstverletzende Gedanken kommen, hör auf und hol dir Hilfe (siehe den nächsten Abschnitt).
 
 ### 4. Maßstab und Wert
 

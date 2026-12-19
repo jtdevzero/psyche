@@ -115,7 +115,7 @@ sáv: 12 | Häufig | 9–12
 
 **Selten (0–3).** Worte haben bei den Paarvergleichen selten gewonnen. Das ist keine Gleichgültigkeit: Andere Möglichkeiten haben dich stärker angesprochen.
 
-**Mittel (4–8).** Worte sind wichtig, aber nicht die einzige Quelle des Liebeserlebens. Die meisten Menschen liegen hier, weil fünf Sprachen 30 Punkte untereinander verteilen.
+**Mittel (4–8).** Worte sind wichtig, aber nicht die einzige Quelle des Liebeserlebens. Der Durchschnitt der fünf Sprachen liegt bei 6 Punkten, deshalb können viele Menschen im mittleren Band landen.
 
 **Häufig (9–12).** Ausgesprochene Anerkennung rückt bei dir oft vor die anderen. Das kann eine Stärke sein, wenn du es auch dem anderen sagen kannst. Wenn es dabei schmerzt, nicht genug Worte zu bekommen, sprich mit deinem Partner darüber.
 

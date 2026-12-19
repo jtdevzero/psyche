@@ -166,7 +166,7 @@ Vier Schritte zum Ausprobieren. Wenn du bei einem davon Scham, Ärger oder Angst
 
 ### 4. Fragenliste für die Ärztin oder den Arzt
 
-*Ziel:* den körperlichen Strang abklären zu lassen. *Wann:* wenn sich die Funktion dauerhaft verändert hat. Sammle, seit wann, wann und in welcher Situation du es bemerkst, und bring es zum Arzt oder zur Ärztin mit.
+*Ziel:* den körperlichen Strang abklären zu lassen. *Wann:* wenn sich die Funktion dauerhaft verändert hat. Sammle, seit wann, wann und in welcher Situation du es bemerkst, und bring es zum Arzt oder zur Ärztin mit. *Achtung:* Setze deine Medikamente nicht von dir aus ab und ändere sie nicht, auch wenn du vermutest, dass sie die Beschwerden verursachen: Sprich mit der Ärztin oder dem Arzt, die oder der Alternativen prüfen kann.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

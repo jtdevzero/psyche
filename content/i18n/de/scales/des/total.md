@@ -111,13 +111,13 @@ Der Kreislauf wird typischerweise durch die Verwirrung und Scham nach dem Ausset
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Grenzen (unter 15, 15–29, über 30) sind eigene Lesehilfen der Seite. Eine klinische Schwelle aus der Fachliteratur steht nicht dahinter, an einer ungarischen Stichprobe wurden sie nicht untersucht, und sie sind keine diagnostischen Kategorien.
+Die Grenze 15 ist eine eigene Lesehilfe der Seite, den Durchschnitt 30 hat dagegen auch die Fachliteratur als Screeningwert verwendet. Carlson und Mitarbeitende (1993) untersuchten ihn an einer Mehrzentrenstichprobe mit 1051 Personen: Laut Abstract hätte bei 17 % der Personen mit einem Wert von 30 oder darüber die untersuchte Störung vorgelegen (nach der damaligen Bezeichnung multiple Persönlichkeitsstörung), bei 99 % der Personen unter 30 nicht. Die 30 ist also ein Screeninghinweis, keine diagnostische Schwelle, und an einer ungarischen Stichprobe wurde sie nicht untersucht. Die drei Bänder: unter 15, von 15 bis unter 30 (die 15 gehört noch hierher), 30 oder mehr.
 
 **Niedrig (unter 15).** Die meisten der achtundzwanzig Aussagen treffen selten auf dich zu. Wahrscheinlich sind deine Aufmerksamkeit und dein Gedächtnis meist zusammenhängend. Das schließt nicht aus, dass du in manchen Situationen, zum Beispiel bei Müdigkeit, gelegentlich aussetzt.
 
-**Mittel (15–29).** Einige Aussagen treffen von Zeit zu Zeit zu, ein Teil davon oft. Dieser Bereich kommt auch bei alltäglichem Versinken und vorübergehendem Stress vor. Die Frage ist, welche Subskala ihn nach oben treibt und ob die Erlebnisse dich stören.
+**Mittel (15 oder mehr, aber unter 30).** Einige Aussagen treffen von Zeit zu Zeit zu, ein Teil davon oft. Dieser Bereich kommt auch bei alltäglichem Versinken und vorübergehendem Stress vor. Die Frage ist, welche Subskala ihn nach oben treibt und ob die Erlebnisse dich stören.
 
-**Hoch (über 30).** Ein erheblicher Teil der Aussagen trifft oft auf dich zu. Das ist keine Krankheit und keine Diagnose. Es lohnt sich, die Subskalen genauer anzuschauen und, wenn die Erlebnisse dich stören oder das alltägliche Funktionieren unterbrechen, mit einer Fachperson (Psychologe, Psychiaterin) zu besprechen. Der Durchschnitt zeigt nicht, ob die Erlebnisse unangenehm oder harmlos sind.
+**Hoch (30 oder mehr).** Ein erheblicher Teil der Aussagen trifft oft auf dich zu. Das ist keine Krankheit und keine Diagnose, aber du liegst über dem Screeningwert aus der Fachliteratur, deshalb lohnt es sich, es auch mit einer Fachperson zu besprechen. Schau dir die Subskalen genauer an, und wenn die Erlebnisse dich stören oder das alltägliche Funktionieren unterbrechen, besprich sie mit einer Fachperson (Psychologie, Psychiatrie). Der Durchschnitt zeigt nicht, ob die Erlebnisse unangenehm oder harmlos sind.
 
 Schau neben dem Gesamtmittel nach, welche Subskala ihn anhebt: Eine hohe Absorption bedeutet etwas anderes als eine hohe Amnesie oder Entfremdung.
 

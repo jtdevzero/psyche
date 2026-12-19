@@ -161,7 +161,7 @@ Das sind kleine Experimente. Wenn eines starke Wut oder Angst auslöst, haltet i
 
 ### 4. Eine Pause vor dem Streit
 
-*Ziel:* den Reflex verlangsamen. *Zeit:* ein Atemzug. Bevor du antwortest, atme zweimal tief durch. *Pass auf:* Sei nicht abweisend.
+*Ziel:* den Reflex verlangsamen. *Zeit:* ein Atemzug. Bevor du antwortest, atme zweimal tief durch. *Achtung:* Sei nicht abweisend. Die Pause ist keine Flucht: Sag, dass du zurückkommst.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

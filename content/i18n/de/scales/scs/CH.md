@@ -162,7 +162,7 @@ Alle drei Stile versperren den Weg zu der Erfahrung, die das Gefühl der gemeins
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Grenzen haben wir selbst gezogen. Sie beruhen auf dem Durchschnitt zweier Antworten, sodass schon eine einzige veränderte Antwort dich in das benachbarte Band verschieben kann.
+Die Grenzlinien haben wir selbst gezogen. Sie beruhen auf dem Durchschnitt zweier Antworten, sodass schon eine einzige veränderte Antwort dich in das benachbarte Band verschieben kann. Da sich der Durchschnitt nur in halben Punkten ändert, bleibt zwischen den Bändern 1–2, 2,5–3,5 und 4–5 keine Lücke.
 
 **Niedrig (Durchschnitt 1–2).** In einem schweren Moment denkst du selten daran, dass auch andere Ähnliches durchmachen. Den Fehler siehst du eher als deine eigene, besondere Unzulänglichkeit denn als gemeinsame menschliche Erfahrung. Das ist kein Makel: Die Prüfungen der letzten Zeit oder die Regeln deines Umfelds können es gelehrt haben. Ein kleiner Schritt kann sein, es einer einzigen vertrauenswürdigen Person zu erzählen.
 

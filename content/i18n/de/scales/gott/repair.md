@@ -190,7 +190,7 @@ mező: Was ich mir beim nächsten Mal wünsche | Eine konkrete Bitte. Wenn du no
 
 Beobachte, wann du den Scherz oder die Berührung des anderen zurückweist, und versuch, sie wenigstens einmal anzunehmen.
 
-*Achtung:* Wenn dich die Geste verletzt, sag, dass sie dir nicht guttut.
+*Achtung:* Wenn die Geste dich verletzt oder du in der Beziehung Angst, Kontrolle oder Demütigung erlebst, nimm nichts aus Pflichtgefühl an; sag, dass sie dir nicht guttut, oder lass die Übung aus.
 
 ### 4. Kurzer wöchentlicher Rückblick
 

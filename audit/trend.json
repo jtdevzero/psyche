@@ -3797,17 +3797,17 @@
    }
   },
   {
-   "sha": "9cabde9",
+   "sha": "cf48d84",
    "date": "2026-12-18",
    "version": "10.97",
-   "title": "10.97: megszakított import semmit nem ír a profilba – böngészős teszt (a–f)",
+   "title": "10.97: vizuális egység, importpróba, tartalmi mintavétel",
    "scales": 264,
    "tiers": {
     "A": {
      "scales": 55,
      "meetMinimum": 55,
-     "avgDeep": 3634,
-     "avgShared": 8.5
+     "avgDeep": 3635,
+     "avgShared": 8.4
     },
     "B": {
      "scales": 169,
@@ -3824,8 +3824,8 @@
    },
    "meetMinimum": 264,
    "coveragePct": 100,
-   "totalWords": 585588,
-   "uniqueWords": 546730,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
    "sharedPctSite": 7.9,
    "ready": 264,
    "sectionsFull": 264,
@@ -3852,175 +3852,65 @@
    }
   },
   {
-   "sha": "1ea4aaa",
-   "date": "2026-12-18",
+   "sha": "0d5aacd",
+   "date": "2026-12-19",
+   "version": "0d5aacd",
+   "title": "i18n(en): cases, essays, exercises prose fully translated",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2694
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2694
+    }
+   }
+  },
+  {
+   "sha": "08f94d5",
+   "date": "2026-12-19",
    "version": "10.98",
-   "title": "10.98: vizuális egység – .panel a kártyaszint tokenjeire, 44 px-es nagyítógombok, célzott teszt",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3634,
-     "avgShared": 8.5
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585588,
-   "uniqueWords": 546730,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 264,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2694
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2694
-    }
-   }
-  },
-  {
-   "sha": "65524e0",
-   "date": "2026-12-18",
-   "version": "65524e0",
-   "title": "Tartalmi mintavétel: ED, FA, MSPSS, WHO-5 szövegjavítások",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3634,
-     "avgShared": 8.5
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585588,
-   "uniqueWords": 546730,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 264,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2694
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2694
-    }
-   }
-  },
-  {
-   "sha": "1b2f5ac",
-   "date": "2026-12-18",
-   "version": "10.97",
-   "title": "10.97: verzió, változásnapló",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3634,
-     "avgShared": 8.5
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585588,
-   "uniqueWords": 546730,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 264,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2694
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2694
-    }
-   }
-  },
-  {
-   "sha": "005e5a6",
-   "date": "2026-12-18",
-   "version": "10.97",
-   "title": "10.97: generált fájlok",
+   "title": "Merge branch 'worktree-agent-aec1bb66e13b891dd' into feat/10.98-forditas",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4072,10 +3962,10 @@
    }
   },
   {
-   "sha": "fc3574c",
-   "date": "2026-12-18",
-   "version": "10.97",
-   "title": "10.97: generált fájlok (forrásellenőrzés, index)",
+   "sha": "b9cf411",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'worktree-agent-ab04691d68fd8d4e1' into feat/10.98-forditas",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4107,11 +3997,11 @@
    "reviewed": 264,
    "sources": {
     "total": 779,
-    "verified": 777,
+    "verified": 779,
     "mismatched": 0,
-    "notRun": 2
+    "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 261,
+   "chaptersWithAllSourcesVerified": 264,
    "translation": {
     "huTests": 67,
     "en": {
@@ -4127,10 +4017,10 @@
    }
   },
   {
-   "sha": "ab820b7",
-   "date": "2026-12-18",
-   "version": "10.97",
-   "title": "10.97: generált fájlok (audit, service worker)",
+   "sha": "91c83fa",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'worktree-agent-ad0842f53a50c5f91' into feat/10.98-forditas",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4162,11 +4052,11 @@
    "reviewed": 264,
    "sources": {
     "total": 779,
-    "verified": 777,
+    "verified": 779,
     "mismatched": 0,
-    "notRun": 2
+    "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 261,
+   "chaptersWithAllSourcesVerified": 264,
    "translation": {
     "huTests": 67,
     "en": {
@@ -4178,6 +4068,501 @@
      "chapters": 264,
      "tests": 67,
      "uiKeys": 2694
+    }
+   }
+  },
+  {
+   "sha": "b797c82",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'worktree-agent-adafb2686d8c19385' into feat/10.98-forditas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    }
+   }
+  },
+  {
+   "sha": "263e126",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'worktree-agent-ae8b2161295c53c89' into feat/10.98-forditas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    }
+   }
+  },
+  {
+   "sha": "6a6fb2a",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'worktree-agent-a3cb1fba22cacc39c' into feat/10.98-forditas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    }
+   }
+  },
+  {
+   "sha": "6bbc00b",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'worktree-agent-a5fa662575da02534' into feat/10.98-forditas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    }
+   }
+  },
+  {
+   "sha": "13f8cc8",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'worktree-agent-ad9aa0225d32a3ffa' into feat/10.98-forditas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    }
+   }
+  },
+  {
+   "sha": "37281eb",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'worktree-agent-aab060905a66e579a' into feat/10.98-forditas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    }
+   }
+  },
+  {
+   "sha": "179480f",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "Merge branch 'feat/10.98-cimsorok' into feat/10.98-forditas",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 3032
+    }
+   }
+  },
+  {
+   "sha": "ab98695",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "10.98: fordítási kör (en, de), felületi szótár, címsorhierarchia",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4746
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4746
+    }
+   }
+  },
+  {
+   "sha": "7620455",
+   "date": "2026-12-19",
+   "version": "10.98",
+   "title": "10.98: generált fájlok frissítése",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4746
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4746
     }
    }
   }
@@ -4225,12 +4610,12 @@
    "en": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2694
+    "uiKeys": 4746
    },
    "de": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2694
+    "uiKeys": 4746
    }
   }
  }

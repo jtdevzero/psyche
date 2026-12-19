@@ -114,7 +114,7 @@ sáv: 12 | Häufig | 9–12
 
 **Selten (0–3).** Das greifbare Zeichen hat bei den Paaren selten gewonnen. Trotzdem kannst du dich über ein Geschenk freuen.
 
-**Mittel (4–8).** Ein Geschenk kann guttun, bekommt aber neben anderen Gesten seine Bedeutung. Die meisten Antwortenden landen hier, denn es sind 30 Punkte zu verteilen.
+**Mittel (4–8).** Ein Geschenk kann guttun, bekommt aber neben anderen Gesten seine Bedeutung. Wegen der Zwangswahl verteilen sich die dreißig Punkte voraussichtlich auf die fünf Sprachen, dafür gibt es aber keine ungarischen Vergleichsdaten.
 
 **Häufig (9–12).** Die Aufmerksamkeit, die sich in einem Geschenk zeigt, steht bei dir oft an erster Stelle. Es lohnt sich, deinem Umfeld zu sagen, was es dir bedeutet, und das Budget gesondert zu besprechen, damit das Geschenk nicht zur Last wird.
 

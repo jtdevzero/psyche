@@ -70,7 +70,7 @@ Hierarchische Situationen (Chef, Arzt, ältere Verwandte), öffentliche Räume, 
 
 ## Lebensbereiche
 
-**Partnerschaft.** Hier fallen häufig die kleinen Bitten (Hausarbeit, Freizeit) unter den Tisch. **Familie.** Gegenüber Eltern und Geschwistern leben oft alte Regeln. **Arbeit.** Dazu gehören die Bitte um eine Gehaltserhöhung sowie die Klärung von Fristen und Aufgabenverteilung. **Gesundheit.** Auch das Fragen bei der Ärztin oder auf dem Amt ist eine Form des Eintretens.
+**Partnerschaft.** Hier fallen häufig die kleinen Bitten (Hausarbeit, Freizeit) unter den Tisch. **Familie.** Gegenüber Eltern und Geschwistern leben oft alte Regeln. **Arbeit.** Dazu gehören die Bitte um eine Gehaltserhöhung sowie die Klärung von Fristen und Aufgabenverteilung. **Gesundheit.** Auch das Fragen bei der Ärztin oder auf dem Amt ist eine Form des Eintretens. **Kulturelles und hierarchisches Umfeld.** Wer wem widersprechen darf, unterscheidet sich von Arbeitsplatz zu Arbeitsplatz und von Familie zu Familie: An einem streng hierarchischen Arbeitsplatz oder in einer solchen Familie kann offener Widerspruch einen höheren Preis haben, und das ist nicht deine Schwäche. Es kann vorkommen, dass derselbe bestimmte Satz bei einer Frau anders aufgenommen wird als bei einem Mann, bei einer jüngeren anders als bei einer älteren Person; das ist ein möglicher Umweltfaktor, keine Regel, und es heißt nicht, dass jemand von vornherein anders „handelt“.
 
 ## Stärken und blinde Flecken
 
@@ -154,11 +154,11 @@ Vier kurze Experimente. Wenn eines davon zu viel Angst oder Selbstvorwürfe ausl
 
 ### 1. Ein Satz pro Tag
 
-*Wofür es gut ist:* damit das Aussprechen alltäglich wird. *Wie viel:* zwei Wochen lang täglich ein Satz. Sprich eine Meinung oder Bitte aus, die du bisher für dich behalten hast, und schreib auf, was daraus wurde.
+*Wofür es gut ist:* damit das Aussprechen alltäglich wird. *Wie viel:* zwei Wochen lang täglich ein Satz. Sprich eine Meinung oder Bitte aus, die du bisher für dich behalten hast, und schreib auf, was daraus wurde. *Achtung:* Wo das Gegenüber aggressiv ist oder das Aussprechen ernsthaften Schaden anrichten kann (zum Beispiel in einer gewaltvollen Beziehung oder in einer ausgelieferten Arbeitssituation), übe nicht dort; probiere es zuerst an einem sicheren Ort bei einer vertrauenswürdigen Person.
 
 ### 2. Probe
 
-*Ziel:* das Lampenfieber dämpfen. *Zeit:* zehn Minuten vorher. Schreib den geplanten Satz auf oder sprich ihn einmal halblaut aus, noch vor der Situation.
+*Ziel:* das Lampenfieber dämpfen. *Zeit:* zehn Minuten vorher. Schreib den geplanten Satz auf oder sprich ihn einmal halblaut aus, noch vor der Situation. *Achtung:* Die Probe eignet sich für ruhige, berechenbare Situationen; wenn das Gegenüber gewalttätig oder unberechenbar ist, übe nicht allein, sondern hol dir Hilfe (siehe unten).
 
 ### 3. Ausgesprochene Bitte
 
@@ -166,7 +166,7 @@ Vier kurze Experimente. Wenn eines davon zu viel Angst oder Selbstvorwürfe ausl
 
 ### 4. Nachgefühl-Tagebuch
 
-*Ziel:* die tatsächliche Folge mit der Angst vergleichen. *Zeit:* zehn Minuten nach dem Aussprechen. Schreib auf, was du befürchtet hast und was wirklich geschehen ist.
+*Ziel:* die tatsächliche Folge mit der Angst vergleichen. *Zeit:* zehn Minuten nach dem Aussprechen. Schreib auf, was du befürchtet hast und was wirklich geschehen ist. *Achtung:* Wenn die tatsächliche Folge schwer oder beängstigend war, analysiere sie nicht allein, sprich mit jemandem darüber.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

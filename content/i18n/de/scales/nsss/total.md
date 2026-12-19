@@ -114,15 +114,15 @@ Die aufrechterhaltenden Kreisläufe sind Schweigen, Raten und das Erklären des 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die 35, 50, 65 und 80 sind nur die Einteilung dieser Seite, keine fachliche Schwelle. An einer ungarischen Stichprobe wurden sie nicht getestet, und für Zufriedenheit gibt es kein erwartetes Niveau.
+Die 35, 50, 65 und 80 sind nur die Einteilung dieser Seite und beschreiben die Abschnitte der Antwortskala von 20 bis 100, keine fachliche Schwelle und kein Bevölkerungsdurchschnitt. An einer ungarischen Stichprobe wurden sie nicht getestet, und für Zufriedenheit gibt es kein erwartetes Niveau.
 
 **Sehr unzufrieden (unter 35).** Du bewertest die meisten Items niedrig. Das kann viele Ursachen haben und bedeutet weder einen Fehler in dir noch in der Beziehung. Wenn es dich dauerhaft belastet, lohnt sich das Gespräch mit deinem Partner oder mit einer Sexualtherapeutin, einem Sexualtherapeuten oder einer Psychologin.
 
 **Unzufrieden (35–49).** Mit einigen Bereichen bist du unzufrieden. Schau, welche Subskala schwächer ist und welches Item sie nach unten zieht.
 
-**Mittel (50–64).** Ein gemischtes Bild: Es gibt Bereiche, mit denen du zufrieden bist, und solche, mit denen nicht. Das ist der häufigste Bereich und oft ein guter Ausgangspunkt für ein Gespräch.
+**Mittel (50–64).** Ein gemischtes Bild: Es gibt Bereiche, mit denen du zufrieden bist, und solche, mit denen nicht. Ungarische Normdaten gibt es nicht, deshalb lässt sich nicht behaupten, dass dies der häufigste Bereich ist; als Ausgangspunkt für ein Gespräch ist es aber oft gut.
 
-**Zufrieden (65–79) und sehr zufrieden (über 80).** Mit dem Meisten bist du zufrieden. Das heißt nicht, dass es nichts zu ändern gibt, und es ist auch nicht schlimm, wenn du dich noch nach etwas sehnst.
+**Zufrieden (65–79) und sehr zufrieden (ab 80).** Mit dem Meisten bist du zufrieden. Das heißt nicht, dass es nichts zu ändern gibt, und es ist auch nicht schlimm, wenn du dich noch nach etwas sehnst.
 
 Der Gesamtwert ist eine Zahl, der Unterschied zwischen den beiden Subskalen sagt mehr: Wenn das eigene Erleben oder die partnerschaftliche Seite deutlich niedriger ist, lohnt es sich, dort zu suchen.
 

@@ -101,7 +101,7 @@ Die Selbstwirksamkeit wird empfindlich bei einer neuen, nicht routinemäßigen A
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die drei Bereiche (unter 25, 25–34, über 35) dienen nur der Orientierung. Nach Angabe der Oberfläche beruhen sie auf internationalen Durchschnittswerten, das ist aber nicht quellengeprüft, und eine ungarische Norm gibt es ebenfalls nicht.
+Die drei Bänder (unter 25, 25–34, über 35) dienen nur der Orientierung. Laut der Einleitung des Fragebogens liegt der Durchschnitt von 25 internationalen Stichproben bei etwa 29,5, die Standardabweichung bei etwa 5,3; davon liegt die 25 ungefähr eine Standardabweichung unter dem Durchschnitt, die 35 ungefähr eine Standardabweichung darüber. Diesen Durchschnitt und diese Standardabweichung konnten wir nicht an der Quelle überprüfen; verstehe sie deshalb als Orientierungsangabe, und eine ungarische Norm gibt es ebenfalls nicht.
 
 ~~~ábra bands
 cím: Die Bänder der Selbstwirksamkeitssumme
@@ -113,7 +113,7 @@ sáv: 35 | Durchschnittlich | 25–34
 sáv: 40 | Höher | ab 35
 ~~~
 
-**Niedriger (unter 25).** Ein erheblicher Teil der Aussagen trifft auf dich nicht oder nur selten zu. Das beschreibt dein Vertrauen jetzt und hängt oft mit Erschöpfung oder einer unsicheren Zeit zusammen. Wenn daneben auch gedrückte Stimmung oder Hoffnungslosigkeit da ist, lohnt es sich, mit jemandem zu sprechen.
+**Niedriger (unter 25).** Ein erheblicher Teil der Aussagen trifft auf dich nicht oder nur selten zu. Das beschreibt dein Vertrauen jetzt und kann mit Erschöpfung oder einer unsicheren Zeit zusammenhängen, das ist aber kein gemessener Zusammenhang. Wenn daneben auch gedrückte Stimmung oder Hoffnungslosigkeit da ist, lohnt es sich, mit jemandem zu sprechen.
 
 **Durchschnittlich (25–34).** Dein Vertrauen ist situationsabhängig: auf vertrautem Gebiet stärker, auf neuem schwächer. Es lohnt sich zu schauen, wo du unsicher wirst.
 
