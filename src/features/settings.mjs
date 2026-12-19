@@ -61,14 +61,32 @@ export function createSettings(ctx){
    }catch{message.textContent='Nem sikerült a titkosítás. Használj HTTPS-kapcsolatot támogató böngészőt.'}
    finally{b.disabled=false}
   }
+  // Szigorú import: ha a fájl titkosítása rendben van, de egyes tételek nem illeszkednek a jelenlegi kérdőívekhez, a tételek külön őrzésével mégis beolvasható.
+  let keepQuarantine=false
+  const kindLabel={draft:'piszkozat',history:'mérés',notes:'jegyzet',goals:'cél',favorites:'kedvenc',log:'megfigyelés',studio:'műhely-adat',extra:'egyéb mező'}
+  async function offerQuarantine(text,secret){
+   try{
+    const d=await unpack(JSON.parse(text),secret,{tolerant:true})
+    const list=d.quarantine||[];if(!list.length)return false
+    const by={};for(const x of list)by[x.kind]=(by[x.kind]||0)+1
+    reset()
+    message.textContent=`A mentés így nem fogadható el: ${list.length} tétel érvénytelen a jelenlegi kérdőívek vagy szerkezet szerint (`+Object.entries(by).map(([k,n])=>n+' '+kindLabel[k]).join(', ')+'). Külön őrizve beolvashatod: nem jelennek meg adatként, de nem vesznek el, és a mentéssel együtt maradnak.'
+    const keep=document.createElement('button');keep.type='button';keep.className='btn';keep.textContent='Beolvasás, a nem illeszkedő tételek külön őrzésével'
+    keep.onclick=()=>{keepQuarantine=true;pass.value=secret;$('#inspect').click()}
+    preview.append(keep)
+    return true
+   }catch{return false}
+  }
   $('#inspect').onclick=async e=>{
+   const tol=keepQuarantine;keepQuarantine=false
    reset()
    const f=file.files[0],b=e.currentTarget
    if(!f){message.textContent='Előbb válassz mentési fájlt.';return}
    if(f.size>50*1024*1024){message.textContent='A fájl meghaladja az 50 MB-os importkorlátot.';return}
    b.disabled=pass.disabled=file.disabled=true
+   const secret=pass.value
    try{
-    const data=migrate7(await unpack(JSON.parse(await f.text()),pass.value))
+    const data=migrate7(await unpack(JSON.parse(await f.text()),secret,{tolerant:tol}))
     if(!ctx.db)throw Error()
     if(ctx.locked||!pass.isConnected)return
     point=data;restore.hidden=false;full.hidden=false
@@ -129,7 +147,7 @@ export function createSettings(ctx){
      conf.append(ul)
     }
     recompute()
-   }catch{if(ctx.db)fail('importBad','Hibás jelszó vagy érvénytelen mentés.');else fail('storage')}
+   }catch{if(!tol&&ctx.db&&await offerQuarantine(await f.text().catch(()=>'null'),secret))return;if(ctx.db)fail('importBad','Hibás jelszó vagy érvénytelen mentés.');else fail('storage')}
    finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
   }
   $('#dryrun').onclick=async e=>{

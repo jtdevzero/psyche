@@ -62,6 +62,19 @@ let skip1=1 // első megjelenítés: nincs main-fókusz, az első Tab a skip lin
 // az app állapota a beállítások modulnak: élő getterek és setterek
 const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty,tests,ensureTest})
 window.addEventListener('beforeunload',e=>{if(pendingWrites){e.preventDefault();e.returnValue=''}})
+// A zárolt profil titkosított tárolója bármikor letölthető, ahogy a lemezen van: feloldási hiba esetén sem vész el a titkosított adat.
+function vaultDownload(){
+ if($('#vaultDl')||!db?.vault)return
+ const b=document.createElement('button');b.type='button';b.id='vaultDl';b.className='btn'
+ b.textContent='A titkosított tároló letöltése'
+ b.onclick=()=>{
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(db.vault)],{type:'application/json'}))
+  a.download='psyche-'+slot+'-'+new Date().toISOString().replace(/[:.]/g,'-')+'.locked.json';a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+ }
+ $('#wrong').after(b)
+}
 async function open(){
  if(temporary){notice('Privát mód · Frissítéskor az adatok eltűnnek.');statusLine.textContent='Privát mód';route();return}
  try{
@@ -72,7 +85,7 @@ async function open(){
    $('#unlock').onsubmit=async e=>{
     e.preventDefault()
     try{state=migrate7(await db.unlock($('#secret').value));locked=false;idle();route()}
-    catch{$('#wrong').textContent='Nem sikerült a feloldás. Ellenőrizd a jelszót.'}
+    catch{$('#wrong').textContent='Nem sikerült a feloldás. Ellenőrizd a jelszót.';vaultDownload()}
    };return
   }
   state=migrate7(db.read())

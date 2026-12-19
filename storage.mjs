@@ -44,7 +44,7 @@ export async function connectStore(onStale,slot='1'){
   const task=queue.then(async()=>{
    if(blocked)throw Error('conflict')
    const encrypted=password?await seal(copy,password):null
-   if(encrypted&&password!==pass)await unpack(encrypted,password)
+   if(encrypted&&password!==pass)await unpack(encrypted,password,{tolerant:true})
    const next=encrypted?new Map([['vault',encrypted]]):flat(copy)
    await new Promise((ok,no)=>{
     const tx=db.transaction('local','readwrite'),os=tx.objectStore('local'),r=os.get('rev')
@@ -62,5 +62,5 @@ export async function connectStore(onStale,slot='1'){
   queue=task.catch(()=>{})
   return task
  }
- return {get encrypted(){return !!vault},read,write,flush:()=>queue,async unlock(p){const data=await unpack(vault,p);pass=p;return data}}
+ return {get encrypted(){return !!vault},read,write,flush:()=>queue,get vault(){return vault},async unlock(p){const data=await unpack(vault,p,{tolerant:true});pass=p;return data}}
 }
