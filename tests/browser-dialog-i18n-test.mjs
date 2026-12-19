@@ -16,9 +16,9 @@ const open=async(lang,{viewport={width:390,height:800}}={})=>{
 try{
   // 1) confirm-ablakok: útvonal törlése, új útvonal, teljes törlés a beállításokban
   const expect={
-    hu:{del:/^Véglegesen törlöd ezt a\(z\) 14 napos útvonalat \(\d{4}-\d\d-\d\d\), a jelöléseivel/,again:/^Új útvonalat indítasz ma/,erase:/^Végleg törlöd az összes PSYCHE-mérést/},
-    en:{del:/^You are about to permanently delete this 14-day route \(\d{4}-\d\d-\d\d\), together with its check-ins/,again:/^You are starting a new route today/,erase:/^Permanently delete all your PSYCHE measurements/},
-    de:{del:/^Du löschst diese 14-Tage-Route \(\d{4}-\d\d-\d\d\) endgültig, samt ihren Markierungen/,again:/^Du startest heute eine neue Route/,erase:/^Alle deine PSYCHE-Messungen, angefangenen Antworten und Notizen endgültig löschen/}
+    hu:{del:/^Véglegesen törlöd ezt a\(z\) 14 napos útvonalat \(\d{4}-\d\d-\d\d\), a jelöléseivel/,again:/^Ma már ez az útvonal fut/,erase:/^Végleg törlöd az összes PSYCHE-mérést/},
+    en:{del:/^You are about to permanently delete this 14-day route \(\d{4}-\d\d-\d\d\), together with its check-ins/,again:/^This route is already running today/,erase:/^Permanently delete all your PSYCHE measurements/},
+    de:{del:/^Du löschst diese 14-Tage-Route \(\d{4}-\d\d-\d\d\) endgültig, samt ihren Markierungen/,again:/^Diese Route läuft heute bereits/,erase:/^Alle deine PSYCHE-Messungen, angefangenen Antworten und Notizen endgültig löschen/}
   }
   for(const lang of ['hu','en','de']){
     const {ctx,page}=await open(lang);const msgs=[];let answer=false
@@ -29,9 +29,11 @@ try{
     assert.equal(msgs.length,1,lang+': a törlés kérdése megjelent');assert.match(msgs[0],expect[lang].del,lang+': '+msgs[0])
     if(lang!=='hu')assert.ok(!HU.test(msgs[0]),lang+': magyar maradék a kérdésben: '+msgs[0])
     assert.equal(await page.locator('.rt66-day').count(),14,lang+': megszakított törlés nem töröl')
-    await page.click('#rt66again');assert.match(msgs[1],expect[lang].again,lang+': '+msgs[1]);if(lang!=='hu')assert.ok(!HU.test(msgs[1]),lang+': '+msgs[1])
+    // ma induló, azonos hosszúságú útvonalat az „Újrakezdem ma” nem írhat felül: nincs kérdés, magyarázó üzenet jelenik meg (a megerősítő kérdés szövege az i18n-test.mjs-ben ellenőrzött)
+    await page.click('#rt66again');await page.waitForSelector('#rt66msg:not(:empty)');const again=await page.textContent('#rt66msg')
+    assert.equal(msgs.length,1,lang+': az újraindítás ma nem kérdez');assert.match(again,expect[lang].again,lang+': '+again);if(lang!=='hu')assert.ok(!HU.test(again),lang+': '+again)
     await page.goto(srv.url+'#settings');await page.waitForSelector('#erase');await page.click('#erase')
-    assert.match(msgs[2],expect[lang].erase,lang+': '+msgs[2]);if(lang!=='hu')assert.ok(!HU.test(msgs[2]),lang+': '+msgs[2])
+    assert.match(msgs[1],expect[lang].erase,lang+': '+msgs[1]);if(lang!=='hu')assert.ok(!HU.test(msgs[1]),lang+': '+msgs[1])
     await ctx.close()
   }
   // 2) egy egységként fordított mondatok (több szövegcsomópont + <strong>): teljes mondat, az elemek megmaradnak
