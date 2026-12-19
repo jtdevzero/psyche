@@ -19,7 +19,7 @@ Der Fragebogen besteht aus fünf positiv formulierten Aussagen: „Ich war froh 
 
 Nach dem Überblick von Topp und Kolleginnen und Kollegen über 213 Veröffentlichungen ist der WHO-5 einer der am weitesten verbreiteten Fragebögen zur Messung des subjektiven psychischen Wohlbefindens; er wurde in mehr als dreißig Sprachen übersetzt, und nach Ansicht der Autoren lässt er sich mit angemessener Gültigkeit sowohl als Screening-Instrument für Depression als auch als Behandlungsergebnis verwenden.
 
-Er stellt keine Krankheit fest, sucht die Ursache nicht und ersetzt keine ärztliche oder psychologische Untersuchung. Er sagt auch nicht, wie „glücklich“ du bist: Er fasst gute Laune, Ruhe und Energie von zwei Wochen zusammen. Zur Validierung der ungarischen Fassung ist keine Veröffentlichung bekannt; es ist eine lokale Übersetzung.
+Er stellt keine Krankheit fest, sucht die Ursache nicht und ersetzt keine ärztliche oder psychologische Untersuchung. Er sagt auch nicht, wie „glücklich“ du bist: Er fasst gute Laune, Ruhe und Energie von zwei Wochen zusammen. Der hier verwendete ungarische Itemwortlaut ist eine lokale Übersetzung; Validierungsdaten dazu haben wir nicht geprüft.
 
 Die fünf Aussagen einzeln: gute Laune und Fröhlichkeit; Ruhe und Entspannung; Aktivität und Energie; ausgeruht aufwachen; und ob deine Tage mit Dingen gefüllt waren, die dein Interesse weckten. Wenn nur eine Aussage niedrig ist (zum Beispiel das Ausgeruhtsein), weist das eher auf einen bestimmten Bereich (Schlaf, Belastung) als auf allgemeines Unwohlsein hin. Wenn alle fünf niedrig sind, ist das Bild breiter, und es lohnt sich, genauer hinzusehen, was das Gleichgewicht gekippt hat.
 
@@ -69,15 +69,15 @@ Der letzte Satz kann ein Warnzeichen sein: Die Verschlechterung des Befindens sa
 
 Der Wert sinkt dort, wo Schlaf, Belastung oder Beziehungen ins Wanken geraten: Abgabetermine, Krankheit, Umzug, Trennung, Trauer, Jahreszeitenwechsel.
 
-[modell] Aufrechterhaltender Kreislauf: wenig Schlaf → weniger Energie → ausbleibende Bewegung und Treffen → weniger Freude → schlechterer Schlaf. Der Kreislauf lässt sich auch dann anhalten, wenn du nur an einem der Elemente ansetzt.
+[modell] Aufrechterhaltender Kreislauf: wenig Schlaf → weniger Energie → ausbleibende Bewegung und Treffen → weniger Freude → schlechterer Schlaf. Der Kreislauf kann auch dann schwächer werden, wenn du nur an einem der Elemente ansetzt.
 
 ## Lebensbereiche
 
-**Arbeit.** Überlastung bei der Arbeit senkt schnell Energie und Ruhe (pss.H, cbi.P).
+**Arbeit.** Überlastung bei der Arbeit senkt Energie und Ruhe (pss.H, cbi.P).
 
 **Partnerschaft.** Spannungen in der Beziehung oder Einsamkeit können sich auch bei den Aussagen zu Freude und Ruhe zeigen.
 
-**Freundschaft.** Dass Treffen in den Hintergrund rücken, zeigt sich oft früher im Befinden als bei der Arbeit.
+**Freundschaft.** Dass Treffen in den Hintergrund rücken, kann sich im Befinden früher zeigen als bei der Arbeit.
 
 **Familie.** Mit einem kleinen Kind oder einer kranken Angehörigen bleibt kaum Zeit für Schlaf und Erholung.
 
@@ -91,11 +91,11 @@ Der Wert sinkt dort, wo Schlaf, Belastung oder Beziehungen ins Wanken geraten: A
 
 ## Abgrenzung
 
-**Wohlbefinden und gedrückte Stimmung.** Der WHO-5 misst die positive Seite, der PHQ-9 die Symptome. Bei einem niedrigen WHO-5 kann es sinnvoll sein, auch den PHQ-9 auszufüllen (laut Topp und Kolleginnen und Kollegen wird der WHO-5 auch zum Screening verwendet, ersetzt aber keine Untersuchung).
+**Wohlbefinden und gedrückte Stimmung.** Der WHO-5 misst die positive Seite, der PHQ-9 die Symptome. Bei einem niedrigen WHO-5 kann es sinnvoll sein, auch den PHQ-9 auszufüllen (laut Topp und Kolleginnen und Kollegen wird der WHO-5 auch zum Screening verwendet; ein Screening ersetzt keine Untersuchung).
 
-**Wohlbefinden und Stress.** Die PSS fragt, wie überlastet du dein Leben erlebt hast; der WHO-5 fragt, wie dein Befinden währenddessen war (Cohen und Kolleginnen und Kollegen, 1983; pss.H).
+**Wohlbefinden und Stress.** Die PSS fragt, wie überlastet du dein Leben erlebt hast; der WHO-5 fragt, wie es dir dabei ging (Cohen und Kolleginnen und Kollegen, 1983; pss.H).
 
-**Wohlbefinden und Burnout.** Das CBI fragt nach Erschöpfung und arbeitsbezogener Erschöpfung (cbi.P, cbi.W). Der WHO-5 ist breiter, aber weniger spezifisch.
+**Wohlbefinden und Burnout.** Das CBI fragt nach persönlicher und arbeitsbezogener Erschöpfung (cbi.P, cbi.W). Der WHO-5 ist breiter, aber weniger spezifisch.
 
 **Wohlbefinden und Resilienz.** Die BRS misst, wie schnell du wieder auf die Beine kommst; der WHO-5 das aktuelle Befinden. Nach Bonanno kann Resilienz auch stabiles Funktionieren in schwerer Zeit bedeuten (brs.total).
 
@@ -131,7 +131,7 @@ Ihr Mann fragt:
 
 Am Samstag schläft Lilla zwei Stunden und geht dann hinaus ans Flussufer. Drei Wochen später liegt die Aussage zur Energie eine Stufe höher.
 
-Was lohnt sich zu bemerken? Die kleine, aber geplante Erholung hat die Wende eingeleitet.
+Was lohnt sich zu bemerken? Die kleine, aber geplante Erholung könnte der erste Schritt zur Wende gewesen sein.
 
 [kérdés] Wofür würdest du jetzt die zwei Stunden nutzen, die nur dir gehören?
 
@@ -224,4 +224,4 @@ Wenn dein Ergebnis niedrig ist und nach zwei, drei Wochen nicht steigt, wenn die
 
 [magyarázat] Die Studien sind auf Gruppenebene, die ungarische Stichprobe ist online erhoben, und sie sagen nicht, was bei dir das Befinden verursacht. Fünf Aussagen erkennen die dahinterliegende Krankheit oder Lebenslage nicht.
 
-Fünf Aussagen, lokal übersetzt; eine ungarische Studie dazu habe ich nicht gefunden. Die vier Bereiche sind die eigene Hilfe dieser Seite, keine fachliche Schwelle. Eine fachliche Durchsicht hat noch nicht stattgefunden. Das Ergebnis ist keine Diagnose, keine Prognose und ersetzt keine Untersuchung.
+Fünf Aussagen, lokal übersetzt; die Validierung der Übersetzung haben wir nicht geprüft. Die vier Bereiche sind die eigene Hilfe dieser Seite, keine fachliche Schwelle. Eine fachliche Durchsicht hat noch nicht stattgefunden. Das Ergebnis ist keine Diagnose, keine Prognose und ersetzt keine Untersuchung.

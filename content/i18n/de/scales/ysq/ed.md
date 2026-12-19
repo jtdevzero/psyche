@@ -57,7 +57,7 @@ In diesem Beispiel meint es niemand böse. Dein Freund war beschäftigt und konn
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter dem Schema stehen drei Grundbedürfnisse, und die drei sind nicht dasselbe.
+Nach der Schematherapie stehen hinter dem Schema drei Grundbedürfnisse, und die drei sind nicht dasselbe.
 
 **Fürsorge.** Die Erfahrung, dass jemand dich bemerkt, an deiner Seite ist und du nicht alles allein lösen musst. Das kann eine Umarmung sein, aber auch, dass jemand das Abwaschen übernimmt, wenn er sieht, dass du erschöpft bist.
 
@@ -81,7 +81,7 @@ Diese Sätze sind mögliche innere Stimmen des Schemas. Nicht alle müssen dir v
 - „Ich bin es schon gewohnt, ich brauche es gar nicht.“
 - „Wenn ich wirklich wichtig wäre, müsste ich nicht darum bitten.“
 
-Der siebte Gedanke verdient besondere Aufmerksamkeit. Er drückt die Erwartung aus, dass der andere auch ohne Bitte wissen muss, was du brauchst. Dieser Wunsch ist verständlich, in der Praxis führt er aber oft dazu, dass der andere keine Chance zu antworten bekommt.
+Der siebte Gedanke drückt die Erwartung aus, dass der andere auch ohne Bitte wissen muss, was du brauchst. Dieser Wunsch ist verständlich, in der Praxis führt er aber oft dazu, dass der andere keine Chance zu antworten bekommt.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -99,7 +99,7 @@ Der aufrechterhaltende Kreislauf ist bei jedem Stil ähnlich: Die Bewältigung b
 
 ## Lebensbereiche
 
-**Partnerschaft.** Hier ist die Wirkung des Schemas am stärksten, weil hier die Erwartung von Nähe und Unterstützung am größten ist. Es kommt vor, dass jemand einen Partner wählt, der ebenfalls zurückhaltend ist. Anfangs kann die Ruhe anziehend sein, später, wenn eine schwierige Zeit kommt, sieht der eine Teil im Raumgeben Fürsorge, der andere Verlassenwerden.
+**Partnerschaft.** Hier ist die Wirkung des Schemas oft am stärksten, weil hier die Erwartung von Nähe und Unterstützung am größten ist. Es kommt vor, dass jemand einen Partner wählt, der ebenfalls zurückhaltend ist. Anfangs kann die Ruhe anziehend sein, später, wenn eine schwierige Zeit kommt, hält der eine Teil das Raumgeben für Fürsorge, der andere Verlassenwerden.
 
 [kutatás] Einer 35-tägigen Tagebuchstudie mit einjähriger Nachbeobachtung unter Einbeziehung von 228 Paaren (beide Partner) zufolge hatte, wer von mehr Misshandlung in der Kindheit berichtete, im Durchschnitt weniger das Gefühl, dass sich der Partner um ihn kümmert, ihn versteht und ihn für berechtigt hält. Die Erinnerung an emotionale Vernachlässigung ging darüber hinaus damit einher, dass die von der Person selbst wahrgenommene Zuwendung, das Verständnis und die Bestätigung durch den Partner im Lauf des Jahres stärker sanken. Das ist Selbstauskunft in einer Paarstichprobe und bedeutet weder Ursache noch ein Urteil über einen der beiden Partner.
 
@@ -113,7 +113,7 @@ Der aufrechterhaltende Kreislauf ist bei jedem Stil ähnlich: Die Bewältigung b
 
 Die Bewältigungsmuster rund um das Schema sind keine Fehler. Sie waren einmal vernünftige Antworten in einer Umgebung, in der eine Bitte wenig Aussicht auf Erfolg hatte.
 
-*Stärken.* Viele Betroffene sind zuverlässig, selbstständig, gut organisiert und können die Bedürfnisse anderer erfüllen. Sie hören mit hervorragender Aufmerksamkeit zu, weil sie genau wissen, wie es sich anfühlt, wenn jemand nicht gehört wird. Viele entwickeln aus dem eigenen Mangelgefühl ein starkes Mitgefühl und werden gute Freunde oder Eltern.
+*Stärken.* Wenn du dich hierin wiedererkennst, bist du vielleicht zuverlässig, selbstständig und gut organisiert und kannst die Bedürfnisse anderer erfüllen. Vielleicht hörst du aufmerksam zu, weil du weißt, wie es sich anfühlt, wenn jemand nicht gehört wird. Es kommt vor, dass aus dem eigenen Mangelgefühl ein starkes Mitgefühl wird, das dich zu einer guten Stütze für Freunde und Kinder macht.
 
 *Blinde Flecken.* Am häufigsten ist, dass du die Möglichkeit ungebetener Unterstützung schon im Voraus ausschließt. Ein weiterer ist, dass du deine eigene Müdigkeit spät bemerkst. Es kann auch passieren, dass dein Umfeld dich für zu selbstständig hält und keine Hilfe anbietet, was dein Gefühl bestätigt, allein zu sein. Der dritte blinde Fleck ist das wiederkehrende Muster: Du gerätst erneut in dieselbe Art von Beziehung und bemerkst dabei nicht, dass auch deine Wahl dazu beiträgt.
 
@@ -127,7 +127,7 @@ Die Bewältigungsmuster rund um das Schema sind keine Fehler. Sie waren einmal v
 
 **Introversion oder Selbstständigkeit.** Wenn du gern allein bist und dir dabei keine Nähe fehlt, wirkt wahrscheinlich nicht das Schema. Der Unterschied liegt im Gefühl: Ein introvertierter Mensch verbringt die Zeit allein angenehm, bei der Emotionalen Entbehrung gibt es neben dem Alleinsein auch ein Gefühl des Mangels.
 
-**Alexithymie.** Wenn du nicht benennen kannst, was du brauchst, weil dir auch das Erkennen deiner Gefühle schwerfällt, ist das nicht dasselbe wie emotionale Deprivation. Alexithymie ist die Schwierigkeit, Emotionen zu erkennen und zu benennen; bei der Deprivation weißt du, was dir fehlt, rechnest aber nicht damit, es zu bekommen. Beides kann zusammen auftreten, und Fannis Fall im SMI-Kapitel Gesunder Erwachsener ähnelt eher dem Ersten. Wenn du unsicher bist, kann eine Fachperson helfen, beides zu unterscheiden.
+**Alexithymie.** Wenn du nicht benennen kannst, was du brauchst, weil dir auch das Erkennen deiner Gefühle schwerfällt, ist das nicht dasselbe wie emotionale Deprivation. Alexithymie ist die Schwierigkeit, Emotionen zu erkennen und zu benennen; bei der Deprivation weißt du, was dir fehlt, rechnest aber nicht damit, es zu bekommen. Beides kann zusammen auftreten, und Fannis Fall im SMI-Kapitel Gesunder Erwachsener steht eher der Schwierigkeit beim Benennen nahe. Wenn du unsicher bist, kann eine Fachperson helfen, beides zu unterscheiden.
 
 **Depression oder Erschöpfung.** In Zeiten lang anhaltender Lustlosigkeit, Schlafstörungen oder Energieverlusts kann jedes Bedürfnis nach Unterstützung stärker erscheinen. Dann lohnt es sich, auch eine Fachperson einzubeziehen, denn Schema und Stimmungslage lassen sich mit einem einzigen Fragebogen nicht trennen.
 

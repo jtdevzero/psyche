@@ -37,7 +37,7 @@ Stützen des Kreislaufs sind Gewohnheit, klare Teilziele und der Glaube, dass An
 
 [kutatás] Nach Duckworth u. a. (2007) erklärte Grit im Durchschnitt 4 % der Streuung der Erfolgsmaße, hing mit der Intelligenz nicht positiv zusammen, mit der Gewissenhaftigkeit dagegen stark.
 
-[magyarázat] Die Forschung fand einen Zusammenhang mittlerer Größe. Beharrlichkeit zählt, aber der Erfolg hängt nie allein von ihr ab.
+[magyarázat] Das ist ein kleiner, aber nicht zu vernachlässigender Effekt: Beharrlichkeit zählt, aber der Erfolg hängt nie allein von ihr ab.
 
 ## Woher es kommen kann {d}
 
@@ -60,13 +60,11 @@ Der innere Konflikt spannt sich bei einem hohen Wert zwischen „noch eine Runde
 ## Typische automatische Gedanken
 
 **Bei einem hohen Wert:**
-
 - „Ich darf nicht aufhören, was ich angefangen habe.“
 - „Ich ruhe mich aus, wenn es fertig ist.“
 - „Wenn ich aufgebe, ist das Schwäche.“
 
 **Bei einem niedrigen Wert:**
-
 - „Es wird sowieso nicht klappen.“
 - „Das ist zu schwer, warum soll ich es erzwingen.“
 - „Andere halten es besser aus.“
