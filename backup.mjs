@@ -83,10 +83,70 @@ export function migrate7(data){
  for(const r of data.history)if(r.revision==null)r.revision=1
  return data
 }
-export function readProfile(file){
+// 10.x · tűrő betöltés és átvezetett mezők
+// A tűrő mód (`{tolerant:true}`) a feloldásnál fut: a jelenlegi kérdőív-definíciókkal nem egyező (vagy más okból érvénytelen) rekord nem dob hibát,
+// hanem a `quarantine` tömbbe kerül ({kind,key?,value}), onnan mentéskor, exportkor és következő feloldáskor is visszajön, és sosem jelenik meg adatként.
+// A biztonsági ellenőrzések (tiltott kulcsok, mélység, méret) a tűrő módban is szigorúak. A szigorú mód (import) változatlanul hibát dob.
+export const KNOWN_TOP=['version','drafts','history','notes','goals','favorites','log','studio','quarantine']
+const EXTRA_KEY_RE=/^[A-Za-z][A-Za-z0-9_-]{0,39}$/
+export const EXTRA_MAX_KEYS=32,EXTRA_MAX_BYTES=4*1024*1024,QUARANTINE_MAX_BYTES=16*1024*1024,QUARANTINE_MAX_ITEMS=5000
+export const QUARANTINE_KINDS=['draft','history','notes','goals','favorites','log','studio','extra']
+// JSON-biztos érték: nincs __proto__/constructor/prototype kulcs, véges szám, korlátos mélység
+function jsonSafe(v,depth=0){
+ if(depth>40)return false
+ if(v===null||typeof v==='string'||typeof v==='boolean')return true
+ if(typeof v==='number')return Number.isFinite(v)
+ if(Array.isArray(v))return v.every(x=>jsonSafe(x,depth+1))
+ if(record(v))return Object.keys(v).every(k=>k!=='__proto__'&&k!=='constructor'&&k!=='prototype')&&Object.values(v).every(x=>jsonSafe(x,depth+1))
+ return false
+}
+const sizeOf=v=>JSON.stringify(v).length
+function readQuarantine(list){
+ requireValid(Array.isArray(list)&&list.length<=QUARANTINE_MAX_ITEMS)
+ const out=[],seen=new Set()
+ for(const x of list){
+  requireValid(record(x)&&QUARANTINE_KINDS.includes(x.kind)&&(x.key===undefined||typeof x.key==='string'&&x.key.length<=200)&&x.value!==undefined&&jsonSafe(x.value))
+  const row={kind:x.kind,...(x.key!==undefined?{key:x.key}:{}),value:structuredClone(x.value)},id=JSON.stringify(canon(row))
+  if(!seen.has(id)){seen.add(id);out.push(row)}
+ }
+ requireValid(sizeOf(out)<=QUARANTINE_MAX_BYTES)
+ return out
+}
+// A korábban félretett rekordok visszakerülnek a gyűjteményekbe, és újra végigmennek az ellenőrzésen: ha a definíciók közben visszaálltak, újra érvényesek.
+function reinject(file){
+ const f={...file,drafts:{...file.drafts},history:[...file.history],notes:[...file.notes],...(Array.isArray(file.favorites)?{favorites:[...file.favorites]}:{}),...(Array.isArray(file.goals)?{goals:[...file.goals]}:{}),...(record(file.log)?{log:{...file.log}}:{})}
+ const keep=[]
+ for(const x of readQuarantine(file.quarantine)){
+  const {kind,key,value}=x
+  if(kind==='draft'&&key&&!(key in f.drafts))f.drafts[key]=value
+  else if(kind==='history'&&Array.isArray(f.history))f.history.push(value)
+  else if(kind==='notes')f.notes.push(value)
+  else if(kind==='goals'&&f.goals)f.goals.push(value)
+  else if(kind==='favorites'&&f.favorites)f.favorites.push(value)
+  else if(kind==='log'&&key&&f.log&&!(key in f.log))f.log[key]=value
+  else keep.push(x)
+ }
+ return {file:f,keep}
+}
+export function readProfile(file,opts={}){
+ const tolerant=!!opts.tolerant
  requireValid(record(file)&&file.version===1&&record(file.drafts)&&Array.isArray(file.history)&&Array.isArray(file.notes))
+ let held=[]
+ if(file.quarantine!==undefined){
+  if(tolerant){const r=reinject(file);file=r.file;held=r.keep}
+  else held=readQuarantine(file.quarantine)
+ }
+ const q=[...held]
+ function attempt(kind,key,value,fn){
+  if(!tolerant)return fn()
+  try{return fn()}catch(e){
+   if(!record(value)&&!Array.isArray(value)&&typeof value!=='string'&&typeof value!=='number'&&typeof value!=='boolean'&&value!==null)throw e
+   if(!jsonSafe(value))throw Error('Érvénytelen PSYCHE-mentés: nem biztonságos tartalom')
+   q.push({kind,...(key!=null?{key}:{}),value:structuredClone(value)})
+  }
+ }
  const drafts={}
- for(const [id,d] of Object.entries(file.drafts)){
+ for(const [id,d] of Object.entries(file.drafts))attempt('draft',id,d,()=>{
   requireValid(Object.hasOwn(catalog,id)&&record(d)&&record(d.a))
   const t=tests[id],a={}
   requireValid(Number.isInteger(d.pos)&&d.pos>=0&&d.pos<t.items.length)
@@ -99,11 +159,10 @@ export function readProfile(file){
   requireValid(Array.isArray(flags)&&flags.every(n=>Number.isInteger(n)&&n>=1&&n<=t.items.length))
   drafts[id]={a,pos:d.pos,updated:moment(d.updated)?d.updated:0}
   if(d.flags!=null)drafts[id].flags=[...new Set(flags)].sort((a,b)=>a-b)
- }
+ })
  const seen=new Set()
- const history=file.history.map(x=>{
+ const history=file.history.map(x=>attempt('history',null,x,()=>{
   requireValid(record(x)&&moment(x.time)&&!seen.has(x.time)&&typeof x.id==='string'&&Object.hasOwn(catalog,x.id)&&record(x.d))
-  seen.add(x.time)
   requireValid((x.h==null||typeof x.h==='string')&&typeof x.safety==='boolean')
   const d={}
   for(const [k,a] of Object.entries(x.d)){
@@ -137,23 +196,25 @@ export function readProfile(file){
     row.x[k]=values.slice()
    }
   }
+  seen.add(x.time)
   return row
- })
- const notes=file.notes.map(x=>{
+ })).filter(Boolean)
+ const notes=file.notes.map(x=>attempt('notes',null,x,()=>{
   requireValid(record(x)&&moment(x.time)&&(x.id===null||typeof x.id==='string'&&Object.hasOwn(catalog,x.id))&&typeof x.text==='string')
   const note={time:x.time,id:x.id,text:x.text}
   if(x.step!=null){requireValid(x.id&&Number.isInteger(x.step)&&x.step>=0&&x.step<7);note.step=x.step}
   return note
- })
- const favorites=file.favorites??[]
- requireValid(Array.isArray(favorites)&&favorites.every(k=>typeof k==='string'&&Object.hasOwn(catalog,k)))
- const goals=file.goals??[]
- requireValid(Array.isArray(goals))
- for(const g of goals)requireValid(record(g)&&moment(g.time)&&typeof g.id==='string'&&Object.hasOwn(catalog,g.id)&&typeof g.done==='boolean'&&typeof g.text==='string'&&g.text.length<=250&&typeof g.due==='string'&&/^(?:\d{4,}-\d\d-\d\d)?$/.test(g.due))
+ })).filter(Boolean)
+ const favRaw=file.favorites??[]
+ requireValid(Array.isArray(favRaw))
+ const favorites=favRaw.filter(k=>attempt('favorites',null,k,()=>{requireValid(typeof k==='string'&&Object.hasOwn(catalog,k));return true}))
+ const goalsRaw=file.goals??[]
+ requireValid(Array.isArray(goalsRaw))
+ const goals=goalsRaw.filter(g=>attempt('goals',null,g,()=>{requireValid(record(g)&&moment(g.time)&&typeof g.id==='string'&&Object.hasOwn(catalog,g.id)&&typeof g.done==='boolean'&&typeof g.text==='string'&&g.text.length<=250&&typeof g.due==='string'&&/^(?:\d{4,}-\d\d-\d\d)?$/.test(g.due));return true}))
  const log={}
  if(file.log!=null){
   requireValid(record(file.log))
-  for(const [key,x] of Object.entries(file.log)){
+  for(const [key,x] of Object.entries(file.log))attempt('log',key,x,()=>{
    // 10.77 · ismeretlen, de épp alakú napló-kulcs: valószínűleg újabb kiadás mentése; a fájlt nem fogadjuk el (nem dobunk el adatot csendben), de az üzenet megmondja az okot
    if(!/^(day|wheel|exercise|custom|checkin|route)-/.test(key)&&!KEY_RE.test(key)&&/^[a-z][a-z0-9]*-[0-9a-z-]+$/.test(key)&&record(x))throw Error('Érvénytelen PSYCHE-mentés: ismeretlen napló-kulcs ('+key.split('-')[0]+'-…), a fájl újabb kiadásból származhat; frissítsd az alkalmazást')
    requireValid((/^(day|wheel|exercise|custom|checkin|route)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
@@ -173,9 +234,21 @@ export function readProfile(file){
    else if(key.startsWith('read-'))requireValid(PROGRESS_RE.test(x.text)&&x.values.length===0)
    else requireValid(key==='custom-0'||/^custom-1-\d+$/.test(key)&&Object.hasOwn(catalog,x.text)||key==='custom-2'&&x.values.length===3&&x.values.every(v=>v<=1)||/^custom-3-[0-2]$/.test(key)&&x.values.length===0)
    log[key]={time:x.time,text:x.text,values:x.values,...(x.meta!==undefined&&cleanMeta66(x.meta,x.values.length)?{meta:cleanMeta66(x.meta,x.values.length)}:{})}
-  }
+  })
  }
- return {...(file.studio?{studio:studioState50(file.studio)}:{}),...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
+ let studio
+ if(file.studio)attempt('studio',null,file.studio,()=>{studio=studioState50(file.studio)})
+ // ismeretlen legfelső szintű mezők: kulcs- és méretkorláttal változatlanul átvezetve (újabb kiadás mezője nem vész el)
+ const extra={}
+ const extraKeys=Object.keys(file).filter(k=>!KNOWN_TOP.includes(k))
+ requireValid(extraKeys.length<=EXTRA_MAX_KEYS)
+ for(const k of extraKeys){
+  requireValid(EXTRA_KEY_RE.test(k)&&!(k in Object.prototype)&&jsonSafe(file[k]))
+  extra[k]=structuredClone(file[k])
+ }
+ requireValid(sizeOf(extra)<=EXTRA_MAX_BYTES)
+ requireValid(q.length<=QUARANTINE_MAX_ITEMS&&sizeOf(q)<=QUARANTINE_MAX_BYTES)
+ return {...extra,...(studio?{studio}:{}),...(q.length?{quarantine:readQuarantine(q)}:{}),...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
 }
 // A napló összefésülésénél a meglévő érték nyer, kivéve az olvasási haladást: ott a két oldal elolvasott részei egyesülnek.
 function mergeLog(current={},incoming={}){
@@ -273,6 +346,7 @@ export function diffProfile(current,pending){
   else if(!same({text:cur.text,values:cur.values,meta:cur.meta},{text:x.text,values:x.values,meta:x.meta}))out.modified.push('log:'+k)
  }
  const keys=(list,f)=>new Set((list||[]).map(f))
+ {const have=new Set((current.quarantine||[]).map(quarantineKey));for(const x of pending.quarantine||[])if(!have.has(quarantineKey(x)))out.added.push('quarantine:'+x.kind+(x.key?':'+x.key:''))}
  for(const [name,list,f] of [['history',pending.history,x=>x.time],['notes',pending.notes,x=>x.time],['goals',pending.goals,x=>x.time],['favorites',pending.favorites,x=>x]]){
   const have=keys(current[name],f)
   for(const x of list||[])if(!have.has(f(x)))out.added.push(name+':'+f(x))
@@ -295,8 +369,16 @@ function addByTime(a,b){
  }
  return out.sort((p,q)=>q.time-p.time)
 }
+const extrasOf=x=>Object.fromEntries(Object.entries(x||{}).filter(([k])=>!KNOWN_TOP.includes(k)))
+const quarantineKey=x=>JSON.stringify(canon(x))
+function mergeQuarantine(a=[],b=[]){
+ const seen=new Set(),out=[]
+ for(const x of [...a,...b]){const id=quarantineKey(x);if(!seen.has(id)){seen.add(id);out.push(x)}}
+ return out
+}
 export function mergeProfile(current,incoming,choices={}){
- return {...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:addByTime(current.goals||[],incoming.goals||[]),drafts:mergeDrafts(current.drafts,incoming.drafts,choices),history:addByTime(current.history,incoming.history),notes:addByTime(current.notes,incoming.notes)}
+ const quarantine=mergeQuarantine(current.quarantine,incoming.quarantine)
+ return {...extrasOf(incoming),...extrasOf(current),...(quarantine.length?{quarantine}:{}),...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:addByTime(current.goals||[],incoming.goals||[]),drafts:mergeDrafts(current.drafts,incoming.drafts,choices),history:addByTime(current.history,incoming.history),notes:addByTime(current.notes,incoming.notes)}
 }
 const utf8=new TextEncoder()
 function encode(bytes){
@@ -319,10 +401,14 @@ export async function seal(data,password){
  const bytes=await crypto.subtle.encrypt({name:'AES-GCM',iv},await derive(password,salt),utf8.encode(JSON.stringify({version:1,...data})))
  return {format:'psyche-aes-v1',salt:encode(salt),iv:encode(iv),payload:encode(new Uint8Array(bytes))}
 }
-export async function unpack(file,password){
+// opts.tolerant: feloldás és ellenőrző visszaolvasás (lásd readProfile); az import alapból szigorú
+export async function unpack(file,password,opts={}){
+ const tolerant=!!opts.tolerant
  async function ready(data){
-  await Promise.all(Object.keys(data?.drafts||{}).map(ensureTest))
-  return readProfile(data)
+  const ids=[...Object.keys(data?.drafts||{}),...(Array.isArray(data?.quarantine)?data.quarantine.filter(x=>x?.kind==='draft'&&typeof x.key==='string').map(x=>x.key):[])]
+  if(tolerant)await Promise.all(ids.map(id=>Promise.resolve().then(()=>ensureTest(id)).catch(()=>{})))
+  else await Promise.all(Object.keys(data?.drafts||{}).map(ensureTest))
+  return readProfile(data,{tolerant})
  }
  if(file?.format!=='psyche-aes-v1')return ready(file)
  const salt=decode(file.salt),iv=decode(file.iv)

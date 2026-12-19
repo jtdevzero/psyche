@@ -38,6 +38,8 @@ const ysqRow={id:'ysq',time:2,d:{ed:['Érzelmi depriváció',5,1,6],ab:['Elhagya
 const rec=recommendation(ysqRow,get,0),rec2=recommendation(ysqRow,get,1)
 assert.equal(rec.key,'ed');assert.ok(rec.title&&rec.body&&rec.meta);assert.notEqual(rec.title,rec2.title)
 assert.equal(recommendation({...ysqRow,safety:true},get,0),null)
+// 10.99 · jelző nélkül is: a súlyos pontszám (PHQ-9 ≥ 20) krízisjelzés, nincs gyakorlatajánló
+assert.equal(recommendation({id:'phq9',time:1,d:{total:['Összpont',22,0,27]},safety:false},()=>({title:'x',paras:[]}),0),null)
 assert.equal(recommendation({id:'nincs',time:1,d:{a:['A',1,0,2]},safety:false},get),null)
 assert.ok(recommendationCard(rec,'ysq').includes('nem terápia'))
 assert.ok(!recommendationCard({...rec,title:evil},'ysq').includes('<img'))

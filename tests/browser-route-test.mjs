@@ -126,6 +126,7 @@ try{
   assert.equal(await p3.inputValue('#rt66goal'),'Egy rövid séta','üres reflexióval is menthető')
   // szünet és folytatás
   await p3.click('#rt66pause');await p3.waitForSelector('#rt66resume');assert.equal(await p3.locator('.rt66-paused').count(),1)
+  await p3.waitForTimeout(2500) // a mentés aszinkron: lassú gépen az azonnali újratöltés elveszíthetné a szünetet
   await p3.reload();await p3.waitForSelector('#rt66resume');assert.equal(await p3.locator('#rt66pause').count(),0,'a szünet újratöltés után megmarad')
   assert.match(await p3.locator('.rt66 > p').first().innerText(),/szünetel/)
   let sv=await saved3();let k14=Object.keys(sv.log).find(x=>/^route-\d{4}-\d\d-\d\d$/.test(x));assert.ok(sv.log[k14].meta.paused,'a mentésben szerepel a szünet');assert.equal(sv.log[k14].values.length,14)

@@ -1,4 +1,4 @@
-const cacheName='psyche-static-448ddbfceb53'
+const cacheName='psyche-static-614a847fa672'
 const assets=[
   "./",
   "./index.html",
@@ -171,6 +171,9 @@ const assets=[
   "./content/eroforras.mjs",
   "./content/szokasok.mjs",
   "./content/special.mjs",
+  "./content/gondolkodas.mjs",
+  "./content/kotodes-rs.mjs",
+  "./content/onkep.mjs",
   "./src/features/update-notice.mjs",
   "./src/features/csv-export.mjs",
   "./src/features/backup-safety.mjs",
@@ -214,7 +217,7 @@ self.addEventListener('fetch',e=>{
   e.respondWith((async()=>{
    const cache=await caches.open(langCache)
    try{
-    const response=await fetch(e.request)
+    const response=await fetch(e.request,{cache:'no-cache'})
     if(response.ok)cache.put(url.href,response.clone())
     return response.ok?response:(await cache.match(url.href)||response)
    }catch{return await cache.match(url.href)||Response.error()}
@@ -225,7 +228,8 @@ self.addEventListener('fetch',e=>{
  e.respondWith((async()=>{
   const cache=await caches.open(cacheName)
   try{
-   const response=await fetch(e.request)
+   // no-cache: a böngésző HTTP-gyorsítótára nem keverhet régi és új modulverziót üzembe helyezés után (offline tartalék változatlan)
+   const response=await fetch(e.request,{cache:'no-cache'})
    if(response.ok)return response
    return await cache.match(url.href)||response
   }catch{return await cache.match(url.href)||Response.error()}

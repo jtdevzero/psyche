@@ -1,17 +1,29 @@
 // Terapeutamód nézetei (docs/MASTER-PROMPT.md, 10/B pont). A saját profil állapotához nem nyúl:
 // a saját `state`-et nem kapja meg, és semmit nem ír a saját tárolóba.
-/* global File */
-import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thUnassign,thRecordResult,thDeleteClient,thSortedClients,thSeries,thExportClient,thImportClient,thIdleLock,thOpenStore,thIssueTask,thRevokeTask,thImportReturn,thMergeVaults,TH_MIN_PASSWORD} from '../core/therapist.mjs'
+/* global File, prompt */
+import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thUnassign,thRecordResult,thDeleteClient,thSortedClients,thSeries,thExportClient,thImportClient,thIdleLock,thOpenStore,thIssueTask,thRevokeTask,thImportReturn,thMergeVaults,TH_MIN_PASSWORD,TH_MAX_BYTES} from '../core/therapist.mjs'
 import {thReportHtml} from './therapist-report.mjs'
+import {dlg} from '../core/i18n.mjs'
 const thS={vault:null,password:'',store:null,idle:null,sealed:undefined,busy:false,rev:0,base:'',conflict:false,stale:false,main:null,redo:null}
 const thEsc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
-const thDay=t=>new Date(t).toISOString().slice(0,10)
+const thDay=t=>{const d=new Date(t);if(Number.isNaN(d.getTime()))return '–';d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)} // helyi nap, nem UTC
+// A memóriából törlünk mindent, ami az egész tároló nyílt szövegét tartaná (a `base` a teljes tároló JSON-ja).
+const thWipeMem=()=>{thS.vault=null;thS.password='';thS.base='';thS.redo=null}
+// Importfájl beolvasása: ugyanaz az 50 MB-os korlát, mint a saját profil importjánál; a beolvasás előtt ellenőrizzük a méretet.
+async function thReadJson(input){
+ const f=input.files?.[0]
+ if(!f)throw new Error('Nincs kiválasztott fájl.')
+ if(f.size>TH_MAX_BYTES)throw new Error('A fájl meghaladja az 50 MB-os importkorlátot.')
+ return JSON.parse(await f.text())
+}
 const THQ=s=>document.querySelector(s)
 
 export const thIsOpen=()=>!!thS.vault
+// Tesztfogó: csak azt mondja meg, marad-e nyílt szöveg a memóriában (tartalmat nem ad vissza).
+export const thMemProbe=()=>({vault:!!thS.vault,password:thS.password.length,base:thS.base.length,redo:!!thS.redo})
 export function thLock(reason){
  thS.idle?.stop();thS.idle=null
- thS.vault=null;thS.password='';thS.conflict=false;thS.stale=false;thS.sealed=undefined
+ thWipeMem();thS.conflict=false;thS.stale=false;thS.sealed=undefined
  THQ('#thBadge')?.remove()
  document.body.classList.remove('thPrinting')
  if(location.hash.startsWith('#therapist')){document.body.classList.add('thDark');thS.onRender?.(reason||'Zárolva.')}
@@ -44,7 +56,7 @@ async function thResolve(how){
   try{remote=await thOpenVault(r.sealed,thS.password)}
   catch{
    // a másik lap más jelszóval zárta le: csak a jelszavas feloldás marad
-   thS.vault=null;thS.password='';thS.sealed=r.sealed||null;thS.rev=r.rev;thS.conflict=false;thS.stale=false;thS.idle?.stop();thS.idle=null
+   thWipeMem();thS.sealed=r.sealed||null;thS.rev=r.rev;thS.conflict=false;thS.stale=false;thS.idle?.stop();thS.idle=null
    thS.onRender?.('A másik lap más jelszóval mentette a tárolót. Oldd fel azzal, a nem mentett módosításod nem került át.');return
   }
   let note='Újratöltve a másik lap mentett állapota.'
@@ -104,7 +116,7 @@ export async function therapistView({main,parts,tests,ensureTest,C,crisisKinds,c
  if(thS.conflict)return thConflictView()
  document.body.classList.remove('thDark')
  const [,sub,id,act,extra]=parts
- const client=sub==='c'?thS.vault.clients[id]:null
+ const client=sub==='c'&&Object.hasOwn(thS.vault.clients,id)?thS.vault.clients[id]:null
  thBadge(client)
  const redo=()=>therapistView({main,parts,tests,ensureTest,C,crisisKinds,crisisBlock,notice})
  thS.redo=redo
@@ -125,7 +137,7 @@ function thGate(main,sealed,redo){
    if(pw.length<TH_MIN_PASSWORD){msg.textContent='A jelszó legalább '+TH_MIN_PASSWORD+' karakter.';return}
    if(pw!==THQ('#thPw2').value){msg.textContent='A két jelszó nem egyezik.';return}
    thS.vault=thEmpty();thS.vault.settings.consent=true;thS.password=pw
-   try{if(await thPersist()){thStartIdle();redo()}}catch(err){thS.vault=null;thS.password='';msg.textContent='A mentés nem sikerült: '+err.message}
+   try{if(await thPersist()){thStartIdle();redo()}}catch(err){thWipeMem();msg.textContent='A mentés nem sikerült: '+err.message}
   }
   return
  }
@@ -134,7 +146,7 @@ function thGate(main,sealed,redo){
   e.preventDefault()
   const msg=THQ('#thMsg'),pw=THQ('#thPw').value
   try{thS.vault=await thOpenVault(sealed,pw);thS.password=pw;thS.base=JSON.stringify(thS.vault);thS.stale=false;thStartIdle();redo()}
-  catch(err){thS.vault=null;msg.textContent=err.message}
+  catch(err){thWipeMem();msg.textContent=err.message}
  }
 }
 
@@ -142,13 +154,22 @@ function thList(main,{redo,go}){
  const v=thS.vault,list=thSortedClients(v)
  thShell(main,`<div class="row"><h1>Ügyfelek</h1><button class="tag" id="thLockNow">Zárolás</button></div>
 <p>Kód és álnév alapján. Teljes nevet, elérhetőséget és születési dátumot nem tárolunk.</p>
-${list.length?'<ul class="thList">'+list.map(c=>`<li><a href="#therapist/c/${thEsc(c.id)}">${thEsc(c.code)}${c.alias?' · '+thEsc(c.alias):''}</a> <small>${c.sessions.length} ülés · ${c.results.length} eredmény</small></li>`).join('')+'</ul>':'<p>Még nincs ügyfél.</p>'}
+${list.length?'<ul class="thList">'+list.map(c=>`<li><a href="#therapist/c/${thEsc(c.id)}">${thEsc(c.code)}${c.alias?' · '+thEsc(c.alias):''}</a> <small>${c.sessions.length} ülés · ${c.results.length} eredmény</small> <button type="button" class="tag danger" data-thdel="${thEsc(c.id)}">Ügyfél végleges törlése</button></li>`).join('')+'</ul>':'<p>Még nincs ügyfél.</p>'}
 <h2>Új ügyfél</h2><form id="thNew"><label>Kód (pl. K-014)<input id="thCode" required maxlength="16"></label><label>Álnév (nem kötelező)<input id="thAlias" maxlength="30"></label><button class="btn">Felvétel</button></form>
 <h2>Ügyfélfájl betöltése</h2><form id="thImp"><label>Titkosított ügyfélfájl<input type="file" id="thFile" accept="application/json,.json" required></label><label>A fájl jelszava<input id="thFpw" type="password" required></label><button class="btn">Betöltés</button></form>
 <h2>Visszaadott feladatfájl betöltése</h2><p>Az ügyfél által kitöltött, titkosított visszaadott fájl. Egy kiadott feladat egyszer használható.</p><form id="thRet"><label>Visszaadott fájl<input type="file" id="thRfile" accept="application/json,.json" required></label><label>A fájl jelszava<input id="thRpw" type="password" autocomplete="off" required></label><button class="btn">Betöltés</button></form>
 <h2>Beállítások</h2><label>Zárolás inaktivitás után<select id="thIdle">${[1,5,10,15,30].map(m=>`<option value="${m}"${m===v.settings.idleMin?' selected':''}>${m} perc</option>`).join('')}</select></label>
 <p role="status" id="thMsg"></p><p><a href="#settings">← Beállítások</a></p>`)
  THQ('#thLockNow').onclick=()=>thLock('Zárolva.')
+ main.querySelectorAll('[data-thdel]').forEach(b=>b.onclick=async()=>{
+  const id=b.dataset.thdel,c=Object.hasOwn(v.clients,id)?v.clients[id]:null
+  if(!c)return
+  const typed=prompt(dlg('A végleges törléshez írd be a kódot: {code}',{code:c.code}))
+  if(typed===null)return
+  if(typed.trim()!==c.code){THQ('#thMsg').textContent='A kód nem egyezik, a törlés nem történt meg.';return}
+  if(!confirm(dlg('Végleges törlés: {code}. Az adat nem állítható vissza. Folytatod?',{code:c.code})))return
+  try{thDeleteClient(v,id);await thPersist();redo()}catch(err){THQ('#thMsg').textContent=err.message}
+ })
  THQ('#thIdle').onchange=async e=>{v.settings.idleMin=Number(e.target.value);await thPersist();thStartIdle()}
  THQ('#thNew').onsubmit=async e=>{
   e.preventDefault()
@@ -158,14 +179,14 @@ ${list.length?'<ul class="thList">'+list.map(c=>`<li><a href="#therapist/c/${thE
  THQ('#thRet').onsubmit=async e=>{
   e.preventDefault()
   try{
-   const file=JSON.parse(await THQ('#thRfile').files[0].text())
+   const file=await thReadJson(THQ('#thRfile'))
    const r=await thImportReturn(v,file,THQ('#thRpw').value);await thPersist();go('#therapist/c/'+r.cid)
   }catch(err){THQ('#thMsg').textContent=err.message}
  }
  THQ('#thImp').onsubmit=async e=>{
   e.preventDefault()
   try{
-   const file=JSON.parse(await THQ('#thFile').files[0].text())
+   const file=await thReadJson(THQ('#thFile'))
    const id=await thImportClient(v,file,THQ('#thFpw').value);await thPersist();go('#therapist/c/'+id)
   }catch(err){THQ('#thMsg').textContent=err.message}
  }
@@ -189,7 +210,7 @@ function thClientView(main,c,{tests,C,crisisKinds,crisisBlock,redo,go}){
  const ids=Object.keys(C).filter(k=>C[k]?.title)
  const series=[...new Set(c.results.map(r=>r.test))].map(t=>{
   const rows=thSeries(c,t)
-  return `<h3>${thEsc(C[t]?.title||t)}</h3><table><thead><tr><th>Dátum</th><th>${thEsc(rows[0]?.label||'Érték')}</th><th>Változás</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${thDay(r.time)}</td><td>${r.value??''}</td><td>${r.change==null?'–':(r.change>0?'+':'')+r.change}</td></tr>`).join('')}</tbody></table>`
+  return `<h3>${thEsc(C[t]?.title||t)}</h3><table><thead><tr><th>Dátum</th><th>${thEsc(rows[0]?.label||'Érték')}</th><th>Változás</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${thDay(r.time)}</td><td>${thEsc(r.value==null?'':String(r.value))}</td><td>${r.change==null?'–':(r.change>0?'+':'')+r.change}</td></tr>`).join('')}</tbody></table>`
  }).join('')
  thShell(main,`<div class="row"><h1>${thEsc(c.code)}${c.alias?' · '+thEsc(c.alias):''}</h1><button class="tag" id="thLockNow">Zárolás</button></div><p><a href="#therapist">← Ügyfelek</a></p>${crises}
 <h2>Kérdőívek</h2>
@@ -219,7 +240,7 @@ ${c.sessions.length?'<ol class="thSessions">'+c.sessions.map(s=>`<li><strong>${t
   }catch(err){msg(err.message)}
  }
  main.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-  if(!confirm('Biztosan törlöd ezt az ülést? Nem állítható vissza.'))return
+  if(!confirm(dlg('Biztosan törlöd ezt az ülést? Nem állítható vissza.')))return
   c.sessions=c.sessions.filter(s=>s.id!==b.dataset.del);await thPersist();redo()
  })
  THQ('#thIssue').onsubmit=async e=>{
@@ -257,7 +278,7 @@ ${c.sessions.length?'<ol class="thSessions">'+c.sessions.map(s=>`<li><strong>${t
  THQ('#thDel').onsubmit=async e=>{
   e.preventDefault()
   if(THQ('#thDcode').value.trim()!==c.code){msg('A kód nem egyezik, a törlés nem történt meg.');return}
-  if(!confirm('Végleges törlés: '+c.code+'. Az adat nem állítható vissza. Folytatod?'))return
+  if(!confirm(dlg('Végleges törlés: {code}. Az adat nem állítható vissza. Folytatod?',{code:c.code})))return
   thDeleteClient(v,c.id);await thPersist();go('#therapist')
  }
 }

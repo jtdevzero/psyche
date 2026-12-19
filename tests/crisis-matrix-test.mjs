@@ -196,9 +196,9 @@ for(const mask of [false,true]){
  ok(!reportBook(rp,mask,()=>[]).includes('116-123'),'krízisjelzés nélkül a riportban nincs blokk')
 }
 checks+=4
-if(/crisis/i.test(rb))checks++
-else known('riport','a riport (reportBook → nyomtatás/PDF) nem tartalmaz krízisblokkot: PHQ-9 9. tétel > 0, PHQ-9 ≥ 20 és AUDIT ≥ 20 eredménynél sem',
- {fájl:'app.mjs reportBook()',hatás:'a kijelölt méréssel kinyomtatott/mentett riportban nincs 116-123 / 112; a riport-adatsor (payload) sem hordozza a safety jelzőt'})
+ok(/crisis/i.test(rb),'a riport (reportBook) nem tartalmaz krízisblokkot')
+// 10.99: egyetlen helyen (route után) minden eredményadatot mutató nézet megkapja a blokkot; a böngészős söprés: tests/browser-crisis-sweep-test.mjs
+ok(/function guardCrisis\(\)/.test(appSrc)&&/guardCrisis\(\)\n\}/.test(appSrc)&&/MutationObserver\(guardCrisis\)/.test(appSrc),'az app.mjs-ből hiányzik a guardCrisis (profile, summary6, journal6, timeline, map, book7 blokkja)')
 // a riport adatsora (x.scales) és a riportoldalak: a kérdőív-azonosító alapján a feltétel egyébként felismerhető volna
 ok(typeof crisisKindsOfRow==='function')
 

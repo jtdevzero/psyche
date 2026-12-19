@@ -1,4 +1,4 @@
-/* global renderStartWhy -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
+/* global renderStartWhy, todayCardModel, todayCardHtml -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
 import {gateway9,render9} from './studio9.mjs'
 import {content8,articleCount8} from './depth8.mjs'
 import {loadSources,sourcesLoaded} from './src/core/sources.mjs'
@@ -20,17 +20,18 @@ import {dueReminders,remindersHtml,remindersPage,reminderPrefs,setReminderPrefs,
 import {auditPage} from './src/features/audit-page.mjs'
 import {auditPublic} from './src/generated/audit-public.mjs'
 import {seal,unpack,mergeProfile,migrate7,scoringRevision} from './backup.mjs'
-import {crisisKinds,crisisKindsOfRow,crisisBlock,crisisRows,loadCrisisLang} from './src/features/crisis.mjs'
+import {quietOpen,quietClose,bindQuiet,crisisKinds,crisisKindsOfRow,crisisKindsOfDraft,crisisBlock,crisisRows,loadCrisisLang} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
 import {thTaskView} from './src/features/therapist-task.mjs'
 import {ensureTest,i18nLang} from './loader.mjs'
+import {dlg} from './src/core/i18n.mjs'
 import {setChapterLang,getChapter,hasChapter,loadChapter} from './src/features/chapter.mjs'
 import {chapterIndex,chapterVersion} from './src/generated/chapters.mjs'
 import {prefetchLanguage} from './src/core/lang-cache.mjs'
 import {catalog as C} from './catalog.mjs'
 import {$,main,statusLine,watchHeadingLevels} from './src/core/dom.mjs'
-import {esc,clean,stamp,norm,fmt,dateOnly,deltaText,VERSION} from './src/core/format.mjs'
+import {esc,clean,stamp,norm,fmt,dateOnly,deltaText,dayLabel,VERSION} from './src/core/format.mjs'
 import {paths,prompts,courses,stages,references,weekPrompts,practiceActions,practiceLabels,traits} from './src/features/tables.mjs'
 import {plot,radar} from './src/ui/charts-pure.mjs'
 import {connectRadar} from './src/ui/charts.mjs'
@@ -58,10 +59,24 @@ function idle(){
  if(db?.encrypted)idleTimer=setTimeout(lockNow,5*60000)
 }
 for(const ev of ['pointerdown','keydown','input'])document.addEventListener(ev,idle)
+for(const ev of ['wheel','scroll','touchmove'])document.addEventListener(ev,idle,{passive:true,capture:true}) // olvasás közbeni görgetés is aktivitás
 let skip1=1 // első megjelenítés: nincs main-fókusz, az első Tab a skip linkre esik
 // az app állapota a beállítások modulnak: élő getterek és setterek
 const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty,tests,ensureTest})
 window.addEventListener('beforeunload',e=>{if(pendingWrites){e.preventDefault();e.returnValue=''}})
+// A zárolt profil titkosított tárolója bármikor letölthető, ahogy a lemezen van: feloldási hiba esetén sem vész el a titkosított adat.
+function vaultDownload(){
+ if($('#vaultDl')||!db?.vault)return
+ const b=document.createElement('button');b.type='button';b.id='vaultDl';b.className='btn'
+ b.textContent='A titkosított tároló letöltése'
+ b.onclick=()=>{
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(db.vault)],{type:'application/json'}))
+  a.download='psyche-'+slot+'-'+new Date().toISOString().replace(/[:.]/g,'-')+'.locked.json';a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+ }
+ $('#wrong').after(b)
+}
 async function open(){
  if(temporary){notice('Privát mód · Frissítéskor az adatok eltűnnek.');statusLine.textContent='Privát mód';route();return}
  try{
@@ -72,7 +87,7 @@ async function open(){
    $('#unlock').onsubmit=async e=>{
     e.preventDefault()
     try{state=migrate7(await db.unlock($('#secret').value));locked=false;idle();route()}
-    catch{$('#wrong').textContent='Nem sikerült a feloldás. Ellenőrizd a jelszót.'}
+    catch{$('#wrong').textContent='Nem sikerült a feloldás. Ellenőrizd a jelszót.';vaultDownload()}
    };return
   }
   state=migrate7(db.read())
@@ -186,7 +201,7 @@ function pairView(id){
  panel(`<span class="tag">ÖSSZEHASONLÍTÁS</span><h1 class="h2v">${esc(C[id].title)}</h1>${crisisRows(list)}
  <div class="pairFields"><label>Kérdőív<select id="pairTest">${available.map(k=>`<option value="${k}" ${k===id?'selected':''}>${esc(C[k].title)}</option>`).join('')}</select></label><label>Első mérés<select id="first">${options}</select></label><label>Második mérés<select id="second">${options}</select></label></div>
  <div id="differences" aria-live="polite"></div><p>A változás az adott skála pontjaiban értendő. Önmagában nem bizonyít javulást vagy romlást. Csak azonos kérdőív, azonos skála és azonos pontozási verzió vethető össze.</p><div class="tools"><button id="pairPrint">Nyomtatás / PDF</button><a href="#history">Eredményeim</a></div>`)
- $('#pairTest').onchange=e=>location.hash='compare/'+e.target.value
+ $('#pairTest').onchange=e=>stay('pairTest','compare/'+e.target.value)
  $('#first').value='1'
  function draw(){
   const a=list[+$('#first').value],b=list[+$('#second').value]
@@ -248,7 +263,7 @@ function info(id){
  <a class="btn" href="#test/${id}">${d?'Folytatás · '+Object.keys(d.a).length+' / '+m.count:'Kezdés'} →</a>
  ${d?'<button id="reset">Újrakezdés</button>':''}`)
  $('[data-star]').onclick=e=>updateStar(e.currentTarget)
- if(d)$('#reset').onclick=()=>{if(confirm('Törlöd a félbehagyott válaszokat?')){delete state.drafts[id];save();info(id)}}
+ if(d)$('#reset').onclick=()=>{if(confirm(dlg('Törlöd a félbehagyott válaszokat?'))){delete state.drafts[id];save();info(id)}}
 }
 import {partial} from './partial.mjs'
 const questionState={automatic:true,delay4:180,undo4:null,toolsOpen:false},questionTimings=new Map()
@@ -276,7 +291,7 @@ function previewTest(id){
  <p>${answers.length} / ${t.items.length} válasz${left?' · '+left+' van hátra':''}</p></div>
  <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="38" fill="none" stroke="#ffffff30" stroke-width="6"/><circle cx="45" cy="45" r="38" fill="none" stroke="#9ce6cf" pathLength="100" stroke-width="6" stroke-linecap="round" stroke-dasharray="${answers.length*100/t.items.length} 100" transform="rotate(-90 45 45)"/><text x="45" y="51" fill="#fff" text-anchor="middle" font-weight="700" font-size="17">${answers.length>0&&answers.length*100<t.items.length?'&lt;1':Math.floor(answers.length*100/t.items.length)}%</text></svg></div>
  ${!full?'<button id="resume" class="btn">Folytatás az első üres kérdéstől →</button>':''}</div>
- ${crisisBlock(crisisKinds(id,{answers:d.a,total:full?full.d.total[1]:NaN}))}
+ ${crisisBlock(id==='phq9'?crisisKindsOfDraft(id,tests,d.a):crisisKinds(id,{answers:d.a,total:full?full.d.total[1]:NaN}))}
  ${responseStyle6(t,d.a)}
  ${full?`<p>${clean(full.h)}</p><p>Mentés után a pontszámok az előzményekbe kerülnek, a tételes válaszokat és a jelöléseket töröljük.</p>${id==='imago'?'<label class="savePortrait"><input type="checkbox" id="keepPortrait"> A három Imágó-rangsor szövegét is megőrzöm a profilomban és a teljes mentésben. Enélkül később csak az összegzés és a kiemelt szükségletek pontjai maradnak meg.</label>':''}${id==='kotodes'?'<label class="savePortrait"><input type="checkbox" id="saveAttachment"> Megőrzöm a részletes kötődési mutatókat és a kapcsolati helyzetek jelzéseit a profilban és a teljes mentésben. Ezek szükségesek a fejlesztési terv későbbi megnyitásához. Enélkül csak a két fő pontszám és a stílus marad meg.</label>':''}<button class="btn" id="finish">Eredmény mentése és megnyitása</button>`:`<small>Az előnézet nem kerül a mérési előzményekbe.</small>`}
  ${full?Object.entries(full.d).map(([key,final])=>scoreFold(id,{key,name:final[0],value:final[1]},{final})).join(''):
@@ -303,10 +318,13 @@ function question(id){
  const u=globalThis.psycheUse??={},hash=location.hash
  if(questionRun){questionRun(id);return}
  main.innerHTML='<p role="status">Kérdések betöltése…</p>'
- ;(u.createQuestion?Promise.resolve():import('./src/features/question.mjs')).then(()=>{
-  questionRun??=u.createQuestion({get state(){return state},get tests(){return tests},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},C,main,panel,save,notice,answered,flagLabel,toggleFlag,questionState,questionTimings})
-  if(!locked&&!stale&&location.hash===hash)questionRun(id)
- }).catch(()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A kérdések nem töltődtek be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>'})
+ ;(u.createQuestion?Promise.resolve():import('./src/features/question.mjs')).then(()=>true,()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A kérdések nem töltődtek be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>';return false}).then(ok=>{
+  if(!ok)return
+  try{
+   questionRun??=u.createQuestion({get state(){return state},get tests(){return tests},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},C,main,panel,save,notice,answered,flagLabel,toggleFlag,questionState,questionTimings})
+   if(!locked&&!stale&&location.hash===hash)questionRun(id)
+  }catch(e){console.error(e);if(!locked&&!stale)main.innerHTML='<p role="alert">A kérdőív megjelenítése nem sikerült. Frissítsd az oldalt; a megkezdett válaszaid a készüléken maradnak.</p><a href="#today">Kezdőlap</a>'}
+ })
 }
 // 10.87 · tétlen időben előre betöltjük a kérdésmodult (lassú hálózaton az első kérdés ne várakozzon); adattakarékos módban nem
 if(!navigator.connection?.saveData)(globalThis.requestIdleCallback||(f=>setTimeout(f,2500)))(()=>{if(!globalThis.psycheUse?.createQuestion)import('./src/features/question.mjs').catch(()=>{})},{timeout:5000})
@@ -329,7 +347,7 @@ function insight(r){
 }
 // A fejezetek lustán töltődnek: a legmagasabb skálák fejezetét töltjük be
 async function fillRecommendation(r,count){
- if(r.safety)return
+ if(r.safety||crisisKindsOfRow(r).length)return
  const slugs=Object.entries(r.d).map(([k,[,v,lo,hi]])=>[k,(v-lo)/(hi-lo)]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(x=>r.id+'.'+x[0]).filter(hasChapter).slice(0,3)
  let rec=null
  for(const slug of slugs){
@@ -350,14 +368,15 @@ function result(r){
  const m=C[r.id],old=state.history.find(x=>x.id===r.id&&x.time<r.time)
  const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
  panel(`<a href="#history" class="tag">← Eredményeim</a><h1 class=h2like>${esc(m.title)}</h1><small>${stamp(r.time)}</small>
- ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${crisisBlock(crisisKindsOfRow(r))}${readToggle()}<div class="resultbody" data-mode="${readMode()}"><h3>${clean(r.h||'Skálaértékek')}</h3>${resultLead(r)}
+ ${crisisBlock(crisisKindsOfRow(r))}${quietOpen(crisisKindsOfRow(r))}${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${readToggle()}<div class="resultbody" data-mode="${readMode()}"><h3>${clean(r.h||'Skálaértékek')}</h3>${resultLead(r)}
  ${overviewRow(r,old,state.history.filter(x=>x.id===r.id&&x.time<=r.time).length)}${old?det(changeBoard(old,r,dateOnly)+ysqHighChange(old,r)):''}${qk('<div id="recSlot"></div>')}
  ${det(scaleMap6(r,old)+trendPanels(state.history.filter(x=>x.id===r.id&&x.time<=r.time),stamp)+(r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)))}
  ${Object.keys(r.d).length?`<div class="detail-only"><label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><label> Időszak <select id="windowDays"><option value="0">Összes mérés</option><option value="30">30 nap</option><option value="90">90 nap</option><option value="365">365 nap</option></select></label><div id="trend"></div></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
  ${ysqHigh(r)}${det(resultGuide(r))}${qk('<h3>Mit jelentenek az eredményeid?</h3>'+Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join(''))}
  <a class="tag" href="#profile/${r.id}">Kapcsolódási térkép és saját célok →</a>${r.id==='gq6'&&r.d.total?`<p>Hat tétel átlaga · ${fmt(r.d.total[1]/6)} / 7</p>`:''}${det(sourceNote(r.id)+explorer(r)+personalReading(r)+relatedMap(r.id)+journalGuide(r.id)+insight(r))}</div>
  <div id="mailSlot"></div>
- <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>`)
+ <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>${quietClose(crisisKindsOfRow(r))}`)
+ bindQuiet(main)
  useRun('mountMail',{el:$('#mailSlot'),getRows:()=>[r],state},location.hash)
  fillRecommendation(r,state.history.filter(x=>x.id===r.id&&x.time<r.time).length)
  bindMap6(main);bindReadMode()
@@ -379,7 +398,7 @@ function result(r){
   save();$('#remMsg').textContent=field.value?'Az adott napon megjelenik a kezdőlapon.':'Emlékeztető törölve.'
  }
  $('#print').insertAdjacentHTML('afterend','<button id="deleteScore">Mérés törlése</button>')
- $('#deleteScore').onclick=()=>{if(confirm('Csak ezt a mérést törlöd?')){state.history=state.history.filter(x=>x.time!==r.time);save();location.hash='history'}}
+ $('#deleteScore').onclick=()=>{if(confirm(dlg('Csak ezt a mérést törlöd?'))){state.history=state.history.filter(x=>x.time!==r.time);save();location.hash='history'}}
  $('#print').onclick=()=>window.print()
 }
 function daily(track,index){
@@ -429,12 +448,12 @@ function notes(id){
  const exercise=ids.includes(id)&&track==='scale'?scenarioPrompt(id,index):''
  const pos=location.hash.split('/')[2],prompt=exercise?exercise:day?practicePrompt(id,+track.at(-1)):id==='overview'&&validTheme(pos)?clusters[+pos][3]:course?daily(+track,+index):id==='week'&&/^[0-6]$/.test(pos)?weekData()[Number(pos)].prompt:id==='bf'&&/^trait-[OCEAN]$/.test(pos)?traits[pos.at(-1)][1]:ids.includes(id)&&/^\d+$/.test(pos)?guide[id][Number(pos)]:null
  const m=ids.includes(id)?C[id]:null
- panel(`<span class="tag">SAJÁT JEGYZETEK</span><h1 class="h2v">Napló</h1><a href="#timeline" class="tag">Keresés és címkék →</a><p>${clean(prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
+ panel(`<span class="tag">SAJÁT JEGYZETEK</span><h1 class="h2v">Napló</h1><a href="#timeline" class="tag">Keresés és címkék →</a><p>${clean((id==='week'&&prompt&&weekData().find(d=>d.prompt===prompt)?.shown)||prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
  ${exercise?`<a class="tag" href="#read/${id}/${encodeURIComponent(index)}">← Vissza a magyarázathoz</a>`:''}${day?`<a class="tag" href="#practice/${id}">← Saját program</a>`:''}${course?`<a href="#program/${track}" class="tag">← Program</a>${earlier.map(x=>`<details><summary>${stamp(x.time)} · Korábbi válasz</summary><p class="note">${esc(x.text)}</p></details>`).join('')}`:''}
  <textarea aria-label="Bejegyzés" maxlength="8000"></textarea><button class="btn" id="add">Mentés</button>
  ${state.notes.map((n,j)=>`<div class="sp"><small>${stamp(n.time)} · ${esc(C[n.id]?.title||'Reflexió')}</small><p class="note">${esc(n.text)}</p><button data-remove="${j}">Törlés</button></div>`).join('')||stateView('log')}`)
  $('#add').onclick=()=>{const text=$('textarea').value.trim();if(text){state.notes.unshift({...(day?{step:+track.at(-1)}:{}),id:m?id:null,text:prompt?prompt+"\n\n"+text:text,time:Date.now()});save();if(day)location.hash='practice/'+id;else if(course)location.hash='program/'+track;else notes(id)}}
- main.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm('Törlöd ezt a bejegyzést?')){state.notes.splice(+b.dataset.remove,1);save();notes(id)}})
+ main.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm(dlg('Törlöd ezt a bejegyzést?'))){state.notes.splice(+b.dataset.remove,1);save();notes(id)}})
 }
 function library(){
  main.innerHTML=`<span class="tag">MÓDSZERTAN · ${ids.length} ADATLAP</span><h1>Tudástár</h1>${gateway9()}<a class="readBanner encyclopedia8" href="#lexicon"><span><small>${articleCount8} BEJEGYZÉS · 24 HÁTTÉRFORRÁS</small><b>Pszichológiai enciklopédia</b>Fogalmak, élethelyzetek és interaktív folyamatábrák</span><strong>↗</strong></a>${nav7()}<p><a class="readChip" href="#books">184 forrás és gyakorlat →</a> <a class="readChip" href="#paths">8 olvasási útvonal →</a></p><a class="readBanner" href="#read/ysq/ed"><span><small>19 SÉMA · 5 TÉMAKÖR</small><b>Korai sémák kézikönyve</b>Jelentés, eredet, megküzdés és kapcsolatok</span><strong>↗</strong></a>
@@ -485,6 +504,7 @@ function bindTimeline(row){
 }
 function synthesis(raw){useRun('synthesisView',{raw,state,latest,started,validTheme,timeline,bindTimeline},location.hash)}
 function reports(){useRun('reportsView',{state,latest},'#reports')}
+const WEEKDAY_INITIALS={hu:['H','K','Sze','Cs','P','Szo','V'],en:['M','T','W','T','F','S','S'],de:['M','D','M','D','F','S','S']}[i18nLang]||['H','K','Sze','Cs','P','Szo','V']
 function weekData(){
  const now=new Date(),today=(now.getDay()+6)%7
  return weekPrompts.map(([title,q],i)=>{
@@ -492,12 +512,14 @@ function weekData(){
   const date=day.toLocaleDateString('hu-HU',{month:'short',day:'numeric',weekday:'short'})
   const prompt=day.getFullYear()+'. '+date+' · '+q
   const completed=state.notes.some(n=>n.text.startsWith(prompt+'\n\n'))
-  return {date,title,prompt,completed,today:i===today}
+  // a tárolt jegyzet magyar előtagot kap (a kereséshez és az egyezéshez), a képernyőn a felület nyelvén jelenik meg
+  const label=dayLabel(day,{month:'short',day:'numeric',weekday:'short'})
+  return {date,label,shown:i18nLang==='hu'?prompt:label+' · '+q,title,prompt,completed,today:i===today}
  })
 }
 function weekly(){
  const days=weekData(),today=days.findIndex(d=>d.today)
- return `<section class="week"><div><span class="tag">HETI ÖNREFLEXIÓ · ${days.filter(d=>d.completed).length} / 7</span><h3>${weekPrompts[today][1]}</h3><a class="tag" href="#notes/week/${today}">${days[today].completed?'Újabb bejegyzés':'Mai bejegyzés'} →</a></div><div class="days">${days.map((d,i)=>`<a href="#notes/week/${i}" aria-label="${d.date} · ${d.title} ${d.completed?'kész':''}" class="${d.today?'today ':''}${d.completed?'written':''}">${['H','K','Sze','Cs','P','Szo','V'][i]}<b>${d.completed?'✓':'·'}</b></a>`).join('')}</div></section>`
+ return `<section class="week"><div><span class="tag">HETI ÖNREFLEXIÓ · ${days.filter(d=>d.completed).length} / 7</span><h3>${weekPrompts[today][1]}</h3><a class="tag" href="#notes/week/${today}">${days[today].completed?'Újabb bejegyzés':'Mai bejegyzés'} →</a></div><div class="days">${days.map((d,i)=>`<a href="#notes/week/${i}" aria-label="${d.label} · ${d.title} ${d.completed?'kész':''}" class="${d.today?'today ':''}${d.completed?'written':''}">${WEEKDAY_INITIALS[i]}<b>${d.completed?'✓':'·'}</b></a>`).join('')}</div></section>`
 }
 function routes(){
  main.innerHTML='<h1>Önismereti utak</h1><a class="overviewLink" href="#practice">Saját hétnapos program →</a><a class="btn" href="#program">30 napos programok →</a>'+weekly()+paths.map(([name,desc,list])=>{
@@ -542,7 +564,7 @@ function profile(id){
   goals.unshift({time:Date.now(),id:pick,text:field.value.trim(),due:date.value,done:false});refresh()
  }
  main.querySelectorAll('[data-goal]').forEach(b=>b.onchange=()=>{goals[b.dataset.goal].done=b.checked;refresh()})
- main.querySelectorAll('[data-drop]').forEach(b=>b.onclick=()=>{if(confirm('Törlöd ezt a célt?')){goals.splice(+b.dataset.drop,1);refresh()}})
+ main.querySelectorAll('[data-drop]').forEach(b=>b.onclick=()=>{if(confirm(dlg('Törlöd ezt a célt?'))){goals.splice(+b.dataset.drop,1);refresh()}})
 }
 function offline(){
  const status=$('#offline')
@@ -742,8 +764,9 @@ const introDue=()=>!introSeen()&&!state.history.length&&!state.notes.length&&!Ob
 function introClose(){introMem=true;try{if(!temporary)localStorage.setItem('psyche-intro','1')}catch{}}
 function useRun(name,a,hash){
  const u=globalThis.psycheUse??={}
- ;(u[name]?Promise.resolve():import('./src/features/use-'+(/^(mountIntro|introView)$/.test(name)?'intro':name==='routeView'?'route':/^(reports|synthesis|atlas)View$/.test(name)?'reports':name==='mountMail'?'mail':'views')+'.mjs')).then(()=>{if(!locked&&!stale&&(!hash||location.hash===hash))u[name](a)})
- .catch(()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>'})
+ const loaded=(u[name]?Promise.resolve():import('./src/features/use-'+(/^(mountIntro|introView)$/.test(name)?'intro':name==='routeView'?'route':/^(reports|synthesis|atlas)View$/.test(name)?'reports':name==='mountMail'?'mail':'views')+'.mjs')).then(()=>true,()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>';return false})
+ // a betöltés hibája hálózati üzenet; a megjelenítés hibája külön: nem „kapcsolatot ellenőrizz”, hanem naplózott, saját üzenet
+ loaded.then(async ok=>{if(!ok||locked||stale||(hash&&location.hash!==hash))return;try{await u[name](a)}catch(e){console.error(e);if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet megjelenítése nem sikerült. Frissítsd az oldalt; ha a hiba marad, készíts mentést a Beállításokban.</p><a href="#today">Kezdőlap</a>'}})
 }
 function today(){
  const done=ids.filter(k=>latest(k)),draft=ids.filter(started).sort((a,b)=>(state.drafts[b].updated||0)-(state.drafts[a].updated||0))[0]
@@ -754,7 +777,7 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()}</small>
+ main.innerHTML=`<div id="todayCardSlot"></div><section class="welcome"><div><small>${dayLabel(new Date(),{weekday:'long',month:'long',day:'numeric'}).toUpperCase()}</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
  <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section>${introDue()?'<section id="introSlot"></section>':''}${gateway9()}<details class="homeMore"><summary>További helyek</summary><div class="tabs50"><a href="#library10">Olvasó</a><a href="#lexicon">Enciklopédia</a><a href="#model">Működésem</a><a href="#network">Háló</a><a href="#book7">Saját könyv</a><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div></details>
@@ -770,6 +793,14 @@ function today(){
  main.querySelectorAll('[data-snooze]').forEach(b=>b.onclick=()=>{state.log??={};snooze(state.log,+b.dataset.snooze);save();today()})
  bindCheckin()
  if($('#introSlot'))useRun('mountIntro',{el:$('#introSlot'),done:()=>{introClose();today()}})
+
+ // 10.99 · mai kártya: lusta modul; hibánál a kezdőlap a kártya nélkül is teljes
+ const pd=active?practiceEntries(active).findIndex(x=>!x):-1
+;(typeof todayCardModel==='function'?Promise.resolve({todayCardModel,todayCardHtml}):import('./src/features/today-card.mjs')).then(m=>{
+  const slot=$('#todayCardSlot');if(!slot||locked||stale)return
+  const model=m.todayCardModel({state,ids,C,started,answered,latest,related,dueKinds:dueReminders(state).map(r=>r.kind),activePractice:active&&pd>=0?{id:active,day:pd}:null,today:localDay()})
+  slot.outerHTML=m.todayCardHtml(model,{crisisBlock,crisisKindsOfRow})
+ }).catch(()=>{$('#todayCardSlot')?.remove()})
 }
 function portrait(){
  const index=Number(location.hash.split('/')[1]||0)
@@ -855,9 +886,9 @@ function seriesView(parts){
  ${keys.length?`<label>Skála<select id="serKey">${keys.map(k=>`<option value="${esc(k)}" ${k===key?'selected':''}>${clean(latestRow.d[k][0])}</option>`).join('')}</select></label>`:''}</div>
  ${figure||`<p>Ebben a témakörben még nincs ismételt mérés. Két mérés között legalább néhány napnak érdemes eltelnie. ${esc(title)} kérdőívei: ${list.map(k=>esc(C[k].n)).join(', ')}.</p><a class="btn" href="#home">Kérdőív választása</a>`}
  <p class="note10">Check-in sávok: ${Object.keys(state.log||{}).some(k=>k.startsWith('checkin-'))?'a napi check-in heti átlaga látszik az ábra alatt.':'még nincs check-in; a <a href="#checkin">napi check-in</a> után itt jelenik meg a heti átlag.'}</p>`)
- $('#serTheme').onchange=()=>{location.hash='series/'+$('#serTheme').value}
- if($('#serTest'))$('#serTest').onchange=()=>{location.hash='series/'+themeIx+'/'+$('#serTest').value}
- if($('#serKey'))$('#serKey').onchange=()=>{location.hash='series/'+themeIx+'/'+test+'/'+$('#serKey').value}
+ $('#serTheme').onchange=()=>stay('serTheme','series/'+$('#serTheme').value)
+ if($('#serTest'))$('#serTest').onchange=()=>stay('serTest','series/'+themeIx+'/'+$('#serTest').value)
+ if($('#serKey'))$('#serKey').onchange=()=>stay('serKey','series/'+themeIx+'/'+test+'/'+$('#serKey').value)
 }
 function quality(){
  main.innerHTML='<h1>Forrásjegyzék</h1><p>Az ellenőrzés az adatlapokra és a technikai pontozási próbákra terjed ki. A magyar változatok független szakmai ellenőrzése és a felhasználási engedélyek vizsgálata mind a 62 esetben nyitott. A saját gyakorlatok külön találhatók a Műhelyben.</p>'+ids.map(k=>`<details class="pane"><summary>${esc(C[k].title)} · ${references[k]?'forrásjegyzettel':'ellenőrzésre vár'}</summary><p>${clean(C[k].ver)}</p><p>${clean(C[k].limit)}</p>${sourceNote(k)}<a class="tag" href="#info/${k}">Adatlap →</a></details>`).join('')
@@ -865,6 +896,9 @@ function quality(){
 
 const siteNav=[['today','Kezdőlap'],['home','Felfedezés'],['portrait','Profilom'],['growth','Fejlődés'],['more','Továbbiak']]
 $('nav').innerHTML=siteNav.map(([path,label],i)=>'<a href="#'+path+'">'+navIcon(i)+label+'</a>').join('')
+// választó (select) általi hashváltás: a route után a fókusz ugyanazon a választón marad, és nem görget a tetejére
+let soft=null
+function stay(id,hash){soft=[id,'#'+hash];location.hash=hash}
 function route(){
  if(locked||stale)return
 
@@ -946,8 +980,19 @@ function route(){
  else if(view==='history')panel('<div class="row"><h1 class="h2v">Eredményeim</h1><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+crisisRows(state.history)+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
  else if(view==='home')home()
  else panel(stateView(view==='result'?'noResult':'noView',{h1:1}))
- skip1?skip1=0:main.focus();scrollTo(0,0)
+ if(soft&&soft[1]===location.hash){$('#'+soft[0])?.focus({preventScroll:true});soft=null} // a nézeten belüli választó: a fókusz a választón marad, nincs ugrás a tetejére
+ else{soft=null;skip1?skip1=0:main.focus();scrollTo(0,0)}
+ guardCrisis()
 }
+// Krízisblokk egy helyen: minden nézet, amely mentett eredményt (pontszámot, sávcímkét) mutat, megkapja a blokkot, ha a profilban van krízisjelzés.
+// Ahol a nézet már saját blokkot rajzolt, nem kerül mellé második. Az #result nézet csak a saját sorát jelzi (nem a profil többi sorát). Az aszinkron nézetek (lusta modul) a MutationObserveren át is kapják. Nem kapcsolható ki.
+const CRISIS_VIEWS=new Set(['profile','overview','summary6','journal6','timeline','map','book7','compare','history','card','series','month','program','reports','portrait','network','patterns','periods','growth'])
+function guardCrisis(){
+ if(locked||stale||!main.firstChild||main.querySelector('.crisis'))return
+ if(!CRISIS_VIEWS.has(location.hash.slice(1).split('/')[0]))return
+ const html=crisisRows(state.history||[]);if(html)main.insertAdjacentHTML('afterbegin',html)
+}
+new MutationObserver(guardCrisis).observe(main,{childList:true})
 readingHooks(main,()=>location.hash.startsWith('#result/')?state.history.find(x=>x.time===+location.hash.split('/')[1]):completedPreview())
 offline()
 watchHeadingLevels()

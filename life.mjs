@@ -1,4 +1,5 @@
 import {stateView} from './src/ui/states.mjs'
+import {dlg} from './src/core/i18n.mjs'
 export function rangeDays(log,first,last){
  return Object.entries(log).filter(([k])=>k.startsWith('day-')&&k.slice(4)>=first&&k.slice(4)<=last)
 }
@@ -72,7 +73,7 @@ export function lifeViews({state,main,$,esc,fmt,save,stamp,notice,art}){
   main.querySelectorAll('[data-meter]').forEach(el=>el.oninput=()=>{values[+el.dataset.meter]=+el.value;el.nextElementSibling.value=el.value;draw()})
   $('#logDate').onchange=e=>{if(e.target.value&&e.target.validity.valid)location.hash=mode+'/'+e.target.value}
   $('#keep').onclick=async()=>{log[key]={values:values.slice(),time:Date.now(),text:$('#logText').value};const ok=await save();if(!$('#kept'))return;logPage(mode,date);$('#kept').textContent=ok?'Mentve · '+date:'Ebben a munkamenetben elérhető.'}
-  if(old)$('#forget').onclick=()=>{if(confirm('Törlöd ezt a napot?')){delete log[key];save();logPage(mode,date)}}
+  if(old)$('#forget').onclick=()=>{if(confirm(dlg('Törlöd ezt a napot?'))){delete log[key];save();logPage(mode,date)}}
  }
  function summary(n){
   const rows=surveyRows(log,n),avg=averages(rows)
@@ -144,7 +145,7 @@ export function lifeViews({state,main,$,esc,fmt,save,stamp,notice,art}){
    log[prefix+Date.now()]={time:i===7?new Date($('#logDate').value+'T12:00:00').getTime():Date.now(),values:[],text}
    save();exercise(raw)
   }
-  main.querySelectorAll('[data-forget]').forEach(b=>b.onclick=()=>{if(confirm('Törlöd a feljegyzést?')){delete log[b.dataset.forget];save();exercise(raw)}})
+  main.querySelectorAll('[data-forget]').forEach(b=>b.onclick=()=>{if(confirm(dlg('Törlöd a feljegyzést?'))){delete log[b.dataset.forget];save();exercise(raw)}})
  }
  return {exercise,logPage,timelinePage,periods}
 }

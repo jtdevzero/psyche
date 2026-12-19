@@ -16,7 +16,7 @@ try{
   await page.goto(url+'#settings');await page.waitForSelector('#inspect')
   const data=await page.evaluate(buildData,{patterns:[1],ids:['phq9']})
   await importFile(page,url,emptyFile({history:data.history}))
-  await page.goto(url+'#result/'+data.history[0].time);await page.waitForFunction(()=>/Mit jelentenek/.test(document.body.innerText),null,{timeout:10000})
+  await page.goto(url+'#result/'+data.history[0].time);await page.click('.quietReveal');await page.waitForFunction(()=>/Mit jelentenek/.test(document.body.innerText),null,{timeout:10000})
   assert.ok(/116-123/.test(await page.innerText('main')),'hu: krízisblokk');await ctx.close()}
  let checked=0
  for(const lang of ['en','de']){

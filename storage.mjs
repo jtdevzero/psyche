@@ -17,7 +17,17 @@ export async function connectStore(onStale,slot='1'){
  let rev=records.get('rev')||0,pass='',vault=records.get('vault'),queue=Promise.resolve(),blocked=false
  const channel=typeof BroadcastChannel==='function'?new BroadcastChannel('psyche-v4-'+slot):null
  function conflict(){blocked=true;onStale('Másik lapon változott a profil. A mentés leállt. Frissíts a folytatáshoz.')}
- if(channel)channel.onmessage=e=>{if(e.data>rev)conflict()}
+ // A csatorna üzenete csak jelzés: bármely azonos eredetű szkript küldhet bele, ezért nem hiszünk neki, hanem a tárolt rev-vel vetjük össze.
+ // Új lapok {rev} objektumot küldenek; a régi lapok sima számot, ezért a kompatibilitás miatt mindkettőt küldjük, és a sima egész számot is elfogadjuk (ellenőrzéssel).
+ const idbRev=()=>new Promise(ok=>{
+  try{const g=db.transaction('local').objectStore('local').get('rev');g.onsuccess=()=>ok(Number.isInteger(g.result)?g.result:0);g.onerror=()=>ok(null)}catch{ok(null)}
+ })
+ if(channel)channel.onmessage=async e=>{
+  const d=e?.data,r=d!==null&&typeof d==='object'?d.rev:d
+  if(blocked||!Number.isInteger(r)||r<0||r<=rev)return
+  const stored=await idbRev()
+  if(stored!==null&&stored>rev)conflict()
+ }
  const flat=s=>{
   const map=new Map()
   for(const [k,v] of Object.entries(s)){
@@ -44,7 +54,7 @@ export async function connectStore(onStale,slot='1'){
   const task=queue.then(async()=>{
    if(blocked)throw Error('conflict')
    const encrypted=password?await seal(copy,password):null
-   if(encrypted&&password!==pass)await unpack(encrypted,password)
+   if(encrypted&&password!==pass)await unpack(encrypted,password,{tolerant:true})
    const next=encrypted?new Map([['vault',encrypted]]):flat(copy)
    await new Promise((ok,no)=>{
     const tx=db.transaction('local','readwrite'),os=tx.objectStore('local'),r=os.get('rev')
@@ -57,10 +67,10 @@ export async function connectStore(onStale,slot='1'){
     tx.onabort=()=>no(Error('save'));tx.oncomplete=ok
    })
    records.clear();for(const [k,v] of next)records.set(k,v)
-   vault=encrypted;pass=password;rev++;channel?.postMessage(rev)
+   vault=encrypted;pass=password;rev++;channel?.postMessage({rev});channel?.postMessage(rev)
   })
   queue=task.catch(()=>{})
   return task
  }
- return {get encrypted(){return !!vault},read,write,flush:()=>queue,async unlock(p){const data=await unpack(vault,p);pass=p;return data}}
+ return {get encrypted(){return !!vault},read,write,flush:()=>queue,get vault(){return vault},async unlock(p){const data=await unpack(vault,p,{tolerant:true});pass=p;return data}}
 }

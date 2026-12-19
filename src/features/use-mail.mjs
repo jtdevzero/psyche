@@ -7,8 +7,8 @@
 /* global File Blob */
 import {seal} from '../../backup.mjs'
 import {catalog as ml70C} from '../../catalog.mjs'
-import {pickLang} from '../core/i18n.mjs'
-import {esc} from '../core/format.mjs'
+import {pickLang,dlg} from '../core/i18n.mjs'
+import {esc,localDayStr} from '../core/format.mjs'
 import {crisisKindsOfRow,HELPLINE,EMERGENCY} from './crisis.mjs'
 export const ML70_MAX_BODY=1500
 export const ML70_MIN_PASSWORD=12
@@ -40,7 +40,7 @@ const ML70_TEXT={
   support:`Wenn du eine schwere Zeit durchmachst: ${HELPLINE.name} (Ungarn), ${HELPLINE.number}, kostenlos, rund um die Uhr. Bei akuter Gefahr ruf die ${EMERGENCY} an.`,
   therapist:'Die angehängte Datei ist eine passwortverschlüsselte PSYCHE-Klientendatei. Sende das Passwort nicht in dieser Nachricht.',backupOnly:'Die angehängte Datei ist eine Sicherung meines PSYCHE-Profils.'}
 }
-const ml70day=t=>new Date(t).toISOString().slice(0,10)
+const ml70day=localDayStr
 // vezérlő- és sortörés-karakterek, szögletes zárójelek nélkül: a levél egyszerű szöveg, a cím- és fejléc-injektálás kizárva
 const ml70clean=s=>String(s??'').replace(/[\u0000-\u001f\u007f<>]/g,' ').replace(/\s+/g,' ').trim()
 export const ml70Crisis=rows=>rows.some(r=>crisisKindsOfRow(r).length>0)
@@ -114,9 +114,10 @@ export async function deliver70({files,lang='hu',rows=[],withBackup=false,kind='
  return {via:'mailto',subject,body,url}
 }
 const ml70Icon='<svg class="mail70-i" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>'
-// Felület. a: {el, getRows:()=>rows, getReport?:()=>object|null, state, kind?}; kind 'backup': csak mentés (Beállítások).
+// Felület. a: {el, getRows:()=>rows, getReport?:()=>object|null, state | getState:()=>state, kind?}; a getState a küldés pillanatában olvassa az állapotot (a csatolt mentés nem lehet régebbi, mint a képernyő); kind 'backup': csak mentés (Beállítások).
 export function mountMail(a){
- const {el,state}=a;if(!el)return
+ const {el}=a;if(!el)return
+ const curState=()=>typeof a.getState==='function'?a.getState():a.state
  const backupOnly=a.kind==='backup',getRows=a.getRows||(()=>[])
  el.innerHTML=`<section class="pane mail70" aria-labelledby="mail70h"><h3 id="mail70h">${ml70Icon} Küldés e-mailben</h3>
  <p>A levélbe rövid, nem diagnosztikai összefoglaló kerül, tételes válaszok nélkül. A részletek a csatolt fájlokban vannak. Az alkalmazás nem küld hálózati kérést: a levelet a leveleződ küldi el.</p>
@@ -144,11 +145,11 @@ export function mountMail(a){
    if(pw.length<ML70_MIN_PASSWORD){out.textContent=`A jelszó legalább ${ML70_MIN_PASSWORD} karakteres legyen.`;return}
    if(pw!==q('#mail70P2').value){out.textContent='A két jelszó eltér.';return}
   }
-  if(withBackup&&!pw&&!confirm('A csatolmány olvasható lesz. Jelszó nélkül küldöd?'))return
+  if(withBackup&&!pw&&!confirm(dlg('A csatolmány olvasható lesz. Jelszó nélkül küldöd?')))return
   b.disabled=true
   try{
    const rows=getRows(),report=backupOnly?null:a.getReport?a.getReport():reportFile70(rows)
-   const files=await files70({report,state,withBackup,password:withBackup?pw:''})
+   const files=await files70({report,state:curState(),withBackup,password:withBackup?pw:''})
    const lang=pickLang(),r=await deliver70({files,lang,rows,withBackup,kind:backupOnly?'backup':'result'})
    if(!el.isConnected)return
    if(r.via==='cancelled')out.textContent='Megszakítottad, nem történt küldés.'

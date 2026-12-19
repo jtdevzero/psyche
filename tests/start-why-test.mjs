@@ -62,6 +62,13 @@ assert.deepEqual(xe.rows.map(s=>s.key),ranking.map(s=>s.key))
 assert.equal(xe.rows.find(s=>s.key==='O').chapter,true);assert.equal(xe.rows[0].chapter,false)
 assert.equal(explainExercise({...r,safety:true},()=>true).kind,'safety')
 assert.equal(explainExercise(null,()=>true).kind,'none')
+// 10.99 · súlyos pontszám jelző nélkül is krízis; a „legutóbbi mérés” nem lehet súlyos sor, ha van más
+assert.equal(explainExercise({id:'phq9',time:1,d:{total:['Összpont',22,0,27]},safety:false},()=>true).kind,'safety')
+{
+ const sev={id:'phq9',time:9,h:'Súlyos',d:{total:['Összpont',22,0,27]},safety:false},mild={...r,time:5}
+ const w=whyView({state:{...calm,history:[sev,mild]},C,clusters,index:0,...deps(),hasChapter:()=>true,related:()=>null})
+ assert.ok(w.includes('116-123')&&!w.includes('támogatást ajánlunk gyakorlat helyett'),'a nem súlyos mérés a legutóbbi mérés')
+}
 // Escape: a felhasználói eredmény címkéje nem kerülhet kódként a magyarázatba.
 const evil={id:'bf',time:3,d:{O:['<img src=x onerror=alert(1)>',50,12,60]}}
 const why=whyView({state:{...calm,history:[evil]},C,clusters,index:3,...deps(),hasChapter:()=>true,related:()=>null})

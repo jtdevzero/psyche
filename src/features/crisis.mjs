@@ -28,8 +28,10 @@ export function crisisKindsOfRow(row){
 // Piszkozatból (válaszok: tételszám → opciók indexe, a PHQ-9-nél 0–3, ami megegyezik a pontértékkel)
 export function crisisKindsOfDraft(id,tests,a){
  if(id==='phq9'){
-  const total=Object.values(a||{}).reduce((s,v)=>s+(Number(v)||0),0)
-  const complete=tests.phq9.items.every(i=>a?.[i.n]!=null)
+  // csak az 1–9. tétel pontoz; a 10. (funkcionális) tétel nem számít bele, és megválaszolása sem kell
+  const scored=tests.phq9.items.filter(i=>i.n<=9)
+  const total=scored.reduce((s,i)=>s+(Number(a?.[i.n])||0),0)
+  const complete=scored.every(i=>a?.[i.n]!=null)
   return crisisKinds(id,{answers:a,total:complete?total:NaN})
  }
  if(id==='des'){
@@ -78,4 +80,19 @@ export function crisisBlock(kinds,audience='self'){
   ?`<p>Fontold meg a közvetlen megbeszélést, a biztonsági terv áttekintését és a szükséges szakmai lépéseket. Az ügyfél számára elérhető: ${escCr(HELPLINE.name)}: <strong>${HELPLINE.number}</strong> (${HELPLINE.hours}); közvetlen veszélyben: <strong>${EMERGENCY}</strong>.</p>`
   :`<p>Ma is kérhetsz segítséget. A <strong>${escCr(HELPLINE.name)}</strong> a <strong>${HELPLINE.number}</strong> számon hívható, ${HELPLINE.hours}. Ha közvetlen veszélyben vagy, vagy attól tartasz, hogy bántani fogod magad, hívd a <strong>${EMERGENCY}</strong>-t.</p><p>Beszélj a háziorvosoddal vagy egy pszichológussal, pszichiáterrel is. Ha van olyan ember, akiben megbízol, mondd el neki, hogyan érzed magad.</p>`
  return `<section class="crisis" role="region" aria-label="Támogatás és segítség" data-crisis="${list.join(' ')}"><h3>Nem vagy egyedül ezzel</h3><p>${escCr(intro)}</p>${body}</section>`
+}
+
+// A részletes eredmény egy gombbal nyitható; a választás csak az adott oldalmegnyitásra érvényes, nem kerül tárolásra,
+// így a támogatási blokk a következő megnyitáskor is ugyanígy megjelenik. A krízisblokk a rejtett rész előtt áll, mindig látszik.
+export const QUIET_SENTENCE='Most nem kell semmit csinálnod vagy értelmezned. Ha szeretnéd, később is megnézheted a részletes eredményt.'
+export const QUIET_BUTTON='Megnézem a részletes eredményt'
+export const quietOpen=kinds=>kinds.length?`<div class="quiet" data-quiet="on"><p class="quietNote">${QUIET_SENTENCE}</p><button type="button" class="btn quietReveal" aria-expanded="false" aria-controls="quietBody">${QUIET_BUTTON}</button></div><div id="quietBody" class="quietBody" tabindex="-1" hidden>`:''
+export const quietClose=kinds=>kinds.length?'</div>':''
+export function bindQuiet(root){
+ const q=root.querySelector('.quiet'),body=root.querySelector('#quietBody')
+ if(!q||!body)return
+ q.querySelector('.quietReveal').addEventListener('click',()=>{
+  body.hidden=false;q.dataset.quiet='off';q.remove()
+  body.focus({preventScroll:true})
+ })
 }
