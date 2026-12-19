@@ -38,5 +38,8 @@ const hu=/[áéíóöőúüűÁÉÍÓÖŐÚÜŰ]|\b(a|az|és|nem|egy|vagy|hogy|m
 const pat=t=>/\d/.test(t)&&t.length<=90&&/\p{L}{3,}/u.test(t.replace(/\d+/g,''))?t.replace(/\d+/g,'{n}'):t
 const list=[...new Set([...seen.keys()].map(pat))].filter(t=>/\p{L}{2,}/u.test(t)&&hu.test(t)&&t.length<400).sort()
 await mkdir(new URL('../content/i18n/hu/',import.meta.url),{recursive:true})
+// kódból összerakott szövegek (confirm-ablakok, mondategységek) a DOM-ból nem gyűjthetők: a ui-fixed.json őrzi őket
+let fixed=[];try{fixed=Object.keys(JSON.parse(await readFile(new URL('../content/i18n/hu/ui-fixed.json',import.meta.url),'utf8')))}catch{}
+for(const k of fixed)if(!list.includes(k))list.push(k)
 await writeFile(new URL('../content/i18n/hu/ui.json',import.meta.url),JSON.stringify(Object.fromEntries(list.map(k=>[k,k])),null,1)+'\n')
 console.log(`i18n-harvest: ${list.length} felületi szöveg, ${list.join(' ').split(/\s+/).length} szó`)
