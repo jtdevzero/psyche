@@ -5,6 +5,7 @@ import {$,main} from '../core/dom.mjs'
 import {stateView} from '../ui/states.mjs'
 import {seal,unpack,mergeProfile,migrate7,dryRestore,draftConflicts,planImport} from '../../backup.mjs'
 import {i18nLang} from '../../loader.mjs'
+import {dlg} from '../core/i18n.mjs'
 import {markBackup} from './reminders.mjs'
 export function createSettings(ctx){
  const {slot,save,lockNow,panel,rememberHub,empty}=ctx
@@ -21,7 +22,7 @@ export function createSettings(ctx){
   const action=$('#protect')||$('#unseal')
   action.onclick=async()=>{
    const key=$('#localKey')?.value||''
-   if(ctx.db?.encrypted){if(!confirm('A helyi adatok újra titkosítatlanul lesznek tárolva. Folytatod?'))return}
+   if(ctx.db?.encrypted){if(!confirm(dlg('A helyi adatok újra titkosítatlanul lesznek tárolva. Folytatod?')))return}
    else if(key.length<12||key!==$('#localAgain').value){$('#protection').textContent='Két azonos, legalább 12 karakteres jelszót adj meg.';return}
    document.body.inert=true
    if(await save(ctx.state,key)){rememberHub(null);location.reload()}
@@ -167,7 +168,7 @@ export function createSettings(ctx){
    finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
   }
   restore.onclick=async()=>{
-   if(!point||ctx.locked||ctx.stale||!ctx.db||!confirm('A kiválasztott mentés felülírja az aktív profil összes adatát, a frissebb bejegyzéseket is. Csak akkor folytasd, ha már mentetted az aktuális profilt. Visszaállítod?'))return
+   if(!point||ctx.locked||ctx.stale||!ctx.db||!confirm(dlg('A kiválasztott mentés felülírja az aktív profil összes adatát, a frissebb bejegyzéseket is. Csak akkor folytasd, ha már mentetted az aktuális profilt. Visszaállítod?')))return
    const snapshot=point
    reset();main.inert=true
    try{if(await save(snapshot)){ctx.state=snapshot;file.value='';location.reload()}else fail('restoreFail')}finally{main.inert=ctx.stale}
@@ -201,7 +202,7 @@ export function createSettings(ctx){
   readPrefsMount()
   document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('psyche-lang',b.dataset.lang)}catch{};location.reload()})
   $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...ctx.state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();markBackup(ctx.temporary,slot);setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
-  $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){ctx.state=empty();if(!ctx.temporary)rememberHub(null);save().then(ok=>{settings();$('#msg').textContent=ok||ctx.temporary?'A munkamenetet kiürítettük.':'A törlés nem menthető.'})}}
+  $('#erase').onclick=()=>{if(confirm(dlg('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?'))){ctx.state=empty();if(!ctx.temporary)rememberHub(null);save().then(ok=>{settings();$('#msg').textContent=ok||ctx.temporary?'A munkamenetet kiürítettük.':'A törlés nem menthető.'})}}
  }
  return settings
 }

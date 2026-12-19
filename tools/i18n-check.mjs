@@ -34,6 +34,22 @@ for(const l of langs){
   if(miss.length||extra.length){bad++;console.log(`${l}/ui.json: ${miss.length} hiányzó, ${extra.length} felesleges`)}else{done++;console.log(`${l}/ui.json: ${Object.keys(src).length} szöveg`)}
   total++
 }
+// kódból összerakott szövegek (ui-fixed.json: confirm-ablakok, egységként fordított mondatok): minden kulcs szerepel mindhárom ui.json-ban, a {helyőrzők} egyeznek
+{
+  const ff=new URL('hu/ui-fixed.json',root)
+  if(existsSync(ff)){
+    const fixed=Object.keys(JSON.parse(readFileSync(ff,'utf8'))),errs=[]
+    for(const l of ['hu',...langs]){
+      const d=JSON.parse(readFileSync(new URL(`${l}/ui.json`,root),'utf8'))
+      for(const k of fixed){
+        if(typeof d[k]!=='string'||!d[k].trim()){errs.push(`${l}: hiányzik: ${k.slice(0,60)}`);continue}
+        if(tags(k)!==tags(d[k]))errs.push(`${l}: helyőrző eltér: ${k.slice(0,60)}`)
+        if(l!=='hu'&&/[áíóőúűÁÍÓŐÚŰ]/.test(d[k].replace(/Zsófia/g,'')))errs.push(`${l}: magyar maradék: ${k.slice(0,60)}`)
+      }
+    }
+    total++;if(errs.length){bad++;console.log(`ui-fixed.json: ${errs.length} hiba`);errs.slice(0,8).forEach(e=>console.log('  '+e))}else{done++;console.log(`ui-fixed.json: ${fixed.length} kódból összerakott szöveg, mindhárom nyelven`)}
+  }
+}
 // eredményoldalak szövegei (results.json): részhalmaz lehet (hiányzónál a magyar marad), de a meglévő bejegyzés hibátlan legyen
 // A lefedettséget az audit/i18n-results.json adja (tools/i18n-harvest-results.mjs): kérdőívenként a gyűjtött szövegek indexei.
 const hasHu=s=>/[áéíóúőűÁÉÍÓÚŐŰ]/.test(s.replace(/Lelki Elsősegély Telefonszolgálat/g,''))

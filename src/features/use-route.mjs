@@ -3,6 +3,7 @@
 // values = 14 elem (0 = még nincs kész, 1 = kész). Pontszám, sorozat és szint nincs; a kimaradt nap nem büntetés, bármikor pótolható.
 // Nem diagnózis és nem kúra: az útvonal ismerkedés a platformmal, a szöveg ezt kimondja.
 import {esc} from '../core/format.mjs'
+import {dlg} from '../core/i18n.mjs'
 import {catalog} from '../../catalog.mjs'
 import {cleanMeta66} from '../../backup.mjs'
 // 10.96 · adaptív programkezelés: a bejegyzés opcionális `meta` mezője (szünet, napi cél, gyakorlat, időkeret, reflexió; lásd backup.mjs). A kulcs és a values változatlan.
@@ -176,7 +177,7 @@ useMod66.routeView=({main,state,save})=>{
   main.querySelector('#rt66resume')?.addEventListener('click',()=>{const a=cur();if(a&&resumeRoute66(state.log,a[0])){save();draw();main.querySelector('#rt66pause')?.focus()}})
   main.querySelector('#rt66del')?.addEventListener('click',()=>{
    const a=cur();if(!a)return
-   if(!confirm('Véglegesen törlöd ezt a(z) '+a[1].values.length+' napos útvonalat ('+routeDay66(a[0])+'), a jelöléseivel és a napi beállításaival együtt. Ez nem vonható vissza. Csak ez az útvonal törlődik, más adatod nem. Törlöd?'))return
+   if(!confirm(dlg('Véglegesen törlöd ezt a(z) {n} napos útvonalat ({day}), a jelöléseivel és a napi beállításaival együtt. Ez nem vonható vissza. Csak ez az útvonal törlődik, más adatod nem. Törlöd?',{n:a[1].values.length,day:routeDay66(a[0])})))return
    if(deleteRoute66(state.log,a[0])){save();draw()}
   })
   main.querySelector('#rt66exp')?.addEventListener('click',()=>{
@@ -189,7 +190,7 @@ useMod66.routeView=({main,state,save})=>{
    const v=id=>main.querySelector(id).value
    if(setDaily66(state.log,a[0],{goal:v('#rt66goal'),practice:v('#rt66prac'),min:v('#rt66min'),day:+v('#rt66rday'),refl:v('#rt66refl')})){save();draw();const m=main.querySelector('#rt66msg');if(m)m.textContent='A beállítás mentve.';main.querySelector('#rt66save')?.focus()}
   })
-  main.querySelector('#rt66again')?.addEventListener('click',()=>{if(!confirm('Új útvonalat indítasz ma, az eddigi jelölések nem látszanak majd. Folytatod?'))return;const cur=activeRoute66(state.log||{});state.log??={};startRoute66(state.log,undefined,undefined,cur?cur[1].values.length:14);save();draw()})
+  main.querySelector('#rt66again')?.addEventListener('click',()=>{if(!confirm(dlg('Új útvonalat indítasz ma, az eddigi jelölések nem látszanak majd. Folytatod?')))return;const cur=activeRoute66(state.log||{});state.log??={};startRoute66(state.log,undefined,undefined,cur?cur[1].values.length:14);save();draw()})
   main.querySelectorAll('.rt66-check input').forEach(c=>c.addEventListener('change',()=>{
    const act=activeRoute66(state.log||{});if(!act)return
    toggleDay66(state.log,act[0],+c.dataset.i);save();draw()

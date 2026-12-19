@@ -39,3 +39,12 @@ export function pickLang(storage=globalThis.localStorage){
   let l=null;try{l=storage?.getItem('psyche-lang')}catch{}
   return LANGS.includes(l)?l:'hu'
 }
+// Párbeszédablakok (confirm / alert / prompt) és más, kódból összerakott szövegek: a DOM-fordító nem éri el őket.
+// A sablon kulcsa a magyar szöveg, a változó részek helyén {név} áll; a futásidejű fordító (i18n-dom) ide regisztrálja a szótárat.
+// Magyarul, vagy ha nincs fordítás, a magyar sablon jelenik meg, a változókkal kitöltve.
+let dialogLookup=null
+export const setDialogLookup=f=>{dialogLookup=typeof f==='function'?f:null}
+export function dlg(tpl,vars={}){
+  const t=(dialogLookup&&dialogLookup(tpl))||tpl
+  return t.replace(/\{(\w+)\}/g,(m,k)=>k in vars?String(vars[k]):m)
+}

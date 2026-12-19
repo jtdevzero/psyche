@@ -7,7 +7,7 @@
 /* global File Blob */
 import {seal} from '../../backup.mjs'
 import {catalog as ml70C} from '../../catalog.mjs'
-import {pickLang} from '../core/i18n.mjs'
+import {pickLang,dlg} from '../core/i18n.mjs'
 import {esc} from '../core/format.mjs'
 import {crisisKindsOfRow,HELPLINE,EMERGENCY} from './crisis.mjs'
 export const ML70_MAX_BODY=1500
@@ -145,7 +145,7 @@ export function mountMail(a){
    if(pw.length<ML70_MIN_PASSWORD){out.textContent=`A jelszó legalább ${ML70_MIN_PASSWORD} karakteres legyen.`;return}
    if(pw!==q('#mail70P2').value){out.textContent='A két jelszó eltér.';return}
   }
-  if(withBackup&&!pw&&!confirm('A csatolmány olvasható lesz. Jelszó nélkül küldöd?'))return
+  if(withBackup&&!pw&&!confirm(dlg('A csatolmány olvasható lesz. Jelszó nélkül küldöd?')))return
   b.disabled=true
   try{
    const rows=getRows(),report=backupOnly?null:a.getReport?a.getReport():reportFile70(rows)

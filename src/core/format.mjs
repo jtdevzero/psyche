@@ -4,6 +4,8 @@ export const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;')
 export const clean=x=>esc(String(x||'').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&'))
 // a magyar nézet rövidített hónapnevet mutat; angolul és németül számokból álló alak jelenik meg (a felületi szótár mintái számokra épülnek)
 export const stamp=t=>new Date(t).toLocaleString('hu-HU',pickLang()==='hu'?{dateStyle:'medium',timeStyle:'short'}:{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'})
+// hónap- és napnevek a felület nyelvén (magyarul bájtra azonos a korábbi hu-HU kimenettel); a tárolt szövegek továbbra is magyar alakot használnak
+export const dayLabel=(d,opts)=>d.toLocaleDateString({hu:'hu-HU',en:'en-GB',de:'de-DE'}[pickLang()]||'hu-HU',opts)
 export const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 export const fmt=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
 export function dateOnly(t){return new Date(t).toLocaleDateString('hu-HU')}

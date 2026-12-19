@@ -25,12 +25,13 @@ import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
 import {thTaskView} from './src/features/therapist-task.mjs'
 import {ensureTest,i18nLang} from './loader.mjs'
+import {dlg} from './src/core/i18n.mjs'
 import {setChapterLang,getChapter,hasChapter,loadChapter} from './src/features/chapter.mjs'
 import {chapterIndex,chapterVersion} from './src/generated/chapters.mjs'
 import {prefetchLanguage} from './src/core/lang-cache.mjs'
 import {catalog as C} from './catalog.mjs'
 import {$,main,statusLine,watchHeadingLevels} from './src/core/dom.mjs'
-import {esc,clean,stamp,norm,fmt,dateOnly,deltaText,VERSION} from './src/core/format.mjs'
+import {esc,clean,stamp,norm,fmt,dateOnly,deltaText,dayLabel,VERSION} from './src/core/format.mjs'
 import {paths,prompts,courses,stages,references,weekPrompts,practiceActions,practiceLabels,traits} from './src/features/tables.mjs'
 import {plot,radar} from './src/ui/charts-pure.mjs'
 import {connectRadar} from './src/ui/charts.mjs'
@@ -261,7 +262,7 @@ function info(id){
  <a class="btn" href="#test/${id}">${d?'Folytatás · '+Object.keys(d.a).length+' / '+m.count:'Kezdés'} →</a>
  ${d?'<button id="reset">Újrakezdés</button>':''}`)
  $('[data-star]').onclick=e=>updateStar(e.currentTarget)
- if(d)$('#reset').onclick=()=>{if(confirm('Törlöd a félbehagyott válaszokat?')){delete state.drafts[id];save();info(id)}}
+ if(d)$('#reset').onclick=()=>{if(confirm(dlg('Törlöd a félbehagyott válaszokat?'))){delete state.drafts[id];save();info(id)}}
 }
 import {partial} from './partial.mjs'
 const questionState={automatic:true,delay4:180,undo4:null,toolsOpen:false},questionTimings=new Map()
@@ -393,7 +394,7 @@ function result(r){
   save();$('#remMsg').textContent=field.value?'Az adott napon megjelenik a kezdőlapon.':'Emlékeztető törölve.'
  }
  $('#print').insertAdjacentHTML('afterend','<button id="deleteScore">Mérés törlése</button>')
- $('#deleteScore').onclick=()=>{if(confirm('Csak ezt a mérést törlöd?')){state.history=state.history.filter(x=>x.time!==r.time);save();location.hash='history'}}
+ $('#deleteScore').onclick=()=>{if(confirm(dlg('Csak ezt a mérést törlöd?'))){state.history=state.history.filter(x=>x.time!==r.time);save();location.hash='history'}}
  $('#print').onclick=()=>window.print()
 }
 function daily(track,index){
@@ -443,12 +444,12 @@ function notes(id){
  const exercise=ids.includes(id)&&track==='scale'?scenarioPrompt(id,index):''
  const pos=location.hash.split('/')[2],prompt=exercise?exercise:day?practicePrompt(id,+track.at(-1)):id==='overview'&&validTheme(pos)?clusters[+pos][3]:course?daily(+track,+index):id==='week'&&/^[0-6]$/.test(pos)?weekData()[Number(pos)].prompt:id==='bf'&&/^trait-[OCEAN]$/.test(pos)?traits[pos.at(-1)][1]:ids.includes(id)&&/^\d+$/.test(pos)?guide[id][Number(pos)]:null
  const m=ids.includes(id)?C[id]:null
- panel(`<span class="tag">SAJÁT JEGYZETEK</span><h1 class="h2v">Napló</h1><a href="#timeline" class="tag">Keresés és címkék →</a><p>${clean(prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
+ panel(`<span class="tag">SAJÁT JEGYZETEK</span><h1 class="h2v">Napló</h1><a href="#timeline" class="tag">Keresés és címkék →</a><p>${clean((id==='week'&&prompt&&weekData().find(d=>d.prompt===prompt)?.shown)||prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
  ${exercise?`<a class="tag" href="#read/${id}/${encodeURIComponent(index)}">← Vissza a magyarázathoz</a>`:''}${day?`<a class="tag" href="#practice/${id}">← Saját program</a>`:''}${course?`<a href="#program/${track}" class="tag">← Program</a>${earlier.map(x=>`<details><summary>${stamp(x.time)} · Korábbi válasz</summary><p class="note">${esc(x.text)}</p></details>`).join('')}`:''}
  <textarea aria-label="Bejegyzés" maxlength="8000"></textarea><button class="btn" id="add">Mentés</button>
  ${state.notes.map((n,j)=>`<div class="sp"><small>${stamp(n.time)} · ${esc(C[n.id]?.title||'Reflexió')}</small><p class="note">${esc(n.text)}</p><button data-remove="${j}">Törlés</button></div>`).join('')||stateView('log')}`)
  $('#add').onclick=()=>{const text=$('textarea').value.trim();if(text){state.notes.unshift({...(day?{step:+track.at(-1)}:{}),id:m?id:null,text:prompt?prompt+"\n\n"+text:text,time:Date.now()});save();if(day)location.hash='practice/'+id;else if(course)location.hash='program/'+track;else notes(id)}}
- main.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm('Törlöd ezt a bejegyzést?')){state.notes.splice(+b.dataset.remove,1);save();notes(id)}})
+ main.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm(dlg('Törlöd ezt a bejegyzést?'))){state.notes.splice(+b.dataset.remove,1);save();notes(id)}})
 }
 function library(){
  main.innerHTML=`<span class="tag">MÓDSZERTAN · ${ids.length} ADATLAP</span><h1>Tudástár</h1>${gateway9()}<a class="readBanner encyclopedia8" href="#lexicon"><span><small>${articleCount8} BEJEGYZÉS · 24 HÁTTÉRFORRÁS</small><b>Pszichológiai enciklopédia</b>Fogalmak, élethelyzetek és interaktív folyamatábrák</span><strong>↗</strong></a>${nav7()}<p><a class="readChip" href="#books">184 forrás és gyakorlat →</a> <a class="readChip" href="#paths">8 olvasási útvonal →</a></p><a class="readBanner" href="#read/ysq/ed"><span><small>19 SÉMA · 5 TÉMAKÖR</small><b>Korai sémák kézikönyve</b>Jelentés, eredet, megküzdés és kapcsolatok</span><strong>↗</strong></a>
@@ -499,6 +500,7 @@ function bindTimeline(row){
 }
 function synthesis(raw){useRun('synthesisView',{raw,state,latest,started,validTheme,timeline,bindTimeline},location.hash)}
 function reports(){useRun('reportsView',{state,latest},'#reports')}
+const WEEKDAY_INITIALS={hu:['H','K','Sze','Cs','P','Szo','V'],en:['M','T','W','T','F','S','S'],de:['M','D','M','D','F','S','S']}[i18nLang]||['H','K','Sze','Cs','P','Szo','V']
 function weekData(){
  const now=new Date(),today=(now.getDay()+6)%7
  return weekPrompts.map(([title,q],i)=>{
@@ -506,12 +508,14 @@ function weekData(){
   const date=day.toLocaleDateString('hu-HU',{month:'short',day:'numeric',weekday:'short'})
   const prompt=day.getFullYear()+'. '+date+' · '+q
   const completed=state.notes.some(n=>n.text.startsWith(prompt+'\n\n'))
-  return {date,title,prompt,completed,today:i===today}
+  // a tárolt jegyzet magyar előtagot kap (a kereséshez és az egyezéshez), a képernyőn a felület nyelvén jelenik meg
+  const label=dayLabel(day,{month:'short',day:'numeric',weekday:'short'})
+  return {date,label,shown:i18nLang==='hu'?prompt:label+' · '+q,title,prompt,completed,today:i===today}
  })
 }
 function weekly(){
  const days=weekData(),today=days.findIndex(d=>d.today)
- return `<section class="week"><div><span class="tag">HETI ÖNREFLEXIÓ · ${days.filter(d=>d.completed).length} / 7</span><h3>${weekPrompts[today][1]}</h3><a class="tag" href="#notes/week/${today}">${days[today].completed?'Újabb bejegyzés':'Mai bejegyzés'} →</a></div><div class="days">${days.map((d,i)=>`<a href="#notes/week/${i}" aria-label="${d.date} · ${d.title} ${d.completed?'kész':''}" class="${d.today?'today ':''}${d.completed?'written':''}">${['H','K','Sze','Cs','P','Szo','V'][i]}<b>${d.completed?'✓':'·'}</b></a>`).join('')}</div></section>`
+ return `<section class="week"><div><span class="tag">HETI ÖNREFLEXIÓ · ${days.filter(d=>d.completed).length} / 7</span><h3>${weekPrompts[today][1]}</h3><a class="tag" href="#notes/week/${today}">${days[today].completed?'Újabb bejegyzés':'Mai bejegyzés'} →</a></div><div class="days">${days.map((d,i)=>`<a href="#notes/week/${i}" aria-label="${d.label} · ${d.title} ${d.completed?'kész':''}" class="${d.today?'today ':''}${d.completed?'written':''}">${WEEKDAY_INITIALS[i]}<b>${d.completed?'✓':'·'}</b></a>`).join('')}</div></section>`
 }
 function routes(){
  main.innerHTML='<h1>Önismereti utak</h1><a class="overviewLink" href="#practice">Saját hétnapos program →</a><a class="btn" href="#program">30 napos programok →</a>'+weekly()+paths.map(([name,desc,list])=>{
@@ -556,7 +560,7 @@ function profile(id){
   goals.unshift({time:Date.now(),id:pick,text:field.value.trim(),due:date.value,done:false});refresh()
  }
  main.querySelectorAll('[data-goal]').forEach(b=>b.onchange=()=>{goals[b.dataset.goal].done=b.checked;refresh()})
- main.querySelectorAll('[data-drop]').forEach(b=>b.onclick=()=>{if(confirm('Törlöd ezt a célt?')){goals.splice(+b.dataset.drop,1);refresh()}})
+ main.querySelectorAll('[data-drop]').forEach(b=>b.onclick=()=>{if(confirm(dlg('Törlöd ezt a célt?'))){goals.splice(+b.dataset.drop,1);refresh()}})
 }
 function offline(){
  const status=$('#offline')
@@ -768,7 +772,7 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<div id="todayCardSlot"></div><section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()}</small>
+ main.innerHTML=`<div id="todayCardSlot"></div><section class="welcome"><div><small>${dayLabel(new Date(),{weekday:'long',month:'long',day:'numeric'}).toUpperCase()}</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
  <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section>${introDue()?'<section id="introSlot"></section>':''}${gateway9()}<details class="homeMore"><summary>További helyek</summary><div class="tabs50"><a href="#library10">Olvasó</a><a href="#lexicon">Enciklopédia</a><a href="#model">Működésem</a><a href="#network">Háló</a><a href="#book7">Saját könyv</a><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div></details>

@@ -3,6 +3,7 @@
 /* global File */
 import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thUnassign,thRecordResult,thDeleteClient,thSortedClients,thSeries,thExportClient,thImportClient,thIdleLock,thOpenStore,thIssueTask,thRevokeTask,thImportReturn,thMergeVaults,TH_MIN_PASSWORD,TH_MAX_BYTES} from '../core/therapist.mjs'
 import {thReportHtml} from './therapist-report.mjs'
+import {dlg} from '../core/i18n.mjs'
 const thS={vault:null,password:'',store:null,idle:null,sealed:undefined,busy:false,rev:0,base:'',conflict:false,stale:false,main:null,redo:null}
 const thEsc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
 const thDay=t=>{const d=new Date(t);return Number.isNaN(d.getTime())?'–':d.toISOString().slice(0,10)}
@@ -239,7 +240,7 @@ ${c.sessions.length?'<ol class="thSessions">'+c.sessions.map(s=>`<li><strong>${t
   }catch(err){msg(err.message)}
  }
  main.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-  if(!confirm('Biztosan törlöd ezt az ülést? Nem állítható vissza.'))return
+  if(!confirm(dlg('Biztosan törlöd ezt az ülést? Nem állítható vissza.')))return
   c.sessions=c.sessions.filter(s=>s.id!==b.dataset.del);await thPersist();redo()
  })
  THQ('#thIssue').onsubmit=async e=>{
@@ -277,7 +278,7 @@ ${c.sessions.length?'<ol class="thSessions">'+c.sessions.map(s=>`<li><strong>${t
  THQ('#thDel').onsubmit=async e=>{
   e.preventDefault()
   if(THQ('#thDcode').value.trim()!==c.code){msg('A kód nem egyezik, a törlés nem történt meg.');return}
-  if(!confirm('Végleges törlés: '+c.code+'. Az adat nem állítható vissza. Folytatod?'))return
+  if(!confirm(dlg('Végleges törlés: {code}. Az adat nem állítható vissza. Folytatod?',{code:c.code})))return
   thDeleteClient(v,c.id);await thPersist();go('#therapist')
  }
 }
