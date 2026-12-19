@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.99 – Mai kártya, csendes mód, auditjavítások (2026-12-19)
+
+- **Mai kártya** a kezdőlapon: egyetlen javasolt következő lépés a meglévő szabályokból (félbehagyott kérdőív, futó útvonal, program, újramérés); krízisjelzésű eredménynél nem ad feladatot, csak a támogatási blokkot.
+- **Csendes mód** krízisközeli eredménynél: a krízisblokk után egy nyugodt mondat, a részletes eredmény gombra nyílik.
+- **Krízisblokk minden adatnézeten** (profil, összegzés, napló, idővonal, térkép, saját könyv stb.), egyszer; a PHQ-9 részeredménynél a 9 pontozott tételre; a „következő lépés" ajánlás nem jelenik meg krízisjelzés mellett. Új adatvezérelt teszt (`tests/browser-crisis-sweep-test.mjs`).
+- **Titkosított profil feloldása:** elavult kérdőívdefiníció miatt érvénytelenné vált tételek külön (karanténban) megmaradnak, nem akadályozzák a feloldást; a zárolási képernyőn letölthető a lezárt tároló. A mentésformátum csak opcionális mezőkkel bővült.
+- **Terapeutamód, e-mail, offline:** az ügyfélfájl importja ellenőrzött (HTML-injekció, érvénytelen időpont, méret- és darabszámkorlát), törölhető minden ügyfél, zároláskor memóriatörlés; az e-mailes mentés a munkamenet adatát is tartalmazza; a service worker előgyorsítótárába bekerült három kérdőívmodul; csatorna-üzenet ellenőrzése.
+- **Helyesség:** az idősor pontozási verzió szerint szűr; az „Újrakezdem ma" nem írja felül a futó útvonalat; render-hiba nem látszik hálózati hibának; helyi nap az exportokban; automatikus zárolás görgetésnél is él.
+- **Fordítás:** a `confirm()` ablakok, a több elemre tört mondatok (109) és a dátumok en/de nyelven is lefordulnak; új felületi szövegek en/de.
+- **Nyitott:** az olvasóoldalak további bekezdései en/de-ben még magyarok; az importüzenet „{counts}" része magyar marad en/de-ben.
+
 ## 10.98 – Fordítási kör (angol, német) és címsorhierarchia (2026-12-19)
 
 - **Hosszabb szövegek mindkét nyelven teljesek:** az `i18n-prose-check` szerint en és de is 2996/2996 szöveg (31 398 szó); korábban 2882/2996 (114 hiányzott: esetek, könyvtár, jelenetek, esszék, gyakorlatok).
