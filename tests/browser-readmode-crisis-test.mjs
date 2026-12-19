@@ -9,7 +9,8 @@ try{
  await page.setInputFiles('#backupFile',{name:'p.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(profile))})
  await page.click('#inspect');await page.waitForSelector('#apply');await page.click('#apply')
  await page.waitForFunction(()=>document.querySelector('#msg').textContent.includes('frissült'))
- await page.goto(srv.url+'#result/'+T);await page.reload();await page.waitForSelector('.resultbody')
+ await page.goto(srv.url+'#result/'+T);await page.reload();await page.waitForSelector('.crisis')
+ await page.click('.quietReveal')
  for(const m of ['brief','quick','full']){
   await page.click(`[data-readmode="${m}"]`)
   const c=page.locator('main .crisis');assert.ok(await c.count()>=1,m+': van krízisblokk')

@@ -1110,3 +1110,5 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 .homeMore>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--jade6,#176558)}
 /* 10.98 · vizuális egység: a nagyítás gombjai a 44 px-es célpontot is elérik */
 main .tools button:is(#minus7,#plus7){min-width:44px}
+/* 10.99 · csendes mód: nyugodt mondat és egy gomb a krízisblokk alatt; a részletes eredmény alapból rejtett */
+.quiet{margin:18px 0 8px}.quiet .quietNote{color:inherit;font-size:1.0625rem;line-height:1.6;max-width:68ch;margin:0 0 14px}.quiet .quietReveal{min-height:44px}.quietBody[hidden]{display:none}.quietBody:focus{outline:none}
