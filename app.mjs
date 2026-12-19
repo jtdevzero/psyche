@@ -767,7 +767,7 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()}</small>
+ main.innerHTML=`<div id="todayCardSlot"></div><section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()}</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
  <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section>${introDue()?'<section id="introSlot"></section>':''}${gateway9()}<details class="homeMore"><summary>További helyek</summary><div class="tabs50"><a href="#library10">Olvasó</a><a href="#lexicon">Enciklopédia</a><a href="#model">Működésem</a><a href="#network">Háló</a><a href="#book7">Saját könyv</a><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div></details>
@@ -783,6 +783,14 @@ function today(){
  main.querySelectorAll('[data-snooze]').forEach(b=>b.onclick=()=>{state.log??={};snooze(state.log,+b.dataset.snooze);save();today()})
  bindCheckin()
  if($('#introSlot'))useRun('mountIntro',{el:$('#introSlot'),done:()=>{introClose();today()}})
+
+ // 10.99 · mai kártya: lusta modul; hibánál a kezdőlap a kártya nélkül is teljes
+ const pd=active?practiceEntries(active).findIndex(x=>!x):-1
+ import('./src/features/today-card.mjs').then(m=>{
+  const slot=$('#todayCardSlot');if(!slot||locked||stale)return
+  const model=m.todayCardModel({state,ids,C,started,answered,latest,related,dueKinds:dueReminders(state).map(r=>r.kind),activePractice:active&&pd>=0?{id:active,day:pd}:null,today:localDay()})
+  slot.outerHTML=m.todayCardHtml(model,{crisisBlock,crisisKindsOfRow})
+ }).catch(()=>{$('#todayCardSlot')?.remove()})
 }
 function portrait(){
  const index=Number(location.hash.split('/')[1]||0)
