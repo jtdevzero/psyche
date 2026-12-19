@@ -1110,3 +1110,7 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 .homeMore>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--jade6,#176558)}
 /* 10.98 · vizuális egység: a nagyítás gombjai a 44 px-es célpontot is elérik */
 main .tools button:is(#minus7,#plus7){min-width:44px}
+/* 10.99 · mai kártya a kezdőlap tetején: egy szint (.pane), egy elsődleges gomb, kis másodlagos hivatkozás */
+.todayCard{margin:0 0 16px;display:grid;gap:6px}.todayCard h2{margin:2px 0}.todayCard .todayWhy{margin:0;max-width:70ch;color:var(--muted)}
+.todayCard .tools{align-items:center;margin-top:8px}.todayCard .todayAlt{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.dark .todayCard .todayAlt{color:#b8baff}.todayCard .crisis{margin:8px 0}
