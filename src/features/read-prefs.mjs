@@ -1,6 +1,7 @@
 // 10.51 · Olvashatóság: betűméret, sorköz, nagy kontraszt. Lusta modul (a Beállításokból töltődik), a globalThis.psycheUse jegyzékbe regisztrál.
 // Eszközszintű localStorage-kulcs, NEM része a mentésnek. A korai alkalmazást a read-boot.js végzi; itt a kezelőfelület és ugyanaz a normalizálás van.
 import {esc} from '../core/format.mjs'
+import {handOn,handSet} from '../ui/charts-pure.mjs'
 export const RP_KEY='psyche-read51'
 export const RP_SIZES=[100,115,130],RP_LINES=[0,1,2],RP_CONTRAST=['auto','on','off']
 export const rpNormalize=raw=>{
@@ -26,15 +27,22 @@ export function rpHtml(p){
   opts.map(([v,label])=>`<button type="button" class="${p[k]===v?'btn':'tag'}" data-rp="${k}" data-v="${esc(v)}" aria-pressed="${p[k]===v}">${esc(label)}</button>`).join('')+`</div></div>`).join('')+
  `<p class="rp51-s"><button type="button" class="tag" data-rp-reset>Alapértékek</button></p></section>`
 }
+// 11.01 · Kézzel rajzolt ábrák: külön, eszközszintű kulcs (psyche-hand11), alapból ki; az ábrák a következő kirajzolásukkor veszik át
+export function handHtml(on){
+ return `<section class="pane rp51" id="hand11"><h3>Kézzel rajzolt ábrák</h3><p>Az ábrák és a diagramok vonalai enyhén remegő, tollrajzszerű hatást kapnak. Az értékek, a címkék és a szöveges változat nem változnak. Csak ezen az eszközön érvényes, nem kerül a mentésbe. Az ábrák a következő megnyitáskor rajzolódnak át.</p>`+
+ `<div class="rp51-g" role="group" aria-labelledby="hand11-t"><h4 id="hand11-t">Kézzel rajzolt hatású ábrák</h4><div class="tools">`+
+ [[0,'Ki'],[1,'Be']].map(([v,label])=>`<button type="button" class="${!!v===on?'btn':'tag'}" data-hand="${v}" aria-pressed="${!!v===on}">${esc(label)}</button>`).join('')+`</div></div></section>`
+}
 export function mountReadPrefs(el){
  if(!el)return
  let p=rpLoad()
  const draw=()=>{
-  el.innerHTML=rpHtml(p)
+  el.innerHTML=rpHtml(p)+handHtml(handOn())
   el.querySelectorAll('[data-rp]').forEach(b=>b.onclick=()=>{
    const k=b.dataset.rp,v=k==='hc'?b.dataset.v:Number(b.dataset.v)
    p=rpNormalize({...p,[k]:v});rpSave(p);rpApply(p);draw();el.querySelector(`[data-rp="${k}"][aria-pressed="true"]`)?.focus()
   })
+  el.querySelectorAll('[data-hand]').forEach(b=>b.onclick=()=>{const v=b.dataset.hand==='1';handSet(v);if(v)import('../ui/hand.mjs').catch(()=>{});draw();el.querySelector('[data-hand][aria-pressed="true"]')?.focus()})
   el.querySelector('[data-rp-reset]').onclick=()=>{p=rpNormalize(null);rpSave(p);rpApply(p);draw();el.querySelector('[data-rp-reset]')?.focus()}
  }
  draw()

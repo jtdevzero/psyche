@@ -1116,3 +1116,9 @@ main .tools button:is(#minus7,#plus7){min-width:44px}
 .dark .todayCard .todayAlt{color:#b8baff}.todayCard .crisis{margin:8px 0}
 /* 10.99 · csendes mód: nyugodt mondat és egy gomb a krízisblokk alatt; a részletes eredmény alapból rejtett */
 .quiet{margin:18px 0 8px}.quiet .quietNote{color:inherit;font-size:1.0625rem;line-height:1.6;max-width:68ch;margin:0 0 14px}.quiet .quietReveal{min-height:44px}.quietBody[hidden]{display:none}.quietBody:focus{outline:none}
+/* 11.01 · Kézzel rajzolt hatás (eszközbeállítás, alapból ki): a vonalak koordinátáit a charts-pure.mjs seedelve tolja el, itt csak a lekerekített végek és a kissé szabálytalan sarkok. Színek a tokenekből; nincs animáció. */
+svg[data-hand] path,svg[data-hand] polyline,svg[data-hand] polygon,svg[data-hand] circle{stroke-linecap:round;stroke-linejoin:round}
+.fig10[data-hand] .fig-q{border-radius:14px 10px 13px 11px/11px 14px 10px 13px}
+.fig10[data-hand] .fig-bands li{border-radius:5px 3px 9px 7px/4px 5px 8px 10px}
+.fig10[data-hand] .fig-bt,.fig10[data-hand] .fig-bt i{border-radius:8px 6px 7px 6px/6px 8px 6px 7px}
+.fig10[data-hand] .fig-n{border-radius:48% 52% 50% 50%/52% 48% 51% 49%}

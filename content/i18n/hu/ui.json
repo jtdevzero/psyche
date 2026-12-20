@@ -4893,5 +4893,8 @@
  "Az ügyfélfájl túl sok elemet tartalmaz (legfeljebb 5000 ülés, 5000 eredmény, 1000 feladat).": "Az ügyfélfájl túl sok elemet tartalmaz (legfeljebb 5000 ülés, 5000 eredmény, 1000 feladat).",
  "A nézet megjelenítése nem sikerült. Frissítsd az oldalt; ha a hiba marad, készíts mentést a Beállításokban.": "A nézet megjelenítése nem sikerült. Frissítsd az oldalt; ha a hiba marad, készíts mentést a Beállításokban.",
  "A kérdőív megjelenítése nem sikerült. Frissítsd az oldalt; a megkezdett válaszaid a készüléken maradnak.": "A kérdőív megjelenítése nem sikerült. Frissítsd az oldalt; a megkezdett válaszaid a készüléken maradnak.",
- "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.": "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz."
+ "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.": "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.",
+ "Kézzel rajzolt ábrák": "Kézzel rajzolt ábrák",
+ "Az ábrák és a diagramok vonalai enyhén remegő, tollrajzszerű hatást kapnak. Az értékek, a címkék és a szöveges változat nem változnak. Csak ezen az eszközön érvényes, nem kerül a mentésbe. Az ábrák a következő megnyitáskor rajzolódnak át.": "Az ábrák és a diagramok vonalai enyhén remegő, tollrajzszerű hatást kapnak. Az értékek, a címkék és a szöveges változat nem változnak. Csak ezen az eszközön érvényes, nem kerül a mentésbe. Az ábrák a következő megnyitáskor rajzolódnak át.",
+ "Kézzel rajzolt hatású ábrák": "Kézzel rajzolt hatású ábrák"
 }

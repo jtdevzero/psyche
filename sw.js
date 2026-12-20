@@ -1,4 +1,4 @@
-const cacheName='psyche-static-614a847fa672'
+const cacheName='psyche-static-a69ae3f43d21'
 const assets=[
   "./",
   "./index.html",
@@ -178,7 +178,8 @@ const assets=[
   "./src/features/csv-export.mjs",
   "./src/features/backup-safety.mjs",
   "./read-boot.js",
-  "./src/features/read-prefs.mjs"
+  "./src/features/read-prefs.mjs",
+  "./src/ui/hand.mjs"
 ]
 const urls=new Set(assets.map(p=>new URL(p,self.registration.scope).href))
 // Nyelvváltás után az oldal a választott nyelv fájllistáját küldi: a service worker tölti le (nem indulási betöltés), így az oldal bezárása sem szakítja meg.
