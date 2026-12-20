@@ -6,12 +6,13 @@ import {measure} from '../tools/perf-measure.mjs'
 const KB=1024
 // 10.19: startRequests 62 → 64: az eredmény-extrák, profilkártya, idősor, emlékeztetők és auditoldal külön modul (+1 mért kérés, 1 tartalék). Következő lépés: az auditoldal lusta betöltése.
 // 10.51: startRequests 64 → 65: a korai olvashatósági szkript (read-boot.js, 0,9 KB) külső fájl, mert a CSP-ben nincs inline szkript (tests/escape-fuzz-test.mjs); villanás nélküli alkalmazáshoz a megjelenítés előtt kell futnia, lusta betöltés nem jó.
+// 11.00: startGzipKB 521 → 524 (mért: 521–522 KB): az időkapszula (backup.mjs, reminders.mjs) és a szakember-összefoglaló együtt kicsit növelik az induláskor betöltött, tömörített kódot; a nézetek lusta modulok.
 // 10.99: startRequests 68 → 70 (mért: 70): a mai kártya modulja (today-card.mjs, ~4 KB) a kezdőlapon töltődik be; a másik új kérés a csendes mód és a krízisjavítások lusta moduljainak együttes hatása, egyenkénti bontását nem mértem; a bájtkeretek változatlanok.
 // 10.87: startRequests 67 → 68: a kérdésmodul (question.mjs, ~10 KB) tétlen időben előtöltődik, hogy lassú hálózaton az első kérdés ne várakozzon; a bájtkeretek változatlanok.
 // 10.75: startRequests 66 → 67: a tiszta diagramfüggvények (plot, radar) külön modulba (charts-pure.mjs, ~3 KB) kerültek, hogy Node-tesztben betölthetők legyenek; a bájtkeretek változatlanok.
 // 10.73: startRequests 65 → 66: az ábramotor (figures.mjs, ~8 KB) külön modul, a fejezetnézet szinkron rajzolja; a bájtkeretek változatlanok.
 // 11.00: startGzipKB 520 → 521 (mért: 520,4 KB, előtte 518,9 KB): az időkapszula érvényesítése és egyesítése (backup.mjs, ~1 KB gzip) és a szelíd emlékeztető sora a kezdőfájlokban él, mert a mentés beolvasása szinkron; a nézet és a stílus lusta/kis (time-capsule.mjs ~4 KB, nem töltődik induláskor).
-const BUDGET={startRawKB:1450,startGzipKB:521,startRequests:70,chapterExtraKB:800,startMs:6000,chapterMs:8000}
+const BUDGET={startRawKB:1450,startGzipKB:524,startRequests:70,chapterExtraKB:800,startMs:6000,chapterMs:8000}
 const srv=await startServer(),browser=await launch()
 try{
  const start=await measure(srv.url,'#today',browser,{wait:'.welcome'})

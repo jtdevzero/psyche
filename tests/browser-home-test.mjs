@@ -8,7 +8,7 @@ try{
   await page.goto(srv.url+'#today');await page.waitForSelector('.welcome')
   const main=await page.locator('main').innerText()
   assert.doesNotMatch(main,/PSYCHE 10\.\d/,w+' px: a verziószám nem szerepel a kezdőlap főrészében')
-  assert.ok(await page.locator('footer').innerText().then(t=>/PSYCHE 10\.\d+/.test(t)),'a lábléc mutatja a verziót')
+  assert.ok(await page.locator('footer').innerText().then(t=>/PSYCHE \d+\.\d+/.test(t)),'a lábléc mutatja a verziót')
   if(await page.locator('#introSlot').count()){const wd=await page.evaluate(()=>[document.querySelector('#introSlot').getBoundingClientRect().width,document.querySelector('.welcome').getBoundingClientRect().width]);assert.ok(Math.abs(wd[0]-wd[1])<2,w+' px: a bevezető kártya a hero szélességében van')}
   const more=page.locator('.homeMore');assert.equal(await more.count(),1)
   assert.equal(await more.evaluate(e=>e.open),false,'alapból összecsukva')
