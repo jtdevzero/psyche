@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 11.02 – Angol és német felületi szövegek pótlása (2026-12-20)
+
+- **Pótolt fordítások:** 250 német és 216 angol felületi szöveg (olvasóoldalak, nem lefordított részletek, „és mtsai" → „u. a." / „et al."). A magyar forrás és a pontozás nem változott.
+- **Könyvcímek:** csak a korábban ellenőrzött magyar címek maradnak magyarul, a többi eredeti (angol) címmel jelenik meg.
+- Nem ellenőrzött: a fordításokat anyanyelvi lektor nem nézte át; az olvasóoldalak egy része és a 230 vágott kulcs még hátra van.
+
 ## 11.01 – Közel a sávhatárhoz, kézzel rajzolt ábrák, ellenőrzött könyvcímek (2026-12-20)
 
 - **„Közel van a sáv határához" megjegyzés** az eredményoldalon (csak minőségi; számszerű mérési hiba nincs, mert a forráskatalógusban nincs kérdőívenként ellenőrzött megbízhatósági adat). Krízisjelzésű eredményen és a krízisküszöbök közelében nem jelenik meg; a pontozás és a sávhatárok nem változtak.
