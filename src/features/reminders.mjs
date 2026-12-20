@@ -1,6 +1,7 @@
 // 10.19 · Napi check-in (10 másodperc) és oldalon belüli emlékeztetők. Nincs értesítés, nincs hálózat: csak a kezdőlapon jelennek meg.
 // Tárolás a meglévő `state.log` mezőben: `checkin-ÉÉÉÉ-HH-NN` (3 egész, 0–10), `custom-2` (kapcsolók), `custom-3-N` (halasztás).
 import {CHECKIN_LABELS,checkinRows} from './series.mjs'
+import {localDayStr} from '../core/format.mjs'
 const esc19d=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const DAY19d=86400000
 export const REMINDER_KINDS=[
@@ -31,6 +32,11 @@ if(typeof document!=='undefined')document.addEventListener('click',e=>{
   else localStorage.setItem(bk50Key('psyche-bk-snooze',bk50Slot()),String(Date.now()+7*DAY19d))}}catch{}
  b.closest('.rem10')?.remove()
 })
+if(typeof document!=='undefined')document.addEventListener('click',e=>{
+ const b=e.target.closest?.('[data-cap11]');if(!b)return
+ try{if(!new URLSearchParams(location.search).has('private'))localStorage.setItem(cap11Key(bk50Slot()),String(Date.now()+CAP11_SNOOZE_DAYS*DAY19d))}catch{}
+ b.closest('.rem10')?.remove()
+})
 export function reminderPrefs(log={}){
  const v=log['custom-2']?.values
  return [0,1,2].map(i=>Array.isArray(v)&&v.length===3?v[i]===1:true)
@@ -41,10 +47,21 @@ export function setReminderPrefs(log,prefs,now=Date.now()){
 export function snooze(log,kind,days=7,now=Date.now()){
  log['custom-3-'+kind]={time:now+days*DAY19d,text:'',values:[]}
 }
+// 11.00 · időkapszula: egy szelíd sor; a halasztás eszközszintű, nem része a mentésnek
+export const CAP11_SNOOZE_DAYS=7
+const cap11Key=slot=>'psyche-cap-snooze'+(slot&&slot!=='1'?'-'+slot:'')
+export function capSnooze(slot=bk50Slot(),store=globalThis.localStorage){try{return +store.getItem(cap11Key(slot))||0}catch{return 0}}
+export function dueCapsuleLine(state,now=Date.now(),snoozeUntil=capSnooze()){
+ if(snoozeUntil>now)return null
+ const day=localDayStr(now),due=(state.capsules||[]).filter(c=>c.opened===undefined&&c.open<=day).sort((a,b)=>a.open<b.open?-1:1)
+ if(!due.length)return null
+ return {kind:4,text:due.length>1?'Több levél is vár rád, a nyitási napjuk elérkezett.':'Egy levél vár rád, a nyitási napja elérkezett. Nem kell sietned vele.',href:due.length>1?'capsule':'capsule/'+due[0].time,label:'Levél megnyitása →'}
+}
 export function dueReminders(state,now=Date.now(),device=backupDevice()){
  const log=state.log||{},prefs=reminderPrefs(log),out=[]
+ const cap=dueCapsuleLine(state,now)
  const active=(state.history?.length||0)+(state.notes?.length||0)>0
- if(!active)return out
+ if(!active)return cap?[cap]:out
  const snoozed=k=>(log['custom-3-'+k]?.time||0)>now
  const lastNote=Math.max(0,...(state.notes||[]).map(n=>n.time),...Object.entries(log).filter(([k])=>k.startsWith('exercise-')).map(([,x])=>x.time))
  if(prefs[0]&&!snoozed(0)&&now-lastNote>7*DAY19d)out.push(0)
@@ -53,10 +70,10 @@ export function dueReminders(state,now=Date.now(),device=backupDevice()){
  const lastTest=Math.max(0,...(state.history||[]).map(r=>r.time))
  if(prefs[2]&&!snoozed(2)&&lastTest&&now-lastTest>30*DAY19d)out.push(2)
  if(backupDue(true,device,log['custom-0']?.time||0,now))out.push(3)
- return out.map(kind=>{const k=kind===3?BK50_REMINDER:REMINDER_KINDS[kind];return {kind,text:k[1],href:k[2],label:k[3]}})
+ return out.map(kind=>{const k=kind===3?BK50_REMINDER:REMINDER_KINDS[kind];return {kind,text:k[1],href:k[2],label:k[3]}}).concat(cap?[cap]:[])
 }
 export function remindersHtml(list){
- return list.map(r=>`<div class="hubLine rem10" data-rem="${r.kind}"><span>${esc19d(r.text)}</span><a href="#${esc19d(r.href)}">${esc19d(r.label)}</a>${r.kind===3?'<button type="button" data-bk50="snooze">Később (7 nap)</button><button type="button" data-bk50="off">Ne emlékeztess</button>':`<button type="button" data-snooze="${r.kind}">Később (7 nap)</button>`}</div>`).join('')
+ return list.map(r=>`<div class="hubLine rem10" data-rem="${r.kind}"><span>${esc19d(r.text)}</span><a href="#${esc19d(r.href)}">${esc19d(r.label)}</a>${r.kind===3?'<button type="button" data-bk50="snooze">Később (7 nap)</button><button type="button" data-bk50="off">Ne emlékeztess</button>':r.kind===4?'<button type="button" data-cap11="snooze">Később (7 nap)</button>':`<button type="button" data-snooze="${r.kind}">Később (7 nap)</button>`}</div>`).join('')
 }
 export function remindersPage(prefs){
  return `<section class="pane"><a href="#growth" class="tag">← Fejlődés</a><h1>Emlékeztetők</h1>

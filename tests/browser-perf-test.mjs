@@ -10,7 +10,8 @@ const KB=1024
 // 10.87: startRequests 67 → 68: a kérdésmodul (question.mjs, ~10 KB) tétlen időben előtöltődik, hogy lassú hálózaton az első kérdés ne várakozzon; a bájtkeretek változatlanok.
 // 10.75: startRequests 66 → 67: a tiszta diagramfüggvények (plot, radar) külön modulba (charts-pure.mjs, ~3 KB) kerültek, hogy Node-tesztben betölthetők legyenek; a bájtkeretek változatlanok.
 // 10.73: startRequests 65 → 66: az ábramotor (figures.mjs, ~8 KB) külön modul, a fejezetnézet szinkron rajzolja; a bájtkeretek változatlanok.
-const BUDGET={startRawKB:1450,startGzipKB:520,startRequests:70,chapterExtraKB:800,startMs:6000,chapterMs:8000}
+// 11.00: startGzipKB 520 → 521 (mért: 520,4 KB, előtte 518,9 KB): az időkapszula érvényesítése és egyesítése (backup.mjs, ~1 KB gzip) és a szelíd emlékeztető sora a kezdőfájlokban él, mert a mentés beolvasása szinkron; a nézet és a stílus lusta/kis (time-capsule.mjs ~4 KB, nem töltődik induláskor).
+const BUDGET={startRawKB:1450,startGzipKB:521,startRequests:70,chapterExtraKB:800,startMs:6000,chapterMs:8000}
 const srv=await startServer(),browser=await launch()
 try{
  const start=await measure(srv.url,'#today',browser,{wait:'.welcome'})
