@@ -219,7 +219,7 @@ Forrásjegyzék: 779 forrás, ebből ellenőrzött: 779. A forrásellenőrzés l
 | Kimerültség (`pulse.cbiP`) | Havi állapotfelmérés | C | kész | szakpszichológus | 129 | 716 | 1585 | 8 | 1458 | 9.3 | 15/15 | 3 | 4 | 7 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Magányosság (`pulse.ucla`) | Havi állapotfelmérés | C | kész | szakpszichológus | 109 | 635 | 1435 | 8 | 1355 | 7.6 | 15/15 | 3 | 4 | 9 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Alvás (`pulse.sleep`) | Havi állapotfelmérés | C | kész | szakpszichológus | 111 | 550 | 1280 | 7 | 1246 | 4.7 | 15/15 | 3 | 4 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
-| Jóllét (WHO-5) (`who5.total`) | WHO-5 | C | kész | szakpszichológus | 104 | 594 | 1612 | 9 | 1532 | 7.5 | 15/15 | 3 | 4 | 5 | igen | 1 (wheel) | – | igen | igen | 2026-12-18 |
+| Jóllét (WHO-5) (`who5.total`) | WHO-5 | C | kész | szakpszichológus | 104 | 594 | 1612 | 9 | 1532 | 7.5 | 15/15 | 3 | 4 | 5 | igen | 1 (wheel) | – | igen | igen | 2026-12-20 |
 | Észlelt stressz (PSS-10) (`pss.total`) | PSS-10 | C | kész | szakpszichológus | 80 | 684 | 1296 | 7 | 1196 | 9.8 | 15/15 | 3 | 5 | 7 | igen | 1 (bands) | igen | igen | igen | 2026-12-17 |
 | Tehetetlenség-érzés (`pss.H`) | PSS-10 | B | kész | szakpszichológus | 145 | 931 | 1698 | 9 | 1583 | 8.7 | 15/15 | 3 | 4 | 10 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Megküzdési bizalom hiánya (`pss.E`) | PSS-10 | B | kész | szakpszichológus | 136 | 859 | 1812 | 10 | 1723 | 6.7 | 15/15 | 3 | 4 | 10 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
