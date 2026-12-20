@@ -33,6 +33,7 @@ node tests/browser-readmode-crisis-test.mjs  # krízisblokk mindhárom olvasati 
 node tests/browser-trace-test.mjs     # visszakövethető mintázat (mért érték, dátum) és a tematikus kapcsolat jelzése
 node tests/browser-portrait-test.mjs   # portré: mérés dátuma, törlés frissíti; háló szöveges változata
 node tests/browser-import-abort-test.mjs  # megszakított / be nem fejezett import semmit nem ír a profilba (6 eset)
+node tests/uncertainty-test.mjs  # „közel a sávhatárhoz” jelzés: határ széle, krízis kizárva, minden sávos skálán (browser-uncertainty-test.mjs: hu/en/de)
 node tests/browser-tension-test.mjs  # eltérő irányú jelzések a Mintázatok nézeten (tests/tension-test.mjs: a szabályok)
 node tools/visual-pairs.mjs     # képpár-regresszió (kézi átnézésre; --update új referenciához, a képeket ember nézze át)
 node tools/check-live.mjs --browser # éles oldal ellenőrzése merge után (CI: live-check.yml)

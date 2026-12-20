@@ -4893,5 +4893,7 @@
  "Az ügyfélfájl túl sok elemet tartalmaz (legfeljebb 5000 ülés, 5000 eredmény, 1000 feladat).": "The client file contains too many items (at most 5000 sessions, 5000 results, 1000 tasks).",
  "A nézet megjelenítése nem sikerült. Frissítsd az oldalt; ha a hiba marad, készíts mentést a Beállításokban.": "The view could not be displayed. Reload the page; if the problem persists, make a backup in Settings.",
  "A kérdőív megjelenítése nem sikerült. Frissítsd az oldalt; a megkezdett válaszaid a készüléken maradnak.": "The questionnaire could not be displayed. Reload the page; your answers so far stay on your device.",
- "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.": "This route is already running today, so I won't overwrite it: your marks and settings are kept. You can start a new route with a different length, or tomorrow."
+ "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.": "This route is already running today, so I won't overwrite it: your marks and settings are kept. You can start a new route with a different length, or tomorrow.",
+ "Közel van a sáv határához; egy másik napon kicsit másképp is kijöhetne.": "This is close to the edge of a band; on another day it could come out slightly differently.",
+ "Érintett skálák:": "Scales involved:"
 }

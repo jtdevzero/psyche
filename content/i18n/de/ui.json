@@ -4893,5 +4893,7 @@
  "Az ügyfélfájl túl sok elemet tartalmaz (legfeljebb 5000 ülés, 5000 eredmény, 1000 feladat).": "Die Klientendatei enthält zu viele Einträge (höchstens 5000 Sitzungen, 5000 Ergebnisse, 1000 Aufgaben).",
  "A nézet megjelenítése nem sikerült. Frissítsd az oldalt; ha a hiba marad, készíts mentést a Beállításokban.": "Die Ansicht konnte nicht angezeigt werden. Lade die Seite neu; bleibt der Fehler, erstelle in den Einstellungen eine Sicherung.",
  "A kérdőív megjelenítése nem sikerült. Frissítsd az oldalt; a megkezdett válaszaid a készüléken maradnak.": "Der Fragebogen konnte nicht angezeigt werden. Lade die Seite neu; deine bisherigen Antworten bleiben auf dem Gerät.",
- "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.": "Diese Route läuft heute bereits, daher überschreibe ich sie nicht: Deine Markierungen und Einstellungen bleiben erhalten. Eine neue Route kannst du mit anderer Länge oder morgen starten."
+ "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.": "Diese Route läuft heute bereits, daher überschreibe ich sie nicht: Deine Markierungen und Einstellungen bleiben erhalten. Eine neue Route kannst du mit anderer Länge oder morgen starten.",
+ "Közel van a sáv határához; egy másik napon kicsit másképp is kijöhetne.": "Das liegt nahe an der Grenze eines Bereichs; an einem anderen Tag könnte es etwas anders ausfallen.",
+ "Érintett skálák:": "Betroffene Skalen:"
 }
