@@ -122,5 +122,6 @@
  "Gyakori háttér a {a}szorongó, katasztrofizáló szülő{/a}, aki folyamatosan a veszélyekre figyelmeztetett, túlféltette a gyereket, és a saját félelmeit modellezte („vigyázz, megfázol”, „ne menj oda, bajod lesz”). Ugyanígy ide vezethet egy valós trauma: súlyos betegség a családban, korai haláleset, baleset, anyagi összeomlás, háború, vagy egy olyan esemény, ahol a gyerek valóban tehetetlen volt.": "Gyakori háttér a {a}szorongó, katasztrofizáló szülő{/a}, aki folyamatosan a veszélyekre figyelmeztetett, túlféltette a gyereket, és a saját félelmeit modellezte („vigyázz, megfázol”, „ne menj oda, bajod lesz”). Ugyanígy ide vezethet egy valós trauma: súlyos betegség a családban, korai haláleset, baleset, anyagi összeomlás, háború, vagy egy olyan esemény, ahol a gyerek valóban tehetetlen volt.",
  "{a}Fokozatos kitettség{/a} a került helyzeteknek (utazás, egyedüllét, tömeg).": "{a}Fokozatos kitettség{/a} a került helyzeteknek (utazás, egyedüllét, tömeg).",
  "Check-in sávok: még nincs check-in; a {a}napi check-in{/a} után itt jelenik meg a heti átlag.": "Check-in sávok: még nincs check-in; a {a}napi check-in{/a} után itt jelenik meg a heti átlag.",
- "A végleges törléshez írd be a kódot: {code}": "A végleges törléshez írd be a kódot: {code}"
+ "A végleges törléshez írd be a kódot: {code}": "A végleges törléshez írd be a kódot: {code}",
+ "Véglegesen törlöd ezt a levelet? Ez nem vonható vissza. Törlöd?": "Véglegesen törlöd ezt a levelet? Ez nem vonható vissza. Törlöd?"
 }

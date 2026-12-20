@@ -94,7 +94,7 @@ export function createSettings(ctx){
     const found=draftConflicts(ctx.state,data),choices={}
     for(const c of found)if(c.kind==='clash')await Promise.resolve(ctx.ensureTest?.(c.id)).catch(()=>{}) // a vitás tételek szövegéhez
     const sameIds=Object.keys(data.drafts).filter(id=>ctx.state.drafts[id]&&!found.some(c=>c.id===id)&&JSON.stringify(ctx.state.drafts[id].a)===JSON.stringify(data.drafts[id].a)).length
-    const count=x=>Object.values(x.studio||{}).reduce((n,list)=>n+list.length,0)+Object.keys(x.log||{}).length+x.favorites.length+x.goals.length+x.history.length+x.notes.length+Object.keys(x.drafts).length
+    const count=x=>(x.capsules?.length||0)+Object.values(x.studio||{}).reduce((n,list)=>n+list.length,0)+Object.keys(x.log||{}).length+x.favorites.length+x.goals.length+x.history.length+x.notes.length+Object.keys(x.drafts).length
     const when=t=>t?new Date(t).toLocaleString('hu-HU'):'nincs időbélyeg'
     const recompute=()=>{
      let plan;try{plan=planImport(ctx.state,data,choices,found);pending=plan.pending}catch{
@@ -107,7 +107,7 @@ export function createSettings(ctx){
      currentPlan=plan
      const open=plan.open // tételenként: nyitott döntés
      const n=(a,b)=>a-b,mod=pre=>delta.modified.filter(x=>x.startsWith(pre)).length
-     const groups=[['Új megfigyelés',n(Object.keys(pending.log||{}).length,Object.keys(ctx.state.log||{}).length)],['Új kedvenc',n(pending.favorites.length,ctx.state.favorites.length)],['Új cél',n(pending.goals.length,ctx.state.goals.length)],['Új mérés',n(pending.history.length,ctx.state.history.length)],['Új jegyzet',n(pending.notes.length,ctx.state.notes.length)],['Új piszkozat',n(Object.keys(pending.drafts).length,Object.keys(ctx.state.drafts).length)],['Bővülő vagy cserélődő piszkozat (válasz vagy jelölés)',mod('draft:')],['Bővülő meglévő megfigyelés (pl. olvasási haladás, útvonal)',mod('log:')],['Azonos piszkozat, kihagyva',sameIds]].filter(([,v])=>v>0) // 10.92 · a nullás csoport nem jelenik meg
+     const groups=[['Új megfigyelés',n(Object.keys(pending.log||{}).length,Object.keys(ctx.state.log||{}).length)],['Új kedvenc',n(pending.favorites.length,ctx.state.favorites.length)],['Új cél',n(pending.goals.length,ctx.state.goals.length)],['Új mérés',n(pending.history.length,ctx.state.history.length)],['Új jegyzet',n(pending.notes.length,ctx.state.notes.length)],['Új levél a jövőbeli önmagadnak',n((pending.capsules||[]).length,(ctx.state.capsules||[]).length)],['Új piszkozat',n(Object.keys(pending.drafts).length,Object.keys(ctx.state.drafts).length)],['Bővülő vagy cserélődő piszkozat (válasz vagy jelölés)',mod('draft:')],['Bővülő meglévő megfigyelés (pl. olvasási haladás, útvonal)',mod('log:')],['Azonos piszkozat, kihagyva',sameIds]].filter(([,v])=>v>0) // 10.92 · a nullás csoport nem jelenik meg
      preview.textContent=''
      const head=document.createElement('p');head.className='importhead'
      head.textContent=open?`${open} válaszról kell döntened, mielőtt hozzáadod.`:added||changed?`Hozzáadáskor ${added>0?added+' új elem kerül be':'a meglévő elemek bővülnek'}${changed?'; '+changed+' meglévő tétel módosul':''}. Semmi nem törlődik.`:'Nincs új adat a mentésben.'
@@ -160,8 +160,8 @@ export function createSettings(ctx){
    try{
     const data=migrate7(await unpack(JSON.parse(await f.text()),pass.value))
     if(ctx.locked||!pass.isConnected)return
-    const r=dryRestore(ctx.state,data),lab={measurements:'mérés',notes:'jegyzet',drafts:'piszkozat',favorites:'kedvenc',goals:'cél',observations:'megfigyelés'}
-    const part=o=>Object.entries(lab).map(([k,n])=>o[k]+' '+n).join(' · ')
+    const r=dryRestore(ctx.state,data),lab={measurements:'mérés',notes:'jegyzet',drafts:'piszkozat',favorites:'kedvenc',goals:'cél',observations:'megfigyelés',capsules:'levél'}
+    const part=o=>Object.entries(lab).map(([k,n])=>(o[k]||0)+' '+n).join(' · ')
     preview.textContent=`Próbavisszaállítás, semmi nem íródott át. A fájl rendben van és olvasható (${r.stable?'a beolvasás ismételve is azonos':'a beolvasás ismételve eltér'}). A fájlban: ${part(r.file)}. Egyesítéskor új: ${r.added?part(r.added):'nem egyesíthető'}. Teljes visszaállításnál elveszne a jelenlegi profilból: ${part(r.lostOnFullRestore)}. Piszkozatok tartalom szerint: ${r.draftsFull.missing} hiányzik a fájlból · ${r.draftsFull.shorter} rövidebb a fájlban · ${r.draftsFull.changed} eltér · ${r.draftsFull.same} azonos; a teljes visszaállítás ${r.draftsFull.answersLost} jelenlegi piszkozat-választ dobna el. Egyesítéskor ${r.draftConflicts.filter(c=>c.kind==='clash').length} piszkozatnál kell választanod.`
     message.textContent='A próba csak ellenőrzés volt: a profilod változatlan.'
    }catch{if(ctx.db)fail('importBad','Hibás jelszó vagy érvénytelen mentés.');else fail('storage')}

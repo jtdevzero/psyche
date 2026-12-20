@@ -1116,3 +1116,8 @@ main .tools button:is(#minus7,#plus7){min-width:44px}
 .dark .todayCard .todayAlt{color:#b8baff}.todayCard .crisis{margin:8px 0}
 /* 10.99 · csendes mód: nyugodt mondat és egy gomb a krízisblokk alatt; a részletes eredmény alapból rejtett */
 .quiet{margin:18px 0 8px}.quiet .quietNote{color:inherit;font-size:1.0625rem;line-height:1.6;max-width:68ch;margin:0 0 14px}.quiet .quietReveal{min-height:44px}.quietBody[hidden]{display:none}.quietBody:focus{outline:none}
+/* 11.00 · időkapszula */
+.cap11 form label{display:block;margin:14px 0 6px;font-weight:600}.cap11 textarea{min-height:140px;width:100%}.cap11 input[type=date]{min-height:44px}.cap11 :is(.tools,.cap11-act) :is(button,a){min-height:44px;display:inline-flex;align-items:center}
+.cap11-list{list-style:none;padding:0;display:grid;gap:12px}.cap11-item{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:16px;background:var(--surface,#fff);padding:14px 16px}
+.cap11-what{flex:1 1 240px;min-width:0}.cap11-what p{margin:.3rem 0 0}.cap11-act{display:flex;gap:10px;flex-wrap:wrap}.cap11-meta,.cap11-note{font-size:.9375rem;max-width:68ch}.cap11>span.tag{display:block;margin-top:6px}
+.cap11-letter{margin:18px 0;padding:18px 20px;border-left:4px solid var(--blue);background:var(--surface,#fff);border-radius:0 14px 14px 0;max-width:70ch;font-size:1.0625rem;line-height:1.65;color:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
