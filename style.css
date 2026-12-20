@@ -1150,3 +1150,5 @@ main .tools button:is(#minus7,#plus7){min-width:44px}
  .sheet11-paper{width:186mm;max-width:none;border:0;border-radius:0;padding:0;background:#fff!important;color:#000!important;font-size:9.5pt}
  .sheet11-paper *{color:#000!important}.sheet11-paper small{font-size:8pt}
 }
+/* 11.00 · a mai kártya helye a betöltés alatt is foglalt (nincs elmozdulás); a mért kártyamagasság + margó */
+#todayCardSlot{min-height:249px}@media (min-width:800px){#todayCardSlot{min-height:282px}}
