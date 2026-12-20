@@ -1,4 +1,4 @@
-const cacheName='psyche-static-7d7f8bd7efac'
+const cacheName='psyche-static-040748691c76'
 const assets=[
   "./",
   "./index.html",
@@ -180,7 +180,8 @@ const assets=[
   "./src/features/csv-export.mjs",
   "./src/features/backup-safety.mjs",
   "./read-boot.js",
-  "./src/features/read-prefs.mjs"
+  "./src/features/read-prefs.mjs",
+  "./src/ui/hand.mjs"
 ]
 // 11.00 · hálózat-első lekérés időkorláttal: lassú vagy lógó hálózaton a gyorsítótár adja a fájlt (nincs végtelen várakozás); ha nincs gyorsítótárazott példány, nincs mire visszaesni, ott a kérés időkorlát nélkül vár
 const NET_TIMEOUT=4500

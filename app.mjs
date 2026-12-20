@@ -373,7 +373,7 @@ function result(r){
  const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
  panel(`<a href="#history" class="tag">← Eredményeim</a><h1 class=h2like>${esc(m.title)}</h1><small>${stamp(r.time)}</small>
  ${crisisBlock(crisisKindsOfRow(r))}${quietOpen(crisisKindsOfRow(r))}${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${readToggle()}<div class="resultbody" data-mode="${readMode()}"><h3>${clean(r.h||'Skálaértékek')}</h3>${resultLead(r)}
- ${overviewRow(r,old,state.history.filter(x=>x.id===r.id&&x.time<=r.time).length)}${old?det(changeBoard(old,r,dateOnly)+ysqHighChange(old,r)):''}${qk('<div id="recSlot"></div>')}
+ ${overviewRow(r,old,state.history.filter(x=>x.id===r.id&&x.time<=r.time).length)}<div id="uncSlot"></div>${old?det(changeBoard(old,r,dateOnly)+ysqHighChange(old,r)):''}${qk('<div id="recSlot"></div>')}
  ${det(scaleMap6(r,old)+trendPanels(state.history.filter(x=>x.id===r.id&&x.time<=r.time),stamp)+(r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)))}
  ${Object.keys(r.d).length?`<div class="detail-only"><label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><label> Időszak <select id="windowDays"><option value="0">Összes mérés</option><option value="30">30 nap</option><option value="90">90 nap</option><option value="365">365 nap</option></select></label><div id="trend"></div></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
  ${ysqHigh(r)}${det(resultGuide(r))}${qk('<h3>Mit jelentenek az eredményeid?</h3>'+Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join(''))}
@@ -383,6 +383,7 @@ function result(r){
  bindQuiet(main)
  useRun('mountMail',{el:$('#mailSlot'),getRows:()=>[r],state},location.hash)
  fillRecommendation(r,state.history.filter(x=>x.id===r.id&&x.time<r.time).length)
+ if(!r.safety&&!crisisKindsOfRow(r).length)import('./src/features/uncertainty.mjs').then(m=>m.fillUncertainty({row:r,slot:$('#uncSlot'),ensureTest,stillHere:()=>location.hash==='#result/'+r.time})).catch(()=>{}) // 11.01 · szelíd jelzés a sávhatár közelében (lusta modul; krízisjelzésű eredményen nem fut)
  bindMap6(main);bindReadMode()
  if($('#metric')){
   const show=()=>$('#trend').innerHTML=evolution(r,$('#metric').value,+$('#windowDays').value)+($('#windowDays').value==='0'?comparison(r,$('#metric').value):'')

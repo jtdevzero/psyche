@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 11.01 – Közel a sávhatárhoz, kézzel rajzolt ábrák, ellenőrzött könyvcímek (2026-12-20)
+
+- **„Közel van a sáv határához" megjegyzés** az eredményoldalon (csak minőségi; számszerű mérési hiba nincs, mert a forráskatalógusban nincs kérdőívenként ellenőrzött megbízhatósági adat). Krízisjelzésű eredményen és a krízisküszöbök közelében nem jelenik meg; a pontozás és a sávhatárok nem változtak.
+- **Kézzel rajzolt hatású ábrák** (Beállítások → Olvashatóság, eszközszintű, alapból ki): determinisztikus, adatot nem változtató vonalremegés; kikapcsolva az ábrák bájtra azonosak. Az önálló `PSYCHE.html`-ben a kapcsoló látszik, de hatástalan.
+- **Könyvcímek:** a nem igazolt „A tökéletesség mítosza" helyett *A tökéletlenség ajándéka*; 18 magyar kiadási cím két magyar könyváruház-találat alapján megerősítve, a nem igazolt magyar címek helyén az eredeti angol cím áll (`docs/KONYVCIM-ELLENORZES.md`). A magyar címek oldalról nem lettek letöltve, csak keresési kivonatok alapján ellenőrzöttek.
+- **Nyitott:** a könyvcímek kézi ellenőrzése moly.hu-n/OSZK-ban; szakmai és anyanyelvi átnézés.
+
 ## 11.00 – Időkapszula, szakember-összefoglaló, audit-maradék (2026-12-20)
 
 - **Levél a jövőbeli önmagadnak (`#capsule`):** a levél a nyitási napig (7 nap – 5 év) nincs renderelve; csak additív, opcionális `capsules` mező a profilban (régi mentések, karantén, egyesítés működnek). A „lezárt" jelleg felületi, nem kriptográfiai: a szöveg a mentésben ugyanúgy szerepel, mint a jegyzetek, a jelszavas titkosítás védi.
