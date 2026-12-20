@@ -4982,5 +4982,8 @@
  "+{n} skála": "+{n} skála",
  "Másik lapon új verzióra frissült az alkalmazás. Mentsd el, amin éppen dolgozol, és töltsd újra ezt a lapot.": "Másik lapon új verzióra frissült az alkalmazás. Mentsd el, amin éppen dolgozol, és töltsd újra ezt a lapot.",
  "Közel van a sáv határához; egy másik napon kicsit másképp is kijöhetne.": "Közel van a sáv határához; egy másik napon kicsit másképp is kijöhetne.",
- "Érintett skálák:": "Érintett skálák:"
+ "Érintett skálák:": "Érintett skálák:",
+ "Kézzel rajzolt ábrák": "Kézzel rajzolt ábrák",
+ "Az ábrák és a diagramok vonalai enyhén remegő, tollrajzszerű hatást kapnak. Az értékek, a címkék és a szöveges változat nem változnak. Csak ezen az eszközön érvényes, nem kerül a mentésbe. Az ábrák a következő megnyitáskor rajzolódnak át.": "Az ábrák és a diagramok vonalai enyhén remegő, tollrajzszerű hatást kapnak. Az értékek, a címkék és a szöveges változat nem változnak. Csak ezen az eszközön érvényes, nem kerül a mentésbe. Az ábrák a következő megnyitáskor rajzolódnak át.",
+ "Kézzel rajzolt hatású ábrák": "Kézzel rajzolt hatású ábrák"
 }

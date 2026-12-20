@@ -1,6 +1,12 @@
 // SVG-diagramok tiszta része (idősor, Big Five radar): DOM nélkül, így Node-tesztben is betölthető. Az eseménykötés a charts.mjs-ben van.
 import {fmt,stamp} from '../core/format.mjs'
 import {traits} from '../features/tables.mjs'
+
+// 11.01 · Kézzel rajzolt hatás kapcsolója (eszközszintű kulcs, nem része a mentésnek, alapból ki). A motor lusta modul (hand.mjs), csak bekapcsolva töltődik.
+export const HAND_KEY='psyche-hand11'
+export const handOn=()=>{try{return localStorage.getItem(HAND_KEY)==='1'}catch{return false}}
+export const handSet=on=>{try{on?localStorage.setItem(HAND_KEY,'1'):localStorage.removeItem(HAND_KEY);return true}catch{return false}}
+if(handOn())(globalThis.psycheUse?.hand?Promise.resolve():import('./hand.mjs')).catch(()=>{})
 export function plot(points,lo,hi){
  if(points.length<2)return ''
  const span=points.at(-1).time-points[0].time||1

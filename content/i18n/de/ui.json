@@ -4982,5 +4982,8 @@
  "+{n} skála": "+{n} weitere Skalen",
  "Másik lapon új verzióra frissült az alkalmazás. Mentsd el, amin éppen dolgozol, és töltsd újra ezt a lapot.": "Die App wurde in einem anderen Tab aktualisiert. Speichere, woran du gerade arbeitest, und lade diesen Tab neu.",
  "Közel van a sáv határához; egy másik napon kicsit másképp is kijöhetne.": "Das liegt nahe an der Grenze eines Bereichs; an einem anderen Tag könnte es etwas anders ausfallen.",
- "Érintett skálák:": "Betroffene Skalen:"
+ "Érintett skálák:": "Betroffene Skalen:",
+ "Kézzel rajzolt ábrák": "Handgezeichnete Abbildungen",
+ "Az ábrák és a diagramok vonalai enyhén remegő, tollrajzszerű hatást kapnak. Az értékek, a címkék és a szöveges változat nem változnak. Csak ezen az eszközön érvényes, nem kerül a mentésbe. Az ábrák a következő megnyitáskor rajzolódnak át.": "Die Linien von Abbildungen und Diagrammen wirken leicht zittrig, wie mit dem Stift gezeichnet. Werte, Beschriftungen und die Textfassung bleiben unverändert. Gilt nur auf diesem Gerät und ist nicht Teil deiner Sicherung. Die Abbildungen werden beim nächsten Öffnen neu gezeichnet.",
+ "Kézzel rajzolt hatású ábrák": "Handgezeichneter Look für Abbildungen"
 }
