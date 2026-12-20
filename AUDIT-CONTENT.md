@@ -23,15 +23,15 @@
 | Segítségkérő szakasz nélküli fejezet | 0 |
 | en vagy de fordítás nélküli fejezet | 0 |
 | Lektorált fejezet (belső vagy szakpszichológus) | 264 |
-| Szószám összesen (egyedi bekezdésekkel) | 585 606 |
-| Ebből nem közös szöveg | 546 757 |
+| Szószám összesen (egyedi bekezdésekkel) | 585 377 |
+| Ebből nem közös szöveg | 546 550 |
 | Közös szöveg aránya az egész oldalon | 7.9% |
 
 | Szint | Skála | Minimumot teljesít | Átl. Röviden | Átl. Részletesen | Átl. Mélyebben | Átl. közös szöveg |
 |---|---:|---:|---:|---:|---:|---:|
 | A (min. 150 / 900 / 3000) | 55 | 55 | 174 | 1386 | 3635 | 8.4% |
 | B (min. 120 / 500 / 1200) | 169 | 169 | 135 | 878 | 1884 | 7.7% |
-| C (min. 80 / 300 / –) | 40 | 40 | 110 | 780 | 1682 | 7.5% |
+| C (min. 80 / 300 / –) | 40 | 40 | 110 | 775 | 1677 | 7.5% |
 
 ## Források
 
@@ -47,7 +47,7 @@ Forrásjegyzék: 779 forrás, ebből ellenőrzött: 779. A forrásellenőrzés l
 | Dühös gyermek (`smi.angry`) | SMI | A | kész | szakpszichológus | 158 | 1906 | 3661 | 19 | 3359 | 9.3 | 15/15 | 3 | 4 | 15 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Impulzív gyermek (`smi.impulsive`) | SMI | A | kész | szakpszichológus | 211 | 1574 | 3821 | 20 | 3604 | 6.9 | 15/15 | 4 | 4 | 11 | igen | 2 (bands, cycle) | igen | igen | igen | 2026-12-17 |
 | Boldog gyermek (`smi.happy`) | SMI | A | kész | szakpszichológus | 175 | 1364 | 3357 | 17 | 3101 | 8.7 | 15/15 | 3 | 4 | 13 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
-| Alávető (`smi.compliant`) | SMI | A | kész | szakpszichológus | 163 | 1297 | 3623 | 19 | 3345 | 8.6 | 15/15 | 4 | 4 | 10 | igen | 1 (flow) | – | igen | igen | 2026-12-17 |
+| Alávető (`smi.compliant`) | SMI | A | kész | szakpszichológus | 163 | 1297 | 3623 | 19 | 3350 | 8.4 | 15/15 | 4 | 4 | 10 | igen | 1 (flow) | – | igen | igen | 2026-12-17 |
 | Elszakadó védő (`smi.detached`) | SMI | A | kész | szakpszichológus | 203 | 1387 | 3458 | 18 | 3227 | 7.8 | 15/15 | 3 | 4 | 10 | igen | 1 (flow) | – | igen | igen | 2026-12-17 |
 | Elterelő öncsillapító (`smi.soother`) | SMI | A | kész | szakpszichológus | 189 | 1990 | 4113 | 21 | 3765 | 9.5 | 15/15 | 3 | 5 | 12 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Túlkompenzáló önfelfújó (`smi.grandiose`) | SMI | A | kész | szakpszichológus | 178 | 1781 | 4110 | 21 | 3810 | 8.4 | 15/15 | 3 | 4 | 17 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
@@ -146,7 +146,7 @@ Forrásjegyzék: 779 forrás, ebből ellenőrzött: 779. A forrásellenőrzés l
 | Együttműködés-index (`tki.coop`) | Konfliktusmódok | B | kész | szakpszichológus | 143 | 997 | 1775 | 9 | 1663 | 7.9 | 15/15 | 3 | 4 | 4 | igen | 1 (matrix) | – | igen | igen | 2026-12-17 |
 | Alapok átlaga (`gott.strength`) | Gottman-térkép | B | kész | szakpszichológus | 154 | 1152 | 2461 | 13 | 2280 | 9.2 | 15/15 | 3 | 4 | 9 | igen | 1 (wheel) | – | igen | igen | 2026-12-17 |
 | Négy lovas átlaga (`gott.risk`) | Gottman-térkép | B | kész | szakpszichológus | 160 | 956 | 1997 | 10 | 1837 | 9.6 | 15/15 | 3 | 4 | 7 | igen | 1 (flow) | – | igen | igen | 2026-12-17 |
-| Szeretet-térkép (`gott.maps`) | Gottman-térkép | B | kész | szakpszichológus | 146 | 803 | 2031 | 11 | 1941 | 6.5 | 15/15 | 3 | 5 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
+| Szeretet-térkép (`gott.maps`) | Gottman-térkép | B | kész | szakpszichológus | 146 | 803 | 2031 | 11 | 1946 | 6.3 | 15/15 | 3 | 5 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Megbecsülés és csodálat (`gott.fond`) | Gottman-térkép | B | kész | szakpszichológus | 152 | 820 | 1864 | 10 | 1800 | 5.2 | 15/15 | 3 | 4 | 7 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Egymás felé fordulás (`gott.turn`) | Gottman-térkép | B | kész | szakpszichológus | 121 | 812 | 1721 | 9 | 1654 | 5.6 | 15/15 | 3 | 4 | 2 | igen | 1 (wheel) | – | igen | igen | 2026-12-17 |
 | Javítási kísérletek (`gott.repair`) | Gottman-térkép | B | kész | szakpszichológus | 121 | 712 | 1712 | 9 | 1656 | 5.2 | 15/15 | 3 | 4 | 5 | igen | 2 (cycle, template) | – | igen | igen | 2026-12-17 |
@@ -219,7 +219,7 @@ Forrásjegyzék: 779 forrás, ebből ellenőrzött: 779. A forrásellenőrzés l
 | Kimerültség (`pulse.cbiP`) | Havi állapotfelmérés | C | kész | szakpszichológus | 129 | 716 | 1585 | 8 | 1458 | 9.3 | 15/15 | 3 | 4 | 7 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Magányosság (`pulse.ucla`) | Havi állapotfelmérés | C | kész | szakpszichológus | 109 | 635 | 1435 | 8 | 1355 | 7.6 | 15/15 | 3 | 4 | 9 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Alvás (`pulse.sleep`) | Havi állapotfelmérés | C | kész | szakpszichológus | 111 | 550 | 1280 | 7 | 1246 | 4.7 | 15/15 | 3 | 4 | 5 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
-| Jóllét (WHO-5) (`who5.total`) | WHO-5 | C | kész | szakpszichológus | 104 | 823 | 1841 | 10 | 1749 | 7.5 | 15/15 | 3 | 4 | 5 | igen | 1 (wheel) | – | igen | igen | 2026-12-18 |
+| Jóllét (WHO-5) (`who5.total`) | WHO-5 | C | kész | szakpszichológus | 104 | 594 | 1612 | 9 | 1532 | 7.5 | 15/15 | 3 | 4 | 5 | igen | 1 (wheel) | – | igen | igen | 2026-12-18 |
 | Észlelt stressz (PSS-10) (`pss.total`) | PSS-10 | C | kész | szakpszichológus | 80 | 684 | 1296 | 7 | 1196 | 9.8 | 15/15 | 3 | 5 | 7 | igen | 1 (bands) | igen | igen | igen | 2026-12-17 |
 | Tehetetlenség-érzés (`pss.H`) | PSS-10 | B | kész | szakpszichológus | 145 | 931 | 1698 | 9 | 1583 | 8.7 | 15/15 | 3 | 4 | 10 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |
 | Megküzdési bizalom hiánya (`pss.E`) | PSS-10 | B | kész | szakpszichológus | 136 | 859 | 1812 | 10 | 1723 | 6.7 | 15/15 | 3 | 4 | 10 | igen | 1 (cycle) | – | igen | igen | 2026-12-17 |

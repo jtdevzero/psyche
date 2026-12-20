@@ -15,13 +15,11 @@ title: Wohlbefinden in den letzten zwei Wochen (WHO-5)
 
 ## Was die Skala misst und was nicht {d}
 
-Der Fragebogen besteht aus fünf positiv formulierten Aussagen: „Ich war froh und guter Laune“, „Ich war ruhig und entspannt“, „Ich habe mich energisch und aktiv gefühlt“, „Ich bin frisch und ausgeruht aufgewacht“, „Mein Alltag war voller Dinge, die mich interessieren“. Es gibt sechs Antwortstufen von „zu keinem Zeitpunkt“ (0) bis „die ganze Zeit“ (5). Umgekehrt gepolte Aussagen gibt es nicht.
+Der Fragebogen besteht aus fünf positiv formulierten Aussagen: „Ich war froh und guter Laune“, „Ich war ruhig und entspannt“, „Ich habe mich energisch und aktiv gefühlt“, „Ich bin frisch und ausgeruht aufgewacht“, „Mein Alltag war voller Dinge, die mich interessieren“. Es gibt sechs Antwortstufen von „zu keinem Zeitpunkt“ (0) bis „die ganze Zeit“ (5).
 
 Nach dem Überblick von Topp und Kolleginnen und Kollegen über 213 Veröffentlichungen ist der WHO-5 einer der am weitesten verbreiteten Fragebögen zur Messung des subjektiven psychischen Wohlbefindens; er wurde in mehr als dreißig Sprachen übersetzt, und nach Ansicht der Autoren lässt er sich mit angemessener Gültigkeit sowohl als Screening-Instrument für Depression als auch als Behandlungsergebnis verwenden.
 
-Er stellt keine Krankheit fest, sucht die Ursache nicht und ersetzt keine ärztliche oder psychologische Untersuchung. Er sagt auch nicht, wie „glücklich“ du bist: Er fasst gute Laune, Ruhe und Energie von zwei Wochen zusammen. Der hier verwendete ungarische Itemwortlaut ist eine lokale Übersetzung; Validierungsdaten dazu haben wir nicht geprüft.
-
-Die fünf Aussagen einzeln: gute Laune und Fröhlichkeit; Ruhe und Entspannung; Aktivität und Energie; ausgeruht aufwachen; und ob deine Tage mit Dingen gefüllt waren, die dein Interesse weckten. Wenn nur eine Aussage niedrig ist (zum Beispiel das Ausgeruhtsein), weist das eher auf einen bestimmten Bereich (Schlaf, Belastung) als auf allgemeines Unwohlsein hin. Wenn alle fünf niedrig sind, ist das Bild breiter, und es lohnt sich, genauer hinzusehen, was das Gleichgewicht gekippt hat.
+Er stellt keine Krankheit fest, sucht die Ursache nicht und ersetzt keine ärztliche oder psychologische Untersuchung. Der hier verwendete ungarische Itemwortlaut ist eine lokale Übersetzung; Validierungsdaten dazu haben wir nicht geprüft.
 
 ~~~ábra wheel
 cím: Die fünf Items des WHO-5
@@ -39,15 +37,9 @@ szelet: Interesse | deine Tage waren voller interessanter Dinge
 
 [kutatás] Nguyen und Kolleginnen und Kollegen fanden in einer ungarischen Online-Stichprobe mit 2001 Personen für den WHO-5 einen Mittelwert von 0,51 (Standardabweichung 0,21) auf der Skala von 0 bis 1; höheres Einkommen, bessere Bildung, bessere allgemeine Gesundheit und das Fehlen chronischer Krankheiten sagten ein höheres Wohlbefinden voraus.
 
-[magyarázat] Das deutet darauf hin, dass das Befinden nicht nur eine Frage der Einstellung ist: Auch finanzielle Sicherheit, Gesundheit und die Umstände zählen. Die Stichprobe ist online erhoben und auf Gruppenebene ausgewertet; nimm den ungarischen Durchschnitt nicht als deinen eigenen Maßstab.
-
 ## Woher es kommen kann {d}
 
-Warum es dir so geht, wie es dir geht, lässt sich aus fünf Fragen nicht ablesen. Es kann mehrere Gründe geben, auch gleichzeitig.
-
 [modell] Kurzfristige Einflüsse: Schlafmangel, Krankheit, eine schwere Zeit bei der Arbeit, ein Verlust, ein sich hinziehender Streit, fehlendes Sonnenlicht und fehlende Bewegung. Längerfristige Einflüsse: anhaltende Belastung, Einsamkeit, finanzielle Unsicherheit, Burnout, chronische Krankheit, wiederkehrende gedrückte Stimmung. Faktoren, die das Wohlbefinden stärken: sichere Beziehungen, ein verlässlicher Rhythmus, Bewegung, sinnvolle Aufgaben und Erholung.
-
-[magyarázat] Das Wohlbefinden schwankt: Nach einem schweren Monat kann die Skala einen niedrigeren Wert ergeben, der sich mit veränderter Lage wieder heben kann. Ein niedriger Wert ist kein Charakterfehler und zeigt nicht, dass jemand schwach ist.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -107,11 +99,7 @@ Die Oberfläche verwendet vier Bereiche (auf der Skala von 0 bis 100): 28 und da
 
 **Sehr niedrig (28 und darunter).** In den letzten zwei Wochen hattest du kaum gute Laune, Ruhe oder Energie. Das heißt nicht, dass du krank bist, aber es heißt, dass es sich lohnt, um Hilfe zu bitten: Du kannst mit einer Hausärztin oder einem Hausarzt, einer Psychologin oder einem Psychologen oder einem vertrauten Menschen sprechen. Frag auch nach dem PHQ-9, und bleib damit nicht allein.
 
-**Niedrig (29–48).** Dein Befinden bleibt anhaltend hinter dem zurück, was du dir wünschst. Das ist in einer schweren Zeit häufig. Schau, welche Schicht ins Wanken geraten ist (Schlaf, Belastung, Beziehungen), und geh einen kleinen Schritt. Wenn es nach zwei, drei Wochen nicht besser wird, such eine Fachperson auf.
-
-**Mittel (49–72).** Dein Befinden schwankt: Es gibt bessere und schlechtere Tage. Kleine Gewohnheiten können viel ausmachen.
-
-**Hoch (über 73).** Dein Befinden ist günstig. Es lohnt sich zu beobachten, was es stützt, damit es auch in einer schweren Zeit erhalten bleibt.
+**Niedrig (29–48).** Dein Befinden bleibt anhaltend hinter dem zurück, was du dir wünschst. Schau, welche Schicht ins Wanken geraten ist, und geh einen kleinen Schritt. Wenn es nach zwei, drei Wochen nicht besser wird, such eine Fachperson auf.
 
 ## Fälle
 
@@ -219,8 +207,6 @@ Ruf einen Menschen an, dessen Stimme dir guttut, und sag ihm ehrlich, wie es dir
 Wenn dein Ergebnis niedrig ist und nach zwei, drei Wochen nicht steigt, wenn die Freude verloren gegangen ist oder dein Schlaf, dein Appetit und deine täglichen Aufgaben leiden, sprich mit deiner Hausärztin oder deinem Hausarzt oder mit einer Psychologin bzw. einem Psychologen. Du musst nicht erst „schlecht genug“ dran sein. Wenn dir der Gedanke kommt, nicht mehr leben zu wollen, oder du dir etwas antun würdest, sag es noch heute jemandem; die Nummer des Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) ist 116-123 (Ungarn), bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
-
-[kutatás] Mit dem PubMed-Abstract überprüfte Arbeiten: Topp und Kolleginnen und Kollegen (2015) für den Überblick zum WHO-5, Nguyen und Kolleginnen und Kollegen (2024) für die ungarischen Bevölkerungsdaten. Für den PHQ-9, die PSS und den Resilienzbegriff verweise ich auf unsere eigenen, bereits vorhandenen Quellen.
 
 [magyarázat] Die Studien sind auf Gruppenebene, die ungarische Stichprobe ist online erhoben, und sie sagen nicht, was bei dir das Befinden verursacht. Fünf Aussagen erkennen die dahinterliegende Krankheit oder Lebenslage nicht.
 

@@ -42,7 +42,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | smi.angry | A | kész | 3661 | 9.3 | 15/15 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | smi.impulsive | A | kész | 3821 | 6.9 | 11/11 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | smi.happy | A | kész | 3357 | 8.7 | 13/13 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| smi.compliant | A | kész | 3623 | 8.6 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| smi.compliant | A | kész | 3623 | 8.4 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | smi.detached | A | kész | 3458 | 7.8 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | smi.soother | A | kész | 4113 | 9.5 | 12/12 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | smi.grandiose | A | kész | 4110 | 8.4 | 17/17 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -141,7 +141,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | tki.coop | B | kész | 1775 | 7.9 | 4/4 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | gott.strength | B | kész | 2461 | 9.2 | 9/9 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | gott.risk | B | kész | 1997 | 9.6 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gott.maps | B | kész | 2031 | 6.5 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| gott.maps | B | kész | 2031 | 6.3 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | gott.fond | B | kész | 1864 | 5.2 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | gott.turn | B | kész | 1721 | 5.6 | 2/2 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | gott.repair | B | kész | 1712 | 5.2 | 5/5 | 2 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -214,7 +214,7 @@ Az automatikus oszlopok szkriptkimenetből jönnek (`tools/content-audit.mjs`, `
 | pulse.cbiP | C | kész | 1585 | 9.3 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pulse.ucla | C | kész | 1435 | 7.6 | 9/9 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pulse.sleep | C | kész | 1280 | 4.7 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| who5.total | C | kész | 1841 | 7.5 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| who5.total | C | kész | 1612 | 7.5 | 5/5 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pss.total | C | kész | 1296 | 9.8 | 7/7 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pss.H | B | kész | 1698 | 8.7 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pss.E | B | kész | 1812 | 6.7 | 10/10 | 1 | szakpszichológus | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
