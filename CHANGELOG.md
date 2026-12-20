@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 11.00 – Időkapszula, szakember-összefoglaló, audit-maradék (2026-12-20)
+
+- **Levél a jövőbeli önmagadnak (`#capsule`):** a levél a nyitási napig (7 nap – 5 év) nincs renderelve; csak additív, opcionális `capsules` mező a profilban (régi mentések, karantén, egyesítés működnek). A „lezárt" jelleg felületi, nem kriptográfiai: a szöveg a mentésben ugyanúgy szerepel, mint a jegyzetek, a jelszavas titkosítás védi.
+- **Vidd el a terapeutádhoz (`#sheet`):** egyoldalas, nyomtatható összefoglaló a kijelölt mérésekből, mintázatokból, célokból; a szabad szöveg nem kerül a mentésbe; krízisjelzésnél a blokk mindig megjelenik.
+- **Dokumentumcím** nézetenként (WCAG 2.4.2), **egykarakteres gyorsbillentyűk kikapcsolhatók** (WCAG 2.1.4, eszközszintű beállítás), **halott `routes()` kód törölve**, a „Vezetett utak" hivatkozás a valós oldalra mutat.
+- **Service worker:** a frissítési figyelők egyszer regisztrálnak, az „Újratöltés" gomb nem ragad letiltva, a hálózat-első fetch 4,5 s után a gyorsítótárra esik vissza (ha van), másik lapon történt frissítésnél jelzősáv.
+- **Szándékosan kihagyva ebből a kiadásból:** a könyvcímek javítása (a magyar kiadások címei még nem igazoltak oldalról).
+- **Nyitott:** szakmai átnézés (szakember-összefoglaló szövegei, krízisblokk a nyomtatott lapon), anyanyelvi en/de átnézés.
+
 ## 10.99 – Mai kártya, csendes mód, auditjavítások (2026-12-19)
 
 - **Mai kártya** a kezdőlapon: egyetlen javasolt következő lépés a meglévő szabályokból (félbehagyott kérdőív, futó útvonal, program, újramérés); krízisjelzésű eredménynél nem ad feladatot, csak a támogatási blokkot.

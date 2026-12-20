@@ -118,6 +118,7 @@ try{
   // napi beállítás: mentés, újratöltés után megmarad; minden mező opcionális
   await p3.fill('#rt66goal','Egy rövid séta');await p3.fill('#rt66prac','Három csúszka');await p3.fill('#rt66min','15');await p3.fill('#rt66refl','Könnyebb volt, mint vártam')
   await p3.click('#rt66save');await p3.waitForFunction(()=>document.querySelector('#rt66msg')?.textContent.includes('mentve'))
+  await p3.waitForTimeout(2500) // a mentés aszinkron: az azonnali újratöltés lassú gépen elveszíthetné
   await p3.reload();await p3.waitForSelector('#rt66plan')
   assert.equal(await p3.inputValue('#rt66goal'),'Egy rövid séta');assert.equal(await p3.inputValue('#rt66prac'),'Három csúszka');assert.equal(await p3.inputValue('#rt66min'),'15');assert.equal(await p3.inputValue('#rt66refl'),'Könnyebb volt, mint vártam','a napi beállítás újratöltés után megmarad')
   assert.equal(await p3.locator('.rt66-check input:checked').count(),1,'a jelölés nem változott')

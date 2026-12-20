@@ -1,4 +1,4 @@
-/* global renderStartWhy, todayCardModel, todayCardHtml -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
+/* global renderStartWhy, todayCardModel, todayCardHtml, sheetView -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
 import {gateway9,render9} from './studio9.mjs'
 import {content8,articleCount8} from './depth8.mjs'
 import {loadSources,sourcesLoaded} from './src/core/sources.mjs'
@@ -32,7 +32,7 @@ import {prefetchLanguage} from './src/core/lang-cache.mjs'
 import {catalog as C} from './catalog.mjs'
 import {$,main,statusLine,watchHeadingLevels} from './src/core/dom.mjs'
 import {esc,clean,stamp,norm,fmt,dateOnly,deltaText,dayLabel,VERSION} from './src/core/format.mjs'
-import {paths,prompts,courses,stages,references,weekPrompts,practiceActions,practiceLabels,traits} from './src/features/tables.mjs'
+import {prompts,courses,stages,references,weekPrompts,practiceActions,practiceLabels,traits} from './src/features/tables.mjs'
 import {plot,radar} from './src/ui/charts-pure.mjs'
 import {connectRadar} from './src/ui/charts.mjs'
 import {relatedMap} from './src/features/report-book.mjs'
@@ -220,7 +220,8 @@ await setChapterLang(i18nLang)
 await loadCrisisLang()
 if(i18nLang!=='hu'&&location.protocol!=='file:')await import('./src/features/kb.mjs').then(m=>m.applyKb(i18nLang)).catch(()=>{})
 // a futásidejű fordító csak en/de nyelven töltődik
-if(i18nLang!=='hu'&&location.protocol!=='file:')import('./src/core/i18n-dom.mjs').then(m=>m.startDomTranslation(i18nLang,document.body)).catch(()=>{})
+let baseTitle=document.title,titleTimer=0 // a dokumentumcím alapja (kezdőlap); docTitle() lent
+if(i18nLang!=='hu'&&location.protocol!=='file:')import('./src/core/i18n-dom.mjs').then(m=>m.startDomTranslation(i18nLang,document.body)).then(T=>{if(T){baseTitle=T.tr(baseTitle)||baseTitle;docTitle()}}).catch(()=>{})
 $('#mode').onclick=()=>{
  const order=['porcelain','obsidian','aurora']
  theme7(order[(order.indexOf(document.body.dataset.theme)+1)%3])
@@ -267,9 +268,12 @@ function info(id){
 }
 import {partial} from './partial.mjs'
 const questionState={automatic:true,delay4:180,undo4:null,toolsOpen:false},questionTimings=new Map()
+// WCAG 2.1.4 · az egykarakteres gyorsbillentyűk (/ és 1–9, Backspace) kikapcsolhatók: eszközszintű kulcs, nem része a mentésnek (Beállítások → Olvashatóság)
+const keysOn=()=>{try{return localStorage.getItem('psyche-keys')!=='off'}catch{return true}}
 document.addEventListener('keydown',e=>{
+ if(!keysOn())return
  if(e.key==='/'&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!e.target.isContentEditable&&!locked&&!document.body.classList.contains('focus4')){e.preventDefault();location.hash='search';return}
- if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||!document.body.classList.contains('focus4')||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return
+ if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||!document.body.classList.contains('focus4')||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.target.isContentEditable)return
  if(/^[1-9]$/.test(e.key))main.querySelectorAll('[data-opt]')[+e.key-1]?.click()
  if(e.key==='Backspace'){e.preventDefault();$('#undo4')?.click()}
 })
@@ -521,13 +525,6 @@ function weekly(){
  const days=weekData(),today=days.findIndex(d=>d.today)
  return `<section class="week"><div><span class="tag">HETI ÖNREFLEXIÓ · ${days.filter(d=>d.completed).length} / 7</span><h3>${weekPrompts[today][1]}</h3><a class="tag" href="#notes/week/${today}">${days[today].completed?'Újabb bejegyzés':'Mai bejegyzés'} →</a></div><div class="days">${days.map((d,i)=>`<a href="#notes/week/${i}" aria-label="${d.label} · ${d.title} ${d.completed?'kész':''}" class="${d.today?'today ':''}${d.completed?'written':''}">${WEEKDAY_INITIALS[i]}<b>${d.completed?'✓':'·'}</b></a>`).join('')}</div></section>`
 }
-function routes(){
- main.innerHTML='<h1>Önismereti utak</h1><a class="overviewLink" href="#practice">Saját hétnapos program →</a><a class="btn" href="#program">30 napos programok →</a>'+weekly()+paths.map(([name,desc,list])=>{
-  const todo=list.filter(k=>!latest(k)),next=todo.find(k=>state.drafts[k])||todo[0]
-  return `<section class="sp pane"><div class="row"><h2>${name}</h2><span class="tag">${list.length-todo.length} / ${list.length} kész</span></div><progress value="${list.length-todo.length}" max="${list.length}"></progress><p>${desc} · ${todo.length?'Hátralévő tesztek · kb. '+todo.reduce((n,k)=>n+C[k].min,0)+' perc':'Minden tesztet kitöltöttél.'}</p>
-  <a class="btn" href="${next?'#info/'+next:'#profile/'+list[0]}">${next?(state.drafts[next]?'Folytatás · ':'Következő · ')+esc(C[next].n):'Profil megnyitása'} →</a><details><summary>Az út állomásai</summary><div class="grid sp">${list.map(card).join('')}</div></details></section>`
- }).join('')
-}
 function profile(id){
  const done=ids.filter(k=>latest(k))
  const pick=ids.includes(id)?id:latest('bf')?'bf':state.history[0]?.id||'bf'
@@ -571,7 +568,7 @@ function offline(){
  if(location.protocol==='file:'){status.textContent='Önálló fájl';return}
  if(!('serviceWorker' in navigator)){status.textContent='Csak online';return}
  const show=()=>status.textContent=navigator.onLine?'Offline használatra kész':'Offline mód'
- navigator.serviceWorker.register('./sw.js').then(r=>{const u=()=>r.waiting&&navigator.serviceWorker.controller&&import('./src/features/update-notice.mjs').then(m=>m.watchUpdates(r));u();r.onupdatefound=()=>r.installing.onstatechange=u;return navigator.serviceWorker.ready}).then(()=>{
+ navigator.serviceWorker.register('./sw.js').then(r=>{if(navigator.serviceWorker.controller)import('./src/features/update-notice.mjs').then(m=>m.watchUpdates(r)).catch(()=>{});return navigator.serviceWorker.ready}).then(()=>{
   show();window.addEventListener('online',show);window.addEventListener('offline',show)
   prefetchLanguage(i18nLang,[...new Set(Object.values(chapterIndex).map(c=>c.instrument))],ids,chapterVersion).catch(()=>{})
  }).catch(()=>status.textContent='Offline mentés nem érhető el')
@@ -634,7 +631,7 @@ function center(raw){
  <h3>Az útvonal kérdőívei</h3>${list.map(k=>`<a class="hubLine" href="#${started(k)?'test/'+k:latest(k)?'result/'+latest(k).time:'info/'+k}">${esc(C[k].title)}<b>${started(k)?'Folytatás':latest(k)?'Kész ✓':C[k].min+' p'}</b></a>`).join('')}</section></div>
  <section class="pane sp"><h2>Folyamatban</h2>${drafts.map(k=>`<a class="hubLine" href="#test/${k}">${esc(C[k].title)}<b>${answered(k)}/${C[k].count} →</b></a>`).join('')||stateView('drafts')}
  ${goals.map(g=>`<a class="hubLine" href="#profile/${g.id}">${esc(g.text)}<b>Cél →</b></a>`).join('')}
- <div class="tools"><a class="tag" href="#profile">Célok és profil →</a><a class="tag" href="#paths">Vezetett utak →</a><a class="tag" href="#notes">Napló →</a></div></section>`
+ <div class="tools"><a class="tag" href="#profile">Célok és profil →</a><a class="tag" href="#paths">Olvasási útvonalak →</a><a class="tag" href="#notes">Napló →</a></div></section>`
  const budget=$('#budget'),theme=$('#hubTheme')
  budget.value=selected
  function remember(){
@@ -755,7 +752,7 @@ function more(){
  main.innerHTML='<h1>Továbbiak</h1>'+nav7()+grp66('Eredmények és összevetés',[['history','Eredményeim','Korábbi mérések, ismétlések és törlés'],['compare','Összehasonlítás','Két mérés egy nézetben'],['patterns','Mintázatok','Mérésekből jelzett, feltételes minták'],['card','Profilkártya','Fő dimenziók radarral és lollipop sorokkal, nyomtatható']])+grp66('Adatok és megosztás',[['settings','Adatok és védelem','Zárolás, mentés, visszaállítás, privát használat'],['reports','Riportok','Kijelölt mérések, nyomtatható lapok és táblázat']])+grp66('Tudás és források',[['library','Tudástár','Módszerek, források és korlátok'],['books','Könyvajánló','Önismereti könyvek és gyakorlatok'],['quality','Forrásjegyzék','A '+ids.length+' kérdőív ellenőrzési állapota'],['audit','Tartalmi kimutatás','Szószám, szint, forrásszám és ellenőrzés dátuma']])+grp66('Keresés és tájékozódás',[['search','Keresés','Kérdőívek, skálák, fejezetek, tudástár és napló között'],['map','Térkép','Tesztek és célok témakörönként'],['center','Mi fér bele ma?','Ajánlás időkeret és téma szerint'],['intro','Bevezető','A rövid első bemutató újranyitása']])+grp66('Párban',[['partners','Páros összevetés','Két ember kijelölt eredményei fájlból, közös hozzájárulással'],['duo','Közös gyakorlat','Két nézőpont egy közös helyzetről, csúszkákkal']])
 }
 function progressPage(){
- main.innerHTML='<h1>Fejlődés</h1>'+nav7()+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+grp66('Napi rutin',[['checkin','Napi check-in','Hangulat, energia, alvás 10 másodperc alatt'],['day','Napi állapot','Hét rövid skála és egy gondolat'],['route','14 napos útvonal','Hol kezdjem: napi apró lépések, saját tempóban'],['reminders','Emlékeztetők','Jegyzet, check-in, újramérés; csak az oldalon belül']])+grp66('Célok és tervek',[['plan6/0','30 / 60 / 90 napos terv','Hosszabb távú célok lépésekre bontva'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['profile','Saját célok','Válassz tesztet és határidőt'],['focus','Heti fókusz','Egy mintázat, egy hét'],['month','Havi összegzés','Célok, jegyzetek és mérések']])+grp66('Gyakorlás és írás',[['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['reflect6','Önreflexió','Négy rövid, saját készítésű kérdéssor a hétről'],['training','Önbizalom-edzés','Napi kis gyakorlat a mérésekhez illesztve'],['notes','Napló','Feljegyzések és címkék']])+grp66('Változás követése',[['progress','Haladás','Kitöltött kérdőívek, olvasás és naplózott napok egy helyen'],['series','Mérések idősora','Témánként, azonos skálán, jegyzetekkel és check-in heti átlaggal'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['journal6','Időrendi napló','Mérések, célok és jegyzetek időrendben'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['wheel','Életkerék','Nyolc életterület saját értékelése']])+grp66('Olvasás és utak',[['paths','Olvasási és vezetett utak','Összetartozó kérdőívek és fejezetek sorrendben']])+grp66('Párban',[['partners','Páros összevetés','Két ember kijelölt eredményei fájlból, közös hozzájárulással'],['duo','Közös gyakorlat','Két nézőpont egy közös helyzetről, csúszkákkal']])+weekly()
+ main.innerHTML='<h1>Fejlődés</h1>'+nav7()+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+grp66('Napi rutin',[['checkin','Napi check-in','Hangulat, energia, alvás 10 másodperc alatt'],['day','Napi állapot','Hét rövid skála és egy gondolat'],['route','14 napos útvonal','Hol kezdjem: napi apró lépések, saját tempóban'],['reminders','Emlékeztetők','Jegyzet, check-in, újramérés; csak az oldalon belül']])+grp66('Célok és tervek',[['plan6/0','30 / 60 / 90 napos terv','Hosszabb távú célok lépésekre bontva'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['profile','Saját célok','Válassz tesztet és határidőt'],['focus','Heti fókusz','Egy mintázat, egy hét'],['month','Havi összegzés','Célok, jegyzetek és mérések']])+grp66('Gyakorlás és írás',[['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['reflect6','Önreflexió','Négy rövid, saját készítésű kérdéssor a hétről'],['training','Önbizalom-edzés','Napi kis gyakorlat a mérésekhez illesztve'],['notes','Napló','Feljegyzések és címkék'],['capsule','Levél a jövőbeli önmagadnak','Lezárt levél, amit egy általad választott napon nyithatsz ki']])+grp66('Változás követése',[['progress','Haladás','Kitöltött kérdőívek, olvasás és naplózott napok egy helyen'],['series','Mérések idősora','Témánként, azonos skálán, jegyzetekkel és check-in heti átlaggal'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['journal6','Időrendi napló','Mérések, célok és jegyzetek időrendben'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['wheel','Életkerék','Nyolc életterület saját értékelése']])+grp66('Olvasás és utak',[['paths','Olvasási és vezetett utak','Összetartozó kérdőívek és fejezetek sorrendben']])+grp66('Párban',[['partners','Páros összevetés','Két ember kijelölt eredményei fájlból, közös hozzájárulással'],['duo','Közös gyakorlat','Két nézőpont egy közös helyzetről, csúszkákkal']])+weekly()
 }
 // 10.40 · bevezető, haladás, keresés: lusta modulok (globalThis.psycheUse); a „látta” jelzés eszközszintű
 let introMem=false
@@ -764,7 +761,7 @@ const introDue=()=>!introSeen()&&!state.history.length&&!state.notes.length&&!Ob
 function introClose(){introMem=true;try{if(!temporary)localStorage.setItem('psyche-intro','1')}catch{}}
 function useRun(name,a,hash){
  const u=globalThis.psycheUse??={}
- const loaded=(u[name]?Promise.resolve():import('./src/features/use-'+(/^(mountIntro|introView)$/.test(name)?'intro':name==='routeView'?'route':/^(reports|synthesis|atlas)View$/.test(name)?'reports':name==='mountMail'?'mail':'views')+'.mjs')).then(()=>true,()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>';return false})
+ const loaded=(u[name]?Promise.resolve():import('./src/features/'+(name==='capsuleView'?'time-capsule':'use-'+(/^(mountIntro|introView)$/.test(name)?'intro':name==='routeView'?'route':/^(reports|synthesis|atlas)View$/.test(name)?'reports':name==='mountMail'?'mail':'views'))+'.mjs')).then(()=>true,()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>';return false})
  // a betöltés hibája hálózati üzenet; a megjelenítés hibája külön: nem „kapcsolatot ellenőrizz”, hanem naplózott, saját üzenet
  loaded.then(async ok=>{if(!ok||locked||stale||(hash&&location.hash!==hash))return;try{await u[name](a)}catch(e){console.error(e);if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet megjelenítése nem sikerült. Frissítsd az oldalt; ha a hiba marad, készíts mentést a Beállításokban.</p><a href="#today">Kezdőlap</a>'}})
 }
@@ -909,7 +906,7 @@ function route(){
  if(db?.encrypted&&!$('#fastLock')){
  const button=document.createElement('button');button.id='fastLock';button.textContent='Zárolás';button.onclick=lockNow;$('#mode').after(button)
  }
- const area=view==='insight9'?2:view==='plan9'?3:['today','center','start','why'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6','card','series'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','route','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7','checkin','reminders','progress'].includes(view)?3:4
+ const area=view==='insight9'?2:view==='plan9'?3:['today','center','start','why'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6','card','series'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','route','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7','checkin','reminders','progress','capsule'].includes(view)?3:4
  document.querySelectorAll('header nav a').forEach((a,i)=>{a.classList.toggle('active',i===area);if(i===area)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  if(valid&&['info','test','review','preview'].includes(view)&&!tests[id]){
   const hash=location.hash
@@ -942,6 +939,11 @@ function route(){
  else if(view==='read'&&valid)readPage(main,id,location.hash.split('/')[2],C)
  else if(view==='today')today()
  else if(['intro','progress','search','route'].includes(view)){main.innerHTML='<p role="status">Nézet betöltése…</p>';useRun(view+'View',{main,state,save,done:()=>{introClose();location.hash='today'}},location.hash)}
+ else if(view==='capsule'){main.innerHTML='<p role="status">Nézet betöltése…</p>';useRun('capsuleView',{main,state,save},location.hash)}
+ else if(view==='sheet'){ // 11.00 · szakember-összefoglaló: lusta modul; csak olvassa a profilt
+  main.innerHTML='<p role="status">Nézet betöltése…</p>';const hash=location.hash
+  ;(typeof sheetView==='function'?Promise.resolve({sheetView}):import('./src/features/clinician-sheet.mjs')).then(m=>{if(locked||stale||location.hash!==hash)return;return m.sheetView({main,state,fired:patterns50(state.history).fired})}).catch(e=>{console.error(e);if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#reports">Riportközpont</a>'})
+ }
  else if(view==='start'||view==='why')(typeof renderStartWhy==='function'?Promise.resolve({renderStartWhy}):import('./src/features/start-why.mjs')).then(m=>m.renderStartWhy({view,id,hash:location.hash,main,state,C,clusters,latest,started,answered,hasChapter,related}))
  else if(view==='more')more()
  else if(view==='growth')progressPage()
@@ -976,17 +978,29 @@ function route(){
  else if(view==='settings')settings()
  else if(view==='therapist')therapistView({main,parts:location.hash.slice(1).split('/'),tests,ensureTest,C,crisisKinds,crisisBlock,notice}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
  else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
- else if(view==='paths')routes()
  else if(view==='history')panel('<div class="row"><h1 class="h2v">Eredményeim</h1><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+crisisRows(state.history)+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
  else if(view==='home')home()
  else panel(stateView(view==='result'?'noResult':'noView',{h1:1}))
  if(soft&&soft[1]===location.hash){$('#'+soft[0])?.focus({preventScroll:true});soft=null} // a nézeten belüli választó: a fókusz a választón marad, nincs ugrás a tetejére
  else{soft=null;skip1?skip1=0:main.focus();scrollTo(0,0)}
+ docTitle()
  guardCrisis()
 }
+// WCAG 2.4.2 · nézetenként egyedi dokumentumcím: az első h1/h2 szövege + ' · PSYCHE'; a kezdőlapon az eredeti cím marad.
+// A lusta és fordított nézeteknél a MutationObserver újraszámolja (a fordító a DOM-ban írja át a címsort, ezért a számolás egy időzítővel később fut).
+function docTitle(){
+ if(titleTimer)return
+ titleTimer=setTimeout(()=>{
+  titleTimer=0
+  const v=location.hash.slice(1).split('/')[0],h=main.querySelector('h1,h2')?.textContent.replace(/\s+/g,' ').trim()
+  const t=!v||v==='today'||!h?baseTitle:h+' · PSYCHE'
+  if(document.title!==t)document.title=t
+ },0)
+}
+new MutationObserver(docTitle).observe(main,{childList:true,subtree:true,characterData:true})
 // Krízisblokk egy helyen: minden nézet, amely mentett eredményt (pontszámot, sávcímkét) mutat, megkapja a blokkot, ha a profilban van krízisjelzés.
 // Ahol a nézet már saját blokkot rajzolt, nem kerül mellé második. Az #result nézet csak a saját sorát jelzi (nem a profil többi sorát). Az aszinkron nézetek (lusta modul) a MutationObserveren át is kapják. Nem kapcsolható ki.
-const CRISIS_VIEWS=new Set(['profile','overview','summary6','journal6','timeline','map','book7','compare','history','card','series','month','program','reports','portrait','network','patterns','periods','growth'])
+const CRISIS_VIEWS=new Set(['profile','overview','summary6','journal6','timeline','map','book7','compare','history','card','series','month','program','reports','sheet','portrait','network','patterns','periods','growth'])
 function guardCrisis(){
  if(locked||stale||!main.firstChild||main.querySelector('.crisis'))return
  if(!CRISIS_VIEWS.has(location.hash.slice(1).split('/')[0]))return

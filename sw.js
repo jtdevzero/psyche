@@ -1,4 +1,4 @@
-const cacheName='psyche-static-614a847fa672'
+const cacheName='psyche-static-7d7f8bd7efac'
 const assets=[
   "./",
   "./index.html",
@@ -12,6 +12,7 @@ const assets=[
   "./src/features/crisis-i18n.mjs",
   "./src/features/result-extras.mjs",
   "./src/features/start-why.mjs",
+  "./src/features/clinician-sheet.mjs",
   "./src/features/profile-card.mjs",
   "./src/features/series.mjs",
   "./src/features/reminders.mjs",
@@ -21,6 +22,7 @@ const assets=[
   "./src/features/use-reports.mjs",
   "./src/features/use-route.mjs",
   "./src/features/use-mail.mjs",
+  "./src/features/time-capsule.mjs",
   "./src/generated/audit-public.mjs",
   "./src/features/therapist.mjs",
   "./src/features/reader.mjs",
@@ -180,6 +182,13 @@ const assets=[
   "./read-boot.js",
   "./src/features/read-prefs.mjs"
 ]
+// 11.00 · hálózat-első lekérés időkorláttal: lassú vagy lógó hálózaton a gyorsítótár adja a fájlt (nincs végtelen várakozás); ha nincs gyorsítótárazott példány, nincs mire visszaesni, ott a kérés időkorlát nélkül vár
+const NET_TIMEOUT=4500
+const netFirst=(request,cached)=>{
+ if(!cached)return fetch(request,{cache:'no-cache'})
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),NET_TIMEOUT)
+ return fetch(request,{cache:'no-cache',signal:c.signal}).finally(()=>clearTimeout(t))
+}
 const urls=new Set(assets.map(p=>new URL(p,self.registration.scope).href))
 // Nyelvváltás után az oldal a választott nyelv fájllistáját küldi: a service worker tölti le (nem indulási betöltés), így az oldal bezárása sem szakítja meg.
 // Csak saját, runtime-mintára illeszkedő, azonos eredetű fájlok kerülnek be; egyszerre néhány kérés fut.
@@ -215,23 +224,23 @@ self.addEventListener('fetch',e=>{
  if(e.request.mode==='navigate'&&url.origin===self.location.origin&&url.pathname===new URL(self.registration.scope).pathname)url.search=''
  if(e.request.method==='GET'&&url.origin===self.location.origin&&runtime.test(url.pathname)){
   e.respondWith((async()=>{
-   const cache=await caches.open(langCache)
+   const cache=await caches.open(langCache),cached=await cache.match(url.href)
    try{
-    const response=await fetch(e.request,{cache:'no-cache'})
+    const response=await netFirst(e.request,cached)
     if(response.ok)cache.put(url.href,response.clone())
-    return response.ok?response:(await cache.match(url.href)||response)
-   }catch{return await cache.match(url.href)||Response.error()}
+    return response.ok?response:(cached||response)
+   }catch{return cached||Response.error()}
   })())
   return
  }
  if(e.request.method!=='GET'||!urls.has(url.href))return
  e.respondWith((async()=>{
-  const cache=await caches.open(cacheName)
+  const cache=await caches.open(cacheName),cached=await cache.match(url.href)
   try{
    // no-cache: a böngésző HTTP-gyorsítótára nem keverhet régi és új modulverziót üzembe helyezés után (offline tartalék változatlan)
-   const response=await fetch(e.request,{cache:'no-cache'})
+   const response=await netFirst(e.request,cached)
    if(response.ok)return response
-   return await cache.match(url.href)||response
-  }catch{return await cache.match(url.href)||Response.error()}
+   return cached||response
+  }catch{return cached||Response.error()}
  })())
 })

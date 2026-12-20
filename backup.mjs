@@ -87,7 +87,19 @@ export function migrate7(data){
 // A tűrő mód (`{tolerant:true}`) a feloldásnál fut: a jelenlegi kérdőív-definíciókkal nem egyező (vagy más okból érvénytelen) rekord nem dob hibát,
 // hanem a `quarantine` tömbbe kerül ({kind,key?,value}), onnan mentéskor, exportkor és következő feloldáskor is visszajön, és sosem jelenik meg adatként.
 // A biztonsági ellenőrzések (tiltott kulcsok, mélység, méret) a tűrő módban is szigorúak. A szigorú mód (import) változatlanul hibát dob.
-export const KNOWN_TOP=['version','drafts','history','notes','goals','favorites','log','studio','quarantine']
+export const KNOWN_TOP=['version','drafts','history','notes','goals','favorites','log','studio','capsules','quarantine']
+// 11.00 · időkapszula: opcionális `capsules` tömb {time,open,text,opened?,reflection?,rtime?}; a lezárás felületi, nem kriptográfiai (lásd src/features/time-capsule.mjs)
+export const CAPSULE_MAX_ITEMS=200,CAPSULE_TEXT_MAX=8000,CAPSULE_REFL_MAX=2000
+const CAPSULE_KEYS=['time','open','text','opened','reflection','rtime']
+const validDay=d=>typeof d==='string'&&/^\d{4}-\d\d-\d\d$/.test(d)&&Number.isFinite(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d&&d>='2000-01-01'&&d<='2200-12-31'
+export function cleanCapsule(x){
+ if(!record(x)||!Object.keys(x).every(k=>CAPSULE_KEYS.includes(k)))return null
+ if(!moment(x.time)||!validDay(x.open)||typeof x.text!=='string'||!x.text.trim()||x.text.length>CAPSULE_TEXT_MAX)return null
+ if(x.opened!==undefined&&!moment(x.opened))return null
+ if(x.reflection!==undefined&&(typeof x.reflection!=='string'||!x.reflection.trim()||x.reflection.length>CAPSULE_REFL_MAX||x.opened===undefined))return null
+ if(x.rtime!==undefined&&(!moment(x.rtime)||x.reflection===undefined))return null
+ return Object.fromEntries(CAPSULE_KEYS.filter(k=>x[k]!==undefined).map(k=>[k,x[k]]))
+}
 const EXTRA_KEY_RE=/^[A-Za-z][A-Za-z0-9_-]{0,39}$/
 export const EXTRA_MAX_KEYS=32,EXTRA_MAX_BYTES=4*1024*1024,QUARANTINE_MAX_BYTES=16*1024*1024,QUARANTINE_MAX_ITEMS=5000
 export const QUARANTINE_KINDS=['draft','history','notes','goals','favorites','log','studio','extra']
@@ -114,7 +126,7 @@ function readQuarantine(list){
 }
 // A korábban félretett rekordok visszakerülnek a gyűjteményekbe, és újra végigmennek az ellenőrzésen: ha a definíciók közben visszaálltak, újra érvényesek.
 function reinject(file){
- const f={...file,drafts:{...file.drafts},history:[...file.history],notes:[...file.notes],...(Array.isArray(file.favorites)?{favorites:[...file.favorites]}:{}),...(Array.isArray(file.goals)?{goals:[...file.goals]}:{}),...(record(file.log)?{log:{...file.log}}:{})}
+ const f={...file,drafts:{...file.drafts},history:[...file.history],notes:[...file.notes],...(Array.isArray(file.favorites)?{favorites:[...file.favorites]}:{}),...(Array.isArray(file.goals)?{goals:[...file.goals]}:{}),...(record(file.log)?{log:{...file.log}}:{}),...(Array.isArray(file.capsules)?{capsules:[...file.capsules]}:{})}
  const keep=[]
  for(const x of readQuarantine(file.quarantine)){
   const {kind,key,value}=x
@@ -124,6 +136,7 @@ function reinject(file){
   else if(kind==='goals'&&f.goals)f.goals.push(value)
   else if(kind==='favorites'&&f.favorites)f.favorites.push(value)
   else if(kind==='log'&&key&&f.log&&!(key in f.log))f.log[key]=value
+  else if(kind==='extra'&&key==='capsules'&&record(value)&&(f.capsules===undefined||Array.isArray(f.capsules)))f.capsules=[...(f.capsules||[]),value]
   else keep.push(x)
  }
  return {file:f,keep}
@@ -236,6 +249,19 @@ export function readProfile(file,opts={}){
    log[key]={time:x.time,text:x.text,values:x.values,...(x.meta!==undefined&&cleanMeta66(x.meta,x.values.length)?{meta:cleanMeta66(x.meta,x.values.length)}:{})}
   })
  }
+ let capsules
+ if(file.capsules!==undefined){
+  const raw=file.capsules
+  if(Array.isArray(raw)){
+   capsules=[];const times=new Set()
+   for(const c of raw)attempt('extra','capsules',c,()=>{
+    const y=cleanCapsule(c)
+    requireValid(y&&!times.has(y.time)&&capsules.length<CAPSULE_MAX_ITEMS)
+    times.add(y.time);capsules.push(y)
+   })
+   capsules.sort((a,b)=>b.time-a.time)
+  }else attempt('extra','capsules',raw,()=>requireValid(false))
+ }
  let studio
  if(file.studio)attempt('studio',null,file.studio,()=>{studio=studioState50(file.studio)})
  // ismeretlen legfelső szintű mezők: kulcs- és méretkorláttal változatlanul átvezetve (újabb kiadás mezője nem vész el)
@@ -248,7 +274,7 @@ export function readProfile(file,opts={}){
  }
  requireValid(sizeOf(extra)<=EXTRA_MAX_BYTES)
  requireValid(q.length<=QUARANTINE_MAX_ITEMS&&sizeOf(q)<=QUARANTINE_MAX_BYTES)
- return {...extra,...(studio?{studio}:{}),...(q.length?{quarantine:readQuarantine(q)}:{}),...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
+ return {...extra,...(studio?{studio}:{}),...(capsules?{capsules}:{}),...(q.length?{quarantine:readQuarantine(q)}:{}),...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
 }
 // A napló összefésülésénél a meglévő érték nyer, kivéve az olvasási haladást: ott a két oldal elolvasott részei egyesülnek.
 function mergeLog(current={},incoming={}){
@@ -347,7 +373,7 @@ export function diffProfile(current,pending){
  }
  const keys=(list,f)=>new Set((list||[]).map(f))
  {const have=new Set((current.quarantine||[]).map(quarantineKey));for(const x of pending.quarantine||[])if(!have.has(quarantineKey(x)))out.added.push('quarantine:'+x.kind+(x.key?':'+x.key:''))}
- for(const [name,list,f] of [['history',pending.history,x=>x.time],['notes',pending.notes,x=>x.time],['goals',pending.goals,x=>x.time],['favorites',pending.favorites,x=>x]]){
+ for(const [name,list,f] of [['capsules',pending.capsules,x=>x.time],['history',pending.history,x=>x.time],['notes',pending.notes,x=>x.time],['goals',pending.goals,x=>x.time],['favorites',pending.favorites,x=>x]]){
   const have=keys(current[name],f)
   for(const x of list||[])if(!have.has(f(x)))out.added.push(name+':'+f(x))
  }
@@ -369,6 +395,25 @@ function addByTime(a,b){
  }
  return out.sort((p,q)=>q.time-p.time)
 }
+// Időkapszulák: azonosító a készítés ideje; azonos levélnél a hiányzó megnyitás/önreflexió kiegészül, eltérő levélnél mindkettő marad
+function mergeCapsules(a=[],b=[]){
+ const out=a.map(x=>({...x})),by=new Map(out.map(x=>[x.time,x]))
+ for(const x of b){
+  let t=x.time
+  while(by.has(t)){
+   const cur=by.get(t)
+   if(cur.text===x.text&&cur.open===x.open){
+    if(cur.opened===undefined&&x.opened!==undefined)cur.opened=x.opened
+    if(cur.reflection===undefined&&x.reflection!==undefined){cur.reflection=x.reflection;if(x.rtime!==undefined)cur.rtime=x.rtime}
+    t=null;break
+   }
+   t++
+  }
+  if(t===null)continue
+  const item={...x,time:t};by.set(t,item);out.push(item)
+ }
+ return out.sort((p,q)=>q.time-p.time)
+}
 const extrasOf=x=>Object.fromEntries(Object.entries(x||{}).filter(([k])=>!KNOWN_TOP.includes(k)))
 const quarantineKey=x=>JSON.stringify(canon(x))
 function mergeQuarantine(a=[],b=[]){
@@ -378,7 +423,7 @@ function mergeQuarantine(a=[],b=[]){
 }
 export function mergeProfile(current,incoming,choices={}){
  const quarantine=mergeQuarantine(current.quarantine,incoming.quarantine)
- return {...extrasOf(incoming),...extrasOf(current),...(quarantine.length?{quarantine}:{}),...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:addByTime(current.goals||[],incoming.goals||[]),drafts:mergeDrafts(current.drafts,incoming.drafts,choices),history:addByTime(current.history,incoming.history),notes:addByTime(current.notes,incoming.notes)}
+ return {...extrasOf(incoming),...extrasOf(current),...(quarantine.length?{quarantine}:{}),...(current.capsules?.length||incoming.capsules?.length?{capsules:mergeCapsules(current.capsules,incoming.capsules)}:{}),...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:addByTime(current.goals||[],incoming.goals||[]),drafts:mergeDrafts(current.drafts,incoming.drafts,choices),history:addByTime(current.history,incoming.history),notes:addByTime(current.notes,incoming.notes)}
 }
 const utf8=new TextEncoder()
 function encode(bytes){
@@ -425,7 +470,7 @@ export async function unpack(file,password,opts={}){
 // Próbavisszaállítás (F9): a mentés teljes ellenőrzése és összevetése a jelenlegi profillal, írás nélkül.
 // Megmondja, mi van a fájlban, mi kerülne hozzá egyesítéskor, és mit veszítene a jelenlegi profil a teljes visszaállításkor.
 export function profileCounts(x){
- return {measurements:x.history.length,notes:x.notes.length,drafts:Object.keys(x.drafts).length,favorites:x.favorites.length,goals:x.goals.length,observations:Object.keys(x.log||{}).length}
+ return {measurements:x.history.length,notes:x.notes.length,drafts:Object.keys(x.drafts).length,favorites:x.favorites.length,goals:x.goals.length,observations:Object.keys(x.log||{}).length,...(x.capsules?.length?{capsules:x.capsules.length}:{})}
 }
 export function dryRestore(current,incoming){
  const stable=JSON.stringify(canon(readProfile(JSON.parse(JSON.stringify({version:1,...incoming})))))===JSON.stringify(canon(incoming))
@@ -450,7 +495,7 @@ export function dryRestore(current,incoming){
   file,
   current:have,
   mergeable:!!merged,
-  added:merged?Object.fromEntries(Object.entries(profileCounts(merged)).map(([k,n])=>[k,n-have[k]])):null,
+  added:merged?Object.fromEntries(Object.entries(profileCounts(merged)).map(([k,n])=>[k,n-(have[k]||0)])):null,
   // piszkozatok tartalom szerint (a próba nem ír a profilba)
   draftsFull:dr,
   draftConflicts:conflicts,
@@ -461,7 +506,8 @@ export function dryRestore(current,incoming){
    drafts:dr.missing,
    goals:lost(current.goals,incoming.goals,byContent),
    favorites:current.favorites.filter(k=>!incoming.favorites.includes(k)).length,
-   observations:Object.keys(current.log||{}).filter(k=>!(k in (incoming.log||{}))).length
+   observations:Object.keys(current.log||{}).filter(k=>!(k in (incoming.log||{}))).length,
+   ...((current.capsules||[]).length?{capsules:lost(current.capsules,incoming.capsules||[],byContent)}:{})
   }
  }
 }

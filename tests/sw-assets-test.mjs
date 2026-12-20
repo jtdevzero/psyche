@@ -16,7 +16,8 @@ for(const m of mods){
 for(const m of ['onkep.mjs','gondolkodas.mjs','kotodes-rs.mjs'])ok(assets.includes('./content/'+m),'regresszió: '+m)
 // a statikus gráf és a lista egyezését a generátor ellenőrzi
 try{execFileSync('node',['tools/stamp-sw.mjs','--check'],{stdio:'pipe'})}catch(e){ok(false,'stamp-sw --check: '+e.stderr)}
-ok(/fetch\(e\.request,\{cache:'no-cache'\}\)/.test(sw)&&!/fetch\(e\.request\)/.test(sw),'a hálózat-első ágnak no-cache kéréssel kell dolgoznia')
-ok(/catch\{return await cache\.match\(url\.href\)\|\|Response\.error\(\)\}/.test(sw),'az offline tartalék megváltozott')
+ok(/fetch\(request,\{cache:'no-cache'/.test(sw)&&!/fetch\(e\.request\)/.test(sw),'a hálózat-első ágnak no-cache kéréssel kell dolgoznia')
+ok((sw.match(/catch\{return cached\|\|Response\.error\(\)\}/g)||[]).length===2,'az offline tartalék megváltozott (mindkét ágban: gyorsítótár, különben hiba)')
+ok(/NET_TIMEOUT=\d+/.test(sw)&&/AbortController/.test(sw),'a hálózat-első ágnak időkorlát kell (tests/sw-timeout-test.mjs futtatja)')
 if(fails){console.error(fails+' hiba');process.exit(1)}
 console.log('sw-assets-test: rendben ('+mods.length+' loader-modul, '+assets.length+' asset)')

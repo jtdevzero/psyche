@@ -15,6 +15,7 @@ export function mountReports({state,latest}){
  <p>Jelöld ki a megosztani kívánt méréseket. A napló, a tételes válaszok és a félbehagyott tesztek kimaradnak. A letöltött fájl titkosítatlan.</p>
  <div class="tools"><select id="scope" aria-label="Teszt kiválasztása"><option value="">Minden kérdőív</option>${ids.filter(id=>latest(id)).map(id=>'<option value="'+id+'">'+esc(C[id].title)+'</option>').join('')}</select><button id="recent">Tesztenként a legutóbbi</button><button id="none">Kijelölés törlése</button></div>
  <label><input id="maskReport" type="checkbox"> Csak skálák · dátumok, mérési összefoglalók és idősorok nélkül (PDF és JSON)</label><p>A skálaértékek önmagukban is érzékenyek. Megosztás előtt ellenőrizd az előnézetet és kapcsold ki a böngésző nyomtatási fejléceit.</p><div id="choices"></div>
+ <p><a class="btn" id="toSheet" href="#sheet">Vidd el a terapeutádhoz · egyoldalas összefoglaló</a></p>
  <div class="tools"><span id="selected" role="status"></span><button class="btn" id="pdf">Nyomtatás / PDF</button><button id="json">Kijelöltek JSON-fájlba</button></div><div id="csvSlot"></div><div id="mailSlot"></div></div><div id="report"></div>`
  const picked=new Set()
  let payload=[]

@@ -1116,3 +1116,39 @@ main .tools button:is(#minus7,#plus7){min-width:44px}
 .dark .todayCard .todayAlt{color:#b8baff}.todayCard .crisis{margin:8px 0}
 /* 10.99 · csendes mód: nyugodt mondat és egy gomb a krízisblokk alatt; a részletes eredmény alapból rejtett */
 .quiet{margin:18px 0 8px}.quiet .quietNote{color:inherit;font-size:1.0625rem;line-height:1.6;max-width:68ch;margin:0 0 14px}.quiet .quietReveal{min-height:44px}.quietBody[hidden]{display:none}.quietBody:focus{outline:none}
+.rp51-k{display:flex;align-items:center;gap:10px;min-height:44px}.rp51-k input{width:24px;height:24px;flex:none}
+/* 11.00 · időkapszula */
+.cap11 form label{display:block;margin:14px 0 6px;font-weight:600}.cap11 textarea{min-height:140px;width:100%}.cap11 input[type=date]{min-height:44px}.cap11 :is(.tools,.cap11-act) :is(button,a){min-height:44px;display:inline-flex;align-items:center}
+.cap11-list{list-style:none;padding:0;display:grid;gap:12px}.cap11-item{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:16px;background:var(--surface,#fff);padding:14px 16px}
+.cap11-what{flex:1 1 240px;min-width:0}.cap11-what p{margin:.3rem 0 0}.cap11-act{display:flex;gap:10px;flex-wrap:wrap}.cap11-meta,.cap11-note{font-size:.9375rem;max-width:68ch}.cap11>span.tag{display:block;margin-top:6px}
+.cap11-letter{margin:18px 0;padding:18px 20px;border-left:4px solid var(--blue);background:var(--surface,#fff);border-radius:0 14px 14px 0;max-width:70ch;font-size:1.0625rem;line-height:1.65;color:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+/* 11.00 · „Vidd el a terapeutádhoz”: egyoldalas összefoglaló. Képernyőn a témák tokenjeit használja; nyomtatásban egy A4 oldal, fehér alapon, navigáció nélkül */
+.sheet11{display:grid;gap:16px}.sheet11 .crisis{margin:0}
+.sheet11-edit{display:grid;gap:10px;max-width:70ch}.sheet11-edit h1{margin:4px 0}.sheet11-edit p{margin:0;color:var(--muted)}
+.sheet11-set{border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0;min-width:0}.sheet11-set legend{font-weight:650;padding:0 6px}
+.sheet11 .sheet11-opt{display:flex;width:100%;align-items:center;gap:12px;min-height:44px;padding:4px 0;cursor:pointer;overflow-wrap:anywhere}
+.sheet11-opt input{width:24px;height:24px;flex:none;accent-color:var(--blue);margin:0}
+.sheet11 textarea{width:100%;min-height:110px;margin-top:6px}
+.sheet11-fit{min-height:1.2em;color:var(--blue);font-weight:600}.sheet11 .btn{min-height:44px}
+.sheet11-paper{width:min(100%,186mm);margin:0 auto;box-sizing:border-box;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink,inherit);padding:6mm 7mm;font-size:10pt;line-height:1.35;overflow-wrap:anywhere}
+.sheet11-paper p,.sheet11-paper li{color:inherit}.sheet11-paper small{color:var(--muted);font-size:8.5pt;letter-spacing:0}
+.sheet11-paper h2{font-size:15pt;margin:0 0 2pt;line-height:1.15}.sheet11-paper h3{font-size:11pt;margin:7pt 0 3pt;letter-spacing:0;line-height:1.2}
+.sheet11-paper p{margin:2pt 0}.sheet11-paper ul{list-style:none;padding:0;margin:2pt 0}
+.sheet11-head{border-bottom:1.5px solid var(--line);padding-bottom:4pt;margin-bottom:4pt}.sheet11-date{font-weight:650}.sheet11-disc{font-size:9pt;font-style:italic}
+.sheet11-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4pt 14pt}.sheet11-row{break-inside:avoid;border-top:1px solid var(--line);padding-top:3pt}
+.sheet11-scales li{display:flex;gap:6pt;align-items:baseline;flex-wrap:wrap}.sheet11-band{font-weight:600}.sheet11-val{display:block}
+.sheet11-small{font-size:8.5pt;color:var(--muted)}.sheet11-theme{margin:2pt 0}.sheet11-theme p{font-size:9pt}.sheet11-free{white-space:pre-wrap}.sheet11-empty{color:var(--muted)}
+.sheet11-paper .crisis{font-size:9.5pt}
+@media(max-width:700px){.sheet11-rows{grid-template-columns:minmax(0,1fr)}.sheet11-paper{padding:14px}}
+@media print{
+ @page{size:A4;margin:12mm}
+ .sheet11 .no-print{display:none!important}
+ body{background:#fff!important;color:#000!important;min-height:0}
+ main{padding:0!important}
+ .sheet11{display:block}
+ .sheet11 .crisis{background:#fff!important;color:#000!important;border:2px solid #000;margin:0 0 5pt;break-inside:avoid;padding:6pt 10pt}.sheet11 .crisis *{color:#000!important}
+ .sheet11-paper{width:186mm;max-width:none;border:0;border-radius:0;padding:0;background:#fff!important;color:#000!important;font-size:9.5pt}
+ .sheet11-paper *{color:#000!important}.sheet11-paper small{font-size:8pt}
+}
+/* 11.00 · a mai kártya helye a betöltés alatt is foglalt (nincs elmozdulás); a mért kártyamagasság + margó */
+#todayCardSlot{min-height:249px}@media (min-width:800px){#todayCardSlot{min-height:282px}}

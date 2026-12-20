@@ -3907,285 +3907,10 @@
    }
   },
   {
-   "sha": "9d034cf",
-   "date": "2026-12-19",
-   "version": "9d034cf",
-   "title": "Titkosított tároló: tűrő feloldás, félretett tételek, átvezetett mezők",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3635,
-     "avgShared": 8.4
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585606,
-   "uniqueWords": 546757,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 264,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4746
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4746
-    }
-   }
-  },
-  {
-   "sha": "6fea42a",
+   "sha": "9869bc5",
    "date": "2026-12-19",
    "version": "10.99",
-   "title": "Merge branch 'worktree-agent-a88e4535520a95ca9' into feat/10.99-integracio",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3635,
-     "avgShared": 8.4
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585606,
-   "uniqueWords": 546757,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 264,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4746
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4746
-    }
-   }
-  },
-  {
-   "sha": "8caf036",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "Merge branch 'worktree-agent-a95489e20a2e821ca' into feat/10.99-integracio",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3635,
-     "avgShared": 8.4
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585606,
-   "uniqueWords": 546757,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 264,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4746
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4746
-    }
-   }
-  },
-  {
-   "sha": "447d409",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: ágak egyesítése (mai kártya, csendes mód, feloldás, terapeutamód/SW, krízisblokk)",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3635,
-     "avgShared": 8.4
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585606,
-   "uniqueWords": 546757,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 264,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4746
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4746
-    }
-   }
-  },
-  {
-   "sha": "4d9e102",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: i18n-kód ág egyesítése",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3635,
-     "avgShared": 8.4
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585606,
-   "uniqueWords": 546757,
-   "sharedPctSite": 7.9,
-   "ready": 264,
-   "sectionsFull": 264,
-   "reviewed": 264,
-   "sources": {
-    "total": 779,
-    "verified": 779,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 264,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4869
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 4869
-    }
-   }
-  },
-  {
-   "sha": "71d79d8",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: új felületi szövegek en/de, verzió, CHANGELOG, generált fájlok",
+   "title": "10.99 – Mai kártya, csendes mód, audit-javítások, fordítás",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4237,10 +3962,10 @@
    }
   },
   {
-   "sha": "16d8eed",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: generált fájlok frissítve",
+   "sha": "ec694d4",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00 audit-maradék: dokumentumcím, gyorsbillentyű-kapcsoló, holt kód, service worker frissítés",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4282,20 +4007,20 @@
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4901
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4901
     }
    }
   },
   {
-   "sha": "a784eeb",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: bundle-tartalmazza a mai kártyát, terapeutamód törlés-szövegei a fordítón át",
+   "sha": "df9f101",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: időkapszula ág egyesítése",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4337,20 +4062,20 @@
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4957
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4957
     }
    }
   },
   {
-   "sha": "99a549a",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: generált fájlok frissítve",
+   "sha": "3d6dfd7",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: szakember-összefoglaló egyesítése, verzió, CHANGELOG",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4392,20 +4117,20 @@
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     }
    }
   },
   {
-   "sha": "2b2f036",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: krízisblokk- és helyesség-javítások egyesítése",
+   "sha": "cb5cfa0",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: generált fájlok",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4447,20 +4172,20 @@
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     }
    }
   },
   {
-   "sha": "6732c60",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: böngészős teljesítménykeret 68 → 70 kérés (indoklással)",
+   "sha": "7d8e1b8",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: trend újragenerálva",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4502,20 +4227,20 @@
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     }
    }
   },
   {
-   "sha": "f204d24",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: generált fájlok frissítve",
+   "sha": "be9806d",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: eslint – sheetView globál",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4557,20 +4282,20 @@
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     }
    }
   },
   {
-   "sha": "0165629",
-   "date": "2026-12-19",
-   "version": "10.99",
-   "title": "10.99: párbeszédteszt igazítva a napi útvonal-védelemhez",
+   "sha": "be77f06",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: generált fájlok",
    "scales": 264,
    "tiers": {
     "A": {
@@ -4612,12 +4337,177 @@
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 4895
+     "uiKeys": 4982
+    }
+   }
+  },
+  {
+   "sha": "83b1e7b",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: teljesítménykeretek és verziós lábléc-teszt igazítva (indoklással)",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4982
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4982
+    }
+   }
+  },
+  {
+   "sha": "3259e1b",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: generált fájlok",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4982
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4982
+    }
+   }
+  },
+  {
+   "sha": "3bbbe7a",
+   "date": "2026-12-20",
+   "version": "11.00",
+   "title": "11.00: útvonalteszt megvárja az aszinkron mentést a napi beállításnál is",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4982
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 4982
     }
    }
   }
@@ -4665,12 +4555,12 @@
    "en": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 4895
+    "uiKeys": 4982
    },
    "de": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 4895
+    "uiKeys": 4982
    }
   }
  }

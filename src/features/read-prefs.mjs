@@ -8,6 +8,10 @@ export const rpNormalize=raw=>{
  o=o&&typeof o==='object'?o:{}
  return {fs:RP_SIZES.includes(o.fs)?o.fs:100,lh:RP_LINES.includes(o.lh)?o.lh:0,hc:RP_CONTRAST.includes(o.hc)?o.hc:'auto'}
 }
+// WCAG 2.1.4 · egykarakteres gyorsbillentyűk (/ keresés, 1–9 válasz, Backspace visszavonás): alapból be, eszközszintű kulcs, nem része a mentésnek
+export const KEYS_KEY='psyche-keys'
+export const keysLoad=()=>{try{return localStorage.getItem(KEYS_KEY)!=='off'}catch{return true}}
+export const keysSave=on=>{try{if(on)localStorage.removeItem(KEYS_KEY);else localStorage.setItem(KEYS_KEY,'off');return true}catch{return false}}
 export const rpLoad=()=>{try{return rpNormalize(localStorage.getItem(RP_KEY))}catch{return rpNormalize(null)}}
 export const rpSave=p=>{try{localStorage.setItem(RP_KEY,JSON.stringify(rpNormalize(p)));return true}catch{return false}}
 // a nagy kontraszt tényleges állapota: kézi be/ki, vagy automatikusan a rendszer prefers-contrast: more beállítása
@@ -24,6 +28,7 @@ export function rpHtml(p){
  return `<section class="pane rp51" id="rp51"><h3>Olvashatóság</h3><p>Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.</p>`+
  RP_GROUPS.map(([k,title,opts])=>`<div class="rp51-g" role="group" aria-labelledby="rp51-${k}"><h4 id="rp51-${k}">${esc(title)}</h4><div class="tools">`+
   opts.map(([v,label])=>`<button type="button" class="${p[k]===v?'btn':'tag'}" data-rp="${k}" data-v="${esc(v)}" aria-pressed="${p[k]===v}">${esc(label)}</button>`).join('')+`</div></div>`).join('')+
+ `<div class="rp51-g"><h4 id="rp51-keys">Egykarakteres gyorsbillentyűk</h4><label class="rp51-k"><input type="checkbox" data-rp-keys${keysLoad()?' checked':''}> <span>Egykarakteres gyorsbillentyűk bekapcsolva</span></label><p><small>A / a keresést nyitja, az 1–9 a kérdésnézetben választ ad, a Backspace visszavonja az utolsó választ. Kikapcsolva egyik sem működik.</small></p></div>`+
  `<p class="rp51-s"><button type="button" class="tag" data-rp-reset>Alapértékek</button></p></section>`
 }
 export function mountReadPrefs(el){
@@ -35,7 +40,8 @@ export function mountReadPrefs(el){
    const k=b.dataset.rp,v=k==='hc'?b.dataset.v:Number(b.dataset.v)
    p=rpNormalize({...p,[k]:v});rpSave(p);rpApply(p);draw();el.querySelector(`[data-rp="${k}"][aria-pressed="true"]`)?.focus()
   })
-  el.querySelector('[data-rp-reset]').onclick=()=>{p=rpNormalize(null);rpSave(p);rpApply(p);draw();el.querySelector('[data-rp-reset]')?.focus()}
+  el.querySelector('[data-rp-keys]').onchange=e=>keysSave(e.target.checked)
+  el.querySelector('[data-rp-reset]').onclick=()=>{p=rpNormalize(null);rpSave(p);keysSave(true);rpApply(p);draw();el.querySelector('[data-rp-reset]')?.focus()}
  }
  draw()
 }
