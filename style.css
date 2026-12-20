@@ -606,6 +606,7 @@ body[data-theme=obsidian].thDark,body[data-theme=aurora].thDark{background:#0508
 .board10 .now10{fill:var(--jade6,#20b39b);stroke:var(--surface,#fff);stroke-width:3}
 .board10 .was10{fill:none;stroke:currentColor;stroke-width:3}
 .board10 .note10,.board10 .lead10{max-width:68ch;line-height:1.55}
+.unc11{max-width:68ch;margin:10px 0;padding:8px 12px;border-left:3px solid var(--line);line-height:1.55}.unc11 .unc11-names{display:block;margin-top:2px}.unc11:empty{display:none}
 .board10 ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .domain10{margin-block:22px}
 .domain10 h4{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;margin:0 0 10px;font-size:1.08rem;border-bottom:1px solid var(--line);padding-bottom:8px}

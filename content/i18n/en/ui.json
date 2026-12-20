@@ -4980,5 +4980,7 @@
  "(teljesítve)": "(done)",
  "Ez az összefoglaló valószínűleg hosszabb egy oldalnál. Vegyél ki néhány elemet, vagy rövidítsd a szöveget.": "This summary is probably longer than one page. Remove a few items or shorten the text.",
  "+{n} skála": "+{n} more scales",
- "Másik lapon új verzióra frissült az alkalmazás. Mentsd el, amin éppen dolgozol, és töltsd újra ezt a lapot.": "The app was updated in another tab. Save what you are working on and reload this tab."
+ "Másik lapon új verzióra frissült az alkalmazás. Mentsd el, amin éppen dolgozol, és töltsd újra ezt a lapot.": "The app was updated in another tab. Save what you are working on and reload this tab.",
+ "Közel van a sáv határához; egy másik napon kicsit másképp is kijöhetne.": "This is close to the edge of a band; on another day it could come out slightly differently.",
+ "Érintett skálák:": "Scales involved:"
 }

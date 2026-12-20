@@ -4980,5 +4980,7 @@
  "(teljesítve)": "(erledigt)",
  "Ez az összefoglaló valószínűleg hosszabb egy oldalnál. Vegyél ki néhány elemet, vagy rövidítsd a szöveget.": "Diese Zusammenfassung ist wahrscheinlich länger als eine Seite. Nimm einige Elemente heraus oder kürze den Text.",
  "+{n} skála": "+{n} weitere Skalen",
- "Másik lapon új verzióra frissült az alkalmazás. Mentsd el, amin éppen dolgozol, és töltsd újra ezt a lapot.": "Die App wurde in einem anderen Tab aktualisiert. Speichere, woran du gerade arbeitest, und lade diesen Tab neu."
+ "Másik lapon új verzióra frissült az alkalmazás. Mentsd el, amin éppen dolgozol, és töltsd újra ezt a lapot.": "Die App wurde in einem anderen Tab aktualisiert. Speichere, woran du gerade arbeitest, und lade diesen Tab neu.",
+ "Közel van a sáv határához; egy másik napon kicsit másképp is kijöhetne.": "Das liegt nahe an der Grenze eines Bereichs; an einem anderen Tag könnte es etwas anders ausfallen.",
+ "Érintett skálák:": "Betroffene Skalen:"
 }

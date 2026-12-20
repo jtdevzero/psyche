@@ -57,6 +57,7 @@ jobs:
           node tests/scoring-golden-test.mjs
           node tests/kotodes-reverse-test.mjs
           node tests/band-limit-test.mjs
+          node tests/uncertainty-test.mjs
           node tests/crisis-matrix-test.mjs
           node tests/contrast-test.mjs
           node tests/read-boot-test.mjs
@@ -113,6 +114,7 @@ jobs:
           node tests/browser-i18n-test.mjs
           node tests/browser-kb-test.mjs
           node tests/browser-result-i18n-test.mjs
+          node tests/browser-uncertainty-test.mjs
           node tests/browser-old-save-test.mjs
           node tests/browser-import-test.mjs
           node tests/browser-import-abort-test.mjs
