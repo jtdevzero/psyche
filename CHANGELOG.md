@@ -2,6 +2,11 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 11.03 – Német és angol címkék a séma-összehasonlító szakaszokon (2026-12-20)
+
+- A „Pszichológiai háttér”, „Mi a különbség?”, „Saját helyzet / szempont” címkék sémanévvel együtt fordítva (de/en, 200 kulcs); újramérés: az angol nézeteken nincs magyar maradék a fixture-neveken és a külső forráscímeken kívül.
+- A pontozás és a magyar szöveg nem változott. Anyanyelvi lektorálás nem történt.
+
 ## 11.02 – Angol és német felületi szövegek pótlása (2026-12-20)
 
 - **Pótolt fordítások:** 250 német és 216 angol felületi szöveg (olvasóoldalak, nem lefordított részletek, „és mtsai" → „u. a." / „et al."). A magyar forrás és a pontozás nem változott.
