@@ -4125,6 +4125,116 @@
      "uiKeys": 5202
     }
    }
+  },
+  {
+   "sha": "cbdf5f5",
+   "date": "2026-12-20",
+   "version": "11.03",
+   "title": "11.03: német és angol címkék a séma-összehasonlító szakaszokon",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585606,
+   "uniqueWords": 546757,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 5545
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 5545
+    }
+   }
+  },
+  {
+   "sha": "1dc1a6e",
+   "date": "2026-12-20",
+   "version": "11.04",
+   "title": "11.04: WHO-5 Részletesen szint 594 szóra (C-szint keret)",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3635,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1677,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585377,
+   "uniqueWords": 546550,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 5545
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 5545
+    }
+   }
   }
  ],
  "current": {
@@ -4146,14 +4256,14 @@
    "C": {
     "scales": 40,
     "meetMinimum": 40,
-    "avgDeep": 1682,
+    "avgDeep": 1677,
     "avgShared": 7.5
    }
   },
   "meetMinimum": 264,
   "coveragePct": 100,
-  "totalWords": 585606,
-  "uniqueWords": 546757,
+  "totalWords": 585377,
+  "uniqueWords": 546550,
   "sharedPctSite": 7.9,
   "ready": 264,
   "sectionsFull": 264,

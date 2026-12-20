@@ -22,13 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív öt pozitív megfogalmazású állításból áll: „Jókedvű és vidám voltam”, „Nyugodt és ellazult voltam”, „Aktívnak és energikusnak éreztem magam”, „Frissen és kipihenten ébredtem”, „A mindennapjaim tele voltak olyan dolgokkal, amelyek érdekeltek”. Hat válaszfok van: az „egyszer sem” (0) és a „mindig” (5) között. Fordított tétel nincs.
+A kérdőív öt pozitív megfogalmazású állításból áll: „Jókedvű és vidám voltam”, „Nyugodt és ellazult voltam”, „Aktívnak és energikusnak éreztem magam”, „Frissen és kipihenten ébredtem”, „A mindennapjaim tele voltak olyan dolgokkal, amelyek érdekeltek”. Hat válaszfok van: az „egyszer sem” (0) és a „mindig” (5) között.
 
 Topp és munkatársai 213 közlemény áttekintése szerint a WHO-5 az egyik legszélesebb körben használt kérdőív a szubjektív pszichológiai jóllét mérésére, harmincnál több nyelvre lefordították, és a szerzők szerint a depresszió szűrőeszközeként és kezelési kimenetként is megfelelő érvényességgel használható.
 
-Betegséget nem állapít meg, az okot nem keresi, és orvosi vagy pszichológiai vizsgálatot nem pótol. Azt sem mondja meg, mennyire vagy „boldog”: két hét jókedvét, nyugalmát és energiáját összegzi. Az itt használt magyar tételszöveg helyi fordítás, validálási adatait nem ellenőriztük.
-
-Az öt tétel egyenként: a jókedv és vidámság; a nyugalom és ellazultság; az aktivitás és energia; a kipihenten ébredés; és az, hogy a napjaid tele voltak-e érdeklődésedet felkeltő dolgokkal. Ha csak egy tétel alacsony (például a kipihentség), az inkább egy konkrét területre (alvás, terhelés) mutat, nem általános rossz közérzetre. Ha mind az öt alacsony, a kép tágabb, és érdemes mélyebben megnézni, mi billent meg.
+Betegséget nem állapít meg, az okot nem keresi, és orvosi vagy pszichológiai vizsgálatot nem pótol. Az itt használt magyar tételszöveg helyi fordítás, validálási adatait nem ellenőriztük.
 
 ~~~ábra wheel
 cím: A WHO-5 öt tétele
@@ -46,15 +44,9 @@ szelet: Érdeklődés | a napjaid tele voltak érdekes dolgokkal
 
 [kutatás] Nguyen és munkatársai 2001 fős magyar online mintán a WHO-5 átlagát 0,51-nek (szórás 0,21) találták a 0–1 skálán, a magasabb jövedelem, a jobb iskolázottság, a jobb általános egészség és a krónikus betegség hiánya pedig magasabb jóllétet jósolt.
 
-[magyarázat] Ez azt jelzi, hogy a közérzet nem csak a hozzáállásról szól: az anyagi biztonság, az egészség és a körülmények is számítanak. A minta online és csoportszintű, a magyar átlagot nem tekintsd saját mércének.
-
 ## Honnan alakulhat ki {d}
 
-Hogy miért ilyen a közérzeted, öt kérdésből nem derül ki. Több ok is lehet, akár egyszerre.
-
 [modell] Rövid távú hatások: kialvatlanság, betegség, nehéz időszak a munkában, egy veszteség, egy elhúzódó vita, a napfény és a mozgás hiánya. Hosszabb távú hatások: tartós megterhelés, magány, anyagi bizonytalanság, kiégés, krónikus betegség, ismétlődő lehangoltság. Jóllétet erősítő tényezők: biztonságos kapcsolatok, kiszámítható ritmus, mozgás, értelmes feladatok és pihenés.
-
-[magyarázat] A jóllét ingadozik: egy nehéz hónap után a skála alacsonyabb értéket adhat, amely a helyzet változásával visszaemelkedhet. Az alacsony érték nem jellemhiba, és nem jelzi, hogy valaki gyenge.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -114,11 +106,7 @@ A felület négy sávot használ (0–100 skálán): 28 és alatta nagyon alacso
 
 **Nagyon alacsony (28 és alatta).** Az elmúlt két hétben alig volt jókedved, nyugalmad vagy energiád. Ez nem azt jelenti, hogy beteg vagy, de azt igen, hogy érdemes segítséget kérni: egy háziorvossal, pszichológussal vagy egy bizalmas emberrel is beszélhetsz. Töltsd ki a PHQ-9-et is, és ne maradj egyedül ezzel.
 
-**Alacsony (29–48).** A közérzeted tartósan elmarad attól, amit szeretnél. Ez gyakori nehéz időszakban. Nézd meg, melyik réteg billent meg (alvás, terhelés, kapcsolatok), és tarts egy kis lépést. Ha két-három hét múlva sem javul, keress szakembert.
-
-**Közepes (49–72).** A közérzeted ingadozó: vannak jobb és rosszabb napok. A kis szokások sokat számíthatnak.
-
-**Magas (73 fölött).** A közérzeted kedvező. Érdemes megfigyelni, mi támogatja, hogy a nehéz időszakban is meglegyen.
+**Alacsony (29–48).** A közérzeted tartósan elmarad attól, amit szeretnél. Nézd meg, melyik réteg billent meg és tarts egy kis lépést. Ha két-három hét múlva sem javul, keress szakembert.
 
 ## Esetek
 
@@ -226,8 +214,6 @@ Hívj fel egy embert, akinek a hangja jólesik, és mondd el neki őszintén, ho
 Ha az eredményed alacsony, és két-három hét után sem emelkedik, ha elveszett az öröm, vagy az alvásod, étvágyad és a napi teendőid csorbulnak, beszélj a háziorvosoddal vagy egy pszichológussal. Nem kell előbb „elég rosszul” lenned. Ha az jut eszedbe, hogy nem akarsz élni, vagy ártanál magadnak, még ma szólj valakinek; a Lelki Elsősegély száma a 116-123, közvetlen veszélynél a 112.
 
 ## Szakirodalom és korlátok {d}
-
-[kutatás] A PubMed absztrakttal ellenőrzött munkák: Topp és mtsai (2015) a WHO-5 áttekintésére, Nguyen és mtsai (2024) a magyar lakossági adatokra. A PHQ-9-hez, a PSS-hez és a reziliencia fogalmához a forrásjegyzék meglévő forrásaira támaszkodunk.
 
 [magyarázat] Ismételt méréskor a pontszám természetes módon ingadozik; egy-két tétel eltérése már jelentős pontváltozást adhat (egy tétel 4 pontot), ezért kis különbségekből ne olvass ki változást. Hogy hány pont számít valódi javulásnak, azt ez a fejezet forrásból nem tudja megmondani. A vizsgálatok csoportszintűek, a magyar minta online, és nem mondják meg, nálad mi okozza a közérzetet. Az öt tétel nem látja a háttérben álló betegséget vagy élethelyzetet.
 

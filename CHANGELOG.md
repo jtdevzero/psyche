@@ -2,6 +2,10 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 11.04 – WHO-5 „Részletesen” szint a C-szint keretében (2026-12-20)
+
+- A WHO-5 fejezet „Részletesen” szintje 823 szóról 594 szóra rövidült (C-szint: 300–600), a magyar, angol és német szövegben azonos szerkezettel. Kikerült az öt tétel egyenkénti felsorolása, két magyarázó bekezdés, a közepes és a magas sáv leírása és a forrásösszefoglaló bekezdés; a sávhatárok, a forráskorlátok és a „nem diagnózis” jelzés megmaradt. A pontozás nem változott.
+
 ## 11.03 – Német és angol címkék a séma-összehasonlító szakaszokon (2026-12-20)
 
 - A „Pszichológiai háttér”, „Mi a különbség?”, „Saját helyzet / szempont” címkék sémanévvel együtt fordítva (de/en, 200 kulcs); újramérés: az angol nézeteken nincs magyar maradék a fixture-neveken és a külső forráscímeken kívül.

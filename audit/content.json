@@ -24,16 +24,16 @@
    "C": {
     "scales": 40,
     "meetMinimum": 40,
-    "avgDeep": 1682,
+    "avgDeep": 1677,
     "avgShort": 110,
-    "avgDetailed": 780,
+    "avgDetailed": 775,
     "avgShared": 7.5
    }
   },
   "ready": 264,
   "sharedPctSite": 7.9,
-  "totalWords": 585606,
-  "uniqueWords": 546757,
+  "totalWords": 585377,
+  "uniqueWords": 546550,
   "sectionsFull": 264,
   "withFigures": 255,
   "figuresTotal": 297,
@@ -507,10 +507,10 @@
     "deep": 3623,
     "essay": 0,
     "total": 3623,
-    "unique": 3345,
+    "unique": 3350,
     "readMinutes": 19
    },
-   "sharedPct": 8.6,
+   "sharedPct": 8.4,
    "sections": {
     "found": 15,
     "of": 15
@@ -7293,10 +7293,10 @@
     "deep": 2031,
     "essay": 0,
     "total": 2031,
-    "unique": 1941,
+    "unique": 1946,
     "readMinutes": 11
    },
-   "sharedPct": 6.5,
+   "sharedPct": 6.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -12396,12 +12396,12 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 104,
-    "detailed": 823,
-    "deep": 1841,
+    "detailed": 594,
+    "deep": 1612,
     "essay": 0,
-    "total": 1841,
-    "unique": 1749,
-    "readMinutes": 10
+    "total": 1612,
+    "unique": 1532,
+    "readMinutes": 9
    },
    "sharedPct": 7.5,
    "sections": {
@@ -12441,7 +12441,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-18",
+   "updated": "2026-12-20",
    "sourceKeys": [
     "topp2015",
     "nguyen2024",

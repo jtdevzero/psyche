@@ -15,13 +15,11 @@ title: Well-being over the past two weeks (WHO-5)
 
 ## What the scale measures, and what it does not {d}
 
-The questionnaire consists of five positively worded statements: "I have felt cheerful and in good spirits," "I have felt calm and relaxed," "I have felt active and vigorous," "I woke up feeling fresh and rested," "My daily life has been filled with things that interest me." There are six response levels, from "at no time" (0) to "all of the time" (5). There are no reverse-scored items.
+The questionnaire consists of five positively worded statements: "I have felt cheerful and in good spirits," "I have felt calm and relaxed," "I have felt active and vigorous," "I woke up feeling fresh and rested," "My daily life has been filled with things that interest me." There are six response levels, from "at no time" (0) to "all of the time" (5).
 
 According to the review of 213 publications by Topp and colleagues, the WHO-5 is one of the most widely used questionnaires for measuring subjective psychological well-being; it has been translated into more than thirty languages, and the authors say it can be used with adequate validity both as a screening tool for depression and as a treatment outcome.
 
-It does not diagnose illness, does not look for the cause, and does not replace a medical or psychological examination. Nor does it tell you how "happy" you are: it sums up your good mood, calm and energy over two weeks. The Hungarian item wording used here is a local translation, and we have not checked its validation data.
-
-The five items one by one: good spirits and cheerfulness; calm and relaxation; activity and energy; waking up rested; and whether your days were filled with things that interested you. If only one item is low (for example feeling rested), it points more to a specific area (sleep, load) than to a general low mood. If all five are low, the picture is broader, and it is worth looking more deeply at what has tipped the balance.
+It does not diagnose illness, does not look for the cause, and does not replace a medical or psychological examination. The Hungarian item wording used here is a local translation, and we have not checked its validation data.
 
 ~~~ábra wheel
 cím: The five items of the WHO-5
@@ -39,15 +37,9 @@ szelet: Interest | your days were filled with things that interested you
 
 [kutatás] In an online Hungarian sample of 2001 people, Nguyen and colleagues found the WHO-5 average to be 0.51 (standard deviation 0.21) on the 0–1 scale, and higher income, better education, better general health and the absence of chronic illness predicted higher well-being.
 
-[magyarázat] This indicates that how you feel is not only about attitude: financial security, health and circumstances count too. The sample is online and group-level; don't treat the Hungarian average as your own yardstick.
-
 ## Where it can come from {d}
 
-Why you feel the way you do can't be read from five questions. There can be several reasons, even at the same time.
-
 [modell] Short-term influences: lack of sleep, illness, a hard period at work, a loss, a drawn-out argument, lack of sunlight and exercise. Longer-term influences: lasting strain, loneliness, financial insecurity, burnout, chronic illness, recurring low mood. Factors that strengthen well-being: secure relationships, a predictable rhythm, exercise, meaningful tasks and rest.
-
-[magyarázat] Well-being fluctuates: after a hard month the scale can give a lower value, which can rise again as the situation changes. A low value is not a character flaw, and it doesn't show that someone is weak.
 
 ## Unmet needs and inner conflict
 
@@ -107,11 +99,7 @@ The interface uses four bands (on the 0–100 scale): 28 and below very low, 29�
 
 **Very low (28 and below).** Over the past two weeks you have hardly had any good spirits, calm or energy. This doesn't mean you are ill, but it does mean it is worth asking for help: you can talk to a family doctor, a psychologist or a person you trust. Ask about the PHQ-9 as well, and don't stay alone with this.
 
-**Low (29–48).** How you feel has been lasting below what you would like. This is common in a hard period. Look at which layer has tipped (sleep, load, relationships), and take one small step. If it doesn't improve after two or three weeks, look for a professional.
-
-**Medium (49–72).** How you feel fluctuates: there are better and worse days. Small habits can matter a lot.
-
-**High (above 73).** How you feel is favorable. It is worth observing what supports it, so that it is there in a hard period too.
+**Low (29–48).** How you feel has been lasting below what you would like. Look at which layer has tipped, and take one small step. If it doesn't improve after two or three weeks, look for a professional.
 
 ## Cases
 
@@ -219,8 +207,6 @@ Call one person whose voice feels good to you, and tell them honestly how you ar
 If your result is low and doesn't rise after two or three weeks, if joy is lost, or your sleep, appetite and daily tasks suffer, talk to your family doctor or a psychologist. You don't have to be "bad enough" first. If you think you don't want to live, or you would harm yourself, tell someone today; the number of the Lelki Elsősegély (Mental First Aid) service is 116-123 (Hungary), and in immediate danger, call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## Literature and limitations {d}
-
-[kutatás] Works checked against the PubMed abstract: Topp and colleagues (2015) for the review of the WHO-5, Nguyen and colleagues (2024) for the Hungarian population data. For the PHQ-9, the PSS and the concept of resilience I refer to our own, already existing sources.
 
 [magyarázat] The studies are group-level, the Hungarian sample is online, and they don't tell you what causes how you feel. Five items can't see the illness or life situation in the background.
 
