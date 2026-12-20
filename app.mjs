@@ -942,6 +942,10 @@ function route(){
  else if(view==='read'&&valid)readPage(main,id,location.hash.split('/')[2],C)
  else if(view==='today')today()
  else if(['intro','progress','search','route'].includes(view)){main.innerHTML='<p role="status">Nézet betöltése…</p>';useRun(view+'View',{main,state,save,done:()=>{introClose();location.hash='today'}},location.hash)}
+ else if(view==='sheet'){ // 11.00 · szakember-összefoglaló: lusta modul; csak olvassa a profilt
+  main.innerHTML='<p role="status">Nézet betöltése…</p>';const hash=location.hash
+  ;(typeof sheetView==='function'?Promise.resolve({sheetView}):import('./src/features/clinician-sheet.mjs')).then(m=>{if(locked||stale||location.hash!==hash)return;return m.sheetView({main,state,fired:patterns50(state.history).fired})}).catch(e=>{console.error(e);if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#reports">Riportközpont</a>'})
+ }
  else if(view==='start'||view==='why')(typeof renderStartWhy==='function'?Promise.resolve({renderStartWhy}):import('./src/features/start-why.mjs')).then(m=>m.renderStartWhy({view,id,hash:location.hash,main,state,C,clusters,latest,started,answered,hasChapter,related}))
  else if(view==='more')more()
  else if(view==='growth')progressPage()
@@ -986,7 +990,7 @@ function route(){
 }
 // Krízisblokk egy helyen: minden nézet, amely mentett eredményt (pontszámot, sávcímkét) mutat, megkapja a blokkot, ha a profilban van krízisjelzés.
 // Ahol a nézet már saját blokkot rajzolt, nem kerül mellé második. Az #result nézet csak a saját sorát jelzi (nem a profil többi sorát). Az aszinkron nézetek (lusta modul) a MutationObserveren át is kapják. Nem kapcsolható ki.
-const CRISIS_VIEWS=new Set(['profile','overview','summary6','journal6','timeline','map','book7','compare','history','card','series','month','program','reports','portrait','network','patterns','periods','growth'])
+const CRISIS_VIEWS=new Set(['profile','overview','summary6','journal6','timeline','map','book7','compare','history','card','series','month','program','reports','sheet','portrait','network','patterns','periods','growth'])
 function guardCrisis(){
  if(locked||stale||!main.firstChild||main.querySelector('.crisis'))return
  if(!CRISIS_VIEWS.has(location.hash.slice(1).split('/')[0]))return

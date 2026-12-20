@@ -14,7 +14,7 @@ if(!axePath||!existsSync(axePath)){
 }
 const axeSrc=readFileSync(axePath,'utf8')
 const TAGS=['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']
-const routes=['today','home','library10','info/ysq','chapter9/ysq/ei','settings','portrait','more','quality','notes','lexicon','read/ysq','studio9','insight9','plan9','reports','growth','themes','result/'+T0,'overview/0/ysq','compare/ysq','intro','progress','search/alvas',
+const routes=['today','home','library10','info/ysq','chapter9/ysq/ei','settings','portrait','more','quality','notes','lexicon','read/ysq','studio9','insight9','plan9','reports','sheet','growth','themes','result/'+T0,'overview/0/ysq','compare/ysq','intro','progress','search/alvas',
  'test/who5','review/who5','preview/who5','compare','history','map/0','profile/ysq','route','start','why','checkin','therapist',
  'chapter9/ysq/ei/deep','chapter9/ysq/ei/practice','chapter9/ysq/ed','chapter9/ess/total','chapter9/maia2/noticing','chapter9/uwes/total']
 const srv=await startServer(),browser=await launch()

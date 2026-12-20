@@ -34,6 +34,8 @@ node tests/browser-trace-test.mjs     # visszakövethető mintázat (mért ért�
 node tests/browser-portrait-test.mjs   # portré: mérés dátuma, törlés frissíti; háló szöveges változata
 node tests/browser-import-abort-test.mjs  # megszakított / be nem fejezett import semmit nem ír a profilba (6 eset)
 node tests/browser-tension-test.mjs  # eltérő irányú jelzések a Mintázatok nézeten (tests/tension-test.mjs: a szabályok)
+node tests/clinician-sheet-test.mjs  # szakember-összefoglaló (#sheet) modellje: válogatás, krízisjelzés, üres profil, escape
+node tests/browser-sheet-test.mjs   # #sheet böngészőben: jelölőnégyzetek, szabad szöveg nincs a mentésben, krízisblokk, nyomtatás egy A4 oldal, en/de
 node tools/visual-pairs.mjs     # képpár-regresszió (kézi átnézésre; --update új referenciához, a képeket ember nézze át)
 node tools/check-live.mjs --browser # éles oldal ellenőrzése merge után (CI: live-check.yml)
 node tools/build-index.mjs     # fejezetindex a content/scales-ből (--check a CI-ben)
