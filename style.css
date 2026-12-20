@@ -1116,3 +1116,4 @@ main .tools button:is(#minus7,#plus7){min-width:44px}
 .dark .todayCard .todayAlt{color:#b8baff}.todayCard .crisis{margin:8px 0}
 /* 10.99 · csendes mód: nyugodt mondat és egy gomb a krízisblokk alatt; a részletes eredmény alapból rejtett */
 .quiet{margin:18px 0 8px}.quiet .quietNote{color:inherit;font-size:1.0625rem;line-height:1.6;max-width:68ch;margin:0 0 14px}.quiet .quietReveal{min-height:44px}.quietBody[hidden]{display:none}.quietBody:focus{outline:none}
+.rp51-k{display:flex;align-items:center;gap:10px;min-height:44px}.rp51-k input{width:24px;height:24px;flex:none}

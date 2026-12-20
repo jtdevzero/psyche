@@ -1,10 +1,4 @@
-// Az app állandó szövegtáblái (útvonalak, kérdések, tanfolyamok, hivatkozások, gyakorlatok). Csak adat, függvény nélkül.
-export const paths=[
- ['Hogy vagyok most?','Jóllét, stressz és feltöltődés',['who5','pss','brs']],
- ['Mi mozgat?','Személyiség, értékek és célok',['bf','pvq','grit']],
- ['Hogyan kapcsolódom?','Kötődés, közelség és szükségletek',['ecr','ucla','bpns']],
- ['Mit jelez a testem?','Testérzetek, alvás és figyelem',['maia2','sci','maas']]
-]
+// Az app állandó szövegtáblái (kérdések, tanfolyamok, hivatkozások, gyakorlatok). Csak adat, függvény nélkül.
 export const prompts=[
  'Idézz fel egy pillanatot, amikor a tested előbb jelzett, mint hogy meg tudtad volna nevezni az érzést. Mi segített észrevenni?',
  'Gondolj két különböző kapcsolatra. Melyikben könnyebb segítséget kérned, és mi teszi ezt lehetővé?',

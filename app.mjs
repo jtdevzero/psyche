@@ -32,7 +32,7 @@ import {prefetchLanguage} from './src/core/lang-cache.mjs'
 import {catalog as C} from './catalog.mjs'
 import {$,main,statusLine,watchHeadingLevels} from './src/core/dom.mjs'
 import {esc,clean,stamp,norm,fmt,dateOnly,deltaText,dayLabel,VERSION} from './src/core/format.mjs'
-import {paths,prompts,courses,stages,references,weekPrompts,practiceActions,practiceLabels,traits} from './src/features/tables.mjs'
+import {prompts,courses,stages,references,weekPrompts,practiceActions,practiceLabels,traits} from './src/features/tables.mjs'
 import {plot,radar} from './src/ui/charts-pure.mjs'
 import {connectRadar} from './src/ui/charts.mjs'
 import {relatedMap} from './src/features/report-book.mjs'
@@ -220,7 +220,8 @@ await setChapterLang(i18nLang)
 await loadCrisisLang()
 if(i18nLang!=='hu'&&location.protocol!=='file:')await import('./src/features/kb.mjs').then(m=>m.applyKb(i18nLang)).catch(()=>{})
 // a futásidejű fordító csak en/de nyelven töltődik
-if(i18nLang!=='hu'&&location.protocol!=='file:')import('./src/core/i18n-dom.mjs').then(m=>m.startDomTranslation(i18nLang,document.body)).catch(()=>{})
+let baseTitle=document.title,titleTimer=0 // a dokumentumcím alapja (kezdőlap); docTitle() lent
+if(i18nLang!=='hu'&&location.protocol!=='file:')import('./src/core/i18n-dom.mjs').then(m=>m.startDomTranslation(i18nLang,document.body)).then(T=>{if(T){baseTitle=T.tr(baseTitle)||baseTitle;docTitle()}}).catch(()=>{})
 $('#mode').onclick=()=>{
  const order=['porcelain','obsidian','aurora']
  theme7(order[(order.indexOf(document.body.dataset.theme)+1)%3])
@@ -267,9 +268,12 @@ function info(id){
 }
 import {partial} from './partial.mjs'
 const questionState={automatic:true,delay4:180,undo4:null,toolsOpen:false},questionTimings=new Map()
+// WCAG 2.1.4 · az egykarakteres gyorsbillentyűk (/ és 1–9, Backspace) kikapcsolhatók: eszközszintű kulcs, nem része a mentésnek (Beállítások → Olvashatóság)
+const keysOn=()=>{try{return localStorage.getItem('psyche-keys')!=='off'}catch{return true}}
 document.addEventListener('keydown',e=>{
+ if(!keysOn())return
  if(e.key==='/'&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!e.target.isContentEditable&&!locked&&!document.body.classList.contains('focus4')){e.preventDefault();location.hash='search';return}
- if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||!document.body.classList.contains('focus4')||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return
+ if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||!document.body.classList.contains('focus4')||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.target.isContentEditable)return
  if(/^[1-9]$/.test(e.key))main.querySelectorAll('[data-opt]')[+e.key-1]?.click()
  if(e.key==='Backspace'){e.preventDefault();$('#undo4')?.click()}
 })
@@ -521,13 +525,6 @@ function weekly(){
  const days=weekData(),today=days.findIndex(d=>d.today)
  return `<section class="week"><div><span class="tag">HETI ÖNREFLEXIÓ · ${days.filter(d=>d.completed).length} / 7</span><h3>${weekPrompts[today][1]}</h3><a class="tag" href="#notes/week/${today}">${days[today].completed?'Újabb bejegyzés':'Mai bejegyzés'} →</a></div><div class="days">${days.map((d,i)=>`<a href="#notes/week/${i}" aria-label="${d.label} · ${d.title} ${d.completed?'kész':''}" class="${d.today?'today ':''}${d.completed?'written':''}">${WEEKDAY_INITIALS[i]}<b>${d.completed?'✓':'·'}</b></a>`).join('')}</div></section>`
 }
-function routes(){
- main.innerHTML='<h1>Önismereti utak</h1><a class="overviewLink" href="#practice">Saját hétnapos program →</a><a class="btn" href="#program">30 napos programok →</a>'+weekly()+paths.map(([name,desc,list])=>{
-  const todo=list.filter(k=>!latest(k)),next=todo.find(k=>state.drafts[k])||todo[0]
-  return `<section class="sp pane"><div class="row"><h2>${name}</h2><span class="tag">${list.length-todo.length} / ${list.length} kész</span></div><progress value="${list.length-todo.length}" max="${list.length}"></progress><p>${desc} · ${todo.length?'Hátralévő tesztek · kb. '+todo.reduce((n,k)=>n+C[k].min,0)+' perc':'Minden tesztet kitöltöttél.'}</p>
-  <a class="btn" href="${next?'#info/'+next:'#profile/'+list[0]}">${next?(state.drafts[next]?'Folytatás · ':'Következő · ')+esc(C[next].n):'Profil megnyitása'} →</a><details><summary>Az út állomásai</summary><div class="grid sp">${list.map(card).join('')}</div></details></section>`
- }).join('')
-}
 function profile(id){
  const done=ids.filter(k=>latest(k))
  const pick=ids.includes(id)?id:latest('bf')?'bf':state.history[0]?.id||'bf'
@@ -571,7 +568,7 @@ function offline(){
  if(location.protocol==='file:'){status.textContent='Önálló fájl';return}
  if(!('serviceWorker' in navigator)){status.textContent='Csak online';return}
  const show=()=>status.textContent=navigator.onLine?'Offline használatra kész':'Offline mód'
- navigator.serviceWorker.register('./sw.js').then(r=>{const u=()=>r.waiting&&navigator.serviceWorker.controller&&import('./src/features/update-notice.mjs').then(m=>m.watchUpdates(r));u();r.onupdatefound=()=>r.installing.onstatechange=u;return navigator.serviceWorker.ready}).then(()=>{
+ navigator.serviceWorker.register('./sw.js').then(r=>{if(navigator.serviceWorker.controller)import('./src/features/update-notice.mjs').then(m=>m.watchUpdates(r)).catch(()=>{});return navigator.serviceWorker.ready}).then(()=>{
   show();window.addEventListener('online',show);window.addEventListener('offline',show)
   prefetchLanguage(i18nLang,[...new Set(Object.values(chapterIndex).map(c=>c.instrument))],ids,chapterVersion).catch(()=>{})
  }).catch(()=>status.textContent='Offline mentés nem érhető el')
@@ -634,7 +631,7 @@ function center(raw){
  <h3>Az útvonal kérdőívei</h3>${list.map(k=>`<a class="hubLine" href="#${started(k)?'test/'+k:latest(k)?'result/'+latest(k).time:'info/'+k}">${esc(C[k].title)}<b>${started(k)?'Folytatás':latest(k)?'Kész ✓':C[k].min+' p'}</b></a>`).join('')}</section></div>
  <section class="pane sp"><h2>Folyamatban</h2>${drafts.map(k=>`<a class="hubLine" href="#test/${k}">${esc(C[k].title)}<b>${answered(k)}/${C[k].count} →</b></a>`).join('')||stateView('drafts')}
  ${goals.map(g=>`<a class="hubLine" href="#profile/${g.id}">${esc(g.text)}<b>Cél →</b></a>`).join('')}
- <div class="tools"><a class="tag" href="#profile">Célok és profil →</a><a class="tag" href="#paths">Vezetett utak →</a><a class="tag" href="#notes">Napló →</a></div></section>`
+ <div class="tools"><a class="tag" href="#profile">Célok és profil →</a><a class="tag" href="#paths">Olvasási útvonalak →</a><a class="tag" href="#notes">Napló →</a></div></section>`
  const budget=$('#budget'),theme=$('#hubTheme')
  budget.value=selected
  function remember(){
@@ -976,14 +973,26 @@ function route(){
  else if(view==='settings')settings()
  else if(view==='therapist')therapistView({main,parts:location.hash.slice(1).split('/'),tests,ensureTest,C,crisisKinds,crisisBlock,notice}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
  else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
- else if(view==='paths')routes()
  else if(view==='history')panel('<div class="row"><h1 class="h2v">Eredményeim</h1><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+crisisRows(state.history)+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
  else if(view==='home')home()
  else panel(stateView(view==='result'?'noResult':'noView',{h1:1}))
  if(soft&&soft[1]===location.hash){$('#'+soft[0])?.focus({preventScroll:true});soft=null} // a nézeten belüli választó: a fókusz a választón marad, nincs ugrás a tetejére
  else{soft=null;skip1?skip1=0:main.focus();scrollTo(0,0)}
+ docTitle()
  guardCrisis()
 }
+// WCAG 2.4.2 · nézetenként egyedi dokumentumcím: az első h1/h2 szövege + ' · PSYCHE'; a kezdőlapon az eredeti cím marad.
+// A lusta és fordított nézeteknél a MutationObserver újraszámolja (a fordító a DOM-ban írja át a címsort, ezért a számolás egy időzítővel később fut).
+function docTitle(){
+ if(titleTimer)return
+ titleTimer=setTimeout(()=>{
+  titleTimer=0
+  const v=location.hash.slice(1).split('/')[0],h=main.querySelector('h1,h2')?.textContent.replace(/\s+/g,' ').trim()
+  const t=!v||v==='today'||!h?baseTitle:h+' · PSYCHE'
+  if(document.title!==t)document.title=t
+ },0)
+}
+new MutationObserver(docTitle).observe(main,{childList:true,subtree:true,characterData:true})
 // Krízisblokk egy helyen: minden nézet, amely mentett eredményt (pontszámot, sávcímkét) mutat, megkapja a blokkot, ha a profilban van krízisjelzés.
 // Ahol a nézet már saját blokkot rajzolt, nem kerül mellé második. Az #result nézet csak a saját sorát jelzi (nem a profil többi sorát). Az aszinkron nézetek (lusta modul) a MutationObserveren át is kapják. Nem kapcsolható ki.
 const CRISIS_VIEWS=new Set(['profile','overview','summary6','journal6','timeline','map','book7','compare','history','card','series','month','program','reports','portrait','network','patterns','periods','growth'])

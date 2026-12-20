@@ -4893,5 +4893,11 @@
  "Az ügyfélfájl túl sok elemet tartalmaz (legfeljebb 5000 ülés, 5000 eredmény, 1000 feladat).": "Die Klientendatei enthält zu viele Einträge (höchstens 5000 Sitzungen, 5000 Ergebnisse, 1000 Aufgaben).",
  "A nézet megjelenítése nem sikerült. Frissítsd az oldalt; ha a hiba marad, készíts mentést a Beállításokban.": "Die Ansicht konnte nicht angezeigt werden. Lade die Seite neu; bleibt der Fehler, erstelle in den Einstellungen eine Sicherung.",
  "A kérdőív megjelenítése nem sikerült. Frissítsd az oldalt; a megkezdett válaszaid a készüléken maradnak.": "Der Fragebogen konnte nicht angezeigt werden. Lade die Seite neu; deine bisherigen Antworten bleiben auf dem Gerät.",
- "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.": "Diese Route läuft heute bereits, daher überschreibe ich sie nicht: Deine Markierungen und Einstellungen bleiben erhalten. Eine neue Route kannst du mit anderer Länge oder morgen starten."
+ "Ma már ez az útvonal fut, ezért nem írom felül: a jelöléseid és a beállításaid megmaradtak. Új útvonalat másik hosszúsággal vagy holnap indíthatsz.": "Diese Route läuft heute bereits, daher überschreibe ich sie nicht: Deine Markierungen und Einstellungen bleiben erhalten. Eine neue Route kannst du mit anderer Länge oder morgen starten.",
+ "Egykarakteres gyorsbillentyűk": "Einzeltasten-Kurzbefehle",
+ "Egykarakteres gyorsbillentyűk bekapcsolva": "Einzeltasten-Kurzbefehle eingeschaltet",
+ "A / a keresést nyitja, az 1–9 a kérdésnézetben választ ad, a Backspace visszavonja az utolsó választ. Kikapcsolva egyik sem működik.": "Die Taste / öffnet die Suche, 1–9 wählt in der Fragenansicht eine Antwort, die Rücktaste macht die letzte Antwort rückgängig. Ist die Option aus, funktioniert keine dieser Tasten.",
+ "PSYCHE · Önismereti térkép": "PSYCHE · Landkarte der Selbsterkenntnis",
+ "A frissítés nem fejeződött be. Ha az Újratöltés nem működik, zárd be a többi PSYCHE-lapot, vagy töltsd újra kézzel.": "Die Aktualisierung wurde nicht abgeschlossen. Wenn „Neu laden“ nicht funktioniert, schließe die anderen PSYCHE-Tabs oder lade die Seite manuell neu.",
+ "Olvasási útvonalak →": "Lesepfade →"
 }
